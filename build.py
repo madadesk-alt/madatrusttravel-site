@@ -1,25 +1,113 @@
-"""Générateur du site MadaTrust Travel (squelette, à compléter en semaine 2)."""
+"""Générateur du site MadaTrust Travel.
+
+Lit config.yml, les textes d'interface (i18n/<langue>.yml) et les pages
+(content/<langue>/**.yml), puis écrit le site statique dans public/.
+
+Une page content/fr/destinations/nosy-be.yml devient /fr/destinations/nosy-be/.
+Le champ `template` de chaque page choisit le modèle dans templates/.
+"""
 from pathlib import Path
 import shutil
+
+import yaml
+from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "public"
 
 
+def load_yaml(path: Path) -> dict:
+    with path.open(encoding="utf-8") as f:
+        return yaml.safe_load(f) or {}
+
+
+def page_url(rel: Path) -> str:
+    """content/fr/destinations/nosy-be.yml -> /fr/destinations/nosy-be/"""
+    parts = list(rel.with_suffix("").parts)
+    if parts[-1] == "index":
+        parts = parts[:-1]
+    return "/" + "/".join(parts) + "/"
+
+
 def main() -> None:
+    config = load_yaml(ROOT / "config.yml")
+    langs = config["languages"]
+    codes = [l["code"] for l in langs]
+
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    static = ROOT / "static"
-    if static.exists():
-        shutil.copytree(static, OUT / "static")
-    (OUT / "index.html").write_text(
-        "<!doctype html><html lang=\"fr\"><meta charset=\"utf-8\">"
-        "<title>MadaTrust Travel</title><h1>MadaTrust Travel</h1>"
-        "<p>Le guide pratique de Madagascar arrive bientôt.</p></html>",
-        encoding="utf-8",
+    shutil.copytree(ROOT / "static", OUT / "static")
+
+    env = Environment(
+        loader=FileSystemLoader(ROOT / "templates"),
+        autoescape=select_autoescape(["html"]),
+        trim_blocks=True,
+        lstrip_blocks=True,
     )
-    print(f"Site généré dans {OUT}")
+
+    # Inventaire des pages : clé = chemin sans la langue (ex. destinations/nosy-be)
+    pages: dict[str, dict[str, dict]] = {}
+    for code in codes:
+        base = ROOT / "content" / code
+        for path in sorted(base.rglob("*.yml")):
+            key = path.relative_to(base).with_suffix("").as_posix()
+            data = load_yaml(path)
+            data["url"] = page_url(path.relative_to(ROOT / "content"))
+            pages.setdefault(key, {})[code] = data
+
+    def link(code: str, key: str):
+        """URL d'une page dans une langue, ou None si elle n'existe pas encore."""
+        page = pages.get(key, {}).get(code)
+        return page["url"] if page else None
+
+    env.globals.update(config=config, langs=langs, link=link)
+
+    sitemap = []
+    for key, versions in pages.items():
+        for code, page in versions.items():
+            t = load_yaml(ROOT / "i18n" / f"{code}.yml")
+            alternates = [
+                {"code": c, "url": versions[c]["url"]} for c in codes if c in versions
+            ]
+            html = env.get_template(page["template"] + ".html").render(
+                page=page, t=t, lang=code, key=key, alternates=alternates
+            )
+            dest = OUT / page["url"].strip("/") / "index.html"
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_text(html, encoding="utf-8")
+            sitemap.append((page["url"], alternates))
+
+    # Page racine : envoie le visiteur vers sa langue (français par défaut)
+    (OUT / "index.html").write_text(
+        env.get_template("root.html").render(), encoding="utf-8"
+    )
+
+    # robots.txt et sitemap.xml
+    site = config["site_url"].rstrip("/")
+    if config.get("noindex"):
+        robots = "User-agent: *\nDisallow: /\n"
+    else:
+        robots = f"User-agent: *\nAllow: /\nSitemap: {site}/sitemap.xml\n"
+    (OUT / "robots.txt").write_text(robots, encoding="utf-8")
+
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    ]
+    for url, alternates in sitemap:
+        lines.append(f"  <url><loc>{site}{url}</loc>")
+        for alt in alternates:
+            lines.append(
+                f'    <xhtml:link rel="alternate" hreflang="{alt["code"]}" '
+                f'href="{site}{alt["url"]}"/>'
+            )
+        lines.append("  </url>")
+    lines.append("</urlset>")
+    (OUT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    print(f"{len(sitemap)} pages générées dans {OUT}")
 
 
 if __name__ == "__main__":
