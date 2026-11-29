@@ -28,7 +28,7 @@
 <nav class="langs" aria-label="{{ t.language }}">
 {% for alt in alternates %}
 {% set lname = (langs | selectattr("code", "equalto", alt.code) | first).name %}
-{% if alt.code == lang %}<span class="lang" aria-current="true" title="{{ lname }}">{% include "flags/" ~ alt.code ~ ".svg" %}{{ alt.code|upper }}</span>{% else %}<a class="lang" href="{{ alt.url }}" hreflang="{{ alt.code }}" lang="{{ alt.code }}" title="{{ lname }}">{% include "flags/" ~ alt.code ~ ".svg" %}{{ alt.code|upper }}</a>{% endif %}
+{% if alt.code == lang %}<span class="lang" aria-current="true" title="{{ lname }}">{% include "flags/" ~ alt.code ~ ".svg" %}<span class="sr">{{ lname }}</span></span>{% else %}<a class="lang" href="{{ alt.url }}" hreflang="{{ alt.code }}" lang="{{ alt.code }}" title="{{ lname }}">{% include "flags/" ~ alt.code ~ ".svg" %}<span class="sr">{{ lname }}</span></a>{% endif %}
 {% endfor %}
 </nav>
 </div></div>
