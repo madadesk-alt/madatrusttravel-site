@@ -1,0 +1,76 @@
+template: article
+name: "Visado y trámites"
+title: "Visado Madagascar 2026: precios, e-visa, pasaporte | MadaTrust Travel"
+description: "Visado obligatorio, precios del e-visa desde febrero de 2026, pasaporte, plazos y trampas que evitar para entrar en Madagascar."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+intro: "Para cualquier estancia turística en Madagascar se necesita visado, aunque sea de pocos días. Se pide en línea antes de salir (e-visa) o se obtiene a la llegada al aeropuerto. Los precios subieron en febrero de 2026."
+warning: "Usa solo el portal oficial del gobierno malgache. Algunas webs intermediarias cobran mucho más por el mismo visado. [Dirección exacta del portal oficial por confirmar antes de publicar.]"
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Visado"
+    value: "Obligatorio para cualquier estancia turística"
+  - label: "Duración máxima"
+    value: "90 días"
+  - label: "Precio del e-visa"
+    value: "De 30 € (15 días) a 50 € (90 días)"
+  - label: "Plazo"
+    value: "48 a 72 h; pedirlo al menos 7 días antes de salir"
+  - label: "Pasaporte"
+    value: "Válido al menos 6 meses, con páginas libres"
+
+sections:
+  - heading: "Los precios desde febrero de 2026"
+    paragraphs:
+      - "El gobierno malgache revisó los precios de los visados turísticos el 16 de febrero de 2026. El visado de 15 días, que costó 10 € durante años, cuesta ahora 30 €."
+    table:
+      head: ["Duración de la estancia", "Precio"]
+      rows:
+        - ["Hasta 15 días", "30 €"]
+        - ["De 16 a 30 días", "35 €"]
+        - ["De 31 a 60 días", "40 €"]
+        - ["De 61 a 90 días", "50 €"]
+  - heading: "¿E-visa o visado a la llegada?"
+    paragraphs:
+      - "El e-visa se pide en línea y evita la cola en la ventanilla del aeropuerto. Es la opción más sencilla."
+      - "El visado a la llegada sigue siendo posible en los aeropuertos internacionales (Antananarivo, Nosy Be). Prevé tiempo a la llegada y el importe exacto en efectivo. [POR VERIFICAR: precio aplicado en ventanilla para estancias de menos de 15 días.]"
+  - heading: "Los documentos que preparar"
+    bullets:
+      - "Un pasaporte válido al menos 6 meses. Por prudencia, cuenta 6 meses después de la fecha de regreso, con al menos dos páginas libres."
+      - "Un billete de regreso o de continuación."
+      - "Para el e-visa: una foto digital y una tarjeta bancaria para el pago."
+      - "La dirección de tu primer alojamiento."
+  - heading: "Prolongar la estancia"
+    paragraphs:
+      - "El visado turístico no puede convertirse en visado de larga estancia. Se puede pedir una prórroga sobre el terreno en el servicio de inmigración de Antananarivo. [POR VERIFICAR: condiciones y coste actuales.]"
+
+tips:
+  - kind: bonplan
+    text: "Pide el e-visa una o dos semanas antes de salir y lleva una copia impresa con el pasaporte."
+  - kind: avoid
+    text: "Las webs que «facilitan» el e-visa a cambio de gastos de gestión. El portal oficial aplica el precio base."
+
+related:
+  - preparer/sante
+  - preparer/budget
+  - preparer/meilleure-saison
+
+sources:
+  - name: "France Diplomatie — Consejos para viajeros, Madagascar (en francés)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Mada360 — Visado Madagascar 2026, precios y e-visa (en francés)"
+    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
+
+faq:
+  - q: "¿Necesito visado para un viaje de una semana?"
+    a: "Sí. El visado se exige desde el primer día para cualquier estancia turística. Desde febrero de 2026, el visado de hasta 15 días cuesta 30 €."
+  - q: "¿Con cuánta antelación pedir el e-visa?"
+    a: "Al menos 7 días antes de salir. La tramitación suele tardar de 48 a 72 horas."
+  - q: "¿Las normas son las mismas si llego a Nosy Be?"
+    a: "Sí, se aplican las mismas normas sea cual sea el aeropuerto de llegada."
