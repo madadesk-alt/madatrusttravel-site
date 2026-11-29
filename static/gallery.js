@@ -42,9 +42,9 @@
     count.textContent = (i + 1) + ' / ' + items.length;
     cred.textContent = '';
     if (d.credit) {
-      cred.textContent = L.photo + ' ';
+      cred.textContent = '© ';
       cred.append(d.creditUrl ? link(d.creditUrl, d.credit, 'noopener') : document.createTextNode(d.credit));
-      if (d.lic) { cred.append(', '); cred.append(link(d.licUrl, d.lic, 'license noopener')); cred.append(', ' + L.mod); }
+      if (d.lic) { cred.append(' · '); cred.append(link(d.licUrl, d.lic, 'license noopener')); cred.append(' (' + L.mod + ')'); }
     }
     var multi = items.length > 1;
     dlg._btn.prev.hidden = dlg._btn.next.hidden = !multi;
