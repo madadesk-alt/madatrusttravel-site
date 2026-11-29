@@ -64,6 +64,21 @@ form:
   email_ph: tu@esempio.it
   submit: Ricevi l'offerta migliore
   soon: Modulo di preventivo in arrivo.
+  name: Nome e cognome
+  phone: Telefono o WhatsApp (facoltativo)
+  country: Paese di residenza (facoltativo)
+  destination: Mete che vorresti visitare
+  destination_ph: es. Nosy Be, RN7, Tsingy…
+  length: Durata del soggiorno
+  length_ph: es. 15 giorni
+  consent: "Accetto che i miei dati siano usati per preparare il preventivo e trasmessi alle agenzie locali autorizzate consultate."
+  noscript: "Attiva JavaScript per inviare il modulo, oppure scrivici direttamente."
+  error_title: Non è stato possibile inviare la richiesta
+  error_1: "Controlla l'indirizzo email e spunta la casella del consenso, poi riprova."
+  error_2: "Troppe richieste dalla tua connessione in poco tempo. Riprova tra un'ora."
+  error_3: "Un problema tecnico ha impedito l'invio. Riprova tra qualche minuto."
+  privacy_title: I tuoi dati
+  privacy_text: "I tuoi dati servono solo a preparare il preventivo. Sono trasmessi solo alle agenzie consultate per il tuo viaggio, mai venduti."
 footer_about: La guida pratica del Madagascar e un servizio di preventivi negoziati con agenzie locali autorizzate.
 footer_cols:
   - { title: Preparare, links: Visto · Salute · Stagioni · Budget }
