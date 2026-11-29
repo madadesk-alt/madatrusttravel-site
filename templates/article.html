@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+<div class="article-head">
+<p class="kicker">{{ page.kicker }}</p>
+<h1 class="article-title">{{ page.name }}</h1>
+<p class="lead">{{ page.intro }}</p>
+<p class="verified-badge">{{ t.verified_on_by }} {{ page.verified_on }} — {{ page.verified_by }}</p>
+</div>
+</section>
+
+<section class="wrap pt dest-layout">
+<article class="dest-main">
+{% if page.warning %}
+<div class="tip tip-avoid"><p class="tip-title">{{ t.important }}</p><p>{{ page.warning }}</p></div>
+{% endif %}
+{% for s in page.sections %}
+<div>
+<div class="section-head"><h2>{{ s.heading }}</h2></div>
+{% for p in s.paragraphs or [] %}<p class="body-text">{{ p }}</p>{% endfor %}
+{% if s.bullets %}<ul class="bullets">{% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+{% if s.table %}
+<div class="box table-box"><table class="data">
+<thead><tr>{% for h in s.table.head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+<tbody>{% for row in s.table.rows %}<tr>{% for cell in row %}{% if loop.first %}<th scope="row">{{ cell }}</th>{% else %}<td>{{ cell }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody>
+</table></div>
+{% endif %}
+</div>
+{% endfor %}
+{% if page.tips %}
+<div class="two">
+{% for tip in page.tips %}
+<div class="tip tip-{{ tip.kind }}"><p class="tip-title">{{ t.tips[tip.kind] }}</p><p>{{ tip.text }}</p></div>
+{% endfor %}
+</div>
+{% endif %}
+{% if page.sources %}
+<div>
+<div class="section-head"><h2>{{ t.sources }}</h2></div>
+<p class="muted small">{{ t.sources_note }}</p>
+<ul class="bullets">{% for src in page.sources %}<li>{% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.name }}</a>{% else %}{{ src.name }}{% endif %}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+</article>
+
+<div class="dest-side">
+{% if page.facts %}
+<aside class="box box-strong">
+<p class="box-title">{{ page.facts_title or t.key_points }}</p>
+<dl class="facts">
+{% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}
+</dl>
+</aside>
+{% endif %}
+{% if page.related %}
+<aside class="box">
+<p class="box-title">{{ t.read_also }}</p>
+<ul class="plain rows">
+{% for r in page.related %}{% if link(lang, r) %}<li><a href="{{ link(lang, r) }}">{{ titles[lang][r] }}</a></li>{% endif %}{% endfor %}
+</ul>
+</aside>
+{% endif %}
+</div>
+</section>
+
+{% if page.faq %}
+<section class="wrap section">
+<div class="section-head"><h2>{{ t.faq }}</h2></div>
+<div class="faq">
+{% for f in page.faq %}
+<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+{% endfor %}
+</div>
+</section>
+{% endif %}
+{% endblock %}
