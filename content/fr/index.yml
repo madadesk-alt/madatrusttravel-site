@@ -1,0 +1,99 @@
+template: home
+title: "MadaTrust Travel — le guide pratique de Madagascar"
+description: "Visa, santé, saisons, budget, destinations et itinéraires à Madagascar, avec des infos vérifiées sur place. Devis négociés auprès d'agences locales agréées."
+
+hero:
+  kicker: "Le guide pratique de l'île Rouge"
+  title: "Madagascar"
+  search_placeholder: "Une région, un parc, une envie… (ex. baleines, Isalo)"
+  photo_note: "Photo réelle à fournir — allée des Baobabs"
+
+top:
+  title: "Les 10 expériences à vivre"
+  subtitle: "sélection de la rédaction"
+  items:
+    - title: "L'allée des Baobabs"
+      text: "Au coucher du soleil, près de Morondava."
+    - title: "Les Tsingy de Bemaraha"
+      text: "Passerelles et forêts de pierre."
+    - title: "Les baleines à Sainte-Marie"
+      text: "En saison, depuis la côte Est."
+    - title: "Le chant de l'indri"
+      text: "À l'aube, dans la forêt d'Andasibe."
+    - title: "Les îles autour de Nosy Be"
+      text: "Komba, Tanikely, Iranja."
+      page: destinations/nosy-be
+    - title: "Les canyons de l'Isalo"
+      text: "Randonnée et piscines naturelles."
+    - title: "La RN7"
+      text: "Le grand classique, de Tana à Tuléar."
+    - title: "La mer d'Émeraude"
+      text: "Lagon turquoise au large de Diego."
+    - title: "Ranomafana"
+      text: "Forêt humide et lémuriens."
+    - title: "Les marchés de Tana"
+      text: "Pour entrer dans la vie malgache."
+
+regions:
+  title: "Destinations par région"
+  items:
+    - name: "Nord"
+      places:
+        - name: "Nosy Be"
+          page: destinations/nosy-be
+        - name: "Diego-Suarez"
+        - name: "Mer d'Émeraude"
+    - name: "Est"
+      places:
+        - name: "Sainte-Marie"
+        - name: "Andasibe"
+    - name: "Ouest"
+      places:
+        - name: "Morondava"
+        - name: "Tsingy de Bemaraha"
+    - name: "Sud"
+      places:
+        - name: "Isalo"
+        - name: "Tuléar"
+        - name: "Ifaty"
+        - name: "Fort-Dauphin"
+    - name: "Hautes Terres"
+      places:
+        - name: "Antananarivo"
+        - name: "Ranomafana"
+        - name: "La RN7"
+
+prep:
+  title: "L'essentiel avant de partir"
+  items:
+    - title: "Visa et formalités"
+      verified: "[DATE]"
+    - title: "Santé et paludisme"
+      verified: "[DATE]"
+    - title: "Meilleure saison"
+    - title: "Budget"
+      verified: "[DATE]"
+    - title: "Argent et change"
+    - title: "Vols et transports"
+    - title: "Sécurité"
+      verified: "[DATE]"
+    - title: "La valise"
+
+favourites:
+  title: "Nos coups de cœur"
+  items:
+    - name: "Nosy Be"
+      page: destinations/nosy-be
+      text: "[Avis de la rédaction en deux lignes, avec ce qu'on aime et ce qu'on aime moins.]"
+    - name: "Isalo"
+      text: "[Avis de la rédaction en deux lignes.]"
+    - name: "Sainte-Marie"
+      text: "[Avis de la rédaction en deux lignes.]"
+
+tips:
+  - kind: bonplan
+    text: "[Astuce de terrain vérifiée — ex. période creuse avec de meilleurs tarifs, conseil transport.]"
+  - kind: avoid
+    text: "[Piège fréquent à signaler — ex. routes impraticables en saison des pluies.]"
+  - kind: fady
+    text: "[Un interdit local à connaître et à respecter, selon la région.]"
