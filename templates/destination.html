@@ -16,10 +16,12 @@
 
 <div class="stack">
 <p class="lead"><strong>{{ t.our_view_title }}</strong> {{ page.verdict }}</p>
+{% if page.likes %}
 <div class="two">
 <div class="tip tip-like"><p class="tip-title">{{ t.we_like }}</p><ul>{% for x in page.likes %}<li>{{ x }}</li>{% endfor %}</ul></div>
 <div class="tip tip-avoid"><p class="tip-title">{{ t.we_like_less }}</p><ul>{% for x in page.dislikes %}<li>{{ x }}</li>{% endfor %}</ul></div>
 </div>
+{% endif %}
 </div>
 
 <div>
@@ -31,12 +33,15 @@
 </div>
 </div>
 
+{% if page.tips %}
 <div class="two">
 {% for tip in page.tips %}
 <div class="tip tip-{{ tip.kind }}"><p class="tip-title">{{ t.tips[tip.kind] }}</p><p>{{ tip.text }}</p></div>
 {% endfor %}
 </div>
+{% endif %}
 
+{% if page.calendar %}
 <div>
 <div class="section-head"><h2>{{ t.when_to_go }}</h2></div>
 <p class="muted">{{ t.calendar_warning }}</p>
@@ -50,7 +55,9 @@
 <p class="small muted">{{ t.cal_legend }} {{ page.calendar_note }}</p>
 </div>
 </div>
+{% endif %}
 
+{% if page.addresses %}
 <div>
 <div class="section-head"><h2>{{ t.addresses }}</h2></div>
 <p class="muted">{{ t.price_legend }}</p>
@@ -61,13 +68,21 @@
 {% endfor %}
 {% endfor %}
 </div>
+{% endif %}
 
 <div>
 <div class="section-head"><h2>{{ t.getting_there }}</h2></div>
 {% for g in page.getting_there %}
-<p class="body-text"><strong>{{ g.how }} :</strong> {{ g.text }}</p>
+<p class="body-text"><strong>{{ g.how }}{{ t.colon }}</strong> {{ g.text }}</p>
 {% endfor %}
 </div>
+
+{% if page.sources %}
+<div>
+<div class="section-head"><h2>{{ t.sources }}</h2></div>
+<ul class="bullets">{% for src in page.sources %}<li>{% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.name }}</a>{% else %}{{ src.name }}{% endif %}</li>{% endfor %}</ul>
+</div>
+{% endif %}
 
 </article>
 
@@ -79,6 +94,15 @@
 </dl>
 <p class="small muted">{{ t.verified_on_by }} {{ page.verified_on }} — {{ page.verified_by }}</p>
 </aside>
+
+{% if page.related %}
+<aside class="box">
+<p class="box-title">{{ t.read_also }}</p>
+<ul class="plain rows">
+{% for r in page.related %}{% if link(lang, r) %}<li><a href="{{ link(lang, r) }}">{{ titles[lang][r] }}</a></li>{% endif %}{% endfor %}
+</ul>
+</aside>
+{% endif %}
 
 <aside id="devis-form" class="quote">
 <p class="quote-title">{{ page.quote_title }}</p>
@@ -97,6 +121,7 @@
 </div>
 </section>
 
+{% if page.faq %}
 <section class="wrap section">
 <div class="section-head"><h2>{{ t.faq }}</h2></div>
 <div class="faq">
@@ -105,4 +130,5 @@
 {% endfor %}
 </div>
 </section>
+{% endif %}
 {% endblock %}
