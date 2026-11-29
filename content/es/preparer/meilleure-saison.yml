@@ -1,0 +1,75 @@
+template: article
+name: "Mejor época"
+title: "¿Cuándo ir a Madagascar? Temporadas, región por región | MadaTrust Travel"
+description: "Temporada seca, temporada de lluvias, ciclones, ballenas: la mejor época para viajar a Madagascar según la región y lo que quieras hacer."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+intro: "Madagascar está en el hemisferio sur: sus estaciones son las inversas de las de Europa. En general, la temporada seca va de abril a octubre y la de lluvias de noviembre a marzo. Pero la isla es inmensa y el clima cambia mucho de una región a otra."
+warning: "Sobre todo de enero a marzo, los ciclones pueden afectar a la isla y cortar carreteras y pistas. En noviembre de 2026, la diplomacia francesa pidió prudencia ante un episodio de El Niño muy intenso: sigue los avisos oficiales antes y durante el viaje."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Mejor época"
+    value: "De abril-mayo a octubre (temporada seca)"
+  - label: "Temporada de lluvias"
+    value: "De noviembre a marzo"
+  - label: "Riesgo de ciclones"
+    value: "Sobre todo de enero a marzo"
+  - label: "Temporada alta"
+    value: "Julio-agosto: reserva pronto"
+  - label: "Ballenas jorobadas"
+    value: "De julio a septiembre, costa este"
+
+sections:
+  - heading: "Región por región"
+    table:
+      head: ["Región", "Mejor época", "Conviene saber"]
+      rows:
+        - ["Tierras Altas (Tana, Antsirabe, RN7)", "De mayo a septiembre", "Noches frescas, incluso frías en junio-agosto."]
+        - ["Oeste (Morondava, Tsingy)", "De mayo a octubre", "Pistas a menudo impracticables en la temporada de lluvias."]
+        - ["Sur (Isalo, Tuléar, Ifaty)", "De abril a noviembre", "La región más seca; muy calurosa en el verano austral."]
+        - ["Este (Sainte-Marie, Andasibe)", "De septiembre a diciembre [POR VERIFICAR]", "Puede llover todo el año; lluvias posibles en junio-agosto."]
+        - ["Norte (Diego, Nosy Be)", "De mayo a noviembre", "Viento fuerte en Diego en la temporada seca."]
+  - heading: "Temporada por temporada"
+    paragraphs:
+      - "De abril a junio: fin de las lluvias, paisajes verdes, pocos turistas y temperaturas agradables. Muy buena época, aunque en abril algunas pistas del Oeste pueden seguir difíciles."
+      - "Julio y agosto: temporada alta. Tiempo seco, noches frescas en las Tierras Altas. Las vacaciones europeas llenan los hoteles: reserva con varios meses de antelación."
+      - "De septiembre a noviembre: hace más calor, la naturaleza revive y bajan los visitantes. Una época excelente para la fauna."
+      - "De diciembre a marzo: temporada cálida y húmeda, época de ciclones. Algunas regiones se vuelven difíciles de alcanzar, pero los precios bajan."
+  - heading: "Según lo que quieras hacer"
+    bullets:
+      - "Ballenas jorobadas: de julio a septiembre en Sainte-Marie, hasta octubre-noviembre alrededor de Nosy Be."
+      - "Tsingy de Bemaraha: de mayo a octubre, cuando las pistas son practicables."
+      - "Senderismo en el Isalo y por la RN7: de abril a junio y en septiembre-octubre, antes del gran calor."
+      - "Playa y buceo en el noroeste: de abril a noviembre."
+
+tips:
+  - kind: bonplan
+    text: "Mayo, junio, septiembre y octubre suelen ofrecer el mejor equilibrio entre tiempo, afluencia y precios."
+  - kind: avoid
+    text: "Planear un circuito por el Oeste en plena temporada de lluvias: las pistas hacia los Tsingy se vuelven impracticables."
+
+related:
+  - destinations/nosy-be
+  - destinations/tsingy-de-bemaraha
+  - destinations/sainte-marie
+  - preparer/budget
+
+sources:
+  - name: "France Diplomatie — Consejos para viajeros, Madagascar (en francés)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "France Diplomatie — Alerta El Niño, noviembre de 2026 (en francés)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/phenomene-meteorologique-el-nino-appel-a-la-vigilance-51"
+
+faq:
+  - q: "¿Cuál es el mejor mes para ir a Madagascar?"
+    a: "No hay uno solo. Mayo, junio, septiembre y octubre suelen ser los más equilibrados. Julio y agosto son preciosos pero más concurridos."
+  - q: "¿Se puede viajar en la temporada de lluvias?"
+    a: "Sí, eligiendo bien las regiones. Evita el Oeste, mantén un itinerario sencillo y sé flexible en caso de ciclón."
+  - q: "¿Hace frío en Madagascar?"
+    a: "En las Tierras Altas, las noches de junio a agosto pueden ser frías. Lleva un forro polar, incluso para un viaje al trópico."
