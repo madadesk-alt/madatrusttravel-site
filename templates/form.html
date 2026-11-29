@@ -1,0 +1,29 @@
+{# Formulaire de devis, partagé par la page Devis et les pages destination.
+   Variables : form_id, destination (facultatif), full (true = formulaire complet) #}
+<form id="{{ form_id }}" class="quote-form{% if full %} quote-form-full{% endif %}" action="/devis.php" method="post" data-devis>
+<input type="hidden" name="lang" value="{{ lang }}">
+<input type="hidden" name="page" value="{{ page.url }}">
+<input type="hidden" name="t" value="0">
+<div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+{% if full %}
+<label>{{ t.form.name }}<input type="text" name="nom" autocomplete="name" required></label>
+{% endif %}
+<label>{{ t.form.email }}<input type="email" name="email" autocomplete="email" placeholder="{{ t.form.email_ph }}" required></label>
+{% if full %}
+<label>{{ t.form.phone }}<input type="tel" name="telephone" autocomplete="tel"></label>
+<label>{{ t.form.country }}<input type="text" name="pays" autocomplete="country-name"></label>
+<label>{{ t.form.destination }}<input type="text" name="destination" placeholder="{{ t.form.destination_ph }}"></label>
+{% else %}
+<input type="hidden" name="destination" value="{{ destination }}">
+{% endif %}
+<label>{{ t.form.dates }}<input type="text" name="dates" placeholder="{{ t.form.dates_ph }}"></label>
+{% if full %}
+<label>{{ t.form.length }}<input type="text" name="duree" placeholder="{{ t.form.length_ph }}"></label>
+{% endif %}
+<label>{{ t.form.travellers }}<input type="number" name="voyageurs" min="1" max="99" placeholder="2"></label>
+<label>{{ t.form.budget }}<input type="text" name="budget" placeholder="{{ t.form.budget_ph }}"></label>
+<label class="wide">{{ t.form.wishes }}<textarea name="envies" rows="{{ 5 if full else 3 }}" placeholder="{{ t.form.wishes_ph }}"></textarea></label>
+<label class="consent wide"><input type="checkbox" name="consentement" value="oui" required><span>{{ t.form.consent }}</span></label>
+<button class="btn btn-accent wide" type="submit">{{ t.form.submit }}</button>
+<noscript><p class="small wide">{{ t.form.noscript }}</p></noscript>
+</form>
