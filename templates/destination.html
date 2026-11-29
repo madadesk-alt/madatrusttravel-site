@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+<div class="dest-hero">
+{% if page.favourite %}<span class="badge">{% include "heart.svg" %}{{ t.favourite_editors }}</span>{% endif %}
+<h1 class="hero-title">{{ page.name }}</h1>
+<span class="photo-note">{{ page.photo_note }}</span>
+</div>
+</section>
+
+<section class="wrap pt dest-layout">
+<article class="dest-main">
+
+<div class="stack">
+<p class="lead"><strong>{{ t.our_view_title }}</strong> {{ page.verdict }}</p>
+<div class="two">
+<div class="tip tip-like"><p class="tip-title">{{ t.we_like }}</p><ul>{% for x in page.likes %}<li>{{ x }}</li>{% endfor %}</ul></div>
+<div class="tip tip-avoid"><p class="tip-title">{{ t.we_like_less }}</p><ul>{% for x in page.dislikes %}<li>{{ x }}</li>{% endfor %}</ul></div>
+</div>
+</div>
+
+<div>
+<div class="section-head"><h2>{{ t.see_do }}</h2></div>
+<div class="sights">
+{% for s in page.sights %}
+<div class="sight"><span class="sight-name">{{ s.name }}</span>{% if s.must %}<span class="must">★ {{ t.must_see }}</span>{% endif %}<span class="muted sight-text">{{ s.text }}</span></div>
+{% endfor %}
+</div>
+</div>
+
+<div class="two">
+{% for tip in page.tips %}
+<div class="tip tip-{{ tip.kind }}"><p class="tip-title">{{ t.tips[tip.kind] }}</p><p>{{ tip.text }}</p></div>
+{% endfor %}
+</div>
+
+<div>
+<div class="section-head"><h2>{{ t.when_to_go }}</h2></div>
+<p class="muted">{{ t.calendar_warning }}</p>
+<div class="box calendar-box">
+<div class="calendar" role="table" aria-label="{{ t.when_to_go }}">
+<div role="row" class="cal-row"><span role="columnheader"></span>{% for m in t.months %}<span role="columnheader" class="cal-month">{{ m }}</span>{% endfor %}</div>
+{% for row in page.calendar %}
+<div role="row" class="cal-row"><span role="rowheader" class="cal-label">{{ row.label }}</span>{% for v in row.months %}<span role="cell" class="cal-cell cal-{{ v }}" title="{{ t.months_full[loop.index0] }} : {{ t.cal_levels[v] }}"><span class="sr">{{ t.cal_levels[v] }}</span></span>{% endfor %}</div>
+{% endfor %}
+</div>
+<p class="small muted">{{ t.cal_legend }} {{ page.calendar_note }}</p>
+</div>
+</div>
+
+<div>
+<div class="section-head"><h2>{{ t.addresses }}</h2></div>
+<p class="muted">{{ t.price_legend }}</p>
+{% for group in page.addresses %}
+<p class="addr-cat">{{ group.category }}</p>
+{% for a in group['items'] %}
+<div class="addr"><span class="addr-price">{{ a.price }}</span><span class="addr-name">{{ a.name }}</span><span class="addr-zone">{{ a.zone }}</span><span class="addr-text muted">{{ a.text }}</span></div>
+{% endfor %}
+{% endfor %}
+</div>
+
+<div>
+<div class="section-head"><h2>{{ t.getting_there }}</h2></div>
+{% for g in page.getting_there %}
+<p class="body-text"><strong>{{ g.how }} :</strong> {{ g.text }}</p>
+{% endfor %}
+</div>
+
+</article>
+
+<div class="dest-side">
+<aside class="box box-strong">
+<p class="box-title">{{ t.practical_info }}</p>
+<dl class="facts">
+{% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}
+</dl>
+<p class="small muted">{{ t.verified_on_by }} {{ page.verified_on }} — {{ page.verified_by }}</p>
+</aside>
+
+<aside id="devis-form" class="quote">
+<p class="quote-title">{{ page.quote_title }}</p>
+<p class="quote-text">{{ t.quote_text }}</p>
+<form action="#" onsubmit="return false">
+<label>{{ t.form.dates }}<input type="text" name="dates" placeholder="{{ t.form.dates_ph }}"></label>
+<label>{{ t.form.travellers }}<input type="number" name="voyageurs" min="1" placeholder="2"></label>
+<label>{{ t.form.budget }}<input type="text" name="budget" placeholder="{{ t.form.budget_ph }}"></label>
+<label>{{ t.form.wishes }}<textarea name="envies" rows="3" placeholder="{{ t.form.wishes_ph }}"></textarea></label>
+<label>{{ t.form.email }}<input type="email" name="email" placeholder="{{ t.form.email_ph }}"></label>
+<button class="btn btn-accent" type="submit" disabled>{{ t.form.submit }}</button>
+<p class="small">{{ t.form.soon }}</p>
+</form>
+<p class="small quote-legal">{{ t.legal_short }}</p>
+</aside>
+</div>
+</section>
+
+<section class="wrap section">
+<div class="section-head"><h2>{{ t.faq }}</h2></div>
+<div class="faq">
+{% for f in page.faq %}
+<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+{% endfor %}
+</div>
+</section>
+{% endblock %}
