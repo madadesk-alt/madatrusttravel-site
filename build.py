@@ -38,6 +38,9 @@ def main() -> None:
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "static", OUT / "static")
+    # Scripts PHP (formulaire de devis) : copiés à la racine du site
+    for php in (ROOT / "php").glob("*.php"):
+        shutil.copy(php, OUT / php.name)
 
     env = Environment(
         loader=FileSystemLoader(ROOT / "templates"),
@@ -81,7 +84,8 @@ def main() -> None:
             dest = OUT / page["url"].strip("/") / "index.html"
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_text(html, encoding="utf-8")
-            sitemap.append((page["url"], alternates))
+            if not page.get("noindex"):
+                sitemap.append((page["url"], alternates))
 
     # Page racine : envoie le visiteur vers sa langue (français par défaut)
     (OUT / "index.html").write_text(
@@ -112,7 +116,7 @@ def main() -> None:
     lines.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    print(f"{len(sitemap)} pages générées dans {OUT}")
+    print(f"{sum(len(v) for v in pages.values())} pages générées dans {OUT}")
 
 
 if __name__ == "__main__":
