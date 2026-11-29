@@ -1,0 +1,66 @@
+template: destination
+name: "Isalo"
+title: "Parque nacional del Isalo — senderismo, piscinas naturales, lémures | MadaTrust Travel"
+description: "Guía práctica del Isalo: cañones, piscinas naturales, lémures, senderismo, cuándo ir y cómo llegar por la RN7."
+favourite: true
+photo_note: "Foto real próximamente — piscina natural o ventana del Isalo"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "El Sur"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "El Isalo al mejor precio"
+
+verdict: "Un macizo de arenisca esculpido por cañones, acantilados y oasis, en la ruta del Sur. Se camina entre piscinas naturales y bosques de galería donde viven los lémures de cola anillada. Una de las etapas más bonitas de la RN7. [Opinión de la redacción por completar con nuestra experiencia.]"
+likes:
+  - "El baño en las piscinas naturales"
+  - "Los lémures de cola anillada del cañón"
+  - "El atardecer en la ventana del Isalo"
+dislikes:
+  - "El calor de diciembre a febrero"
+  - "[Punto débil verificado sobre el terreno]"
+
+sights:
+  - name: "La piscina natural"
+    must: true
+    text: "Una poza de agua clara al pie de una cascada, al final de una bonita caminata."
+  - name: "Cañón de los Makis"
+    must: true
+    text: "Una garganta sombreada donde a menudo se cruzan lémures de cola anillada."
+  - name: "Piscinas azul y negra"
+    text: "Dos pozas seguidas, entre acantilados."
+  - name: "La ventana del Isalo"
+    text: "Un arco de roca famoso por sus atardeceres."
+
+tips:
+  - kind: bonplan
+    text: "Sal a caminar temprano por la mañana: hace más fresco y los animales están más activos."
+  - kind: avoid
+    text: "Subestimar el agua y el sol: lleva al menos dos litros por persona para una caminata."
+
+getting_there:
+  - how: "Por la RN7"
+    text: "el Isalo es una etapa de la RN7 entre Fianarantsoa y Tuléar. El pueblo de Ranohira es la puerta del parque. Distancias y duración: [POR VERIFICAR]."
+  - how: "Desde Tuléar"
+    text: "el aeropuerto más cercano es el de Tuléar, conectado con Tana por vuelos internos. [POR VERIFICAR: tiempo de carretera hasta Ranohira.]"
+
+facts:
+  - label: "Cuántos días"
+    value: "2 a 3 días"
+  - label: "Mejor época"
+    value: "De abril a junio, septiembre-octubre"
+  - label: "Guía"
+    value: "Obligatorio en el parque"
+  - label: "Presupuesto"
+    value: "[€ por día y por persona]"
+
+related:
+  - preparer/meilleure-saison
+  - destinations/andasibe
+
+faq:
+  - q: "¿Qué ruta de senderismo hacer en el Isalo?"
+    a: "El circuito hasta la piscina natural es el más conocido. Tu guía adaptará la ruta a tu nivel y al tiempo que tengas."
+  - q: "¿Se puede nadar en el Isalo?"
+    a: "Sí, en las piscinas naturales, siguiendo las indicaciones del guía."
