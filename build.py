@@ -70,7 +70,9 @@ def main() -> None:
         for code in codes
     }
     photos = load_yaml(ROOT / "photos.yml") if (ROOT / "photos.yml").exists() else {}
-    env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos)
+    # Données complémentaires : data/<nom>.yml -> data["<nom>"] (ex. descriptions longues)
+    data = {p.stem: load_yaml(p) for p in sorted((ROOT / "data").glob("*.yml"))}
+    env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos, data=data)
 
     sitemap = []
     for key, versions in pages.items():
