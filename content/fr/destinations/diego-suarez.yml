@@ -1,0 +1,68 @@
+template: destination
+name: "Diego-Suarez"
+title: "Diego-Suarez (Antsiranana) — mer d'Émeraude, Montagne d'Ambre | MadaTrust Travel"
+description: "Guide pratique de Diego-Suarez : mer d'Émeraude, Montagne d'Ambre, Tsingy rouges, Ankarana, quand partir et comment y aller."
+favourite: false
+photo_note: "Photo réelle à fournir — mer d'Émeraude ou baie de Diego"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Diego-Suarez au meilleur prix"
+
+verdict: "Une ville au charme colonial au bord d'une immense baie, entourée de sites très variés : lagon turquoise, forêt humide d'altitude, tsingy gris et rouges. Une base idéale pour explorer le Nord, à combiner avec Nosy Be. [Avis de la rédaction à compléter avec notre vécu.]"
+likes:
+  - "La sortie en bateau vers la mer d'Émeraude"
+  - "La forêt et les cascades de la Montagne d'Ambre"
+  - "La variété des paysages en quelques jours"
+dislikes:
+  - "Le vent, parfois très fort en saison sèche"
+  - "[Point faible vérifié sur place]"
+
+sights:
+  - name: "Mer d'Émeraude"
+    must: true
+    text: "Lagon turquoise à l'entrée de la baie, en bateau depuis Ramena."
+  - name: "Parc national de la Montagne d'Ambre"
+    must: true
+    text: "Forêt humide d'altitude, cascades, lacs de cratère et caméléons."
+  - name: "Les Trois Baies"
+    text: "Baie de Sakalava, des Pigeons et des Dunes, sauvages et ventées."
+  - name: "Tsingy rouges"
+    text: "Formations de latérite sculptées par l'érosion, aux couleurs étonnantes."
+  - name: "Réserve de l'Ankarana"
+    text: "Tsingy gris, grottes et forêt sèche, plus au sud. [À VÉRIFIER : distance depuis Diego.]"
+
+tips:
+  - kind: bonplan
+    text: "La baie de Sakalava est un spot réputé de kitesurf quand le vent souffle."
+  - kind: avoid
+    text: "[Piège à signaler, vérifié sur place.]"
+
+getting_there:
+  - how: "En avion depuis Tana"
+    text: "vols intérieurs vers Diego-Suarez. Durée et fréquences : [À VÉRIFIER]."
+  - how: "Depuis Nosy Be"
+    text: "bateau jusqu'à Ankify, puis route vers le nord. Durée : [À VÉRIFIER]."
+
+facts:
+  - label: "Combien de jours"
+    value: "3 à 5 jours"
+  - label: "Meilleure période"
+    value: "Mai à novembre"
+  - label: "À combiner avec"
+    value: "Nosy Be, Ankarana"
+  - label: "Budget"
+    value: "[€ par jour et par personne]"
+
+related:
+  - destinations/nosy-be
+  - preparer/meilleure-saison
+
+faq:
+  - q: "Peut-on combiner Diego-Suarez et Nosy Be ?"
+    a: "Oui, c'est un circuit classique du Nord, en passant par Ankify. Comptez au moins une semaine pour les deux."
+  - q: "La mer d'Émeraude se visite-t-elle toute l'année ?"
+    a: "La sortie dépend de la météo et du vent. Votre agence vous conseillera le meilleur jour sur place."
