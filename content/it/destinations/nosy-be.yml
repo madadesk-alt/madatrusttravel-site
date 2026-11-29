@@ -1,0 +1,119 @@
+template: destination
+name: "Nosy Be"
+title: "Nosy Be — cosa vedere, quanti giorni, dove dormire | MadaTrust Travel"
+description: "Guida pratica di Nosy Be: cosa vedere, quando andare, come arrivare, indirizzi provati. Informazioni verificate sul posto."
+favourite: true
+photo_note: "Foto reale in arrivo — spiaggia di Andilana o vista dal Mont Passot"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Il Nord"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Nosy Be al miglior prezzo"
+
+verdict: "La grande isola del nord-ovest e il suo arcipelago: spiagge, barriere coralline, isolette con i lemuri. Il posto giusto per chiudere un tour con i piedi nell'acqua. [Parere della redazione da completare con la nostra esperienza.]"
+likes:
+  - "Le escursioni alle isole vicine"
+  - "Immersioni e snorkeling"
+  - "Il tramonto dal Mont Passot"
+dislikes:
+  - "[Punto debole verificato sul posto]"
+  - "[Punto debole verificato sul posto]"
+
+sights:
+  - name: "Riserva di Lokobe"
+    must: true
+    text: "L'ultima foresta primaria dell'isola: lemuri, camaleonti, accesso in piroga."
+  - name: "Nosy Komba"
+    must: true
+    text: "L'isola dei lemuri, ricami e artigianato."
+  - name: "Nosy Tanikely"
+    must: true
+    text: "Riserva marina: tartarughe e snorkeling."
+  - name: "Mont Passot"
+    text: "Il punto più alto, con vista sui laghi vulcanici al tramonto."
+  - name: "Nosy Iranja"
+    text: "Due isolotti uniti da una lingua di sabbia con la bassa marea."
+  - name: "Nosy Sakatia"
+    text: "Tartarughe marine e barriera corallina, sulla costa ovest."
+  - name: "Hell-Ville (Andoany)"
+    text: "Mercato, porto e case coloniali."
+  - name: "Spiaggia di Andilana"
+    text: "Grande spiaggia a nord-ovest, bagno facile."
+
+tips:
+  - kind: bonplan
+    text: "[Consiglio sul posto: es. condividere una barca per le escursioni.]"
+  - kind: avoid
+    text: "[Trappola da segnalare, verificata sul posto.]"
+
+# Calendario: 0 = poco favorevole, 1 = possibile, 2 = ideale, da gennaio a dicembre
+calendar:
+  - label: "Stagione secca"
+    months: [0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0]
+  - label: "Megattere"
+    months: [0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 0]
+  - label: "Squali balena"
+    months: [0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 1]
+  - label: "Immersioni"
+    months: [1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1]
+calendar_note: "Rischio di cicloni da novembre ad aprile."
+
+addresses:
+  - category: "Dove dormire"
+    items:
+      - price: "€"
+        name: "[Nome dell'indirizzo]"
+        zone: "Ambatoloaka"
+        text: "[Il nostro parere in una riga, provato il [DATA].]"
+      - price: "€€"
+        name: "[Nome dell'indirizzo]"
+        zone: "Madirokely"
+        text: "[Il nostro parere in una riga.]"
+      - price: "€€€"
+        name: "[Nome dell'indirizzo]"
+        zone: "Andilana"
+        text: "[Il nostro parere in una riga.]"
+  - category: "Dove mangiare"
+    items:
+      - price: "€"
+        name: "[Nome dell'indirizzo]"
+        zone: "Hell-Ville"
+        text: "[Il nostro parere in una riga.]"
+      - price: "€€"
+        name: "[Nome dell'indirizzo]"
+        zone: "Ambatoloaka"
+        text: "[Il nostro parere in una riga.]"
+
+getting_there:
+  - how: "In aereo da Tana"
+    text: "voli per l'aeroporto di Fascene (NOS), circa 1 h 45. Compagnia e frequenze: [DA VERIFICARE]."
+  - how: "Dall'Europa"
+    text: "Nosy Be ha un aeroporto internazionale. Voli diretti stagionali: [DA VERIFICARE]."
+  - how: "Strada e barca"
+    text: "fino ad Ankify, poi traversata. Durata e condizioni: [DA VERIFICARE]."
+
+facts:
+  - label: "Quanti giorni"
+    value: "Da 4 a 7 giorni"
+  - label: "Accesso"
+    value: "Circa 1 h 45 di volo da Tana"
+  - label: "Periodo migliore"
+    value: "Da maggio a ottobre (stagione secca)"
+  - label: "Budget"
+    value: "[€ al giorno a persona]"
+  - label: "Spostarsi"
+    value: "[Taxi, scooter, barca — da completare]"
+  - label: "Salute"
+    value: "[Da far verificare da un professionista sanitario]"
+
+faq:
+  - q: "Nosy Be basta per scoprire il Madagascar?"
+    a: "[Risposta da scrivere e verificare]"
+  - q: "Serve la profilassi antimalarica a Nosy Be?"
+    a: "[Risposta da far verificare da un professionista sanitario]"
+  - q: "Si può abbinare Nosy Be a Diego-Suarez?"
+    a: "[Risposta da scrivere e verificare]"
+  - q: "Che budget prevedere per una settimana?"
+    a: "[Fascia da confermare con le agenzie]"
