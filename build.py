@@ -16,7 +16,7 @@ def main() -> None:
     (OUT / "index.html").write_text(
         "<!doctype html><html lang=\"fr\"><meta charset=\"utf-8\">"
         "<title>MadaTrust Travel</title><h1>MadaTrust Travel</h1>"
-        "<p>Site en construction.</p></html>",
+        "<p>Le guide pratique de Madagascar arrive bientôt.</p></html>",
         encoding="utf-8",
     )
     print(f"Site généré dans {OUT}")
