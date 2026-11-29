@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+<div class="article-head">
+<p class="kicker">{{ page.kicker }}</p>
+<h1 class="article-title">{{ page.name }}</h1>
+<p class="lead">{{ page.intro }}</p>
+</div>
+</section>
+
+<section class="wrap pt dest-layout">
+<div class="dest-main">
+{% for n in [1, 2, 3] %}
+<div id="form-error-{{ n }}" class="tip tip-avoid" role="alert" tabindex="-1" hidden><p class="tip-title">{{ t.form.error_title }}</p><p>{{ t.form['error_' ~ n] }}</p></div>
+{% endfor %}
+<div class="quote quote-page">
+{% with form_id = "devis-form", full = true, destination = "" %}{% include "form.html" %}{% endwith %}
+</div>
+</div>
+
+<div class="dest-side">
+<aside class="box box-strong">
+<p class="box-title">{{ t.service_title }}</p>
+<ol class="steps-list">
+{% for s in t.service_steps %}<li><strong>{{ s.title }}</strong> — {{ s.text }}</li>{% endfor %}
+</ol>
+<p class="small muted">{{ t.legal_long }}</p>
+</aside>
+<aside class="box">
+<p class="box-title">{{ t.form.privacy_title }}</p>
+<p class="small">{{ t.form.privacy_text }}</p>
+</aside>
+</div>
+</section>
+{% endblock %}
