@@ -1,0 +1,73 @@
+template: destination
+name: "Tsingy de Bemaraha"
+title: "Tsingy de Bemaraha — accès, saison, Grands et Petits Tsingy | MadaTrust Travel"
+description: "Guide pratique du parc national des Tsingy de Bemaraha : accès depuis Morondava, saison d'ouverture, circuits, gorges de la Manambolo."
+favourite: true
+photo_note: "Photo réelle à fournir — passerelle au-dessus des Grands Tsingy"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "L'Ouest"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Les Tsingy au meilleur prix"
+
+verdict: "Une forêt de pics calcaires classée au patrimoine mondial de l'Unesco, que l'on parcourt par des passerelles, des échelles et des câbles. L'accès se mérite : une longue journée de piste depuis Morondava. Mais le paysage ne ressemble à rien d'autre. [Avis de la rédaction à compléter avec notre vécu.]"
+likes:
+  - "Les passerelles suspendues des Grands Tsingy"
+  - "La descente des gorges de la Manambolo en pirogue"
+  - "L'arrêt dans la forêt de Kirindy en chemin"
+dislikes:
+  - "Une journée de piste à l'aller comme au retour"
+  - "Un accès impossible en saison des pluies"
+
+sights:
+  - name: "Les Grands Tsingy"
+    must: true
+    text: "Le circuit le plus spectaculaire : cheminées de calcaire, passerelles et panoramas. Bonne condition physique demandée."
+  - name: "Les Petits Tsingy"
+    must: true
+    text: "Plus proches de Bekopaka et plus faciles, une bonne introduction."
+  - name: "Gorges de la Manambolo"
+    text: "Descente en pirogue entre les falaises, avec des grottes et des tombeaux."
+  - name: "Forêt de Kirindy"
+    text: "Sur la route de Morondava, l'un des meilleurs endroits pour observer le fossa."
+
+tips:
+  - kind: bonplan
+    text: "Dormez au moins deux nuits à Bekopaka pour faire les Grands et les Petits Tsingy sans courir."
+  - kind: avoid
+    text: "Prévoir la visite trop tôt ou trop tard dans la saison : la piste peut être coupée par la pluie."
+
+calendar:
+  - label: "Accès au parc"
+    months: [0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0]
+calendar_note: "Officiellement ouvert de mi-avril à mi-novembre selon nos sources [À VÉRIFIER]. Idéal de juin à septembre."
+
+getting_there:
+  - how: "Depuis Morondava"
+    text: "environ 200 km de piste en 4x4 jusqu'à Bekopaka, soit une longue journée de route avec traversées en bac. Durée selon l'état de la piste : [À VÉRIFIER]."
+  - how: "Depuis Tana"
+    text: "rejoindre d'abord Morondava, en vol intérieur ou par la route en deux jours."
+
+facts:
+  - label: "Combien de jours"
+    value: "4 à 5 jours aller-retour depuis Morondava"
+  - label: "Saison"
+    value: "Mai à octobre"
+  - label: "Niveau"
+    value: "Bonne condition physique pour les Grands Tsingy"
+  - label: "Guide"
+    value: "Obligatoire dans le parc"
+  - label: "Budget"
+    value: "[€ par jour et par personne]"
+
+related:
+  - destinations/morondava
+  - preparer/meilleure-saison
+
+faq:
+  - q: "Peut-on visiter les Tsingy en avril ou en novembre ?"
+    a: "C'est parfois possible mais risqué : tout dépend de l'état de la piste après les pluies. Demandez l'avis de l'agence juste avant le départ."
+  - q: "Faut-il avoir le vertige pour faire les Grands Tsingy ?"
+    a: "Le circuit comporte des passerelles et des passages équipés de câbles. Il n'est pas technique, mais déconseillé en cas de fort vertige."
