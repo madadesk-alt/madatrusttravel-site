@@ -1,0 +1,63 @@
+template: destination
+name: "Morondava"
+title: "Morondava e il viale dei Baobab — cosa vedere | MadaTrust Travel"
+description: "Guida pratica di Morondava: il viale dei Baobab al tramonto, la foresta di Kirindy, come arrivare e porta d'accesso agli Tsingy."
+favourite: false
+photo_note: "Foto reale in arrivo — viale dei Baobab al tramonto"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "L'Ovest"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Morondava al miglior prezzo"
+
+verdict: "Una piccola città costiera sul canale del Mozambico, famosa nel mondo per il vicino viale dei Baobab. È anche il punto di partenza per le spedizioni verso gli Tsingy di Bemaraha. [Parere della redazione da completare con la nostra esperienza.]"
+likes:
+  - "Il viale dei Baobab al tramonto e all'alba"
+  - "La fauna della foresta di Kirindy"
+  - "I tramonti sulla spiaggia"
+
+sights:
+  - name: "Il viale dei Baobab"
+    must: true
+    text: "Una pista fiancheggiata da baobab giganti, una ventina di chilometri a nord della città [DA VERIFICARE]. Magico all'alba e al tramonto."
+  - name: "I Baobab innamorati"
+    text: "Due baobab intrecciati, non lontano dal viale."
+  - name: "Foresta di Kirindy"
+    must: true
+    text: "Foresta secca famosa per il fossa e i lemuri, ideale per una passeggiata notturna."
+  - name: "Belo-sur-Mer"
+    text: "Villaggio di pescatori e costruttori di barche tradizionali, a sud. [DA VERIFICARE: accesso.]"
+
+tips:
+  - kind: bonplan
+    text: "Vai al viale dei Baobab all'alba: la luce è bella come al tramonto, con molta meno gente."
+  - kind: avoid
+    text: "[Trappola da segnalare, verificata sul posto.]"
+
+getting_there:
+  - how: "In aereo da Tana"
+    text: "voli interni per Morondava. Durata e frequenze: [DA VERIFICARE]."
+  - how: "Su strada"
+    text: "da Tana via Antsirabe e Miandrivazo, meglio in due giorni con una tappa. Tempi: [DA VERIFICARE]."
+
+facts:
+  - label: "Quanti giorni"
+    value: "2-3 giorni, più gli Tsingy"
+  - label: "Periodo migliore"
+    value: "Da maggio a ottobre"
+  - label: "Da abbinare a"
+    value: "Tsingy di Bemaraha, Kirindy"
+  - label: "Budget"
+    value: "[€ al giorno a persona]"
+
+related:
+  - destinations/tsingy-de-bemaraha
+  - preparer/meilleure-saison
+
+faq:
+  - q: "Quanto tempo serve per il viale dei Baobab?"
+    a: "Basta mezza giornata, meglio all'alba o al tramonto."
+  - q: "Si possono abbinare Morondava e gli Tsingy?"
+    a: "Sì, è il classico circuito dell'Ovest. Conta 4-5 giorni andata e ritorno da Morondava, nella stagione secca."
