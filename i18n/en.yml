@@ -1,0 +1,71 @@
+# Interface text — English
+skip: Skip to content
+language: Language
+menu: Main menu
+breadcrumb: Breadcrumb
+edition: Edition
+verified_tagline: Information checked on the ground
+nav:
+  - { key: preparer, label: Plan }
+  - { key: destinations, label: Destinations }
+  - { key: envies, label: Trip ideas }
+  - { key: itineraires, label: Itineraries }
+  - { key: sur-place, label: On the ground }
+  - { key: bons-plans, label: Insider tips }
+cta_short: Free negotiated quote
+cta_long: Request my quote
+cta_band_title: Your trip, at the best negotiated price
+cta_band_text: Describe your trip in 2 minutes. We contact the agencies for you.
+search_label: Search the guide
+search_button: Search
+verified_on: checked on
+verified_on_by: Checked on the ground on
+favourite: Our pick
+favourite_editors: Editors' pick
+photo_todo: Photo to come
+our_view: "Our view:"
+our_view_title: Our view.
+we_like: What we love
+we_like_less: What we like less
+must_see: Must-see
+see_do: Things to see and do
+when_to_go: When to go
+calendar_warning: "Marine wildlife seasons vary from year to year and between sources: confirm with the agency."
+months: [J, F, M, A, M, J, J, A, S, O, N, D]
+months_full: [January, February, March, April, May, June, July, August, September, October, November, December]
+cal_levels: { 0: not ideal, 1: possible, 2: best time }
+cal_legend: "Dark: best time · Light: possible · Empty: not ideal."
+addresses: Where to stay and eat
+price_legend: "€ budget · €€ mid-range · €€€ top end. Places tested by us or our partner agencies, never paid to be listed."
+getting_there: Getting there
+practical_info: Practical information
+faq: Your questions
+tips: { bonplan: Insider tip, avoid: Watch out, fady: Fady (local taboo) }
+service_kicker: Our service
+service_title: We compare, we negotiate, you travel
+service_steps:
+  - { title: You describe, text: "Dates, travellers, wishes, budget. Free, no commitment." }
+  - { title: We consult, text: We ask several licensed local agencies for quotes. }
+  - { title: We negotiate, text: We compare and negotiate prices and services for you. }
+  - { title: You choose, text: "You get the best offer, then book and pay the agency directly." }
+legal_long: "MadaTrust Travel is a referral service, free for travellers. We are not the tour operator: your trip is sold, invoiced and run by the licensed agency you choose, which is responsible for it."
+legal_short: "MadaTrust Travel puts you in touch with licensed local agencies. Your trip is sold, invoiced and organised by the agency you choose."
+reviews_placeholder: Verified traveller reviews will appear here after the first trips.
+quote_text: "We ask several licensed agencies for quotes, negotiate, and send you the best offer. Free."
+form:
+  dates: Travel dates
+  dates_ph: e.g. 10 to 20 August
+  travellers: Travellers
+  budget: Budget per person
+  budget_ph: e.g. €1,500
+  wishes: What you'd like to do
+  wishes_ph: Beaches, diving, islands…
+  email: Email
+  email_ph: you@example.com
+  submit: Get the best offer
+  soon: Quote form coming soon.
+footer_about: The practical guide to Madagascar, and a negotiated-quote service with licensed local agencies.
+footer_cols:
+  - { title: Plan, links: Visa · Health · Seasons · Budget }
+  - { title: Practical, links: FAQ · Glossary · Useful numbers }
+  - { title: About, links: Our role · Partner agencies · Legal notice }
