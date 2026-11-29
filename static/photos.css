@@ -9,3 +9,5 @@
 .card-photo.has-photo .badge { position: relative; z-index: 1; }
 .hero.has-photo, .dest-hero.has-photo { border: 0; }
 .ph-credit a { color: #fff; }
+/* À voir, à faire : description sous le titre, pleine largeur */
+.sights .sight-text { flex: 0 0 100%; }
