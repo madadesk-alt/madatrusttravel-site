@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt">
+<div class="article-head">
+<p class="kicker">{{ page.kicker }}</p>
+<h1 class="article-title">{{ page.name }}</h1>
+<p class="lead">{{ page.intro }}</p>
+<ul class="bullets">{% for b in page.next_steps %}<li>{{ b }}</li>{% endfor %}</ul>
+<p><a class="btn btn-dark" href="{{ link(lang, 'index') }}">{{ page.back_label }}</a></p>
+</div>
+</section>
+{% endblock %}
