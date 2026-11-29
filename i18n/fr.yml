@@ -1,0 +1,71 @@
+# Textes d'interface — français
+skip: Aller au contenu
+language: Langue
+menu: Menu principal
+breadcrumb: Fil d'Ariane
+edition: Édition
+verified_tagline: Infos vérifiées sur place
+nav:
+  - { key: preparer, label: Préparer }
+  - { key: destinations, label: Destinations }
+  - { key: envies, label: Envies }
+  - { key: itineraires, label: Itinéraires }
+  - { key: sur-place, label: Sur place }
+  - { key: bons-plans, label: Bons plans }
+cta_short: Devis négocié gratuit
+cta_long: Demander mon devis
+cta_band_title: Votre voyage, au meilleur prix négocié
+cta_band_text: Décrivez votre projet en 2 minutes. On consulte les agences pour vous.
+search_label: Rechercher dans le guide
+search_button: Chercher
+verified_on: vérifié le
+verified_on_by: Vérifié sur place le
+favourite: Coup de cœur
+favourite_editors: Coup de cœur de la rédaction
+photo_todo: Photo à fournir
+our_view: "Notre avis :"
+our_view_title: Notre avis.
+we_like: On aime
+we_like_less: On aime moins
+must_see: Incontournable
+see_do: À voir, à faire
+when_to_go: Quand partir
+calendar_warning: "Les périodes de faune marine varient selon les années et les sources : à confirmer avec l'agence."
+months: [J, F, M, A, M, J, J, A, S, O, N, D]
+months_full: [janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
+cal_levels: { 0: peu favorable, 1: possible, 2: favorable }
+cal_legend: "Foncé : favorable · Clair : possible · Vide : peu favorable."
+addresses: Adresses
+price_legend: "€ bon marché · €€ prix moyens · €€€ chic. Adresses testées par nous ou nos agences partenaires, jamais payées pour figurer ici."
+getting_there: Y aller
+practical_info: Infos pratiques
+faq: Vos questions
+tips: { bonplan: Bon plan, avoid: À éviter, fady: Fady }
+service_kicker: Notre service
+service_title: On compare, on négocie, vous partez
+service_steps:
+  - { title: Vous décrivez, text: "Dates, voyageurs, envies, budget. Gratuit et sans engagement." }
+  - { title: On consulte, text: Nous demandons des devis à plusieurs agences locales agréées. }
+  - { title: On négocie, text: Nous comparons et négocions prix et prestations pour vous. }
+  - { title: Vous choisissez, text: "Vous recevez la meilleure offre, réservez et payez l'agence directement." }
+legal_long: "MadaTrust Travel est un service de mise en relation, gratuit pour le voyageur. Nous ne sommes pas l'organisateur du voyage : il est vendu, facturé et réalisé par l'agence agréée choisie, qui en est responsable."
+legal_short: "MadaTrust Travel met en relation avec des agences locales agréées. Le voyage est vendu, facturé et organisé par l'agence choisie."
+reviews_placeholder: Les avis vérifiés de voyageurs apparaîtront ici après les premiers séjours.
+quote_text: "On demande des devis à plusieurs agences agréées, on négocie et on vous envoie la meilleure offre. Gratuit."
+form:
+  dates: Dates envisagées
+  dates_ph: ex. du 10 au 20 août
+  travellers: Voyageurs
+  budget: Budget par personne
+  budget_ph: ex. 1 500 €
+  wishes: Vos envies
+  wishes_ph: Plage, plongée, îles…
+  email: Email
+  email_ph: vous@exemple.com
+  submit: Recevoir la meilleure offre
+  soon: Formulaire de devis bientôt disponible.
+footer_about: Le guide pratique de Madagascar et un service de devis négociés auprès d'agences locales agréées.
+footer_cols:
+  - { title: Préparer, links: Visa · Santé · Saisons · Budget }
+  - { title: Pratique, links: FAQ · Lexique · Numéros utiles }
+  - { title: À propos, links: Notre rôle · Agences partenaires · Mentions légales }
