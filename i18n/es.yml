@@ -1,0 +1,92 @@
+# Textos de la interfaz — español
+skip: Ir al contenido
+language: Idioma
+menu: Menú principal
+breadcrumb: Ruta de navegación
+edition: Edición
+verified_tagline: Información verificada sobre el terreno
+nav:
+  - { key: preparer, label: Preparar }
+  - { key: destinations, label: Destinos }
+  - { key: envies, label: Ideas de viaje }
+  - { key: itineraires, label: Itinerarios }
+  - { key: sur-place, label: En destino }
+  - { key: bons-plans, label: Consejos }
+cta_short: Presupuesto negociado gratis
+cta_long: Pedir mi presupuesto
+cta_band_title: Tu viaje, al mejor precio negociado
+cta_band_text: Describe tu proyecto en 2 minutos. Nosotros consultamos a las agencias.
+search_label: Buscar en la guía
+search_button: Buscar
+verified_on: verificado el
+verified_on_by: Verificado sobre el terreno el
+favourite: Nuestro favorito
+favourite_editors: Favorito de la redacción
+photo_todo: Foto próximamente
+our_view: "Nuestra opinión:"
+our_view_title: Nuestra opinión.
+we_like: Nos gusta
+we_like_less: Nos gusta menos
+must_see: Imprescindible
+see_do: Qué ver y hacer
+when_to_go: Cuándo ir
+calendar_warning: "Las temporadas de fauna marina varían según el año y las fuentes: confírmalo con la agencia."
+months: [E, F, M, A, M, J, J, A, S, O, N, D]
+months_full: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
+cal_levels: { 0: poco favorable, 1: posible, 2: ideal }
+cal_legend: "Oscuro: ideal · Claro: posible · Vacío: poco favorable."
+addresses: Direcciones
+price_legend: "€ económico · €€ precio medio · €€€ alto nivel. Lugares probados por nosotros o por nuestras agencias socias, nunca pagados por aparecer aquí."
+getting_there: Cómo llegar
+practical_info: Información práctica
+faq: Tus preguntas
+tips: { bonplan: Buen consejo, avoid: A evitar, fady: Fady (tabú local) }
+service_kicker: Nuestro servicio
+service_title: Comparamos, negociamos, tú viajas
+service_steps:
+  - { title: Tú describes, text: "Fechas, viajeros, deseos, presupuesto. Gratis y sin compromiso." }
+  - { title: Consultamos, text: Pedimos presupuestos a varias agencias locales autorizadas. }
+  - { title: Negociamos, text: Comparamos y negociamos precios y servicios por ti. }
+  - { title: Tú eliges, text: "Recibes la mejor oferta, reservas y pagas directamente a la agencia." }
+legal_long: "MadaTrust Travel es un servicio de intermediación, gratuito para el viajero. No somos el organizador del viaje: lo vende, factura y realiza la agencia autorizada elegida, que es responsable de él."
+legal_short: "MadaTrust Travel te pone en contacto con agencias locales autorizadas. El viaje lo vende, factura y organiza la agencia elegida."
+reviews_placeholder: Las opiniones verificadas de viajeros aparecerán aquí después de los primeros viajes.
+quote_text: "Pedimos presupuestos a varias agencias autorizadas, negociamos y te enviamos la mejor oferta. Gratis."
+form:
+  dates: Fechas previstas
+  dates_ph: p. ej. del 10 al 20 de agosto
+  travellers: Viajeros
+  budget: Presupuesto por persona
+  budget_ph: p. ej. 1.500 €
+  wishes: Lo que te gustaría hacer
+  wishes_ph: Playas, buceo, islas…
+  email: Email
+  email_ph: tu@ejemplo.com
+  submit: Recibir la mejor oferta
+  soon: Formulario de presupuesto disponible pronto.
+  name: Nombre y apellidos
+  phone: Teléfono o WhatsApp (opcional)
+  country: País de residencia (opcional)
+  destination: Destinos que te gustaría visitar
+  destination_ph: p. ej. Nosy Be, RN7, Tsingy…
+  length: Duración del viaje
+  length_ph: p. ej. 15 días
+  consent: "Acepto que mis datos se utilicen para preparar mi presupuesto y se transmitan a las agencias locales autorizadas consultadas."
+  noscript: "Activa JavaScript para enviar el formulario, o escríbenos directamente."
+  error_title: No se ha podido enviar la solicitud
+  error_1: "Comprueba tu dirección de email y marca la casilla de consentimiento, luego vuelve a intentarlo."
+  error_2: "Demasiadas solicitudes desde tu conexión en poco tiempo. Vuelve a intentarlo dentro de una hora."
+  error_3: "Un problema técnico ha impedido el envío. Vuelve a intentarlo en unos minutos."
+  privacy_title: Tus datos
+  privacy_text: "Tus datos solo sirven para preparar tu presupuesto. Solo se transmiten a las agencias consultadas para tu viaje y nunca se venden."
+footer_about: La guía práctica de Madagascar y un servicio de presupuestos negociados con agencias locales autorizadas.
+footer_cols:
+  - { title: Preparar, links: Visado · Salud · Temporadas · Presupuesto }
+  - { title: Práctico, links: Preguntas frecuentes · Glosario · Teléfonos útiles }
+  - { title: Quiénes somos, links: Nuestro papel · Agencias socias · Aviso legal }
+colon: ":"
+important: Importante
+sources: Fuentes
+sources_note: "Información verificada en la fecha indicada. Las normas cambian: consulta siempre las fuentes oficiales antes de viajar."
+key_points: Lo esencial
+read_also: Lee también
