@@ -1,0 +1,117 @@
+template: home
+title: "MadaTrust Travel — la guía práctica de Madagascar"
+description: "Visado, salud, temporadas, presupuesto, destinos e itinerarios en Madagascar, con información verificada sobre el terreno. Presupuestos negociados con agencias locales autorizadas."
+
+hero:
+  kicker: "La guía práctica de la isla Roja"
+  title: "Madagascar"
+  search_placeholder: "Una región, un parque, una idea… (p. ej. ballenas, Isalo)"
+  photo_note: "Foto real próximamente — avenida de los Baobabs"
+
+top:
+  title: "Las 10 experiencias imprescindibles"
+  subtitle: "selección de la redacción"
+  items:
+    - title: "La avenida de los Baobabs"
+      page: destinations/morondava
+      text: "Al atardecer, cerca de Morondava."
+    - title: "Los Tsingy de Bemaraha"
+      page: destinations/tsingy-de-bemaraha
+      text: "Pasarelas y bosques de piedra."
+    - title: "Las ballenas de Sainte-Marie"
+      page: destinations/sainte-marie
+      text: "En temporada, en la costa este."
+    - title: "El canto del indri"
+      page: destinations/andasibe
+      text: "Al amanecer, en el bosque de Andasibe."
+    - title: "Las islas alrededor de Nosy Be"
+      text: "Komba, Tanikely, Iranja."
+      page: destinations/nosy-be
+    - title: "Los cañones del Isalo"
+      page: destinations/isalo
+      text: "Senderismo y piscinas naturales."
+    - title: "La RN7"
+      text: "El gran clásico, de Tana a Tuléar."
+    - title: "El mar Esmeralda"
+      page: destinations/diego-suarez
+      text: "Laguna turquesa frente a Diego."
+    - title: "Ranomafana"
+      text: "Selva húmeda y lémures."
+    - title: "Los mercados de Tana"
+      text: "Para entrar en la vida malgache."
+
+regions:
+  title: "Destinos por región"
+  items:
+    - name: "Norte"
+      places:
+        - name: "Nosy Be"
+          page: destinations/nosy-be
+        - name: "Diego-Suarez"
+          page: destinations/diego-suarez
+        - name: "Mar Esmeralda"
+    - name: "Este"
+      places:
+        - name: "Sainte-Marie"
+          page: destinations/sainte-marie
+        - name: "Andasibe"
+          page: destinations/andasibe
+    - name: "Oeste"
+      places:
+        - name: "Morondava"
+          page: destinations/morondava
+        - name: "Tsingy de Bemaraha"
+          page: destinations/tsingy-de-bemaraha
+    - name: "Sur"
+      places:
+        - name: "Isalo"
+          page: destinations/isalo
+        - name: "Tuléar"
+        - name: "Ifaty"
+        - name: "Fort-Dauphin"
+    - name: "Tierras Altas"
+      places:
+        - name: "Antananarivo"
+        - name: "Ranomafana"
+        - name: "La RN7"
+
+prep:
+  title: "Lo esencial antes de salir"
+  items:
+    - title: "Visado y trámites"
+      page: preparer/visa
+      verified: "[FECHA]"
+    - title: "Salud y malaria"
+      page: preparer/sante
+      verified: "[FECHA]"
+    - title: "Mejor época"
+      page: preparer/meilleure-saison
+    - title: "Presupuesto"
+      page: preparer/budget
+      verified: "[FECHA]"
+    - title: "Dinero y cambio"
+    - title: "Vuelos y transporte"
+    - title: "Seguridad"
+      verified: "[FECHA]"
+    - title: "La maleta"
+
+favourites:
+  title: "Nuestros favoritos"
+  items:
+    - name: "Nosy Be"
+      page: destinations/nosy-be
+      text: "[Opinión de la redacción en dos líneas: lo que nos gusta y lo que menos.]"
+    - name: "Isalo"
+      page: destinations/isalo
+      text: "[Opinión de la redacción en dos líneas.]"
+    - name: "Sainte-Marie"
+      page: destinations/sainte-marie
+      text: "[Opinión de la redacción en dos líneas.]"
+
+tips:
+  - kind: bonplan
+    text: "[Consejo verificado sobre el terreno — p. ej. temporada baja con mejores precios, un consejo de transporte.]"
+  - kind: avoid
+    text: "[Trampa frecuente — p. ej. carreteras impracticables en la temporada de lluvias.]"
+  - kind: fady
+    text: "[Un tabú local que conviene conocer y respetar, según la región.]"
