@@ -1,0 +1,17 @@
+# Réglages généraux du site
+site_url: https://madatrusttravel.com
+site_name: MadaTrust Travel
+edition: "2026-2027"
+
+# true tant que le contenu n'est pas relu et vérifié :
+# Google n'indexe pas le site. Passer à false au lancement (semaine 4).
+noindex: true
+
+# Langues, dans l'ordre du sélecteur. La première est la langue par défaut.
+languages:
+  - code: fr
+    name: Français
+  - code: en
+    name: English
+  - code: it
+    name: Italiano
