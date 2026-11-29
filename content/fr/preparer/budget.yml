@@ -1,0 +1,70 @@
+template: article
+name: "Budget"
+title: "Budget pour un voyage à Madagascar : combien prévoir ? | MadaTrust Travel"
+description: "Vols, visa, voiture avec chauffeur, hébergement, repas, parcs : les postes de dépense d'un voyage à Madagascar et les fourchettes de prix."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+intro: "Sur place, Madagascar reste une destination abordable. Ce qui pèse vraiment, ce sont les distances : vols intérieurs et voiture avec chauffeur représentent souvent la plus grosse part du budget. Voici les postes à prévoir."
+warning: "Les prix varient selon la saison, le niveau de confort et le taux de change de l'ariary. Les fourchettes ci-dessous sont indicatives et seront complétées avec nos agences partenaires. [Fourchettes à confirmer avant publication.]"
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Monnaie"
+    value: "Ariary (MGA)"
+  - label: "Visa"
+    value: "30 à 50 € selon la durée"
+  - label: "Vol Tana–Nosy Be"
+    value: "Environ 300 € aller-retour en moyenne [À VÉRIFIER]"
+  - label: "Plus gros poste"
+    value: "Transports intérieurs"
+
+sections:
+  - heading: "Les postes de dépense"
+    table:
+      head: ["Poste", "Fourchette indicative", "Remarque"]
+      rows:
+        - ["Vol international", "[À COMPLÉTER]", "Selon la saison et la ville de départ."]
+        - ["Visa", "30 à 50 €", "Tarifs en vigueur depuis février 2026."]
+        - ["Vol intérieur", "[À COMPLÉTER]", "Tana–Nosy Be : environ 300 € aller-retour en moyenne observée par les comparateurs."]
+        - ["Voiture avec chauffeur", "[€ PAR JOUR]", "Carburant et frais du chauffeur souvent inclus : à vérifier sur chaque devis."]
+        - ["Hébergement simple", "[€ PAR NUIT]", ""]
+        - ["Hébergement confort", "[€ PAR NUIT]", ""]
+        - ["Repas", "[€ PAR REPAS]", "Les gargotes locales sont très bon marché."]
+        - ["Parcs nationaux", "[€ ENTRÉE + GUIDE]", "Le guide local est obligatoire dans les parcs."]
+  - heading: "Exemples de budget"
+    paragraphs:
+      - "[Trois exemples de voyage de 15 jours, du petit budget au confort, à établir avec les agences partenaires.]"
+  - heading: "Argent sur place"
+    bullets:
+      - "L'ariary ne s'achète pas avant le départ : on change sur place, à l'aéroport ou en ville."
+      - "Les distributeurs se trouvent dans les villes, rarement en brousse. Prévoyez des espèces avant de partir sur les pistes."
+      - "La carte bancaire est acceptée surtout dans les hôtels et restaurants de bon niveau."
+      - "Les pourboires aux guides et chauffeurs sont d'usage : prévoyez-les dans le budget."
+
+tips:
+  - kind: bonplan
+    text: "Voyager en mai-juin ou en septembre-octobre : même météo agréable, mais plus de disponibilités et souvent de meilleurs prix qu'en juillet-août."
+  - kind: avoid
+    text: "Sous-estimer les distances. Un itinéraire trop chargé coûte plus cher en vols et en jours de route."
+
+related:
+  - preparer/visa
+  - preparer/meilleure-saison
+  - preparer/sante
+
+sources:
+  - name: "Mada360 — Tarifs du visa 2026"
+    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
+  - name: "Liligo — Prix moyen du vol Antananarivo–Nosy Be"
+    url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
+
+faq:
+  - q: "Quel budget pour 15 jours à Madagascar ?"
+    a: "[Réponse à établir avec les agences partenaires, avec trois niveaux de confort.]"
+  - q: "Faut-il emporter des euros ?"
+    a: "Oui, des euros en espèces sont pratiques pour le change sur place. Gardez-en une réserve en cas de distributeur hors service."
