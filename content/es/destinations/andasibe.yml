@@ -1,0 +1,62 @@
+template: destination
+name: "Andasibe"
+title: "Andasibe-Mantadia — el indri y la selva húmeda | MadaTrust Travel"
+description: "Guía práctica de Andasibe: ver el indri, paseos nocturnos, parque de Mantadia, a pocas horas de carretera de Antananarivo."
+favourite: false
+photo_note: "Foto real próximamente — indri en las copas de los árboles"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "El Este"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Andasibe al mejor precio"
+
+verdict: "La selva húmeda más accesible desde la capital. Se viene por el indri, el mayor de los lémures, cuyo canto resuena en el bosque por la mañana. Una etapa ideal al principio o al final del viaje. [Opinión de la redacción por completar con nuestra experiencia.]"
+likes:
+  - "El canto del indri a primera hora"
+  - "Los paseos nocturnos en busca de camaleones"
+  - "La cercanía a Tana"
+dislikes:
+  - "La lluvia, posible todo el año"
+  - "[Punto débil verificado sobre el terreno]"
+
+sights:
+  - name: "Reserva de Analamazaotra"
+    must: true
+    text: "La parte más visitada del parque, con familias de indris acostumbradas a la presencia humana."
+  - name: "Parque nacional de Mantadia"
+    text: "Más al norte, más salvaje y menos visitado."
+  - name: "Paseo nocturno"
+    must: true
+    text: "Camaleones, ranas y pequeños lémures nocturnos, con un guía local. [POR VERIFICAR: dónde están permitidos.]"
+
+tips:
+  - kind: bonplan
+    text: "Empieza la visita temprano por la mañana: es cuando cantan los indris."
+  - kind: avoid
+    text: "Ir sin chubasquero ni calzado cerrado: los senderos pueden estar embarrados."
+
+getting_there:
+  - how: "Desde Tana"
+    text: "por la carretera nacional 2, hacia el este. Unas 3 a 4 horas de carretera según el tráfico [POR VERIFICAR]."
+
+facts:
+  - label: "Cuántos días"
+    value: "1 a 2 noches"
+  - label: "Mejor época"
+    value: "Todo el año; menos lluvia de septiembre a diciembre [POR VERIFICAR]"
+  - label: "Guía"
+    value: "Obligatorio en el parque"
+  - label: "Presupuesto"
+    value: "[€ por día y por persona]"
+
+related:
+  - destinations/sainte-marie
+  - preparer/meilleure-saison
+
+faq:
+  - q: "¿Veré seguro el indri en Andasibe?"
+    a: "Las probabilidades son muy buenas con un guía local, porque varias familias están acostumbradas a los visitantes. Con animales salvajes nunca hay garantías."
+  - q: "¿Se puede visitar Andasibe en un día desde Tana?"
+    a: "Es posible pero cansado. Una noche allí permite ver el bosque al amanecer y hacer un paseo nocturno."
