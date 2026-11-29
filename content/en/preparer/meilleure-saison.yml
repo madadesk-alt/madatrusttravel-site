@@ -1,0 +1,75 @@
+template: article
+name: "Best time to visit"
+title: "When to go to Madagascar? Seasons, region by region | MadaTrust Travel"
+description: "Dry season, rainy season, cyclones, whales: the best time to visit Madagascar depending on the region and what you want to do."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "Madagascar is in the southern hemisphere, so its seasons are the reverse of Europe's. As a rule, the dry season runs from April to October and the rainy season from November to March. But the island is huge and the climate varies a lot from one region to another."
+warning: "Mainly from January to March, cyclones can hit the island and cut off roads and tracks. In November 2026, France Diplomatie issued a warning about a very strong El Niño episode: follow official alerts before and during your trip."
+
+facts_title: "Key points"
+facts:
+  - label: "Best time"
+    value: "April-May to October (dry season)"
+  - label: "Rainy season"
+    value: "November to March"
+  - label: "Cyclone risk"
+    value: "Mainly January to March"
+  - label: "High season"
+    value: "July-August: book early"
+  - label: "Humpback whales"
+    value: "July to September, east coast"
+
+sections:
+  - heading: "Region by region"
+    table:
+      head: ["Region", "Best time", "Good to know"]
+      rows:
+        - ["Highlands (Tana, Antsirabe, RN7)", "May to September", "Cool nights, even cold in June-August."]
+        - ["West (Morondava, Tsingy)", "May to October", "Tracks often impassable in the rainy season."]
+        - ["South (Isalo, Tuléar, Ifaty)", "April to November", "The driest region; very hot in the austral summer."]
+        - ["East (Sainte-Marie, Andasibe)", "September to December [TO CHECK]", "Rain is possible all year; showers possible in June-August."]
+        - ["North (Diego, Nosy Be)", "May to November", "Strong winds around Diego in the dry season."]
+  - heading: "Season by season"
+    paragraphs:
+      - "April to June: end of the rains, green landscapes, few visitors and pleasant temperatures. A very good time, although some western tracks can still be difficult in April."
+      - "July and August: high season. Dry weather, cool nights in the Highlands. European holidays fill the hotels: book several months ahead."
+      - "September to November: warmer, nature comes back to life and visitor numbers drop. An excellent time for wildlife."
+      - "December to March: hot and humid, cyclone season. Some regions become hard to reach, but prices are lower."
+  - heading: "Depending on what you want"
+    bullets:
+      - "Humpback whales: July to September in Sainte-Marie, until October-November around Nosy Be."
+      - "Tsingy de Bemaraha: May to October, when the tracks are passable."
+      - "Hiking in Isalo and along the RN7: April to June and September-October, before the big heat."
+      - "Beaches and diving in the north-west: April to November."
+
+tips:
+  - kind: bonplan
+    text: "May, June, September and October often offer the best balance between weather, crowds and prices."
+  - kind: avoid
+    text: "Planning a tour of the west in the middle of the rainy season: the tracks to the Tsingy become impassable."
+
+related:
+  - destinations/nosy-be
+  - destinations/tsingy-de-bemaraha
+  - destinations/sainte-marie
+  - preparer/budget
+
+sources:
+  - name: "France Diplomatie — Travel advice, Madagascar (in French)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "France Diplomatie — El Niño alert, November 2026 (in French)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/phenomene-meteorologique-el-nino-appel-a-la-vigilance-51"
+
+faq:
+  - q: "What is the best month to visit Madagascar?"
+    a: "There isn't just one. May, June, September and October are often the most balanced. July and August are beautiful but busier."
+  - q: "Can I travel in the rainy season?"
+    a: "Yes, if you choose your regions carefully. Avoid the west, keep the itinerary simple and stay flexible in case of a cyclone."
+  - q: "Does it get cold in Madagascar?"
+    a: "In the Highlands, nights from June to August can be cold. Pack a fleece, even for a tropical trip."
