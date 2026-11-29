@@ -42,8 +42,8 @@ h2 { font-size: 44px; font-weight: 800; }
 /* En-tête */
 .topbar { background: var(--forest); color: #E9EFE9; font-family: var(--cond); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; }
 .topbar-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding-top: 8px; padding-bottom: 8px; }
-.langs { display: flex; align-items: center; gap: 12px; }
-.langs .lang { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+.langs { display: flex; align-items: center; gap: 8px; }
+.langs .lang { position: relative; display: inline-flex; align-items: center; padding: 6px 4px; text-decoration: none; }
 .langs .flag { display: block; flex: 0 0 auto; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35); }
 .langs a { color: #E9EFE9; }
 .langs a.lang { opacity: 0.8; }
