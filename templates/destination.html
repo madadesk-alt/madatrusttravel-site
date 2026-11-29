@@ -107,15 +107,7 @@
 <aside id="devis-form" class="quote">
 <p class="quote-title">{{ page.quote_title }}</p>
 <p class="quote-text">{{ t.quote_text }}</p>
-<form action="#" onsubmit="return false">
-<label>{{ t.form.dates }}<input type="text" name="dates" placeholder="{{ t.form.dates_ph }}"></label>
-<label>{{ t.form.travellers }}<input type="number" name="voyageurs" min="1" placeholder="2"></label>
-<label>{{ t.form.budget }}<input type="text" name="budget" placeholder="{{ t.form.budget_ph }}"></label>
-<label>{{ t.form.wishes }}<textarea name="envies" rows="3" placeholder="{{ t.form.wishes_ph }}"></textarea></label>
-<label>{{ t.form.email }}<input type="email" name="email" placeholder="{{ t.form.email_ph }}"></label>
-<button class="btn btn-accent" type="submit" disabled>{{ t.form.submit }}</button>
-<p class="small">{{ t.form.soon }}</p>
-</form>
+{% with form_id = "devis-form-" ~ key.split("/")[-1], full = false, destination = page.name %}{% include "form.html" %}{% endwith %}
 <p class="small quote-legal">{{ t.legal_short }}</p>
 </aside>
 </div>
