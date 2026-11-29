@@ -1,0 +1,63 @@
+template: destination
+name: "Morondava"
+title: "Morondava and the Avenue of the Baobabs — what to see | MadaTrust Travel"
+description: "Practical guide to Morondava: the Avenue of the Baobabs at sunset, Kirindy forest, how to get there and the gateway to the Tsingy."
+favourite: false
+photo_note: "Real photo to come — Avenue of the Baobabs at sunset"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "The West"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Morondava at the best price"
+
+verdict: "A small coastal town on the Mozambique Channel, famous worldwide for the nearby Avenue of the Baobabs. It is also the starting point for expeditions to the Tsingy de Bemaraha. [Editors' view to complete from our own experience.]"
+likes:
+  - "The Avenue of the Baobabs at sunset and sunrise"
+  - "The wildlife of Kirindy forest"
+  - "Sunsets on the beach"
+
+sights:
+  - name: "Avenue of the Baobabs"
+    must: true
+    text: "A dirt road lined with giant baobabs, about twenty kilometres north of town [TO CHECK]. Magical at dawn and dusk."
+  - name: "The Baobabs in Love"
+    text: "Two intertwined baobabs, not far from the avenue."
+  - name: "Kirindy forest"
+    must: true
+    text: "A dry forest known for the fossa and lemurs, ideal for a night walk."
+  - name: "Belo-sur-Mer"
+    text: "A village of fishermen and traditional boat builders to the south. [TO CHECK: access.]"
+
+tips:
+  - kind: bonplan
+    text: "Go to the Avenue of the Baobabs at sunrise: the light is as beautiful as at sunset, with far fewer people."
+  - kind: avoid
+    text: "[Trap to flag, checked on the ground.]"
+
+getting_there:
+  - how: "By air from Tana"
+    text: "domestic flights to Morondava. Flight time and frequency: [TO CHECK]."
+  - how: "By road"
+    text: "from Tana via Antsirabe and Miandrivazo, best done over two days with an overnight stop. Times: [TO CHECK]."
+
+facts:
+  - label: "How long to stay"
+    value: "2 to 3 days, plus the Tsingy"
+  - label: "Best time"
+    value: "May to October"
+  - label: "Combine with"
+    value: "Tsingy de Bemaraha, Kirindy"
+  - label: "Budget"
+    value: "[€ per day per person]"
+
+related:
+  - destinations/tsingy-de-bemaraha
+  - preparer/meilleure-saison
+
+faq:
+  - q: "How long do I need for the Avenue of the Baobabs?"
+    a: "Half a day is enough, ideally at sunrise or sunset."
+  - q: "Can I combine Morondava and the Tsingy?"
+    a: "Yes, it is the classic western route. Allow four to five days return from Morondava, in the dry season."
