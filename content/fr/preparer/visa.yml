@@ -1,0 +1,76 @@
+template: article
+name: "Visa et formalités"
+title: "Visa Madagascar 2026 : prix, e-visa, passeport | MadaTrust Travel"
+description: "Visa obligatoire, tarifs de l'e-visa depuis février 2026, passeport, délais et pièges à éviter pour entrer à Madagascar."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+intro: "Un visa est obligatoire pour tout séjour touristique à Madagascar, même de quelques jours. Il se demande en ligne avant le départ (e-visa) ou s'obtient à l'arrivée à l'aéroport. Les tarifs ont augmenté en février 2026."
+warning: "Passez uniquement par le portail officiel du gouvernement malgache. Des sites intermédiaires facturent le même visa beaucoup plus cher. [Adresse exacte du portail officiel à confirmer avant publication.]"
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Visa"
+    value: "Obligatoire pour tout séjour touristique"
+  - label: "Durée maximale"
+    value: "90 jours"
+  - label: "Prix de l'e-visa"
+    value: "De 30 € (15 jours) à 50 € (90 jours)"
+  - label: "Délai"
+    value: "48 à 72 h, à demander au moins 7 jours avant le départ"
+  - label: "Passeport"
+    value: "Valide au moins 6 mois, avec des pages vierges"
+
+sections:
+  - heading: "Les tarifs depuis février 2026"
+    paragraphs:
+      - "Le gouvernement malgache a révisé les tarifs des visas touristiques le 16 février 2026. Le visa de 15 jours, longtemps à 10 €, coûte désormais 30 €."
+    table:
+      head: ["Durée du séjour", "Tarif"]
+      rows:
+        - ["Jusqu'à 15 jours", "30 €"]
+        - ["16 à 30 jours", "35 €"]
+        - ["31 à 60 jours", "40 €"]
+        - ["61 à 90 jours", "50 €"]
+  - heading: "E-visa ou visa à l'arrivée ?"
+    paragraphs:
+      - "L'e-visa se demande en ligne et évite la file d'attente au guichet de l'aéroport. C'est l'option la plus simple."
+      - "Le visa à l'arrivée reste possible aux aéroports internationaux (Antananarivo, Nosy Be). Prévoyez du temps à l'arrivée et le montant exact en espèces. [À VÉRIFIER : tarif appliqué au guichet pour les séjours de moins de 15 jours.]"
+  - heading: "Les documents à préparer"
+    bullets:
+      - "Un passeport valide au moins 6 mois. Par prudence, comptez 6 mois après la date de retour, avec au moins deux pages vierges."
+      - "Un billet de retour ou de continuation."
+      - "Pour l'e-visa : une photo d'identité numérique et une carte bancaire pour le paiement."
+      - "L'adresse de votre premier hébergement."
+  - heading: "Prolonger son séjour"
+    paragraphs:
+      - "Le visa touristique ne peut pas être transformé en visa de long séjour. Une prolongation est possible sur place auprès du service de l'immigration à Antananarivo. [À VÉRIFIER : conditions et coût actuels.]"
+
+tips:
+  - kind: bonplan
+    text: "Demandez l'e-visa une à deux semaines avant le départ et gardez-le imprimé avec votre passeport."
+  - kind: avoid
+    text: "Les sites qui « facilitent » l'e-visa contre des frais de service. Le portail officiel applique le tarif de base."
+
+related:
+  - preparer/sante
+  - preparer/budget
+  - preparer/meilleure-saison
+
+sources:
+  - name: "France Diplomatie — Conseils aux voyageurs, Madagascar"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Mada360 — Visa Madagascar 2026, tarifs et e-visa"
+    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
+
+faq:
+  - q: "Faut-il un visa pour un séjour d'une semaine ?"
+    a: "Oui. Un visa est exigé dès le premier jour pour un séjour touristique. Depuis février 2026, le visa jusqu'à 15 jours coûte 30 €."
+  - q: "Combien de temps à l'avance demander l'e-visa ?"
+    a: "Au moins 7 jours avant le départ. Le traitement prend en général 48 à 72 heures."
+  - q: "Le visa est-il le même à Nosy Be ?"
+    a: "Oui, les mêmes règles s'appliquent quel que soit l'aéroport d'arrivée."
