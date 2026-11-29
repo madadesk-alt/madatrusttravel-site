@@ -8,6 +8,7 @@ Le champ `template` de chaque page choisit le modèle dans templates/.
 """
 from pathlib import Path
 import shutil
+import hashlib
 
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -72,7 +73,11 @@ def main() -> None:
     photos = load_yaml(ROOT / "photos.yml") if (ROOT / "photos.yml").exists() else {}
     # Données complémentaires : data/<nom>.yml -> data["<nom>"] (ex. descriptions longues)
     data = {p.stem: load_yaml(p) for p in sorted((ROOT / "data").glob("*.yml"))}
-    env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos, data=data)
+    # Version des CSS/JS dans l'URL (?v=...) : le CDN Hostinger garde ces fichiers 7 jours,
+    # un nouveau numéro à chaque modification force le rechargement.
+    def asset(name):
+        return "/static/%s?v=%s" % (name, hashlib.md5((ROOT / "static" / name).read_bytes()).hexdigest()[:8])
+    env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos, data=data, asset=asset)
 
     sitemap = []
     for key, versions in pages.items():
