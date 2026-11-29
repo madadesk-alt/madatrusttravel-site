@@ -1,0 +1,66 @@
+template: destination
+name: "Isalo"
+title: "Parc national de l'Isalo — randonnées, piscines naturelles | MadaTrust Travel"
+description: "Guide pratique de l'Isalo : canyons, piscines naturelles, lémuriens, randonnées, quand partir et comment y aller sur la RN7."
+favourite: true
+photo_note: "Photo réelle à fournir — piscine naturelle ou fenêtre de l'Isalo"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "L'Isalo au meilleur prix"
+
+verdict: "Un massif de grès sculpté de canyons, de falaises et d'oasis, sur la route du Sud. On y marche entre piscines naturelles et forêts-galeries où vivent les makis. L'une des plus belles étapes de la RN7. [Avis de la rédaction à compléter avec notre vécu.]"
+likes:
+  - "La baignade dans les piscines naturelles"
+  - "Les makis du canyon"
+  - "Le coucher de soleil à la fenêtre de l'Isalo"
+dislikes:
+  - "La chaleur de décembre à février"
+  - "[Point faible vérifié sur place]"
+
+sights:
+  - name: "La piscine naturelle"
+    must: true
+    text: "Bassin d'eau claire au pied d'une cascade, au bout d'une belle randonnée."
+  - name: "Canyon des Makis"
+    must: true
+    text: "Gorge ombragée où l'on croise souvent les makis (lémurs catta)."
+  - name: "Piscines bleue et noire"
+    text: "Deux bassins successifs dans un cadre de falaises."
+  - name: "La fenêtre de l'Isalo"
+    text: "Arche rocheuse célèbre pour le coucher du soleil."
+
+tips:
+  - kind: bonplan
+    text: "Partez marcher tôt le matin : il fait plus frais et les animaux sont plus actifs."
+  - kind: avoid
+    text: "Sous-estimer l'eau et le soleil : emportez au moins deux litres par personne pour une randonnée."
+
+getting_there:
+  - how: "Par la RN7"
+    text: "l'Isalo est une étape de la RN7, entre Fianarantsoa et Tuléar. Le village de Ranohira est la porte d'entrée du parc. Distances et durées : [À VÉRIFIER]."
+  - how: "Depuis Tuléar"
+    text: "l'aéroport le plus proche est celui de Tuléar, relié à Tana par vols intérieurs. [À VÉRIFIER : durée de route jusqu'à Ranohira.]"
+
+facts:
+  - label: "Combien de jours"
+    value: "2 à 3 jours"
+  - label: "Meilleure période"
+    value: "Avril à juin, septembre-octobre"
+  - label: "Guide"
+    value: "Obligatoire dans le parc"
+  - label: "Budget"
+    value: "[€ par jour et par personne]"
+
+related:
+  - preparer/meilleure-saison
+  - destinations/andasibe
+
+faq:
+  - q: "Quelle randonnée faire dans l'Isalo ?"
+    a: "La boucle vers la piscine naturelle est la plus connue. Votre guide adaptera le circuit à votre niveau et au temps dont vous disposez."
+  - q: "Peut-on se baigner dans l'Isalo ?"
+    a: "Oui, dans les piscines naturelles, en respectant les consignes du guide."
