@@ -1,0 +1,70 @@
+template: article
+name: "Presupuesto"
+title: "Presupuesto para un viaje a Madagascar: ¿cuánto prever? | MadaTrust Travel"
+description: "Vuelos, visado, coche con conductor, alojamiento, comidas, parques: los gastos de un viaje a Madagascar y las horquillas de precios."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+intro: "Sobre el terreno, Madagascar sigue siendo un destino asequible. Lo que realmente pesa son las distancias: los vuelos internos y el coche con conductor suelen ser la mayor parte del presupuesto. Estos son los gastos que prever."
+warning: "Los precios varían según la temporada, el nivel de comodidad y el tipo de cambio del ariary. Las horquillas siguientes son orientativas y se completarán con nuestras agencias socias. [Horquillas por confirmar antes de publicar.]"
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Moneda"
+    value: "Ariary (MGA)"
+  - label: "Visado"
+    value: "De 30 a 50 € según la duración"
+  - label: "Vuelo Tana–Nosy Be"
+    value: "Unos 300 € ida y vuelta de media [POR VERIFICAR]"
+  - label: "Mayor gasto"
+    value: "Transporte interno"
+
+sections:
+  - heading: "Los gastos"
+    table:
+      head: ["Concepto", "Horquilla orientativa", "Nota"]
+      rows:
+        - ["Vuelo internacional", "[POR COMPLETAR]", "Según la temporada y la ciudad de salida."]
+        - ["Visado", "De 30 a 50 €", "Precios vigentes desde febrero de 2026."]
+        - ["Vuelo interno", "[POR COMPLETAR]", "Tana–Nosy Be: unos 300 € ida y vuelta, media observada en comparadores."]
+        - ["Coche con conductor", "[€ POR DÍA]", "Combustible y gastos del conductor a menudo incluidos: compruébalo en cada presupuesto."]
+        - ["Alojamiento sencillo", "[€ POR NOCHE]", ""]
+        - ["Alojamiento confortable", "[€ POR NOCHE]", ""]
+        - ["Comidas", "[€ POR COMIDA]", "Los comedores locales (gargotes) son muy baratos."]
+        - ["Parques nacionales", "[€ ENTRADA + GUÍA]", "El guía local es obligatorio en los parques."]
+  - heading: "Ejemplos de presupuesto"
+    paragraphs:
+      - "[Tres ejemplos de viaje de 15 días, de bajo presupuesto a confort, por preparar con las agencias socias.]"
+  - heading: "El dinero sobre el terreno"
+    bullets:
+      - "El ariary no se puede comprar antes de salir: se cambia a la llegada, en el aeropuerto o en la ciudad."
+      - "Hay cajeros en las ciudades, raramente en zonas rurales. Lleva efectivo antes de salir por las pistas."
+      - "La tarjeta se acepta sobre todo en hoteles y restaurantes de buen nivel."
+      - "Las propinas a guías y conductores son habituales: inclúyelas en el presupuesto."
+
+tips:
+  - kind: bonplan
+    text: "Viaja en mayo-junio o en septiembre-octubre: el mismo buen tiempo, pero más disponibilidad y a menudo mejores precios que en julio-agosto."
+  - kind: avoid
+    text: "Subestimar las distancias. Un itinerario demasiado cargado cuesta más en vuelos y días de carretera."
+
+related:
+  - preparer/visa
+  - preparer/meilleure-saison
+  - preparer/sante
+
+sources:
+  - name: "Mada360 — Precios del visado 2026 (en francés)"
+    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
+  - name: "Liligo — Precio medio del vuelo Antananarivo–Nosy Be (en francés)"
+    url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
+
+faq:
+  - q: "¿Qué presupuesto para 15 días en Madagascar?"
+    a: "[Respuesta por preparar con las agencias socias, con tres niveles de comodidad.]"
+  - q: "¿Conviene llevar euros?"
+    a: "Sí, los euros en efectivo son prácticos para cambiar a la llegada. Guarda una reserva por si un cajero no funciona."
