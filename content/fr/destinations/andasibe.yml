@@ -1,0 +1,62 @@
+template: destination
+name: "Andasibe"
+title: "Andasibe-Mantadia — l'indri et la forêt humide | MadaTrust Travel"
+description: "Guide pratique d'Andasibe : observer l'indri, balades de nuit, parc de Mantadia, à quelques heures de route d'Antananarivo."
+favourite: false
+photo_note: "Photo réelle à fournir — indri dans la canopée"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "L'Est"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Andasibe au meilleur prix"
+
+verdict: "La forêt humide la plus facile d'accès depuis la capitale. On y vient pour l'indri, le plus grand des lémuriens, dont le chant résonne dans la forêt le matin. Une étape idéale en début ou en fin de voyage. [Avis de la rédaction à compléter avec notre vécu.]"
+likes:
+  - "Le chant de l'indri au petit matin"
+  - "Les balades de nuit à la recherche des caméléons"
+  - "La proximité avec Tana"
+dislikes:
+  - "La pluie, possible toute l'année"
+  - "[Point faible vérifié sur place]"
+
+sights:
+  - name: "Réserve d'Analamazaotra"
+    must: true
+    text: "La partie la plus visitée du parc, avec des familles d'indris habituées à la présence humaine."
+  - name: "Parc national de Mantadia"
+    text: "Plus au nord, plus sauvage et moins fréquenté."
+  - name: "Balade de nuit"
+    must: true
+    text: "Caméléons, grenouilles et petits lémuriens nocturnes, avec un guide local. [À VÉRIFIER : où elles sont autorisées.]"
+
+tips:
+  - kind: bonplan
+    text: "Commencez la visite tôt le matin : c'est le moment où les indris chantent."
+  - kind: avoid
+    text: "Partir sans vêtement de pluie ni chaussures fermées : les sentiers peuvent être boueux."
+
+getting_there:
+  - how: "Depuis Tana"
+    text: "par la route nationale 2, vers l'est. Environ 3 à 4 heures de route selon la circulation [À VÉRIFIER]."
+
+facts:
+  - label: "Combien de jours"
+    value: "1 à 2 nuits"
+  - label: "Meilleure période"
+    value: "Toute l'année, moins de pluie de septembre à décembre [À VÉRIFIER]"
+  - label: "Guide"
+    value: "Obligatoire dans le parc"
+  - label: "Budget"
+    value: "[€ par jour et par personne]"
+
+related:
+  - destinations/sainte-marie
+  - preparer/meilleure-saison
+
+faq:
+  - q: "Est-on sûr de voir l'indri à Andasibe ?"
+    a: "Les chances sont très bonnes avec un guide local, car plusieurs familles sont habituées aux visiteurs. Rien n'est jamais garanti avec des animaux sauvages."
+  - q: "Peut-on faire Andasibe en une journée depuis Tana ?"
+    a: "C'est possible mais fatigant. Une nuit sur place permet de voir la forêt au lever du jour et de faire une balade de nuit."
