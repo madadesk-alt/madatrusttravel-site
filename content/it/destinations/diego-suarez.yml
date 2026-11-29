@@ -1,0 +1,68 @@
+template: destination
+name: "Diego-Suarez"
+title: "Diego-Suarez (Antsiranana) — mare di Smeraldo, Montagna d'Ambra | MadaTrust Travel"
+description: "Guida pratica di Diego-Suarez: mare di Smeraldo, Montagna d'Ambra, Tsingy rossi, Ankarana, quando andare e come arrivare."
+favourite: false
+photo_note: "Foto reale in arrivo — mare di Smeraldo o baia di Diego"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Il Nord"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Diego-Suarez al miglior prezzo"
+
+verdict: "Una città dal fascino coloniale su un'immensa baia, circondata da luoghi molto diversi: laguna turchese, foresta pluviale di montagna, tsingy grigi e rossi. Una base ideale per esplorare il Nord, da abbinare a Nosy Be. [Parere della redazione da completare con la nostra esperienza.]"
+likes:
+  - "L'uscita in barca verso il mare di Smeraldo"
+  - "La foresta e le cascate della Montagna d'Ambra"
+  - "La varietà dei paesaggi in pochi giorni"
+dislikes:
+  - "Il vento, a volte molto forte nella stagione secca"
+  - "[Punto debole verificato sul posto]"
+
+sights:
+  - name: "Mare di Smeraldo"
+    must: true
+    text: "Laguna turchese all'ingresso della baia, in barca da Ramena."
+  - name: "Parco nazionale della Montagna d'Ambra"
+    must: true
+    text: "Foresta pluviale di montagna, cascate, laghi vulcanici e camaleonti."
+  - name: "Le Tre Baie"
+    text: "Baia di Sakalava, dei Piccioni e delle Dune, selvagge e ventose."
+  - name: "Tsingy rossi"
+    text: "Formazioni di laterite scolpite dall'erosione, dai colori sorprendenti."
+  - name: "Riserva dell'Ankarana"
+    text: "Tsingy grigi, grotte e foresta secca, più a sud. [DA VERIFICARE: distanza da Diego.]"
+
+tips:
+  - kind: bonplan
+    text: "La baia di Sakalava è un noto spot di kitesurf quando soffia il vento."
+  - kind: avoid
+    text: "[Trappola da segnalare, verificata sul posto.]"
+
+getting_there:
+  - how: "In aereo da Tana"
+    text: "voli interni per Diego-Suarez. Durata e frequenze: [DA VERIFICARE]."
+  - how: "Da Nosy Be"
+    text: "barca fino ad Ankify, poi strada verso nord. Tempi: [DA VERIFICARE]."
+
+facts:
+  - label: "Quanti giorni"
+    value: "3-5 giorni"
+  - label: "Periodo migliore"
+    value: "Da maggio a novembre"
+  - label: "Da abbinare a"
+    value: "Nosy Be, Ankarana"
+  - label: "Budget"
+    value: "[€ al giorno a persona]"
+
+related:
+  - destinations/nosy-be
+  - preparer/meilleure-saison
+
+faq:
+  - q: "Si possono abbinare Diego-Suarez e Nosy Be?"
+    a: "Sì, è un classico circuito del Nord passando per Ankify. Conta almeno una settimana per entrambe."
+  - q: "Il mare di Smeraldo si visita tutto l'anno?"
+    a: "L'uscita dipende dal meteo e dal vento. La tua agenzia ti consiglierà il giorno migliore sul posto."
