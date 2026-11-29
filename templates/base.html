@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+{% if config.noindex %}
+<meta name="robots" content="noindex, nofollow">
+{% endif %}
+<link rel="canonical" href="{{ config.site_url }}{{ page.url }}">
+{% for alt in alternates %}
+<link rel="alternate" hreflang="{{ alt.code }}" href="{{ config.site_url }}{{ alt.url }}">
+{% endfor %}
+{% for alt in alternates if alt.code == langs[0].code %}
+<link rel="alternate" hreflang="x-default" href="{{ config.site_url }}{{ alt.url }}">
+{% endfor %}
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/site.css">
+</head>
+<body>
+<a class="skip" href="#contenu">{{ t.skip }}</a>
+<div class="topbar"><div class="wrap topbar-in">
+<span>{{ t.edition }} {{ config.edition }} · {{ t.verified_tagline }}</span>
+<nav class="langs" aria-label="{{ t.language }}">
+{% for alt in alternates %}
+{% if alt.code == lang %}<span aria-current="true">{{ alt.code|upper }}</span>{% else %}<a href="{{ alt.url }}" hreflang="{{ alt.code }}" lang="{{ alt.code }}">{{ alt.code|upper }}</a>{% endif %}
+{% endfor %}
+</nav>
+</div></div>
+
+<header class="site-header"><div class="wrap header-in">
+<a class="logo" href="{{ link(lang, 'index') }}">
+<svg width="36" height="36" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#1F3D2B"/><path d="M17 7 C12 13 11 19 17 27 C23 19 22 13 17 7 Z" fill="#B5532B"/></svg>
+<span>MadaTrust <em>Travel</em></span>
+</a>
+<nav class="mainnav" aria-label="{{ t.menu }}">
+{% for item in t.nav %}
+<a href="{{ link(lang, item.key) or '#' }}"{% if key.startswith(item.key) %} aria-current="page"{% endif %}>{{ item.label }}</a>
+{% endfor %}
+</nav>
+<a class="btn btn-accent" href="#devis">{{ t.cta_short }}</a>
+</div></header>
+
+<main id="contenu">
+{% block content %}{% endblock %}
+</main>
+
+<section id="devis" class="band-accent"><div class="wrap band-in">
+<div>
+<h2>{{ t.cta_band_title }}</h2>
+<p>{{ t.cta_band_text }}</p>
+</div>
+{% if page.template == 'destination' %}<a class="btn btn-light" href="#devis-form">{{ t.cta_long }}</a>{% else %}<p class="small">{{ t.form.soon }}</p>{% endif %}
+</div></section>
+
+<footer class="site-footer"><div class="wrap footer-in">
+<div class="footer-about"><p class="footer-name">MadaTrust Travel</p><p>{{ t.footer_about }}</p></div>
+{% for col in t.footer_cols %}
+<div><p class="footer-title">{{ col.title }}</p><p>{{ col.links }}</p></div>
+{% endfor %}
+</div>
+<div class="wrap footer-legal">{{ t.legal_short }}</div>
+</footer>
+</body>
+</html>
