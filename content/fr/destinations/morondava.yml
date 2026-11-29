@@ -1,0 +1,63 @@
+template: destination
+name: "Morondava"
+title: "Morondava et l'allée des Baobabs — que voir, combien de jours | MadaTrust Travel"
+description: "Guide pratique de Morondava : allée des Baobabs au coucher du soleil, forêt de Kirindy, comment y aller et porte d'entrée vers les Tsingy."
+favourite: false
+photo_note: "Photo réelle à fournir — allée des Baobabs au coucher du soleil"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "L'Ouest"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Morondava au meilleur prix"
+
+verdict: "Une petite ville côtière sur le canal du Mozambique, connue dans le monde entier pour l'allée des Baobabs toute proche. C'est aussi le point de départ des expéditions vers les Tsingy de Bemaraha. [Avis de la rédaction à compléter avec notre vécu.]"
+likes:
+  - "L'allée des Baobabs au coucher et au lever du soleil"
+  - "La faune de la forêt de Kirindy"
+  - "Les couchers de soleil sur la plage"
+
+sights:
+  - name: "L'allée des Baobabs"
+    must: true
+    text: "Une piste bordée de baobabs géants, à une vingtaine de kilomètres au nord de la ville [À VÉRIFIER]. Magique à l'aube et au crépuscule."
+  - name: "Les Baobabs amoureux"
+    text: "Deux baobabs enlacés, non loin de l'allée."
+  - name: "Forêt de Kirindy"
+    must: true
+    text: "Forêt sèche réputée pour le fossa et les lémuriens, idéale en balade de nuit."
+  - name: "Belo-sur-Mer"
+    text: "Village de pêcheurs et de constructeurs de boutres, au sud. [À VÉRIFIER : accès.]"
+
+tips:
+  - kind: bonplan
+    text: "Allez à l'allée des Baobabs au lever du soleil : la lumière est aussi belle qu'au coucher, avec beaucoup moins de monde."
+  - kind: avoid
+    text: "[Piège à signaler, vérifié sur place.]"
+
+getting_there:
+  - how: "En avion depuis Tana"
+    text: "vols intérieurs vers Morondava. Durée et fréquences : [À VÉRIFIER]."
+  - how: "Par la route"
+    text: "depuis Tana via Antsirabe et Miandrivazo, à faire en deux jours avec une étape. Durées : [À VÉRIFIER]."
+
+facts:
+  - label: "Combien de jours"
+    value: "2 à 3 jours, plus les Tsingy"
+  - label: "Meilleure période"
+    value: "Mai à octobre"
+  - label: "À combiner avec"
+    value: "Tsingy de Bemaraha, Kirindy"
+  - label: "Budget"
+    value: "[€ par jour et par personne]"
+
+related:
+  - destinations/tsingy-de-bemaraha
+  - preparer/meilleure-saison
+
+faq:
+  - q: "Combien de temps faut-il pour voir l'allée des Baobabs ?"
+    a: "Une demi-journée suffit, idéalement au lever ou au coucher du soleil."
+  - q: "Peut-on combiner Morondava et les Tsingy ?"
+    a: "Oui, c'est le circuit classique de l'Ouest. Comptez quatre à cinq jours aller-retour depuis Morondava, en saison sèche."
