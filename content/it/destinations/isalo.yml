@@ -1,0 +1,66 @@
+template: destination
+name: "Isalo"
+title: "Parco nazionale dell'Isalo — trekking, piscine naturali, lemuri | MadaTrust Travel"
+description: "Guida pratica dell'Isalo: canyon, piscine naturali, lemuri, trekking, quando andare e come arrivare sulla RN7."
+favourite: true
+photo_note: "Foto reale in arrivo — piscina naturale o finestra dell'Isalo"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Il Sud"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "L'Isalo al miglior prezzo"
+
+verdict: "Un massiccio di arenaria scolpito da canyon, falesie e oasi, sulla strada del Sud. Si cammina tra piscine naturali e foreste a galleria dove vivono i lemuri catta. Una delle tappe più belle della RN7. [Parere della redazione da completare con la nostra esperienza.]"
+likes:
+  - "Il bagno nelle piscine naturali"
+  - "I lemuri catta nel canyon"
+  - "Il tramonto alla finestra dell'Isalo"
+dislikes:
+  - "Il caldo da dicembre a febbraio"
+  - "[Punto debole verificato sul posto]"
+
+sights:
+  - name: "La piscina naturale"
+    must: true
+    text: "Una vasca d'acqua limpida ai piedi di una cascata, al termine di un bel trekking."
+  - name: "Canyon dei Maki"
+    must: true
+    text: "Una gola ombreggiata dove si incontrano spesso i lemuri catta."
+  - name: "Piscine blu e nera"
+    text: "Due vasche una dopo l'altra, tra le falesie."
+  - name: "La finestra dell'Isalo"
+    text: "Un arco di roccia famoso per il tramonto."
+
+tips:
+  - kind: bonplan
+    text: "Parti presto la mattina: fa più fresco e gli animali sono più attivi."
+  - kind: avoid
+    text: "Sottovalutare acqua e sole: porta almeno due litri a persona per un trekking."
+
+getting_there:
+  - how: "Sulla RN7"
+    text: "l'Isalo è una tappa della RN7 tra Fianarantsoa e Tuléar. Il villaggio di Ranohira è la porta del parco. Distanze e tempi: [DA VERIFICARE]."
+  - how: "Da Tuléar"
+    text: "l'aeroporto più vicino è quello di Tuléar, collegato a Tana con voli interni. [DA VERIFICARE: tempo di strada fino a Ranohira.]"
+
+facts:
+  - label: "Quanti giorni"
+    value: "2-3 giorni"
+  - label: "Periodo migliore"
+    value: "Da aprile a giugno, settembre-ottobre"
+  - label: "Guida"
+    value: "Obbligatoria nel parco"
+  - label: "Budget"
+    value: "[€ al giorno a persona]"
+
+related:
+  - preparer/meilleure-saison
+  - destinations/andasibe
+
+faq:
+  - q: "Quale trekking fare all'Isalo?"
+    a: "L'anello verso la piscina naturale è il più conosciuto. La guida adatterà il percorso al tuo livello e al tempo che hai."
+  - q: "Ci si può fare il bagno all'Isalo?"
+    a: "Sì, nelle piscine naturali, seguendo le indicazioni della guida."
