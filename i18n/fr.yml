@@ -64,6 +64,21 @@ form:
   email_ph: vous@exemple.com
   submit: Recevoir la meilleure offre
   soon: Formulaire de devis bientôt disponible.
+  name: Nom et prénom
+  phone: Téléphone ou WhatsApp (facultatif)
+  country: Pays de résidence (facultatif)
+  destination: Destinations envisagées
+  destination_ph: ex. Nosy Be, RN7, Tsingy…
+  length: Durée du séjour
+  length_ph: ex. 15 jours
+  consent: "J'accepte que mes informations soient utilisées pour préparer mon devis et transmises aux agences locales agréées consultées."
+  noscript: "Activez JavaScript pour envoyer le formulaire, ou écrivez-nous directement."
+  error_title: La demande n'a pas pu être envoyée
+  error_1: "Vérifiez votre adresse email et cochez la case d'accord, puis réessayez."
+  error_2: "Trop de demandes depuis votre connexion en peu de temps. Réessayez dans une heure."
+  error_3: "Un problème technique a empêché l'envoi. Réessayez dans quelques minutes."
+  privacy_title: Vos données
+  privacy_text: "Vos informations servent uniquement à préparer votre devis. Elles sont transmises aux seules agences consultées pour votre voyage, jamais revendues."
 footer_about: Le guide pratique de Madagascar et un service de devis négociés auprès d'agences locales agréées.
 footer_cols:
   - { title: Préparer, links: Visa · Santé · Saisons · Budget }
