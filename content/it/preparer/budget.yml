@@ -1,0 +1,70 @@
+template: article
+name: "Budget"
+title: "Budget per un viaggio in Madagascar: quanto prevedere? | MadaTrust Travel"
+description: "Voli, visto, auto con autista, alloggio, pasti, parchi: le voci di spesa di un viaggio in Madagascar e le fasce di prezzo."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+intro: "Sul posto il Madagascar resta una destinazione accessibile. Ciò che pesa davvero sono le distanze: voli interni e auto con autista rappresentano spesso la parte più grande del budget. Ecco le voci da prevedere."
+warning: "I prezzi variano secondo la stagione, il livello di comfort e il cambio dell'ariary. Le fasce qui sotto sono indicative e saranno completate con le nostre agenzie partner. [Fasce da confermare prima della pubblicazione.]"
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Valuta"
+    value: "Ariary (MGA)"
+  - label: "Visto"
+    value: "Da 30 a 50 € secondo la durata"
+  - label: "Volo Tana–Nosy Be"
+    value: "Circa 300 € andata e ritorno in media [DA VERIFICARE]"
+  - label: "Voce più pesante"
+    value: "Trasporti interni"
+
+sections:
+  - heading: "Le voci di spesa"
+    table:
+      head: ["Voce", "Fascia indicativa", "Nota"]
+      rows:
+        - ["Volo internazionale", "[DA COMPLETARE]", "Secondo la stagione e la città di partenza."]
+        - ["Visto", "Da 30 a 50 €", "Tariffe in vigore da febbraio 2026."]
+        - ["Volo interno", "[DA COMPLETARE]", "Tana–Nosy Be: circa 300 € andata e ritorno, media osservata sui comparatori."]
+        - ["Auto con autista", "[€ AL GIORNO]", "Carburante e spese dell'autista spesso inclusi: verificalo in ogni preventivo."]
+        - ["Alloggio semplice", "[€ A NOTTE]", ""]
+        - ["Alloggio confortevole", "[€ A NOTTE]", ""]
+        - ["Pasti", "[€ A PASTO]", "Le trattorie locali (gargotes) sono molto economiche."]
+        - ["Parchi nazionali", "[€ INGRESSO + GUIDA]", "La guida locale è obbligatoria nei parchi."]
+  - heading: "Esempi di budget"
+    paragraphs:
+      - "[Tre esempi di viaggio di 15 giorni, dal budget ridotto al comfort, da preparare con le agenzie partner.]"
+  - heading: "Il denaro sul posto"
+    bullets:
+      - "L'ariary non si compra prima della partenza: si cambia all'arrivo, in aeroporto o in città."
+      - "I bancomat si trovano nelle città, raramente nelle zone rurali. Prendi contanti prima di partire sulle piste."
+      - "La carta è accettata soprattutto negli hotel e ristoranti di buon livello."
+      - "Le mance a guide e autisti sono d'uso: includile nel budget."
+
+tips:
+  - kind: bonplan
+    text: "Viaggia a maggio-giugno o a settembre-ottobre: stesso clima piacevole, ma più disponibilità e spesso prezzi migliori che a luglio-agosto."
+  - kind: avoid
+    text: "Sottovalutare le distanze. Un itinerario troppo carico costa di più in voli e giorni di strada."
+
+related:
+  - preparer/visa
+  - preparer/meilleure-saison
+  - preparer/sante
+
+sources:
+  - name: "Mada360 — Prezzi del visto 2026 (in francese)"
+    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
+  - name: "Liligo — Prezzo medio del volo Antananarivo–Nosy Be (in francese)"
+    url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
+
+faq:
+  - q: "Che budget per 15 giorni in Madagascar?"
+    a: "[Risposta da preparare con le agenzie partner, con tre livelli di comfort.]"
+  - q: "Conviene portare euro?"
+    a: "Sì, gli euro in contanti sono comodi per il cambio sul posto. Tienine una riserva nel caso un bancomat non funzioni."
