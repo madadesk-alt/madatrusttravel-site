@@ -13,21 +13,27 @@ top:
   subtitle: "sélection de la rédaction"
   items:
     - title: "L'allée des Baobabs"
+      page: destinations/morondava
       text: "Au coucher du soleil, près de Morondava."
     - title: "Les Tsingy de Bemaraha"
+      page: destinations/tsingy-de-bemaraha
       text: "Passerelles et forêts de pierre."
     - title: "Les baleines à Sainte-Marie"
+      page: destinations/sainte-marie
       text: "En saison, depuis la côte Est."
     - title: "Le chant de l'indri"
+      page: destinations/andasibe
       text: "À l'aube, dans la forêt d'Andasibe."
     - title: "Les îles autour de Nosy Be"
       text: "Komba, Tanikely, Iranja."
       page: destinations/nosy-be
     - title: "Les canyons de l'Isalo"
+      page: destinations/isalo
       text: "Randonnée et piscines naturelles."
     - title: "La RN7"
       text: "Le grand classique, de Tana à Tuléar."
     - title: "La mer d'Émeraude"
+      page: destinations/diego-suarez
       text: "Lagon turquoise au large de Diego."
     - title: "Ranomafana"
       text: "Forêt humide et lémuriens."
@@ -42,18 +48,24 @@ regions:
         - name: "Nosy Be"
           page: destinations/nosy-be
         - name: "Diego-Suarez"
+          page: destinations/diego-suarez
         - name: "Mer d'Émeraude"
     - name: "Est"
       places:
         - name: "Sainte-Marie"
+          page: destinations/sainte-marie
         - name: "Andasibe"
+          page: destinations/andasibe
     - name: "Ouest"
       places:
         - name: "Morondava"
+          page: destinations/morondava
         - name: "Tsingy de Bemaraha"
+          page: destinations/tsingy-de-bemaraha
     - name: "Sud"
       places:
         - name: "Isalo"
+          page: destinations/isalo
         - name: "Tuléar"
         - name: "Ifaty"
         - name: "Fort-Dauphin"
@@ -67,11 +79,15 @@ prep:
   title: "L'essentiel avant de partir"
   items:
     - title: "Visa et formalités"
+      page: preparer/visa
       verified: "[DATE]"
     - title: "Santé et paludisme"
+      page: preparer/sante
       verified: "[DATE]"
     - title: "Meilleure saison"
+      page: preparer/meilleure-saison
     - title: "Budget"
+      page: preparer/budget
       verified: "[DATE]"
     - title: "Argent et change"
     - title: "Vols et transports"
@@ -86,8 +102,10 @@ favourites:
       page: destinations/nosy-be
       text: "[Avis de la rédaction en deux lignes, avec ce qu'on aime et ce qu'on aime moins.]"
     - name: "Isalo"
+      page: destinations/isalo
       text: "[Avis de la rédaction en deux lignes.]"
     - name: "Sainte-Marie"
+      page: destinations/sainte-marie
       text: "[Avis de la rédaction en deux lignes.]"
 
 tips:
