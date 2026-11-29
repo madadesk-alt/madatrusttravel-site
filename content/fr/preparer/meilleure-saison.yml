@@ -1,0 +1,75 @@
+template: article
+name: "Meilleure saison"
+title: "Quand partir à Madagascar ? Saisons, région par région | MadaTrust Travel"
+description: "Saison sèche, saison des pluies, cyclones, baleines : la meilleure période pour partir à Madagascar selon les régions et vos envies."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+intro: "Madagascar est dans l'hémisphère sud : les saisons y sont inversées par rapport à l'Europe. En règle générale, la saison sèche va d'avril à octobre et la saison des pluies de novembre à mars. Mais l'île est immense et le climat change beaucoup d'une région à l'autre."
+warning: "De janvier à mars surtout, des cyclones peuvent toucher l'île et couper routes et pistes. En novembre 2026, France Diplomatie a appelé à la vigilance face à un épisode El Niño de forte intensité : suivez les alertes avant et pendant le voyage."
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Meilleure période"
+    value: "D'avril-mai à octobre (saison sèche)"
+  - label: "Saison des pluies"
+    value: "De novembre à mars"
+  - label: "Risque cyclonique"
+    value: "Surtout de janvier à mars"
+  - label: "Haute saison"
+    value: "Juillet-août : réservez tôt"
+  - label: "Baleines à bosse"
+    value: "De juillet à septembre, côte Est"
+
+sections:
+  - heading: "Région par région"
+    table:
+      head: ["Région", "Meilleure période", "À savoir"]
+      rows:
+        - ["Hautes Terres (Tana, Antsirabe, RN7)", "Mai à septembre", "Nuits fraîches, voire froides en juin-août."]
+        - ["Ouest (Morondava, Tsingy)", "Mai à octobre", "Pistes souvent impraticables en saison des pluies."]
+        - ["Sud (Isalo, Tuléar, Ifaty)", "Avril à novembre", "La région la plus sèche ; très chaude en été austral."]
+        - ["Est (Sainte-Marie, Andasibe)", "Septembre à décembre [À VÉRIFIER]", "Il peut pleuvoir toute l'année ; pluies possibles en juin-août."]
+        - ["Nord (Diego, Nosy Be)", "Mai à novembre", "Vents forts à Diego en saison sèche."]
+  - heading: "Saison par saison"
+    paragraphs:
+      - "Avril à juin : fin des pluies, paysages verts, peu de monde et températures agréables. Une très bonne période, même si certaines pistes de l'Ouest peuvent encore être difficiles en avril."
+      - "Juillet et août : haute saison. Le temps est sec, les nuits fraîches sur les Hautes Terres. Les vacances européennes remplissent les hôtels : réservez plusieurs mois à l'avance."
+      - "Septembre à novembre : il fait plus chaud, la nature redémarre et la fréquentation baisse. Une excellente période pour la faune."
+      - "Décembre à mars : saison chaude et humide, période cyclonique. Certaines régions deviennent difficiles d'accès, mais les prix sont plus bas."
+  - heading: "Selon vos envies"
+    bullets:
+      - "Baleines à bosse : de juillet à septembre à Sainte-Marie, jusqu'en octobre-novembre autour de Nosy Be."
+      - "Tsingy de Bemaraha : de mai à octobre, quand les pistes sont praticables."
+      - "Randonnée dans l'Isalo et sur la RN7 : d'avril à juin et en septembre-octobre, avant les grosses chaleurs."
+      - "Plage et plongée dans le Nord-Ouest : d'avril à novembre."
+
+tips:
+  - kind: bonplan
+    text: "Mai, juin, septembre et octobre offrent souvent le meilleur équilibre entre météo, fréquentation et prix."
+  - kind: avoid
+    text: "Prévoir un circuit dans l'Ouest en pleine saison des pluies : les pistes vers les Tsingy deviennent impraticables."
+
+related:
+  - destinations/nosy-be
+  - destinations/tsingy-de-bemaraha
+  - destinations/sainte-marie
+  - preparer/budget
+
+sources:
+  - name: "France Diplomatie — Conseils aux voyageurs, Madagascar"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "France Diplomatie — Alerte El Niño (novembre 2026)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/phenomene-meteorologique-el-nino-appel-a-la-vigilance-51"
+
+faq:
+  - q: "Quel est le meilleur mois pour partir à Madagascar ?"
+    a: "Il n'y en a pas qu'un. Mai, juin, septembre et octobre sont souvent les plus équilibrés. Juillet-août sont très beaux mais plus fréquentés."
+  - q: "Peut-on partir pendant la saison des pluies ?"
+    a: "Oui, en choisissant bien ses régions. Évitez l'Ouest, préférez un séjour simple, et gardez de la souplesse en cas de cyclone."
+  - q: "Fait-il froid à Madagascar ?"
+    a: "Sur les Hautes Terres, les nuits de juin à août peuvent être froides. Prévoyez une polaire, même pour un voyage sous les tropiques."
