@@ -42,7 +42,8 @@ h2 { font-size: 44px; font-weight: 800; }
 /* En-tête */
 .topbar { background: var(--forest); color: #E9EFE9; font-family: var(--cond); font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; }
 .topbar-in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding-top: 8px; padding-bottom: 8px; }
-.langs { display: flex; gap: 12px; }
+.langs { display: flex; align-items: center; gap: 12px; }
+.langs .globe { flex: 0 0 auto; }
 .langs a { color: #E9EFE9; }
 .langs [aria-current] { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .site-header { border-bottom: 3px solid var(--forest); }
@@ -180,3 +181,17 @@ h2 { font-size: 44px; font-weight: 800; }
 .data th, .data td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .data thead th { font-family: var(--cond); font-weight: 700; font-size: 15px; text-transform: uppercase; color: var(--laterite-dark); }
 .data tbody th { font-weight: 600; }
+
+/* Formulaire de devis */
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.quote-form { display: flex; flex-direction: column; gap: 12px; }
+.quote-form label { display: flex; flex-direction: column; gap: 5px; font-family: var(--cond); font-size: 16px; text-transform: uppercase; }
+.quote-form input, .quote-form textarea { font: inherit; font-family: var(--serif); font-size: 16px; text-transform: none; padding: 11px; border-radius: 6px; border: 0; min-height: 44px; width: 100%; }
+.quote-form .consent { flex-direction: row; align-items: flex-start; gap: 10px; font-family: var(--serif); font-size: 14px; text-transform: none; line-height: 1.45; }
+.quote-form .consent input { width: 20px; min-height: 20px; height: 20px; margin-top: 2px; flex: 0 0 auto; }
+.quote .quote-form-full { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; gap: 14px 18px; }
+@media (max-width: 700px) { .quote .quote-form-full { grid-template-columns: minmax(0, 1fr); } }
+.quote-form-full .wide { grid-column: 1 / -1; }
+.quote-page { padding: 28px; margin-bottom: 64px; }
+.steps-list { margin: 0 0 12px; padding-left: 20px; }
+.steps-list li { margin: 6px 0; }
