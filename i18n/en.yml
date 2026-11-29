@@ -64,6 +64,21 @@ form:
   email_ph: you@example.com
   submit: Get the best offer
   soon: Quote form coming soon.
+  name: Full name
+  phone: Phone or WhatsApp (optional)
+  country: Country of residence (optional)
+  destination: Places you'd like to visit
+  destination_ph: e.g. Nosy Be, RN7, Tsingy…
+  length: Length of stay
+  length_ph: e.g. 15 days
+  consent: "I agree that my details may be used to prepare my quote and shared with the licensed local agencies consulted."
+  noscript: "Please enable JavaScript to send the form, or email us directly."
+  error_title: Your request could not be sent
+  error_1: "Check your email address and tick the consent box, then try again."
+  error_2: "Too many requests from your connection in a short time. Please try again in an hour."
+  error_3: "A technical problem prevented sending. Please try again in a few minutes."
+  privacy_title: Your data
+  privacy_text: "Your details are only used to prepare your quote. They are shared only with the agencies consulted for your trip, and never sold."
 footer_about: The practical guide to Madagascar, and a negotiated-quote service with licensed local agencies.
 footer_cols:
   - { title: Plan, links: Visa · Health · Seasons · Budget }
