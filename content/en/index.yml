@@ -1,0 +1,99 @@
+template: home
+title: "MadaTrust Travel — the practical guide to Madagascar"
+description: "Visas, health, seasons, budget, destinations and itineraries in Madagascar, with information checked on the ground. Negotiated quotes from licensed local agencies."
+
+hero:
+  kicker: "The practical guide to the Red Island"
+  title: "Madagascar"
+  search_placeholder: "A region, a park, an idea… (e.g. whales, Isalo)"
+  photo_note: "Real photo to come — Avenue of the Baobabs"
+
+top:
+  title: "10 experiences not to miss"
+  subtitle: "chosen by our editors"
+  items:
+    - title: "The Avenue of the Baobabs"
+      text: "At sunset, near Morondava."
+    - title: "The Tsingy de Bemaraha"
+      text: "Rope bridges and stone forests."
+    - title: "Whales off Sainte-Marie"
+      text: "In season, on the east coast."
+    - title: "The call of the indri"
+      text: "At dawn, in the Andasibe forest."
+    - title: "The islands around Nosy Be"
+      text: "Komba, Tanikely, Iranja."
+      page: destinations/nosy-be
+    - title: "The canyons of Isalo"
+      text: "Hiking and natural pools."
+    - title: "The RN7"
+      text: "The great classic, from Tana to Tuléar."
+    - title: "The Emerald Sea"
+      text: "A turquoise lagoon off Diego."
+    - title: "Ranomafana"
+      text: "Rainforest and lemurs."
+    - title: "The markets of Tana"
+      text: "A first taste of Malagasy life."
+
+regions:
+  title: "Destinations by region"
+  items:
+    - name: "North"
+      places:
+        - name: "Nosy Be"
+          page: destinations/nosy-be
+        - name: "Diego-Suarez"
+        - name: "Emerald Sea"
+    - name: "East"
+      places:
+        - name: "Sainte-Marie"
+        - name: "Andasibe"
+    - name: "West"
+      places:
+        - name: "Morondava"
+        - name: "Tsingy de Bemaraha"
+    - name: "South"
+      places:
+        - name: "Isalo"
+        - name: "Tuléar"
+        - name: "Ifaty"
+        - name: "Fort-Dauphin"
+    - name: "Highlands"
+      places:
+        - name: "Antananarivo"
+        - name: "Ranomafana"
+        - name: "The RN7"
+
+prep:
+  title: "Before you go"
+  items:
+    - title: "Visas and entry"
+      verified: "[DATE]"
+    - title: "Health and malaria"
+      verified: "[DATE]"
+    - title: "Best time to visit"
+    - title: "Budget"
+      verified: "[DATE]"
+    - title: "Money and exchange"
+    - title: "Flights and transport"
+    - title: "Safety"
+      verified: "[DATE]"
+    - title: "What to pack"
+
+favourites:
+  title: "Our favourites"
+  items:
+    - name: "Nosy Be"
+      page: destinations/nosy-be
+      text: "[Two-line editors' view: what we love and what we like less.]"
+    - name: "Isalo"
+      text: "[Two-line editors' view.]"
+    - name: "Sainte-Marie"
+      text: "[Two-line editors' view.]"
+
+tips:
+  - kind: bonplan
+    text: "[Checked local tip — e.g. a quieter season with better prices, a transport tip.]"
+  - kind: avoid
+    text: "[Common trap — e.g. roads impassable in the rainy season.]"
+  - kind: fady
+    text: "[A local taboo to know and respect, depending on the region.]"
