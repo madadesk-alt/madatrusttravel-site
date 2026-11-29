@@ -1,8 +1,9 @@
 {% extends "base.html" %}
 {% block content %}
 <section class="wrap pt">
-<div class="hero">
-<p class="photo-note photo-note-tr">{{ page.hero.photo_note }}</p>
+{% set ph = photos.get("index") %}
+<div class="hero{{ ' has-photo' if ph }}">
+{% if ph %}{% with ph = ph, eager = true, sizes = "(max-width: 1240px) 100vw, 1200px" %}{% include "photo.html" %}{% endwith %}{% else %}<p class="photo-note photo-note-tr">{{ page.hero.photo_note }}</p>{% endif %}
 <p class="kicker">{{ page.hero.kicker }}</p>
 <h1 class="hero-title">{{ page.hero.title }}</h1>
 <form class="search" role="search" action="#" onsubmit="return false">
@@ -51,7 +52,8 @@
 {% for c in page.favourites['items'] %}
 {% set url = link(lang, c.page) if c.page else None %}
 {% set inner %}
-<div class="card-photo"><span class="badge">{% include "heart.svg" %}{{ t.favourite }}</span><span class="photo-note">{{ t.photo_todo }}</span></div>
+{% set ph = photos.get(c.page) if c.page else None %}
+<div class="card-photo{{ ' has-photo' if ph }}">{% if ph %}{% with ph = ph, eager = false, sizes = "(max-width: 700px) 100vw, 400px", nocredit = true %}{% include "photo.html" %}{% endwith %}{% endif %}<span class="badge">{% include "heart.svg" %}{{ t.favourite }}</span>{% if not ph %}<span class="photo-note">{{ t.photo_todo }}</span>{% endif %}</div>
 <div class="card-body"><span class="card-title">{{ c.name }}</span><span><strong>{{ t.our_view }}</strong> {{ c.text }}</span></div>
 {% endset %}
 {% if url %}<a class="card" href="{{ url }}">{{ inner }}</a>{% else %}<div class="card">{{ inner }}</div>{% endif %}
