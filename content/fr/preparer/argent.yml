@@ -1,0 +1,67 @@
+template: article
+name: "Argent et change"
+title: "Argent à Madagascar : ariary, change, carte bancaire et distributeurs | MadaTrust"
+description: "L'ariary, où changer ses euros, distributeurs et cartes bancaires, combien prévoir en espèces et les règles de sortie des devises à Madagascar."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+intro: "La monnaie de Madagascar est l'ariary (MGA). Elle n'est pas convertible : on ne peut ni l'acheter avant de partir, ni la revendre facilement au retour. Sur place, l'argent liquide reste roi dès que l'on quitte Tana et les grands sites touristiques. Voici comment s'organiser."
+warning: "À la sortie du territoire, la douane limite les espèces en devises à 1 000 euros par personne, sauf attestation de change délivrée par une banque. Gardez vos bordereaux de change et ne transportez pas de grosses sommes."
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Monnaie"
+    value: "Ariary (MGA), non convertible"
+  - label: "Taux indicatif"
+    value: "Environ 5 000 ariary pour 1 euro en 2026, variable"
+  - label: "Où changer"
+    value: "Banques et bureaux de change, dont l'aéroport d'Ivato"
+  - label: "Distributeurs"
+    value: "Dans les grandes villes, surtout pour la carte Visa"
+  - label: "Sortie de devises"
+    value: "1 000 € en espèces maximum sans attestation de change"
+
+sections:
+  - heading: "Changer ses euros"
+    paragraphs:
+      - "Emportez des euros en espèces, en billets récents et en bon état : ils se changent partout dans les banques et les bureaux de change. À l'arrivée, l'aéroport d'Ivato dispose de bureaux de change et de distributeurs, pratiques pour les premiers jours même si le taux n'y est pas toujours le meilleur."
+      - "Le taux de l'ariary bouge souvent : début 2026, l'euro valait un peu moins ou un peu plus de 5 000 ariary selon les semaines. Consultez le taux du jour avant de changer, et ne changez jamais dans la rue : les arnaques au faux taux ou aux faux billets existent."
+    bullets:
+      - "Changez par petites sommes au fil du voyage : l'ariary ne se revend pas facilement au retour."
+      - "Gardez les bordereaux de change : ils peuvent être demandés à la douane au départ."
+      - "Les billets d'ariary sont nombreux et encombrants : prévoyez une pochette dédiée."
+  - heading: "Carte bancaire et distributeurs"
+    paragraphs:
+      - "Les distributeurs des grandes banques (BNI, BOA, BFV-SG, BMOI) se trouvent à Tana, dans les villes moyennes et dans les pôles touristiques comme Nosy Be, Diego-Suarez, Tamatave ou Tuléar. La carte Visa est la mieux acceptée ; la Mastercard l'est moins. Le montant par retrait est plafonné et des frais s'ajoutent à ceux de votre banque."
+      - "Hors de ces villes, la carte devient rare : en brousse, dans les petits villages et souvent dans les parcs, on paie en espèces. Retirez avant de partir vers les régions isolées."
+    bullets:
+      - "Prévenez votre banque de votre voyage et vérifiez vos plafonds de retrait à l'étranger."
+      - "Emportez deux cartes, si possible de réseaux différents, rangées séparément."
+      - "Si un terminal propose de payer en euros plutôt qu'en ariary, refusez : le taux appliqué est en général moins bon."
+  - heading: "Combien prévoir en espèces ?"
+    paragraphs:
+      - "Si votre circuit est réservé auprès d'une agence, l'essentiel (hébergement, véhicule, guide) est déjà payé. Prévoyez alors des espèces pour les repas non inclus, les entrées de parcs et les guides locaux selon ce qui est compris, les pourboires et les achats d'artisanat. Demandez à l'agence ce qui reste à votre charge sur place pour estimer la somme."
+      - "Les pourboires sont courants pour les guides, les chauffeurs et les porteurs. Le montant d'usage est à demander à votre agence. [À VÉRIFIER : montants indicatifs]"
+
+tips:
+  - kind: bonplan
+    text: "Gardez quelques billets d'euros de petite valeur pour les imprévus : ils se changent facilement et servent de réserve si un distributeur est en panne."
+  - kind: avoid
+    text: "Partir en brousse sans espèces en comptant sur la carte bancaire : les distributeurs y sont rares et les coupures de réseau fréquentes."
+
+related:
+  - preparer/budget
+  - preparer/securite
+  - preparer/visa
+
+sources:
+  - name: "Newsmada — rappel de la Douane sur la sortie des devises (1 000 euros sans attestation)"
+    url: "https://newsmada.com/?p=170498"
+  - name: "L'Express de Madagascar via AllAfrica — taux de l'euro en ariary, février 2026"
+    url: "https://fr.allafrica.com/stories/202602250257.html"
+  - name: "France Diplomatie — Madagascar, informations utiles"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"

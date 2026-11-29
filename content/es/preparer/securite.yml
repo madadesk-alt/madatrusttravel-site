@@ -1,0 +1,70 @@
+template: article
+name: "Seguridad"
+title: "Seguridad en Madagascar: consejos oficiales y buenos hábitos | MadaTrust"
+description: "Nivel de alerta, zonas y situaciones de riesgo, circulación nocturna, robos y estafas: los consejos de seguridad para viajar a Madagascar."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+intro: "La gran mayoría de los viajes a Madagascar transcurren sin incidentes, sobre todo cuando se organizan con una agencia local y un conductor. Unas pocas reglas sencillas reducen mucho los riesgos. Esta página resume los consejos oficiales: consulte siempre la ficha actualizada de su ministerio (en España, las recomendaciones de viaje del Ministerio de Asuntos Exteriores) antes de salir."
+warning: "Según France Diplomatie (actualización del 10 de marzo de 2026), todo el territorio está en «vigilancia reforzada». La situación puede cambiar: compruebe los consejos oficiales antes y durante el viaje, e inscríbase en el Registro de Viajeros si es español."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Nivel oficial (Francia)"
+    value: "Vigilancia reforzada en todo el territorio"
+  - label: "Regla n.º 1"
+    value: "No circular de noche por las carreteras nacionales"
+  - label: "En la ciudad"
+    value: "Hurtos frecuentes, sobre todo en Tana"
+  - label: "Excursiones aisladas"
+    value: "Siempre con una agencia o un guía oficial"
+  - label: "Seguro"
+    value: "Repatriación sanitaria imprescindible"
+
+sections:
+  - heading: "Los consejos oficiales"
+    paragraphs:
+      - "France Diplomatie sitúa todo el país en vigilancia reforzada. Desaconseja aventurarse solo, sin una estructura de acompañamiento como una agencia de viajes, en regiones y lugares aislados, así como cualquier acampada libre no organizada por un operador autorizado."
+      - "Tras las manifestaciones de finales de septiembre de 2025 que llevaron a un cambio de régimen, el ministerio constata una vuelta a la calma en Tana y en provincias, aunque invita a mantenerse informado, en especial en torno al aniversario del 25 de septiembre."
+  - heading: "En la carretera"
+    paragraphs:
+      - "Se desaconseja encarecidamente circular de noche por las carreteras nacionales: obstáculos sin señalizar, vehículos sin luces y riesgo de agresión. Los accidentes de tráfico son uno de los principales peligros del país. Viajar con un conductor experimentado y a velocidad razonable es la mejor protección."
+  - heading: "En la ciudad y en el día a día"
+    paragraphs:
+      - "En Tana como en otros lugares, la pequeña delincuencia se dirige a los visitantes: tirones y carteristas entre la multitud. France Diplomatie cita en particular el mercado de Analakely, la avenida de la Independencia y las escaleras que suben al Rova."
+    bullets:
+      - "No salga a pie de noche; elija un taxi recomendado por su hotel."
+      - "Lleve el teléfono, el dinero y los documentos fuera de la vista, y deje joyas y objetos de valor en el hotel."
+      - "En los vuelos, lleve los objetos de valor en el equipaje de mano: se señalan robos en el equipaje facturado en Ivato."
+      - "Haga copias de sus documentos, guardadas aparte o en línea."
+  - heading: "Senderismo, parques y excursiones"
+    paragraphs:
+      - "En los parques nacionales el guía local es obligatorio y también es una garantía de seguridad. Para las excursiones alrededor de Diego-Suarez, como la Montagne d'Ambre o la Montagne des Français, France Diplomatie pide recurrir siempre a un guía oficial."
+  - heading: "Salud, electricidad e imprevistos"
+    paragraphs:
+      - "Madagascar sufre con regularidad cortes de agua y electricidad: compruebe que su alojamiento tiene generador o reserva de agua, y lleve una linterna frontal. Los servicios de emergencia son limitados fuera de las grandes ciudades: un seguro que cubra la repatriación sanitaria es imprescindible."
+
+tips:
+  - kind: bonplan
+    text: "Guarde en el teléfono los números de su agencia, su conductor y su embajada, y comparta su programa con una persona cercana."
+  - kind: avoid
+    text: "Hacer senderismo solo o acampar sin un operador autorizado en una zona aislada: es exactamente lo que desaconsejan las autoridades."
+
+related:
+  - preparer/sante
+  - preparer/transports
+  - preparer/visa
+
+sources:
+  - name: "France Diplomatie — Madagascar, seguridad (actualización del 10/03/2026)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-securite"
+  - name: "France Diplomatie — Madagascar, última hora"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "France Diplomatie — Madagascar, información útil"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"
+  - name: "Embajada de Francia en Madagascar — seguridad"
+    url: "https://mg.diplomatie.gouv.fr/securite-0"

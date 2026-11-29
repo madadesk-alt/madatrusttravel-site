@@ -15,7 +15,9 @@
 {% for alt in alternates if alt.code == langs[0].code %}
 <link rel="alternate" hreflang="x-default" href="{{ config.site_url }}{{ alt.url }}">
 {% endfor %}
-<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/static/favicon.ico" sizes="any">
+<link rel="icon" href="/static/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/static/logo-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -36,7 +38,7 @@
 
 <header class="site-header"><div class="wrap header-in">
 <a class="logo" href="{{ link(lang, 'index') }}">
-<svg width="36" height="36" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#1F3D2B"/><path d="M17 7 C12 13 11 19 17 27 C23 19 22 13 17 7 Z" fill="#B5532B"/></svg>
+<img class="logo-img" src="/static/logo.webp" width="60" height="60" alt="">
 <span>MadaTrust <em>Travel</em></span>
 </a>
 <nav class="mainnav" aria-label="{{ t.menu }}">

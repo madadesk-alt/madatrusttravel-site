@@ -1,0 +1,71 @@
+template: article
+name: "What to pack"
+title: "What to pack for Madagascar: the complete list | MadaTrust"
+description: "Clothes by region and season, shoes, health kit, electricity, documents: the list of what to take to Madagascar."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "In Madagascar you can feel cold in the morning in the highlands, hike in the rain at Andasibe and swim in the afternoon in Nosy Be. The ideal bag is light but versatile. As domestic flights often limit baggage weight, a soft, well-planned bag is better than a big hard suitcase."
+
+facts_title: "Key points"
+facts:
+  - label: "Clothes"
+    value: "Light, plus a warm layer and a rain jacket"
+  - label: "Shoes"
+    value: "Closed walking shoes and sandals"
+  - label: "Essentials"
+    value: "Insect repellent, sunscreen, head torch"
+  - label: "Electricity"
+    value: "220 V, usually European-style sockets"
+  - label: "Luggage"
+    value: "Soft bag, weight limits on domestic flights [TO CHECK: allowance]"
+
+sections:
+  - heading: "Clothes"
+    bullets:
+      - "Light, breathable clothes, with long sleeves for the evening (mosquitoes) and the sun."
+      - "A fleece or jumper: nights are cool in the highlands (Tana, Antsirabe, Ranomafana), especially from June to August."
+      - "A light rain jacket: it can rain all year round in the eastern rainforests."
+      - "Swimwear, a hat and sunglasses."
+      - "Modest clothing for visiting villages and sacred places."
+  - heading: "Shoes"
+    bullets:
+      - "Closed walking shoes, already broken in, essential for the parks, Isalo and the Tsingy."
+      - "Walking sandals or water shoes, for rivers, natural pools and boats."
+  - heading: "Health and hygiene"
+    paragraphs:
+      - "Prepare your first-aid kit with your doctor, according to your health and itinerary (see our Health page). At a minimum, think of:"
+    bullets:
+      - "An insect repellent that works in the tropics."
+      - "Sunscreen and lip balm."
+      - "Your personal medication, in sufficient quantity, in your hand luggage."
+      - "A water bottle and a way to purify water (tablets or a filter)."
+      - "Hand sanitiser and tissues."
+  - heading: "Useful gear"
+    bullets:
+      - "A head torch: for night walks and power cuts."
+      - "A plug adapter if your devices are not European standard, and a power bank."
+      - "Binoculars, to watch lemurs and birds."
+      - "A dry bag to protect your phone and documents on boat trips."
+      - "A mask and snorkel if you have them, for Nosy Be and Sainte-Marie."
+  - heading: "Documents and money"
+    bullets:
+      - "A passport valid for at least six months after your return [TO CHECK: current rule, see our Visa page]."
+      - "Proof of insurance including medical repatriation."
+      - "Paper and digital copies of your documents."
+      - "Euros in cash and two bank cards, kept separately (see our Money and exchange page)."
+
+tips:
+  - kind: bonplan
+    text: "Leave some room in your bag: Malagasy handicrafts (basketry, embroidery, spices, vanilla) are hard to resist."
+  - kind: avoid
+    text: "Bringing a big hard suitcase: it is awkward in 4x4s, dugout canoes and the small planes used on domestic flights."
+
+related:
+  - preparer/sante
+  - preparer/meilleure-saison
+  - preparer/argent

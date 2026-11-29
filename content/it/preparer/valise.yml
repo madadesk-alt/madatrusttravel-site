@@ -1,0 +1,71 @@
+template: article
+name: "La valigia"
+title: "Cosa mettere in valigia per il Madagascar: la lista completa | MadaTrust"
+description: "Abbigliamento secondo le regioni e la stagione, scarpe, kit sanitario, elettricità, documenti: la lista di cosa portare in Madagascar."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+intro: "In Madagascar si può avere freddo al mattino sugli altipiani, camminare sotto la pioggia ad Andasibe e fare il bagno il pomeriggio a Nosy Be. La valigia ideale è leggera ma versatile. Poiché i voli interni limitano spesso il peso dei bagagli, meglio una sacca morbida e ben pensata che una grande valigia rigida."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Abbigliamento"
+    value: "Leggero, più uno strato caldo e un impermeabile"
+  - label: "Scarpe"
+    value: "Scarpe da trekking chiuse e sandali"
+  - label: "Indispensabili"
+    value: "Repellente, crema solare, lampada frontale"
+  - label: "Elettricità"
+    value: "220 V, prese di tipo europeo in genere"
+  - label: "Bagaglio"
+    value: "Sacca morbida, peso limitato sui voli interni [DA VERIFICARE: franchigia]"
+
+sections:
+  - heading: "Abbigliamento"
+    bullets:
+      - "Capi leggeri e traspiranti, a maniche lunghe per la sera (zanzare) e il sole."
+      - "Un pile o un maglione: le notti sono fresche sugli altipiani (Tana, Antsirabe, Ranomafana), soprattutto da giugno ad agosto."
+      - "Una giacca impermeabile leggera: nelle foreste pluviali dell'Est può piovere tutto l'anno."
+      - "Costume da bagno, cappello e occhiali da sole."
+      - "Un abbigliamento coprente per visitare villaggi e luoghi sacri."
+  - heading: "Scarpe"
+    bullets:
+      - "Scarpe da trekking chiuse e già rodate, indispensabili per i parchi, l'Isalo e gli Tsingy."
+      - "Sandali da trekking o scarpe da scoglio, per fiumi, piscine naturali e barche."
+  - heading: "Salute e igiene"
+    paragraphs:
+      - "Il kit sanitario va preparato con il vostro medico, in base alla salute e all'itinerario (vedi la nostra pagina Salute). Come minimo, pensate a:"
+    bullets:
+      - "Un repellente antizanzare efficace ai tropici."
+      - "Crema solare e burrocacao."
+      - "I vostri farmaci personali, in quantità sufficiente, nel bagaglio a mano."
+      - "Una borraccia e un sistema per potabilizzare l'acqua (pastiglie o filtro)."
+      - "Gel igienizzante e fazzoletti."
+  - heading: "Attrezzatura utile"
+    bullets:
+      - "Una lampada frontale: per le passeggiate notturne e le interruzioni di corrente."
+      - "Un adattatore se i vostri apparecchi non sono a norma europea, e una batteria esterna."
+      - "Un binocolo, per osservare lemuri e uccelli."
+      - "Una sacca stagna per proteggere telefono e documenti nelle uscite in barca."
+      - "Maschera e boccaglio se li avete, per Nosy Be e Sainte-Marie."
+  - heading: "Documenti e denaro"
+    bullets:
+      - "Passaporto valido almeno sei mesi dopo il ritorno [DA VERIFICARE: regola in vigore, vedi la nostra pagina Visto]."
+      - "Attestato di assicurazione con rimpatrio sanitario."
+      - "Copie cartacee e digitali dei documenti."
+      - "Euro in contanti e due carte, conservati separatamente (vedi la nostra pagina Denaro e cambio)."
+
+tips:
+  - kind: bonplan
+    text: "Lasciate spazio in valigia: l'artigianato malgascio (cesteria, ricami, spezie, vaniglia) è una tentazione a cui si resiste raramente."
+  - kind: avoid
+    text: "Portare una grande valigia rigida: è scomoda nei 4x4, nelle piroghe e sui piccoli aerei dei voli interni."
+
+related:
+  - preparer/sante
+  - preparer/meilleure-saison
+  - preparer/argent

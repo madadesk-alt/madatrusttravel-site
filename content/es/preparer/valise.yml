@@ -1,0 +1,71 @@
+template: article
+name: "La maleta"
+title: "Qué llevar en la maleta a Madagascar: la lista completa | MadaTrust"
+description: "Ropa según la región y la temporada, calzado, botiquín, electricidad, documentos: la lista de lo que hay que llevar a Madagascar."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+intro: "En Madagascar se puede pasar frío por la mañana en las tierras altas, caminar bajo la lluvia en Andasibe y bañarse por la tarde en Nosy Be. La maleta ideal es ligera pero versátil. Como los vuelos internos suelen limitar el peso del equipaje, mejor una bolsa flexible y bien pensada que una maleta grande y rígida."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Ropa"
+    value: "Ligera, más una capa de abrigo y un chubasquero"
+  - label: "Calzado"
+    value: "Zapatillas de montaña cerradas y sandalias"
+  - label: "Imprescindibles"
+    value: "Repelente, crema solar, linterna frontal"
+  - label: "Electricidad"
+    value: "220 V, enchufes de tipo europeo en general"
+  - label: "Equipaje"
+    value: "Bolsa flexible, peso limitado en vuelos internos [POR VERIFICAR: franquicia]"
+
+sections:
+  - heading: "Ropa"
+    bullets:
+      - "Prendas ligeras y transpirables, de manga larga para la noche (mosquitos) y el sol."
+      - "Un forro polar o un jersey: las noches son frescas en las tierras altas (Tana, Antsirabe, Ranomafana), sobre todo de junio a agosto."
+      - "Un chubasquero ligero: en los bosques húmedos del Este puede llover todo el año."
+      - "Bañador, sombrero y gafas de sol."
+      - "Ropa que cubra para visitar pueblos y lugares sagrados."
+  - heading: "Calzado"
+    bullets:
+      - "Zapatillas o botas de montaña cerradas y ya usadas, imprescindibles para los parques, el Isalo y los Tsingy."
+      - "Sandalias de trekking o escarpines, para ríos, piscinas naturales y barcos."
+  - heading: "Salud e higiene"
+    paragraphs:
+      - "El botiquín debe prepararse con su médico, según su salud y su itinerario (vea nuestra página Salud). Como mínimo, piense en:"
+    bullets:
+      - "Un repelente de mosquitos eficaz en el trópico."
+      - "Crema solar y bálsamo labial."
+      - "Su medicación personal, en cantidad suficiente, en el equipaje de mano."
+      - "Una cantimplora y un medio para potabilizar el agua (pastillas o filtro)."
+      - "Gel hidroalcohólico y pañuelos."
+  - heading: "Material útil"
+    bullets:
+      - "Una linterna frontal: para los paseos nocturnos y los cortes de luz."
+      - "Un adaptador si sus aparatos no son de norma europea, y una batería externa."
+      - "Prismáticos, para observar lémures y aves."
+      - "Una bolsa estanca para proteger el teléfono y los documentos en las salidas en barco."
+      - "Gafas y tubo si los tiene, para Nosy Be y Sainte-Marie."
+  - heading: "Documentos y dinero"
+    bullets:
+      - "Pasaporte válido al menos seis meses después de la vuelta [POR VERIFICAR: norma vigente, vea nuestra página Visado]."
+      - "Certificado del seguro con repatriación sanitaria."
+      - "Copias en papel y digitales de sus documentos."
+      - "Euros en efectivo y dos tarjetas, guardados por separado (vea nuestra página Dinero y cambio)."
+
+tips:
+  - kind: bonplan
+    text: "Deje sitio en la maleta: la artesanía malgache (cestería, bordados, especias, vainilla) es una tentación difícil de resistir."
+  - kind: avoid
+    text: "Llevar una maleta grande y rígida: es incómoda en los 4x4, en las piraguas y en los pequeños aviones de los vuelos internos."
+
+related:
+  - preparer/sante
+  - preparer/meilleure-saison
+  - preparer/argent

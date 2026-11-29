@@ -1,0 +1,70 @@
+template: article
+name: "Safety"
+title: "Safety in Madagascar: official advice and good habits | MadaTrust"
+description: "Alert level, risky areas and situations, night driving, theft and scams: safety advice for travelling in Madagascar."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "The vast majority of trips to Madagascar go smoothly, especially when organised with a local agency and a driver. A few simple rules greatly reduce the risks. This page summarises official advice; always check your own government's up-to-date travel advice before you leave."
+warning: "According to France Diplomatie (update of 10 March 2026), the whole country is under 'heightened vigilance'. The situation can change: check official advice before and during your trip, and register with your embassy's travel alert service."
+
+facts_title: "Key points"
+facts:
+  - label: "Official level (France)"
+    value: "Heightened vigilance across the country"
+  - label: "Rule no. 1"
+    value: "Do not travel on national roads at night"
+  - label: "In towns"
+    value: "Pickpocketing is common, especially in Tana"
+  - label: "Remote excursions"
+    value: "Always with an agency or an official guide"
+  - label: "Insurance"
+    value: "Medical repatriation cover is essential"
+
+sections:
+  - heading: "Official advice"
+    paragraphs:
+      - "France Diplomatie places the whole country under heightened vigilance. It advises against venturing alone, without a support structure such as a travel agency, into isolated regions and places, and against any wild camping not organised by a licensed operator."
+      - "After the protests of late September 2025 that led to a change of regime, the ministry notes a return to calm in Tana and the provinces, while advising travellers to stay informed, particularly around the 25 September anniversary."
+  - heading: "On the road"
+    paragraphs:
+      - "Travelling on national roads at night is strongly discouraged: unmarked obstacles, vehicles without lights and the risk of attack. Road accidents are one of the main dangers in the country. Travelling with an experienced driver at reasonable speeds is the best protection."
+  - heading: "In towns and day to day"
+    paragraphs:
+      - "In Tana as elsewhere, petty crime targets visitors: bag snatching and pickpockets in crowds. France Diplomatie mentions in particular Analakely market, Avenue de l'Indépendance and the steps leading up to the Rova."
+    bullets:
+      - "Do not walk around at night; take a taxi recommended by your hotel."
+      - "Keep your phone, money and documents out of sight, and leave jewellery and valuables at the hotel."
+      - "Keep valuables in your hand luggage on flights: thefts from checked baggage are reported at Ivato."
+      - "Make copies of your documents, stored separately or online."
+  - heading: "Hikes, parks and excursions"
+    paragraphs:
+      - "In national parks, a local guide is compulsory and also a safety measure. For hikes around Diego-Suarez, such as Montagne d'Ambre or Montagne des Français, France Diplomatie asks visitors to always use an official guide."
+  - heading: "Health, electricity and the unexpected"
+    paragraphs:
+      - "Madagascar regularly experiences water and power cuts: check that your accommodation has a generator or water reserve, and bring a head torch. Emergency services are limited outside the main towns: insurance covering medical repatriation is essential."
+
+tips:
+  - kind: bonplan
+    text: "Save the numbers of your agency, your driver and your embassy in your phone, and share your itinerary with someone close to you."
+  - kind: avoid
+    text: "Hiking alone or camping without a licensed operator in an isolated area: this is exactly what the authorities advise against."
+
+related:
+  - preparer/sante
+  - preparer/transports
+  - preparer/visa
+
+sources:
+  - name: "France Diplomatie — Madagascar, safety (update of 10/03/2026)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-securite"
+  - name: "France Diplomatie — Madagascar, latest news"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "France Diplomatie — Madagascar, useful information"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"
+  - name: "French Embassy in Madagascar — safety"
+    url: "https://mg.diplomatie.gouv.fr/securite-0"

@@ -1,5 +1,5 @@
 template: home
-title: "MadaTrust Travel — le guide pratique de Madagascar"
+title: "MadaTrust — le guide pratique de Madagascar"
 description: "Visa, santé, saisons, budget, destinations et itinéraires à Madagascar, avec des infos vérifiées sur place. Devis négociés auprès d'agences locales agréées."
 
 hero:
@@ -90,10 +90,14 @@ prep:
       page: preparer/budget
       verified: "[DATE]"
     - title: "Argent et change"
+      page: preparer/argent
     - title: "Vols et transports"
+      page: preparer/transports
     - title: "Sécurité"
+      page: preparer/securite
       verified: "[DATE]"
     - title: "La valise"
+      page: preparer/valise
 
 favourites:
   title: "Nos coups de cœur"

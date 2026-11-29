@@ -1,0 +1,71 @@
+template: article
+name: "Flights and transport"
+title: "Getting to and around Madagascar: flights, domestic flights, roads | MadaTrust"
+description: "Direct and connecting flights to Antananarivo, domestic flights, car with driver, taxi-brousse and boats: how to travel in Madagascar."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "Madagascar is bigger than France and its roads are slow. Choosing the right flights and the right way to get around makes all the difference: it decides how many stops are realistic on your trip."
+warning: "France Diplomatie strongly advises against travelling on national roads at night. Plan journeys so that you arrive before dark."
+
+facts_title: "Key points"
+facts:
+  - label: "Main airport"
+    value: "Antananarivo-Ivato (TNR)"
+  - label: "Direct flight from Paris"
+    value: "About 10.5 to 11 hours"
+  - label: "National airline"
+    value: "Madagascar Airlines, taking back the Air Madagascar name in late 2026"
+  - label: "Getting around"
+    value: "Car with driver recommended, domestic flights for long distances"
+  - label: "Avoid"
+    value: "Driving at night"
+
+sections:
+  - heading: "Getting to Madagascar"
+    paragraphs:
+      - "Air France flies direct from Paris-Charles de Gaulle to Antananarivo several times a week, in just over 10 hours. Corsair also serves Antananarivo from Paris-Orly [TO CHECK: direct or with a stop, depending on the season]."
+      - "With one stop, there are many options: Air Austral via Réunion, Air Mauritius via Mauritius, Ethiopian Airlines via Addis Ababa, Kenya Airways via Nairobi, Turkish Airlines via Istanbul or Emirates via Dubai. Compare total journey time and connections, especially if you are continuing on a domestic flight."
+    bullets:
+      - "Book early for July–August and the Christmas holidays, the busiest periods."
+      - "Keep valuables in your hand luggage: France Diplomatie reports thefts from checked baggage at Ivato."
+  - heading: "Domestic flights"
+    paragraphs:
+      - "The national airline, Madagascar Airlines, operates most domestic flights from Tana, including to Nosy Be, Diego-Suarez, Sainte-Marie, Morondava, Tuléar and Fort-Dauphin. It is due to take back its former name, Air Madagascar, from 31 October 2026. Flights usually last 1 to 2 hours and save one or two days on the road."
+      - "The fleet is small: schedules change often, sometimes the day before. Always leave a margin, especially a night in Tana before your international flight."
+  - heading: "Getting around by road"
+    paragraphs:
+      - "The most comfortable and safest option is a car with a driver, booked through a licensed agency: the driver knows the roads, the state of the tracks and the best stops. In the west and for the Tsingy, a 4x4 is essential."
+      - "The taxi-brousse, a shared minibus, is how Malagasy people travel: very cheap, but slow, often overcrowded and not very safe over long distances. It suits seasoned travellers for short journeys."
+    bullets:
+      - "Allow plenty of time: 200 km can take half a day or more depending on the road."
+      - "Seat belts are compulsory."
+      - "In the rainy season, some tracks become impassable: check before setting off."
+  - heading: "Boats"
+    paragraphs:
+      - "Boats are used for the islands (Nosy Be, Sainte-Marie) and some coastal areas. Never board an overloaded boat or one without life jackets, and postpone the trip if the sea is rough."
+
+tips:
+  - kind: bonplan
+    text: "For a first trip, combine one or two domestic flights with a car and driver: you save whole days without missing the scenery along the road."
+  - kind: avoid
+    text: "Booking a domestic flight and an international flight on the same day: a delay or schedule change is enough to make you miss your flight home."
+
+related:
+  - itineraires
+  - preparer/securite
+  - preparer/meilleure-saison
+
+sources:
+  - name: "France Diplomatie — Madagascar travel advice (night driving, transport)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "France Diplomatie — Madagascar, useful information (baggage at Ivato)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"
+  - name: "Air Journal — Madagascar Airlines becomes Air Madagascar again (September 2026)"
+    url: "https://www.air-journal.fr/2026-09-15-madagascar-airlines-redevient-air-madagascar-moroni-relancee-la-reunion-marseille-et-guangzhou-dans-le-viseur-5277496.html"
+  - name: "Air France — flights to Antananarivo"
+    url: "https://wwws.airfrance.fr/fr-fr/vols-pour-antananarivo"

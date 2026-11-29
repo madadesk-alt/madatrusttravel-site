@@ -1,0 +1,71 @@
+template: article
+name: "Vuelos y transporte"
+title: "Llegar a Madagascar y moverse por el país: vuelos, vuelos internos, carretera | MadaTrust"
+description: "Vuelos directos y con escala a Antananarivo, vuelos internos, coche con conductor, taxi-brousse y barcos: cómo viajar por Madagascar."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+intro: "Madagascar es más grande que Francia y sus carreteras son lentas. Elegir bien los vuelos y el modo de transporte en destino lo cambia todo: es lo que decide cuántas etapas son realistas en su viaje."
+warning: "France Diplomatie desaconseja firmemente circular de noche por las carreteras nacionales. Organice los trayectos para llegar antes del anochecer."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Aeropuerto principal"
+    value: "Antananarivo-Ivato (TNR)"
+  - label: "Vuelo directo desde París"
+    value: "Unas 10 h 30 a 11 h"
+  - label: "Compañía nacional"
+    value: "Madagascar Airlines, que recupera el nombre Air Madagascar a finales de 2026"
+  - label: "En destino"
+    value: "Coche con conductor recomendado, vuelos internos para largas distancias"
+  - label: "A evitar"
+    value: "Circular de noche"
+
+sections:
+  - heading: "Llegar a Madagascar"
+    paragraphs:
+      - "Air France une París-Charles de Gaulle con Antananarivo en vuelo directo varias veces por semana, en poco más de 10 horas. Corsair también vuela a Antananarivo desde París-Orly [POR VERIFICAR: vuelo directo o con escala según la temporada]."
+      - "Con una escala hay muchas opciones: Air Austral vía La Reunión, Air Mauritius vía Mauricio, Ethiopian Airlines vía Adís Abeba, Kenya Airways vía Nairobi, Turkish Airlines vía Estambul o Emirates vía Dubái. Desde España, lo habitual es volar con escala en París, Estambul, Dubái o Adís Abeba. Compare la duración total y las conexiones, sobre todo si enlaza con un vuelo interno."
+    bullets:
+      - "Reserve pronto para julio-agosto y las fiestas de fin de año, los periodos más solicitados."
+      - "Lleve los objetos de valor en el equipaje de mano: France Diplomatie señala robos en el equipaje facturado en Ivato."
+  - heading: "Los vuelos internos"
+    paragraphs:
+      - "La compañía nacional, Madagascar Airlines, opera la mayoría de los vuelos internos desde Tana, en particular a Nosy Be, Diego-Suarez, Sainte-Marie, Morondava, Tuléar y Fort-Dauphin. Debe recuperar su antiguo nombre, Air Madagascar, a partir del 31 de octubre de 2026. Los vuelos duran en general entre 1 y 2 horas y ahorran uno o dos días de carretera."
+      - "La flota es reducida: los horarios cambian a menudo, a veces la víspera. Deje siempre margen, en especial una noche en Tana antes del vuelo internacional."
+  - heading: "Moverse por carretera"
+    paragraphs:
+      - "La opción más cómoda y segura es el coche con conductor, reservado con una agencia autorizada: el conductor conoce las carreteras, el estado de las pistas y las mejores etapas. En el Oeste y para los Tsingy, un 4x4 es imprescindible."
+      - "El taxi-brousse, minibús compartido, es el transporte de los malgaches: muy barato, pero lento, a menudo abarrotado y poco seguro en largas distancias. Conviene a viajeros curtidos para trayectos cortos."
+    bullets:
+      - "Calcule con holgura: 200 km pueden llevar medio día o más según la carretera."
+      - "El cinturón de seguridad es obligatorio."
+      - "En la temporada de lluvias algunas pistas se vuelven impracticables: infórmese antes de salir."
+  - heading: "Los barcos"
+    paragraphs:
+      - "Los barcos se usan para las islas (Nosy Be, Sainte-Marie) y algunas costas. No suba nunca a una embarcación sobrecargada o sin chalecos salvavidas, y aplace la salida si el mar está agitado."
+
+tips:
+  - kind: bonplan
+    text: "Para un primer viaje, combine uno o dos vuelos internos con el coche con conductor: ganará días enteros sin renunciar a los paisajes de la carretera."
+  - kind: avoid
+    text: "Programar un vuelo interno y uno internacional el mismo día: basta un retraso o un cambio de horario para perder el vuelo de regreso."
+
+related:
+  - itineraires
+  - preparer/securite
+  - preparer/meilleure-saison
+
+sources:
+  - name: "France Diplomatie — consejos a los viajeros para Madagascar (circulación nocturna, transportes)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "France Diplomatie — Madagascar, información útil (equipaje en Ivato)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"
+  - name: "Air Journal — Madagascar Airlines vuelve a ser Air Madagascar (septiembre de 2026)"
+    url: "https://www.air-journal.fr/2026-09-15-madagascar-airlines-redevient-air-madagascar-moroni-relancee-la-reunion-marseille-et-guangzhou-dans-le-viseur-5277496.html"
+  - name: "Air France — vuelos a Antananarivo"
+    url: "https://wwws.airfrance.fr/fr-fr/vols-pour-antananarivo"
