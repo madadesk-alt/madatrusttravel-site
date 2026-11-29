@@ -1,0 +1,76 @@
+template: destination
+name: "Sainte-Marie"
+title: "Sainte-Marie (Nosy Boraha) — baleines, plages, que voir | MadaTrust Travel"
+description: "Guide pratique de l'île Sainte-Marie : baleines à bosse, île aux Nattes, cimetière des pirates, quand partir et comment y aller."
+favourite: true
+photo_note: "Photo réelle à fournir — lagon de l'île aux Nattes ou saut de baleine"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "L'Est"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Sainte-Marie au meilleur prix"
+
+verdict: "Une longue île étroite au large de la côte Est, avec ses cocotiers, ses lagons et une ambiance tranquille. De juillet à septembre, les baleines à bosse viennent s'y reproduire et mettre bas : un spectacle inoubliable. [Avis de la rédaction à compléter avec notre vécu.]"
+likes:
+  - "L'observation des baleines en saison"
+  - "L'île aux Nattes et son lagon"
+  - "Le rythme lent de l'île, à vélo ou à scooter"
+dislikes:
+  - "Une météo plus capricieuse que sur la côte Ouest"
+  - "[Point faible vérifié sur place]"
+
+sights:
+  - name: "Les baleines à bosse"
+    must: true
+    text: "Sorties en mer de juillet à septembre, avec des opérateurs qui respectent les règles d'approche."
+  - name: "Île aux Nattes"
+    must: true
+    text: "Petite île sans voiture à la pointe sud, à quelques minutes en pirogue."
+  - name: "Cimetière des pirates"
+    text: "Près d'Ambodifotatra, souvenir de l'époque où l'île servait de repaire."
+  - name: "Ambodifotatra"
+    text: "Le chef-lieu de l'île : marché, port et église ancienne."
+  - name: "Piscine naturelle d'Ambodiatafana"
+    text: "Bassins rocheux sur la côte nord-est. [À VÉRIFIER : accès et conditions.]"
+
+tips:
+  - kind: bonplan
+    text: "Réservez la sortie baleines dès l'arrivée en haute saison et choisissez un opérateur qui respecte les distances d'approche."
+  - kind: avoid
+    text: "[Piège à signaler, vérifié sur place.]"
+
+calendar:
+  - label: "Baleines à bosse"
+    months: [0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 0, 0]
+  - label: "Temps le plus sec"
+    months: [0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1]
+calendar_note: "Risque cyclonique de janvier à mars. Périodes de temps sec à confirmer avec l'agence."
+
+getting_there:
+  - how: "En avion depuis Tana"
+    text: "vols intérieurs vers l'aérodrome de Sainte-Marie. Durée et fréquences : [À VÉRIFIER]."
+  - how: "Par la route et le bateau"
+    text: "route jusqu'à Soanierana-Ivongo, puis traversée en bateau. Durées et conditions de mer : [À VÉRIFIER]."
+
+facts:
+  - label: "Combien de jours"
+    value: "3 à 5 jours"
+  - label: "Meilleure période"
+    value: "Juillet à septembre pour les baleines"
+  - label: "Se déplacer"
+    value: "Vélo, scooter, tuk-tuk [À VÉRIFIER]"
+  - label: "Budget"
+    value: "[€ par jour et par personne]"
+
+related:
+  - destinations/andasibe
+  - preparer/meilleure-saison
+  - destinations/nosy-be
+
+faq:
+  - q: "Quand voir les baleines à Sainte-Marie ?"
+    a: "De juillet à septembre, avec un pic en juillet-août selon les années."
+  - q: "Combien de jours rester à Sainte-Marie ?"
+    a: "Trois à cinq jours permettent de voir les baleines en saison, l'île aux Nattes et de profiter des plages."
