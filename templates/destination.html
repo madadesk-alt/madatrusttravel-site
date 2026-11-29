@@ -29,8 +29,9 @@
 <div>
 <div class="section-head"><h2>{{ t.see_do }}</h2></div>
 <div class="sights">
+{% set longs = data.get("sights_" ~ lang, {}).get(key, []) %}
 {% for s in page.sights %}
-<div class="sight"><span class="sight-name">{{ s.name }}</span>{% if s.must %}<span class="must">★ {{ t.must_see }}</span>{% endif %}<span class="muted sight-text">{{ s.text }}</span></div>
+<div class="sight"><span class="sight-name">{{ s.name }}</span>{% if s.must %}<span class="must">★ {{ t.must_see }}</span>{% endif %}<span class="muted sight-text">{{ longs[loop.index0] if longs | length > loop.index0 else s.text }}</span></div>
 {% endfor %}
 </div>
 </div>
