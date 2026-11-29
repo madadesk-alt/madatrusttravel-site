@@ -1,0 +1,76 @@
+template: article
+name: "Visas and entry"
+title: "Madagascar visa 2026: prices, e-visa, passport | MadaTrust Travel"
+description: "Visa requirement, e-visa prices since February 2026, passport rules, processing times and traps to avoid when entering Madagascar."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "A visa is required for every tourist stay in Madagascar, even for a few days. You can apply online before you travel (e-visa) or get it on arrival at the airport. Prices went up in February 2026."
+warning: "Only use the Malagasy government's official portal. Some intermediary websites charge much more for the same visa. [Exact address of the official portal to confirm before publication.]"
+
+facts_title: "Key points"
+facts:
+  - label: "Visa"
+    value: "Required for every tourist stay"
+  - label: "Maximum stay"
+    value: "90 days"
+  - label: "E-visa price"
+    value: "From €30 (15 days) to €50 (90 days)"
+  - label: "Processing time"
+    value: "48 to 72 hours; apply at least 7 days before departure"
+  - label: "Passport"
+    value: "Valid for at least 6 months, with blank pages"
+
+sections:
+  - heading: "Prices since February 2026"
+    paragraphs:
+      - "The Malagasy government revised tourist visa prices on 16 February 2026. The 15-day visa, long priced at €10, now costs €30."
+    table:
+      head: ["Length of stay", "Price"]
+      rows:
+        - ["Up to 15 days", "€30"]
+        - ["16 to 30 days", "€35"]
+        - ["31 to 60 days", "€40"]
+        - ["61 to 90 days", "€50"]
+  - heading: "E-visa or visa on arrival?"
+    paragraphs:
+      - "The e-visa is requested online and saves you the queue at the airport desk. It is the simplest option."
+      - "A visa on arrival is still available at the international airports (Antananarivo, Nosy Be). Allow time on arrival and bring the exact amount in cash. [TO CHECK: price charged at the desk for stays under 15 days.]"
+  - heading: "Documents to prepare"
+    bullets:
+      - "A passport valid for at least 6 months. To be safe, count 6 months after your return date, with at least two blank pages."
+      - "A return or onward ticket."
+      - "For the e-visa: a digital ID photo and a bank card for payment."
+      - "The address of your first accommodation."
+  - heading: "Extending your stay"
+    paragraphs:
+      - "A tourist visa cannot be converted into a long-stay visa. An extension can be requested locally from the immigration service in Antananarivo. [TO CHECK: current conditions and cost.]"
+
+tips:
+  - kind: bonplan
+    text: "Apply for the e-visa one to two weeks before you leave and keep a printed copy with your passport."
+  - kind: avoid
+    text: "Websites that 'help' with the e-visa for a service fee. The official portal charges the base price."
+
+related:
+  - preparer/sante
+  - preparer/budget
+  - preparer/meilleure-saison
+
+sources:
+  - name: "France Diplomatie — Travel advice, Madagascar (in French)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Mada360 — Madagascar visa 2026, prices and e-visa (in French)"
+    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
+
+faq:
+  - q: "Do I need a visa for a one-week trip?"
+    a: "Yes. A visa is required from day one for any tourist stay. Since February 2026, the visa for up to 15 days costs €30."
+  - q: "How far in advance should I apply for the e-visa?"
+    a: "At least 7 days before departure. Processing usually takes 48 to 72 hours."
+  - q: "Are the rules the same if I land in Nosy Be?"
+    a: "Yes, the same rules apply whatever your airport of arrival."
