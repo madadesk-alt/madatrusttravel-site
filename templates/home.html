@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt">
+<div class="hero">
+<p class="photo-note photo-note-tr">{{ page.hero.photo_note }}</p>
+<p class="kicker">{{ page.hero.kicker }}</p>
+<h1 class="hero-title">{{ page.hero.title }}</h1>
+<form class="search" role="search" action="#" onsubmit="return false">
+<label class="sr" for="q">{{ t.search_label }}</label>
+<input id="q" type="search" placeholder="{{ page.hero.search_placeholder }}">
+<button class="btn btn-dark" type="submit">{{ t.search_button }}</button>
+</form>
+</div>
+</section>
+
+<section class="wrap section">
+<div class="section-head"><h2>{{ page.top.title }}</h2><span>{{ page.top.subtitle }}</span></div>
+<ol class="top-list">
+{% for item in page.top['items'] %}
+<li><span class="num">{{ loop.index }}</span><span><span class="item-title">{% if item.page and link(lang, item.page) %}<a href="{{ link(lang, item.page) }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</span><span class="muted">{{ item.text }}</span></span></li>
+{% endfor %}
+</ol>
+</section>
+
+<section class="wrap section split">
+<div class="split-main">
+<div class="section-head"><h2>{{ page.regions.title }}</h2></div>
+<div class="regions">
+{% for r in page.regions['items'] %}
+<div><p class="region-name">{{ r.name }}</p><ul class="plain">
+{% for d in r.places %}
+<li>{% if d.page and link(lang, d.page) %}<a href="{{ link(lang, d.page) }}">{{ d.name }}</a>{% else %}{{ d.name }}{% endif %}</li>
+{% endfor %}
+</ul></div>
+{% endfor %}
+</div>
+</div>
+<aside class="box split-side">
+<p class="box-title">{{ page.prep.title }}</p>
+<ul class="plain rows">
+{% for p in page.prep['items'] %}
+<li><span>{% if p.page and link(lang, p.page) %}<a href="{{ link(lang, p.page) }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>{% if p.verified %}<span class="small muted">{{ t.verified_on }} {{ p.verified }}</span>{% endif %}</li>
+{% endfor %}
+</ul>
+</aside>
+</section>
+
+<section class="wrap section">
+<div class="section-head"><h2>{{ page.favourites.title }}</h2></div>
+<div class="cards">
+{% for c in page.favourites['items'] %}
+{% set url = link(lang, c.page) if c.page else None %}
+{% set inner %}
+<div class="card-photo"><span class="badge">{% include "heart.svg" %}{{ t.favourite }}</span><span class="photo-note">{{ t.photo_todo }}</span></div>
+<div class="card-body"><span class="card-title">{{ c.name }}</span><span><strong>{{ t.our_view }}</strong> {{ c.text }}</span></div>
+{% endset %}
+{% if url %}<a class="card" href="{{ url }}">{{ inner }}</a>{% else %}<div class="card">{{ inner }}</div>{% endif %}
+{% endfor %}
+</div>
+</section>
+
+<section class="wrap section tips">
+{% for tip in page.tips %}
+<div class="tip tip-{{ tip.kind }}"><p class="tip-title">{{ t.tips[tip.kind] }}</p><p>{{ tip.text }}</p></div>
+{% endfor %}
+</section>
+
+<section class="wrap section">
+<div class="box box-strong service">
+<div><p class="kicker">{{ t.service_kicker }}</p><h2 class="h2-plain">{{ t.service_title }}</h2></div>
+<div class="steps">
+{% for s in t.service_steps %}
+<div><span class="step-num">{{ loop.index }}</span><span class="step-title">{{ s.title }}</span><span class="muted">{{ s.text }}</span></div>
+{% endfor %}
+</div>
+<p class="legal">{{ t.legal_long }}</p>
+</div>
+</section>
+
+<section class="wrap section"><div class="placeholder">{{ t.reviews_placeholder }}</div></section>
+{% endblock %}
