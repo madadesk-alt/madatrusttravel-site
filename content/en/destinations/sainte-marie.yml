@@ -1,0 +1,76 @@
+template: destination
+name: "Sainte-Marie"
+title: "Sainte-Marie (Nosy Boraha) — whales, beaches, what to see | MadaTrust Travel"
+description: "Practical guide to Sainte-Marie island: humpback whales, Île aux Nattes, the pirate cemetery, when to go and how to get there."
+favourite: true
+photo_note: "Real photo to come — Île aux Nattes lagoon or a breaching whale"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "The East"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Sainte-Marie at the best price"
+
+verdict: "A long, narrow island off the east coast, with coconut palms, lagoons and a relaxed pace. From July to September, humpback whales come here to mate and give birth: an unforgettable sight. [Editors' view to complete from our own experience.]"
+likes:
+  - "Whale watching in season"
+  - "Île aux Nattes and its lagoon"
+  - "The slow pace of the island, by bike or scooter"
+dislikes:
+  - "More changeable weather than on the west coast"
+  - "[Downside checked on the ground]"
+
+sights:
+  - name: "Humpback whales"
+    must: true
+    text: "Boat trips from July to September, with operators who follow the approach rules."
+  - name: "Île aux Nattes"
+    must: true
+    text: "A small car-free island at the southern tip, a few minutes away by dugout canoe."
+  - name: "Pirate cemetery"
+    text: "Near Ambodifotatra, a reminder of the days when the island was a pirate hideout."
+  - name: "Ambodifotatra"
+    text: "The island's main town: market, harbour and an old church."
+  - name: "Ambodiatafana natural pool"
+    text: "Rock pools on the north-east coast. [TO CHECK: access and conditions.]"
+
+tips:
+  - kind: bonplan
+    text: "Book your whale-watching trip as soon as you arrive in high season, and choose an operator that respects approach distances."
+  - kind: avoid
+    text: "[Trap to flag, checked on the ground.]"
+
+calendar:
+  - label: "Humpback whales"
+    months: [0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 0, 0]
+  - label: "Driest weather"
+    months: [0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1]
+calendar_note: "Cyclone risk from January to March. Dry-weather months to confirm with the agency."
+
+getting_there:
+  - how: "By air from Tana"
+    text: "domestic flights to Sainte-Marie airfield. Flight time and frequency: [TO CHECK]."
+  - how: "By road and boat"
+    text: "road to Soanierana-Ivongo, then a boat crossing. Times and sea conditions: [TO CHECK]."
+
+facts:
+  - label: "How long to stay"
+    value: "3 to 5 days"
+  - label: "Best time"
+    value: "July to September for whales"
+  - label: "Getting around"
+    value: "Bike, scooter, tuk-tuk [TO CHECK]"
+  - label: "Budget"
+    value: "[€ per day per person]"
+
+related:
+  - destinations/andasibe
+  - preparer/meilleure-saison
+  - destinations/nosy-be
+
+faq:
+  - q: "When can I see whales in Sainte-Marie?"
+    a: "From July to September, with a peak in July-August depending on the year."
+  - q: "How many days should I spend in Sainte-Marie?"
+    a: "Three to five days let you see the whales in season, visit Île aux Nattes and enjoy the beaches."
