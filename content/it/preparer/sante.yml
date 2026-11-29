@@ -1,0 +1,77 @@
+template: article
+name: "Salute e malaria"
+title: "Salute in Madagascar: vaccini, malaria, precauzioni | MadaTrust Travel"
+description: "Vaccini consigliati, prevenzione della malaria, acqua, rabbia e assicurazione: le precauzioni sanitarie prima di un viaggio in Madagascar."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+verified_on: "[DATA]"
+verified_by: "[NOME / PROFESSIONISTA SANITARIO]"
+intro: "Per la maggior parte dei viaggiatori il Madagascar non richiede vaccini obbligatori, ma alcune precauzioni sono indispensabili. La malaria è presente su tutta l'isola. Consulta un medico o un ambulatorio di medicina dei viaggi 4-6 settimane prima della partenza."
+warning: "Questa pagina offre indicazioni generali. Non sostituisce il parere di un medico: solo un professionista può adattare vaccini e profilassi alla tua salute, alla tua età e al tuo itinerario."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Vaccino obbligatorio"
+    value: "Febbre gialla, solo se arrivi da un paese a rischio"
+  - label: "Consigliato a tutti"
+    value: "Epatite A, più i vaccini di routine aggiornati"
+  - label: "Malaria"
+    value: "Presente su tutta l'isola, soprattutto sulle coste"
+  - label: "Visita medica"
+    value: "4-6 settimane prima della partenza"
+  - label: "Assicurazione"
+    value: "Assistenza e rimpatrio indispensabili"
+
+sections:
+  - heading: "I vaccini"
+    paragraphs:
+      - "Aggiorna i vaccini di routine (in particolare difterite, tetano, poliomielite e morbillo). L'Institut Pasteur raccomanda inoltre il vaccino contro l'epatite A a tutti i viaggiatori."
+      - "Altri vaccini possono essere consigliati secondo la durata e il tipo di viaggio: febbre tifoide, epatite B, rabbia. Deciderà il tuo medico."
+      - "Il certificato di vaccinazione contro la febbre gialla è richiesto solo ai viaggiatori dai 9 mesi in su che arrivano da un paese dove la malattia circola, anche dopo un transito di oltre 12 ore in tale paese."
+  - heading: "La malaria"
+    paragraphs:
+      - "La malaria è presente in tutto il paese, con un rischio più alto nelle zone costiere. Le zanzare che la trasmettono pungono soprattutto dal tramonto all'alba."
+      - "Spesso viene prescritta una profilassi: chiedi al tuo medico quale sia adatta al tuo viaggio."
+    bullets:
+      - "Dal tramonto: abiti lunghi e chiari, repellente cutaneo adatto alle zone tropicali."
+      - "Dormi sotto una zanzariera impregnata (si trova anche sul posto)."
+      - "Qualsiasi febbre durante il viaggio o nei mesi successivi al rientro richiede una visita rapida, segnalando il soggiorno in Madagascar."
+  - heading: "Acqua, cibo e piccoli rischi"
+    bullets:
+      - "Bevi acqua in bottiglia sigillata o trattata, senza ghiaccio di origine incerta."
+      - "Evita verdure crude e frutta non sbucciata fuori dai locali affidabili."
+      - "Non toccare gli animali, nemmeno i lemuri abituati ai turisti. In caso di morso o graffio, fatti visitare subito: l'Institut Pasteur de Madagascar ad Antananarivo è il riferimento, entro 48 ore."
+      - "Porta un kit di base: disinfettante, cerotti, antidiarroico, sali reidratanti, crema solare."
+  - heading: "Curarsi sul posto"
+    paragraphs:
+      - "Le strutture sanitarie di buon livello si trovano soprattutto ad Antananarivo. Nelle zone rurali le cure possono essere molto lontane. Un'assicurazione con assistenza e rimpatrio è quindi indispensabile."
+
+tips:
+  - kind: bonplan
+    text: "Registra il tuo viaggio sul servizio della Farnesina (Dove siamo nel mondo) per ricevere gli avvisi durante il soggiorno."
+  - kind: avoid
+    text: "Partire senza assicurazione di rimpatrio: un'evacuazione sanitaria da una zona isolata costa moltissimo."
+
+related:
+  - preparer/visa
+  - preparer/meilleure-saison
+  - preparer/budget
+
+sources:
+  - name: "Institut Pasteur — Scheda paese Madagascar (in francese)"
+    url: "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar"
+  - name: "Institut Pasteur — Consigli sanitari ai viaggiatori (in francese)"
+    url: "https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/conseils-sante-aux-voyageurs-avant-pendant-et-apres-le-sejour"
+  - name: "France Diplomatie — Consigli ai viaggiatori, Madagascar (in francese)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+
+faq:
+  - q: "Ci sono vaccini obbligatori per il Madagascar?"
+    a: "No, per la maggior parte dei viaggiatori. Solo il certificato contro la febbre gialla è richiesto se arrivi da un paese a rischio."
+  - q: "Serve la profilassi antimalarica?"
+    a: "È spesso consigliata, perché la malaria è presente su tutta l'isola. La scelta spetta al tuo medico."
+  - q: "Negli Altipiani c'è la malaria?"
+    a: "Il rischio è più basso che sulle coste, ma un itinerario classico passa quasi sempre per zone a rischio. Proteggiti ovunque."
