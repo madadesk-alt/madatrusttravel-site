@@ -69,7 +69,8 @@ def main() -> None:
         code: {key: v[code].get("name", key) for key, v in pages.items() if code in v}
         for code in codes
     }
-    env.globals.update(config=config, langs=langs, link=link, titles=titles)
+    photos = load_yaml(ROOT / "photos.yml") if (ROOT / "photos.yml").exists() else {}
+    env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos)
 
     sitemap = []
     for key, versions in pages.items():
