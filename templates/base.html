@@ -21,8 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/site.css">
-<link rel="stylesheet" href="/static/photos.css">
+<link rel="stylesheet" href="{{ asset('site.css') }}">
+<link rel="stylesheet" href="{{ asset('photos.css') }}">
 </head>
 <body>
 <a class="skip" href="#contenu">{{ t.skip }}</a>
@@ -71,7 +71,7 @@
 </div>
 <div class="wrap footer-legal">{{ t.legal_short }}</div>
 </footer>
-<script src="/static/devis.js" defer></script>
-<script src="/static/gallery.js" defer></script>
+<script src="{{ asset('devis.js') }}" defer></script>
+<script src="{{ asset('gallery.js') }}" defer></script>
 </body>
 </html>
