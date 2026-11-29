@@ -1,0 +1,10 @@
+/* Photos */
+.has-photo { position: relative; overflow: hidden; border: 0; background: #2B3A30; isolation: isolate; }
+.ph-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.hero.has-photo::before, .dest-hero.has-photo::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(14,28,20,.82) 0%, rgba(14,28,20,.5) 40%, rgba(14,28,20,.12) 70%, rgba(14,28,20,0) 85%); }
+.has-photo .hero-title { color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+.has-photo .kicker { color: #FFDCC2; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
+.ph-credit { position: absolute; right: 10px; top: 10px; font-size: 12px; line-height: 1.3; color: #fff; background: rgba(14,28,20,.55); padding: 3px 8px; border-radius: 3px; }
+.card-photo.has-photo .ph-img { z-index: 0; }
+.card-photo.has-photo .badge { position: relative; z-index: 1; }
+.hero.has-photo, .dest-hero.has-photo { border: 0; }
