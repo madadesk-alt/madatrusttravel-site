@@ -13,21 +13,27 @@ top:
   subtitle: "scelte dalla redazione"
   items:
     - title: "Il viale dei Baobab"
+      page: destinations/morondava
       text: "Al tramonto, vicino a Morondava."
     - title: "Gli Tsingy di Bemaraha"
+      page: destinations/tsingy-de-bemaraha
       text: "Passerelle e foreste di pietra."
     - title: "Le balene a Sainte-Marie"
+      page: destinations/sainte-marie
       text: "In stagione, sulla costa orientale."
     - title: "Il canto dell'indri"
+      page: destinations/andasibe
       text: "All'alba, nella foresta di Andasibe."
     - title: "Le isole intorno a Nosy Be"
       text: "Komba, Tanikely, Iranja."
       page: destinations/nosy-be
     - title: "I canyon dell'Isalo"
+      page: destinations/isalo
       text: "Trekking e piscine naturali."
     - title: "La RN7"
       text: "Il grande classico, da Tana a Tuléar."
     - title: "Il mare di Smeraldo"
+      page: destinations/diego-suarez
       text: "Laguna turchese al largo di Diego."
     - title: "Ranomafana"
       text: "Foresta pluviale e lemuri."
@@ -42,18 +48,24 @@ regions:
         - name: "Nosy Be"
           page: destinations/nosy-be
         - name: "Diego-Suarez"
+          page: destinations/diego-suarez
         - name: "Mare di Smeraldo"
     - name: "Est"
       places:
         - name: "Sainte-Marie"
+          page: destinations/sainte-marie
         - name: "Andasibe"
+          page: destinations/andasibe
     - name: "Ovest"
       places:
         - name: "Morondava"
+          page: destinations/morondava
         - name: "Tsingy di Bemaraha"
+          page: destinations/tsingy-de-bemaraha
     - name: "Sud"
       places:
         - name: "Isalo"
+          page: destinations/isalo
         - name: "Tuléar"
         - name: "Ifaty"
         - name: "Fort-Dauphin"
@@ -67,11 +79,15 @@ prep:
   title: "L'essenziale prima di partire"
   items:
     - title: "Visto e formalità"
+      page: preparer/visa
       verified: "[DATA]"
     - title: "Salute e malaria"
+      page: preparer/sante
       verified: "[DATA]"
     - title: "Periodo migliore"
+      page: preparer/meilleure-saison
     - title: "Budget"
+      page: preparer/budget
       verified: "[DATA]"
     - title: "Denaro e cambio"
     - title: "Voli e trasporti"
@@ -86,8 +102,10 @@ favourites:
       page: destinations/nosy-be
       text: "[Parere della redazione in due righe: cosa ci piace e cosa meno.]"
     - name: "Isalo"
+      page: destinations/isalo
       text: "[Parere della redazione in due righe.]"
     - name: "Sainte-Marie"
+      page: destinations/sainte-marie
       text: "[Parere della redazione in due righe.]"
 
 tips:
