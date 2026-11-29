@@ -1,0 +1,60 @@
+# Photos du site : fichiers dans static/img/<fichier>-1600.webp et -800.webp
+# Clé = clé de la page (index pour l'accueil). Licence Unsplash : usage libre, crédit facultatif (affiché par courtoisie).
+index:
+  file: accueil
+  credit: "Yasmine Arfaoui / Unsplash"
+  alt:
+    fr: "L'allée des Baobabs au lever du soleil, près de Morondava"
+    en: "The Avenue of the Baobabs at sunrise, near Morondava"
+    it: "Il Viale dei Baobab all'alba, vicino a Morondava"
+    es: "La avenida de los Baobabs al amanecer, cerca de Morondava"
+destinations/morondava:
+  file: morondava
+  credit: "Rafael Peier / Unsplash"
+  alt:
+    fr: "Un 4x4 sur la piste de l'allée des Baobabs"
+    en: "A 4x4 on the dirt road of the Avenue of the Baobabs"
+    it: "Un fuoristrada sulla pista del Viale dei Baobab"
+    es: "Un todoterreno en la pista de la avenida de los Baobabs"
+destinations/tsingy-de-bemaraha:
+  file: tsingy
+  credit: "Rafael Peier / Unsplash"
+  alt:
+    fr: "Les aiguilles calcaires des Tsingy de Bemaraha et la forêt sèche"
+    en: "The limestone pinnacles of Tsingy de Bemaraha and the dry forest"
+    it: "I pinnacoli calcarei dello Tsingy de Bemaraha e la foresta secca"
+    es: "Las agujas calizas del Tsingy de Bemaraha y el bosque seco"
+destinations/isalo:
+  file: isalo
+  credit: "Falco Negenman / Unsplash"
+  position: "60% 62%"
+  alt:
+    fr: "La Fenêtre de l'Isalo, arche de grès au crépuscule"
+    en: "The Isalo Window, a sandstone arch at dusk"
+    it: "La Finestra dell'Isalo, arco di arenaria al tramonto"
+    es: "La Ventana del Isalo, arco de arenisca al atardecer"
+destinations/andasibe:
+  file: andasibe
+  credit: "Rafael Peier / Unsplash"
+  position: "55% 78%"
+  alt:
+    fr: "Un indri et son petit dans un arbre de la forêt d'Andasibe"
+    en: "An indri and its baby in a tree in the Andasibe forest"
+    it: "Un indri con il suo piccolo su un albero della foresta di Andasibe"
+    es: "Un indri con su cría en un árbol del bosque de Andasibe"
+destinations/nosy-be:
+  file: nosy-be
+  credit: "Stefano Intintoli / Unsplash"
+  alt:
+    fr: "Banc de sable et lagon turquoise dans l'archipel de Nosy Be"
+    en: "Sandbank and turquoise lagoon in the Nosy Be archipelago"
+    it: "Lingua di sabbia e laguna turchese nell'arcipelago di Nosy Be"
+    es: "Banco de arena y laguna turquesa en el archipiélago de Nosy Be"
+destinations/sainte-marie:
+  file: sainte-marie
+  credit: "Joanna Wieczorek / Unsplash"
+  alt:
+    fr: "Plage, pirogue et cocotiers sur la côte est de Madagascar"
+    en: "Beach, dugout canoe and palm trees on Madagascar's east coast"
+    it: "Spiaggia, piroga e palme sulla costa orientale del Madagascar"
+    es: "Playa, piragua y cocoteros en la costa este de Madagascar"
