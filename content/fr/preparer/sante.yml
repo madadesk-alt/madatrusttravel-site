@@ -1,0 +1,77 @@
+template: article
+name: "Santé et paludisme"
+title: "Santé à Madagascar : vaccins, paludisme, précautions | MadaTrust Travel"
+description: "Vaccins recommandés, prévention du paludisme, eau, rage et assurance : les précautions santé avant un voyage à Madagascar."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+verified_on: "[DATE]"
+verified_by: "[NOM / PROFESSIONNEL DE SANTÉ]"
+intro: "Madagascar ne demande pas de vaccin obligatoire pour la plupart des voyageurs, mais quelques précautions sont indispensables. Le paludisme est présent sur toute l'île. Consultez un médecin ou un centre de vaccinations internationales 4 à 6 semaines avant le départ."
+warning: "Cette page donne des repères généraux. Elle ne remplace pas l'avis d'un médecin : seul un professionnel peut adapter vaccins et traitement préventif à votre santé, votre âge et votre itinéraire."
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Vaccin obligatoire"
+    value: "Fièvre jaune, seulement si vous arrivez d'un pays à risque"
+  - label: "Vaccin recommandé à tous"
+    value: "Hépatite A, et mise à jour des vaccins habituels"
+  - label: "Paludisme"
+    value: "Présent sur toute l'île, surtout sur les côtes"
+  - label: "Consultation"
+    value: "4 à 6 semaines avant le départ"
+  - label: "Assurance"
+    value: "Assistance et rapatriement indispensables"
+
+sections:
+  - heading: "Les vaccins"
+    paragraphs:
+      - "Mettez à jour les vaccins du calendrier habituel (diphtérie, tétanos, poliomyélite, rougeole notamment). L'Institut Pasteur recommande aussi le vaccin contre l'hépatite A à tous les voyageurs."
+      - "D'autres vaccins peuvent être conseillés selon la durée du séjour et le type de voyage : fièvre typhoïde, hépatite B, rage. Votre médecin décidera."
+      - "Le certificat de vaccination contre la fièvre jaune n'est exigé que des voyageurs de 9 mois et plus arrivant d'un pays où la maladie circule, y compris après un transit de plus de 12 heures dans un tel pays."
+  - heading: "Le paludisme"
+    paragraphs:
+      - "Le paludisme sévit sur l'ensemble du territoire, avec un risque plus élevé dans les zones côtières. Les moustiques qui le transmettent piquent surtout du coucher du soleil à l'aube."
+      - "Un traitement préventif est souvent prescrit : demandez à votre médecin lequel convient à votre voyage."
+    bullets:
+      - "Dès le coucher du soleil : vêtements longs et clairs, répulsif cutané adapté aux zones tropicales."
+      - "Dormez sous une moustiquaire imprégnée (on en trouve aussi sur place)."
+      - "Toute fièvre pendant le voyage ou dans les mois qui suivent le retour doit faire consulter rapidement, en signalant le séjour à Madagascar."
+  - heading: "Eau, alimentation et petits risques"
+    bullets:
+      - "Buvez de l'eau en bouteille capsulée ou traitée, sans glaçons d'origine inconnue."
+      - "Évitez les crudités et les fruits non pelés hors des bonnes adresses."
+      - "Ne caressez pas les animaux, même les lémuriens habitués aux touristes. En cas de morsure ou de griffure, consultez sans attendre : l'Institut Pasteur de Madagascar à Antananarivo est la référence, dans les 48 heures."
+      - "Emportez une trousse de base : désinfectant, pansements, antidiarrhéique, solutés de réhydratation, crème solaire."
+  - heading: "Se soigner sur place"
+    paragraphs:
+      - "Les structures médicales de bon niveau sont concentrées à Antananarivo. En brousse, l'accès aux soins peut être très éloigné. Une assurance couvrant l'assistance et le rapatriement est donc indispensable."
+
+tips:
+  - kind: bonplan
+    text: "Inscrivez-vous sur le service gratuit Ariane (France Diplomatie) pour recevoir les alertes sanitaires et de sécurité pendant le séjour."
+  - kind: avoid
+    text: "Partir sans assurance rapatriement : une évacuation sanitaire depuis une région isolée coûte très cher."
+
+related:
+  - preparer/visa
+  - preparer/meilleure-saison
+  - preparer/budget
+
+sources:
+  - name: "Institut Pasteur — Fiche pays Madagascar"
+    url: "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar"
+  - name: "Institut Pasteur — Conseils santé aux voyageurs"
+    url: "https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/conseils-sante-aux-voyageurs-avant-pendant-et-apres-le-sejour"
+  - name: "France Diplomatie — Conseils aux voyageurs, Madagascar"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+
+faq:
+  - q: "Y a-t-il des vaccins obligatoires pour Madagascar ?"
+    a: "Non pour la plupart des voyageurs. Seul le certificat contre la fièvre jaune est exigé si vous arrivez d'un pays à risque."
+  - q: "Faut-il un traitement antipaludique ?"
+    a: "C'est souvent recommandé, car le paludisme est présent sur toute l'île. Le choix du traitement revient à votre médecin."
+  - q: "Les Hautes Terres sont-elles concernées par le paludisme ?"
+    a: "Le risque y est plus faible que sur les côtes, mais un itinéraire classique passe presque toujours par des zones à risque. Protégez-vous partout."
