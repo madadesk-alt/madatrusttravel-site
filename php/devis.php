@@ -8,7 +8,7 @@
  */
 
 // ---- Réglages -------------------------------------------------------------
-const DEST_EMAIL  = 'madadesk@gmail.com';            // qui reçoit les demandes
+const DEST_EMAIL  = 'contact@madatrusttravel.com';   // qui reçoit les demandes (webmail Hostinger)
 const FROM_EMAIL  = 'contact@madatrusttravel.com';   // expéditeur : boîte du site (Hostinger)
 const LANGS       = ['fr', 'en', 'it'];
 const MIN_SECONDS = 4;      // un humain met plus de 4 s à remplir le formulaire
