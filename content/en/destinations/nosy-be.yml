@@ -1,0 +1,119 @@
+template: destination
+name: "Nosy Be"
+title: "Nosy Be — what to see, how long to stay, where to sleep | MadaTrust Travel"
+description: "Practical guide to Nosy Be: what to see, when to go, how to get there, tested places to stay. Information checked on the ground."
+favourite: true
+photo_note: "Real photo to come — Andilana beach or the view from Mont Passot"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "The North"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Nosy Be at the best price"
+
+verdict: "The large island in the north-west and its archipelago: beaches, reefs and small lemur islands. The perfect place to end a tour with your feet in the water. [Editors' view to complete from our own experience.]"
+likes:
+  - "Boat trips to the neighbouring islands"
+  - "Diving and snorkelling"
+  - "Sunset from Mont Passot"
+dislikes:
+  - "[Downside checked on the ground]"
+  - "[Downside checked on the ground]"
+
+sights:
+  - name: "Lokobe Reserve"
+    must: true
+    text: "The island's last primary forest: lemurs, chameleons, access by dugout canoe."
+  - name: "Nosy Komba"
+    must: true
+    text: "The lemur island, with embroidery and local crafts."
+  - name: "Nosy Tanikely"
+    must: true
+    text: "Marine reserve: turtles and snorkelling."
+  - name: "Mont Passot"
+    text: "The highest point, overlooking crater lakes at sunset."
+  - name: "Nosy Iranja"
+    text: "Two islets joined by a sandbar at low tide."
+  - name: "Nosy Sakatia"
+    text: "Sea turtles and reefs, off the west coast."
+  - name: "Hell-Ville (Andoany)"
+    text: "Market, harbour and colonial houses."
+  - name: "Andilana beach"
+    text: "Wide beach in the north-west, easy swimming."
+
+tips:
+  - kind: bonplan
+    text: "[Local tip: e.g. share a boat for excursions.]"
+  - kind: avoid
+    text: "[Trap to flag, checked on the ground.]"
+
+# Calendar: 0 = not ideal, 1 = possible, 2 = best time, January to December
+calendar:
+  - label: "Dry season"
+    months: [0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0]
+  - label: "Humpback whales"
+    months: [0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 0]
+  - label: "Whale sharks"
+    months: [0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 1]
+  - label: "Diving"
+    months: [1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1]
+calendar_note: "Cyclone risk from November to April."
+
+addresses:
+  - category: "Where to stay"
+    items:
+      - price: "€"
+        name: "[Name of the place]"
+        zone: "Ambatoloaka"
+        text: "[Our view in one line, tested on [DATE].]"
+      - price: "€€"
+        name: "[Name of the place]"
+        zone: "Madirokely"
+        text: "[Our view in one line.]"
+      - price: "€€€"
+        name: "[Name of the place]"
+        zone: "Andilana"
+        text: "[Our view in one line.]"
+  - category: "Where to eat"
+    items:
+      - price: "€"
+        name: "[Name of the place]"
+        zone: "Hell-Ville"
+        text: "[Our view in one line.]"
+      - price: "€€"
+        name: "[Name of the place]"
+        zone: "Ambatoloaka"
+        text: "[Our view in one line.]"
+
+getting_there:
+  - how: "By air from Tana"
+    text: "flights to Fascene airport (NOS), about 1 h 45. Airline and frequency: [TO CHECK]."
+  - how: "From Europe"
+    text: "Nosy Be has an international airport. Direct seasonal flights: [TO CHECK]."
+  - how: "By road and boat"
+    text: "to Ankify, then a boat crossing. Times and conditions: [TO CHECK]."
+
+facts:
+  - label: "How long to stay"
+    value: "4 to 7 days"
+  - label: "Access"
+    value: "About 1 h 45 by air from Tana"
+  - label: "Best time"
+    value: "May to October (dry season)"
+  - label: "Budget"
+    value: "[€ per day per person]"
+  - label: "Getting around"
+    value: "[Taxi, scooter, boat — to complete]"
+  - label: "Health"
+    value: "[To be checked by a health professional]"
+
+faq:
+  - q: "Is Nosy Be enough to discover Madagascar?"
+    a: "[Answer to write and check]"
+  - q: "Do I need malaria prevention in Nosy Be?"
+    a: "[Answer to be checked by a health professional]"
+  - q: "Can I combine Nosy Be with Diego-Suarez?"
+    a: "[Answer to write and check]"
+  - q: "What budget should I plan for a week?"
+    a: "[Range to confirm with the agencies]"
