@@ -1,0 +1,63 @@
+template: destination
+name: "Morondava"
+title: "Morondava y la avenida de los Baobabs — qué ver | MadaTrust Travel"
+description: "Guía práctica de Morondava: la avenida de los Baobabs al atardecer, el bosque de Kirindy, cómo llegar y puerta de entrada a los Tsingy."
+favourite: false
+photo_note: "Foto real próximamente — avenida de los Baobabs al atardecer"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "El Oeste"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Morondava al mejor precio"
+
+verdict: "Una pequeña ciudad costera en el canal de Mozambique, conocida en todo el mundo por la cercana avenida de los Baobabs. Es también el punto de partida de las expediciones a los Tsingy de Bemaraha. [Opinión de la redacción por completar con nuestra experiencia.]"
+likes:
+  - "La avenida de los Baobabs al atardecer y al amanecer"
+  - "La fauna del bosque de Kirindy"
+  - "Los atardeceres en la playa"
+
+sights:
+  - name: "La avenida de los Baobabs"
+    must: true
+    text: "Una pista bordeada de baobabs gigantes, a unos veinte kilómetros al norte de la ciudad [POR VERIFICAR]. Mágica al amanecer y al atardecer."
+  - name: "Los Baobabs enamorados"
+    text: "Dos baobabs entrelazados, no lejos de la avenida."
+  - name: "Bosque de Kirindy"
+    must: true
+    text: "Bosque seco famoso por la fosa y los lémures, ideal para un paseo nocturno."
+  - name: "Belo-sur-Mer"
+    text: "Pueblo de pescadores y constructores de barcos tradicionales, al sur. [POR VERIFICAR: acceso.]"
+
+tips:
+  - kind: bonplan
+    text: "Ve a la avenida de los Baobabs al amanecer: la luz es tan bonita como al atardecer, con mucha menos gente."
+  - kind: avoid
+    text: "[Trampa a señalar, verificada sobre el terreno.]"
+
+getting_there:
+  - how: "En avión desde Tana"
+    text: "vuelos internos a Morondava. Duración y frecuencias: [POR VERIFICAR]."
+  - how: "Por carretera"
+    text: "desde Tana por Antsirabe y Miandrivazo, mejor en dos días con una parada. Duración: [POR VERIFICAR]."
+
+facts:
+  - label: "Cuántos días"
+    value: "2 a 3 días, más los Tsingy"
+  - label: "Mejor época"
+    value: "De mayo a octubre"
+  - label: "Combinar con"
+    value: "Tsingy de Bemaraha, Kirindy"
+  - label: "Presupuesto"
+    value: "[€ por día y por persona]"
+
+related:
+  - destinations/tsingy-de-bemaraha
+  - preparer/meilleure-saison
+
+faq:
+  - q: "¿Cuánto tiempo hace falta para la avenida de los Baobabs?"
+    a: "Basta medio día, idealmente al amanecer o al atardecer."
+  - q: "¿Se pueden combinar Morondava y los Tsingy?"
+    a: "Sí, es el circuito clásico del Oeste. Cuenta de cuatro a cinco días ida y vuelta desde Morondava, en temporada seca."
