@@ -1,0 +1,101 @@
+template: itinerary
+name: "El gran Oeste y Nosy Be en 15 días"
+title: "Madagascar en 15 días: Andasibe, Tsingy, baobabs y Nosy Be | MadaTrust Travel"
+description: "Itinerario de 15 días por Madagascar, día a día: los indris de Andasibe, la avenida de los Baobabs, Kirindy, los Tsingy de Bemaraha y el archipiélago de Nosy Be."
+kicker: "Itinerario · 15 días"
+photo: destinations/tsingy-de-bemaraha
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Itinerarios"
+    page: itineraires
+intro: "El viaje completo para una primera vez: la selva de Andasibe, el Oeste salvaje con los baobabs, Kirindy y los Tsingy de Bemaraha, y después unos días junto al mar en el archipiélago de Nosy Be. La parte de los Tsingy se hace en 4x4, por pistas que solo están abiertas en la estación seca."
+quote_title: "Este itinerario al mejor precio"
+facts:
+  - label: "Duración"
+    value: "15 días en destino"
+  - label: "Mejor época"
+    value: "De mayo a octubre (acceso a los Tsingy)"
+  - label: "Ritmo"
+    value: "Intenso, con largas jornadas de pista"
+  - label: "Transporte"
+    value: "Coche con conductor, 4x4 en el Oeste, vuelos internos, barco en Nosy Be"
+  - label: "Presupuesto"
+    value: "[Horquilla a confirmar con las agencias]"
+days:
+  - days: "1"
+    title: "Llegada a Antananarivo"
+    text: "Recibimiento en el aeropuerto e instalación. Descanso o primer contacto con la ciudad, según la hora de llegada."
+    night: "Antananarivo"
+  - days: "2-3"
+    title: "Andasibe y los indris"
+    page: destinations/andasibe
+    text: "Carretera hacia el este hasta Andasibe. Dos noches allí para el paseo nocturno, la reserva de Analamazaotra al amanecer, cuando cantan los indris, y el parque de Mantadia para los buenos caminantes."
+    night: "Andasibe (2 noches)"
+  - days: "4"
+    title: "Regreso a Tana"
+    text: "Carretera de vuelta a la capital. Tarde libre para los mercados o la ciudad alta."
+    night: "Antananarivo"
+  - days: "5"
+    title: "Vuelo a Morondava, atardecer en los baobabs"
+    page: destinations/morondava
+    text: "Vuelo interno a Morondava [POR VERIFICAR: días de vuelo]. Atardecer en la avenida de los Baobabs."
+    night: "Morondava"
+  - days: "6"
+    title: "El bosque de Kirindy"
+    page: destinations/morondava
+    text: "Pista hacia el norte, parada en los Baobabs enamorados y después el bosque de Kirindy: fosa y lémures de día, lémures ratón en el paseo nocturno."
+    night: "Kirindy"
+  - days: "7"
+    title: "En 4x4 hacia Bekopaka"
+    page: destinations/tsingy-de-bemaraha
+    text: "Larga jornada de pista hacia el norte, con dos cruces en transbordador, entre ellos el del Tsiribihina en Belo, hasta Bekopaka, al pie de los Tsingy [POR VERIFICAR: tiempo de carretera]."
+    night: "Bekopaka"
+  - days: "8"
+    title: "Los Grands Tsingy"
+    page: destinations/tsingy-de-bemaraha
+    text: "Un día en los Grands Tsingy, con arnés: pasarelas, escaleras, puentes colgantes y vistas sobre las agujas calizas. Una experiencia única, siempre que no tenga vértigo."
+    night: "Bekopaka"
+  - days: "9"
+    title: "Petits Tsingy y gargantas del Manambolo"
+    page: destinations/tsingy-de-bemaraha
+    text: "Mañana en los Petits Tsingy, más fáciles, y después descenso en piragua por las gargantas del Manambolo, entre acantilados, cuevas y antiguas tumbas."
+    night: "Bekopaka"
+  - days: "10"
+    title: "Regreso a Morondava"
+    page: destinations/morondava
+    text: "Vuelta por la misma pista. Si el horario lo permite, último atardecer en la avenida de los Baobabs."
+    night: "Morondava"
+  - days: "11"
+    title: "Vuelo a Nosy Be"
+    page: destinations/nosy-be
+    text: "Vuelo a Nosy Be, normalmente con escala en Tana [POR VERIFICAR: conexiones]. Instalación junto al mar y resto del día libre."
+    night: "Nosy Be"
+  - days: "12"
+    title: "La reserva de Lokobe"
+    page: destinations/nosy-be
+    text: "En piragua hasta el último bosque primario de la isla: lémures negros, camaleones pantera y geckos cola de hoja, y después almuerzo en un pueblo de pescadores."
+    night: "Nosy Be"
+  - days: "13"
+    title: "Nosy Komba y Nosy Tanikely"
+    page: destinations/nosy-be
+    text: "Excursión en barco: los lémures y los bordados de Nosy Komba, y después snorkel con tortugas en la reserva marina de Nosy Tanikely."
+    night: "Nosy Be"
+  - days: "14"
+    title: "Nosy Iranja o día libre"
+    page: destinations/nosy-be
+    text: "Excursión en barco a Nosy Iranja y su banco de arena, o descanso en la playa de Andilana. Atardecer desde el Mont Passot."
+    night: "Nosy Be"
+  - days: "15"
+    title: "Salida"
+    text: "Vuelo desde Nosy Be, a Tana para la conexión internacional o directamente al extranjero, según las rutas disponibles [POR VERIFICAR]."
+tips:
+  - kind: bonplan
+    text: "Al principio de la estación seca, empiece por Nosy Be y deje el Oeste para el final del viaje: las pistas hacia los Tsingy habrán tenido tiempo de secarse."
+  - kind: avoid
+    text: "Reservar este itinerario en la temporada de lluvias: las pistas hacia los Tsingy quedan cortadas y el parque cierra. Compruebe siempre las fechas de apertura con la agencia."
+related:
+  - destinations/andasibe
+  - destinations/morondava
+  - destinations/tsingy-de-bemaraha
+  - destinations/nosy-be

@@ -1,0 +1,77 @@
+template: itinerary
+name: "The RN7 to Isalo in 10 days"
+title: "Madagascar in 10 days: the RN7 from Tana to Isalo | MadaTrust Travel"
+description: "A 10-day itinerary along the RN7, day by day: Antsirabe, Ranomafana, Ambalavao, Isalo National Park and the beaches of Ifaty."
+kicker: "Itinerary · 10 days"
+photo: destinations/isalo
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Itineraries"
+    page: itineraires
+intro: "The RN7 is Madagascar's great classic: a road that runs south from the highlands through rice fields, rainforest, vast plateaus and canyons, all the way to the ocean. You travel by car with a driver, at your own pace, with a new stop each evening."
+quote_title: "This itinerary at the best price"
+facts:
+  - label: "Length"
+    value: "10 days in Madagascar"
+  - label: "Best time"
+    value: "April to November"
+  - label: "Pace"
+    value: "Busy, lots of driving"
+  - label: "Transport"
+    value: "Car with driver, return flight Tuléar–Tana"
+  - label: "Budget"
+    value: "[Range to confirm with the agencies]"
+days:
+  - days: "1"
+    title: "Arrival in Antananarivo"
+    text: "Airport welcome and check-in. Rest or a first look at the city, depending on your arrival time."
+    night: "Antananarivo"
+  - days: "2"
+    title: "Antsirabe, the rickshaw town"
+    text: "Drive south through the highlands. Antsirabe, a former spa town, is best explored by pousse-pousse (rickshaw), with its craft workshops and nearby volcanic lakes."
+    night: "Antsirabe"
+  - days: "3"
+    title: "Ambositra and the road to Ranomafana"
+    text: "Stop in Ambositra, the capital of marquetry and Zafimaniry woodcraft. The road then leaves the RN7 and drops down into the rainforest of Ranomafana."
+    night: "Ranomafana"
+  - days: "4"
+    title: "Ranomafana National Park"
+    text: "A hike through the rainforest looking for lemurs, including several species of bamboo lemur, chameleons and orchids. A night walk is possible on the edge of the park."
+    night: "Ranomafana"
+  - days: "5"
+    title: "Fianarantsoa, Ambalavao and Anja reserve"
+    text: "Through vineyards and terraced rice fields to Ambalavao, known for its handmade Antemoro paper and its big zebu market [TO CHECK: market day]. Stop at the Anja community reserve, where ring-tailed lemurs roam free among huge boulders."
+    night: "Ambalavao"
+  - days: "6"
+    title: "Across the Horombe plateau to Isalo"
+    page: destinations/isalo
+    text: "A long crossing of the vast grassy plateaus of Horombe, with endless horizons, to Ranohira, the gateway to Isalo National Park. Sunset at the Isalo Window."
+    night: "Isalo"
+  - days: "7"
+    title: "Isalo: the natural pool"
+    page: destinations/isalo
+    text: "A day's hike in the park with a guide: across the sandstone plateau to the natural pool, for a well-earned swim. Set off early to avoid the heat."
+    night: "Isalo"
+  - days: "8"
+    title: "Isalo: Canyon des Makis"
+    page: destinations/isalo
+    text: "A morning in the Canyon des Makis and Canyon des Rats, in the shade of the ferns, looking for ring-tailed lemurs and sifakas. Afternoon at leisure."
+    night: "Isalo"
+  - days: "9"
+    title: "Down to the sea: Tuléar and Ifaty"
+    text: "Drive down to the south-west coast, through the gemstone region and then the spiny forest. Arrival on the beaches of Ifaty, north of Tuléar."
+    night: "Ifaty"
+  - days: "10"
+    title: "Ifaty and flight back"
+    text: "A morning on the beach or a visit to the spiny forest and its baobabs. Transfer to Tuléar airport and flight back to Tana [TO CHECK: flight days]."
+    night: "Antananarivo"
+tips:
+  - kind: bonplan
+    text: "Add a beach day in Ifaty if you can: after a week on the road, it is the perfect time to unwind."
+  - kind: avoid
+    text: "Driving the RN7 at night: the road is more dangerous in the dark. Plan each stage to arrive before nightfall."
+related:
+  - destinations/isalo
+  - preparer/meilleure-saison
+  - preparer/budget

@@ -1,0 +1,77 @@
+template: itinerary
+name: "La RN7 hasta el Isalo en 10 días"
+title: "Madagascar en 10 días: la RN7 de Tana al Isalo | MadaTrust Travel"
+description: "Itinerario de 10 días por la RN7, día a día: Antsirabe, Ranomafana, Ambalavao, el parque del Isalo y las playas de Ifaty."
+kicker: "Itinerario · 10 días"
+photo: destinations/isalo
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Itinerarios"
+    page: itineraires
+intro: "La RN7 es el gran clásico malgache: una carretera que baja de las tierras altas hacia el sur, atravesando arrozales, selva, inmensas mesetas y cañones, hasta el océano. Se recorre en coche con conductor, a su ritmo, con una etapa distinta cada noche."
+quote_title: "Este itinerario al mejor precio"
+facts:
+  - label: "Duración"
+    value: "10 días en destino"
+  - label: "Mejor época"
+    value: "De abril a noviembre"
+  - label: "Ritmo"
+    value: "Intenso, mucha carretera"
+  - label: "Transporte"
+    value: "Coche con conductor, vuelo de regreso Tuléar–Tana"
+  - label: "Presupuesto"
+    value: "[Horquilla a confirmar con las agencias]"
+days:
+  - days: "1"
+    title: "Llegada a Antananarivo"
+    text: "Recibimiento en el aeropuerto e instalación. Descanso o primer contacto con la ciudad, según la hora de llegada."
+    night: "Antananarivo"
+  - days: "2"
+    title: "Antsirabe, la ciudad de los rickshaws"
+    text: "Carretera hacia el sur por las tierras altas. Antsirabe, antigua ciudad termal, se descubre en pousse-pousse (rickshaw), con sus talleres artesanos y los lagos volcánicos de los alrededores."
+    night: "Antsirabe"
+  - days: "3"
+    title: "Ambositra y la carretera de Ranomafana"
+    text: "Parada en Ambositra, capital de la marquetería y de la artesanía en madera zafimaniry. Después la carretera deja la RN7 para bajar hacia la selva de Ranomafana."
+    night: "Ranomafana"
+  - days: "4"
+    title: "El parque de Ranomafana"
+    text: "Caminata por la selva en busca de lémures, entre ellos varias especies de lémures del bambú, camaleones y orquídeas. Posible paseo nocturno en el límite del parque."
+    night: "Ranomafana"
+  - days: "5"
+    title: "Fianarantsoa, Ambalavao y la reserva de Anja"
+    text: "Entre viñedos y arrozales en terrazas hasta Ambalavao, conocida por su papel antemoro hecho a mano y su gran mercado de cebúes [POR VERIFICAR: día de mercado]. Parada en la reserva comunitaria de Anja, donde los lémures de cola anillada viven en libertad entre enormes rocas."
+    night: "Ambalavao"
+  - days: "6"
+    title: "La meseta del Horombe hasta el Isalo"
+    page: destinations/isalo
+    text: "Larga travesía de las vastas mesetas herbosas del Horombe, de horizontes infinitos, hasta Ranohira, puerta del parque del Isalo. Atardecer en la Ventana del Isalo."
+    night: "Isalo"
+  - days: "7"
+    title: "Isalo: la piscina natural"
+    page: destinations/isalo
+    text: "Jornada de senderismo en el parque con guía: travesía de la meseta de arenisca hasta la piscina natural, para un baño bien merecido. Salida temprano para evitar el calor."
+    night: "Isalo"
+  - days: "8"
+    title: "Isalo: el Canyon des Makis"
+    page: destinations/isalo
+    text: "Mañana en el Canyon des Makis y el Canyon des Rats, a la sombra de los helechos, en busca de lémures de cola anillada y sifakas. Tarde libre."
+    night: "Isalo"
+  - days: "9"
+    title: "Hacia el mar: Tuléar e Ifaty"
+    text: "Descenso hacia la costa suroeste, atravesando la región de las piedras preciosas y después el bosque espinoso. Llegada a las playas de Ifaty, al norte de Tuléar."
+    night: "Ifaty"
+  - days: "10"
+    title: "Ifaty y vuelo de regreso"
+    text: "Mañana en la playa o visita del bosque espinoso y sus baobabs. Traslado al aeropuerto de Tuléar y vuelo de regreso a Tana [POR VERIFICAR: días de vuelo]."
+    night: "Antananarivo"
+tips:
+  - kind: bonplan
+    text: "Añada un día de playa en Ifaty si puede: después de una semana de carretera, es el momento de descansar."
+  - kind: avoid
+    text: "Conducir de noche por la RN7: la carretera es más peligrosa en la oscuridad. Organice las etapas para llegar antes del anochecer."
+related:
+  - destinations/isalo
+  - preparer/meilleure-saison
+  - preparer/budget

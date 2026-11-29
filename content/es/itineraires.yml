@@ -1,0 +1,28 @@
+template: itineraries
+name: "Itinerarios"
+title: "Itinerarios por Madagascar: 7, 10 y 15 días | MadaTrust Travel"
+description: "Tres itinerarios día a día para descubrir Madagascar: lémures y baobabs en 7 días, la RN7 en 10 días, el gran Oeste y Nosy Be en 15 días."
+kicker: "Organizar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+intro: "Madagascar es enorme y las carreteras son lentas: más vale ver menos, pero verlo bien. Aquí tiene tres itinerarios probados, del más corto al más completo. Cada uno puede servir de base para su solicitud de presupuesto: las agencias lo adaptan a sus fechas, su presupuesto y su ritmo."
+items:
+  - name: "Lémures y baobabs"
+    page: itineraires/7-jours
+    length: "7 días"
+    photo: destinations/andasibe
+    route: "Tana · Andasibe · Morondava · Kirindy"
+    text: "Un primer descubrimiento: el bosque de los indris, luego el Oeste y la avenida de los Baobabs."
+  - name: "La RN7 hasta el Isalo"
+    page: itineraires/10-jours
+    length: "10 días"
+    photo: destinations/isalo
+    route: "Tana · Antsirabe · Ranomafana · Ambalavao · Isalo · Ifaty"
+    text: "El gran clásico por carretera: tierras altas, selva, cañones y océano."
+  - name: "El gran Oeste y Nosy Be"
+    page: itineraires/15-jours
+    length: "15 días"
+    photo: destinations/tsingy-de-bemaraha
+    route: "Tana · Andasibe · Morondava · Tsingy · Nosy Be"
+    text: "El viaje completo: lémures, baobabs, los Tsingy de Bemaraha y después las islas."

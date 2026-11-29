@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+<div class="article-head">
+<p class="kicker">{{ page.kicker }}</p>
+<h1 class="article-title">{{ page.name }}</h1>
+<p class="lead">{{ page.intro }}</p>
+</div>
+</section>
+<section class="wrap section">
+<div class="cards">
+{% for c in page['items'] %}
+{% set url = link(lang, c.page) %}
+{% set ph = photos.get(c.photo) if c.photo else None %}
+<a class="card" href="{{ url }}">
+<div class="card-photo{{ ' has-photo' if ph }}">{% if ph %}{% with ph = ph, eager = false, sizes = "(max-width: 700px) 100vw, 400px", nocredit = true %}{% include "photo.html" %}{% endwith %}{% endif %}<span class="badge">{{ c.length }}</span></div>
+<div class="card-body"><span class="card-title">{{ c.name }}</span><span class="muted">{{ c.route }}</span><span>{{ c.text }}</span><span class="card-more">{{ t.itin.see }} →</span></div>
+</a>
+{% endfor %}
+</div>
+<p class="small muted section">{{ t.itin.disclaimer }}</p>
+</section>
+{% endblock %}

@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+{% set ph = photos.get(page.photo) if page.photo else None %}
+<div class="dest-hero itin-hero{{ ' has-photo' if ph }}">
+{% if ph %}{% with ph = ph, eager = true, sizes = "(max-width: 1240px) 100vw, 1200px" %}{% include "photo.html" %}{% endwith %}{% endif %}
+<p class="kicker">{{ page.kicker }}</p>
+<h1 class="hero-title">{{ page.name }}</h1>
+</div>
+</section>
+
+<section class="wrap pt dest-layout">
+<article class="dest-main">
+<p class="lead">{{ page.intro }}</p>
+
+<div>
+<div class="section-head"><h2>{{ t.itin.day_by_day }}</h2></div>
+<ol class="days">
+{% for d in page.days %}
+<li class="day">
+<span class="day-num">{{ t.itin.day }} {{ d.days }}</span>
+<div class="day-body">
+<p class="day-title">{% if d.page and link(lang, d.page) %}<a href="{{ link(lang, d.page) }}">{{ d.title }}</a>{% else %}{{ d.title }}{% endif %}</p>
+<p class="body-text">{{ d.text }}</p>
+{% if d.night %}<p class="small muted day-night">{{ t.itin.night }} {{ d.night }}</p>{% endif %}
+</div>
+</li>
+{% endfor %}
+</ol>
+</div>
+
+{% if page.tips %}
+<div class="two">
+{% for tip in page.tips %}
+<div class="tip tip-{{ tip.kind }}"><p class="tip-title">{{ t.tips[tip.kind] }}</p><p>{{ tip.text }}</p></div>
+{% endfor %}
+</div>
+{% endif %}
+<p class="small muted">{{ t.itin.disclaimer }}</p>
+</article>
+
+<div class="dest-side">
+<aside class="box box-strong">
+<p class="box-title">{{ t.key_points }}</p>
+<dl class="facts">
+{% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}
+</dl>
+</aside>
+{% if page.related %}
+<aside class="box">
+<p class="box-title">{{ t.read_also }}</p>
+<ul class="plain rows">
+{% for r in page.related %}{% if link(lang, r) %}<li><a href="{{ link(lang, r) }}">{{ titles[lang][r] }}</a></li>{% endif %}{% endfor %}
+</ul>
+</aside>
+{% endif %}
+<aside id="devis-form" class="quote">
+<p class="quote-title">{{ page.quote_title }}</p>
+<p class="quote-text">{{ t.itin.quote_text }}</p>
+{% with form_id = "devis-form-" ~ key.split("/")[-1], full = false, destination = page.name %}{% include "form.html" %}{% endwith %}
+<p class="small quote-legal">{{ t.legal_short }}</p>
+</aside>
+</div>
+</section>
+{% endblock %}

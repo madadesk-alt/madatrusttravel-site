@@ -1,0 +1,77 @@
+template: itinerary
+name: "La RN7 jusqu'à l'Isalo en 10 jours"
+title: "Madagascar en 10 jours : la RN7 de Tana à l'Isalo | MadaTrust Travel"
+description: "Itinéraire de 10 jours sur la RN7, jour par jour : Antsirabe, Ranomafana, Ambalavao, le parc de l'Isalo et les plages d'Ifaty."
+kicker: "Itinéraire · 10 jours"
+photo: destinations/isalo
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Itinéraires"
+    page: itineraires
+intro: "La RN7 est le grand classique malgache : une route qui descend des Hautes Terres vers le sud, en traversant rizières, forêt humide, plateaux immenses et canyons, jusqu'à l'océan. On la parcourt en voiture avec chauffeur, à son rythme, avec des étapes chaque soir."
+quote_title: "Cet itinéraire au meilleur prix"
+facts:
+  - label: "Durée"
+    value: "10 jours sur place"
+  - label: "Meilleure période"
+    value: "D'avril à novembre"
+  - label: "Rythme"
+    value: "Soutenu, beaucoup de route"
+  - label: "Transports"
+    value: "Voiture avec chauffeur, vol retour Tuléar–Tana"
+  - label: "Budget"
+    value: "[Fourchette à confirmer avec les agences]"
+days:
+  - days: "1"
+    title: "Arrivée à Antananarivo"
+    text: "Accueil à l'aéroport et installation. Repos ou première découverte de la ville selon l'heure d'arrivée."
+    night: "Antananarivo"
+  - days: "2"
+    title: "Antsirabe, la ville des pousse-pousse"
+    text: "Route vers le sud à travers les Hautes Terres. Antsirabe, ancienne ville thermale, se découvre en pousse-pousse, avec ses ateliers d'artisans et ses lacs volcaniques alentour."
+    night: "Antsirabe"
+  - days: "3"
+    title: "Ambositra et la route de Ranomafana"
+    text: "Arrêt à Ambositra, capitale de la marqueterie et de l'artisanat du bois zafimaniry. La route quitte ensuite la RN7 pour plonger vers la forêt humide de Ranomafana."
+    night: "Ranomafana"
+  - days: "4"
+    title: "Le parc de Ranomafana"
+    text: "Randonnée dans la forêt humide à la recherche des lémuriens, dont plusieurs espèces de lémuriens bambou, des caméléons et des orchidées. Balade de nuit possible en bordure du parc."
+    night: "Ranomafana"
+  - days: "5"
+    title: "Fianarantsoa, Ambalavao et la réserve d'Anja"
+    text: "Traversée des vignobles et des rizières en terrasses vers Ambalavao, connue pour son papier antemoro fait main et son grand marché aux zébus [À VÉRIFIER : jour de marché]. Arrêt à la réserve communautaire d'Anja, où les makis vivent en liberté au pied de gros rochers."
+    night: "Ambalavao"
+  - days: "6"
+    title: "Le plateau de l'Horombe jusqu'à l'Isalo"
+    page: destinations/isalo
+    text: "Longue traversée des grands plateaux herbeux de l'Horombe, aux horizons immenses, jusqu'à Ranohira, porte du parc de l'Isalo. Coucher de soleil à la fenêtre de l'Isalo."
+    night: "Isalo"
+  - days: "7"
+    title: "Isalo : la piscine naturelle"
+    page: destinations/isalo
+    text: "Journée de randonnée dans le parc avec un guide : traversée du plateau de grès jusqu'à la piscine naturelle, pour une baignade bien méritée. Départ tôt pour éviter la chaleur."
+    night: "Isalo"
+  - days: "8"
+    title: "Isalo : canyon des Makis"
+    page: destinations/isalo
+    text: "Matinée dans le canyon des Makis et le canyon des Rats, à l'ombre des fougères, à la rencontre des makis et des propithèques. Après-midi de repos."
+    night: "Isalo"
+  - days: "9"
+    title: "Route vers la mer : Tuléar et Ifaty"
+    text: "Descente vers la côte sud-ouest, en passant par la région des pierres précieuses puis la forêt d'épineux. Arrivée sur les plages d'Ifaty, au nord de Tuléar."
+    night: "Ifaty"
+  - days: "10"
+    title: "Ifaty et vol retour"
+    text: "Matinée à la plage ou visite de la forêt d'épineux et de ses baobabs. Transfert à l'aéroport de Tuléar et vol de retour vers Tana [À VÉRIFIER : jours de vol]."
+    night: "Antananarivo"
+tips:
+  - kind: bonplan
+    text: "Ajoutez un jour de plage à Ifaty si vous le pouvez : après une semaine de route, c'est le moment de souffler."
+  - kind: avoid
+    text: "Rouler de nuit sur la RN7 : la route est plus dangereuse dans l'obscurité. Organisez les étapes pour arriver avant la tombée du jour."
+related:
+  - destinations/isalo
+  - preparer/meilleure-saison
+  - preparer/budget

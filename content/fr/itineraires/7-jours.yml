@@ -1,0 +1,67 @@
+template: itinerary
+name: "Lémuriens et baobabs en 7 jours"
+title: "Madagascar en 7 jours : Andasibe et l'allée des Baobabs | MadaTrust Travel"
+description: "Itinéraire de 7 jours à Madagascar, jour par jour : les indris d'Andasibe, l'allée des Baobabs et la forêt de Kirindy."
+kicker: "Itinéraire · 7 jours"
+photo: destinations/andasibe
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Itinéraires"
+    page: itineraires
+intro: "Une semaine pour voir deux visages de Madagascar : la forêt humide de l'Est, où chante l'indri, puis l'Ouest sec et ses baobabs géants. Le rythme reste raisonnable grâce à un vol intérieur entre Tana et Morondava."
+quote_title: "Cet itinéraire au meilleur prix"
+facts:
+  - label: "Durée"
+    value: "7 jours sur place"
+  - label: "Meilleure période"
+    value: "D'avril à novembre"
+  - label: "Rythme"
+    value: "Modéré"
+  - label: "Transports"
+    value: "Voiture avec chauffeur, un vol aller-retour Tana–Morondava"
+  - label: "Budget"
+    value: "[Fourchette à confirmer avec les agences]"
+days:
+  - days: "1"
+    title: "Arrivée à Antananarivo"
+    text: "Accueil à l'aéroport et installation. Selon l'heure d'arrivée, première promenade dans la ville haute ou repos après le vol."
+    night: "Antananarivo"
+  - days: "2"
+    title: "Route vers Andasibe"
+    page: destinations/andasibe
+    text: "Départ vers l'est par la RN2, à travers les rizières et les collines des Hautes Terres, puis la forêt. Arrivée dans l'après-midi [À VÉRIFIER : temps de route]. Le soir, balade de nuit à la recherche des caméléons et des microcèbes."
+    night: "Andasibe"
+  - days: "3"
+    title: "Les indris d'Andasibe"
+    page: destinations/andasibe
+    text: "Visite de la réserve d'Analamazaotra dès le matin, quand les indris chantent. L'après-midi, seconde balade en forêt ou, pour les bons marcheurs, le parc de Mantadia, plus sauvage."
+    night: "Andasibe"
+  - days: "4"
+    title: "Retour à Tana"
+    text: "Route de retour vers la capitale, avec un arrêt possible dans un parc à reptiles ou un marché en chemin. Fin de journée libre pour découvrir les marchés de Tana."
+    night: "Antananarivo"
+  - days: "5"
+    title: "Vol vers Morondava et coucher de soleil aux baobabs"
+    page: destinations/morondava
+    text: "Vol intérieur vers Morondava, sur la côte ouest [À VÉRIFIER : jours de vol]. En fin d'après-midi, route vers l'allée des Baobabs pour le coucher du soleil, le moment le plus spectaculaire."
+    night: "Morondava"
+  - days: "6"
+    title: "La forêt de Kirindy"
+    page: destinations/morondava
+    text: "Piste vers le nord jusqu'à la forêt sèche de Kirindy : fossa, lémuriens et rat sauteur géant. Une nuit sur place permet une balade de nuit pour voir le microcèbe de Madame Berthe, l'un des plus petits primates au monde."
+    night: "Kirindy"
+  - days: "7"
+    title: "Lever du soleil aux baobabs et retour à Tana"
+    page: destinations/morondava
+    text: "Retour vers Morondava avec un arrêt à l'allée des Baobabs au lever du soleil, plus calme qu'au coucher, et aux Baobabs amoureux. Vol de retour vers Tana. Prévoyez votre vol international le lendemain par sécurité."
+    night: "Antananarivo"
+tips:
+  - kind: bonplan
+    text: "Gardez une nuit à Tana avant votre vol international : les horaires des vols intérieurs changent souvent."
+  - kind: avoid
+    text: "Faire l'aller-retour Tana–Morondava par la route en une semaine : le trajet prend une journée entière dans chaque sens."
+related:
+  - destinations/andasibe
+  - destinations/morondava
+  - preparer/meilleure-saison
