@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{ langs[0].code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ config.site_name }}</title>
+{% if config.noindex %}
+<meta name="robots" content="noindex, nofollow">
+{% endif %}
+{% for l in langs %}
+<link rel="alternate" hreflang="{{ l.code }}" href="{{ config.site_url }}/{{ l.code }}/">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ config.site_url }}/{{ langs[0].code }}/">
+<script>
+(function () {
+  var codes = [{% for l in langs %}"{{ l.code }}"{% if not loop.last %}, {% endif %}{% endfor %}];
+  var pref = (navigator.languages || [navigator.language || ""]).map(function (x) { return x.slice(0, 2).toLowerCase(); });
+  var pick = codes[0];
+  for (var i = 0; i < pref.length; i++) { if (codes.indexOf(pref[i]) !== -1) { pick = pref[i]; break; } }
+  location.replace("/" + pick + "/");
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/{{ langs[0].code }}/"></noscript>
+</head>
+<body>
+<p>{% for l in langs %}<a href="/{{ l.code }}/">{{ l.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+</body>
+</html>
