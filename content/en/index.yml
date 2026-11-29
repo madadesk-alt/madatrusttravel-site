@@ -13,21 +13,27 @@ top:
   subtitle: "chosen by our editors"
   items:
     - title: "The Avenue of the Baobabs"
+      page: destinations/morondava
       text: "At sunset, near Morondava."
     - title: "The Tsingy de Bemaraha"
+      page: destinations/tsingy-de-bemaraha
       text: "Rope bridges and stone forests."
     - title: "Whales off Sainte-Marie"
+      page: destinations/sainte-marie
       text: "In season, on the east coast."
     - title: "The call of the indri"
+      page: destinations/andasibe
       text: "At dawn, in the Andasibe forest."
     - title: "The islands around Nosy Be"
       text: "Komba, Tanikely, Iranja."
       page: destinations/nosy-be
     - title: "The canyons of Isalo"
+      page: destinations/isalo
       text: "Hiking and natural pools."
     - title: "The RN7"
       text: "The great classic, from Tana to Tuléar."
     - title: "The Emerald Sea"
+      page: destinations/diego-suarez
       text: "A turquoise lagoon off Diego."
     - title: "Ranomafana"
       text: "Rainforest and lemurs."
@@ -42,18 +48,24 @@ regions:
         - name: "Nosy Be"
           page: destinations/nosy-be
         - name: "Diego-Suarez"
+          page: destinations/diego-suarez
         - name: "Emerald Sea"
     - name: "East"
       places:
         - name: "Sainte-Marie"
+          page: destinations/sainte-marie
         - name: "Andasibe"
+          page: destinations/andasibe
     - name: "West"
       places:
         - name: "Morondava"
+          page: destinations/morondava
         - name: "Tsingy de Bemaraha"
+          page: destinations/tsingy-de-bemaraha
     - name: "South"
       places:
         - name: "Isalo"
+          page: destinations/isalo
         - name: "Tuléar"
         - name: "Ifaty"
         - name: "Fort-Dauphin"
@@ -67,11 +79,15 @@ prep:
   title: "Before you go"
   items:
     - title: "Visas and entry"
+      page: preparer/visa
       verified: "[DATE]"
     - title: "Health and malaria"
+      page: preparer/sante
       verified: "[DATE]"
     - title: "Best time to visit"
+      page: preparer/meilleure-saison
     - title: "Budget"
+      page: preparer/budget
       verified: "[DATE]"
     - title: "Money and exchange"
     - title: "Flights and transport"
@@ -86,8 +102,10 @@ favourites:
       page: destinations/nosy-be
       text: "[Two-line editors' view: what we love and what we like less.]"
     - name: "Isalo"
+      page: destinations/isalo
       text: "[Two-line editors' view.]"
     - name: "Sainte-Marie"
+      page: destinations/sainte-marie
       text: "[Two-line editors' view.]"
 
 tips:
