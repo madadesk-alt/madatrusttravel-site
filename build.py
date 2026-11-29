@@ -61,7 +61,12 @@ def main() -> None:
         page = pages.get(key, {}).get(code)
         return page["url"] if page else None
 
-    env.globals.update(config=config, langs=langs, link=link)
+    # Nom court de chaque page, pour les listes de liens (« À lire aussi »)
+    titles = {
+        code: {key: v[code].get("name", key) for key, v in pages.items() if code in v}
+        for code in codes
+    }
+    env.globals.update(config=config, langs=langs, link=link, titles=titles)
 
     sitemap = []
     for key, versions in pages.items():
