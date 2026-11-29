@@ -1,0 +1,76 @@
+template: destination
+name: "Sainte-Marie"
+title: "Sainte-Marie (Nosy Boraha) — ballenas, playas, qué ver | MadaTrust Travel"
+description: "Guía práctica de la isla de Sainte-Marie: ballenas jorobadas, Île aux Nattes, cementerio de piratas, cuándo ir y cómo llegar."
+favourite: true
+photo_note: "Foto real próximamente — laguna de la Île aux Nattes o salto de ballena"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "El Este"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Sainte-Marie al mejor precio"
+
+verdict: "Una isla larga y estrecha frente a la costa este, con cocoteros, lagunas y un ritmo tranquilo. De julio a septiembre, las ballenas jorobadas vienen aquí a aparearse y a dar a luz: un espectáculo inolvidable. [Opinión de la redacción por completar con nuestra experiencia.]"
+likes:
+  - "El avistamiento de ballenas en temporada"
+  - "La Île aux Nattes y su laguna"
+  - "El ritmo lento de la isla, en bici o en scooter"
+dislikes:
+  - "Un tiempo más cambiante que en la costa oeste"
+  - "[Punto débil verificado sobre el terreno]"
+
+sights:
+  - name: "Las ballenas jorobadas"
+    must: true
+    text: "Salidas al mar de julio a septiembre, con operadores que respetan las normas de aproximación."
+  - name: "Île aux Nattes"
+    must: true
+    text: "Pequeña isla sin coches en el extremo sur, a pocos minutos en piragua."
+  - name: "Cementerio de los piratas"
+    text: "Cerca de Ambodifotatra, recuerdo de la época en que la isla era refugio de piratas."
+  - name: "Ambodifotatra"
+    text: "La capital de la isla: mercado, puerto y una iglesia antigua."
+  - name: "Piscina natural de Ambodiatafana"
+    text: "Pozas rocosas en la costa noreste. [POR VERIFICAR: acceso y condiciones.]"
+
+tips:
+  - kind: bonplan
+    text: "En temporada alta, reserva la salida de ballenas nada más llegar y elige un operador que respete las distancias."
+  - kind: avoid
+    text: "[Trampa a señalar, verificada sobre el terreno.]"
+
+calendar:
+  - label: "Ballenas jorobadas"
+    months: [0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 0, 0]
+  - label: "Tiempo más seco"
+    months: [0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1]
+calendar_note: "Riesgo de ciclones de enero a marzo. Meses más secos por confirmar con la agencia."
+
+getting_there:
+  - how: "En avión desde Tana"
+    text: "vuelos internos al aeródromo de Sainte-Marie. Duración y frecuencias: [POR VERIFICAR]."
+  - how: "Por carretera y barco"
+    text: "carretera hasta Soanierana-Ivongo y después travesía en barco. Duración y estado del mar: [POR VERIFICAR]."
+
+facts:
+  - label: "Cuántos días"
+    value: "De 3 a 5 días"
+  - label: "Mejor época"
+    value: "De julio a septiembre para las ballenas"
+  - label: "Desplazarse"
+    value: "Bici, scooter, tuk-tuk [POR VERIFICAR]"
+  - label: "Presupuesto"
+    value: "[€ por día y por persona]"
+
+related:
+  - destinations/andasibe
+  - preparer/meilleure-saison
+  - destinations/nosy-be
+
+faq:
+  - q: "¿Cuándo ver ballenas en Sainte-Marie?"
+    a: "De julio a septiembre, con un pico en julio-agosto según el año."
+  - q: "¿Cuántos días quedarse en Sainte-Marie?"
+    a: "De tres a cinco días permiten ver las ballenas en temporada, visitar la Île aux Nattes y disfrutar de las playas."
