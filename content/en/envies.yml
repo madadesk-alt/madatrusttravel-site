@@ -1,0 +1,128 @@
+template: envies
+name: Travel ideas
+title: Madagascar trip ideas by interest | MadaTrust
+description: 'Lemurs, beaches, hiking, landscapes, culture, adventure, whales: the best places in Madagascar for what you love.'
+kicker: Ideas
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: Pick an interest and we show you the destinations that fit it best. You can combine several in one trip.
+items:
+- name: Lemurs and wildlife
+  text: Madagascar is home to more than a hundred lemur species found nowhere else. These forests give you the best chances of seeing them, by day and by night.
+  photo: destinations/andasibe
+  dest:
+  - name: Andasibe
+    page: destinations/andasibe
+  - name: Ranomafana
+    page: destinations/ranomafana
+  - name: Berenty
+    page: destinations/berenty
+  - name: Ankarafantsika
+    page: destinations/ankarafantsika
+  - name: Marojejy
+    page: destinations/marojejy
+- name: Beaches and islands
+  text: You swim in turquoise lagoons and walk on white sand islets. The north-west gets the most sun; the east is best from September to December.
+  photo: destinations/nosy-iranja
+  dest:
+  - name: Nosy Be
+    page: destinations/nosy-be
+  - name: Sainte-Marie
+    page: destinations/sainte-marie
+  - name: Nosy Iranja
+    page: destinations/nosy-iranja
+  - name: Tulear and Ifaty
+    page: destinations/tulear-ifaty
+  - name: Anakao and Nosy Ve
+    page: destinations/anakao
+  - name: Foulpointe and Mahambo
+    page: destinations/foulpointe-mahambo
+- name: Hiking and trekking
+  text: From half-day walks to multi-day treks with camping. The terrain runs from Andringitra granite and Isalo sandstone to the mountain forest of the north-east.
+  photo: destinations/andringitra
+  dest:
+  - name: Andringitra and Tsaranoro
+    page: destinations/andringitra
+  - name: Isalo
+    page: destinations/isalo
+  - name: Makay
+    page: destinations/makay
+  - name: Marojejy
+    page: destinations/marojejy
+  - name: Masoala
+    page: destinations/masoala
+- name: Extraordinary landscapes
+  text: The tsingy form forests of stone, giant baobabs line the tracks of the west, and erosion has carved canyons and red amphitheatres.
+  photo: destinations/tsingy-de-bemaraha
+  dest:
+  - name: Tsingy de Bemaraha
+    page: destinations/tsingy-de-bemaraha
+  - name: Ankarana
+    page: destinations/ankarana
+  - name: Morondava
+    page: destinations/morondava
+  - name: Isalo
+    page: destinations/isalo
+  - name: Mahajanga
+    page: destinations/mahajanga
+- name: Culture and crafts
+  text: In the Highlands you visit royal palaces and markets, and watch Antemoro paper and marquetry being made, as far as the Zafimaniry villages.
+  photo: destinations/ambositra
+  dest:
+  - name: Antananarivo
+    page: destinations/antananarivo
+  - name: Ambositra and Zafimaniry country
+    page: destinations/ambositra
+  - name: Ambalavao
+    page: destinations/ambalavao
+  - name: Antsirabe
+    page: destinations/antsirabe
+  - name: Fianarantsoa
+    page: destinations/fianarantsoa
+- name: Off the beaten track
+  text: You float down a river by canoe, drive for days by 4x4 or walk without meeting anyone. Comfort stays simple, often in a tent.
+  photo: destinations/tsiribihina
+  dest:
+  - name: Tsiribihina River trip
+    page: destinations/tsiribihina
+  - name: Makay
+    page: destinations/makay
+  - name: Kirindy Mitea and Belo-sur-Mer
+    page: destinations/kirindy-mitea
+  - name: Lake Alaotra
+    page: destinations/lac-alaotra
+  - name: Manakara and the FCE train
+    page: destinations/manakara
+- name: Whales
+  text: From July to September, humpback whales come to give birth off the east coast. Here is where to watch them.
+  photo: destinations/sainte-marie
+  dest:
+  - name: Sainte-Marie
+    page: destinations/sainte-marie
+  - name: Maroantsetra and Nosy Mangabe
+    page: destinations/maroantsetra
+  - name: Masoala
+    page: destinations/masoala
+  - name: Tulear and Ifaty
+    page: destinations/tulear-ifaty
+- name: Flavours and plantations
+  text: 'Cocoa, vanilla, spices, wine and tea: visit the plantations and taste at the source.'
+  photo: destinations/ambanja
+  dest:
+  - name: Ambanja and the Sambirano
+    page: destinations/ambanja
+  - name: Sambava and the vanilla coast
+    page: destinations/sambava
+  - name: Fianarantsoa
+    page: destinations/fianarantsoa
+- name: Escapes near Tana
+  text: 'One to three hours'' drive takes you out of the capital: forest, lake or spa town, ideal at the start or end of your trip.'
+  photo: destinations/ampefy
+  dest:
+  - name: Ampefy and Lake Itasy
+    page: destinations/ampefy
+  - name: Andasibe
+    page: destinations/andasibe
+  - name: Antsirabe
+    page: destinations/antsirabe

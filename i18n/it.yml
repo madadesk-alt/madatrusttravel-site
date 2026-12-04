@@ -88,6 +88,10 @@ footer_cols:
       - { label: "Salute", page: preparer/sante }
       - { label: "Stagioni", page: preparer/meilleure-saison }
       - { label: "Budget", page: preparer/budget }
+      - { label: "Denaro", page: preparer/argent }
+      - { label: "Trasporti", page: preparer/transports }
+      - { label: "Sicurezza", page: preparer/securite }
+      - { label: "Valigia", page: preparer/valise }
   - title: "Pratico"
     items:
       - { label: "FAQ" }

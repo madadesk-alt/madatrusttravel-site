@@ -88,6 +88,10 @@ footer_cols:
       - { label: "Health", page: preparer/sante }
       - { label: "Seasons", page: preparer/meilleure-saison }
       - { label: "Budget", page: preparer/budget }
+      - { label: "Money", page: preparer/argent }
+      - { label: "Transport", page: preparer/transports }
+      - { label: "Safety", page: preparer/securite }
+      - { label: "Packing", page: preparer/valise }
   - title: "Practical"
     items:
       - { label: "FAQ" }

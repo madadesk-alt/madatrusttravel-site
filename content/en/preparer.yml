@@ -1,0 +1,35 @@
+template: prep
+name: Plan your trip
+title: 'Planning a trip to Madagascar: visa, health, budget, season | MadaTrust'
+description: 'Practical guides to plan your trip to Madagascar: visa, health and malaria, best time to go, budget, money, transport, safety and packing.'
+kicker: Plan
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: Eight guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
+more: Read the guide
+items:
+- name: Visas and entry
+  page: preparer/visa
+  text: Visa on arrival or online, its price, the documents to show and your passport.
+- name: Health and malaria
+  page: preparer/sante
+  text: 'Vaccines, malaria, water, medical care and insurance: what to plan for.'
+- name: Best time to visit
+  page: preparer/meilleure-saison
+  text: 'Dry season, rainy season, cyclones and whales: the right time for each region.'
+- name: Budget
+  page: preparer/budget
+  text: 'Flights, driver, lodging, meals and parks: price ranges to build your budget.'
+- name: Money and exchange
+  page: preparer/argent
+  text: The ariary, where to change money, ATMs, cards and how much cash to carry.
+- name: Flights and transport
+  page: preparer/transports
+  text: 'Domestic flights, car with driver, taxi-brousse and boats: how to get around.'
+- name: Safety
+  page: preparer/securite
+  text: The precautions to take in towns, on the roads and in sensitive regions.
+- name: What to pack
+  page: preparer/valise
+  text: 'Clothes, health kit, gear and documents: the list so you forget nothing.'

@@ -213,3 +213,6 @@ html[lang="ja"] .hero-title { font-size: clamp(34px, 10vw, 120px); word-break: k
 html[lang="ja"] .logo { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
 
 .price-note { margin: 10px 0 0; font-size: 13px; line-height: 1.45; color: var(--muted, #6b6b6b); }
+.envie h2.card-title { margin: 0; font-size: 26px; }
+.envie-links { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.envie-links a { font-family: var(--cond); font-weight: 700; text-transform: uppercase; font-size: 15px; color: var(--laterite-dark); }

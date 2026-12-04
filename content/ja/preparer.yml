@@ -1,0 +1,35 @@
+template: prep
+name: 旅の準備
+title: マダガスカル旅行の準備：ビザ、健康、予算、シーズン | MadaTrust
+description: マダガスカル旅行の準備に役立つ実用ガイド。ビザ、健康とマラリア、ベストシーズン、予算、お金、交通、安全、持ち物。
+kicker: 準備
+breadcrumb:
+- name: マダガスカル
+  page: index
+intro: 出発前に押さえておきたいことを8つのガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+more: ガイドを読む
+items:
+- name: ビザと入国
+  page: preparer/visa
+  text: 到着時またはオンラインのビザ、料金、必要書類、パスポート。
+- name: 健康とマラリア
+  page: preparer/sante
+  text: 予防接種、マラリア、水、現地の医療、保険。準備しておくこと。
+- name: ベストシーズン
+  page: preparer/meilleure-saison
+  text: 乾季、雨季、サイクロン、クジラ。地域ごとのベストシーズン。
+- name: 予算
+  page: preparer/budget
+  text: 航空券、運転手、宿、食事、公園。予算を立てるための価格の目安。
+- name: お金と両替
+  page: preparer/argent
+  text: アリアリ、両替の場所、ATM、カード、用意する現金の額。
+- name: フライトと交通
+  page: preparer/transports
+  text: 国内線、運転手付きの車、タクシー・ブルース、船。移動の方法。
+- name: 安全
+  page: preparer/securite
+  text: 都市、道路、注意が必要な地域で取るべき対策。
+- name: 持ち物
+  page: preparer/valise
+  text: 衣類、薬、装備、書類。忘れ物をしないためのリスト。

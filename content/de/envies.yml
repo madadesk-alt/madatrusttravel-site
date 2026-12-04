@@ -1,0 +1,128 @@
+template: envies
+name: Reiseideen
+title: Madagaskar-Reiseideen nach Interessen | MadaTrust
+description: 'Lemuren, Strände, Wandern, Landschaften, Kultur, Abenteuer, Wale: die besten Reiseziele Madagaskars für das, was Sie lieben.'
+kicker: Ideen
+breadcrumb:
+- name: Madagaskar
+  page: index
+intro: Wählen Sie ein Interesse, und wir zeigen Ihnen die passenden Ziele. Sie können mehrere in einer Reise verbinden.
+items:
+- name: Lemuren und Tierwelt
+  text: Madagaskar beherbergt über hundert Lemurenarten, die nirgendwo sonst leben. In diesen Wäldern haben Sie die besten Chancen, sie zu sehen, bei Tag und bei Nacht.
+  photo: destinations/andasibe
+  dest:
+  - name: Andasibe
+    page: destinations/andasibe
+  - name: Ranomafana
+    page: destinations/ranomafana
+  - name: Berenty
+    page: destinations/berenty
+  - name: Ankarafantsika
+    page: destinations/ankarafantsika
+  - name: Marojejy
+    page: destinations/marojejy
+- name: Strände und Inseln
+  text: Sie schwimmen in türkisen Lagunen und laufen über weiße Sandinseln. Der Nordwesten ist am sonnigsten, den Osten besuchen Sie am besten von September bis Dezember.
+  photo: destinations/nosy-iranja
+  dest:
+  - name: Nosy Be
+    page: destinations/nosy-be
+  - name: Sainte-Marie
+    page: destinations/sainte-marie
+  - name: Nosy Iranja
+    page: destinations/nosy-iranja
+  - name: Tuléar und Ifaty
+    page: destinations/tulear-ifaty
+  - name: Anakao und Nosy Ve
+    page: destinations/anakao
+  - name: Foulpointe und Mahambo
+    page: destinations/foulpointe-mahambo
+- name: Wandern und Trekking
+  text: Vom Halbtagesausflug bis zum mehrtägigen Trek mit Biwak. Das Gelände reicht vom Granit des Andringitra über den Sandstein des Isalo bis zum Bergwald im Nordosten.
+  photo: destinations/andringitra
+  dest:
+  - name: Andringitra und Tsaranoro
+    page: destinations/andringitra
+  - name: Isalo
+    page: destinations/isalo
+  - name: Makay
+    page: destinations/makay
+  - name: Marojejy
+    page: destinations/marojejy
+  - name: Masoala
+    page: destinations/masoala
+- name: Außergewöhnliche Landschaften
+  text: Die Tsingy bilden Wälder aus Stein, riesige Baobabs säumen die Pisten im Westen, und die Erosion hat Canyons und rote Kessel geformt.
+  photo: destinations/tsingy-de-bemaraha
+  dest:
+  - name: Tsingy de Bemaraha
+    page: destinations/tsingy-de-bemaraha
+  - name: Ankarana
+    page: destinations/ankarana
+  - name: Morondava
+    page: destinations/morondava
+  - name: Isalo
+    page: destinations/isalo
+  - name: Mahajanga
+    page: destinations/mahajanga
+- name: Kultur und Handwerk
+  text: Im Hochland besuchen Sie Königspaläste und Märkte und sehen, wie Antemoro-Papier und Intarsien entstehen, bis hin zu den Zafimaniry-Dörfern.
+  photo: destinations/ambositra
+  dest:
+  - name: Antananarivo
+    page: destinations/antananarivo
+  - name: Ambositra und das Zafimaniry-Land
+    page: destinations/ambositra
+  - name: Ambalavao
+    page: destinations/ambalavao
+  - name: Antsirabe
+    page: destinations/antsirabe
+  - name: Fianarantsoa
+    page: destinations/fianarantsoa
+- name: Abenteuer abseits der Wege
+  text: Sie fahren im Einbaum flussabwärts, sind tagelang im Geländewagen unterwegs oder wandern, ohne jemandem zu begegnen. Der Komfort bleibt einfach, oft im Zelt.
+  photo: destinations/tsiribihina
+  dest:
+  - name: Fahrt auf dem Tsiribihina
+    page: destinations/tsiribihina
+  - name: Makay
+    page: destinations/makay
+  - name: Kirindy Mitea und Belo-sur-Mer
+    page: destinations/kirindy-mitea
+  - name: Alaotra-See
+    page: destinations/lac-alaotra
+  - name: Manakara und der FCE-Zug
+    page: destinations/manakara
+- name: Wale
+  text: Von Juli bis September kalben Buckelwale vor der Ostküste. Hier können Sie sie beobachten.
+  photo: destinations/sainte-marie
+  dest:
+  - name: Sainte-Marie
+    page: destinations/sainte-marie
+  - name: Maroantsetra und Nosy Mangabe
+    page: destinations/maroantsetra
+  - name: Masoala
+    page: destinations/masoala
+  - name: Tuléar und Ifaty
+    page: destinations/tulear-ifaty
+- name: Genuss und Plantagen
+  text: 'Kakao, Vanille, Gewürze, Wein und Tee: Besuchen Sie die Plantagen und probieren Sie direkt vor Ort.'
+  photo: destinations/ambanja
+  dest:
+  - name: Ambanja und der Sambirano
+    page: destinations/ambanja
+  - name: Sambava und die Vanilleküste
+    page: destinations/sambava
+  - name: Fianarantsoa
+    page: destinations/fianarantsoa
+- name: Ausflüge nahe Tana
+  text: 'Ein bis drei Stunden Fahrt genügen, um die Hauptstadt hinter sich zu lassen: Wald, See oder Kurstadt, ideal zu Beginn oder Ende der Reise.'
+  photo: destinations/ampefy
+  dest:
+  - name: Ampefy und der Itasy-See
+    page: destinations/ampefy
+  - name: Andasibe
+    page: destinations/andasibe
+  - name: Antsirabe
+    page: destinations/antsirabe

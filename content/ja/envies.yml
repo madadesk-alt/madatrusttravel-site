@@ -1,0 +1,128 @@
+template: envies
+name: 旅のアイデア
+title: 興味別マダガスカル旅行のアイデア | MadaTrust
+description: キツネザル、ビーチ、トレッキング、絶景、文化、冒険、クジラ。好きなことから選ぶマダガスカルのおすすめ旅先。
+kicker: アイデア
+breadcrumb:
+- name: マダガスカル
+  page: index
+intro: 興味のあることを選ぶと、それに合う旅先をご紹介します。一度の旅で複数を組み合わせることもできます。
+items:
+- name: キツネザルと動物
+  text: マダガスカルには、ほかのどこにもいない100種以上のキツネザルが暮らしています。昼も夜も、これらの森で出会える可能性が最も高くなります。
+  photo: destinations/andasibe
+  dest:
+  - name: アンダシベ
+    page: destinations/andasibe
+  - name: ラノマファナ
+    page: destinations/ranomafana
+  - name: ベレンティ
+    page: destinations/berenty
+  - name: アンカラファンツィカ
+    page: destinations/ankarafantsika
+  - name: マロジェジ
+    page: destinations/marojejy
+- name: ビーチと島
+  text: ターコイズのラグーンで泳ぎ、白い砂の小島を歩けます。北西部は最も晴れが多く、東部は9月〜12月がおすすめです。
+  photo: destinations/nosy-iranja
+  dest:
+  - name: ノシベ
+    page: destinations/nosy-be
+  - name: サント・マリー島
+    page: destinations/sainte-marie
+  - name: ノシ・イランジャ
+    page: destinations/nosy-iranja
+  - name: トゥリアラとイファティ
+    page: destinations/tulear-ifaty
+  - name: アナカオとノシ・ヴェ
+    page: destinations/anakao
+  - name: フルポワントとマハンボ
+    page: destinations/foulpointe-mahambo
+- name: ハイキングとトレッキング
+  text: 半日の散策から、野営付きの数日間のトレッキングまで。アンドリンギトラの花崗岩、イサルの砂岩、北東部の山の森と、地形もさまざまです。
+  photo: destinations/andringitra
+  dest:
+  - name: アンドリンギトラとツァラノロ
+    page: destinations/andringitra
+  - name: イサロ
+    page: destinations/isalo
+  - name: マカイ
+    page: destinations/makay
+  - name: マロジェジ
+    page: destinations/marojejy
+  - name: マソアラ
+    page: destinations/masoala
+- name: ここでしか見られない絶景
+  text: ツィンギがつくる石の森、西部の道沿いに立つ巨大なバオバブ、浸食が削った峡谷や赤い円形劇場が見られます。
+  photo: destinations/tsingy-de-bemaraha
+  dest:
+  - name: ベマラハのツィンギ
+    page: destinations/tsingy-de-bemaraha
+  - name: アンカラナ
+    page: destinations/ankarana
+  - name: ムルンダヴァ
+    page: destinations/morondava
+  - name: イサロ
+    page: destinations/isalo
+  - name: マハジャンガ
+    page: destinations/mahajanga
+- name: 文化と手仕事
+  text: 高地では王宮や市場を訪ね、アンテモロ紙や寄木細工づくりを見学し、ザフィマニリの村まで足を延ばせます。
+  photo: destinations/ambositra
+  dest:
+  - name: アンタナナリボ
+    page: destinations/antananarivo
+  - name: アンブシトラとザフィマニリの里
+    page: destinations/ambositra
+  - name: アンバラヴァウ
+    page: destinations/ambalavao
+  - name: アンツィラベ
+    page: destinations/antsirabe
+  - name: フィアナランツォア
+    page: destinations/fianarantsoa
+- name: 秘境の冒険
+  text: 丸木舟での川下り、何日も続く四駆の旅、誰にも会わないトレッキング。宿は簡素で、テント泊も多くなります。
+  photo: destinations/tsiribihina
+  dest:
+  - name: ツィリビヒナ川下り
+    page: destinations/tsiribihina
+  - name: マカイ
+    page: destinations/makay
+  - name: キリンディ・ミテアとベロ・シュル・メール
+    page: destinations/kirindy-mitea
+  - name: アラオトラ湖
+    page: destinations/lac-alaotra
+  - name: マナカラとFCE鉄道
+    page: destinations/manakara
+- name: クジラ
+  text: 7月〜9月、ザトウクジラが東海岸に出産にやってきます。観察できる場所はこちら。
+  photo: destinations/sainte-marie
+  dest:
+  - name: サント・マリー島
+    page: destinations/sainte-marie
+  - name: マロアンツェトラとノシ・マンガベ
+    page: destinations/maroantsetra
+  - name: マソアラ
+    page: destinations/masoala
+  - name: トゥリアラとイファティ
+    page: destinations/tulear-ifaty
+- name: 味覚と農園
+  text: カカオ、バニラ、スパイス、ワイン、紅茶。農園を訪ね、産地で味わいましょう。
+  photo: destinations/ambanja
+  dest:
+  - name: アンバンジャとサンビラノ
+    page: destinations/ambanja
+  - name: サンババとバニラ海岸
+    page: destinations/sambava
+  - name: フィアナランツォア
+    page: destinations/fianarantsoa
+- name: タナから気軽に
+  text: 車で1〜3時間で首都を離れられます。森、湖、温泉の町。旅の始まりや終わりにぴったりです。
+  photo: destinations/ampefy
+  dest:
+  - name: アンペフィとイタシ湖
+    page: destinations/ampefy
+  - name: アンダシベ
+    page: destinations/andasibe
+  - name: アンツィラベ
+    page: destinations/antsirabe

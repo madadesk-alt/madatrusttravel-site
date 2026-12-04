@@ -1,0 +1,128 @@
+template: envies
+name: Vos envies
+title: Idées de voyage à Madagascar selon vos envies | MadaTrust
+description: 'Lémuriens, plages, randonnée, paysages, culture, aventure, baleines : les meilleures destinations de Madagascar selon ce que vous aimez.'
+kicker: Envies
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: Choisissez une envie et nous vous indiquons les destinations qui y répondent le mieux. Vous pouvez en combiner plusieurs dans un même voyage.
+items:
+- name: Lémuriens et faune
+  text: Madagascar abrite plus d'une centaine d'espèces de lémuriens, qui ne vivent nulle part ailleurs. C'est dans ces forêts que vous avez le plus de chances de les voir, de jour comme de nuit.
+  photo: destinations/andasibe
+  dest:
+  - name: Andasibe
+    page: destinations/andasibe
+  - name: Ranomafana
+    page: destinations/ranomafana
+  - name: Berenty
+    page: destinations/berenty
+  - name: Ankarafantsika
+    page: destinations/ankarafantsika
+  - name: Marojejy
+    page: destinations/marojejy
+- name: Plages et îles
+  text: Vous nagez dans des lagons turquoise et marchez sur des îlots de sable blanc. Le nord-ouest est le plus ensoleillé, l'est se visite surtout de septembre à décembre.
+  photo: destinations/nosy-iranja
+  dest:
+  - name: Nosy Be
+    page: destinations/nosy-be
+  - name: Sainte-Marie
+    page: destinations/sainte-marie
+  - name: Nosy Iranja
+    page: destinations/nosy-iranja
+  - name: Tuléar et Ifaty
+    page: destinations/tulear-ifaty
+  - name: Anakao et Nosy Ve
+    page: destinations/anakao
+  - name: Foulpointe et Mahambo
+    page: destinations/foulpointe-mahambo
+- name: Randonnée et trek
+  text: De la balade d'une demi-journée au trek de plusieurs jours avec bivouac. Le terrain va du granit de l'Andringitra au grès de l'Isalo, jusqu'à la forêt de montagne du Nord-Est.
+  photo: destinations/andringitra
+  dest:
+  - name: Andringitra et Tsaranoro
+    page: destinations/andringitra
+  - name: Isalo
+    page: destinations/isalo
+  - name: Makay
+    page: destinations/makay
+  - name: Marojejy
+    page: destinations/marojejy
+  - name: Masoala
+    page: destinations/masoala
+- name: Paysages hors du commun
+  text: Les tsingy dressent des forêts de pierre, les baobabs géants bordent les pistes de l'Ouest, et l'érosion a creusé canyons et cirques rouges.
+  photo: destinations/tsingy-de-bemaraha
+  dest:
+  - name: Tsingy de Bemaraha
+    page: destinations/tsingy-de-bemaraha
+  - name: Ankarana
+    page: destinations/ankarana
+  - name: Morondava
+    page: destinations/morondava
+  - name: Isalo
+    page: destinations/isalo
+  - name: Mahajanga
+    page: destinations/mahajanga
+- name: Culture et artisanat
+  text: Sur les Hautes Terres, vous visitez les palais royaux et les marchés, et vous voyez naître le papier antemoro et la marqueterie, jusqu'aux villages zafimaniry.
+  photo: destinations/ambositra
+  dest:
+  - name: Antananarivo
+    page: destinations/antananarivo
+  - name: Ambositra et le pays zafimaniry
+    page: destinations/ambositra
+  - name: Ambalavao
+    page: destinations/ambalavao
+  - name: Antsirabe
+    page: destinations/antsirabe
+  - name: Fianarantsoa
+    page: destinations/fianarantsoa
+- name: Aventure hors des sentiers
+  text: Vous descendez un fleuve en pirogue, roulez des jours en 4x4 ou marchez sans croiser personne. Le confort reste simple, souvent sous tente.
+  photo: destinations/tsiribihina
+  dest:
+  - name: Descente de la Tsiribihina
+    page: destinations/tsiribihina
+  - name: Makay
+    page: destinations/makay
+  - name: Kirindy Mitea et Belo-sur-Mer
+    page: destinations/kirindy-mitea
+  - name: Lac Alaotra
+    page: destinations/lac-alaotra
+  - name: Manakara et le train FCE
+    page: destinations/manakara
+- name: Baleines
+  text: De juillet à septembre, les baleines à bosse viennent mettre bas sur la côte est. Voici où les observer.
+  photo: destinations/sainte-marie
+  dest:
+  - name: Sainte-Marie
+    page: destinations/sainte-marie
+  - name: Maroantsetra et Nosy Mangabe
+    page: destinations/maroantsetra
+  - name: Masoala
+    page: destinations/masoala
+  - name: Tuléar et Ifaty
+    page: destinations/tulear-ifaty
+- name: Saveurs et plantations
+  text: 'Cacao, vanille, épices, vin et thé : visitez les plantations et goûtez à la source.'
+  photo: destinations/ambanja
+  dest:
+  - name: Ambanja et le Sambirano
+    page: destinations/ambanja
+  - name: Sambava et la côte de la vanille
+    page: destinations/sambava
+  - name: Fianarantsoa
+    page: destinations/fianarantsoa
+- name: Escapade près de Tana
+  text: 'Une à trois heures de route suffisent pour quitter la capitale : forêt, lac ou ville d''eau, idéal au début ou à la fin du voyage.'
+  photo: destinations/ampefy
+  dest:
+  - name: Ampefy et le lac Itasy
+    page: destinations/ampefy
+  - name: Andasibe
+    page: destinations/andasibe
+  - name: Antsirabe
+    page: destinations/antsirabe

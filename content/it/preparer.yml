@@ -1,0 +1,35 @@
+template: prep
+name: Preparare il viaggio
+title: 'Preparare un viaggio in Madagascar: visto, salute, budget, stagione | MadaTrust'
+description: 'Le guide pratiche per preparare il viaggio in Madagascar: visto, salute e malaria, periodo migliore, budget, denaro, trasporti, sicurezza e valigia.'
+kicker: Preparare
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: Otto guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+more: Leggi la guida
+items:
+- name: Visto e formalità
+  page: preparer/visa
+  text: Visto all'arrivo o online, prezzo, documenti da presentare e passaporto.
+- name: Salute e malaria
+  page: preparer/sante
+  text: 'Vaccini, malaria, acqua, cure sul posto e assicurazione: cosa prevedere.'
+- name: Periodo migliore
+  page: preparer/meilleure-saison
+  text: 'Stagione secca, stagione delle piogge, cicloni e balene: il periodo giusto per ogni regione.'
+- name: Budget
+  page: preparer/budget
+  text: 'Voli, autista, alloggi, pasti e parchi: le fasce di prezzo per costruire il budget.'
+- name: Denaro e cambio
+  page: preparer/argent
+  text: L'ariary, dove cambiare, bancomat, carte e quanti contanti portare.
+- name: Voli e trasporti
+  page: preparer/transports
+  text: 'Voli interni, auto con autista, taxi-brousse e barche: come spostarsi.'
+- name: Sicurezza
+  page: preparer/securite
+  text: Le precauzioni da prendere in città, sulle strade e nelle regioni sensibili.
+- name: La valigia
+  page: preparer/valise
+  text: 'Vestiti, salute, attrezzatura e documenti: la lista per non dimenticare nulla.'
