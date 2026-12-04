@@ -71,6 +71,7 @@ form:
   destination_ph: ex. Nosy Be, RN7, Tsingy…
   length: Durée du séjour
   length_ph: ex. 15 jours
+  privacy_link: "Comment nous utilisons vos données"
   consent: "J'accepte que mes informations soient utilisées pour préparer mon devis et transmises aux agences locales agréées consultées."
   noscript: "Activez JavaScript pour envoyer le formulaire, ou écrivez-nous directement."
   error_title: La demande n'a pas pu être envoyée
@@ -81,9 +82,23 @@ form:
   privacy_text: "Vos informations servent uniquement à préparer votre devis. Elles sont transmises aux seules agences consultées pour votre voyage, jamais revendues."
 footer_about: Le guide pratique de Madagascar et un service de devis négociés auprès d'agences locales agréées.
 footer_cols:
-  - { title: Préparer, links: Visa · Santé · Saisons · Budget }
-  - { title: Pratique, links: FAQ · Lexique · Numéros utiles }
-  - { title: À propos, links: Notre rôle · Agences partenaires · Mentions légales }
+  - title: "Préparer"
+    items:
+      - { label: "Visa", page: preparer/visa }
+      - { label: "Santé", page: preparer/sante }
+      - { label: "Saisons", page: preparer/meilleure-saison }
+      - { label: "Budget", page: preparer/budget }
+  - title: "Pratique"
+    items:
+      - { label: "FAQ" }
+      - { label: "Lexique" }
+      - { label: "Numéros utiles" }
+  - title: "À propos"
+    items:
+      - { label: "Notre rôle" }
+      - { label: "Agences partenaires" }
+      - { label: "Mentions légales", page: mentions-legales }
+      - { label: "Confidentialité", page: confidentialite }
 colon: " :"
 important: Important
 sources: Sources

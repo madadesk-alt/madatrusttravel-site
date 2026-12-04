@@ -23,7 +23,7 @@
 <label>{{ t.form.travellers }}<input type="number" name="voyageurs" min="1" max="99" placeholder="2"></label>
 <label>{{ t.form.budget }}<input type="text" name="budget" placeholder="{{ t.form.budget_ph }}"></label>
 <label class="wide">{{ t.form.wishes }}<textarea name="envies" rows="{{ 5 if full else 3 }}" placeholder="{{ t.form.wishes_ph }}"></textarea></label>
-<label class="consent wide"><input type="checkbox" name="consentement" value="oui" required><span>{{ t.form.consent }}</span></label>
+<label class="consent wide"><input type="checkbox" name="consentement" value="oui" required><span>{{ t.form.consent }} <a href="{{ link(lang, 'confidentialite') }}" target="_blank" rel="noopener">{{ t.form.privacy_link }}</a></span></label>
 <button class="btn btn-accent wide" type="submit">{{ t.form.submit }}</button>
 <noscript><p class="small wide">{{ t.form.noscript }}</p></noscript>
 </form>

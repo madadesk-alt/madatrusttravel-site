@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+<div class="article-head">
+<h1 class="article-title">{{ page.name }}</h1>
+<p class="lead">{{ page.intro }}</p>
+<p class="muted small">{{ page.updated }}</p>
+</div>
+</section>
+
+<section class="wrap pt legal-body">
+{% for s in page.sections %}
+<div>
+<div class="section-head"><h2>{{ s.heading }}</h2></div>
+{% for p in s.paragraphs or [] %}<p class="body-text">{{ p }}</p>{% endfor %}
+{% if s.bullets %}<ul class="bullets">{% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
+{% for p in s.after or [] %}<p class="body-text">{{ p }}</p>{% endfor %}
+</div>
+{% endfor %}
+</section>
+{% endblock %}

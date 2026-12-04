@@ -1,0 +1,63 @@
+template: legal
+name: "Privacy policy"
+title: "Privacy policy | MadaTrust"
+description: "What data MadaTrust Travel collects with the quote form, why, who it is shared with, how long it is kept and how to exercise your rights."
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+intro: "We only collect what we need to find you the best quote. Here is what we do with your information."
+updated: "Last updated: 4 December 2026"
+
+sections:
+  - heading: "Who is responsible for your data"
+    paragraphs:
+      - "[COMPANY NAME], [REGISTERED ADDRESS], Madagascar, publisher of madatrusttravel.com. For any question about your data: contact@madatrusttravel.com."
+
+  - heading: "The data we collect"
+    paragraphs:
+      - "When you fill in the quote form:"
+    bullets:
+      - "your name and email address (required);"
+      - "your phone or WhatsApp number and your country (optional);"
+      - "your plans: destinations, dates, length of stay, number of travellers, budget and wishes;"
+      - "the language and the page of the site you write from."
+    after:
+      - "Please do not include sensitive information (health, religion…) in the free-text field: it is not needed to prepare a quote."
+      - "To block automated submissions, the server keeps the times of your submissions for one hour, linked to an encrypted fingerprint of your IP address. The host also keeps technical connection logs."
+
+  - heading: "Why we use it"
+    bullets:
+      - "To answer your request and contact you about it."
+      - "To consult licensed local agencies, compare and negotiate their offers."
+      - "To send you the offer or offers we select."
+    after:
+      - "We do this because you agreed to it by ticking the box on the form, and because it is needed to prepare the trip you are asking for. We do not send newsletters and we do not sell your data."
+
+  - heading: "Who we share it with"
+    bullets:
+      - "The licensed local agencies in Madagascar consulted for your quote. We only send them what they need to prepare an offer."
+      - "Our host, Hostinger International Ltd (Cyprus), which hosts the site and the contact@madatrusttravel.com mailbox."
+    after:
+      - "Madagascar does not have an EU adequacy decision. If you live in the European Union, passing your request to agencies in Madagascar is based on your consent and on the fact that it is needed for the trip you are asking for."
+
+  - heading: "How long we keep it"
+    paragraphs:
+      - "We keep your request and our exchanges for 3 years after our last contact, then delete them. If you book a trip, the necessary records are kept for as long as the law requires. [PERIOD TO CONFIRM]"
+
+  - heading: "Your rights"
+    paragraphs:
+      - "You can ask at any time to access, correct or delete your data, object to its use or withdraw your consent. Write to contact@madatrusttravel.com: we reply within one month."
+      - "In Madagascar, these rights are set out in Law No. 2014-038 on the protection of personal data, supervised by the Commission Malagasy de l'Informatique et des Libertés (CMIL). If you live in the European Union, the General Data Protection Regulation (GDPR) also applies and you can complain to your country's authority, such as the ICO in the UK or the CNIL in France."
+
+  - heading: "Cookies and outside services"
+    paragraphs:
+      - "The site uses no advertising cookies and no audience-measurement tool, so there is no cookie banner to accept."
+      - "Fonts are loaded from Google Fonts servers: your browser then shares your IP address with Google. Photo albums open on the site, without any outside service."
+
+  - heading: "Security"
+    paragraphs:
+      - "The site runs on HTTPS: form information is encrypted in transit. Requests are not stored in a database on the site: they reach us by email."
+
+  - heading: "Changes"
+    paragraphs:
+      - "We may update this policy. The date of the last update is shown at the top of the page."

@@ -1,0 +1,56 @@
+template: legal
+name: "Mentions légales"
+title: "Mentions légales | MadaTrust"
+description: "Éditeur, hébergeur, activité de mise en relation et conditions d'utilisation du site MadaTrust Travel."
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+intro: "Qui publie ce site, qui l'héberge et ce que vous pouvez en attendre."
+updated: "Dernière mise à jour : 4 décembre 2026"
+
+sections:
+  - heading: "Éditeur du site"
+    paragraphs:
+      - "Le site madatrusttravel.com est édité par :"
+    bullets:
+      - "Raison sociale : [RAISON SOCIALE]"
+      - "Forme juridique : [FORME JURIDIQUE]"
+      - "Siège : [ADRESSE DU SIÈGE], Madagascar"
+      - "NIF : [NIF]"
+      - "STAT : [NUMÉRO STAT]"
+      - "RCS : [NUMÉRO RCS]"
+      - "Directeur de la publication : [NOM ET PRÉNOM]"
+      - "Contact : contact@madatrusttravel.com"
+      - "Téléphone : [TÉLÉPHONE]"
+
+  - heading: "Hébergeur"
+    paragraphs:
+      - "Le site est hébergé par Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Chypre — www.hostinger.com."
+
+  - heading: "Notre activité"
+    paragraphs:
+      - "MadaTrust Travel publie un guide pratique de Madagascar et propose un service gratuit de mise en relation : nous transmettons votre demande à des agences locales agréées, nous comparons et négocions leurs offres, puis nous vous envoyons la meilleure."
+      - "MadaTrust Travel n'est pas l'organisateur du voyage. Le voyage est vendu, facturé et réalisé par l'agence que vous choisissez, qui en est seule responsable. Votre contrat est conclu directement avec cette agence."
+      - "[LICENCE OU AGRÉMENT DU MINISTÈRE DU TOURISME, LE CAS ÉCHÉANT]"
+
+  - heading: "Informations publiées"
+    paragraphs:
+      - "Nous vérifions les informations pratiques du guide (visa, santé, transports, prix) et indiquons nos sources. Elles peuvent toutefois changer sans préavis. Avant de partir, vérifiez les règles en vigueur auprès des sources officielles, en particulier pour le visa et la santé."
+      - "Les prix et durées indiqués sont des ordres de grandeur. Seul le devis de l'agence fait foi."
+
+  - heading: "Propriété intellectuelle"
+    paragraphs:
+      - "Les textes, la mise en page et le logo de MadaTrust Travel sont protégés. Toute reproduction sans autorisation écrite est interdite."
+      - "Les photos proviennent de banques d'images libres (licence Unsplash) ou de Wikimedia Commons. Les photos sous licence Creative Commons sont créditées à côté de l'image, avec leur auteur et leur licence."
+
+  - heading: "Liens vers d'autres sites"
+    paragraphs:
+      - "Le site contient des liens vers des sites extérieurs (sources officielles, compagnies, parcs). MadaTrust Travel n'a pas de contrôle sur leur contenu et n'en est pas responsable."
+
+  - heading: "Données personnelles"
+    paragraphs:
+      - "La façon dont nous traitons les informations envoyées avec le formulaire de devis est expliquée dans notre politique de confidentialité."
+
+  - heading: "Droit applicable"
+    paragraphs:
+      - "Les présentes mentions sont régies par le droit malgache. [À CONFIRMER AVEC VOTRE CONSEIL JURIDIQUE]"

@@ -1,0 +1,56 @@
+template: legal
+name: "Note legali"
+title: "Note legali | MadaTrust"
+description: "Editore, hosting, servizio di intermediazione e condizioni d'uso del sito MadaTrust Travel."
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+intro: "Chi pubblica questo sito, chi lo ospita e cosa potete aspettarvi."
+updated: "Ultimo aggiornamento: 4 dicembre 2026"
+
+sections:
+  - heading: "Editore del sito"
+    paragraphs:
+      - "Il sito madatrusttravel.com è pubblicato da:"
+    bullets:
+      - "Ragione sociale: [RAGIONE SOCIALE]"
+      - "Forma giuridica: [FORMA GIURIDICA]"
+      - "Sede: [INDIRIZZO DELLA SEDE], Madagascar"
+      - "NIF (codice fiscale): [NIF]"
+      - "STAT: [NUMERO STAT]"
+      - "RCS (registro delle imprese): [NUMERO RCS]"
+      - "Direttore della pubblicazione: [NOME E COGNOME]"
+      - "Contatto: contact@madatrusttravel.com"
+      - "Telefono: [TELEFONO]"
+
+  - heading: "Hosting"
+    paragraphs:
+      - "Il sito è ospitato da Hostinger International Ltd, 61 Lordou Vironos Street, 6023 Larnaca, Cipro — www.hostinger.com."
+
+  - heading: "La nostra attività"
+    paragraphs:
+      - "MadaTrust Travel pubblica una guida pratica del Madagascar e offre un servizio gratuito di intermediazione: trasmettiamo la vostra richiesta ad agenzie locali autorizzate, confrontiamo e negoziamo le loro offerte, poi vi inviamo la migliore."
+      - "MadaTrust Travel non è l'organizzatore del viaggio. Il viaggio è venduto, fatturato e realizzato dall'agenzia che scegliete, che ne è l'unica responsabile. Il contratto è stipulato direttamente con questa agenzia."
+      - "[LICENZA O AUTORIZZAZIONE DEL MINISTERO DEL TURISMO, SE PREVISTA]"
+
+  - heading: "Informazioni pubblicate"
+    paragraphs:
+      - "Verifichiamo le informazioni pratiche della guida (visto, salute, trasporti, prezzi) e citiamo le nostre fonti. Possono comunque cambiare senza preavviso. Prima di partire, verificate le regole in vigore presso le fonti ufficiali, in particolare per il visto e la salute."
+      - "Prezzi e durate sono indicativi. Fa fede solo il preventivo dell'agenzia."
+
+  - heading: "Proprietà intellettuale"
+    paragraphs:
+      - "I testi, l'impaginazione e il logo di MadaTrust Travel sono protetti. È vietata qualsiasi riproduzione senza autorizzazione scritta."
+      - "Le foto provengono da banche di immagini libere (licenza Unsplash) o da Wikimedia Commons. Le foto con licenza Creative Commons sono accreditate accanto all'immagine, con autore e licenza."
+
+  - heading: "Link ad altri siti"
+    paragraphs:
+      - "Il sito contiene link a siti esterni (fonti ufficiali, compagnie, parchi). MadaTrust Travel non ne controlla il contenuto e non ne è responsabile."
+
+  - heading: "Dati personali"
+    paragraphs:
+      - "Il modo in cui trattiamo le informazioni inviate con il modulo di preventivo è spiegato nella nostra informativa sulla privacy."
+
+  - heading: "Legge applicabile"
+    paragraphs:
+      - "Le presenti note sono disciplinate dalla legge malgascia. [DA CONFERMARE CON IL VOSTRO CONSULENTE LEGALE]"

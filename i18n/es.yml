@@ -71,6 +71,7 @@ form:
   destination_ph: p. ej. Nosy Be, RN7, Tsingy…
   length: Duración del viaje
   length_ph: p. ej. 15 días
+  privacy_link: "Cómo usamos sus datos"
   consent: "Acepto que mis datos se utilicen para preparar mi presupuesto y se transmitan a las agencias locales autorizadas consultadas."
   noscript: "Activa JavaScript para enviar el formulario, o escríbenos directamente."
   error_title: No se ha podido enviar la solicitud
@@ -81,9 +82,23 @@ form:
   privacy_text: "Tus datos solo sirven para preparar tu presupuesto. Solo se transmiten a las agencias consultadas para tu viaje y nunca se venden."
 footer_about: La guía práctica de Madagascar y un servicio de presupuestos negociados con agencias locales autorizadas.
 footer_cols:
-  - { title: Preparar, links: Visado · Salud · Temporadas · Presupuesto }
-  - { title: Práctico, links: Preguntas frecuentes · Glosario · Teléfonos útiles }
-  - { title: Quiénes somos, links: Nuestro papel · Agencias socias · Aviso legal }
+  - title: "Preparar"
+    items:
+      - { label: "Visado", page: preparer/visa }
+      - { label: "Salud", page: preparer/sante }
+      - { label: "Temporadas", page: preparer/meilleure-saison }
+      - { label: "Presupuesto", page: preparer/budget }
+  - title: "Práctico"
+    items:
+      - { label: "Preguntas frecuentes" }
+      - { label: "Glosario" }
+      - { label: "Teléfonos útiles" }
+  - title: "Quiénes somos"
+    items:
+      - { label: "Nuestro papel" }
+      - { label: "Agencias socias" }
+      - { label: "Aviso legal", page: mentions-legales }
+      - { label: "Privacidad", page: confidentialite }
 colon: ":"
 important: Importante
 sources: Fuentes

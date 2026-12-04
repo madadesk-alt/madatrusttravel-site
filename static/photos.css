@@ -60,3 +60,10 @@
   .lb-cap { padding: 0 14px; }
   .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; }
 }
+/* Pied de page : liens et pages légales */
+.site-footer a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.site-footer a:hover { color: var(--paper); }
+.legal-body > div { max-width: 760px; }
+.legal-body > div + div { margin-top: 12px; }
+.legal-body .bullets { margin-bottom: 8px; }
+.quote-form .consent a { color: inherit; text-decoration: underline; }

@@ -1,0 +1,63 @@
+template: legal
+name: "Politique de confidentialité"
+title: "Politique de confidentialité | MadaTrust"
+description: "Quelles données MadaTrust Travel collecte avec le formulaire de devis, pourquoi, avec qui elles sont partagées, combien de temps elles sont gardées et comment exercer vos droits."
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+intro: "Nous collectons uniquement ce qu'il faut pour vous trouver le meilleur devis. Voici ce que nous faisons de vos informations."
+updated: "Dernière mise à jour : 4 décembre 2026"
+
+sections:
+  - heading: "Qui est responsable de vos données"
+    paragraphs:
+      - "[RAISON SOCIALE], [ADRESSE DU SIÈGE], Madagascar, éditeur de madatrusttravel.com. Pour toute question sur vos données : contact@madatrusttravel.com."
+
+  - heading: "Les données que nous collectons"
+    paragraphs:
+      - "Quand vous remplissez le formulaire de devis :"
+    bullets:
+      - "votre nom et votre adresse e-mail (obligatoires) ;"
+      - "votre téléphone ou WhatsApp et votre pays (facultatifs) ;"
+      - "votre projet : destinations, dates, durée, nombre de voyageurs, budget et envies ;"
+      - "la langue et la page du site depuis lesquelles vous écrivez."
+    after:
+      - "N'indiquez pas d'informations sensibles (santé, religion…) dans le champ libre : elles ne sont pas nécessaires pour établir un devis."
+      - "Pour bloquer les envois automatiques, le serveur garde pendant une heure l'heure de vos envois, associée à une empreinte chiffrée de votre adresse IP. L'hébergeur conserve aussi des journaux techniques de connexion."
+
+  - heading: "Pourquoi nous les utilisons"
+    bullets:
+      - "Répondre à votre demande et vous recontacter à son sujet."
+      - "Consulter des agences locales agréées, comparer et négocier leurs offres."
+      - "Vous envoyer la ou les offres retenues."
+    after:
+      - "Nous le faisons parce que vous l'avez accepté en cochant la case du formulaire, et parce que c'est nécessaire pour préparer le voyage que vous demandez. Nous n'envoyons pas de newsletter et nous ne vendons pas vos données."
+
+  - heading: "Avec qui nous les partageons"
+    bullets:
+      - "Les agences locales agréées consultées pour votre devis, à Madagascar. Nous leur transmettons seulement ce qui est utile pour établir une offre."
+      - "Notre hébergeur, Hostinger International Ltd (Chypre), qui héberge le site et la messagerie contact@madatrusttravel.com."
+    after:
+      - "Madagascar n'a pas de décision d'adéquation de l'Union européenne. Si vous résidez dans l'Union européenne, la transmission de votre demande aux agences de Madagascar repose sur votre consentement et sur le fait qu'elle est nécessaire au voyage que vous demandez."
+
+  - heading: "Combien de temps nous les gardons"
+    paragraphs:
+      - "Nous gardons votre demande et nos échanges pendant 3 ans après notre dernier contact, puis nous les supprimons. Si vous réservez un voyage, les éléments nécessaires sont conservés aussi longtemps que la loi l'exige. [DURÉE À CONFIRMER]"
+
+  - heading: "Vos droits"
+    paragraphs:
+      - "Vous pouvez à tout moment demander à accéder à vos données, à les corriger ou à les faire supprimer, vous opposer à leur utilisation ou retirer votre consentement. Écrivez à contact@madatrusttravel.com : nous répondons sous un mois."
+      - "À Madagascar, ces droits sont prévus par la loi n° 2014-038 sur la protection des données à caractère personnel, dont l'autorité de contrôle est la Commission Malagasy de l'Informatique et des Libertés (CMIL). Si vous résidez dans l'Union européenne, le Règlement général sur la protection des données (RGPD) s'applique aussi, et vous pouvez saisir l'autorité de votre pays, par exemple la CNIL en France."
+
+  - heading: "Cookies et services extérieurs"
+    paragraphs:
+      - "Le site n'utilise ni cookies publicitaires, ni outil de mesure d'audience. Il n'y a donc pas de bandeau cookies à accepter."
+      - "Les polices de caractères sont chargées depuis les serveurs de Google Fonts : votre navigateur communique alors votre adresse IP à Google. Les albums photos s'ouvrent sur le site, sans service extérieur."
+
+  - heading: "Sécurité"
+    paragraphs:
+      - "Le site fonctionne en HTTPS : les informations du formulaire sont chiffrées pendant leur envoi. Les demandes ne sont pas enregistrées dans une base de données sur le site : elles nous parviennent par e-mail."
+
+  - heading: "Modifications"
+    paragraphs:
+      - "Nous pouvons mettre à jour cette politique. La date de dernière mise à jour figure en haut de la page."

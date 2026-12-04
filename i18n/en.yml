@@ -71,6 +71,7 @@ form:
   destination_ph: e.g. Nosy Be, RN7, Tsingy…
   length: Length of stay
   length_ph: e.g. 15 days
+  privacy_link: "How we use your data"
   consent: "I agree that my details may be used to prepare my quote and shared with the licensed local agencies consulted."
   noscript: "Please enable JavaScript to send the form, or email us directly."
   error_title: Your request could not be sent
@@ -81,9 +82,23 @@ form:
   privacy_text: "Your details are only used to prepare your quote. They are shared only with the agencies consulted for your trip, and never sold."
 footer_about: The practical guide to Madagascar, and a negotiated-quote service with licensed local agencies.
 footer_cols:
-  - { title: Plan, links: Visa · Health · Seasons · Budget }
-  - { title: Practical, links: FAQ · Glossary · Useful numbers }
-  - { title: About, links: Our role · Partner agencies · Legal notice }
+  - title: "Plan"
+    items:
+      - { label: "Visa", page: preparer/visa }
+      - { label: "Health", page: preparer/sante }
+      - { label: "Seasons", page: preparer/meilleure-saison }
+      - { label: "Budget", page: preparer/budget }
+  - title: "Practical"
+    items:
+      - { label: "FAQ" }
+      - { label: "Glossary" }
+      - { label: "Useful numbers" }
+  - title: "About"
+    items:
+      - { label: "Our role" }
+      - { label: "Partner agencies" }
+      - { label: "Legal notice", page: mentions-legales }
+      - { label: "Privacy", page: confidentialite }
 colon: ":"
 important: Important
 sources: Sources

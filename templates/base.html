@@ -66,7 +66,7 @@
 <footer class="site-footer"><div class="wrap footer-in">
 <div class="footer-about"><p class="footer-name">MadaTrust Travel</p><p>{{ t.footer_about }}</p></div>
 {% for col in t.footer_cols %}
-<div><p class="footer-title">{{ col.title }}</p><p>{{ col.links }}</p></div>
+<div><p class="footer-title">{{ col.title }}</p><p>{% for it in col["items"] %}{% if it.page and link(lang, it.page) %}<a href="{{ link(lang, it.page) }}">{{ it.label }}</a>{% else %}{{ it.label }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
 {% endfor %}
 </div>
 <div class="wrap footer-legal">{{ t.legal_short }}</div>
