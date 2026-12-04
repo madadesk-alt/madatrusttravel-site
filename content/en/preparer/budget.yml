@@ -10,7 +10,7 @@ breadcrumb:
 verified_on: "[DATE]"
 verified_by: "[NAME / AGENCY]"
 intro: "On the ground, Madagascar remains affordable. What really adds up is distance: domestic flights and a car with driver are often the biggest part of the budget. Here are the costs to plan for."
-warning: "Prices vary with the season, the level of comfort and the ariary exchange rate. The ranges below are indicative and will be completed with our partner agencies. [Ranges to confirm before publication.]"
+warning: "Prices vary with the season, the level of comfort and the exchange rate (about 5,000 ariary to €1 in late 2026). These ranges are estimates made in December 2026 from flight comparison sites, traveller forums and published rates. Only the agency's quote is binding. Madagascar National Parks announced it would double park entry fees, then suspended the rise in November 2026: check before you go."
 
 facts_title: "Key points"
 facts:
@@ -28,17 +28,17 @@ sections:
     table:
       head: ["Item", "Indicative range", "Note"]
       rows:
-        - ["International flight", "[TO COMPLETE]", "Depends on season and departure city."]
+        - ["International flight", "€750 to €1,400 return from Paris", "Depends on season and departure city."]
         - ["Visa", "€30 to €50", "Prices in force since February 2026."]
-        - ["Domestic flight", "[TO COMPLETE]", "Tana–Nosy Be: about €300 return, average seen on comparison sites."]
-        - ["Car with driver", "[€ PER DAY]", "Fuel and driver's costs often included: check each quote."]
-        - ["Simple accommodation", "[€ PER NIGHT]", ""]
-        - ["Comfortable accommodation", "[€ PER NIGHT]", ""]
-        - ["Meals", "[€ PER MEAL]", "Local eateries (gargotes) are very cheap."]
-        - ["National parks", "[€ ENTRY + GUIDE]", "A local guide is compulsory in the parks."]
+        - ["Domestic flight", "€200 to €400 return", "Tana–Nosy Be: about €300 return, average seen on comparison sites."]
+        - ["Car with driver", "€40 to €60 a day without fuel; €70 to €120 with fuel", "Fuel and driver's costs often included: check each quote."]
+        - ["Simple accommodation", "€15 to €35 per room", ""]
+        - ["Comfortable accommodation", "€50 to €150 per room", ""]
+        - ["Meals", "€3 to €8 in a local eatery, €10 to €20 in a restaurant", "Local eateries (gargotes) are very cheap."]
+        - ["National parks", "45,000 to 65,000 Ar entry per day (€9 to €13), plus 20,000 to 80,000 Ar for the guide per circuit", "A local guide is compulsory in the parks."]
   - heading: "Sample budgets"
     paragraphs:
-      - "[Three examples of a 15-day trip, from budget to comfort, to be prepared with our partner agencies.]"
+      - "For 15 days, per person, for two, international flight included: about €1,600 to €2,000 on a tight budget (simple rooms, taxi-brousse, few domestic flights); €2,500 to €3,200 mid-range (car with driver, one or two domestic flights, good hotels); €4,000 to €5,500 for comfort (lodges, several domestic flights, private excursions). These are estimates: the agencies' quotes give the real price."
   - heading: "Money on the ground"
     bullets:
       - "You cannot buy ariary before you leave: exchange money on arrival, at the airport or in town."
@@ -62,9 +62,13 @@ sources:
     url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
   - name: "Liligo — Average Antananarivo–Nosy Be flight price (in French)"
     url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
+  - name: "L'Express de Madagascar — Park entry fee rise suspended (November 2026, in French)"
+    url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
+  - name: "KAYAK — Paris–Antananarivo flight prices (in French)"
+    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
 
 faq:
   - q: "What budget for 15 days in Madagascar?"
-    a: "[Answer to prepare with our partner agencies, with three levels of comfort.]"
+    a: "Allow about €1,600 to €2,000 per person on a tight budget, €2,500 to €3,200 mid-range and €4,000 or more for comfort, international flight included. Domestic flights and the car with driver make the biggest difference."
   - q: "Should I bring euros?"
     a: "Yes, euros in cash are handy for exchanging on arrival. Keep a reserve in case an ATM is out of order."

@@ -10,7 +10,7 @@ breadcrumb:
 verified_on: "[DATA]"
 verified_by: "[NOME / AGENZIA]"
 intro: "Sul posto il Madagascar resta una destinazione accessibile. Ciò che pesa davvero sono le distanze: voli interni e auto con autista rappresentano spesso la parte più grande del budget. Ecco le voci da prevedere."
-warning: "I prezzi variano secondo la stagione, il livello di comfort e il cambio dell'ariary. Le fasce qui sotto sono indicative e saranno completate con le nostre agenzie partner. [Fasce da confermare prima della pubblicazione.]"
+warning: "I prezzi variano con la stagione, il livello di comfort e il tasso di cambio (circa 5.000 ariary per 1 € a fine 2026). Queste fasce sono stime fatte a dicembre 2026 da comparatori di voli, forum di viaggiatori e tariffe pubblicate. Fa fede solo il preventivo dell'agenzia. Madagascar National Parks aveva annunciato il raddoppio dei biglietti d'ingresso, poi lo ha sospeso a novembre 2026: verificate prima di partire."
 
 facts_title: "L'essenziale"
 facts:
@@ -28,17 +28,17 @@ sections:
     table:
       head: ["Voce", "Fascia indicativa", "Nota"]
       rows:
-        - ["Volo internazionale", "[DA COMPLETARE]", "Secondo la stagione e la città di partenza."]
+        - ["Volo internazionale", "750-1.400 € andata e ritorno da Parigi", "Secondo la stagione e la città di partenza."]
         - ["Visto", "Da 30 a 50 €", "Tariffe in vigore da febbraio 2026."]
-        - ["Volo interno", "[DA COMPLETARE]", "Tana–Nosy Be: circa 300 € andata e ritorno, media osservata sui comparatori."]
-        - ["Auto con autista", "[€ AL GIORNO]", "Carburante e spese dell'autista spesso inclusi: verificalo in ogni preventivo."]
-        - ["Alloggio semplice", "[€ A NOTTE]", ""]
-        - ["Alloggio confortevole", "[€ A NOTTE]", ""]
-        - ["Pasti", "[€ A PASTO]", "Le trattorie locali (gargotes) sono molto economiche."]
-        - ["Parchi nazionali", "[€ INGRESSO + GUIDA]", "La guida locale è obbligatoria nei parchi."]
+        - ["Volo interno", "200-400 € andata e ritorno", "Tana–Nosy Be: circa 300 € andata e ritorno, media osservata sui comparatori."]
+        - ["Auto con autista", "40-60 € al giorno senza carburante; 70-120 € con carburante", "Carburante e spese dell'autista spesso inclusi: verificalo in ogni preventivo."]
+        - ["Alloggio semplice", "15-35 € a camera", ""]
+        - ["Alloggio confortevole", "50-150 € a camera", ""]
+        - ["Pasti", "3-8 € in una gargote, 10-20 € al ristorante", "Le trattorie locali (gargotes) sono molto economiche."]
+        - ["Parchi nazionali", "45.000-65.000 Ar d'ingresso al giorno (9-13 €), più 20.000-80.000 Ar di guida per circuito", "La guida locale è obbligatoria nei parchi."]
   - heading: "Esempi di budget"
     paragraphs:
-      - "[Tre esempi di viaggio di 15 giorni, dal budget ridotto al comfort, da preparare con le agenzie partner.]"
+      - "Per 15 giorni, a persona, in due, volo internazionale incluso: circa 1.600-2.000 € con budget ridotto (alloggi semplici, taxi-brousse, pochi voli interni); 2.500-3.200 € con comfort medio (auto con autista, uno o due voli interni, buoni hotel); 4.000-5.500 € con comfort (lodge, diversi voli interni, escursioni private). Sono stime: il preventivo delle agenzie indica il prezzo reale."
   - heading: "Il denaro sul posto"
     bullets:
       - "L'ariary non si compra prima della partenza: si cambia all'arrivo, in aeroporto o in città."
@@ -62,9 +62,13 @@ sources:
     url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
   - name: "Liligo — Prezzo medio del volo Antananarivo–Nosy Be (in francese)"
     url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
+  - name: "L'Express de Madagascar — Aumento dei biglietti dei parchi sospeso (novembre 2026, in francese)"
+    url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
+  - name: "KAYAK — Prezzi dei voli Parigi–Antananarivo (in francese)"
+    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
 
 faq:
   - q: "Che budget per 15 giorni in Madagascar?"
-    a: "[Risposta da preparare con le agenzie partner, con tre livelli di comfort.]"
+    a: "Calcolate circa 1.600-2.000 € a persona con budget ridotto, 2.500-3.200 € con comfort medio e 4.000 € o più con comfort, volo internazionale incluso. I voli interni e l'auto con autista fanno la differenza maggiore."
   - q: "Conviene portare euro?"
     a: "Sì, gli euro in contanti sono comodi per il cambio sul posto. Tienine una riserva nel caso un bancomat non funzioni."
