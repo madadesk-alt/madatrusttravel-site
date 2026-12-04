@@ -10,7 +10,7 @@ breadcrumb:
 verified_on: "[FECHA]"
 verified_by: "[NOMBRE / AGENCIA]"
 intro: "Para cualquier estancia turística en Madagascar se necesita visado, aunque sea de pocos días. Se pide en línea antes de salir (e-visa) o se obtiene a la llegada al aeropuerto. Los precios subieron en febrero de 2026."
-warning: "Usa solo el portal oficial del gobierno malgache. Algunas webs intermediarias cobran mucho más por el mismo visado. [Dirección exacta del portal oficial por confirmar antes de publicar.]"
+warning: "Usa solo el portal oficial del gobierno malgache. Algunas webs intermediarias cobran mucho más por el mismo visado. El portal oficial es evisamada-mg.com."
 
 facts_title: "Lo esencial"
 facts:
@@ -28,7 +28,7 @@ facts:
 sections:
   - heading: "Los precios desde febrero de 2026"
     paragraphs:
-      - "El gobierno malgache revisó los precios de los visados turísticos el 16 de febrero de 2026. El visado de 15 días, que costó 10 € durante años, cuesta ahora 30 €."
+      - "El gobierno malgache revisó los precios de los visados turísticos el 16 de febrero de 2026. El e-visa de 15 días, que costó 10 € durante años, cuesta ahora 30 €. La tabla recoge los precios del e-visa; los de la ventanilla a la llegada figuran más abajo."
     table:
       head: ["Duración de la estancia", "Precio"]
       rows:
@@ -39,7 +39,7 @@ sections:
   - heading: "¿E-visa o visado a la llegada?"
     paragraphs:
       - "El e-visa se pide en línea y evita la cola en la ventanilla del aeropuerto. Es la opción más sencilla."
-      - "El visado a la llegada sigue siendo posible en los aeropuertos internacionales (Antananarivo, Nosy Be). Prevé tiempo a la llegada y el importe exacto en efectivo. [POR VERIFICAR: precio aplicado en ventanilla para estancias de menos de 15 días.]"
+      - "El visado a la llegada sigue siendo posible en los aeropuertos internacionales (Antananarivo, Nosy Be), para 60 días como máximo. Para una estancia de menos de 15 días es gratuito, pero se cobran 10 € de gastos de control fronterizo. Cuente 35 € para 30 días y 40 € para 60 días. Prevé tiempo a la llegada y el importe exacto en efectivo."
   - heading: "Los documentos que preparar"
     bullets:
       - "Un pasaporte válido al menos 6 meses. Por prudencia, cuenta 6 meses después de la fecha de regreso, con al menos dos páginas libres."
@@ -48,7 +48,7 @@ sections:
       - "La dirección de tu primer alojamiento."
   - heading: "Prolongar la estancia"
     paragraphs:
-      - "El visado turístico no puede convertirse en visado de larga estancia. Se puede pedir una prórroga sobre el terreno en el servicio de inmigración de Antananarivo. [POR VERIFICAR: condiciones y coste actuales.]"
+      - "El visado turístico no se puede prorrogar ni convertir en visado de larga estancia. Única excepción: para llegar a 90 días en total, se pueden pedir 30 días más en el servicio de migración de Anosy, en Antananarivo (formulario, justificante de alojamiento, 2 fotos de carné, 80.000 ariary)."
 
 tips:
   - kind: bonplan
@@ -62,14 +62,14 @@ related:
   - preparer/meilleure-saison
 
 sources:
-  - name: "France Diplomatie — Consejos para viajeros, Madagascar (en francés)"
-    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "France Diplomatie — Madagascar, entrada y estancia (actualizado el 13 de noviembre de 2026, en francés)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour"
   - name: "Mada360 — Visado Madagascar 2026, precios y e-visa (en francés)"
     url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
 
 faq:
   - q: "¿Necesito visado para un viaje de una semana?"
-    a: "Sí. El visado se exige desde el primer día para cualquier estancia turística. Desde febrero de 2026, el visado de hasta 15 días cuesta 30 €."
+    a: "Sí. El visado se exige desde el primer día para cualquier estancia turística. Para menos de 15 días, cuente 30 € con el e-visa, o 10 € de gastos en la ventanilla del aeropuerto."
   - q: "¿Con cuánta antelación pedir el e-visa?"
     a: "Al menos 7 días antes de salir. La tramitación suele tardar de 48 a 72 horas."
   - q: "¿Las normas son las mismas si llego a Nosy Be?"
