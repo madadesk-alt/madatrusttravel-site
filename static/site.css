@@ -231,3 +231,6 @@ html[lang="ja"] .logo { font-family: 'Barlow Condensed', 'Arial Narrow', sans-se
 .updated { margin: 6px 0 0; }
 .tip-owner { background: #E3ECE6; border-left: 5px solid var(--forest, #1f3d2b); margin: 16px 0; } .tip-owner .tip-title { color: var(--forest, #1f3d2b); }
 .tip-owner p { margin: 6px 0 0; }
+.root-langs { list-style: none; padding: 0; display: grid; gap: 12px; }
+.root-langs li { border-top: 1px solid #ddd; padding-top: 10px; }
+.root-langs strong { font-family: var(--cond); text-transform: uppercase; font-size: 20px; margin-right: 8px; }

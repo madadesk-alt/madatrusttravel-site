@@ -21,13 +21,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python build.py
-      - name: Récupérer la version en ligne (pour IndexNow)
+      - name: Récupérer la version en ligne (dates de modification et IndexNow)
         uses: actions/checkout@v4
         continue-on-error: true
         with:
           ref: deploy
           path: old
+      - run: python build.py
       - name: Publier public/ sur la branche deploy
         uses: peaceiris/actions-gh-pages@v4
         with:

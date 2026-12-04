@@ -11,6 +11,9 @@ import shutil
 import hashlib
 
 import yaml
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent / "scripts"))
+import html2md  # noqa: E402
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).parent
@@ -82,6 +85,25 @@ def main() -> None:
         return "/static/%s?v=%s" % (name, hashlib.md5((ROOT / "static" / name).read_bytes()).hexdigest()[:8])
     env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos, data=data, asset=asset)
 
+    # Date de dernière modification : comparée à la version en ligne (dossier old/,
+    # récupéré par la publication automatique). Page identique : on garde sa date.
+    import re as _re
+    from datetime import date as _date
+    old_dir = ROOT / "old"
+    today = _date.today().isoformat()
+    old_dates = {}
+    if (old_dir / "sitemap.xml").exists():
+        for loc, lm in _re.findall(r"<loc>https?://[^/<]+(/[^<]*)</loc>\s*<lastmod>([^<]+)</lastmod>", (old_dir / "sitemap.xml").read_text(encoding="utf-8")):
+            old_dates[loc] = lm
+
+    def lastmod_for(url, html):
+        old = old_dir / url.strip("/") / "index.html"
+        if not old_dir.exists():
+            return str(config.get("content_updated", today))
+        if old.exists() and old.read_text(encoding="utf-8") == html:
+            return old_dates.get(url, str(config.get("content_updated", today)))
+        return today
+
     sitemap = []
     for key, versions in pages.items():
         for code, page in versions.items():
@@ -95,13 +117,18 @@ def main() -> None:
             dest = OUT / page["url"].strip("/") / "index.html"
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_text(html, encoding="utf-8")
+            (dest.parent / "index.md").write_text(
+                html2md.convert(html, config["site_url"].rstrip("/"), page["url"], page.get("title", ""), page.get("description", "")),
+                encoding="utf-8")
             if not page.get("noindex"):
-                sitemap.append((page["url"], alternates))
+                sitemap.append((page["url"], alternates, lastmod_for(page["url"], html)))
 
     # Page racine : envoie le visiteur vers sa langue (français par défaut)
-    (OUT / "index.html").write_text(
-        env.get_template("root.html").render(), encoding="utf-8"
-    )
+    root_pages = {c: pages["index"][c] for c in codes if c in pages.get("index", {})}
+    root_t = {c: load_yaml(ROOT / "i18n" / f"{c}.yml") for c in codes}
+    root_html = env.get_template("root.html").render(root_pages=root_pages, root_t=root_t, link=link)
+    (OUT / "index.html").write_text(root_html, encoding="utf-8")
+    (OUT / "index.md").write_text(html2md.convert(root_html, config["site_url"].rstrip("/"), "/", "MadaTrust Travel", "Practical travel guide to Madagascar in six languages"), encoding="utf-8")
 
     # Index de recherche par langue (champ de recherche de l'accueil)
     import json as _json
@@ -121,7 +148,7 @@ def main() -> None:
     if config.get("noindex"):
         robots = "User-agent: *\nDisallow: /\n"
     else:
-        robots = f"User-agent: *\nAllow: /\nSitemap: {site}/sitemap.xml\n"
+        robots = f"User-agent: *\nContent-Signal: {config.get('content_signal', 'search=yes, ai-input=yes, ai-train=no')}\nAllow: /\n\nSitemap: {site}/sitemap.xml\n"
     (OUT / "robots.txt").write_text(robots, encoding="utf-8")
 
     lines = [
@@ -129,14 +156,18 @@ def main() -> None:
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
-    for url, alternates in sitemap:
+    for url, alternates, lastmod in sitemap:
         lines.append(f"  <url><loc>{site}{url}</loc>")
+        lines.append(f"    <lastmod>{lastmod}</lastmod>")
         for alt in alternates:
             lines.append(
                 f'    <xhtml:link rel="alternate" hreflang="{alt["code"]}" '
                 f'href="{site}{alt["url"]}"/>'
             )
         lines.append("  </url>")
+    lines.append(f"  <url><loc>{site}/</loc>")
+    lines.append(f"    <lastmod>{lastmod_for('/', root_html)}</lastmod>")
+    lines.append("  </url>")
     lines.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 

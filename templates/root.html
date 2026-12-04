@@ -1,18 +1,39 @@
 <!doctype html>
-<html lang="{{ langs[0].code }}">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ config.site_name }}</title>
+<title>MadaTrust Travel: practical guide to Madagascar in six languages</title>
+<meta name="description" content="Practical guide to Madagascar written in Madagascar: visas, health, seasons, budget, 38 destinations and itineraries. Free negotiated quotes from licensed local agencies. In French, English, Italian, Spanish, German and Japanese.">
 {% if config.noindex %}
 <meta name="robots" content="noindex, nofollow">
 {% endif %}
+<link rel="canonical" href="{{ config.site_url }}/">
 {% for l in langs %}
 <link rel="alternate" hreflang="{{ l.code }}" href="{{ config.site_url }}/{{ l.code }}/">
 {% endfor %}
-<link rel="alternate" hreflang="x-default" href="{{ config.site_url }}/{{ langs[0].code }}/">
+<link rel="alternate" hreflang="x-default" href="{{ config.site_url }}/">
+<link rel="alternate" type="text/markdown" href="/index.md">
+<link rel="icon" href="/static/favicon.ico" sizes="any">
+<link rel="stylesheet" href="{{ asset('site.css') }}">
+<meta property="og:site_name" content="MadaTrust Travel">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MadaTrust Travel: practical guide to Madagascar">
+<meta property="og:description" content="Visas, health, seasons, budget, destinations and itineraries, checked on the ground. Free negotiated quotes from licensed local agencies.">
+<meta property="og:url" content="{{ config.site_url }}/">
+<meta property="og:image" content="{{ config.site_url }}/static/logo-512.png">
+{% set _org = {"@type": "Organization", "@id": config.site_url ~ "/#org", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "logo": config.site_url ~ "/static/logo-512.png", "email": "contact@madatrusttravel.com", "description": "Practical travel guide to Madagascar and free quote service with licensed local agencies.", "areaServed": {"@type": "Country", "name": "Madagascar"}, "knowsLanguage": ["fr", "en", "it", "es", "de", "ja"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "email": "contact@madatrusttravel.com", "availableLanguage": ["French", "English"]}} %}
+{% if config.same_as %}{% set _ = _org.update({"sameAs": config.same_as}) %}{% endif %}
+{% set _site = {"@type": "WebSite", "@id": config.site_url ~ "/#website", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "inLanguage": ["fr", "en", "it", "es", "de", "ja"], "publisher": {"@id": config.site_url ~ "/#org"}} %}
+{% set _parts = [] %}
+{% for l in langs %}{% set _ = _parts.append({"@type": "WebPage", "name": root_pages[l.code].title, "url": config.site_url ~ "/" ~ l.code ~ "/", "inLanguage": l.code}) %}{% endfor %}
+{% set _home = {"@type": "WebPage", "@id": config.site_url ~ "/#webpage", "url": config.site_url ~ "/", "name": "MadaTrust Travel", "isPartOf": {"@id": config.site_url ~ "/#website"}, "about": {"@id": config.site_url ~ "/#org"}, "hasPart": _parts} %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": [_org, _site, _home]} | tojson }}</script>
 <script>
+// Visitors go straight to their language. Crawlers and AI agents stay on this page.
 (function () {
+  var ua = navigator.userAgent || "";
+  if (navigator.webdriver || /bot|crawl|spider|slurp|headless|agent|gpt|claude|perplexity|preview|lighthouse/i.test(ua)) return;
   var codes = [{% for l in langs %}"{{ l.code }}"{% if not loop.last %}, {% endif %}{% endfor %}];
   var pref = (navigator.languages || [navigator.language || ""]).map(function (x) { return x.slice(0, 2).toLowerCase(); });
   var pick = codes[0];
@@ -20,10 +41,38 @@
   location.replace("/" + pick + "/");
 })();
 </script>
-<noscript><meta http-equiv="refresh" content="0; url=/{{ langs[0].code }}/"></noscript>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="958720a5-d54f-4d91-89b8-f812cb0e15e1"></script>
+<script src="{{ asset('agent.js') }}" defer></script>
 </head>
 <body>
-<p>{% for l in langs %}<a href="/{{ l.code }}/">{{ l.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<header class="site-header"><div class="wrap header-in"><a class="logo" href="/"><img class="logo-img" src="/static/logo.webp" width="60" height="60" alt="MadaTrust Travel"><span>MadaTrust <em>Travel</em></span></a></div></header>
+<main class="wrap section">
+<h1>MadaTrust Travel: the practical guide to Madagascar</h1>
+<p class="lead">A travel guide to Madagascar written in Madagascar by a small Malagasy team. It covers visas, health, the best season, budget, money, transport and safety, 38 destinations and sample itineraries from 7 to 21 days. Information is checked on the ground and with local agencies; visa, health and safety pages cite official sources.</p>
+<p>We also run a free quote service: you describe your trip, we ask several local agencies licensed by Madagascar's Ministry of Tourism, compare and negotiate, and you choose freely. MadaTrust Travel is not the tour operator; the trip is sold and run by the agency you choose.</p>
+
+<h2>Choose your language</h2>
+<ul class="root-langs">
+{% for l in langs %}
+<li lang="{{ l.code }}"><a href="/{{ l.code }}/"><strong>{{ l.name }}</strong></a> {{ root_pages[l.code].description }}</li>
+{% endfor %}
+</ul>
+
+<h2>Plan your trip</h2>
+<ul>
+<li><a href="/en/preparer/">Prepare your trip</a>: visa, health, budget, best season, money, transport, safety, packing</li>
+<li><a href="/en/destinations/">Destinations by region</a> and <a href="/en/itineraires/">sample itineraries</a></li>
+<li><a href="/en/sur-place/">On the ground</a>: SIM cards, power, emergency numbers, local customs</li>
+<li><a href="/en/devis/">Request a free quote</a> (reply within 48 hours)</li>
+</ul>
+
+<h2>About and contact</h2>
+<ul>
+<li><a href="/en/a-propos/">About us</a></li>
+<li>Email: <a href="mailto:contact@madatrusttravel.com">contact@madatrusttravel.com</a></li>
+<li><a href="/en/mentions-legales/">Legal notice</a> · <a href="/en/confidentialite/">Privacy</a></li>
+<li><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a></li>
+</ul>
+</main>
 </body>
 </html>

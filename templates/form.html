@@ -1,6 +1,6 @@
 {# Formulaire de devis, partagé par la page Devis et les pages destination.
    Variables : form_id, destination (facultatif), full (true = formulaire complet) #}
-<form id="{{ form_id }}" class="quote-form{% if full %} quote-form-full{% endif %}" action="/devis.php" method="post" data-devis>
+<form id="{{ form_id }}" class="quote-form{% if full %} quote-form-full{% endif %}" action="/devis.php" method="post" data-devis toolname="request_madagascar_quote" tooldescription="Ask MadaTrust Travel for a free, no-commitment quote for a trip to Madagascar. Several licensed local agencies are consulted; the team replies by email within 48 hours. Requires the traveller's name (full form), email and consent.">
 <input type="hidden" name="lang" value="{{ lang }}">
 <input type="hidden" name="page" value="{{ page.url }}">
 <input type="hidden" name="t" value="0">

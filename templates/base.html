@@ -8,12 +8,13 @@
 {% if config.noindex or page.noindex %}
 <meta name="robots" content="noindex, nofollow">
 {% endif %}
+<link rel="alternate" type="text/markdown" href="{{ page.url }}index.md">
 <link rel="canonical" href="{{ config.site_url }}{{ page.url }}">
 {% for alt in alternates %}
 <link rel="alternate" hreflang="{{ alt.code }}" href="{{ config.site_url }}{{ alt.url }}">
 {% endfor %}
 {% for alt in alternates if alt.code == langs[0].code %}
-<link rel="alternate" hreflang="x-default" href="{{ config.site_url }}{{ alt.url }}">
+<link rel="alternate" hreflang="x-default" href="{{ config.site_url }}{{ '/' if key == 'index' else alt.url }}">
 {% endfor %}
 <link rel="icon" href="/static/favicon.ico" sizes="any">
 <link rel="icon" href="/static/favicon-48.png" type="image/png" sizes="48x48">
@@ -68,7 +69,7 @@
 {% endif %}
 
 <footer class="site-footer"><div class="wrap footer-in">
-<div class="footer-about"><p class="footer-name">MadaTrust Travel</p><p>{{ t.footer_about }}</p></div>
+<div class="footer-about"><p class="footer-name">MadaTrust Travel</p><p>{{ t.footer_about }}</p><p><a href="mailto:contact@madatrusttravel.com">contact@madatrusttravel.com</a></p></div>
 {% for col in t.footer_cols %}
 <div><p class="footer-title">{{ col.title }}</p><p>{% for it in col["items"] %}{% if it.page and link(lang, it.page) %}<a href="{{ link(lang, it.page) }}">{{ it.label }}</a>{% else %}{{ it.label }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
 {% endfor %}
@@ -77,6 +78,7 @@
 </footer>
 <script src="{{ asset('devis.js') }}" defer></script>
 <script src="{{ asset('gallery.js') }}" defer></script>
+<script src="{{ asset('agent.js') }}" defer></script>
 {% if key == 'index' %}<script src="{{ asset('search.js') }}" defer></script>{% endif %}
 </body>
 </html>
