@@ -199,3 +199,15 @@ h2 { font-size: 44px; font-weight: 800; }
 .quote-page { padding: 28px; margin-bottom: 64px; }
 .steps-list { margin: 0 0 12px; padding-left: 20px; }
 .steps-list li { margin: 6px 0; }
+
+/* Deutsch : mots longs dans les titres */
+html[lang="de"] h1, html[lang="de"] h2, html[lang="de"] h3 { hyphens: auto; overflow-wrap: break-word; }
+/* 日本語 : polices CJK de repli, pas de majuscules ni d'italique */
+html[lang="ja"] { --cond: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", "Meiryo", sans-serif; --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; }
+html[lang="ja"] body { line-height: 1.8; word-break: normal; line-break: strict; }
+html[lang="ja"] h1, html[lang="ja"] h2 { line-height: 1.3; letter-spacing: 0; }
+html[lang="ja"] em, html[lang="ja"] i { font-style: normal; font-weight: 700; }
+html[lang="ja"] *:not(.logo):not(.logo *) { text-transform: none !important; }
+html[lang="ja"] .logo, html[lang="ja"] .logo em { font-style: normal !important; }
+html[lang="ja"] .hero-title { font-size: clamp(40px, 11vw, 120px); word-break: keep-all; overflow-wrap: normal; }
+html[lang="ja"] .logo { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }

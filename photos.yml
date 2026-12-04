@@ -1,31 +1,37 @@
 # Photos du site : fichiers dans static/img/<fichier>-1600.webp et -800.webp
 # Clé = clé de la page (index pour l'accueil). Licence Unsplash : usage libre, crédit facultatif (affiché par courtoisie).
 index:
-  file: accueil
+  file: "accueil"
   credit: "Yasmine Arfaoui / Unsplash"
   alt:
     fr: "L'allée des Baobabs au lever du soleil, près de Morondava"
     en: "The Avenue of the Baobabs at sunrise, near Morondava"
     it: "Il Viale dei Baobab all'alba, vicino a Morondava"
     es: "La avenida de los Baobabs al amanecer, cerca de Morondava"
-destinations/morondava:
-  file: morondava
+    de: "Die Baobab-Allee bei Sonnenaufgang, nahe Morondava"
+    ja: "朝日に照らされたバオバブ並木、ムルンダヴァ近郊"
+"destinations/morondava":
+  file: "morondava"
   credit: "Rafael Peier / Unsplash"
   alt:
     fr: "Un 4x4 sur la piste de l'allée des Baobabs"
     en: "A 4x4 on the dirt road of the Avenue of the Baobabs"
     it: "Un fuoristrada sulla pista del Viale dei Baobab"
     es: "Un todoterreno en la pista de la avenida de los Baobabs"
-destinations/tsingy-de-bemaraha:
-  file: tsingy
+    de: "Ein Geländewagen auf der Sandpiste der Baobab-Allee"
+    ja: "バオバブ並木の未舗装路を走る四駆"
+"destinations/tsingy-de-bemaraha":
+  file: "tsingy"
   credit: "Rafael Peier / Unsplash"
   alt:
     fr: "Les aiguilles calcaires des Tsingy de Bemaraha et la forêt sèche"
     en: "The limestone pinnacles of Tsingy de Bemaraha and the dry forest"
     it: "I pinnacoli calcarei dello Tsingy de Bemaraha e la foresta secca"
     es: "Las agujas calizas del Tsingy de Bemaraha y el bosque seco"
-destinations/isalo:
-  file: isalo
+    de: "Die Kalknadeln der Tsingy de Bemaraha und der Trockenwald"
+    ja: "ベマラハのツィンギの石灰岩の尖塔と乾燥林"
+"destinations/isalo":
+  file: "isalo"
   credit: "Falco Negenman / Unsplash"
   position: "60% 62%"
   alt:
@@ -33,8 +39,10 @@ destinations/isalo:
     en: "The Isalo Window, a sandstone arch at dusk"
     it: "La Finestra dell'Isalo, arco di arenaria al tramonto"
     es: "La Ventana del Isalo, arco de arenisca al atardecer"
-destinations/andasibe:
-  file: andasibe
+    de: "Das Fenster von Isalo, ein Sandsteinbogen in der Abenddämmerung"
+    ja: "夕暮れのイサロの窓（砂岩のアーチ）"
+"destinations/andasibe":
+  file: "andasibe"
   credit: "Rafael Peier / Unsplash"
   position: "55% 78%"
   alt:
@@ -42,24 +50,30 @@ destinations/andasibe:
     en: "An indri and its baby in a tree in the Andasibe forest"
     it: "Un indri con il suo piccolo su un albero della foresta di Andasibe"
     es: "Un indri con su cría en un árbol del bosque de Andasibe"
-destinations/nosy-be:
-  file: nosy-be
+    de: "Ein Indri mit Jungtier auf einem Baum im Wald von Andasibe"
+    ja: "アンダシベの森の木の上にいるインドリの親子"
+"destinations/nosy-be":
+  file: "nosy-be"
   credit: "Stefano Intintoli / Unsplash"
   alt:
     fr: "Banc de sable et lagon turquoise dans l'archipel de Nosy Be"
     en: "Sandbank and turquoise lagoon in the Nosy Be archipelago"
     it: "Lingua di sabbia e laguna turchese nell'arcipelago di Nosy Be"
     es: "Banco de arena y laguna turquesa en el archipiélago de Nosy Be"
-destinations/sainte-marie:
-  file: sainte-marie
+    de: "Sandbank und türkisfarbene Lagune im Archipel von Nosy Be"
+    ja: "ノシベ群島の砂州とターコイズブルーの潟"
+"destinations/sainte-marie":
+  file: "sainte-marie"
   credit: "Joanna Wieczorek / Unsplash"
   alt:
     fr: "Plage, pirogue et cocotiers sur la côte est de Madagascar"
     en: "Beach, dugout canoe and palm trees on Madagascar's east coast"
     it: "Spiaggia, piroga e palme sulla costa orientale del Madagascar"
     es: "Playa, piragua y cocoteros en la costa este de Madagascar"
-destinations/diego-suarez:
-  file: diego-suarez
+    de: "Strand, Einbaum und Palmen an der Ostküste Madagaskars"
+    ja: "マダガスカル東海岸のビーチ、丸木舟、ヤシの木"
+"destinations/diego-suarez":
+  file: "diego-suarez"
   credit: "IrmaA2 / Wikimedia Commons"
   credit_url: "https://commons.wikimedia.org/wiki/File:L%27%C3%AEle_verdoyante_et_conique_au_centre_appel%C3%A9e_Nosy_Lonjo_ou_le_Pain_de_Sucre.jpg"
   license: "CC BY-SA 3.0"
@@ -69,78 +83,98 @@ destinations/diego-suarez:
     en: "cropped and edited"
     it: "ritagliata e ritoccata"
     es: "recortada y retocada"
+    de: "zugeschnitten und bearbeitet"
+    ja: "トリミング・加工"
   alt:
     fr: "La baie de Diego-Suarez et le Pain de Sucre (Nosy Lonjo), vus de la Montagne des Français"
     en: "Diego-Suarez Bay and the Sugar Loaf (Nosy Lonjo), seen from the Montagne des Français"
     it: "La baia di Diego-Suarez e il Pan di Zucchero (Nosy Lonjo), visti dalla Montagne des Français"
     es: "La bahía de Diego-Suarez y el Pan de Azúcar (Nosy Lonjo), vistos desde la Montagne des Français"
-# Nouvelles destinations (décembre 2026) : CC0 / domaine public (Wikimedia Commons) et licence Pexels, aucun crédit requis.
-destinations/ankarana:
-  file: ankarana
+    de: "Die Bucht von Diego-Suarez und der Zuckerhut (Nosy Lonjo), von der Montagne des Français aus"
+    ja: "フランス人の山から見たディエゴ・スアレス湾とシュガーローフ（ノシ・ロンジョ）"
+"destinations/ankarana":
+  file: "ankarana"
   alt:
     fr: "Pont suspendu au-dessus des tsingy gris de l'Ankarana"
     en: "Suspension bridge over the grey tsingy of Ankarana"
     it: "Ponte sospeso sopra gli tsingy grigi dell'Ankarana"
     es: "Puente colgante sobre los tsingy grises de Ankarana"
-destinations/masoala:
-  file: masoala
+    de: "Hängebrücke über den grauen Tsingy von Ankarana"
+    ja: "アンカラナの灰色のツィンギに架かる吊り橋"
+"destinations/masoala":
+  file: "masoala"
   alt:
     fr: "Plage de Cap Masoala à l'ombre des arbres, îlots au large"
     en: "Beach at Cap Masoala in the shade of trees, with islets offshore"
     it: "Spiaggia di Cap Masoala all'ombra degli alberi, con isolotti al largo"
     es: "Playa de Cap Masoala a la sombra de los árboles, con islotes al fondo"
-destinations/mahajanga:
-  file: mahajanga
+    de: "Strand am Kap Masoala im Schatten der Bäume, mit Inselchen vor der Küste"
+    ja: "木陰のマソアラ岬のビーチと沖の小島"
+"destinations/mahajanga":
+  file: "mahajanga"
   alt:
     fr: "Parois rouges et roses du Cirque Rouge, près de Mahajanga"
     en: "Red and pink walls of the Cirque Rouge, near Mahajanga"
     it: "Pareti rosse e rosa del Cirque Rouge, vicino a Mahajanga"
     es: "Paredes rojas y rosas del Cirque Rouge, cerca de Mahajanga"
-destinations/ankarafantsika:
-  file: ankarafantsika
+    de: "Rote und rosa Wände des Cirque Rouge bei Mahajanga"
+    ja: "マハジャンガ近くのシルク・ルージュの赤とピンクの壁"
+"destinations/ankarafantsika":
+  file: "ankarafantsika"
   alt:
     fr: "Le canyon (lavaka) du parc d'Ankarafantsika et la forêt sèche"
     en: "The canyon (lavaka) of Ankarafantsika park and the dry forest"
     it: "Il canyon (lavaka) del parco di Ankarafantsika e la foresta secca"
     es: "El cañón (lavaka) del parque de Ankarafantsika y el bosque seco"
-destinations/fort-dauphin:
-  file: fort-dauphin
+    de: "Der Canyon (Lavaka) im Park Ankarafantsika und der Trockenwald"
+    ja: "アンカラファンツィカ公園の峡谷（ラヴァカ）と乾燥林"
+"destinations/fort-dauphin":
+  file: "fort-dauphin"
   alt:
     fr: "Le vieux port de Fort-Dauphin, les pirogues et les montagnes"
     en: "The old port of Fort-Dauphin, dugout canoes and mountains"
     it: "Il vecchio porto di Fort-Dauphin, le piroghe e le montagne"
     es: "El puerto viejo de Fort-Dauphin, las piraguas y las montañas"
-destinations/antananarivo:
-  file: antananarivo
+    de: "Der alte Hafen von Fort-Dauphin, Einbäume und Berge"
+    ja: "フォール・ドーファンの旧港、丸木舟と山々"
+"destinations/antananarivo":
+  file: "antananarivo"
   alt:
     fr: "Façade du palais de la Reine (Rova de Manjakamiadana) à Antananarivo"
     en: "Front of the Queen's Palace (Rova of Manjakamiadana) in Antananarivo"
     it: "Facciata del palazzo della Regina (Rova di Manjakamiadana) ad Antananarivo"
     es: "Fachada del palacio de la Reina (Rova de Manjakamiadana) en Antananarivo"
-destinations/antsirabe:
-  file: antsirabe
+    de: "Fassade des Königinnenpalasts (Rova von Manjakamiadana) in Antananarivo"
+    ja: "アンタナナリボの女王宮（マンジャカミアダナのロヴァ）の正面"
+"destinations/antsirabe":
+  file: "antsirabe"
   alt:
     fr: "Eaux vertes et falaises du lac Tritriva, près d'Antsirabe"
     en: "Green water and cliffs of Lake Tritriva, near Antsirabe"
     it: "Acque verdi e pareti del lago Tritriva, vicino ad Antsirabe"
     es: "Aguas verdes y acantilados del lago Tritriva, cerca de Antsirabe"
-destinations/ambalavao:
-  file: ambalavao
+    de: "Grünes Wasser und Felswände des Tritriva-Sees bei Antsirabe"
+    ja: "アンツィラベ近くのトリトリヴァ湖の緑の水と断崖"
+"destinations/ambalavao":
+  file: "ambalavao"
   alt:
     fr: "Le site d'Anja, ses rizières et ses massifs de granite, près d'Ambalavao"
     en: "The Anja site, its rice fields and granite peaks, near Ambalavao"
     it: "Il sito di Anja, con risaie e massicci di granito, vicino ad Ambalavao"
     es: "El sitio de Anja, con arrozales y macizos de granito, cerca de Ambalavao"
-destinations/tulear-ifaty:
-  file: tulear-ifaty
+    de: "Das Gebiet von Anja mit Reisfeldern und Granitgipfeln, nahe Ambalavao"
+    ja: "アンバラヴァウ近くのアンジャ、田んぼと花崗岩の峰"
+"destinations/tulear-ifaty":
+  file: "tulear-ifaty"
   alt:
     fr: "Pirogue de pêcheurs dans le lagon d'Ifaty"
     en: "Fishermen's dugout canoe in the Ifaty lagoon"
     it: "Piroga di pescatori nella laguna di Ifaty"
     es: "Piragua de pescadores en la laguna de Ifaty"
-# Photos sous CC BY-SA 4.0 : crédit obligatoire (affiché sous l'image).
-destinations/canal-des-pangalanes:
-  file: canal-des-pangalanes
+    de: "Einbaum von Fischern in der Lagune von Ifaty"
+    ja: "イファティの潟に浮かぶ漁師の丸木舟"
+"destinations/canal-des-pangalanes":
+  file: "canal-des-pangalanes"
   credit: "Z thomas / Wikimedia Commons"
   credit_url: "https://commons.wikimedia.org/wiki/File:Canal_des_pangalanes_2019-10-20.jpg"
   license: "CC BY-SA 4.0"
@@ -150,13 +184,17 @@ destinations/canal-des-pangalanes:
     en: "cropped"
     it: "ritagliata"
     es: "recortada"
+    de: "zugeschnitten"
+    ja: "トリミング"
   alt:
     fr: "Le canal des Pangalanes entre deux rives boisées"
     en: "The Pangalanes Canal between two wooded banks"
     it: "Il canale dei Pangalanes tra due rive boscose"
     es: "El canal de Pangalanes entre dos orillas boscosas"
-destinations/ranomafana:
-  file: ranomafana
+    de: "Der Pangalanes-Kanal zwischen zwei bewaldeten Ufern"
+    ja: "森に覆われた2つの岸の間を流れるパンガラヌ運河"
+"destinations/ranomafana":
+  file: "ranomafana"
   credit: "Smiley.toerist / Wikimedia Commons"
   credit_url: "https://commons.wikimedia.org/wiki/File:Namorona_River_in_Ranomafana_National_Park_2013_1.jpg"
   license: "CC BY-SA 4.0"
@@ -166,8 +204,12 @@ destinations/ranomafana:
     en: "cropped"
     it: "ritagliata"
     es: "recortada"
+    de: "zugeschnitten"
+    ja: "トリミング"
   alt:
     fr: "Cascade de la rivière Namorona dans la forêt de Ranomafana"
     en: "Waterfall on the Namorona River in the Ranomafana forest"
     it: "Cascata del fiume Namorona nella foresta di Ranomafana"
     es: "Cascada del río Namorona en el bosque de Ranomafana"
+    de: "Wasserfall am Fluss Namorona im Wald von Ranomafana"
+    ja: "ラノマファナの森を流れるナモロナ川の滝"
