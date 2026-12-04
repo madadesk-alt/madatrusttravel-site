@@ -1,0 +1,31 @@
+{% set _locales = {'fr':'fr_FR','en':'en_GB','it':'it_IT','es':'es_ES','de':'de_DE','ja':'ja_JP'} %}
+{% set _ph = photos.get(key) or (photos.get(page.photo) if page.photo else None) %}
+{% set _img = config.site_url ~ ('/static/img/og/' ~ _ph.file ~ '.jpg' if _ph else '/static/logo-512.png') %}
+<meta property="og:site_name" content="MadaTrust Travel">
+<meta property="og:type" content="{{ 'website' if key == 'index' else 'article' }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ config.site_url }}{{ page.url }}">
+<meta property="og:image" content="{{ _img }}">
+{% if _ph %}<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ _ph.alt[lang] }}">{% endif %}
+<meta property="og:locale" content="{{ _locales[lang] }}">
+{% for alt in alternates if alt.code != lang %}<meta property="og:locale:alternate" content="{{ _locales[alt.code] }}">
+{% endfor %}<meta name="twitter:card" content="{{ 'summary_large_image' if _ph else 'summary' }}">
+{% set _org = {"@type": "Organization", "@id": config.site_url ~ "/#org", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "logo": config.site_url ~ "/static/logo-512.png", "email": "contact@madatrusttravel.com"} %}
+{% set _graph = [] %}
+{% if key == 'index' %}
+{% set _ = _graph.append(_org) %}
+{% set _ = _graph.append({"@type": "WebSite", "@id": config.site_url ~ "/#website", "name": "MadaTrust Travel", "url": config.site_url ~ page.url, "inLanguage": lang, "publisher": {"@id": config.site_url ~ "/#org"}}) %}
+{% else %}
+{% set _items = [] %}
+{% for c in page.breadcrumb or [] %}{% set _u = link(lang, c.page) if c.page else None %}{% if _u %}{% set _ = _items.append({"@type": "ListItem", "position": _items|length + 1, "name": c.name, "item": config.site_url ~ _u}) %}{% endif %}{% endfor %}
+{% set _ = _items.append({"@type": "ListItem", "position": _items|length + 1, "name": page.name}) %}
+{% set _ = _graph.append({"@type": "BreadcrumbList", "itemListElement": _items}) %}
+{% if page.template in ['article', 'destination', 'itinerary'] %}
+{% set _art = {"@type": "Article", "headline": page.title.split(' | ')[0], "description": page.description, "inLanguage": lang, "mainEntityOfPage": config.site_url ~ page.url, "image": _img, "author": {"@id": config.site_url ~ "/#org"}, "publisher": _org} %}
+{% set _ = _graph.append(_art) %}
+{% endif %}
+{% endif %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": _graph} | tojson }}</script>

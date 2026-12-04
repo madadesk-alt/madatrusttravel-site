@@ -1,0 +1,14 @@
+# www.madatrusttravel.com -> madatrusttravel.com (une seule adresse pour Google)
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.madatrusttravel\.com$ [NC]
+RewriteRule ^(.*)$ https://madatrusttravel.com/$1 [R=301,L]
+</IfModule>
+
+# Page d'erreur du site
+ErrorDocument 404 /404.html
+
+# Navigateurs : toujours HTTPS
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>

@@ -23,6 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ asset('site.css') }}">
 <link rel="stylesheet" href="{{ asset('photos.css') }}">
+{% if not page.noindex %}{% include "seo_head.html" %}{% endif %}
 <script defer src="https://cloud.umami.is/script.js" data-website-id="958720a5-d54f-4d91-89b8-f812cb0e15e1"></script>
 {% if page.template == 'merci' %}<script>window.addEventListener('load',function(){if(window.umami)umami.track('devis-envoye',{lang:'{{ lang }}'})})</script>
 {% endif %}
