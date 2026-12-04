@@ -1,0 +1,64 @@
+template: "destination"
+name: "アンツィラベ"
+title: "アンツィラベ：人力車、火口湖、職人の工房 | MadaTrust"
+description: "アンツィラベの実用ガイド：高原の温泉町、プスプス（人力車）、トリトリヴァ湖とアンドライキバ湖、工房めぐり。タナから国道7号線で170km。"
+favourite: false
+photo_note: "実際の写真は準備中：アンツィラベのカラフルなプスプス"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "中央高地"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "アンツィラベをお得な価格で"
+verdict: "国道7号線沿い、標高1,500mの高原の温泉町です。タクシー代わりにカラフルなプスプス（人力車）が走ります。南へ向かう旅の最初の宿泊地として、火口湖や工房を巡りましょう。"
+likes:
+- "プスプスで巡る街"
+- "火口にあるトリトリヴァ湖"
+- "コブウシの角細工やミニチュアの工房"
+dislikes:
+- "6月〜8月の寒い夜"
+- "中心部のしつこい物売り"
+sights:
+- name: "トリトリヴァ湖"
+  must: true
+  text: "町から15kmにある、暗い色の水をたたえた火口湖。縁に沿って一周する小道があります。"
+- name: "アンドライキバ湖"
+  text: "より大きく、7kmと近い湖。散策やピクニックに。"
+- name: "プスプスで街めぐり"
+  must: true
+  text: "アンツィラベには何千台もの人力車があります。駅、市場、温泉、工房を巡ってくれます。"
+- name: "職人の工房"
+  text: "コブウシの角細工、廃材の金属で作るミニチュア、刺繍。作業を見学し、その場で購入できます。"
+tips:
+- kind: "bonplan"
+  text: "人力車の料金は乗る前に決めましょう。"
+- kind: "avoid"
+  text: "防寒着を忘れること。高原の夜は冷えます。"
+getting_there:
+- how: "タナから"
+  text: "国道7号線を南へ約170km、4時間。"
+- how: "南へ向かうなら"
+  text: "国道7号線はアンブシトラ、ラノマファナ、フィアナランツォアへ続きます。"
+facts:
+- label: "滞在日数の目安"
+  value: "1泊"
+- label: "ベストシーズン"
+  value: "4月〜11月"
+- label: "標高"
+  value: "約1,500m"
+related:
+- "destinations/ranomafana"
+- "itineraires/10-jours"
+faq:
+- q: "アンツィラベに泊まるべきですか？"
+  a: "国道7号線を行くなら、はい。1日では長すぎるタナ〜ラノマファナ間の移動を分けられます。"
+- q: "湖めぐりにはどれくらいかかりますか？"
+  a: "トリトリヴァ湖とアンドライキバ湖を合わせて半日です。"
+sources:
+- name: "Wikipedia：アンツィラベ（湖、国道7号線、人力車）"
+  url: "https://en.wikipedia.org/wiki/Antsirabe"
+- name: "Fairmoove：アンツィラベ（170km、1,500m）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau"

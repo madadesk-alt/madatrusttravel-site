@@ -1,0 +1,63 @@
+template: "destination"
+name: "Diego-Suarez"
+title: "Diego-Suarez (Antsiranana): Smaragdmeer, Bernsteingebirge | MadaTrust"
+description: "Praktischer Reiseführer für Diego-Suarez: das Smaragdmeer, das Bernsteingebirge, die Roten Tsingy, Ankarana, beste Reisezeit und Anreise."
+favourite: false
+photo_note: "Echtes Foto folgt: Smaragdmeer oder Bucht von Diego"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Norden"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Diego-Suarez zum besten Preis"
+verdict: "Eine Stadt mit kolonialem Charme an einer weiten Bucht, umgeben von ganz unterschiedlichen Zielen: eine türkisfarbene Lagune, ein Bergregenwald, graue und rote Tsingy. Ein idealer Ausgangspunkt für den Norden, leicht mit Nosy Be zu kombinieren. [Redaktionsurteil nach eigener Erfahrung zu ergänzen.]"
+likes:
+- "Die Bootsfahrt zum Smaragdmeer"
+- "Wald und Wasserfälle des Bernsteingebirges"
+- "So viele verschiedene Landschaften in wenigen Tagen"
+dislikes:
+- "Der Wind, in der Trockenzeit manchmal sehr stark"
+- "Weit auseinanderliegende Ziele, die ein Fahrzeug verlangen"
+sights:
+- name: "Smaragdmeer"
+  must: true
+  text: "Eine türkisfarbene Lagune an der Einfahrt der Bucht, per Boot ab Ramena."
+- name: "Nationalpark Bernsteingebirge (Montagne d'Ambre)"
+  must: true
+  text: "Bergregenwald, Wasserfälle, Kraterseen und Chamäleons."
+- name: "Die drei Buchten"
+  text: "Sakalava-, Tauben- und Dünenbucht, wild und windumtost."
+- name: "Rote Tsingy"
+  text: "Von der Erosion geformte Lateritgebilde in auffälligen Farben."
+- name: "Reservat Ankarana"
+  text: "Graue Tsingy, Höhlen und Trockenwald, weiter südlich. Der Haupteingang in Mahamasina liegt etwa 108 km südlich von Diego: 2 bis 3 Stunden Fahrt."
+tips:
+- kind: "bonplan"
+  text: "Die Sakalava-Bucht ist bei Wind ein bekannter Kitesurf-Spot."
+- kind: "avoid"
+  text: "Erst am späten Vormittag zum Smaragdmeer aufbrechen: Der Wind frischt im Lauf des Tages oft auf und die Überfahrt wird rau. Fahren Sie lieber früh los."
+getting_there:
+- how: "Mit dem Flugzeug ab Tana"
+  text: "Inlandsflüge nach Diego-Suarez. Etwa 2 Stunden ab Tana, in der Regel täglich."
+- how: "Von Nosy Be"
+  text: "Boot nach Ankify, dann auf der Straße nach Norden. Rechnen Sie mit 30 bis 45 Minuten Bootsfahrt, dann etwa 250 km und je nach Straßenzustand 5 bis 8 Stunden Fahrt."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "3 bis 5 Tage"
+- label: "Beste Reisezeit"
+  value: "Mai bis November"
+- label: "Kombinieren mit"
+  value: "Nosy Be, Ankarana"
+- label: "Budget"
+  value: "[€ pro Tag und Person]"
+related:
+- "destinations/nosy-be"
+- "preparer/meilleure-saison"
+faq:
+- q: "Kann ich Diego-Suarez und Nosy Be kombinieren?"
+  a: "Ja, das ist eine klassische Route im Norden über Ankify. Planen Sie für beides mindestens eine Woche ein."
+- q: "Kann ich das Smaragdmeer das ganze Jahr besuchen?"
+  a: "Die Bootsausflüge hängen von Wetter und Wind ab. Ihre Agentur rät Ihnen vor Ort zum besten Tag."

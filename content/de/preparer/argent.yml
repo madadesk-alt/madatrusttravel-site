@@ -1,0 +1,62 @@
+template: "article"
+name: "Geld und Umtausch"
+title: "Geld in Madagaskar: Ariary, Umtausch, Karten und Geldautomaten | MadaTrust"
+description: "Der Ariary, wo man Euro tauscht, Geldautomaten und Bankkarten, wie viel Bargeld man mitnimmt und die Regeln zur Ausfuhr von Devisen aus Madagaskar."
+kicker: "Reise vorbereiten"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Vorbereiten"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+intro: "Die Währung Madagaskars ist der Ariary (MGA). Er ist nicht frei konvertierbar: Sie können ihn vor der Abreise nicht kaufen und nach der Rückkehr kaum zurücktauschen. Sobald Sie Tana und die großen Touristenorte verlassen, zählt Bargeld. So organisieren Sie sich."
+warning: "Bei der Ausreise begrenzt der Zoll ausländisches Bargeld auf 1.000 Euro pro Person, es sei denn, Sie haben eine Umtauschbescheinigung einer Bank. Bewahren Sie Ihre Umtauschbelege auf und tragen Sie keine großen Summen bei sich."
+facts_title: "Das Wichtigste"
+facts:
+- label: "Währung"
+  value: "Ariary (MGA), nicht konvertierbar"
+- label: "Richtkurs"
+  value: "Etwa 5.000 Ariary für 1 Euro im Jahr 2026, schwankend"
+- label: "Wo tauschen"
+  value: "Banken und Wechselstuben, auch am Flughafen Ivato"
+- label: "Geldautomaten"
+  value: "In größeren Städten, vor allem für Visa-Karten"
+- label: "Ausfuhr von Devisen"
+  value: "Bis 1.000 € in bar ohne Umtauschbescheinigung"
+sections:
+- heading: "Euro tauschen"
+  paragraphs:
+  - "Nehmen Sie Euro in bar mit, in neueren Scheinen in gutem Zustand: Sie lassen sich überall bei Banken und Wechselstuben tauschen. Bei der Ankunft gibt es am Flughafen Ivato Wechselstuben und Geldautomaten, praktisch für die ersten Tage, auch wenn der Kurs nicht immer der beste ist."
+  - "Der Ariary-Kurs schwankt oft: Anfang 2026 war der Euro je nach Woche etwas unter oder etwas über 5.000 Ariary wert. Prüfen Sie vor dem Tausch den Tageskurs und tauschen Sie nie auf der Straße: Betrug mit falschen Kursen und Falschgeld kommt vor."
+  bullets:
+  - "Tauschen Sie nach und nach kleine Beträge: Ariary lassen sich nach der Rückkehr kaum zurücktauschen."
+  - "Bewahren Sie Ihre Umtauschbelege auf: Der Zoll kann sie bei der Ausreise verlangen."
+  - "Ariary-Scheine sind zahlreich und sperrig: Nehmen Sie eine eigene Tasche dafür mit."
+- heading: "Bankkarten und Geldautomaten"
+  paragraphs:
+  - "Geldautomaten der großen Banken (BNI, BOA, BFV-SG, BMOI) gibt es in Tana, in mittelgroßen Städten und an touristischen Orten wie Nosy Be, Diego-Suarez, Tamatave und Tuléar. Visa ist die am weitesten akzeptierte Karte, Mastercard weniger. Jede Abhebung ist begrenzt, und zu den Gebühren Ihrer Bank kommen lokale Gebühren hinzu."
+  - "Außerhalb dieser Städte wird Kartenzahlung selten: Auf dem Land, in kleinen Dörfern und oft auch in den Parks zahlen Sie bar. Heben Sie Geld ab, bevor Sie in abgelegene Gegenden fahren."
+  bullets:
+  - "Informieren Sie Ihre Bank über die Reise und prüfen Sie Ihre Abhebelimits im Ausland."
+  - "Nehmen Sie zwei Karten mit, möglichst von verschiedenen Netzen, und bewahren Sie sie getrennt auf."
+  - "Wenn ein Terminal anbietet, in Euro statt in Ariary abzurechnen, lehnen Sie ab: Der angewandte Kurs ist meist schlechter."
+- heading: "Wie viel Bargeld mitnehmen?"
+  paragraphs:
+  - "Ist Ihre Reise über eine Agentur gebucht, sind die wesentlichen Posten (Unterkunft, Fahrzeug, Führer) schon bezahlt. Nehmen Sie Bargeld mit für nicht inbegriffene Mahlzeiten, je nach Leistung Parkgebühren und lokale Führer, Trinkgelder und Kunsthandwerk. Fragen Sie die Agentur, was Sie vor Ort noch zahlen müssen, um den Betrag zu schätzen."
+  - "Trinkgeld ist für Führer, Fahrer und Träger üblich, aber nicht Pflicht. Gängige Richtwerte: 5 bis 10 € pro Tag für einen Fahrer-Führer, einige Euro pro Besuch für einen Parkführer, 1 bis 2 € für einen Träger und 5 bis 10 % der Rechnung im Restaurant. Ihre Agentur sagt Ihnen, was üblich ist."
+tips:
+- kind: "bonplan"
+  text: "Behalten Sie einige kleine Euro-Scheine für Notfälle: Sie lassen sich leicht tauschen und dienen als Reserve, wenn ein Geldautomat ausfällt."
+- kind: "avoid"
+  text: "Ohne Bargeld aufs Land fahren und auf die Bankkarte setzen: Geldautomaten sind dort selten und Netzausfälle häufig."
+related:
+- "preparer/budget"
+- "preparer/securite"
+- "preparer/visa"
+sources:
+- name: "Newsmada: Hinweis des Zolls zur Ausfuhr von Devisen (1.000 Euro ohne Bescheinigung)"
+  url: "https://newsmada.com/?p=170498"
+- name: "L'Express de Madagascar über AllAfrica: Kurs Euro–Ariary, Februar 2026"
+  url: "https://fr.allafrica.com/stories/202602250257.html"
+- name: "France Diplomatie: Madagaskar, nützliche Informationen"
+  url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"

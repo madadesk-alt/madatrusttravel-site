@@ -1,0 +1,164 @@
+template: "destination"
+name: "Nosy Be"
+title: "Nosy Be: Sehenswertes, Aufenthaltsdauer, Unterkünfte | MadaTrust"
+description: "Praktischer Reiseführer für Nosy Be: Sehenswertes, beste Reisezeit, Anreise, getestete Unterkünfte. Vor Ort geprüfte Informationen."
+favourite: true
+photo_note: "Echtes Foto folgt: Strand von Andilana oder Blick vom Mont Passot"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Norden"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Nosy Be zum besten Preis"
+verdict: "Die große Insel im Nordwesten und ihr Archipel: Strände, Riffe und kleine Lemureninseln. Der perfekte Ort, um eine Rundreise mit den Füßen im Wasser zu beenden. [Redaktionsurteil nach eigener Erfahrung zu ergänzen.]"
+likes:
+- "Bootsausflüge zu den Nachbarinseln"
+- "Tauchen und Schnorcheln"
+- "Sonnenuntergang vom Mont Passot"
+dislikes:
+- "Der touristischste Ort des Landes, mit höheren Preisen als anderswo"
+- "Aufdringliche Schlepper an manchen Stränden"
+sights:
+- name: "Reservat Lokobe"
+  must: true
+  text: "Der letzte Primärwald der Insel: Lemuren, Chamäleons, Anfahrt im Einbaum."
+- name: "Nosy Komba"
+  must: true
+  text: "Die Lemureninsel, mit Stickereien und lokalem Kunsthandwerk."
+- name: "Nosy Tanikely"
+  must: true
+  text: "Meeresschutzgebiet: Schildkröten und Schnorcheln."
+- name: "Mont Passot"
+  text: "Der höchste Punkt, mit Blick auf Kraterseen bei Sonnenuntergang."
+- name: "Nosy Iranja"
+  text: "Zwei Inselchen, bei Ebbe durch eine Sandbank verbunden."
+- name: "Nosy Sakatia"
+  text: "Meeresschildkröten und Riffe vor der Westküste."
+- name: "Hell-Ville (Andoany)"
+  text: "Markt, Hafen und Kolonialhäuser."
+- name: "Strand von Andilana"
+  text: "Breiter Strand im Nordwesten, bequemes Baden."
+tips:
+- kind: "bonplan"
+  text: "Für Ausflüge nach Nosy Komba, Tanikely oder Iranja vergleichen Sie mehrere Anbieter und tun sich mit anderen Reisenden zusammen: Die Kosten für ein Boot lassen sich teilen. Fragen Sie, ob Schwimmwesten, Schnorchelausrüstung und Mittagessen inbegriffen sind."
+- kind: "avoid"
+  text: "Einen Ausflug beim ersten Verkäufer am Strand kaufen, ohne das Boot gesehen zu haben oder zu wissen, was inbegriffen ist (Essen, Reservatsgebühren, Ausrüstung). Lassen Sie sich Programm und Gesamtpreis vor der Zahlung bestätigen."
+calendar:
+- label: "Trockenzeit"
+  months:
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 1
+  - 0
+- label: "Buckelwale"
+  months:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 1
+  - 0
+- label: "Walhaie"
+  months:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 1
+- label: "Tauchen"
+  months:
+  - 1
+  - 1
+  - 1
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 1
+calendar_note: "Zyklonrisiko von November bis April."
+addresses:
+- category: "Übernachten"
+  items:
+  - price: "€"
+    name: "[Name der Adresse]"
+    zone: "Ambatoloaka"
+    text: "[Unser Urteil in einer Zeile, getestet am [DATUM].]"
+  - price: "€€"
+    name: "[Name der Adresse]"
+    zone: "Madirokely"
+    text: "[Unser Urteil in einer Zeile.]"
+  - price: "€€€"
+    name: "[Name der Adresse]"
+    zone: "Andilana"
+    text: "[Unser Urteil in einer Zeile.]"
+- category: "Essen gehen"
+  items:
+  - price: "€"
+    name: "[Name der Adresse]"
+    zone: "Hell-Ville"
+    text: "[Unser Urteil in einer Zeile.]"
+  - price: "€€"
+    name: "[Name der Adresse]"
+    zone: "Ambatoloaka"
+    text: "[Unser Urteil in einer Zeile.]"
+getting_there:
+- how: "Mit dem Flugzeug ab Tana"
+  text: "Flüge zum Flughafen Fascene (NOS), etwa 1 Std. 45 mit Air Madagascar, in der Regel täglich."
+- how: "Aus Europa"
+  text: "Nosy Be hat einen internationalen Flughafen. Direktflüge ab Addis Abeba (Ethiopian), La Réunion (Air Austral), Johannesburg (Airlink), Mayotte (Ewa Air) und saisonal ab Italien (Neos). Kein Direktflug ab Frankreich."
+- how: "Auf der Straße und per Boot"
+  text: "nach Ankify, dann mit dem Boot hinüber. 30 bis 45 Minuten im Schnellboot; fahren Sie morgens, denn nachmittags wird das Meer oft unruhig."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "4 bis 7 Tage"
+- label: "Anreise"
+  value: "Etwa 1 Std. 45 Flug ab Tana"
+- label: "Beste Reisezeit"
+  value: "Mai bis Oktober (Trockenzeit)"
+- label: "Budget"
+  value: "[€ pro Tag und Person]"
+- label: "Unterwegs vor Ort"
+  value: "[Taxi, Roller, Boot — zu ergänzen]"
+- label: "Gesundheit"
+  value: "[Von einer medizinischen Fachperson zu prüfen]"
+faq:
+- q: "Reicht Nosy Be, um Madagaskar kennenzulernen?"
+  a: "[Antwort zu schreiben und zu prüfen]"
+- q: "Brauche ich auf Nosy Be eine Malariaprophylaxe?"
+  a: "[Antwort von einer medizinischen Fachperson zu prüfen]"
+- q: "Kann ich Nosy Be mit Diego-Suarez kombinieren?"
+  a: "[Antwort zu schreiben und zu prüfen]"
+- q: "Welches Budget sollte ich für eine Woche einplanen?"
+  a: "[Spanne mit den Agenturen zu bestätigen]"
+related:
+- "destinations/diego-suarez"
+- "preparer/meilleure-saison"
+- "preparer/sante"

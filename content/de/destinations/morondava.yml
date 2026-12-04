@@ -1,0 +1,58 @@
+template: "destination"
+name: "Morondava"
+title: "Morondava und die Baobab-Allee: Sehenswertes | MadaTrust"
+description: "Praktischer Reiseführer für Morondava: die Baobab-Allee bei Sonnenuntergang, der Kirindy-Wald, Anreise und Ausgangspunkt zu den Tsingy."
+favourite: false
+photo_note: "Echtes Foto folgt: Baobab-Allee bei Sonnenuntergang"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Westen"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Morondava zum besten Preis"
+verdict: "Eine kleine Küstenstadt am Kanal von Mosambik, weltberühmt für die nahe Baobab-Allee. Sie ist auch der Ausgangspunkt für Expeditionen zu den Tsingy de Bemaraha. [Redaktionsurteil nach eigener Erfahrung zu ergänzen.]"
+likes:
+- "Die Baobab-Allee bei Sonnenuntergang und Sonnenaufgang"
+- "Die Tierwelt des Kirindy-Walds"
+- "Sonnenuntergänge am Strand"
+sights:
+- name: "Baobab-Allee"
+  must: true
+  text: "Eine Sandpiste, gesäumt von riesigen Baobabs, etwa zwanzig Kilometer nördlich der Stadt an der RN8 (rund 45 Minuten Fahrt). Magisch im Morgen- und Abendlicht."
+- name: "Die verliebten Baobabs"
+  text: "Zwei ineinander verschlungene Baobabs, nicht weit von der Allee."
+- name: "Kirindy-Wald"
+  must: true
+  text: "Ein Trockenwald, bekannt für die Fossa und Lemuren, ideal für eine Nachtwanderung."
+- name: "Belo-sur-Mer"
+  text: "Ein Dorf der Fischer und traditionellen Bootsbauer im Süden. Etwa 3 bis 4 Stunden Geländewagenpiste von Morondava oder per Boot."
+tips:
+- kind: "bonplan"
+  text: "Fahren Sie zum Sonnenaufgang zur Baobab-Allee: Das Licht ist so schön wie am Abend, mit viel weniger Menschen."
+- kind: "avoid"
+  text: "Die Tsingy oder Kirindy in der Regenzeit einplanen: Die Pisten werden oft unpassierbar und die Tsingy schließen. Prüfen Sie den Straßenzustand vor der Buchung mit der Agentur."
+getting_there:
+- how: "Mit dem Flugzeug ab Tana"
+  text: "Inlandsflüge nach Morondava. Etwa 1 Std. 15 ab Tana, 3 bis 4 Flüge pro Woche."
+- how: "Auf der Straße"
+  text: "ab Tana über Antsirabe und Miandrivazo, am besten in zwei Tagen mit Übernachtung. Etwa 650 km: Tana–Antsirabe 3 bis 4 Std., Antsirabe–Miandrivazo 5 bis 6 Std., Miandrivazo–Morondava etwa 5 Std."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "2 bis 3 Tage, dazu die Tsingy"
+- label: "Beste Reisezeit"
+  value: "Mai bis Oktober"
+- label: "Kombinieren mit"
+  value: "Tsingy de Bemaraha, Kirindy"
+- label: "Budget"
+  value: "[€ pro Tag und Person]"
+related:
+- "destinations/tsingy-de-bemaraha"
+- "preparer/meilleure-saison"
+faq:
+- q: "Wie viel Zeit brauche ich für die Baobab-Allee?"
+  a: "Ein halber Tag reicht, am besten bei Sonnenaufgang oder Sonnenuntergang."
+- q: "Kann ich Morondava und die Tsingy kombinieren?"
+  a: "Ja, das ist die klassische Route im Westen. Rechnen Sie mit vier bis fünf Tagen hin und zurück ab Morondava, in der Trockenzeit."
