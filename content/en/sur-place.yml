@@ -1,0 +1,81 @@
+template: article
+name: On the ground
+title: 'On the ground in Madagascar: phone, power, emergencies, customs | MadaTrust'
+description: 'SIM cards and internet, power sockets, emergency numbers, fady and customs, bargaining and a few words of Malagasy: practical tips once you are in Madagascar.'
+kicker: On the ground
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: 'What to know once you arrive: how to stay reachable, charge your devices, react if something goes wrong and respect local customs. For money and tipping, see the dedicated guide.'
+facts_title: Key facts
+facts:
+- label: Country code
+  value: '+261'
+- label: Time
+  value: UTC+3 all year, no daylight saving
+- label: Electricity
+  value: 220 V, 50 Hz, type C and E sockets
+- label: Emergencies
+  value: '117'
+- label: Mobile operators
+  value: Yas (formerly Telma), Orange, Airtel
+sections:
+- heading: Phone and internet
+  paragraphs:
+  - 'Three operators share the market: Yas (formerly Telma), Orange and Airtel. You buy a prepaid SIM card at their counters in Ivato airport on arrival, or in their shops in town. Bring your passport: they ask for it at purchase.'
+  - 4G works well in Tana and the larger towns. In the countryside and some parks, the signal weakens or disappears. Many hotels have wifi, often slow outside the towns.
+  bullets:
+  - You need an unlocked phone to use a local SIM.
+  - An eSIM bought before you leave saves a trip to the shop, if your phone supports it.
+  - Mobile payment (MVola, Orange Money, Airtel Money) is very common among Malagasy people.
+- heading: Electricity
+  paragraphs:
+  - Power is 220 V and 50 Hz. Sockets are mostly type C and E, as in France and Belgium. Travellers from the UK, Ireland or North America need an adapter.
+  - Power cuts are frequent, even in town. In remote lodges, electricity often comes from a generator or solar panels, and only at certain hours.
+  bullets:
+  - Bring a power bank and a head torch.
+  - Charge your devices whenever the power is on.
+- heading: In an emergency
+  paragraphs:
+  - Dial 117 for the police and emergency services. 118 reaches the fire brigade. Outside the towns, help is slow to arrive and medical facilities are limited.
+  - Keep your travel insurance assistance number and your embassy's number with you.
+  bullets:
+  - Write these numbers on paper in case your phone is lost or flat.
+  - For vaccines, medical care and insurance, see the Health guide.
+- heading: Fady and customs
+  paragraphs:
+  - 'Fady are taboos that vary from one region, village or family to another: a place where no one swims, a food you must not bring, a gesture to avoid near a tomb. Your guide knows them: ask before you enter a sacred place.'
+  - 'Always ask before you photograph someone, especially children and during ceremonies. Tombs are sacred places: do not touch them or sit on them.'
+  bullets:
+  - Covered clothing is appreciated in villages and places of worship.
+  - 'Avoid handing out sweets or money to children: support a school or a local association instead.'
+- heading: Bargaining
+  paragraphs:
+  - At markets and craft stalls, people discuss the price, always with a smile. In shops with marked prices, hotels and restaurants, the price is fixed.
+  - 'In the workshops of Antsirabe, Ambositra or Ambalavao, you buy straight from the maker: there is less room to bargain, but the money goes to the person who made the item.'
+- heading: Language
+  paragraphs:
+  - Malagasy is everyone's language. French is spoken in towns, in tourism and by part of the educated population. English remains rare outside hotels and agencies.
+  - 'Three words come up every day: salama (hello), misaotra (thank you), veloma (goodbye).'
+- heading: Time and daily rhythm
+  paragraphs:
+  - 'Madagascar runs on UTC+3 all year, with no daylight saving. Night falls early, around 6 pm, and days start early too: markets and wildlife are active from dawn.'
+  - 'Never drive at night: unlit roads, pedestrians, carts and the risk of robbery make night driving dangerous.'
+tips:
+- kind: bonplan
+  text: 'Buy your SIM at the airport on arrival: your driver can reach you from day one.'
+- kind: avoid
+  text: Photographing a person, a tomb or a ceremony without asking.
+related:
+- preparer/argent
+- preparer/securite
+- preparer/sante
+sources:
+- name: 'Selectra: mobile operators in Madagascar and buying a SIM at the airport (in French)'
+  url: https://selectra.info/telecom/international/voyage-madagascar
+- name: 'CIA World Factbook: electricity and plugs in Madagascar'
+  url: https://www.cia.gov/the-world-factbook/static/b4a48e99af7207f2a3232cdc89c4c260/MA-travel-facts.pdf
+- name: 'Travel.gc.ca: emergency services in Madagascar (in French)'
+  url: https://voyage.gc.ca/assistance/ambassades-consulats/madagascar
+- name: 'France Diplomatie: travel advice, Madagascar (in French)'
+  url: https://diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/

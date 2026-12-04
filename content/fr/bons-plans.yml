@@ -1,0 +1,58 @@
+template: article
+name: Bons plans
+title: Bons plans pour voyager à Madagascar moins cher | MadaTrust
+description: 'Partir hors des vacances scolaires, partager le véhicule, manger dans les hotely, acheter à l''artisan : nos conseils pour voyager à Madagascar sans gaspiller.'
+kicker: Bons plans
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: 'Madagascar coûte surtout en transport : vols intérieurs et voiture avec chauffeur. Les conseils ci-dessous visent ces postes en premier, puis les petites dépenses du quotidien.'
+facts_title: En bref
+facts:
+- label: Poste le plus lourd
+  value: Vols intérieurs et véhicule avec chauffeur
+- label: Période plus calme
+  value: Avril-juin et septembre-novembre, hors vacances
+- label: Repas économiques
+  value: Les hotely, petits restaurants locaux
+- label: Paiement
+  value: En ariary, en espèces
+sections:
+- heading: Choisir sa période
+  paragraphs:
+  - Juillet, août et les fêtes de fin d'année concentrent les voyageurs. Les lodges les plus demandés affichent complet et les vols intérieurs se remplissent. En avril-juin et en septembre-novembre, la saison sèche est déjà là dans la plupart des régions, avec plus de choix et parfois des prix plus bas.
+  - 'Vérifiez la saison région par région dans le guide Meilleure saison : l''est et le nord-est restent humides une grande partie de l''année.'
+- heading: Réduire les trajets
+  paragraphs:
+  - Mieux vaut une ou deux régions bien vues qu'un tour de l'île en courant. Chaque région en plus ajoute un vol intérieur ou deux jours de route, et c'est là que le budget grimpe.
+  - 'Si vous prenez des vols intérieurs, réservez-les tôt et gardez une journée de marge : les horaires changent souvent.'
+  bullets:
+  - La RN7 se fait entièrement en voiture, sans vol, de Tana à Tuléar.
+  - Le Nord se parcourt en voiture de Diego à Nosy Be, avec une seule traversée en bateau.
+- heading: Partager le véhicule
+  paragraphs:
+  - Le prix d'une voiture avec chauffeur se compte par véhicule, pas par personne. À trois ou quatre, la part de chacun baisse nettement. Certaines agences mettent en relation des voyageurs qui partagent un circuit.
+  - 'Demandez ce qui est compris : carburant, repas et nuits du chauffeur, droits d''entrée. Deux devis au même prix peuvent couvrir des choses très différentes.'
+- heading: Manger comme les Malgaches
+  paragraphs:
+  - Les hotely sont les petits restaurants locaux. On y mange du riz avec un accompagnement de viande, de poisson ou de légumes, pour une fraction du prix d'un restaurant d'hôtel.
+  - Choisissez les hotely fréquentés, où la nourriture tourne vite, et buvez de l'eau en bouteille capsulée.
+- heading: Acheter à la source
+  paragraphs:
+  - 'Achetez l''artisanat dans les ateliers : papier antemoro à Ambalavao, marqueterie à Ambositra, objets en corne et en métal recyclé à Antsirabe. Vous payez souvent moins cher qu''à Tana, et l''argent va à celui qui fabrique.'
+  - La vanille et les épices s'achètent mieux dans les régions productrices, comme la SAVA ou la vallée du Sambirano.
+  bullets:
+  - 'Ne payez jamais un objet en palissandre ou en ébène : leur commerce est interdit.'
+- heading: Faire jouer la concurrence
+  paragraphs:
+  - Les prix d'un même circuit varient beaucoup d'une agence à l'autre. Comparez plusieurs devis détaillés avant de réserver.
+  - 'C''est le rôle de notre service de devis : nous consultons plusieurs agences locales agréées pour votre projet et vous transmettons la meilleure offre, sans frais pour vous.'
+tips:
+- kind: bonplan
+  text: 'Gardez des petites coupures d''ariary : les vendeurs et les hotely ont rarement la monnaie sur les gros billets.'
+- kind: avoid
+  text: 'Choisir l''offre la moins chère sans vérifier ce qu''elle comprend : le carburant ou les entrées de parcs peuvent s''ajouter ensuite.'
+related:
+- preparer/budget
+- preparer/meilleure-saison
+- preparer/transports

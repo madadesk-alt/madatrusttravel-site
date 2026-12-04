@@ -1,0 +1,58 @@
+template: article
+name: Buenos consejos
+title: Consejos para viajar a Madagascar gastando menos | MadaTrust
+description: 'Viajar fuera de vacaciones, compartir el vehículo, comer en los hotely, comprar al artesano: nuestros consejos para viajar por Madagascar sin derrochar.'
+kicker: Consejos
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: 'En Madagascar, el transporte se lleva la mayor parte del presupuesto: vuelos interiores y coche con conductor. Los consejos de abajo apuntan primero a esos gastos y luego a los pequeños gastos diarios.'
+facts_title: En resumen
+facts:
+- label: Gasto principal
+  value: Vuelos interiores y vehículo con conductor
+- label: Época más tranquila
+  value: Abril-junio y septiembre-noviembre, fuera de vacaciones
+- label: Comidas baratas
+  value: Los hotely, pequeños restaurantes locales
+- label: Pago
+  value: En ariary, en efectivo
+sections:
+- heading: Elegir la época
+  paragraphs:
+  - Julio, agosto y las fiestas de fin de año concentran a los viajeros. Los lodges más solicitados se llenan y los vuelos interiores se agotan. De abril a junio y de septiembre a noviembre, la estación seca ya ha llegado a la mayoría de las regiones, con más opciones y a veces precios más bajos.
+  - 'Consulte la época región por región en la guía Mejor época: el este y el noreste siguen húmedos gran parte del año.'
+- heading: Reducir los trayectos
+  paragraphs:
+  - Mejor una o dos regiones bien vistas que una vuelta a la isla con prisas. Cada región de más añade un vuelo interior o dos días de carretera, y ahí es donde sube el presupuesto.
+  - 'Si toma vuelos interiores, resérvelos pronto y guarde un día de margen: los horarios cambian a menudo.'
+  bullets:
+  - La RN7 se hace entera en coche, sin vuelos, de Tana a Tuléar.
+  - El Norte se recorre en coche de Diego a Nosy Be, con una sola travesía en barco.
+- heading: Compartir el vehículo
+  paragraphs:
+  - El precio de un coche con conductor se calcula por vehículo, no por persona. Entre tres o cuatro, la parte de cada uno baja mucho. Algunas agencias ponen en contacto a viajeros que comparten un circuito.
+  - 'Pregunte qué incluye: combustible, comidas y noches del conductor, entradas a los parques. Dos presupuestos al mismo precio pueden cubrir cosas muy distintas.'
+- heading: Comer como los malgaches
+  paragraphs:
+  - Los hotely son pequeños restaurantes locales. Se come arroz con carne, pescado o verduras, por una fracción del precio de un restaurante de hotel.
+  - Elija hotely concurridos, donde la comida se renueva rápido, y beba agua embotellada con el precinto intacto.
+- heading: Comprar en origen
+  paragraphs:
+  - 'Compre la artesanía en los talleres: papel antemoro en Ambalavao, marquetería en Ambositra, objetos de cuerno y metal reciclado en Antsirabe. A menudo paga menos que en Tana, y el dinero va a quien fabrica.'
+  - La vainilla y las especias se compran mejor en las regiones productoras, como la SAVA o el valle del Sambirano.
+  bullets:
+  - 'No compre nunca objetos de palisandro o ébano: su comercio está prohibido.'
+- heading: Hacer competir a las agencias
+  paragraphs:
+  - Los precios de un mismo circuito varían mucho de una agencia a otra. Compare varios presupuestos detallados antes de reservar.
+  - 'Esa es la función de nuestro servicio de presupuestos: consultamos a varias agencias locales autorizadas para su proyecto y le enviamos la mejor oferta, sin coste para usted.'
+tips:
+- kind: bonplan
+  text: 'Guarde billetes pequeños de ariary: los vendedores y los hotely rara vez tienen cambio para billetes grandes.'
+- kind: avoid
+  text: 'Elegir la oferta más barata sin comprobar qué incluye: el combustible o las entradas a los parques pueden sumarse después.'
+related:
+- preparer/budget
+- preparer/meilleure-saison
+- preparer/transports

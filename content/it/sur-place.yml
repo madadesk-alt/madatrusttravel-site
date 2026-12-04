@@ -1,0 +1,81 @@
+template: article
+name: Sul posto
+title: 'Sul posto in Madagascar: telefono, elettricità, emergenze, usanze | MadaTrust'
+description: 'SIM e internet, prese elettriche, numeri di emergenza, fady e usanze, contrattazione e qualche parola di malgascio: il pratico una volta in Madagascar.'
+kicker: Sul posto
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: 'Cosa sapere una volta arrivati: come restare raggiungibili, ricaricare i dispositivi, reagire in caso di problemi e rispettare le usanze. Per denaro e mance, vedete la guida dedicata.'
+facts_title: L'essenziale
+facts:
+- label: Prefisso
+  value: '+261'
+- label: Ora
+  value: UTC+3 tutto l'anno, senza ora legale
+- label: Elettricità
+  value: 220 V, 50 Hz, prese di tipo C ed E
+- label: Emergenze
+  value: '117'
+- label: Operatori mobili
+  value: Yas (ex Telma), Orange, Airtel
+sections:
+- heading: Telefono e internet
+  paragraphs:
+  - 'Tre operatori si dividono il mercato: Yas (l''ex Telma), Orange e Airtel. Comprate una SIM prepagata ai loro banchi all''aeroporto di Ivato, all''arrivo, o nei negozi in città. Portate il passaporto: viene richiesto all''acquisto.'
+  - Il 4G funziona bene a Tana e nelle grandi città. In campagna e in alcuni parchi il segnale si indebolisce o scompare. Molti alberghi hanno il wifi, spesso lento fuori dalle città.
+  bullets:
+  - Serve un telefono sbloccato per usare una SIM locale.
+  - Una eSIM comprata prima di partire evita il passaggio in negozio, se il telefono la supporta.
+  - Il pagamento via cellulare (MVola, Orange Money, Airtel Money) è molto diffuso tra i malgasci.
+- heading: Elettricità
+  paragraphs:
+  - La corrente è a 220 V e 50 Hz. Le prese sono soprattutto di tipo C ed E. Le spine italiane a due poli entrano nelle prese di tipo C; per le spine schuko o a tre poli può servire un adattatore.
+  - Le interruzioni di corrente sono frequenti, anche in città. Nei lodge isolati l'elettricità arriva spesso da un generatore o da pannelli solari, solo in certe ore.
+  bullets:
+  - Portate un power bank e una frontale.
+  - Ricaricate i dispositivi appena c'è corrente.
+- heading: In caso di emergenza
+  paragraphs:
+  - Componete il 117 per la polizia e i soccorsi. Il 118 raggiunge i vigili del fuoco. Fuori dalle città gli aiuti arrivano lentamente e le strutture sanitarie sono limitate.
+  - Tenete con voi il numero della vostra assicurazione assistenza e quello della vostra ambasciata.
+  bullets:
+  - Annotate questi numeri su carta, nel caso il telefono si perda o si scarichi.
+  - Per vaccini, cure e assicurazione, vedete la guida Salute.
+- heading: Fady e usanze
+  paragraphs:
+  - 'I fady sono divieti che cambiano da una regione, un villaggio o una famiglia all''altra: un luogo dove non si fa il bagno, un cibo da non portare, un gesto da evitare vicino a una tomba. La guida li conosce: chiedete prima di entrare in un luogo sacro.'
+  - 'Chiedete sempre prima di fotografare qualcuno, soprattutto i bambini e durante le cerimonie. Le tombe sono luoghi sacri: non si toccano e non ci si siede sopra.'
+  bullets:
+  - Un abbigliamento coperto è apprezzato nei villaggi e nei luoghi di culto.
+  - 'Evitate di distribuire caramelle o soldi ai bambini: sostenete piuttosto una scuola o un''associazione locale.'
+- heading: Contrattare
+  paragraphs:
+  - Nei mercati e dai venditori di artigianato si discute il prezzo, sempre con il sorriso. Nei negozi a prezzo esposto, negli alberghi e nei ristoranti il prezzo è fisso.
+  - 'Nei laboratori di Antsirabe, Ambositra o Ambalavao comprate direttamente dall''artigiano: il margine di trattativa è minore, ma il denaro va a chi produce.'
+- heading: Lingua
+  paragraphs:
+  - Il malgascio è la lingua di tutti. Il francese si parla in città, nel turismo e da una parte della popolazione istruita. L'inglese resta raro fuori da alberghi e agenzie.
+  - 'Tre parole servono ogni giorno: salama (ciao), misaotra (grazie), veloma (arrivederci).'
+- heading: Ora e giornate
+  paragraphs:
+  - 'Il Madagascar vive all''ora UTC+3 tutto l''anno, senza ora legale. La notte arriva presto, verso le 18, e anche la giornata comincia presto: mercati e fauna sono attivi dall''alba.'
+  - 'Non guidate mai di notte: strade senza illuminazione, pedoni, carretti e rischio di aggressioni rendono pericolosa la guida notturna.'
+tips:
+- kind: bonplan
+  text: 'Comprate la SIM in aeroporto all''arrivo: l''autista vi potrà contattare dal primo giorno.'
+- kind: avoid
+  text: Fotografare una persona, una tomba o una cerimonia senza chiedere.
+related:
+- preparer/argent
+- preparer/securite
+- preparer/sante
+sources:
+- name: 'Selectra: operatori mobili in Madagascar e acquisto della SIM in aeroporto (in francese)'
+  url: https://selectra.info/telecom/international/voyage-madagascar
+- name: 'CIA World Factbook: elettricità e prese in Madagascar (in inglese)'
+  url: https://www.cia.gov/the-world-factbook/static/b4a48e99af7207f2a3232cdc89c4c260/MA-travel-facts.pdf
+- name: 'Voyage.gc.ca: servizi di emergenza in Madagascar (in francese)'
+  url: https://voyage.gc.ca/assistance/ambassades-consulats/madagascar
+- name: 'France Diplomatie: consigli ai viaggiatori, Madagascar (in francese)'
+  url: https://diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
