@@ -355,6 +355,7 @@ function tool_request_quote(array $a): array {
     $headers = [
         'From: MadaTrust Travel <' . FROM_EMAIL . '>',
         'Reply-To: ' . $email,
+    'Bcc: madadesk@gmail.com',
         'Content-Type: text/plain; charset=UTF-8',
         'X-Mailer: MadaTrust Travel MCP',
     ];

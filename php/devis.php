@@ -97,6 +97,7 @@ $body = implode("\n", $lines);
 $headers = [
     'From: MadaTrust Travel <' . FROM_EMAIL . '>',
     'Reply-To: ' . $email,
+    'Bcc: madadesk@gmail.com',
     'Content-Type: text/plain; charset=UTF-8',
     'X-Mailer: MadaTrust Travel',
 ];
