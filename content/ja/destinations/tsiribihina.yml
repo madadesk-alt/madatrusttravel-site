@@ -1,0 +1,60 @@
+template: "destination"
+name: "ツィリビヒナ川下り"
+title: "ツィリビヒナ川下り：丸木舟、平底船、野営 | MadaTrust"
+description: "ミアンドリバゾからベロ・シュル・ツィリビヒナまでのツィリビヒナ川下りの実用ガイド：丸木舟か平底船か、野営、シーズン、ツィンギへの移動。"
+favourite: false
+photo_note: "実際の写真を準備中：ツィリビヒナ川の丸木舟"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "西部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "ツィリビヒナ川下りをお得な料金で"
+verdict: "ミアンドリバゾとベロ・シュル・ツィリビヒナを結ぶ約145kmの川旅です。平底船なら3日、丸木舟ならもう少しかかります。砂州で眠り、村を通り過ぎ、滝で泳ぎます。ベマラ・ツィンギへ向かう道としても魅力的です。"
+likes:
+- "川のゆったりした時間と星空の下の夜"
+- "アノシナンペラの滝と天然プール"
+dislikes:
+- "日陰のない丸木舟での強い日差し"
+- "エンジン付き平底船の騒音"
+sights:
+- name: "ツィリビヒナの渓谷"
+  must: true
+  text: "初日、川はキツネザルや鳥が暮らす森に覆われた渓谷を抜けます。"
+- name: "アノシナンペラの滝"
+  text: "川下りの中ほどで立ち寄る定番の水浴びスポットです。"
+- name: "ベロ・シュル・ツィリビヒナ"
+  text: "市場のある終着の町。ここからベコパカとツィンギへの道が始まります。"
+tips:
+- kind: "bonplan"
+  text: "静けさを求めるなら丸木舟、日陰と船上の広さを求めるなら平底船を選びましょう。"
+- kind: "avoid"
+  text: "3日分のボトル入り飲料水が料金に含まれているか確認せずに出発すること。"
+getting_there:
+- how: "アンツィラベから"
+  text: "西へ約220km、出発地のミアンドリバゾまで車で移動します。"
+- how: "川下りのあと"
+  text: "ベロ・シュル・ツィリビヒナから、北のベコパカ（ツィンギ）か南のムルンダバへ悪路が続きます。"
+facts:
+- label: "滞在日数の目安"
+  value: "平底船で3日、丸木舟で3〜5日"
+- label: "ベストシーズン"
+  value: "4月〜10月"
+- label: "宿泊"
+  value: "砂州での野営"
+related:
+- "destinations/tsingy-de-bemaraha"
+- "destinations/morondava"
+faq:
+- q: "丸木舟と平底船、どちらがいいですか？"
+  a: "丸木舟は静かで素朴ですが、日なたに座りっぱなしです。平底船は速く、屋根があり、動ける広さもあります。"
+- q: "そのままツィンギへ行けますか？"
+  a: "はい、それが定番のコースです。乾季に川を下り、悪路でベコパカとベマラ・ツィンギへ向かいます。"
+sources:
+- name: "Lonely Planet：ツィリビヒナ川を下る（145km、所要時間、フランス語）"
+  url: "https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina"
+- name: "Routard：出発地ミアンドリバゾ（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo"

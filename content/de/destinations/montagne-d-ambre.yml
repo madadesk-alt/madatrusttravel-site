@@ -1,0 +1,60 @@
+template: "destination"
+name: "Montagne d'Ambre"
+title: "Nationalpark Montagne d'Ambre: Bergwald und Wasserfälle | MadaTrust"
+description: "Praktischer Reiseführer zum Montagne d'Ambre: Bergregenwald, Wasserfälle, Kraterseen, Chamäleons, eine Stunde von Diego-Suarez über Joffreville."
+favourite: false
+photo_note: "Echtes Foto folgt: Wasserfall im Montagne d'Ambre"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Norden"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Der Montagne d'Ambre zum besten Preis"
+verdict: "Madagaskars erster Nationalpark, 1958 auf einem Vulkanmassiv südlich von Diego gegründet. Der Regenwald steht im Kontrast zur trockenen Küste. Sie wandern zu Wasserfällen und Kraterseen, mit guten Chancen auf Lemuren und winzige Chamäleons."
+likes:
+- "Die Kühle des Waldes nach der Hitze in Diego"
+- "Wasserfälle und Chamäleons"
+dislikes:
+- "Eine schlechte Piste zwischen Joffreville und dem Eingang"
+- "Oft Regen und Matsch"
+sights:
+- name: "Die Wasserfälle"
+  must: true
+  text: "Der Heilige Wasserfall und der Antomboka-Fall, am Ende von Waldpfaden."
+- name: "Die Kraterseen"
+  text: "Seen in alten Vulkankratern, umgeben von Wald."
+- name: "Die Tierwelt"
+  text: "Kronenmakis, Brookesia, Plattschwanzgeckos und viele Vögel."
+tips:
+- kind: "bonplan"
+  text: "Übernachten Sie in Joffreville: Dann sind Sie früh im Park, wenn die Tiere aktiv sind."
+- kind: "avoid"
+  text: "Ohne Regenjacke und feste Schuhe kommen."
+getting_there:
+- how: "Ab Diego-Suarez"
+  text: "rund 30 bis 35 km nach Süden über die RN6, dann eine Nebenstraße nach Joffreville, etwa 1 Stunde."
+- how: "Ab Joffreville"
+  text: "der Eingang liegt 3 km entfernt, auf einer Piste für Geländewagen."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "Ein Tag, oder 1 Nacht in Joffreville"
+- label: "Beste Reisezeit"
+  value: "September bis November"
+- label: "Führer"
+  value: "Im Park Pflicht"
+related:
+- "destinations/diego-suarez"
+- "destinations/ankarana"
+faq:
+- q: "Schaffe ich den Montagne d'Ambre als Tagesausflug ab Diego?"
+  a: "Ja, das ist der übliche Ausflug. Mit einer Nacht in Joffreville kommen eine Nachtwanderung und ein früherer Start dazu."
+- q: "Ist es kalt?"
+  a: "Kühler als in Diego und oft feucht. Eine leichte Fleecejacke und eine Regenjacke reichen."
+sources:
+- name: "Routard: Nationalpark Montagne d'Ambre (Französisch)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre"
+- name: "WildMadagascar: Montagne d'Ambre (Joffreville, Entfernung, Englisch)"
+  url: "https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html"

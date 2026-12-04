@@ -1,0 +1,61 @@
+template: "destination"
+name: "Kirindy Mitea und Belo-sur-Mer"
+title: "Kirindy Mitea und Belo-sur-Mer: Baobabs, Lagunen und Dhaus | MadaTrust"
+description: "Praktischer Reiseführer zu Kirindy Mitea und Belo-sur-Mer: Küstennationalpark, Flamingoseen, Baobabs, Dhau-Bauer, Anfahrt über Piste oder per Boot ab Morondava."
+favourite: false
+photo_note: "Echtes Foto folgt: eine Dhau im Bau in Belo-sur-Mer"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Westen"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Belo-sur-Mer zum besten Preis"
+verdict: "Südlich von Morondava verbindet der Nationalpark Kirindy Mitea Trockenwald, Baobabs, Mangroven, Salzseen und kleine Inseln. Belo-sur-Mer, ein Fischerdorf der Vezo, dient als Basis. Sie kommen für die Ruhe, die Vögel und die Zimmerleute, die Dhaus noch von Hand bauen."
+likes:
+- "Die Dhau-Werften am Strand"
+- "Flamingos auf den Seen des Parks"
+dislikes:
+- "Lange Anreise, über Piste oder übers Meer"
+- "Große Hitze von Dezember bis Februar"
+sights:
+- name: "Die Dhau-Werften"
+  must: true
+  text: "In Belo-sur-Mer bauen Zimmerleute Holzsegler ohne Pläne, mit Handgriffen, die der Vater an den Sohn weitergibt."
+- name: "Der Nationalpark Kirindy Mitea"
+  must: true
+  text: "Trockenwald, Baobabs und Flamingoseen. Im Park leben rund sechzig Vogelarten und mehrere Lemurenarten."
+- name: "Die vorgelagerten Inseln"
+  text: "Sandbänke zum Schnorcheln, die Sie mit dem Einbaum erreichen."
+tips:
+- kind: "bonplan"
+  text: "Bleiben Sie mindestens drei oder vier Nächte: Die Anreise dauert lange, und den Park besuchen Sie am besten früh am Morgen."
+- kind: "avoid"
+  text: "Nach starkem Regen auf die Piste gehen: Sie kann unpassierbar werden."
+getting_there:
+- how: "Ab Morondava über die Piste"
+  text: "rund 70 bis 80 km Sandpiste, 4 Stunden im Geländewagen, von Mai bis November."
+- how: "Ab Morondava übers Meer"
+  text: "2,5 bis 3 Stunden im Motorboot, je nach Seegang."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "3 bis 4 Nächte"
+- label: "Beste Reisezeit"
+  value: "Mai bis November"
+- label: "Führer"
+  value: "Im Park Pflicht"
+related:
+- "destinations/morondava"
+- "destinations/tsingy-de-bemaraha"
+faq:
+- q: "Ist Kirindy Mitea dasselbe wie der Kirindy-Wald?"
+  a: "Nein. Der Kirindy-Wald, bekannt für die Fossa, liegt nördlich von Morondava. Der Park Kirindy Mitea liegt im Süden, rund um Belo-sur-Mer."
+- q: "Piste oder Boot?"
+  a: "Das Boot ist bei ruhiger See schneller. Die Piste führt durch Dörfer und Flüsse, braucht aber einen Geländewagen und die Trockenzeit."
+sources:
+- name: "Wikipedia: Kirindy Mitea National Park (Zugang per Boot oder Piste, Englisch)"
+  url: "https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park"
+- name: "Routard: Belo-sur-Mer, Werften und Salinen (Französisch)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer"

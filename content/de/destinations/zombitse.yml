@@ -1,0 +1,60 @@
+template: "destination"
+name: "Zombitse-Vohibasia"
+title: "Nationalpark Zombitse-Vohibasia: Vögel und Trockenwald | MadaTrust"
+description: "Praktischer Reiseführer zu Zombitse-Vohibasia: Übergangswald an der RN7, Appert-Tetraka, Lemuren, kurze Rundwege zwischen Isalo und Tuléar."
+favourite: false
+photo_note: "Echtes Foto folgt: Wald von Zombitse"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Süden"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Zombitse zum besten Preis"
+verdict: "Ein Wald, den die RN7 zwischen Isalo und Tuléar durchquert und in dem sich Arten des Westens und des Südens mischen. Hier sehen Sie am besten den Appert-Tetraka, einen Vogel, der nur in dieser Gegend lebt. Ein Halt von ein bis zwei Stunden, leicht in den Fahrtag einzubauen."
+likes:
+- "Ein einfacher Halt direkt an der RN7"
+- "Seltene Vögel und Lemuren"
+dislikes:
+- "Kurze Rundwege, vor allem für Vogelfreunde"
+- "Keine Unterkunft im Park"
+sights:
+- name: "Rundweg Ritikala"
+  must: true
+  text: "Rund 1 Stunde zu Fuß für Reptilien und Vögel, darunter der Appert-Tetraka."
+- name: "Rundweg Lobo"
+  text: "Eine 2,5-stündige Runde durch den Wald, mit besseren Chancen auf Lemuren."
+- name: "Der Übergangswald"
+  text: "Ein Trockenwald mit Arten aus dem Osten, Westen und Süden der Insel."
+tips:
+- kind: "bonplan"
+  text: "Halten Sie früh am Morgen, wenn Sie aus Ranohira kommen: Dann sind die Vögel am aktivsten."
+- kind: "avoid"
+  text: "Ohne Halt vorbeifahren: Der Stopp kostet wenig Zeit."
+getting_there:
+- how: "Ab dem Isalo"
+  text: "rund 90 km nach Westen über die RN7, auf dem Weg nach Tuléar."
+- how: "Ab Tuléar"
+  text: "rund 150 km nach Nordosten über die RN7."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "Ein Halt von 1 bis 3 Stunden"
+- label: "Beste Reisezeit"
+  value: "Ganzjährig; Vögel von Oktober bis April"
+- label: "Führer"
+  value: "Im Park Pflicht"
+related:
+- "destinations/isalo"
+- "destinations/tulear-ifaty"
+faq:
+- q: "Lohnt sich der Halt, wenn ich keine Vögel mag?"
+  a: "Auf dem kurzen Rundweg sehen Sie auch Lemuren und Reptilien. Eine Stunde reicht, um sich zwischen Isalo und Tuléar die Beine zu vertreten."
+- q: "Wo übernachte ich?"
+  a: "Im Park gibt es keine Unterkunft. Sie schlafen in Ranohira oder Tuléar."
+sources:
+- name: "Wikipedia: Zombitse-Vohibasia National Park (Englisch)"
+  url: "https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park"
+- name: "Parcs de Madagascar: Zombitse-Vohibasia, Rundwege (Englisch)"
+  url: "https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/"

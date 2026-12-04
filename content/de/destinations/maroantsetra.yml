@@ -1,0 +1,60 @@
+template: "destination"
+name: "Maroantsetra und Nosy Mangabe"
+title: "Maroantsetra und Nosy Mangabe: Fingertier und Wale | MadaTrust"
+description: "Praktischer Reiseführer zu Maroantsetra und Nosy Mangabe: Regenwaldinsel, Fingertier, Geckos, Wale von Juli bis September, Tor zum Masoala."
+favourite: false
+photo_note: "Echtes Foto folgt: Strand auf Nosy Mangabe"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Osten"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Maroantsetra zum besten Preis"
+verdict: "Eine Kleinstadt am Ende der Antongil-Bucht, die Sie per Flugzeug erreichen. Von hier geht es zum Masoala und nach Nosy Mangabe, einer Regenwaldinsel 30 bis 45 Bootsminuten entfernt. Nachts suchen Sie das Fingertier, und von Juli bis September ziehen Wale vor der Küste."
+likes:
+- "Nosy Mangabe, eine Insel aus Wald und Stränden"
+- "Gute Chancen auf das Fingertier"
+dislikes:
+- "Es regnet viel, fast das ganze Jahr"
+- "Die Stadt selbst bietet wenig"
+sights:
+- name: "Nosy Mangabe"
+  must: true
+  text: "Eine geschützte Waldinsel mit Plattschwanzgeckos, Lemuren und einem schönen Zeltplatz am Strand."
+- name: "Die Wale der Antongil-Bucht"
+  text: "Von Juli bis September kommen Buckelwale zum Kalben in die Bucht."
+- name: "Das Schutzgebiet Farankaraina"
+  text: "Ein Wald nahe der Stadt, bekannt für Nachtwanderungen und das Fingertier."
+tips:
+- kind: "bonplan"
+  text: "Übernachten Sie auf Nosy Mangabe: Die Nachtwanderung ist die beste Zeit für Tiere."
+- kind: "avoid"
+  text: "Ohne Regenkleidung und wasserdichten Packsack anreisen."
+getting_there:
+- how: "Mit dem Flugzeug"
+  text: "Inlandsflüge nach Maroantsetra ab Tana. Die Straße ab Tamatave ist lang und unsicher."
+- how: "Nach Nosy Mangabe"
+  text: "30 bis 45 Minuten mit dem Boot ab Maroantsetra. Genehmigungen gibt es im Büro von Madagascar National Parks in der Stadt."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "2 bis 3 Nächte, länger mit Masoala"
+- label: "Beste Reisezeit"
+  value: "September bis Dezember; Wale von Juli bis September"
+- label: "Führer"
+  value: "Im Park Pflicht"
+related:
+- "destinations/masoala"
+- "destinations/sainte-marie"
+faq:
+- q: "Sehe ich das Fingertier sicher?"
+  a: "Nein, das Tier ist scheu und nachtaktiv. Die Führer auf Nosy Mangabe und in Farankaraina kennen seine Bäume, das erhöht Ihre Chancen."
+- q: "Nosy Mangabe oder Masoala?"
+  a: "Nosy Mangabe schaffen Sie leicht in ein bis zwei Tagen. Der Masoala braucht mehr Zeit und mehr Bootsfahrt. Viele Reisende kombinieren beides."
+sources:
+- name: "Lonely Planet: Nosy Mangabe (Fingertier, Wale, Boot, Englisch)"
+  url: "https://www.lonelyplanet.com/points-of-interest/nosy-mangabe/1524724"
+- name: "Routard: Maroantsetra (Französisch)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/maroantsetra"

@@ -1,0 +1,61 @@
+template: "destination"
+name: "フィアナランツォア"
+title: "フィアナランツォア：旧市街、ブドウ畑、紅茶 | MadaTrust"
+description: "フィアナランツォアの実用ガイド：歴史ある旧市街、ベツィレウ地方のブドウ畑、サハンバビの茶園、FCE鉄道の始発駅。"
+favourite: false
+photo_note: "実際の写真を準備中：フィアナランツォアの旧市街"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "中央高地"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "フィアナランツォアをお得な料金で"
+verdict: "1831年に丘の上に築かれたベツィレウ地方の中心都市です。旧市街には教会やれんが造りの家が残ります。周辺には島で唯一のブドウ畑と大きな茶園があります。マナカラ行きの列車もここから出発します。"
+likes:
+- "旧市街の路地と教会"
+- "ワイナリーでの試飲"
+dislikes:
+- "騒がしく渋滞する下町"
+- "6月〜8月は夜が冷える"
+sights:
+- name: "旧市街"
+  must: true
+  text: "保護された歴史地区。れんが造りの家と教会が並び、下町を見下ろせます。"
+- name: "ブドウ畑"
+  text: "フィアナランツォアとアンバラバオ周辺のワイナリーで、マダガスカル産ワインを味わえます。"
+- name: "サハンバビの茶園"
+  text: "東へ約20km。茶畑の丘と工場見学。"
+tips:
+- kind: "bonplan"
+  text: "光がやわらかく、通りが静かな早朝に旧市街を歩きましょう。"
+- kind: "avoid"
+  text: "余裕のない日程でFCE鉄道を当てにすること。運行はとても不安定です。"
+getting_there:
+- how: "アンツィラベから"
+  text: "RN7で南へ約240km、アンブシトラに立ち寄って5〜6時間。"
+- how: "ラヌマファナから"
+  text: "約65km、2時間。"
+facts:
+- label: "滞在日数の目安"
+  value: "1泊"
+- label: "ベストシーズン"
+  value: "4月〜11月"
+- label: "標高"
+  value: "約1,200m"
+related:
+- "destinations/ranomafana"
+- "destinations/ambalavao"
+- "destinations/manakara"
+faq:
+- q: "フィアナランツォアに泊まる価値はありますか？"
+  a: "1泊で十分で、ラヌマファナとアンバラバオの間に入れるのが一般的です。旧市街とワイナリーを訪ねられます。"
+- q: "マナカラ行きの列車に乗れますか？"
+  a: "時刻表では週2便ですが、よく運休します。数日前に現地で確認してください。"
+sources:
+- name: "Lonely Planet：旧市街タナナ・アンボニ（フランス語）"
+  url: "https://www.lonelyplanet.fr/poi/tanana-ambony"
+- name: "Routard：サハンバビの茶園（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"

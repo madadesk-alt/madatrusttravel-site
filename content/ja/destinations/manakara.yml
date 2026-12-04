@@ -1,0 +1,60 @@
+template: "destination"
+name: "マナカラとFCE鉄道"
+title: "マナカラとFCE鉄道：南東海岸 | MadaTrust"
+description: "マナカラの実用ガイド：フィアナランツォア〜東海岸鉄道（FCE）、パンガラン運河、南東海岸の浜辺と丸木舟。"
+favourite: false
+photo_note: "実際の写真を準備中：駅に停まるFCE鉄道"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "東部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "マナカラをお得な料金で"
+verdict: "フィアナランツォアから下ってくる鉄道の終点にある、南東部の海辺の町です。列車の旅は1日以上かかり、48のトンネル、森、村を抜けていきます。到着後は丸木舟でパンガラン運河の南部を巡ります。"
+likes:
+- "車窓から見る村の暮らし"
+- "運河での丸木舟散策"
+dislikes:
+- "遅く、運休の多い列車"
+- "泳ぐには危険な海"
+sights:
+- name: "FCE鉄道"
+  must: true
+  text: "フィアナランツォアとマナカラを結ぶ163kmの線路に、48のトンネルと67の橋。所要10時間以上になることもよくあります。"
+- name: "パンガラン運河"
+  text: "漁村と水辺の森の間を丸木舟で巡ります。"
+- name: "海沿いの遊歩道"
+  text: "波の荒い長い浜辺。散歩向きで、泳ぐ場所ではありません。"
+tips:
+- kind: "bonplan"
+  text: "フィアナランツォアからマナカラ方向に乗りましょう。いちばん美しい区間を日中に通れます。"
+- kind: "avoid"
+  text: "海で泳ぐこと。流れが強く、サメもいます。"
+getting_there:
+- how: "フィアナランツォアから列車で"
+  text: "時刻表では火曜と土曜発、水曜と日曜に戻ります。よく運休するので現地で確認してください。"
+- how: "陸路で"
+  text: "ラヌマファナからRN25、続いてRN12で数時間。"
+facts:
+- label: "滞在日数の目安"
+  value: "2泊"
+- label: "ベストシーズン"
+  value: "9月〜12月（比較的乾燥）"
+- label: "列車"
+  value: "時刻は現地で要確認"
+related:
+- "destinations/fianarantsoa"
+- "destinations/canal-des-pangalanes"
+faq:
+- q: "FCE鉄道は今動いていますか？"
+  a: "長い運休を経て、政府が運行再開を発表しています。出発直前に旅行会社に確認してもらいましょう。"
+- q: "所要時間はどれくらいですか？"
+  a: "最低でも10時間ほどみてください。故障があるとさらに大きく延びます。"
+sources:
+- name: "Lonely Planet：マダガスカルのスロートレインの旅（英語）"
+  url: "https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train"
+- name: "L'Express de Madagascar：鉄道が再生へ動き出す（2026年10月、フランス語）"
+  url: "https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html"

@@ -1,0 +1,60 @@
+template: "destination"
+name: "マロアンツェトラとノシ・マンガベ"
+title: "マロアンツェトラとノシ・マンガベ：アイアイとクジラ | MadaTrust"
+description: "マロアンツェトラとノシ・マンガベの実用ガイド：熱帯雨林の島、アイアイ、ヤモリ、7月〜9月のクジラ、マソアラへの玄関口。"
+favourite: false
+photo_note: "実際の写真を準備中：ノシ・マンガベの浜辺"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "東部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "マロアンツェトラをお得な料金で"
+verdict: "アントンジル湾の奥にある小さな町で、飛行機で向かいます。マソアラと、船で30〜45分の熱帯雨林の島ノシ・マンガベへの拠点です。夜はアイアイを探し、7月〜9月には沖をクジラが通ります。"
+likes:
+- "森と浜辺の島、ノシ・マンガベ"
+- "アイアイに出会える可能性が高い"
+dislikes:
+- "ほぼ一年中、雨が多い"
+- "町そのものに見どころは少ない"
+sights:
+- name: "ノシ・マンガベ"
+  must: true
+  text: "保護された森の島。ヘラオヤモリやキツネザルがいて、浜辺のキャンプ場も快適です。"
+- name: "アントンジル湾のクジラ"
+  text: "7月〜9月、ザトウクジラが出産のため湾に入ってきます。"
+- name: "ファランカライナ保護区"
+  text: "町の近くの森で、ナイトウォークとアイアイで知られています。"
+tips:
+- kind: "bonplan"
+  text: "ノシ・マンガベで1泊しましょう。動物を見るならナイトウォークが一番です。"
+- kind: "avoid"
+  text: "雨具や防水バッグを持たずに来ること。"
+getting_there:
+- how: "飛行機で"
+  text: "タナからマロアンツェトラへ国内線があります。タマタブからの陸路は長く、不確実です。"
+- how: "ノシ・マンガベへ"
+  text: "マロアンツェトラから船で30〜45分。許可証は町のマダガスカル国立公園事務所で取得します。"
+facts:
+- label: "滞在日数の目安"
+  value: "2〜3泊（マソアラも行くなら延長）"
+- label: "ベストシーズン"
+  value: "9月〜12月。クジラは7月〜9月"
+- label: "ガイド"
+  value: "公園内では同行必須"
+related:
+- "destinations/masoala"
+- "destinations/sainte-marie"
+faq:
+- q: "アイアイは必ず見られますか？"
+  a: "いいえ、警戒心が強い夜行性の動物です。ノシ・マンガベとファランカライナのガイドは、アイアイがよく来る木を知っているので、出会える確率が上がります。"
+- q: "ノシ・マンガベとマソアラ、どちらがいいですか？"
+  a: "ノシ・マンガベは1〜2日で手軽に回れます。マソアラは時間も船の移動も多くかかります。両方を組み合わせる人も多いです。"
+sources:
+- name: "Lonely Planet：ノシ・マンガベ（アイアイ、クジラ、船、英語）"
+  url: "https://www.lonelyplanet.com/points-of-interest/nosy-mangabe/1524724"
+- name: "Routard：マロアンツェトラ（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/maroantsetra"

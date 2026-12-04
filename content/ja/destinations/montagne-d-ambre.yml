@@ -1,0 +1,60 @@
+template: "destination"
+name: "アンバー山"
+title: "アンバー山国立公園：森と滝 | MadaTrust"
+description: "アンバー山の実用ガイド：山地の熱帯雨林、滝、火口湖、カメレオン。ジョフルヴィル経由でディエゴ・スアレスから1時間。"
+favourite: false
+photo_note: "実際の写真を準備中：アンバー山の滝"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "北部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "アンバー山をお得な料金で"
+verdict: "1958年、ディエゴの南の火山山塊に設けられたマダガスカル初の国立公園です。乾いた海岸とは対照的な熱帯雨林が広がります。滝や火口湖を目指して歩けば、キツネザルや小さなカメレオンに出会える可能性も高いです。"
+likes:
+- "ディエゴの暑さのあとの森の涼しさ"
+- "滝とカメレオン"
+dislikes:
+- "ジョフルヴィルから入口までの荒れた道"
+- "雨とぬかるみが多い"
+sights:
+- name: "滝"
+  must: true
+  text: "森の小道の先にある「聖なる滝」とアントンボカの滝。"
+- name: "火口湖"
+  text: "古い火山の火口にできた、森に囲まれた湖。"
+- name: "動物たち"
+  text: "カンムリキツネザル、ブルケシア、ヘラオヤモリ、そして多くの鳥。"
+tips:
+- kind: "bonplan"
+  text: "ジョフルヴィルに泊まれば、動物が活発な早朝に公園へ入れます。"
+- kind: "avoid"
+  text: "雨具と足を覆う靴なしで来ること。"
+getting_there:
+- how: "ディエゴ・スアレスから"
+  text: "RN6で南へ約30〜35km、その後地方道でジョフルヴィルまで約1時間。"
+- how: "ジョフルヴィルから"
+  text: "入口までは3km、4WD向きの悪路です。"
+facts:
+- label: "滞在日数の目安"
+  value: "日帰り、またはジョフルヴィルで1泊"
+- label: "ベストシーズン"
+  value: "9月〜11月"
+- label: "ガイド"
+  value: "公園内では同行必須"
+related:
+- "destinations/diego-suarez"
+- "destinations/ankarana"
+faq:
+- q: "ディエゴから日帰りできますか？"
+  a: "はい、最も一般的な日帰り旅行です。ジョフルヴィルで1泊すれば、ナイトウォークと早朝の散策も楽しめます。"
+- q: "寒いですか？"
+  a: "ディエゴより涼しく、湿気も多めです。薄手のフリースと雨具があれば十分です。"
+sources:
+- name: "Routard：アンバー山国立公園（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre"
+- name: "WildMadagascar：Montagne d'Ambre（ジョフルヴィル、距離、英語）"
+  url: "https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html"

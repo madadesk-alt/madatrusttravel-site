@@ -1,0 +1,60 @@
+template: "destination"
+name: "アナカオとノシ・ヴェ"
+title: "アナカオとノシ・ヴェ：浜辺、ヴェズ族の漁師、海鳥 | MadaTrust"
+description: "アナカオの実用ガイド：ヴェズ族の漁村、浜辺、海鳥がすむノシ・ヴェ島、トゥリアールからの船でのアクセス。"
+favourite: false
+photo_note: "実際の写真を準備中：アナカオのヴェズ族の丸木舟"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "南部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "アナカオをお得な料金で"
+verdict: "トゥリアールの南約50kmにあるヴェズ族の漁村で、船で向かいます。浜辺は長く静かで、向かいのノシ・ヴェ島には海鳥の群れがすんでいます。イファティより人里離れており、RN7の旅を静かに締めくくりたい人に向いています。"
+likes:
+- "ヴェズ族の漁師のアウトリガー付き丸木舟"
+- "ネッタイチョウなど、ノシ・ヴェの鳥たち"
+dislikes:
+- "アクセスが海の状態に左右される"
+- "ホテル以外の選択肢が少ない"
+sights:
+- name: "ノシ・ヴェ"
+  must: true
+  text: "村の正面にある平らな小島。ネッタイチョウの群れと、シュノーケリング向きのサンゴ礁があります。"
+- name: "ヴェズ族の村"
+  text: "漁師は夜明けに帆付きの丸木舟で出て、昼ごろに戻ってきます。"
+- name: "ノシ・サトラナ"
+  text: "南にある半島で、サンゴ礁と良いシュノーケリングポイントがあります。"
+tips:
+- kind: "bonplan"
+  text: "朝にトゥリアールを出ましょう。海が穏やかで、船旅が快適です。"
+- kind: "avoid"
+  text: "トゥリアールから陸路で来ること。道は長く悪く、船のほうが速いです。"
+getting_there:
+- how: "トゥリアールから"
+  text: "船で約1時間、海の状態によります。送迎はホテルが手配します。"
+- how: "イサルから"
+  text: "RN7でトゥリアールへ、そこから船。"
+facts:
+- label: "滞在日数の目安"
+  value: "2〜3泊"
+- label: "ベストシーズン"
+  value: "4月〜11月"
+- label: "アクセス"
+  value: "実質的に船のみ"
+related:
+- "destinations/tulear-ifaty"
+- "destinations/isalo"
+faq:
+- q: "アナカオとイファティ、どちらがいいですか？"
+  a: "イファティは車で行けてホテルも多いです。船で行くアナカオは、より静かで人里離れています。"
+- q: "ノシ・ヴェに行くには許可が必要ですか？"
+  a: "少額の入島料がかかります。ホテルか船頭が手続きしてくれます。"
+sources:
+- name: "Audley Travel：アナカオ（英語）"
+  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
+- name: "Road Trip Africa：トゥリアール、イファティ（距離、英語）"
+  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"

@@ -1,0 +1,60 @@
+template: "destination"
+name: "Descenso del Tsiribihina"
+title: "Descenso del Tsiribihina: piragua, chalana y vivac | MadaTrust"
+description: "Guía práctica del descenso del Tsiribihina, de Miandrivazo a Belo-sur-Tsiribihina: piragua o chalana, vivac, temporada y continuación hacia los Tsingy."
+favourite: false
+photo_note: "Foto real próximamente: piragua en el Tsiribihina"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinos"
+  page: "destinations"
+- name: "El Oeste"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "El Tsiribihina al mejor precio"
+verdict: "Unos 145 km de río entre Miandrivazo y Belo-sur-Tsiribihina, en tres días en chalana o algo más en piragua. Se duerme en los bancos de arena, se pasa por pueblos y por una cascada donde bañarse. También es una bonita forma de llegar a los Tsingy de Bemaraha."
+likes:
+- "El ritmo lento del río y las noches bajo las estrellas"
+- "La cascada de Anosinampela y su piscina natural"
+dislikes:
+- "El sol fuerte en piragua, sin sombra"
+- "El ruido de las chalanas a motor"
+sights:
+- name: "Las gargantas del Tsiribihina"
+  must: true
+  text: "El primer día el río atraviesa gargantas boscosas donde viven lémures y aves."
+- name: "La cascada de Anosinampela"
+  text: "Una parada clásica para bañarse bajo una cascada, a mitad del descenso."
+- name: "Belo-sur-Tsiribihina"
+  text: "La pequeña ciudad de llegada, con su mercado. De aquí sale la pista hacia Bekopaka y los Tsingy."
+tips:
+- kind: "bonplan"
+  text: "Elija la piragua por la calma, la chalana por la sombra y el espacio a bordo."
+- kind: "avoid"
+  text: "Salir sin comprobar que el agua embotellada para tres días está incluida en el precio."
+getting_there:
+- how: "Desde Antsirabe"
+  text: "unos 220 km de carretera hacia el oeste hasta Miandrivazo, el punto de partida."
+- how: "Después del descenso"
+  text: "desde Belo-sur-Tsiribihina una pista va al norte hacia Bekopaka (Tsingy) o al sur hacia Morondava."
+facts:
+- label: "Cuántos días"
+  value: "3 días en chalana, 3 a 5 días en piragua"
+- label: "Mejor época"
+  value: "De abril a octubre"
+- label: "Noches"
+  value: "Vivac en los bancos de arena"
+related:
+- "destinations/tsingy-de-bemaraha"
+- "destinations/morondava"
+faq:
+- q: "¿Piragua o chalana?"
+  a: "La piragua es silenciosa y más auténtica, pero se va sentado al sol. La chalana es más rápida, con techo y sitio para moverse."
+- q: "¿Se puede seguir hacia los Tsingy?"
+  a: "Sí, es el programa clásico: descenso del río y luego pista hacia Bekopaka y los Tsingy de Bemaraha, en la estación seca."
+sources:
+- name: "Lonely Planet: por el río Tsiribihina (145 km, duración, en francés)"
+  url: "https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina"
+- name: "Routard: Miandrivazo, punto de partida (en francés)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo"

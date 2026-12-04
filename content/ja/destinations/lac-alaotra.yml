@@ -1,0 +1,60 @@
+template: "destination"
+name: "アラオトラ湖"
+title: "アラオトラ湖：バンドロ、田園、丸木舟 | MadaTrust"
+description: "アラオトラ湖の実用ガイド：マダガスカル最大の湖、ジェントルキツネザルのバンドロ、葦原を巡る丸木舟、アンバトンドラザカからのアクセス。"
+favourite: false
+photo_note: "実際の写真を準備中：アラオトラ湖の葦原を進む丸木舟"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "東部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "アラオトラ湖をお得な料金で"
+verdict: "タナの北東、田んぼに囲まれたマダガスカル最大の湖です。湿地にはほかの場所にいないキツネザル、バンドロが暮らしています。湖の漁師と丸木舟で葦原に分け入り、探します。定番ルートから外れた旅先です。"
+likes:
+- "夜明けの葦原を丸木舟で進む時間"
+- "ここにしかいないキツネザル"
+dislikes:
+- "タナからの長い道のり"
+- "宿が少なく、どれも簡素"
+sights:
+- name: "バンドロ公園"
+  must: true
+  text: "アンドレバ近くの、バンドロが暮らす保護湿地。簡素なキャンプが訪問者を迎えます。"
+- name: "湖を丸木舟で"
+  text: "湖は浅く、漁師が葦やスイレン、水鳥の間を案内してくれます。"
+- name: "アンバトンドラザカ"
+  text: "地域の中心の町で、魚と米の市場があります。"
+tips:
+- kind: "bonplan"
+  text: "早朝に丸木舟で出かけましょう。バンドロが活発で、光もきれいです。"
+- kind: "avoid"
+  text: "雨季の真っただ中に行くこと。湖周辺の道が悪くなります。"
+getting_there:
+- how: "アンタナナリボから"
+  text: "RN2でモラマンガへ、そこからRN44で北へ約160km進むとアンバトンドラザカです。"
+- how: "バンドロ公園へ"
+  text: "アンバトンドラザカから車で約45分。"
+facts:
+- label: "滞在日数の目安"
+  value: "2泊"
+- label: "ベストシーズン"
+  value: "5月〜11月"
+- label: "指定"
+  value: "国際的に重要な湿地（ラムサール条約）"
+related:
+- "destinations/andasibe"
+- "destinations/tamatave"
+faq:
+- q: "バンドロとは何ですか？"
+  a: "湖の葦原に暮らす小さな灰色のジェントルキツネザルです。湿地に暮らす唯一のキツネザルです。"
+- q: "アンダシベと組み合わせられますか？"
+  a: "はい、どちらもモラマンガを通る道沿いです。アンダシベと湖の間は1日の移動をみてください。"
+sources:
+- name: "Routard：アンバトンドラザカとアラオトラ湖（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka"
+- name: "Ramsar：アラオトラ湖（フランス語）"
+  url: "https://rsis.ramsar.org/ris/1312"

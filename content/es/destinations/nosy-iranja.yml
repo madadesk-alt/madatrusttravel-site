@@ -1,0 +1,59 @@
+template: "destination"
+name: "Nosy Iranja"
+title: "Nosy Iranja: la isla de las tortugas y su banco de arena | MadaTrust"
+description: "Guía práctica de Nosy Iranja: dos islotes unidos por un banco de arena, tortugas marinas, excursión en barco desde Nosy Be."
+favourite: false
+photo_note: "Foto real próximamente: el banco de arena de Nosy Iranja"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinos"
+  page: "destinations"
+- name: "El Norte"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Nosy Iranja al mejor precio"
+verdict: "Dos islotes al suroeste de Nosy Be, unidos con marea baja por un banco de arena de casi 2 km. Las tortugas marinas vienen a desovar. Se va en el día en barco, para caminar entre dos mares y nadar en un agua muy clara."
+likes:
+- "El paseo por el banco de arena con marea baja"
+- "El agua cristalina para nadar y hacer snorkel"
+dislikes:
+- "Un día largo, con mucho barco"
+- "Gente en las horas punta de temporada alta"
+sights:
+- name: "El banco de arena"
+  must: true
+  text: "Une Nosy Iranja Be y Nosy Iranja Kely con marea baja. Vigile la marea que sube."
+- name: "El pueblo y el faro"
+  text: "Un pueblo de pescadores en la isla grande y un viejo faro con vistas al archipiélago."
+- name: "Las tortugas"
+  text: "Tortugas verdes y carey desovan en las playas. Manténgase lejos de los nidos."
+tips:
+- kind: "bonplan"
+  text: "Elija una fecha en que la marea baja caiga a mediodía para disfrutar del banco de arena."
+- kind: "avoid"
+  text: "Subir a un barco sobrecargado o sin chalecos, o salir con mala mar."
+getting_there:
+- how: "Desde Nosy Be"
+  text: "en lancha rápida desde Ambatoloaka o Hell-Ville, de 1 hora a 1 hora y media."
+- how: "Fórmula"
+  text: "excursión de un día, o una noche en el lodge de la isla."
+facts:
+- label: "Cuántos días"
+  value: "Un día, o 1 noche"
+- label: "Mejor época"
+  value: "De mayo a octubre"
+- label: "Excursión"
+  value: "Horquilla orientativa: 50 a 200 € por persona según el barco"
+related:
+- "destinations/nosy-be"
+faq:
+- q: "¿Se puede dormir en Nosy Iranja?"
+  a: "Sí, la isla tiene un lodge. La mayoría de los visitantes viene en el día desde Nosy Be."
+- q: "¿Se ve desovar a las tortugas?"
+  a: "A veces, por la tarde-noche, en temporada de puesta. En una excursión de un día es raro."
+sources:
+- name: "Routard: isla de Nosy Iranja (en francés)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja"
+- name: "FairMoove: Nosy Iranja, duración y precio (en francés)"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja"

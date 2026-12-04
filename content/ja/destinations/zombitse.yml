@@ -1,0 +1,60 @@
+template: "destination"
+name: "ゾンビツェ・ヴォヒバシア"
+title: "ゾンビツェ・ヴォヒバシア国立公園：野鳥と乾燥林 | MadaTrust"
+description: "ゾンビツェ・ヴォヒバシアの実用ガイド：RN7沿いの移行帯の森、アペールテトラカ、キツネザル、イサルとトゥリアールの間の短い周遊路。"
+favourite: false
+photo_note: "実際の写真を準備中：ゾンビツェの森"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "南部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "ゾンビツェをお得な料金で"
+verdict: "イサルとトゥリアールの間でRN7が横切る森で、西部と南部の種が混じり合います。この一帯にしかいない鳥、アペールテトラカを見るなら、ここが一番です。1〜2時間の立ち寄りで、移動日に組み込みやすい場所です。"
+likes:
+- "RN7のすぐ脇で手軽に立ち寄れる"
+- "珍しい鳥とキツネザル"
+dislikes:
+- "周遊路が短く、主に野鳥好き向け"
+- "公園内に宿がない"
+sights:
+- name: "リティカラ周遊路"
+  must: true
+  text: "約1時間の散策で、爬虫類やアペールテトラカなどの鳥を探します。"
+- name: "ロボ周遊路"
+  text: "森を2時間半で巡る周遊路で、キツネザルに出会える確率が上がります。"
+- name: "移行帯の森"
+  text: "島の東部、西部、南部の種がともに暮らす乾燥林です。"
+tips:
+- kind: "bonplan"
+  text: "ラノヒラから来るなら早朝に立ち寄りましょう。鳥が一番活発です。"
+- kind: "avoid"
+  text: "素通りすること。立ち寄りに時間はあまりかかりません。"
+getting_there:
+- how: "イサルから"
+  text: "トゥリアールへ向かうRN7で西へ約90km。"
+- how: "トゥリアールから"
+  text: "RN7で北東へ約150km。"
+facts:
+- label: "滞在日数の目安"
+  value: "1〜3時間の立ち寄り"
+- label: "ベストシーズン"
+  value: "通年。野鳥は10月〜4月"
+- label: "ガイド"
+  value: "公園内では同行必須"
+related:
+- "destinations/isalo"
+- "destinations/tulear-ifaty"
+faq:
+- q: "野鳥に興味がなくても立ち寄る価値はありますか？"
+  a: "短い周遊路でもキツネザルや爬虫類が見られます。イサルとトゥリアールの間で足を伸ばすには1時間で十分です。"
+- q: "どこに泊まればいいですか？"
+  a: "公園内に宿はありません。ラノヒラかトゥリアールに泊まります。"
+sources:
+- name: "Wikipedia：Zombitse-Vohibasia National Park（英語）"
+  url: "https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park"
+- name: "Parcs de Madagascar：ゾンビツェ・ヴォヒバシア、周遊路（英語）"
+  url: "https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/"

@@ -1,0 +1,60 @@
+template: "destination"
+name: "Zombitse-Vohibasia"
+title: "Parque nacional de Zombitse-Vohibasia: aves y bosque seco | MadaTrust"
+description: "Guía práctica de Zombitse-Vohibasia: bosque de transición en la RN7, tetraka de Appert, lémures, circuitos cortos entre el Isalo y Tuléar."
+favourite: false
+photo_note: "Foto real próximamente: bosque de Zombitse"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinos"
+  page: "destinations"
+- name: "El Sur"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Zombitse al mejor precio"
+verdict: "Un bosque atravesado por la RN7, entre el Isalo y Tuléar, donde se mezclan especies del Oeste y del Sur. Es el mejor lugar para ver el tetraka de Appert, un ave que solo vive en esta zona. Una parada de una o dos horas, fácil de encajar en el día de carretera."
+likes:
+- "Una parada fácil, junto a la RN7"
+- "Aves raras y lémures"
+dislikes:
+- "Circuitos cortos, sobre todo para aficionados a las aves"
+- "Sin alojamiento en el parque"
+sights:
+- name: "El circuito Ritikala"
+  must: true
+  text: "Cerca de 1 hora a pie para ver reptiles y aves, entre ellas el tetraka de Appert."
+- name: "El circuito Lobo"
+  text: "Un bucle de 2 horas y media por el bosque, con más opciones de cruzarse con lémures."
+- name: "El bosque de transición"
+  text: "Un bosque seco donde viven especies del este, del oeste y del sur de la isla."
+tips:
+- kind: "bonplan"
+  text: "Pare temprano viniendo de Ranohira: las aves están más activas."
+- kind: "avoid"
+  text: "Pasar sin parar: la parada lleva poco tiempo."
+getting_there:
+- how: "Desde el Isalo"
+  text: "unos 90 km al oeste por la RN7, camino de Tuléar."
+- how: "Desde Tuléar"
+  text: "unos 150 km al noreste por la RN7."
+facts:
+- label: "Cuántos días"
+  value: "Una parada de 1 a 3 horas"
+- label: "Mejor época"
+  value: "Todo el año; aves de octubre a abril"
+- label: "Guía"
+  value: "Obligatorio en el parque"
+related:
+- "destinations/isalo"
+- "destinations/tulear-ifaty"
+faq:
+- q: "¿Merece la pena parar si no le gustan las aves?"
+  a: "El circuito corto también muestra lémures y reptiles. Una hora basta para estirar las piernas entre el Isalo y Tuléar."
+- q: "¿Dónde dormir?"
+  a: "No hay alojamiento en el parque. Se duerme en Ranohira o en Tuléar."
+sources:
+- name: "Wikipedia: Zombitse-Vohibasia National Park (en inglés)"
+  url: "https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park"
+- name: "Parcs de Madagascar: Zombitse-Vohibasia, circuitos (en inglés)"
+  url: "https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/"

@@ -1,0 +1,60 @@
+template: "destination"
+name: "Ambanja und der Sambirano"
+title: "Ambanja und das Sambirano-Tal: Kakao und Gewürze | MadaTrust"
+description: "Praktischer Reiseführer zu Ambanja: Kakao-, Ylang-Ylang- und Gewürzplantagen im Sambirano-Tal, 18 km vom Hafen Ankify."
+favourite: false
+photo_note: "Echtes Foto folgt: Kakaofrüchte aus dem Sambirano"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Norden"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Ambanja zum besten Preis"
+verdict: "Eine Stadt im Nordwesten, mitten im Sambirano-Tal, wo einer der begehrtesten Kakaos der Welt wächst. Die Plantagen zeigen Ernte, Fermentation und Trocknung. Ambanja liegt 18 km von Ankify, wo die Boote nach Nosy Be ablegen."
+likes:
+- "Ein Plantagenbesuch, vom Baum bis zur Bohne"
+- "Der Duft von Ylang-Ylang und Pfeffer"
+dislikes:
+- "Eine Durchgangsstadt ohne Strand"
+- "Feuchte Hitze das ganze Jahr"
+sights:
+- name: "Die Millot-Plantage"
+  must: true
+  text: "Eine 1904 gegründete Plantage zwischen Ambanja und Ankify: Bio-Kakao, Gewürze und ätherische Öle."
+- name: "Die Kakaoroute"
+  text: "Chocolatiers in Ambanja zeigen Ihnen den Weg vom Baum bis zur Tafel."
+- name: "Der Markt von Ambanja"
+  text: "Obst, Gewürze und Kakao in einer lebhaften Stadt."
+tips:
+- kind: "bonplan"
+  text: "Halten Sie auf der Strecke von Diego nach Ankify an einer Plantage, bevor Sie nach Nosy Be übersetzen."
+- kind: "avoid"
+  text: "Spät am Nachmittag in Ankify ankommen: Dann frischt das Meer oft auf, und die Überfahrt wird unruhig."
+getting_there:
+- how: "Ab Diego-Suarez"
+  text: "rund 240 km nach Süden über die RN6, 5 bis 6 Stunden, mit dem Ankarana unterwegs."
+- how: "Ab Nosy Be"
+  text: "Boot nach Ankify (30 bis 45 Minuten), dann 18 km Straße."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "Ein Halt, oder 1 Nacht"
+- label: "Beste Reisezeit"
+  value: "Mai bis November"
+- label: "Spezialität"
+  value: "Edelkakao aus dem Sambirano"
+related:
+- "destinations/nosy-be"
+- "destinations/diego-suarez"
+faq:
+- q: "Kann ich eine Plantage ohne Reservierung besuchen?"
+  a: "Melden Sie sich besser am Vortag über die Agentur oder das Hotel an, vor allem für eine Führung mit Mittagessen."
+- q: "Muss ich in Ambanja übernachten?"
+  a: "Nicht unbedingt. Viele Reisende besuchen die Plantage unterwegs und schlafen auf Nosy Be oder in Ankify."
+sources:
+- name: "Routard: Ambanja, Sambirano-Tal (Französisch)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ambanja"
+- name: "Lonely Planet: Millot Plantations (Englisch)"
+  url: "https://www.lonelyplanet.com/madagascar/ambanja/attractions/millot-plantations/a/poi-sig/1436013/1331376"

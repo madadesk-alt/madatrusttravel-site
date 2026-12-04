@@ -1,0 +1,61 @@
+template: "destination"
+name: "Fianarantsoa"
+title: "Fianarantsoa: Oberstadt, Weinberge und Tee | MadaTrust"
+description: "Praktischer Reiseführer zu Fianarantsoa: historische Oberstadt, Weinberge im Betsileo-Land, Teeplantage Sahambavy und Abfahrt des FCE-Zugs."
+favourite: false
+photo_note: "Echtes Foto folgt: die Oberstadt von Fianarantsoa"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Das Hochland"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Fianarantsoa zum besten Preis"
+verdict: "Die Hauptstadt des Betsileo-Landes, 1831 auf einem Hügel gegründet. In der Oberstadt stehen noch Kirchen und Backsteinhäuser. Ringsum liegen die einzigen Weinberge der Insel und eine große Teeplantage. Hier fährt auch der Zug nach Manakara ab."
+likes:
+- "Die Gassen und Kirchen der Oberstadt"
+- "Weinproben auf den Gütern"
+dislikes:
+- "Eine laute, verstopfte Unterstadt"
+- "Kühle Nächte von Juni bis August"
+sights:
+- name: "Die Oberstadt"
+  must: true
+  text: "Der geschützte historische Kern mit Backsteinhäusern, Kirchen und Blick auf die Unterstadt."
+- name: "Die Weinberge"
+  text: "Güter im Betsileo-Land rund um Fianarantsoa und Ambalavao, wo Sie madagassische Weine probieren."
+- name: "Die Teeplantage Sahambavy"
+  text: "Rund zwanzig Kilometer östlich: Teehügel und Besuch der Fabrik."
+tips:
+- kind: "bonplan"
+  text: "Besuchen Sie die Oberstadt früh am Morgen, bei weichem Licht und ruhigen Gassen."
+- kind: "avoid"
+  text: "Ohne Puffer auf den FCE-Zug setzen: Seine Fahrzeiten sind sehr unsicher."
+getting_there:
+- how: "Ab Antsirabe"
+  text: "rund 240 km nach Süden über die RN7, 5 bis 6 Stunden, mit Halt in Ambositra."
+- how: "Ab Ranomafana"
+  text: "rund 65 km, 2 Stunden."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "1 Nacht"
+- label: "Beste Reisezeit"
+  value: "April bis November"
+- label: "Höhe"
+  value: "Rund 1.200 m"
+related:
+- "destinations/ranomafana"
+- "destinations/ambalavao"
+- "destinations/manakara"
+faq:
+- q: "Lohnt sich ein Halt in Fianarantsoa?"
+  a: "Eine Nacht reicht, oft zwischen Ranomafana und Ambalavao. Sie sehen dann die Oberstadt und ein Weingut."
+- q: "Kann ich den Zug nach Manakara nehmen?"
+  a: "Laut Fahrplan zweimal pro Woche, doch die Strecke steht oft still. Fragen Sie vor Ort ein paar Tage vorher nach."
+sources:
+- name: "Lonely Planet: Tanana Ambony, die Oberstadt (Französisch)"
+  url: "https://www.lonelyplanet.fr/poi/tanana-ambony"
+- name: "Routard: Sahambavy, Teeplantage (Französisch)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"

@@ -1,0 +1,59 @@
+template: "destination"
+name: "Berenty"
+title: "Reserva de Berenty: sifakas y lémures de cola anillada del Sur | MadaTrust"
+description: "Guía práctica de la reserva de Berenty: sifakas de Verreaux que saltan por el suelo, lémures de cola anillada, bosque de galería y bosque espinoso, acceso desde Fort-Dauphin."
+favourite: false
+photo_note: "Foto real próximamente: sifaka de Verreaux en Berenty"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinos"
+  page: "destinations"
+- name: "El Sur"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Berenty al mejor precio"
+verdict: "Una reserva privada creada en 1936 a orillas del río Mandrare, al oeste de Fort-Dauphin. Los lémures de cola anillada y los sifakas de Verreaux están acostumbrados a los visitantes. Por la mañana, los sifakas cruzan los claros a saltos laterales, como si bailaran."
+likes:
+- "Los sifakas que «bailan» por el suelo"
+- "Lémures de cola anillada fáciles de observar"
+dislikes:
+- "Una carretera larga y a veces mala desde Fort-Dauphin"
+- "Campos de sisal alrededor de la reserva"
+sights:
+- name: "El bosque de galería de tamarindos"
+  must: true
+  text: "A lo largo del Mandrare, el bosque alberga lémures de cola anillada, sifakas y lémures pardos."
+- name: "El bosque espinoso"
+  text: "Una parcela de didiereáceas y plantas del Sur, de paisaje extraño."
+- name: "El paseo nocturno"
+  text: "Lepilémures, lémures ratón y camaleones, con un guía de la reserva."
+tips:
+- kind: "bonplan"
+  text: "Observe a los sifakas temprano: es cuando cruzan los espacios abiertos."
+- kind: "avoid"
+  text: "Salir a la carretera sin consultar los avisos de seguridad: parte de la región de Anosy está desaconsejada, viaje con una agencia."
+getting_there:
+- how: "Desde Fort-Dauphin"
+  text: "unos 90 km al oeste, 3 a 4 horas según el estado de la calzada."
+- how: "En avión"
+  text: "vuelo a Fort-Dauphin desde Tana y luego la carretera."
+facts:
+- label: "Cuántos días"
+  value: "1 a 2 noches"
+- label: "Mejor época"
+  value: "De abril a noviembre"
+- label: "Estatus"
+  value: "Reserva privada"
+related:
+- "destinations/fort-dauphin"
+faq:
+- q: "¿Berenty en el día desde Fort-Dauphin?"
+  a: "Es posible pero largo. Una noche allí permite el paseo nocturno y la observación al amanecer."
+- q: "¿Es segura la región?"
+  a: "France Diplomatie desaconseja parte de la región de Anosy por bandas armadas. El viaje a Berenty suele hacerse con una agencia: consulte los avisos vigentes antes de salir."
+sources:
+- name: "Lonely Planet: Réserve Privée de Berenty (en inglés)"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/reserve-privee-de-berenty/a/poi-sig/1436200/1331347"
+- name: "Routard: Amboasary, Berenty y seguridad (en francés)"
+  url: "https://www.routard.com/guide_voyage_lieu/11016-amboasary.htm"

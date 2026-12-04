@@ -1,0 +1,60 @@
+template: "destination"
+name: "Fahrt auf dem Tsiribihina"
+title: "Fahrt auf dem Tsiribihina: Einbaum, Kahn und Biwak | MadaTrust"
+description: "Praktischer Reiseführer zur Flussfahrt auf dem Tsiribihina von Miandrivazo nach Belo-sur-Tsiribihina: Einbaum oder Kahn, Biwak, Reisezeit und Weiterfahrt zu den Tsingy."
+favourite: false
+photo_note: "Echtes Foto folgt: Einbaum auf dem Tsiribihina"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Westen"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Der Tsiribihina zum besten Preis"
+verdict: "Rund 145 Flusskilometer zwischen Miandrivazo und Belo-sur-Tsiribihina, drei Tage im Motorkahn oder etwas länger im Einbaum. Sie schlafen auf Sandbänken, kommen an Dörfern vorbei und baden unter einem Wasserfall. So erreichen Sie auch die Tsingy de Bemaraha auf schöne Weise."
+likes:
+- "Das langsame Tempo des Flusses und Nächte unter Sternen"
+- "Der Wasserfall von Anosinampela mit seinem Naturbecken"
+dislikes:
+- "Pralle Sonne im Einbaum, ohne Schatten"
+- "Der Lärm der Motorkähne"
+sights:
+- name: "Die Schluchten des Tsiribihina"
+  must: true
+  text: "Am ersten Tag fließt der Fluss durch bewaldete Schluchten mit Lemuren und Vögeln."
+- name: "Der Wasserfall von Anosinampela"
+  text: "Ein klassischer Badestopp unter dem Wasserfall, auf halber Strecke."
+- name: "Belo-sur-Tsiribihina"
+  text: "Die kleine Ankunftsstadt mit ihrem Markt. Hier beginnt die Piste nach Bekopaka und zu den Tsingy."
+tips:
+- kind: "bonplan"
+  text: "Wählen Sie den Einbaum für die Ruhe, den Kahn für Schatten und Platz an Bord."
+- kind: "avoid"
+  text: "Losfahren, ohne zu prüfen, ob Flaschenwasser für drei Tage im Preis steckt."
+getting_there:
+- how: "Ab Antsirabe"
+  text: "rund 220 km Straße nach Westen bis Miandrivazo, dem Ausgangspunkt."
+- how: "Nach der Flussfahrt"
+  text: "ab Belo-sur-Tsiribihina führt eine Piste nach Norden Richtung Bekopaka (Tsingy) oder nach Süden Richtung Morondava."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "3 Tage im Kahn, 3 bis 5 Tage im Einbaum"
+- label: "Beste Reisezeit"
+  value: "April bis Oktober"
+- label: "Nächte"
+  value: "Biwak auf Sandbänken"
+related:
+- "destinations/tsingy-de-bemaraha"
+- "destinations/morondava"
+faq:
+- q: "Einbaum oder Kahn?"
+  a: "Der Einbaum ist leise und ursprünglicher, aber Sie sitzen in der Sonne. Der Kahn fährt schneller, hat ein Dach und Platz zum Bewegen."
+- q: "Kann ich weiter zu den Tsingy fahren?"
+  a: "Ja, das ist das klassische Programm: Flussfahrt, dann Piste nach Bekopaka und zu den Tsingy de Bemaraha, in der Trockenzeit."
+sources:
+- name: "Lonely Planet: auf dem Tsiribihina (145 km, Dauer, Französisch)"
+  url: "https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina"
+- name: "Routard: Miandrivazo, Ausgangspunkt (Französisch)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo"

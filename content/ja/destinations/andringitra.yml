@@ -1,0 +1,61 @@
+template: "destination"
+name: "アンドリンギトラとツァラノロ"
+title: "アンドリンギトラとツァラノロ：ピック・ボビとハイキング | MadaTrust"
+description: "アンドリンギトラの実用ガイド：ピック・ボビ登山、ツァラノロの渓谷と山塊、アンバラバオからのアクセス、シーズンと難易度。"
+favourite: false
+photo_note: "実際の写真を準備中：ツァラノロ山塊"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "中央高地"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "アンドリンギトラをお得な料金で"
+verdict: "アンバラバオの南にある花崗岩の山塊で、島で登れる最高峰ピック・ボビ（2,658m）がそびえます。ふもとのツァラノロ渓谷には断崖と土壁の村が広がります。マダガスカルで山歩きをするなら、ここが一番です。"
+likes:
+- "ピック・ボビ山頂での日の出"
+- "谷を見下ろすツァラノロの断崖"
+dislikes:
+- "標高が高く夜は冷え込み、氷点下になることも"
+- "長くて荒れたアクセス道"
+sights:
+- name: "ピック・ボビ登山"
+  must: true
+  text: "イマリボラニトラ周回路を2〜3日かけて歩き、山頂前にキャンプで1泊します。"
+- name: "ツァラノロ渓谷"
+  must: true
+  text: "花崗岩の崖に囲まれた谷。ロッジがあり、山塊一周などの日帰りハイキングができます。"
+- name: "聖なる滝"
+  text: "ナモリ谷へ向かう途中のリアンダヒとリアンバビの滝。ガイドが教えるファディ（禁忌）を守りましょう。"
+tips:
+- kind: "bonplan"
+  text: "登る前にツァラノロ渓谷で1泊しましょう。体が慣れ、断崖に沈む夕日も楽しめます。"
+- kind: "avoid"
+  text: "暖かい寝袋なしでピック・ボビに登ること。キャンプの夜は冷えます。"
+getting_there:
+- how: "ツァラノロ渓谷へ"
+  text: "アンバラバオの南でRN7を離れ、4WDで約20kmの悪路を進みます。"
+- how: "ナモリ入口へ"
+  text: "アンバラバオから4WDで約47kmの悪路、3〜4時間。"
+facts:
+- label: "滞在日数の目安"
+  value: "2〜4泊"
+- label: "ベストシーズン"
+  value: "4月〜11月"
+- label: "ガイド"
+  value: "公園内では同行必須"
+related:
+- "destinations/ambalavao"
+- "destinations/isalo"
+faq:
+- q: "ピック・ボビは難しいですか？"
+  a: "十分な体力は必要ですが、技術は要りません。最低2日、余裕をもつなら3日みてください。"
+- q: "ツァラノロとナモリ、どちらに泊まるべきですか？"
+  a: "ツァラノロはロッジや日帰りハイキングが豊富です。ナモリはピック・ボビへの最短の入口です。"
+sources:
+- name: "Routard：ピック・ボビ（2,658m、アンバラバオからのアクセス、フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/plateau-de-diavolana"
+- name: "Routard：ツァラノロ渓谷（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"

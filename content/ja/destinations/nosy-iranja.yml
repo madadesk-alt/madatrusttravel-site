@@ -1,0 +1,59 @@
+template: "destination"
+name: "ノシ・イランジャ"
+title: "ノシ・イランジャ：ウミガメの島と砂の道 | MadaTrust"
+description: "ノシ・イランジャの実用ガイド：砂の道でつながる2つの小島、ウミガメ、ノシ・ベからのボートツアー。"
+favourite: false
+photo_note: "実際の写真を準備中：ノシ・イランジャの砂の道"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "北部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "ノシ・イランジャをお得な料金で"
+verdict: "ノシ・ベの南西にある2つの小島で、干潮時には約2kmの砂の道でつながります。ウミガメが産卵に訪れます。船で日帰りし、2つの海の間を歩き、透き通った海で泳ぎます。"
+likes:
+- "干潮時の砂の道の散歩"
+- "泳ぎもシュノーケリングも楽しめる澄んだ海"
+dislikes:
+- "船に乗る時間が長い1日"
+- "繁忙期のピーク時は人が多い"
+sights:
+- name: "砂の道"
+  must: true
+  text: "干潮時にノシ・イランジャ・ベとノシ・イランジャ・ケリを結びます。満ち潮に注意してください。"
+- name: "村と灯台"
+  text: "大きいほうの島には漁村があり、古い灯台から諸島を見渡せます。"
+- name: "ウミガメ"
+  text: "アオウミガメとタイマイが浜で産卵します。巣には近づかないでください。"
+tips:
+- kind: "bonplan"
+  text: "干潮が昼ごろになる日を選べば、砂の道をゆっくり楽しめます。"
+- kind: "avoid"
+  text: "定員オーバーや救命胴衣のない船に乗ること、海が荒れた日に出航すること。"
+getting_there:
+- how: "ノシ・ベから"
+  text: "アンバトロアカかエルヴィルから高速ボートで1時間〜1時間半。"
+- how: "旅のスタイル"
+  text: "日帰りツアー、または島のロッジで1泊。"
+facts:
+- label: "滞在日数の目安"
+  value: "日帰り、または1泊"
+- label: "ベストシーズン"
+  value: "5月〜10月"
+- label: "ツアー"
+  value: "目安の価格帯：船により1人50〜200ユーロ"
+related:
+- "destinations/nosy-be"
+faq:
+- q: "ノシ・イランジャに泊まれますか？"
+  a: "はい、島にはロッジがあります。ただし多くの人はノシ・ベから日帰りで訪れます。"
+- q: "ウミガメの産卵は見られますか？"
+  a: "産卵期の夕方に見られることがあります。日帰りツアーではまれです。"
+sources:
+- name: "Routard：ノシ・イランジャ島（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja"
+- name: "FairMoove：ノシ・イランジャ、所要時間と料金（フランス語）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja"

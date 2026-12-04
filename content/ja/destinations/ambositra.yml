@@ -1,0 +1,61 @@
+template: "destination"
+name: "アンブシトラとザフィマニリの里"
+title: "アンブシトラとザフィマニリの村：木彫りの技 | MadaTrust"
+description: "アンブシトラの実用ガイド：寄木細工の工房、ユネスコ登録のザフィマニリの木工技術、アントエトラと村々へのトレッキング。"
+favourite: false
+photo_note: "実際の写真を準備中：彫刻が施されたザフィマニリの家"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "中央高地"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "アンブシトラをお得な料金で"
+verdict: "RN7沿い、アンツィラベの南約90kmにあるアンブシトラは、マダガスカルの木工の中心地です。通りには寄木細工の工房が並びます。約40km先のザフィマニリの村々には、釘を使わずに組み上げた家が残り、その技はユネスコに認められています。"
+likes:
+- "職人の手仕事を間近で見られる工房"
+- "ザフィマニリの村を巡るトレッキング"
+dislikes:
+- "1時間ほど立ち寄るだけの人が多い町"
+- "雨季はアントエトラへの道が悪い"
+sights:
+- name: "寄木細工の工房"
+  must: true
+  text: "銘木を使った小箱や額、小物を、中心街の工房で目の前で作っています。"
+- name: "アントエトラとザフィマニリの村々"
+  must: true
+  text: "アントエトラは車で行ける唯一のザフィマニリの村。ここから森の集落へ、日帰りから数日のトレッキングが出ています。"
+- name: "高台の町"
+  text: "町と周囲の田んぼを見渡せる丘です。"
+tips:
+- kind: "bonplan"
+  text: "ザフィマニリの村で家族の家に1泊しましょう。この技の意味がよくわかります。"
+- kind: "avoid"
+  text: "紫檀や黒檀を買うこと。売買も輸出も禁止されています。"
+getting_there:
+- how: "アンツィラベから"
+  text: "RN7で南へ約90km、車で2時間。"
+- how: "アントエトラへ"
+  text: "アンブシトラの南東約40km、一部は悪路です。"
+facts:
+- label: "滞在日数の目安"
+  value: "立ち寄り、またはトレッキング込みで2〜3日"
+- label: "ベストシーズン"
+  value: "4月〜11月"
+- label: "標高"
+  value: "約1,300m"
+related:
+- "destinations/antsirabe"
+- "destinations/ranomafana"
+faq:
+- q: "ザフィマニリの技は保護されていますか？"
+  a: "はい。ユネスコの無形文化遺産に登録されています。"
+- q: "村を訪ねるのにガイドは必要ですか？"
+  a: "はい。地元ガイドがトレッキングを手配し、家族を紹介し、しきたりを守る手助けをしてくれます。"
+sources:
+- name: "Wikipedia：アントエトラ（アンブシトラから42km、英語）"
+  url: "https://en.wikipedia.org/wiki/Antoetra"
+- name: "Routard：アントエトラとザフィマニリの村（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry/antoetra"

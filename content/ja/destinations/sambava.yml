@@ -1,0 +1,60 @@
+template: "destination"
+name: "サンババとバニラ海岸"
+title: "サンババとSAVA地方：バニラ海岸 | MadaTrust"
+description: "サンババとSAVA地方の実用ガイド：バニラ農園と加工、ココヤシ林、マロジェジ国立公園への玄関口。"
+favourite: false
+photo_note: "実際の写真を準備中：乾燥中のバニラのさや"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "北部"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "SAVA地方をお得な料金で"
+verdict: "サンババはSAVA地方の中心都市です。SAVAはアンタラハ、ヴォエマール、アンダパとともに、世界のバニラの大部分を生産しています。バニラを天日で乾かす農園や作業場を訪ねられます。マロジェジ国立公園への玄関口でもあります。"
+likes:
+- "花からさやまで、バニラのすべてがわかる"
+- "観光客がほとんどいない地域"
+dislikes:
+- "アクセスはほぼ飛行機のみ"
+- "12月〜3月は雨が多い"
+sights:
+- name: "バニラ農園と作業場"
+  must: true
+  text: "バニラは手作業で受粉させ、何週間も天日で乾燥させます。加工職人が工程を一つずつ見せてくれます。"
+- name: "ソアボアニオのココヤシ林"
+  text: "サンババ近くにある、世界有数の規模のココヤシ農園です。"
+- name: "アンタラハ"
+  text: "20世紀初めにバニラで発展した隣町です。"
+tips:
+- kind: "bonplan"
+  text: "サンババとマロジェジを組み合わせましょう。舗装道路で65kmの距離です。"
+- kind: "avoid"
+  text: "持ち帰り方を考えずにバニラを買うこと。乾いた状態で密閉して運ぶ必要があります。"
+getting_there:
+- how: "飛行機で"
+  text: "タナからサンババへ国内線があり、北部のほかの町を経由することもあります。"
+- how: "陸路で"
+  text: "北部の道は長く、状態も悪いです。飛行機が現実的です。"
+facts:
+- label: "滞在日数の目安"
+  value: "2泊（マロジェジも行くなら延長）"
+- label: "ベストシーズン"
+  value: "5月〜11月"
+- label: "名産"
+  value: "バニラ"
+related:
+- "destinations/marojejy"
+- "destinations/masoala"
+faq:
+- q: "バニラはいつ見られますか？"
+  a: "乾燥や加工の様子は一年の大半で見られます。収穫は年によりますが、南半球の冬ごろに始まるのが一般的です。"
+- q: "バニラを持ち帰れますか？"
+  a: "個人で使う常識的な量なら可能です。帰国先の持ち込み規則を確認してください。"
+sources:
+- name: "Lonely Planet：バニラ海岸（フランス語）"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"
+- name: "MadaCamp：サンババ（バニラ、ココヤシ林、航空便、英語）"
+  url: "https://madacamp.com/Sambava"

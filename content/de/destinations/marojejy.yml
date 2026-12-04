@@ -1,0 +1,60 @@
+template: "destination"
+name: "Marojejy"
+title: "Nationalpark Marojejy: Bergwald und Trekking | MadaTrust"
+description: "Praktischer Reiseführer zum Marojejy: primärer Bergregenwald, Camps, Trekking zum Gipfel, Seidensifaka, Anfahrt ab Sambava über Manantenina."
+favourite: false
+photo_note: "Echtes Foto folgt: Wald und Gipfel des Marojejy"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Norden"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Der Marojejy zum besten Preis"
+verdict: "Ein Massiv aus Primärwald im Nordosten, von der UNESCO geschützt, zwischen Sambava und Andapa. Drei Camps säumen einen steilen Pfad, der bis zum Gipfel auf 2.132 m führt. Hier suchen Sie den Seidensifaka, einen der seltensten Lemuren der Welt."
+likes:
+- "Unberührter Wald mit sehr wenigen Besuchern"
+- "Die Chance auf den Seidensifaka"
+dislikes:
+- "Steile, rutschige und nasse Pfade"
+- "Kein Strom in den Camps"
+sights:
+- name: "Camp Mantella"
+  must: true
+  text: "Das erste Camp, 4 bis 5 Gehstunden von Manantenina, mit Hütten und Betten."
+- name: "Camp Marojejia"
+  text: "Weiter oben, mit Blick auf Gipfel und Wald. Das beste Gebiet für den Seidensifaka."
+- name: "Der Gipfel"
+  text: "Für den Trek zum Gipfel auf 2.132 m brauchen Sie hin und zurück mindestens vier Tage."
+tips:
+- kind: "bonplan"
+  text: "Bleiben Sie mindestens zwei Nächte im Park, damit Sie Zeit für die Suche nach dem Seidensifaka haben."
+- kind: "avoid"
+  text: "Ohne in Sambava geladene Akkus aufsteigen: Die Camps haben keinen Strom."
+getting_there:
+- how: "Ab Sambava"
+  text: "rund 65 km Asphaltstraße bis zum Parkbüro in Manantenina, 1 bis 1,5 Stunden."
+- how: "Zu den Camps"
+  text: "zu Fuß ab Manantenina. Eintritt, Führer und Träger buchen Sie im Parkbüro, in bar."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "2 bis 4 Nächte"
+- label: "Beste Reisezeit"
+  value: "August bis Mitte November"
+- label: "Führer"
+  value: "Im Park Pflicht"
+related:
+- "destinations/sambava"
+- "destinations/masoala"
+faq:
+- q: "Muss ich bis zum Gipfel?"
+  a: "Nein. Schon die ersten beiden Camps bieten Wald, Tiere und Ausblick. Der Gipfel ist etwas für geübte Wanderer."
+- q: "Kann ich mit Karte zahlen?"
+  a: "Nein. Eintritt, Führer und Träger zahlen Sie bar in Ariary im Parkbüro."
+sources:
+- name: "Marojejy.com: den Park besuchen (Manantenina, Camps, Englisch)"
+  url: "https://marojejy.com/visiting"
+- name: "Marojejy.com: Logistik (4 Tage für den Gipfel, Englisch)"
+  url: "https://marojejy.com/logistics/"

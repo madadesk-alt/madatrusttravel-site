@@ -1,0 +1,60 @@
+template: "destination"
+name: "Alaotra-See"
+title: "Alaotra-See: der Bandro, Reisfelder und Einbäume | MadaTrust"
+description: "Praktischer Reiseführer zum Alaotra-See: größter See Madagaskars, Bambuslemur Bandro, Einbaumfahrten im Schilf, Anfahrt über Ambatondrazaka."
+favourite: false
+photo_note: "Echtes Foto folgt: Einbaum im Schilf des Alaotra-Sees"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Osten"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Der Alaotra-See zum besten Preis"
+verdict: "Madagaskars größter See, umgeben von Reisfeldern, nordöstlich von Tana. In seinen Sümpfen lebt der Bandro, ein Lemur, den es sonst nirgends gibt. Sie suchen ihn im Einbaum im Schilf, mit Fischern vom See. Ein Ziel abseits der klassischen Routen."
+likes:
+- "Im Einbaum durchs Schilf bei Sonnenaufgang"
+- "Ein Lemur, der nur hier lebt"
+dislikes:
+- "Eine lange Fahrt ab Tana"
+- "Wenige, sehr einfache Unterkünfte"
+sights:
+- name: "Der Bandro-Park"
+  must: true
+  text: "Bei Andreba, geschützte Sümpfe, in denen der Bandro lebt. Ein einfaches Camp nimmt Besucher auf."
+- name: "Mit dem Einbaum auf den See"
+  text: "Der See ist flach. Fischer steuern Sie durch Schilf, Seerosen und Wasservögel."
+- name: "Ambatondrazaka"
+  text: "Die Hauptstadt der Gegend, mit Fisch- und Reismarkt."
+tips:
+- kind: "bonplan"
+  text: "Fahren Sie früh am Morgen mit dem Einbaum hinaus: Die Bandros sind aktiv und das Licht ist schön."
+- kind: "avoid"
+  text: "Mitten in der Regenzeit kommen: Die Pisten um den See werden schwierig."
+getting_there:
+- how: "Ab Antananarivo"
+  text: "über die RN2 bis Moramanga, dann die RN44 nach Norden, noch rund 160 km bis Ambatondrazaka."
+- how: "Zum Bandro-Park"
+  text: "rund 45 Minuten Fahrt ab Ambatondrazaka."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "2 Nächte"
+- label: "Beste Reisezeit"
+  value: "Mai bis November"
+- label: "Status"
+  value: "Feuchtgebiet von internationaler Bedeutung (Ramsar)"
+related:
+- "destinations/andasibe"
+- "destinations/tamatave"
+faq:
+- q: "Was ist der Bandro?"
+  a: "Ein kleiner grauer Bambuslemur, der im Schilf des Sees lebt. Er ist der einzige Lemur, der im Sumpf lebt."
+- q: "Lässt sich das mit Andasibe verbinden?"
+  a: "Ja, beide liegen an der Straße über Moramanga. Rechnen Sie mit einem Fahrtag zwischen Andasibe und dem See."
+sources:
+- name: "Routard: Ambatondrazaka und der Alaotra-See (Französisch)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka"
+- name: "Ramsar: der Alaotra-See (Französisch)"
+  url: "https://rsis.ramsar.org/ris/1312"

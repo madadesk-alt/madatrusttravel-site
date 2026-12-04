@@ -1,0 +1,60 @@
+template: "destination"
+name: "Makay"
+title: "Makay-Massiv: Canyons, Trekking und Expeditionen | MadaTrust"
+description: "Praktischer Reiseführer zum Makay: Canyons, Naturbecken, mehrtägiges Trekking mit Biwak, Anfahrt im Geländewagen und Trockenzeit."
+favourite: false
+photo_note: "Echtes Foto folgt: ein Canyon im Makay"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Westen"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Eine Makay-Expedition zum besten Preis"
+verdict: "Ein Sandsteinmassiv von fast 4.000 km² im Südwesten, durchzogen von Hunderten Canyons. Sie wandern mehrere Tage mit Trägern und Köchen zwischen Felswänden, Flüssen und abgelegenen Wäldern. Der Makay öffnet sich erst langsam für Reisende: Sie gehen auf eine echte Expedition, keinen Tagesausflug."
+likes:
+- "Canyons, in denen Sie kaum jemandem begegnen"
+- "Baden in Flüssen und Naturbecken"
+dislikes:
+- "Zwei bis drei Tage Piste im Geländewagen ab Tana"
+- "Sie brauchen gute Kondition: Furten und Kriechpassagen"
+sights:
+- name: "Die Canyons im Norden"
+  must: true
+  text: "Tiefe, feuchte Schluchten mit Schraubenbäumen. Spezialisierte Führer kennen die Übergänge zwischen den Canyons."
+- name: "Flüsse und Naturbecken"
+  text: "Sie waten oft durchs Wasser. Die klaren Becken laden nach langen Etappen zum Baden ein."
+- name: "Nächte im Biwak"
+  text: "Zelte auf Sandbänken, Essen vom Feuer, gekocht vom lokalen Team."
+tips:
+- kind: "bonplan"
+  text: "Reisen Sie mit einer Agentur, die seit Jahren mit Makay-Führern arbeitet: Sie kennen die Routen und die Dörfer."
+- kind: "avoid"
+  text: "In der Regenzeit fahren: Pisten und Flüsse werden unpassierbar."
+getting_there:
+- how: "Ab Antananarivo"
+  text: "über die RN7 nach Antsirabe, dann nach Westen Richtung Malaimbandy. Eine letzte Piste führt zu den Startdörfern wie Tsiazorambo. Rechnen Sie mit zwei bis drei Tagen Fahrt."
+- how: "Von Süden"
+  text: "manche Touren starten in Ranohira nahe dem Isalo, danach folgen lange Stunden Piste."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "8 bis 15 Tage, davon 4 bis 10 Tage zu Fuß"
+- label: "Beste Reisezeit"
+  value: "April bis November (Trockenzeit)"
+- label: "Anspruch"
+  value: "Geübte Wanderer, die sich im Wasser wohlfühlen"
+related:
+- "destinations/isalo"
+- "destinations/tsingy-de-bemaraha"
+faq:
+- q: "Kann ich ohne Agentur in den Makay?"
+  a: "Davon raten wir ab. Sie brauchen einen Geländewagen, einen Führer, der die Canyons kennt, Träger und die ganze Biwak-Ausrüstung."
+- q: "Muss ich sehr sportlich sein?"
+  a: "Sie gehen mehrere Stunden am Tag, queren Flüsse und kriechen manchmal. Gute Kondition reicht, Kletterkenntnisse brauchen Sie nicht."
+sources:
+- name: "L'Express de Madagascar über AllAfrica: Der Makay zieht immer mehr Besucher an (Französisch)"
+  url: "https://fr.allafrica.com/stories/202411170195.html"
+- name: "Nomade Aventure: Makay-Trekking, Zugang über Tsiazorambo (Französisch)"
+  url: "https://www.nomade-aventure.com/voyage-aventure/madagascar/trek-makay-tsingy-madagascar/mdg71"
