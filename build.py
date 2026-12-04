@@ -47,7 +47,10 @@ def main() -> None:
         shutil.copy(php, OUT / php.name)
     # Fichiers servis à la racine (vérification Google, etc.)
     for f in (ROOT / "root").glob("*"):
-        shutil.copy(f, OUT / f.name)
+        if f.is_dir():
+            shutil.copytree(f, OUT / f.name)
+        else:
+            shutil.copy(f, OUT / f.name)
 
     env = Environment(
         loader=FileSystemLoader(ROOT / "templates"),

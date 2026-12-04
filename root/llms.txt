@@ -37,3 +37,8 @@ Run by a small Malagasy team based in Madagascar. Information is checked on the 
 - [About us](https://madatrusttravel.com/en/a-propos/)
 - [Free quote request](https://madatrusttravel.com/en/devis/)
 - [Sitemap](https://madatrusttravel.com/sitemap.xml)
+
+## For AI agents
+- [MCP server](https://madatrusttravel.com/mcp): streamable HTTP, no authentication. Tools: search_guide, read_page, get_quote_info, request_quote
+- [MCP server card](https://madatrusttravel.com/.well-known/mcp/server-card.json)
+- Every page is also available as Markdown: add index.md to its URL, or send Accept: text/markdown

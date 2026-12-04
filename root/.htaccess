@@ -4,6 +4,9 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.madatrusttravel\.com$ [NC]
 RewriteRule ^(.*)$ https://madatrusttravel.com/$1 [R=301,L]
 
+# Serveur MCP pour les assistants IA
+RewriteRule ^mcp/?$ mcp.php [L]
+
 # Adresses courtes en anglais
 RewriteRule ^about/?$ /en/a-propos/ [R=301,L]
 RewriteRule ^contact/?$ /en/contact/ [R=301,L]
@@ -17,6 +20,7 @@ RewriteRule ^(.*/)?$ $1index.md [L]
 
 AddType "text/markdown; charset=utf-8" .md
 AddType "text/plain; charset=utf-8" .txt
+AddType "application/json; charset=utf-8" .json
 
 # Page d'erreur du site
 ErrorDocument 404 /404.html
