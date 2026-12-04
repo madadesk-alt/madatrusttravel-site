@@ -60,11 +60,14 @@
 </div>
 {% endif %}
 
-{% if page.addresses %}
+{# Adresses : on n'affiche que les adresses réelles (pas les cases « [ ... ] » à remplir) #}
+{% set real_addr = [] %}
+{% for group in page.addresses or [] %}{% set items = [] %}{% for a in group['items'] %}{% if '[' not in (a.name or '') %}{% set _ = items.append(a) %}{% endif %}{% endfor %}{% if items %}{% set _ = real_addr.append({'category': group.category, 'items': items}) %}{% endif %}{% endfor %}
+{% if real_addr %}
 <div>
 <div class="section-head"><h2>{{ t.addresses }}</h2></div>
 <p class="muted">{{ t.price_legend }}</p>
-{% for group in page.addresses %}
+{% for group in real_addr %}
 <p class="addr-cat">{{ group.category }}</p>
 {% for a in group['items'] %}
 <div class="addr"><span class="addr-price">{{ a.price }}</span><span class="addr-name">{{ a.name }}</span><span class="addr-zone">{{ a.zone }}</span><span class="addr-text muted">{{ a.text }}</span></div>
