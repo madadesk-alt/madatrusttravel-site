@@ -4,6 +4,10 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.madatrusttravel\.com$ [NC]
 RewriteRule ^(.*)$ https://madatrusttravel.com/$1 [R=301,L]
 
+# Adresses courtes en anglais
+RewriteRule ^about/?$ /en/a-propos/ [R=301,L]
+RewriteRule ^contact/?$ /en/contact/ [R=301,L]
+
 # Agents IA : version Markdown d'une page s'ils la demandent (Accept: text/markdown)
 RewriteCond %{HTTP:Accept} text/markdown [NC]
 RewriteCond %{HTTP:Accept} !text/html [NC]

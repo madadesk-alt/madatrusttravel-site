@@ -22,7 +22,7 @@
 <meta property="og:description" content="Visas, health, seasons, budget, destinations and itineraries, checked on the ground. Free negotiated quotes from licensed local agencies.">
 <meta property="og:url" content="{{ config.site_url }}/">
 <meta property="og:image" content="{{ config.site_url }}/static/logo-512.png">
-{% set _org = {"@type": "Organization", "@id": config.site_url ~ "/#org", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "logo": config.site_url ~ "/static/logo-512.png", "email": "contact@madatrusttravel.com", "description": "Practical travel guide to Madagascar and free quote service with licensed local agencies.", "areaServed": {"@type": "Country", "name": "Madagascar"}, "address": {"@type": "PostalAddress", "addressCountry": "MG"}, "founder": {"@type": "Person", "name": "T. Ramp"}, "knowsLanguage": ["fr", "en", "it", "es", "de", "ja"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+261320570603", "email": "contact@madatrusttravel.com", "availableLanguage": ["French", "English"]}} %}
+{% set _org = {"@type": "Organization", "@id": config.site_url ~ "/#org", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "logo": config.site_url ~ "/static/logo-512.png", "email": "contact@madatrusttravel.com", "telephone": "+261320570603", "description": "Practical travel guide to Madagascar and free quote service with licensed local agencies.", "areaServed": {"@type": "Country", "name": "Madagascar"}, "address": {"@type": "PostalAddress", "addressCountry": "MG"}, "founder": {"@type": "Person", "name": "T. Ramp"}, "knowsLanguage": ["fr", "en", "it", "es", "de", "ja"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+261320570603", "email": "contact@madatrusttravel.com", "availableLanguage": ["French", "English"]}} %}
 {% if config.same_as %}{% set _ = _org.update({"sameAs": config.same_as}) %}{% endif %}
 {% set _site = {"@type": "WebSite", "@id": config.site_url ~ "/#website", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "inLanguage": ["fr", "en", "it", "es", "de", "ja"], "publisher": {"@id": config.site_url ~ "/#org"}} %}
 {% set _parts = [] %}
@@ -68,7 +68,7 @@
 
 <h2>About and contact</h2>
 <ul>
-<li><a href="/en/a-propos/">About us</a> · <a href="/en/contact/">Contact</a></li>
+<li><a href="/about/">About us</a> · <a href="/en/contact/">Contact</a></li>
 <li>Email: <a href="mailto:contact@madatrusttravel.com">contact@madatrusttravel.com</a> · Phone: <a href="tel:+261320570603">+261 32 05 706 03</a></li>
 <li><a href="/en/mentions-legales/">Legal notice</a> · <a href="/en/confidentialite/">Privacy</a></li>
 <li><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a></li>

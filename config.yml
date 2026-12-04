@@ -30,3 +30,7 @@ content_updated: "2026-12-04"
 
 # Usages autorisés du contenu (robots.txt, Content-Signal) : moteurs de recherche, réponses IA, entraînement IA.
 content_signal: "search=yes, ai-input=yes, ai-train=no"
+
+# Profils officiels (données structurées sameAs)
+same_as:
+  - "https://www.instagram.com/madatrusttravel/"
