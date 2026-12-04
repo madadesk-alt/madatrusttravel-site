@@ -42,6 +42,9 @@ def main() -> None:
     # Scripts PHP (formulaire de devis) : copiés à la racine du site
     for php in (ROOT / "php").glob("*.php"):
         shutil.copy(php, OUT / php.name)
+    # Fichiers servis à la racine (vérification Google, etc.)
+    for f in (ROOT / "root").glob("*"):
+        shutil.copy(f, OUT / f.name)
 
     env = Environment(
         loader=FileSystemLoader(ROOT / "templates"),
