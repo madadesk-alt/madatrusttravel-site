@@ -69,7 +69,7 @@
 {% endif %}
 
 <footer class="site-footer"><div class="wrap footer-in">
-<div class="footer-about"><p class="footer-name">MadaTrust Travel</p><p>{{ t.footer_about }}</p><p><a href="mailto:contact@madatrusttravel.com">contact@madatrusttravel.com</a><br><a href="tel:+261320570603">+261 32 05 706 03</a>{% for u in config.same_as or [] %}<br><a href="{{ u }}" rel="me noopener">Instagram</a>{% endfor %}</p></div>
+<div class="footer-about"><p class="footer-name">MadaTrust Travel</p><p>{{ t.footer_about }}</p><p><a href="mailto:contact@madatrusttravel.com">contact@madatrusttravel.com</a><br><a href="tel:+261320570603">+261 32 05 706 03</a>{% for u in config.same_as or [] %}<br><a href="{{ u }}" rel="me noopener">{{ "Facebook" if "facebook.com" in u else "Instagram" }}</a>{% endfor %}</p></div>
 {% for col in t.footer_cols %}
 <div><p class="footer-title">{{ col.title }}</p><p>{% for it in col["items"] %}{% if it.page and link(lang, it.page) %}<a href="{{ link(lang, it.page) }}">{{ it.label }}</a>{% else %}{{ it.label }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p></div>
 {% endfor %}
