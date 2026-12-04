@@ -1,0 +1,64 @@
+template: "destination"
+name: "Antsirabe"
+title: "Antsirabe: Rikschas, Vulkanseen und Kunsthandwerk | MadaTrust"
+description: "Praktischer Reiseführer für Antsirabe: Kurstadt im Hochland, Pousse-pousse-Rikschas, Tritriva- und Andraikiba-See, Werkstätten, 170 km von Tana an der RN7."
+favourite: false
+photo_note: "Echtes Foto folgt: bunte Pousse-pousse in Antsirabe"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Das Hochland"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Antsirabe zum besten Preis"
+verdict: "Eine Kurstadt im Hochland auf 1.500 m, an der RN7. Bunte Pousse-pousse-Rikschas ersetzen die Taxis. Hier machen Sie die erste Etappe auf dem Weg nach Süden, mit Kraterseen und Handwerksbetrieben."
+likes:
+- "Eine Stadtrundfahrt im Pousse-pousse"
+- "Der Tritriva-See in einem Krater"
+- "Werkstätten für Zebuhorn und Miniaturen"
+dislikes:
+- "Kalte Nächte von Juni bis August"
+- "Aufdringliche Verkäufer im Zentrum"
+sights:
+- name: "Der Tritriva-See"
+  must: true
+  text: "Ein Kratersee mit dunklem Wasser, 15 km von der Stadt. Ein Pfad führt am Kraterrand entlang um ihn herum."
+- name: "Der Andraikiba-See"
+  text: "Größer und näher, 7 km entfernt. Ein Ort für Spaziergänge und Picknicks."
+- name: "Die Stadt im Pousse-pousse"
+  must: true
+  text: "Antsirabe zählt Tausende Rikschas. Eine Runde führt Sie zum Bahnhof, zum Markt, zu den Thermen und zu den Werkstätten."
+- name: "Die Handwerksbetriebe"
+  text: "Gegenstände aus Zebuhorn, Miniaturen aus Altmetall, Stickereien: Sie sehen bei der Arbeit zu und kaufen direkt vor Ort."
+tips:
+- kind: "bonplan"
+  text: "Vereinbaren Sie den Fahrpreis, bevor Sie in die Rikscha steigen."
+- kind: "avoid"
+  text: "Eine warme Jacke vergessen: Abends ist es im Hochland kalt."
+getting_there:
+- how: "Von Tana"
+  text: "über die RN7 nach Süden, etwa 170 km und 4 Stunden."
+- how: "Richtung Süden"
+  text: "die RN7 führt weiter nach Ambositra, Ranomafana und Fianarantsoa."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "1 Nacht"
+- label: "Beste Reisezeit"
+  value: "April bis November"
+- label: "Höhe"
+  value: "Etwa 1.500 m"
+related:
+- "destinations/ranomafana"
+- "itineraires/10-jours"
+faq:
+- q: "Sollte man in Antsirabe Halt machen?"
+  a: "Auf der RN7 ja: Die Stadt teilt die Strecke zwischen Tana und Ranomafana, die für einen Tag zu lang ist."
+- q: "Wie viel Zeit für die Seen?"
+  a: "Einen halben Tag für Tritriva und Andraikiba zusammen."
+sources:
+- name: "Wikipedia: Antsirabe (Seen, RN7, Rikschas)"
+  url: "https://en.wikipedia.org/wiki/Antsirabe"
+- name: "Fairmoove: Antsirabe (170 km, 1.500 m)"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau"

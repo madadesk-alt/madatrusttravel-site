@@ -1,0 +1,63 @@
+template: "destination"
+name: "Antananarivo"
+title: "Antananarivo (Tana): Sehenswertes in der Hauptstadt | MadaTrust"
+description: "Praktischer Reiseführer für Antananarivo: Königinnenpalast, der Königshügel von Ambohimanga, Analakely-Markt, Lemurs' Park und Tipps, um sich in der Stadt zu bewegen."
+favourite: false
+photo_note: "Echtes Foto folgt: Tana von der Oberstadt aus"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Das Hochland"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Antananarivo zum besten Preis"
+verdict: "Die Hauptstadt erstreckt sich über Hügel zwischen 1.250 und 1.400 m. Die meisten Reisen beginnen und enden hier. Ein Tag reicht für die Oberstadt, einen Markt und Ambohimanga. Den Rest der Zeit fahren Sie in die Regionen."
+likes:
+- "Der Blick vom Königinnenpalast"
+- "Der Königshügel von Ambohimanga"
+dislikes:
+- "Staus am Morgen und am Abend"
+- "Taschendiebe auf Märkten und im Gedränge"
+sights:
+- name: "Der Königinnenpalast (Rova von Manjakamiadana)"
+  must: true
+  text: "Er überragt die Stadt vom höchsten Hügel aus. 1995 wurde er durch einen Brand verwüstet. Die Besichtigung erfolgt mit Führer."
+- name: "Der Königshügel von Ambohimanga"
+  must: true
+  text: "24 km nordöstlich gehört die ehemalige befestigte Königsstadt seit 2001 zum UNESCO-Welterbe. Madagassen pilgern noch heute hierher."
+- name: "Der Analakely-Markt"
+  text: "Im Herzen der Unterstadt: Gewürze, Obst, Kleidung, Straßenküche. Behalten Sie Ihre Sachen nah bei sich."
+- name: "Lemurs' Park"
+  text: "Ein privater botanischer Park von 5 Hektar, 22 km südwestlich an der RN1. Mehrere Lemurenarten leben dort frei. Praktisch am Ankunfts- oder Abreisetag."
+tips:
+- kind: "bonplan"
+  text: "Heben Sie Ambohimanga für den letzten Tag auf: Die Fahrt ist kurz und Sie umgehen das Zentrum."
+- kind: "avoid"
+  text: "Zur Hauptverkehrszeit quer durch die Stadt zum Flughafen fahren."
+getting_there:
+- how: "Mit dem Flugzeug"
+  text: "Der internationale Flughafen Ivato liegt etwa zehn Kilometer vom Zentrum entfernt. Planen Sie für die Fahrt reichlich Zeit ein."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "1 bis 2 Nächte"
+- label: "Beste Reisezeit"
+  value: "Ganzjährig; kühle Nächte von Juni bis August"
+- label: "Höhe"
+  value: "1.250 bis 1.400 m"
+related:
+- "destinations/andasibe"
+- "destinations/antsirabe"
+faq:
+- q: "Lohnt sich Zeit in Tana?"
+  a: "Ein Tag reicht für die Oberstadt und Ambohimanga. Er dient auch als Puffer vor einem Inlandsflug oder dem Rückflug."
+- q: "Ist Tana sicher?"
+  a: "Das größte Risiko ist Taschenraub. Gehen Sie nachts nicht allein zu Fuß, lassen Sie Wertsachen im Hotel und nehmen Sie abends ein Taxi."
+sources:
+- name: "UNESCO: Königshügel von Ambohimanga"
+  url: "https://whc.unesco.org/en/list/950"
+- name: "Wikipedia: Lemurs' Park (22 km, 5 ha)"
+  url: "https://en.wikipedia.org/wiki/Lemurs%27_Park"
+- name: "Lonely Planet: der Rova (Führer Pflicht)"
+  url: "https://www.lonelyplanet.fr/poi/rova"

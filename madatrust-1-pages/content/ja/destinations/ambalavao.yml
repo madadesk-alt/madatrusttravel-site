@@ -1,0 +1,64 @@
+template: "destination"
+name: "アンバラヴァウ"
+title: "アンバラヴァウ：コブウシ市場、アンテモロ紙、アンジャ保護区 | MadaTrust"
+description: "アンバラヴァウの実用ガイド：コブウシ市場、アンテモロ紙、ワオキツネザルが暮らすアンジャ村落保護区。フィアナランツォア南方の国道7号線沿い。"
+favourite: false
+photo_note: "実際の写真は準備中：アンバラヴァウのコブウシ市場"
+breadcrumb:
+- name: "マダガスカル"
+  page: "index"
+- name: "旅先"
+  page: "destinations"
+- name: "中央高地"
+verified_on: "[日付]"
+verified_by: "[名前 / 旅行会社]"
+quote_title: "アンバラヴァウをお得な価格で"
+verdict: "フィアナランツォアの南56km、国道7号線沿いにあるベツィレウ族の小さな町です。国内有数の規模を誇るコブウシ市場と、アンテモロ紙の工房が見どころ。13km先のアンジャ保護区では、巨大な花崗岩の下で、ワオキツネザルを数メートルの距離から観察できます。"
+likes:
+- "アンジャのワオキツネザル"
+- "コブウシ市場"
+- "目の前で作られるアンテモロ紙"
+dislikes:
+- "市場が開かれるのは特定の曜日だけ"
+- "南半球の冬は夜が冷える"
+sights:
+- name: "コブウシ市場"
+  must: true
+  text: "近隣の地方から何百頭ものコブウシが歩いてやって来ます。市場は週の半ばの午前中に開かれます。曜日は旅行会社に確認してください。"
+- name: "アンテモロ紙の工房"
+  text: "樹皮から手すきで作り、押し花で飾る紙です。町の中心にある工房を見学できます。"
+- name: "アンジャ保護区"
+  must: true
+  text: "1990年代末から村人が運営しています。3つの巨岩の下に広がる森にワオキツネザルが暮らし、入場料は村の事業に使われます。"
+tips:
+- kind: "bonplan"
+  text: "市場の日に立ち寄り、午後にアンジャを訪ねましょう。"
+- kind: "avoid"
+  text: "コブウシの商人を断りなく撮影すること。"
+getting_there:
+- how: "フィアナランツォアから"
+  text: "国道7号線を南へ56km、1時間半〜2時間。"
+- how: "イサロ方面へ"
+  text: "国道7号線はイホシ、ラノヒラへ続きます。アンドリンギトラ山塊とツァラノロ渓谷も近くにあります。"
+facts:
+- label: "滞在日数の目安"
+  value: "立ち寄りまたは1泊"
+- label: "ベストシーズン"
+  value: "4月〜11月"
+- label: "アンジャ"
+  value: "町の南13km"
+related:
+- "destinations/ranomafana"
+- "destinations/isalo"
+faq:
+- q: "コブウシ市場は何曜日ですか？"
+  a: "水曜日とする情報が多く、木曜日の朝とする情報もあります。日程を決める前に旅行会社に確認してください。"
+- q: "アンジャに寄る価値はありますか？"
+  a: "ベレンティに行かないなら、ぜひ。国道7号線沿いでワオキツネザルを間近に見るには、ここがいちばん手軽です。"
+sources:
+- name: "Wikipedia：アンバラヴァウ（市場、紙、13km先のアンジャ）"
+  url: "https://en.wikipedia.org/wiki/Ambalavao"
+- name: "Routard：アンジャのエコツーリズム（フランス語）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja"
+- name: "Fairmoove：アンバラヴァウのコブウシ市場（フランス語）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus"

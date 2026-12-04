@@ -1,0 +1,65 @@
+template: "article"
+name: "Sicherheit"
+title: "Sicherheit in Madagaskar: offizielle Hinweise und gute Gewohnheiten | MadaTrust"
+description: "Warnstufe, riskante Gebiete und Situationen, Nachtfahrten, Diebstahl und Betrug: Sicherheitshinweise für Reisen in Madagaskar."
+kicker: "Reise vorbereiten"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Vorbereiten"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+intro: "Die allermeisten Madagaskar-Reisen verlaufen problemlos, besonders wenn sie mit einer lokalen Agentur und einem Fahrer organisiert sind. Einige einfache Regeln senken die Risiken deutlich. Diese Seite fasst offizielle Hinweise zusammen; prüfen Sie vor der Abreise immer die aktuellen Reise- und Sicherheitshinweise Ihres Landes (in Deutschland: Auswärtiges Amt)."
+warning: "Laut France Diplomatie (Stand 10. März 2026) gilt für das ganze Land „erhöhte Wachsamkeit“. Die Lage kann sich ändern: Prüfen Sie die offiziellen Hinweise vor und während der Reise und registrieren Sie sich beim Krisenvorsorgedienst Ihrer Botschaft."
+facts_title: "Das Wichtigste"
+facts:
+- label: "Offizielle Stufe (Frankreich)"
+  value: "Erhöhte Wachsamkeit im ganzen Land"
+- label: "Regel Nr. 1"
+  value: "Nachts nicht auf Nationalstraßen fahren"
+- label: "In den Städten"
+  value: "Taschendiebstahl ist häufig, besonders in Tana"
+- label: "Ausflüge in abgelegene Gebiete"
+  value: "Immer mit einer Agentur oder einem offiziellen Führer"
+- label: "Versicherung"
+  value: "Medizinischer Rücktransport unerlässlich"
+sections:
+- heading: "Offizielle Hinweise"
+  paragraphs:
+  - "France Diplomatie stellt das ganze Land unter erhöhte Wachsamkeit. Abgeraten wird davon, sich allein und ohne Begleitstruktur wie eine Reiseagentur in abgelegene Regionen und Orte zu begeben, und von jedem wilden Campen, das nicht von einem lizenzierten Anbieter organisiert ist."
+  - "Nach den Protesten Ende September 2025, die zu einem Regimewechsel führten, stellt das Ministerium eine Rückkehr zur Ruhe in Tana und in den Provinzen fest, rät Reisenden aber, sich auf dem Laufenden zu halten, besonders rund um den Jahrestag am 25. September."
+- heading: "Auf der Straße"
+  paragraphs:
+  - "Von Fahrten auf Nationalstraßen bei Nacht wird dringend abgeraten: unmarkierte Hindernisse, Fahrzeuge ohne Licht und Überfallgefahr. Verkehrsunfälle gehören zu den größten Gefahren im Land. Am besten schützen Sie sich mit einem erfahrenen Fahrer und angemessener Geschwindigkeit."
+- heading: "In der Stadt und im Alltag"
+  paragraphs:
+  - "In Tana wie anderswo zielt Kleinkriminalität auf Besucher: Taschenraub und Taschendiebe im Gedränge. France Diplomatie nennt insbesondere den Markt von Analakely, die Avenue de l'Indépendance und die Treppen hinauf zum Rova."
+  bullets:
+  - "Gehen Sie nachts nicht zu Fuß; nehmen Sie ein vom Hotel empfohlenes Taxi."
+  - "Halten Sie Telefon, Geld und Dokumente außer Sichtweite und lassen Sie Schmuck und Wertsachen im Hotel."
+  - "Behalten Sie Wertsachen bei Flügen im Handgepäck: In Ivato werden Diebstähle aus aufgegebenem Gepäck gemeldet."
+  - "Machen Sie Kopien Ihrer Dokumente und bewahren Sie sie getrennt oder online auf."
+- heading: "Wanderungen, Parks und Ausflüge"
+  paragraphs:
+  - "In den Nationalparks ist ein lokaler Führer Pflicht und zugleich eine Sicherheitsmaßnahme. Für Wanderungen rund um Diego-Suarez, etwa im Bernsteingebirge oder an der Montagne des Français, verlangt France Diplomatie, stets einen offiziellen Führer zu nehmen."
+- heading: "Gesundheit, Strom und Unvorhergesehenes"
+  paragraphs:
+  - "In Madagaskar fallen Wasser und Strom regelmäßig aus: Prüfen Sie, ob Ihre Unterkunft einen Generator oder eine Wasserreserve hat, und nehmen Sie eine Stirnlampe mit. Außerhalb der großen Städte sind Rettungsdienste begrenzt: Eine Versicherung mit medizinischem Rücktransport ist unerlässlich."
+tips:
+- kind: "bonplan"
+  text: "Speichern Sie die Nummern Ihrer Agentur, Ihres Fahrers und Ihrer Botschaft im Telefon und teilen Sie Ihre Route einer nahestehenden Person mit."
+- kind: "avoid"
+  text: "Allein wandern oder ohne lizenzierten Anbieter in einem abgelegenen Gebiet campen: Genau davon raten die Behörden ab."
+related:
+- "preparer/sante"
+- "preparer/transports"
+- "preparer/visa"
+sources:
+- name: "France Diplomatie: Madagaskar, Sicherheit (Stand 10.03.2026)"
+  url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-securite"
+- name: "France Diplomatie: Madagaskar, aktuelle Meldungen"
+  url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+- name: "France Diplomatie: Madagaskar, nützliche Informationen"
+  url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"
+- name: "Französische Botschaft in Madagaskar: Sicherheit"
+  url: "https://mg.diplomatie.gouv.fr/securite-0"

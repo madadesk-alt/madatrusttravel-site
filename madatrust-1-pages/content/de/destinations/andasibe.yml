@@ -1,0 +1,57 @@
+template: "destination"
+name: "Andasibe"
+title: "Andasibe-Mantadia: der Indri und der Regenwald | MadaTrust"
+description: "Praktischer Reiseführer für Andasibe: Indris beobachten, Nachtwanderungen, Mantadia-Nationalpark, wenige Autostunden von Antananarivo."
+favourite: false
+photo_note: "Echtes Foto folgt: Indri im Kronendach"
+breadcrumb:
+- name: "Madagaskar"
+  page: "index"
+- name: "Reiseziele"
+  page: "destinations"
+- name: "Der Osten"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Andasibe zum besten Preis"
+verdict: "Der am leichtesten erreichbare Regenwald von der Hauptstadt aus. Man kommt wegen des Indri, des größten Lemuren, dessen Gesang morgens durch den Wald hallt. Eine ideale Etappe am Anfang oder Ende der Reise. [Redaktionsurteil nach eigener Erfahrung zu ergänzen.]"
+likes:
+- "Der Gesang der Indris am frühen Morgen"
+- "Nachtwanderungen auf der Suche nach Chamäleons"
+- "Die Nähe zu Tana"
+dislikes:
+- "Regen, das ganze Jahr über möglich"
+- "In der Hochsaison oft stark begangene Wege in Analamazaotra"
+sights:
+- name: "Reservat Analamazaotra"
+  must: true
+  text: "Der meistbesuchte Teil des Parks, mit Indri-Familien, die an Menschen gewöhnt sind."
+- name: "Mantadia-Nationalpark"
+  text: "Weiter nördlich, wilder und weniger besucht."
+- name: "Nachtwanderung"
+  must: true
+  text: "Chamäleons, Frösche und kleine nachtaktive Lemuren, mit einem lokalen Führer. Im Nationalpark selbst sind Nachtwanderungen verboten: Sie finden in den benachbarten Gemeindereservaten (Mitsinjo, VOIMMA), in einigen privaten Reservaten oder entlang der Straße statt."
+tips:
+- kind: "bonplan"
+  text: "Beginnen Sie früh am Morgen: Dann singen die Indris."
+- kind: "avoid"
+  text: "Ohne Regenjacke und feste Schuhe kommen: Die Wege können schlammig sein."
+getting_there:
+- how: "Von Tana"
+  text: "über die Nationalstraße 2 nach Osten. Etwa 150 km und je nach Verkehr 3,5 bis 4 Stunden Fahrt."
+facts:
+- label: "Aufenthaltsdauer"
+  value: "1 bis 2 Nächte"
+- label: "Beste Reisezeit"
+  value: "Ganzjährig; weniger Regen von September bis November"
+- label: "Führer"
+  value: "Im Park Pflicht"
+- label: "Budget"
+  value: "[€ pro Tag und Person]"
+related:
+- "destinations/sainte-marie"
+- "preparer/meilleure-saison"
+faq:
+- q: "Sehe ich in Andasibe sicher einen Indri?"
+  a: "Mit einem lokalen Führer stehen die Chancen sehr gut, denn mehrere Familien sind an Besucher gewöhnt. Bei Wildtieren gibt es aber nie eine Garantie."
+- q: "Kann ich Andasibe als Tagesausflug von Tana besuchen?"
+  a: "Das geht, ist aber anstrengend. Mit einer Übernachtung erleben Sie den Wald im Morgengrauen und können eine Nachtwanderung machen."
