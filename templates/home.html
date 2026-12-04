@@ -80,5 +80,5 @@
 </div>
 </section>
 
-<section class="wrap section"><div class="placeholder">{{ t.reviews_placeholder }}</div></section>
+{% if config.show_reviews %}<section class="wrap section"><div class="placeholder">{{ t.reviews_placeholder }}</div></section>{% endif %}
 {% endblock %}

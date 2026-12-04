@@ -21,3 +21,6 @@ languages:
     name: Deutsch
   - code: ja
     name: 日本語
+
+# Section avis voyageurs sur l'accueil : passer à true après les premiers avis vérifiés.
+show_reviews: false
