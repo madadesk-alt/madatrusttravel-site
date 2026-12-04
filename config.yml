@@ -24,3 +24,6 @@ languages:
 
 # Section avis voyageurs sur l'accueil : passer à true après les premiers avis vérifiés.
 show_reviews: false
+
+# Date de la dernière revue du contenu (données structurées). Mettre aussi à jour updated_text dans i18n/*.yml.
+content_updated: "2026-12-04"
