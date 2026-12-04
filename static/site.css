@@ -234,3 +234,6 @@ html[lang="ja"] .logo { font-family: 'Barlow Condensed', 'Arial Narrow', sans-se
 .root-langs { list-style: none; padding: 0; display: grid; gap: 12px; }
 .root-langs li { border-top: 1px solid #ddd; padding-top: 10px; }
 .root-langs strong { font-family: var(--cond); text-transform: uppercase; font-size: 20px; margin-right: 8px; }
+.footer-about .social { display: flex; gap: 14px; margin-top: 10px; }
+.footer-about .social a { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255,255,255,.12); color: inherit; }
+.footer-about .social a:hover, .footer-about .social a:focus-visible { background: rgba(255,255,255,.25); }
