@@ -53,6 +53,7 @@ legal_short: "MadaTrust Travel te pone en contacto con agencias locales autoriza
 reviews_placeholder: Las opiniones verificadas de viajeros aparecerán aquí después de los primeros viajes.
 quote_text: "Pedimos presupuestos a varias agencias autorizadas, negociamos y te enviamos la mejor oferta. Gratis."
 form:
+  required_note: "Solo el nombre y el email son obligatorios. El resto ayuda a las agencias a responder con más precisión."
   dates: Fechas previstas
   dates_ph: p. ej. del 10 al 20 de agosto
   travellers: Viajeros
@@ -82,27 +83,40 @@ form:
   privacy_text: "Tus datos solo sirven para preparar tu presupuesto. Solo se transmiten a las agencias consultadas para tu viaje y nunca se venden."
 footer_about: La guía práctica de Madagascar y un servicio de presupuestos negociados con agencias locales autorizadas.
 footer_cols:
-  - title: "Preparar"
+  - title: Preparar
     items:
-      - { label: "Visado", page: preparer/visa }
-      - { label: "Salud", page: preparer/sante }
-      - { label: "Temporadas", page: preparer/meilleure-saison }
-      - { label: "Presupuesto", page: preparer/budget }
-      - { label: "Dinero", page: preparer/argent }
-      - { label: "Transporte", page: preparer/transports }
-      - { label: "Seguridad", page: preparer/securite }
-      - { label: "Maleta", page: preparer/valise }
-  - title: "Práctico"
+    - label: Visado
+      page: preparer/visa
+    - label: Salud
+      page: preparer/sante
+    - label: Temporadas
+      page: preparer/meilleure-saison
+    - label: Presupuesto
+      page: preparer/budget
+    - label: Dinero
+      page: preparer/argent
+    - label: Transporte
+      page: preparer/transports
+    - label: Seguridad
+      page: preparer/securite
+    - label: Maleta
+      page: preparer/valise
+  - title: Práctico
     items:
-      - { label: "Preguntas frecuentes" }
-      - { label: "Glosario" }
-      - { label: "Teléfonos útiles" }
-  - title: "Quiénes somos"
+    - label: En destino
+      page: sur-place
+    - label: Consejos
+      page: bons-plans
+    - label: Ideas de viaje
+      page: envies
+  - title: Quiénes somos
     items:
-      - { label: "Nuestro papel" }
-      - { label: "Agencias socias" }
-      - { label: "Aviso legal", page: mentions-legales }
-      - { label: "Privacidad", page: confidentialite }
+    - label: Quiénes somos
+      page: a-propos
+    - label: Aviso legal
+      page: mentions-legales
+    - label: Privacidad
+      page: confidentialite
 colon: ":"
 important: Importante
 sources: Fuentes
@@ -117,3 +131,5 @@ itin:
   quote_text: "Pedimos presupuestos a varias agencias autorizadas para este itinerario, adaptado a sus fechas y presupuesto, negociamos y le enviamos la mejor oferta. Gratis."
   disclaimer: "Este itinerario es una base orientativa: los tiempos de carretera, los vuelos internos y el estado de las pistas varían según la temporada. La agencia elegida lo adapta y confirma cada etapa antes de reservar."
 price_note: "Los precios se dan como horquilla, no como tarifa exacta: varían de una agencia a otra y según la temporada."
+hero_service: "Presupuesto gratis: comparamos agencias locales autorizadas y negociamos por usted."
+cta_dest: "Recibir un presupuesto para {name}"

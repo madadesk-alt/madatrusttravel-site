@@ -93,6 +93,7 @@ legal_short: "MadaTrust Travelは、認可を受けた現地旅行会社をご�
 reviews_placeholder: "確認済みの旅行者のレビューは、最初の旅の後にここに掲載します。"
 quote_text: "認可を受けた複数の旅行会社に見積もりを依頼し、交渉して、最良の提案をお送りします。無料です。"
 form:
+  required_note: "必須はお名前とメールアドレスだけです。その他の項目があると、旅行会社がより的確に回答できます。"
   dates: "旅行日程"
   dates_ph: "例：8月10日〜20日"
   travellers: "人数"
@@ -122,37 +123,40 @@ form:
   privacy_text: "ご記入の情報は見積もりの作成にのみ使用します。共有するのは旅のために問い合わせる旅行会社だけで、販売することはありません。"
 footer_about: "マダガスカルの実用ガイドと、認可を受けた現地旅行会社の交渉済み見積もりサービス。"
 footer_cols:
-- title: "準備"
-  items:
-  - label: "ビザ"
-    page: "preparer/visa"
-  - label: "健康"
-    page: "preparer/sante"
-  - label: "シーズン"
-    page: "preparer/meilleure-saison"
-  - label: "予算"
-    page: "preparer/budget"
-  - label: "お金"
-    page: "preparer/argent"
-  - label: "交通"
-    page: "preparer/transports"
-  - label: "安全"
-    page: "preparer/securite"
-  - label: "持ち物"
-    page: "preparer/valise"
-- title: "実用情報"
-  items:
-  - label: "よくある質問"
-  - label: "用語集"
-  - label: "緊急連絡先"
-- title: "私たちについて"
-  items:
-  - label: "私たちの役割"
-  - label: "提携旅行会社"
-  - label: "運営者情報"
-    page: "mentions-legales"
-  - label: "プライバシー"
-    page: "confidentialite"
+  - title: 準備
+    items:
+    - label: ビザ
+      page: preparer/visa
+    - label: 健康
+      page: preparer/sante
+    - label: シーズン
+      page: preparer/meilleure-saison
+    - label: 予算
+      page: preparer/budget
+    - label: お金
+      page: preparer/argent
+    - label: 交通
+      page: preparer/transports
+    - label: 安全
+      page: preparer/securite
+    - label: 持ち物
+      page: preparer/valise
+  - title: 実用情報
+    items:
+    - label: 現地で
+      page: sur-place
+    - label: 耳よりな話
+      page: bons-plans
+    - label: 旅のアイデア
+      page: envies
+  - title: 私たちについて
+    items:
+    - label: 私たちについて
+      page: a-propos
+    - label: 運営者情報
+      page: mentions-legales
+    - label: プライバシー
+      page: confidentialite
 colon: ":"
 important: "重要"
 sources: "出典"
@@ -167,3 +171,5 @@ itin:
   quote_text: "このコースについて、日程と予算に合わせて認可を受けた複数の旅行会社に見積もりを依頼し、交渉して最良の提案をお送りします。無料です。"
   disclaimer: "このモデルコースは目安です。移動時間、国内線、未舗装路の状態は季節で変わります。選んだ旅行会社が調整し、予約前に各区間を確認します。"
 price_note: "料金は目安の幅で、正確な価格ではありません。旅行会社やシーズンによって変わります。"
+hero_service: "無料見積もり：公認の現地旅行会社を比較し、あなたに代わって交渉します。"
+cta_dest: "{name}の見積もりを受け取る"

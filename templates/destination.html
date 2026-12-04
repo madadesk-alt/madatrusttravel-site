@@ -18,6 +18,7 @@
 
 <div class="stack">
 <p class="lead"><strong>{{ t.our_view_title }}</strong> {{ page.verdict }}</p>
+<p class="dest-cta"><a class="btn btn-accent" href="#devis-form-{{ key.split('/')[-1] }}">{{ t.cta_dest | replace('{name}', page.name) }}</a></p>
 {% if page.likes %}
 <div class="two">
 <div class="tip tip-like"><p class="tip-title">{{ t.we_like }}</p><ul>{% for x in page.likes %}<li>{{ x }}</li>{% endfor %}</ul></div>

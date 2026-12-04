@@ -53,6 +53,7 @@ legal_short: "MadaTrust Travel puts you in touch with licensed local agencies. Y
 reviews_placeholder: Verified traveller reviews will appear here after the first trips.
 quote_text: "We ask several licensed agencies for quotes, negotiate, and send you the best offer. Free."
 form:
+  required_note: "Only your name and email are required. The rest helps agencies reply more precisely."
   dates: Travel dates
   dates_ph: e.g. 10 to 20 August
   travellers: Travellers
@@ -82,27 +83,40 @@ form:
   privacy_text: "Your details are only used to prepare your quote. They are shared only with the agencies consulted for your trip, and never sold."
 footer_about: The practical guide to Madagascar, and a negotiated-quote service with licensed local agencies.
 footer_cols:
-  - title: "Plan"
+  - title: Plan
     items:
-      - { label: "Visa", page: preparer/visa }
-      - { label: "Health", page: preparer/sante }
-      - { label: "Seasons", page: preparer/meilleure-saison }
-      - { label: "Budget", page: preparer/budget }
-      - { label: "Money", page: preparer/argent }
-      - { label: "Transport", page: preparer/transports }
-      - { label: "Safety", page: preparer/securite }
-      - { label: "Packing", page: preparer/valise }
-  - title: "Practical"
+    - label: Visa
+      page: preparer/visa
+    - label: Health
+      page: preparer/sante
+    - label: Seasons
+      page: preparer/meilleure-saison
+    - label: Budget
+      page: preparer/budget
+    - label: Money
+      page: preparer/argent
+    - label: Transport
+      page: preparer/transports
+    - label: Safety
+      page: preparer/securite
+    - label: Packing
+      page: preparer/valise
+  - title: Practical
     items:
-      - { label: "FAQ" }
-      - { label: "Glossary" }
-      - { label: "Useful numbers" }
-  - title: "About"
+    - label: On the ground
+      page: sur-place
+    - label: Money-saving tips
+      page: bons-plans
+    - label: Trip ideas
+      page: envies
+  - title: About
     items:
-      - { label: "Our role" }
-      - { label: "Partner agencies" }
-      - { label: "Legal notice", page: mentions-legales }
-      - { label: "Privacy", page: confidentialite }
+    - label: About us
+      page: a-propos
+    - label: Legal notice
+      page: mentions-legales
+    - label: Privacy
+      page: confidentialite
 colon: ":"
 important: Important
 sources: Sources
@@ -117,3 +131,5 @@ itin:
   quote_text: "We ask several licensed agencies to quote for this itinerary, adapted to your dates and budget, negotiate and send you the best offer. Free."
   disclaimer: "This itinerary is an indicative outline: driving times, domestic flights and track conditions vary with the season. The chosen agency adapts it and confirms each stage before booking."
 price_note: "Prices are given as a range, not an exact rate: they vary from one agency to another and with the season."
+hero_service: "Free quote: we compare licensed local agencies and negotiate for you."
+cta_dest: "Get a quote for {name}"

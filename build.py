@@ -103,6 +103,19 @@ def main() -> None:
         env.get_template("root.html").render(), encoding="utf-8"
     )
 
+    # Index de recherche par langue (champ de recherche de l'accueil)
+    import json as _json
+    for code in codes:
+        idx = []
+        for key, versions in pages.items():
+            pg = versions.get(code)
+            if not pg or pg.get("noindex") or key in ("index", "devis", "merci", "mentions-legales", "confidentialite"):
+                continue
+            extra = " ".join(str(x.get("title", "")) + " " + str(x.get("text", "")) for x in (pg.get("sights") or []) if isinstance(x, dict))
+            idx.append({"n": pg.get("name", key), "u": pg["url"], "d": pg.get("description", ""), "k": (pg.get("verdict", "") + " " + extra)[:600]})
+        (OUT / code).mkdir(parents=True, exist_ok=True)
+        (OUT / code / "search.json").write_text(_json.dumps(idx, ensure_ascii=False), encoding="utf-8")
+
     # robots.txt et sitemap.xml
     site = config["site_url"].rstrip("/")
     if config.get("noindex"):

@@ -53,6 +53,7 @@ legal_short: "MadaTrust Travel met en relation avec des agences locales agréée
 reviews_placeholder: Les avis vérifiés de voyageurs apparaîtront ici après les premiers séjours.
 quote_text: "On demande des devis à plusieurs agences agréées, on négocie et on vous envoie la meilleure offre. Gratuit."
 form:
+  required_note: "Seuls le nom et l'email sont obligatoires. Le reste aide les agences à vous répondre plus juste."
   dates: Dates envisagées
   dates_ph: ex. du 10 au 20 août
   travellers: Voyageurs
@@ -82,27 +83,40 @@ form:
   privacy_text: "Vos informations servent uniquement à préparer votre devis. Elles sont transmises aux seules agences consultées pour votre voyage, jamais revendues."
 footer_about: Le guide pratique de Madagascar et un service de devis négociés auprès d'agences locales agréées.
 footer_cols:
-  - title: "Préparer"
+  - title: Préparer
     items:
-      - { label: "Visa", page: preparer/visa }
-      - { label: "Santé", page: preparer/sante }
-      - { label: "Saisons", page: preparer/meilleure-saison }
-      - { label: "Budget", page: preparer/budget }
-      - { label: "Argent", page: preparer/argent }
-      - { label: "Transports", page: preparer/transports }
-      - { label: "Sécurité", page: preparer/securite }
-      - { label: "Valise", page: preparer/valise }
-  - title: "Pratique"
+    - label: Visa
+      page: preparer/visa
+    - label: Santé
+      page: preparer/sante
+    - label: Saisons
+      page: preparer/meilleure-saison
+    - label: Budget
+      page: preparer/budget
+    - label: Argent
+      page: preparer/argent
+    - label: Transports
+      page: preparer/transports
+    - label: Sécurité
+      page: preparer/securite
+    - label: Valise
+      page: preparer/valise
+  - title: Pratique
     items:
-      - { label: "FAQ" }
-      - { label: "Lexique" }
-      - { label: "Numéros utiles" }
-  - title: "À propos"
+    - label: Sur place
+      page: sur-place
+    - label: Bons plans
+      page: bons-plans
+    - label: Envies
+      page: envies
+  - title: À propos
     items:
-      - { label: "Notre rôle" }
-      - { label: "Agences partenaires" }
-      - { label: "Mentions légales", page: mentions-legales }
-      - { label: "Confidentialité", page: confidentialite }
+    - label: Qui sommes-nous
+      page: a-propos
+    - label: Mentions légales
+      page: mentions-legales
+    - label: Confidentialité
+      page: confidentialite
 colon: " :"
 important: Important
 sources: Sources
@@ -117,3 +131,5 @@ itin:
   quote_text: "On demande des devis à plusieurs agences agréées pour cet itinéraire, adapté à vos dates et à votre budget, on négocie et on vous envoie la meilleure offre. Gratuit."
   disclaimer: "Cet itinéraire est une base indicative : temps de route, vols intérieurs et ouverture des pistes varient selon la saison. L'agence retenue l'adapte et confirme chaque étape avant réservation."
 price_note: "Prix donnés en fourchette, pas au tarif exact : ils varient d'une agence à l'autre et selon la saison."
+hero_service: "Devis gratuit : nous comparons les agences locales agréées et négocions pour vous."
+cta_dest: "Recevoir un devis pour {name}"

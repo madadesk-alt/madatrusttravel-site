@@ -17,7 +17,7 @@ nav:
 - key: "sur-place"
   label: "Vor Ort"
 - key: "bons-plans"
-  label: "Insidertipps"
+  label: Spartipps
 cta_short: "Kostenloses Angebot"
 cta_long: "Angebot anfragen"
 cta_band_title: "Ihre Reise zum besten verhandelten Preis"
@@ -93,6 +93,7 @@ legal_short: "MadaTrust Travel bringt Sie mit lizenzierten lokalen Agenturen in 
 reviews_placeholder: "Geprüfte Bewertungen von Reisenden erscheinen hier nach den ersten Reisen."
 quote_text: "Wir holen Angebote mehrerer lizenzierter Agenturen ein, verhandeln und schicken Ihnen das beste Angebot. Kostenlos."
 form:
+  required_note: "Nur Name und E-Mail sind Pflicht. Der Rest hilft den Agenturen, genauer zu antworten."
   dates: "Reisedaten"
   dates_ph: "z. B. 10. bis 20. August"
   travellers: "Reisende"
@@ -122,37 +123,40 @@ form:
   privacy_text: "Ihre Angaben dienen nur der Erstellung Ihres Angebots. Sie werden nur an die für Ihre Reise angefragten Agenturen weitergegeben und nie verkauft."
 footer_about: "Der praktische Reiseführer für Madagaskar und ein Service für verhandelte Angebote lizenzierter lokaler Agenturen."
 footer_cols:
-- title: "Vorbereiten"
-  items:
-  - label: "Visum"
-    page: "preparer/visa"
-  - label: "Gesundheit"
-    page: "preparer/sante"
-  - label: "Reisezeiten"
-    page: "preparer/meilleure-saison"
-  - label: "Budget"
-    page: "preparer/budget"
-  - label: "Geld"
-    page: "preparer/argent"
-  - label: "Verkehrsmittel"
-    page: "preparer/transports"
-  - label: "Sicherheit"
-    page: "preparer/securite"
-  - label: "Packliste"
-    page: "preparer/valise"
-- title: "Praktisches"
-  items:
-  - label: "FAQ"
-  - label: "Glossar"
-  - label: "Wichtige Nummern"
-- title: "Über uns"
-  items:
-  - label: "Unsere Rolle"
-  - label: "Partneragenturen"
-  - label: "Impressum"
-    page: "mentions-legales"
-  - label: "Datenschutz"
-    page: "confidentialite"
+  - title: Vorbereiten
+    items:
+    - label: Visum
+      page: preparer/visa
+    - label: Gesundheit
+      page: preparer/sante
+    - label: Reisezeiten
+      page: preparer/meilleure-saison
+    - label: Budget
+      page: preparer/budget
+    - label: Geld
+      page: preparer/argent
+    - label: Verkehrsmittel
+      page: preparer/transports
+    - label: Sicherheit
+      page: preparer/securite
+    - label: Packliste
+      page: preparer/valise
+  - title: Praktisches
+    items:
+    - label: Vor Ort
+      page: sur-place
+    - label: Spartipps
+      page: bons-plans
+    - label: Reiseideen
+      page: envies
+  - title: Über uns
+    items:
+    - label: Über uns
+      page: a-propos
+    - label: Impressum
+      page: mentions-legales
+    - label: Datenschutz
+      page: confidentialite
 colon: ":"
 important: "Wichtig"
 sources: "Quellen"
@@ -167,3 +171,5 @@ itin:
   quote_text: "Wir holen bei mehreren lizenzierten Agenturen Angebote für diese Route ein, angepasst an Ihre Daten und Ihr Budget, verhandeln und schicken Ihnen das beste Angebot. Kostenlos."
   disclaimer: "Diese Route ist ein Richtwert: Fahrzeiten, Inlandsflüge und Pistenzustand ändern sich mit der Saison. Die gewählte Agentur passt sie an und bestätigt jede Etappe vor der Buchung."
 price_note: "Die Preise sind Spannen, keine exakten Tarife: Sie unterscheiden sich von Agentur zu Agentur und je nach Saison."
+hero_service: "Kostenloses Angebot: Wir vergleichen lizenzierte lokale Agenturen und verhandeln für Sie."
+cta_dest: "Angebot für {name} erhalten"

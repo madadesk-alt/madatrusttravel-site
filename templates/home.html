@@ -6,11 +6,13 @@
 {% if ph %}{% with ph = ph, eager = true, sizes = "(max-width: 1240px) 100vw, 1200px" %}{% include "photo.html" %}{% endwith %}{% endif %}
 <p class="kicker">{{ page.hero.kicker }}</p>
 <h1 class="hero-title">{{ page.hero.title }}</h1>
-<form class="search" role="search" action="#" onsubmit="return false">
+<form class="search" role="search" action="#" data-search="/{{ lang }}/search.json">
 <label class="sr" for="q">{{ t.search_label }}</label>
-<input id="q" type="search" placeholder="{{ page.hero.search_placeholder }}">
+<input id="q" type="search" autocomplete="off" placeholder="{{ page.hero.search_placeholder }}" aria-controls="q-results">
 <button class="btn btn-dark" type="submit">{{ t.search_button }}</button>
+<ul class="search-results" id="q-results" hidden></ul>
 </form>
+<p class="hero-service"><span>{{ t.hero_service }}</span> <a class="btn btn-accent" href="{{ link(lang, 'devis') }}">{{ t.cta_long }}</a></p>
 </div>
 </section>
 
