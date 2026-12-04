@@ -1,0 +1,61 @@
+template: "destination"
+name: "Canale dei Pangalanes"
+title: "Canale dei Pangalanes: laghi, piroghe e Palmarium | MadaTrust"
+description: "Guida pratica del canale dei Pangalanes: navigazione a sud di Tamatave, riserva del Palmarium, villaggi di pescatori, accesso da Manambato."
+favourite: false
+photo_note: "Foto reale in arrivo: piroga sul canale dei Pangalanes"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "L'Est"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "I Pangalanes al miglior prezzo"
+verdict: "Una serie di laghi, lagune e fiumi collegati da canali lungo la costa Est, a sud di Tamatave. Vi spostate in barca tra villaggi di pescatori e spiagge di lago. Una pausa tranquilla, facile da aggiungere dopo Andasibe."
+likes:
+- "I lemuri del Palmarium, in riva all'acqua"
+- "La vita dei pescatori vista dalla barca"
+dislikes:
+- "La pioggia, frequente sulla costa Est"
+- "Una sola notte non basta: prevedetene due"
+sights:
+- name: "Il Palmarium (Ankanin'ny Nofy)"
+  must: true
+  text: "Riserva privata sul lago Ampitabe. Lemuri abituati ai visitatori vivono in semilibertà tra palme, orchidee e piante carnivore."
+- name: "La navigazione sul canale"
+  must: true
+  text: "Il tragitto in barca fa parte della visita: piroghe, reti da pesca, villaggi e foresta sulle rive."
+- name: "I laghi Rasoabe e Ampitabe"
+  text: "Grandi laghi con spiagge di sabbia tra l'oceano e la foresta, per fare il bagno e riposare."
+tips:
+- kind: "bonplan"
+  text: "Combinate Andasibe e i Pangalanes: la RN2 li collega."
+- kind: "avoid"
+  text: "Arrivare tardi a Manambato: l'ultima barca per gli hotel parte spesso prima del buio."
+getting_there:
+- how: "Da Andasibe o Tamatave"
+  text: "su strada fino al villaggio di Manambato, poi circa un'ora di barca fino agli hotel del lago Ampitabe."
+- how: "Da Tamatave"
+  text: "partono barche anche dal porto fluviale della città. Il Palmarium si trova una sessantina di chilometri più a sud."
+facts:
+- label: "Quanti giorni"
+  value: "2 notti"
+- label: "Periodo migliore"
+  value: "Da aprile a novembre, fuori dalle forti piogge"
+- label: "Accesso"
+  value: "Ultimo tratto solo in barca"
+related:
+- "destinations/andasibe"
+- "destinations/sainte-marie"
+faq:
+- q: "Il Palmarium è uno zoo?"
+  a: "No. È una riserva privata dove i lemuri circolano liberamente. Alcuni sono molto abituati ai visitatori."
+- q: "Bisogna prenotare la barca?"
+  a: "Sì. Hotel e agenzie organizzano il trasferimento da Manambato o da Tamatave."
+sources:
+- name: "Routard: Le Palmarium (Ankanin'ny Nofy)"
+  url: "https://www.routard.com/guide_voyage_lieu/8951-le_palmarium_(ankanin_ny_nofy).htm"
+- name: "Fairmoove: il canale dei Pangalanes"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/est-mada/canal-pangalanes"

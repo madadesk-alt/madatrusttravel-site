@@ -1,0 +1,64 @@
+template: "destination"
+name: "Ranomafana"
+title: "Parc national de Ranomafana : forêt humide et lémuriens | MadaTrust"
+description: "Guide pratique de Ranomafana : forêt humide classée par l'UNESCO, hapalémurs dorés, balades de nuit, sources chaudes, à 65 km de Fianarantsoa."
+favourite: false
+photo_note: "Photo réelle à fournir : forêt de Ranomafana et rivière"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Ranomafana au meilleur prix"
+verdict: "Une forêt humide de montagne sur la RN7, entre les Hautes Terres et la côte Est. Le parc existe depuis 1991, après la découverte de l'hapalémur doré en 1986. Une douzaine d'espèces de lémuriens y vivent. Les sentiers sont raides et souvent boueux, et la faune est au rendez-vous."
+likes:
+- "Les hapalémurs dans les bambous"
+- "La balade de nuit à la recherche des caméléons"
+- "Le bain dans les sources chaudes du village"
+dislikes:
+- "La pluie, fréquente toute l'année"
+- "Des sentiers en pente, glissants"
+sights:
+- name: "La forêt de Ranomafana"
+  must: true
+  text: "Lémuriens, oiseaux, grenouilles et orchidées, sur des circuits de quelques heures à une journée. Le parc fait partie des Forêts humides de l'Atsinanana, classées par l'UNESCO en 2007."
+- name: "Les hapalémurs"
+  must: true
+  text: "Trois espèces de lémuriens des bambous vivent ici, dont l'hapalémur doré, découvert à Ranomafana."
+- name: "La balade de nuit"
+  text: "Caméléons, microcèbes et grenouilles, à la lampe, avec un guide."
+- name: "Les sources chaudes"
+  text: "Ranomafana veut dire « eau chaude ». Le village a une piscine alimentée par les sources."
+tips:
+- kind: "bonplan"
+  text: "Restez deux nuits : vous avez une matinée complète dans la forêt et une balade de nuit."
+- kind: "avoid"
+  text: "Venir sans chaussures de marche ni vêtement de pluie."
+getting_there:
+- how: "Depuis Fianarantsoa"
+  text: "65 km vers le nord-est, environ 2 heures de route."
+- how: "Depuis Antsirabe"
+  text: "par la RN7 puis la route de Ranomafana, environ 7 heures."
+facts:
+- label: "Combien de jours"
+  value: "2 nuits"
+- label: "Meilleure période"
+  value: "Toute l'année ; pluie fréquente"
+- label: "Guide"
+  value: "Obligatoire dans le parc"
+related:
+- "destinations/antsirabe"
+- "destinations/ambalavao"
+faq:
+- q: "Ranomafana ou Andasibe ?"
+  a: "Les deux sont des forêts humides. Andasibe est proche de Tana et connue pour l'indri. Ranomafana se trouve sur la RN7 et abrite les hapalémurs. Sur un circuit RN7, choisissez Ranomafana."
+- q: "Est-on sûr de voir l'hapalémur doré ?"
+  a: "Non. Les guides savent où chercher et les chances sont réelles, mais l'espèce reste rare."
+sources:
+- name: "Wikipedia : Ranomafana National Park (1991, UNESCO, 65 km)"
+  url: "https://en.wikipedia.org/wiki/Ranomafana_National_Park"
+- name: "Stony Brook University, Centre ValBio : le parc de Ranomafana"
+  url: "https://www.stonybrook.edu/commcms/centre-valbio/visitcvb/visitingcvb/rnfPark.php"

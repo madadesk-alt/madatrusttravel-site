@@ -1,0 +1,62 @@
+template: "destination"
+name: "Masoala"
+title: "Parque nacional de Masoala: selva tropical y bahía de Antongil | MadaTrust"
+description: "Guía práctica de Masoala: bosque primario, vari rojo, ballenas en la bahía de Antongil, acceso en avión y luego en barco desde Maroantsetra."
+favourite: false
+photo_note: "Foto real próximamente: bosque de Masoala junto al mar"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinos"
+  page: "destinations"
+- name: "El Este"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Masoala al mejor precio"
+verdict: "El mayor parque nacional de Madagascar cubre casi toda una península del noreste. El bosque primario baja hasta el mar. Ninguna carretera entra en él: llega en avión a Maroantsetra y luego en barco. Masoala pide tiempo y presupuesto, y recompensa a quien ama el bosque."
+likes:
+- "El bosque que toca el mar"
+- "El vari rojo, que solo se ve aquí"
+- "Las ballenas de julio a septiembre durante la travesía"
+dislikes:
+- "Una de las regiones más lluviosas de la isla"
+- "Un acceso largo y caro, que depende del mar"
+sights:
+- name: "El bosque primario"
+  must: true
+  text: "Senderos empinados, arroyos que vadear, palmeras, orquídeas y helechos. Se busca el vari rojo, endémico de la península."
+- name: "Nosy Mangabe"
+  text: "Una isla boscosa de la bahía de Antongil, parte del parque, a una corta travesía de Maroantsetra."
+- name: "Las ballenas de la bahía de Antongil"
+  must: true
+  text: "De julio a septiembre, las ballenas jorobadas entran en la bahía para dar a luz. Puede verlas desde la costa y durante los traslados en barco."
+tips:
+- kind: "bonplan"
+  text: "Salga de Maroantsetra temprano por la mañana: el mar está más tranquilo."
+- kind: "avoid"
+  text: "Venir en la temporada de ciclones, de enero a marzo."
+getting_there:
+- how: "En avión"
+  text: "vuelo nacional hasta Maroantsetra, puerta de entrada al parque."
+- how: "En barco"
+  text: "de 2 a 3 horas de travesía por la bahía de Antongil desde Maroantsetra, según el mar. Los lodges organizan los traslados: resérvelos con antelación."
+facts:
+- label: "Cuántos días"
+  value: "3 a 4 noches, más Maroantsetra"
+- label: "Mejor época"
+  value: "De septiembre a diciembre, el periodo menos lluvioso"
+- label: "Guía"
+  value: "Obligatorio en el parque"
+related:
+- "destinations/sainte-marie"
+- "preparer/meilleure-saison"
+faq:
+- q: "¿Se puede llegar a Masoala por carretera?"
+  a: "No. Ninguna carretera entra en el parque. Se llega a Maroantsetra en avión y luego al parque en barco, o a pie en un largo trekking."
+- q: "¿Es Masoala adecuado para un primer viaje?"
+  a: "Mejor para un segundo. El parque exige varios días, traslados que dependen del tiempo y buena forma física para los senderos."
+sources:
+- name: "Wikipedia: Masoala National Park (temporada, acceso en barco)"
+  url: "https://en.wikipedia.org/wiki/Masoala_National_Park"
+- name: "Lonely Planet: Parc National de Masoala (ballenas, temporada)"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/parc-national-de-masoala/a/poi-sig/1521721/355367"

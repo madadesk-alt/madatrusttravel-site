@@ -1,0 +1,62 @@
+template: "destination"
+name: "Ankarafantsika"
+title: "Parque nacional de Ankarafantsika: sifakas y lago Ravelobe | MadaTrust"
+description: "Guía práctica de Ankarafantsika: bosque seco, sifakas de Coquerel, lago Ravelobe y sus cocodrilos, en la RN4 a dos horas de Mahajanga."
+favourite: false
+photo_note: "Foto real próximamente: sifaka de Coquerel"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinos"
+  page: "destinations"
+- name: "El Noroeste"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Ankarafantsika al mejor precio"
+verdict: "Un bosque seco atravesado por la RN4, a dos horas de Mahajanga. Los sifakas de Coquerel viven cerca de la estación de Ampijoroa, donde empiezan los senderos. El lago Ravelobe atrae aves acuáticas y cocodrilos. Una parada sencilla en la carretera del noroeste."
+likes:
+- "Los sifakas cerca de los senderos"
+- "La salida en barco por el lago Ravelobe"
+- "Un acceso fácil por carretera en buen estado"
+dislikes:
+- "El calor de abril a octubre"
+- "Los mosquitos cerca del lago"
+sights:
+- name: "Los senderos de Ampijoroa"
+  must: true
+  text: "Bosque seco, baobabs, lémures y camaleones en circuitos fáciles desde la estación forestal."
+- name: "El lago Ravelobe"
+  must: true
+  text: "Un paseo en barco para acercarse a las aves acuáticas y observar los cocodrilos del Nilo."
+- name: "El paseo nocturno"
+  text: "Microcebos, camaleones y gecos en el límite del parque, con un guía."
+tips:
+- kind: "bonplan"
+  text: "Camine temprano por la mañana: los animales están activos y el aire es más fresco."
+- kind: "avoid"
+  text: "Ir sin sombrero ni protector solar: el calor es fuerte en la estación seca."
+getting_there:
+- how: "Desde Mahajanga"
+  text: "por la RN4, unos 115 km y 2 horas de carretera asfaltada."
+- how: "Desde Antananarivo"
+  text: "unos 450 km por la RN4, un día de viaje."
+facts:
+- label: "Cuántos días"
+  value: "1 noche"
+- label: "Mejor época"
+  value: "De mayo a noviembre (estación seca)"
+- label: "Guía"
+  value: "Obligatorio en el parque"
+related:
+- "destinations/mahajanga"
+- "destinations/andasibe"
+faq:
+- q: "¿Se puede dormir en el parque?"
+  a: "Sí. La estación de Ampijoroa tiene bungalós y un camping."
+- q: "¿Hace falta una noche allí?"
+  a: "Le permite hacer el paseo nocturno y caminar al amanecer, los mejores momentos para la fauna."
+sources:
+- name: "WildMadagascar: Ankarafantsika (distancias, calor)"
+  url: "https://wildmadagascar.org/conservation/parks/Ankarafantsika.html"
+- name: "Rough Guides: Parc National d'Ankarafantsika"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/western-madagascar/parc-national-dankaranfantsika"

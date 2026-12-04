@@ -1,0 +1,63 @@
+template: "destination"
+name: "Antananarivo"
+title: "Antananarivo (Tana): what to see in the capital | MadaTrust"
+description: "Practical guide to Antananarivo: the Queen's Palace, the Royal Hill of Ambohimanga, Analakely market, Lemurs' Park, and tips for getting around."
+favourite: false
+photo_note: "Real photo to come: Tana seen from the upper town"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The Highlands"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Antananarivo at the best price"
+verdict: "The capital spreads over hills between 1,250 and 1,400 m. Most trips start and end here. One day covers the upper town, a market and Ambohimanga. The rest of the time, you head out to the regions."
+likes:
+- "The view from the Queen's Palace"
+- "The Royal Hill of Ambohimanga"
+dislikes:
+- "Traffic jams, morning and evening"
+- "Pickpockets in markets and crowds"
+sights:
+- name: "The Queen's Palace (Rova of Manjakamiadana)"
+  must: true
+  text: "It overlooks the city from the highest hill. A fire ravaged it in 1995. The visit is with a guide."
+- name: "The Royal Hill of Ambohimanga"
+  must: true
+  text: "24 km north-east, the former fortified royal city has been a UNESCO World Heritage Site since 2001. Malagasy people still come here on pilgrimage."
+- name: "Analakely market"
+  text: "In the heart of the lower town: spices, fruit, clothes, street food. Keep your belongings close."
+- name: "Lemurs' Park"
+  text: "A 5-hectare private botanical park, 22 km south-west on the RN1. Several lemur species live there freely. Handy on your arrival or departure day."
+tips:
+- kind: "bonplan"
+  text: "Keep Ambohimanga for your last day: the drive is short and you avoid the centre."
+- kind: "avoid"
+  text: "Crossing town at rush hour to catch a flight."
+getting_there:
+- how: "By air"
+  text: "Ivato international airport lies about ten kilometres from the centre. Allow plenty of time for the drive."
+facts:
+- label: "How long to stay"
+  value: "1 to 2 nights"
+- label: "Best time"
+  value: "All year; cool nights from June to August"
+- label: "Altitude"
+  value: "1,250 to 1,400 m"
+related:
+- "destinations/andasibe"
+- "destinations/antsirabe"
+faq:
+- q: "Should you spend time in Tana?"
+  a: "One day covers the upper town and Ambohimanga. It also gives you a buffer before a domestic flight or your flight home."
+- q: "Is Tana safe?"
+  a: "The main risk is bag snatching. Avoid walking alone at night, leave valuables at the hotel and take a taxi in the evening."
+sources:
+- name: "UNESCO: Royal Hill of Ambohimanga"
+  url: "https://whc.unesco.org/en/list/950"
+- name: "Wikipedia: Lemurs' Park (22 km, 5 ha)"
+  url: "https://en.wikipedia.org/wiki/Lemurs%27_Park"
+- name: "Lonely Planet: the Rova (guide compulsory)"
+  url: "https://www.lonelyplanet.fr/poi/rova"

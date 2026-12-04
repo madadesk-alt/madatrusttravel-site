@@ -1,0 +1,62 @@
+template: "destination"
+name: "Ankarana"
+title: "Parco nazionale dell'Ankarana: tsingy, grotte e lemuri | MadaTrust"
+description: "Guida pratica dell'Ankarana: tsingy, ponti sospesi, grotte, lemuri, stagione migliore e come arrivare da Diego-Suarez sulla RN6."
+favourite: false
+photo_note: "Foto reale in arrivo: tsingy grigi dell'Ankarana"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "Il Nord"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "L'Ankarana al miglior prezzo"
+verdict: "Un massiccio calcareo del Nord, a due o tre ore di strada da Diego-Suarez. Camminate tra tsingy grigi, grotte e foresta secca, con buone probabilità di incontrare lemuri. Gli tsingy dell'Ankarana sono più facili da raggiungere di quelli del Bemaraha, e la RN6 vi porta fin lì."
+likes:
+- "I ponti sospesi sopra gli tsingy"
+- "I lemuri nella foresta secca"
+- "La strada asfaltata da Diego"
+dislikes:
+- "Il caldo di marzo e aprile"
+- "Una parte del parco chiusa nella stagione delle piogge"
+sights:
+- name: "Gli tsingy e i ponti sospesi"
+  must: true
+  text: "Guglie di calcare grigio, passerelle e punti panoramici sul massiccio. Calcolate mezza giornata con la guida."
+- name: "Le grotte"
+  text: "Il massiccio nasconde una vasta rete di grotte e fiumi sotterranei. Alcune sono sacre per gli Antakarana: seguite le indicazioni della guida."
+- name: "La foresta secca"
+  must: true
+  text: "Lemuri coronati, camaleonti e uccelli lungo i sentieri che portano agli tsingy."
+tips:
+- kind: "bonplan"
+  text: "Dormite vicino all'ingresso di Mahamasina: partite presto, prima del caldo."
+- kind: "avoid"
+  text: "Venire nella stagione delle piogge senza verificare quali percorsi sono aperti."
+getting_there:
+- how: "Da Diego-Suarez"
+  text: "sulla RN6 verso sud. Circa 108 km e 2-3 ore fino all'ingresso di Mahamasina."
+- how: "Da Ambilobe"
+  text: "una trentina di chilometri verso nord sulla RN6."
+facts:
+- label: "Quanti giorni"
+  value: "1-2 notti"
+- label: "Periodo migliore"
+  value: "Fine aprile - novembre (stagione secca)"
+- label: "Guida"
+  value: "Obbligatoria nel parco"
+related:
+- "destinations/diego-suarez"
+- "destinations/tsingy-de-bemaraha"
+faq:
+- q: "Si può visitare l'Ankarana in giornata da Diego?"
+  a: "Sì, ma passate 4-6 ore in strada tra andata e ritorno. Una notte a Mahamasina vi lascia il tempo per due percorsi."
+- q: "Ankarana o Tsingy de Bemaraha?"
+  a: "L'Ankarana si raggiunge su strada asfaltata e si combina con Diego e Nosy Be. I Grandi Tsingy del Bemaraha sono più alti e spettacolari, ma richiedono lunghe piste e si visitano solo nella stagione secca."
+sources:
+- name: "WildMadagascar: Ankarana (distanza, stagione)"
+  url: "https://www.wildmadagascar.org/conservation/parks/Ankarana.html"
+- name: "Wikipedia: Ankarana Special Reserve (ingresso di Mahamasina, RN6)"
+  url: "https://en.wikipedia.org/wiki/Ankarana_Reserve"

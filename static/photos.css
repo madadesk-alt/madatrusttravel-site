@@ -67,3 +67,10 @@
 .legal-body > div + div { margin-top: 12px; }
 .legal-body .bullets { margin-bottom: 8px; }
 .quote-form .consent a { color: inherit; text-decoration: underline; }
+/* Page Destinations : accès rapide aux régions */
+.region-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.region-jump a { font-family: var(--cond); font-weight: 700; text-transform: uppercase; text-decoration: none; color: var(--forest); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; background: #fff; }
+.region-jump a:hover { border-color: var(--forest); }
+.region-block { scroll-margin-top: 90px; }
+.region-text { max-width: 760px; margin: -6px 0 18px; }
+.regions-all { margin-top: 18px; }

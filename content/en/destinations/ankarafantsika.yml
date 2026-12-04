@@ -1,0 +1,62 @@
+template: "destination"
+name: "Ankarafantsika"
+title: "Ankarafantsika National Park: sifakas and Lake Ravelobe | MadaTrust"
+description: "Practical guide to Ankarafantsika: dry forest, Coquerel's sifakas, Lake Ravelobe and its crocodiles, on the RN4 two hours from Mahajanga."
+favourite: false
+photo_note: "Real photo to come: Coquerel's sifaka"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The North-West"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Ankarafantsika at the best price"
+verdict: "A dry forest crossed by the RN4, two hours from Mahajanga. Coquerel's sifakas live near the Ampijoroa station, where the trails start. Lake Ravelobe draws waterbirds and crocodiles. An easy stop on the north-west road."
+likes:
+- "Sifakas close to the trails"
+- "The boat trip on Lake Ravelobe"
+- "Easy access on a good road"
+dislikes:
+- "The heat from April to October"
+- "Mosquitoes near the lake"
+sights:
+- name: "The Ampijoroa trails"
+  must: true
+  text: "Dry forest, baobabs, lemurs and chameleons on easy trails from the forest station."
+- name: "Lake Ravelobe"
+  must: true
+  text: "A boat ride to get close to waterbirds and watch Nile crocodiles."
+- name: "The night walk"
+  text: "Mouse lemurs, chameleons and geckos at the edge of the park, with a guide."
+tips:
+- kind: "bonplan"
+  text: "Walk early in the morning, when animals are active and the air is cooler."
+- kind: "avoid"
+  text: "Going without a hat or sunscreen: the heat is strong in the dry season."
+getting_there:
+- how: "From Mahajanga"
+  text: "on the RN4, about 115 km and 2 hours on a paved road."
+- how: "From Antananarivo"
+  text: "about 450 km on the RN4, a full day's drive."
+facts:
+- label: "How long to stay"
+  value: "1 night"
+- label: "Best time"
+  value: "May to November (dry season)"
+- label: "Guide"
+  value: "Compulsory in the park"
+related:
+- "destinations/mahajanga"
+- "destinations/andasibe"
+faq:
+- q: "Can you sleep in the park?"
+  a: "Yes. The Ampijoroa station has bungalows and a campsite."
+- q: "Do you need a night there?"
+  a: "It lets you do the night walk and walk early in the morning, the best times for wildlife."
+sources:
+- name: "WildMadagascar: Ankarafantsika (distances, heat)"
+  url: "https://wildmadagascar.org/conservation/parks/Ankarafantsika.html"
+- name: "Rough Guides: Parc National d'Ankarafantsika"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/western-madagascar/parc-national-dankaranfantsika"

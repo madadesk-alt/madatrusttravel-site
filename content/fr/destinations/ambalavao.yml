@@ -1,0 +1,64 @@
+template: "destination"
+name: "Ambalavao"
+title: "Ambalavao : marché aux zébus, papier antemoro et réserve d'Anja | MadaTrust"
+description: "Guide pratique d'Ambalavao : marché aux zébus, papier antemoro, réserve communautaire d'Anja et ses makis, sur la RN7 au sud de Fianarantsoa."
+favourite: false
+photo_note: "Photo réelle à fournir : marché aux zébus d'Ambalavao"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Ambalavao au meilleur prix"
+verdict: "Une petite ville betsileo de la RN7, à 56 km au sud de Fianarantsoa. Vous y venez pour le marché aux zébus, l'un des plus grands du pays, et pour l'atelier de papier antemoro. À 13 km, la réserve d'Anja offre des makis à quelques mètres, au pied de grands blocs de granite."
+likes:
+- "Les makis d'Anja"
+- "Le marché aux zébus"
+- "Le papier antemoro, fabriqué devant vous"
+dislikes:
+- "Le marché ne se tient que certains jours"
+- "Les nuits fraîches en hiver austral"
+sights:
+- name: "Le marché aux zébus"
+  must: true
+  text: "Des centaines de zébus arrivent à pied des régions voisines. Le marché a lieu en milieu de semaine, le matin : faites confirmer le jour par votre agence."
+- name: "L'atelier de papier antemoro"
+  text: "Papier fait à la main à partir d'écorce, décoré de fleurs séchées. L'atelier se visite au centre-ville."
+- name: "La réserve d'Anja"
+  must: true
+  text: "Réserve gérée par les villageois depuis la fin des années 1990. Les makis vivent dans la forêt au pied de trois grands rochers. Les recettes financent des projets du village."
+tips:
+- kind: "bonplan"
+  text: "Placez votre passage un jour de marché, puis allez à Anja l'après-midi."
+- kind: "avoid"
+  text: "Photographier les vendeurs de zébus sans leur demander."
+getting_there:
+- how: "Depuis Fianarantsoa"
+  text: "par la RN7 vers le sud, 56 km, 1 h 30 à 2 heures."
+- how: "Vers l'Isalo"
+  text: "la RN7 continue vers Ihosy et Ranohira. Le massif de l'Andringitra et la vallée de Tsaranoro se trouvent aussi à proximité."
+facts:
+- label: "Combien de jours"
+  value: "Une étape ou 1 nuit"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Anja"
+  value: "À 13 km au sud de la ville"
+related:
+- "destinations/ranomafana"
+- "destinations/isalo"
+faq:
+- q: "Quel jour se tient le marché aux zébus ?"
+  a: "Les sources citent le mercredi, et parfois aussi le jeudi matin. Faites confirmer par votre agence avant de fixer le programme."
+- q: "Anja vaut-il le détour ?"
+  a: "Oui, si vous ne passez pas par Berenty : c'est l'endroit le plus simple de la RN7 pour voir des makis de près."
+sources:
+- name: "Wikipedia : Ambalavao (marché, papier, Anja à 13 km)"
+  url: "https://en.wikipedia.org/wiki/Ambalavao"
+- name: "Routard : site écotouristique d'Anja"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja"
+- name: "Fairmoove : marché aux zébus d'Ambalavao"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus"

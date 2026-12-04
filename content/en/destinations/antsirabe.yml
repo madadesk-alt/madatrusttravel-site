@@ -1,0 +1,64 @@
+template: "destination"
+name: "Antsirabe"
+title: "Antsirabe: rickshaws, volcanic lakes and craftspeople | MadaTrust"
+description: "Practical guide to Antsirabe: highland spa town, pousse-pousse rickshaws, Lakes Tritriva and Andraikiba, workshops, 170 km from Tana on the RN7."
+favourite: false
+photo_note: "Real photo to come: colourful pousse-pousse in Antsirabe"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The Highlands"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Antsirabe at the best price"
+verdict: "A highland spa town at 1,500 m, on the RN7. Colourful pousse-pousse rickshaws take the place of taxis. You make it your first stop on the way south, with crater lakes and craft workshops."
+likes:
+- "A tour of town by pousse-pousse"
+- "Lake Tritriva, inside a crater"
+- "Zebu-horn and miniature workshops"
+dislikes:
+- "Cold nights from June to August"
+- "Pushy sellers in the centre"
+sights:
+- name: "Lake Tritriva"
+  must: true
+  text: "A dark-water crater lake 15 km from town. A path circles it along the rim."
+- name: "Lake Andraikiba"
+  text: "Bigger and closer, 7 km away. A spot for walks and picnics."
+- name: "Town by pousse-pousse"
+  must: true
+  text: "Antsirabe has thousands of rickshaws. A tour takes you to the station, the market, the thermal baths and the workshops."
+- name: "Craft workshops"
+  text: "Zebu-horn objects, miniatures in recycled metal, embroidery: you watch the work and buy on site."
+tips:
+- kind: "bonplan"
+  text: "Agree the rickshaw fare before you get in."
+- kind: "avoid"
+  text: "Forgetting a warm jacket: highland evenings are cold."
+getting_there:
+- how: "From Tana"
+  text: "south on the RN7, about 170 km and 4 hours."
+- how: "Heading south"
+  text: "the RN7 continues to Ambositra, Ranomafana and Fianarantsoa."
+facts:
+- label: "How long to stay"
+  value: "1 night"
+- label: "Best time"
+  value: "April to November"
+- label: "Altitude"
+  value: "About 1,500 m"
+related:
+- "destinations/ranomafana"
+- "itineraires/10-jours"
+faq:
+- q: "Should you stop in Antsirabe?"
+  a: "On the RN7, yes: it splits the drive between Tana and Ranomafana, too long for a single day."
+- q: "How long for the lakes?"
+  a: "Half a day for Tritriva and Andraikiba together."
+sources:
+- name: "Wikipedia: Antsirabe (lakes, RN7, rickshaws)"
+  url: "https://en.wikipedia.org/wiki/Antsirabe"
+- name: "Fairmoove: Antsirabe (170 km, 1,500 m)"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau"

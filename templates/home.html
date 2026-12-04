@@ -35,12 +35,13 @@
 </ul></div>
 {% endfor %}
 </div>
+{% if page.regions.all_label and link(lang, 'destinations') %}<p class="regions-all"><a class="card-more" href="{{ link(lang, 'destinations') }}">{{ page.regions.all_label }} →</a></p>{% endif %}
 </div>
 <aside class="box split-side">
 <p class="box-title">{{ page.prep.title }}</p>
 <ul class="plain rows">
 {% for p in page.prep['items'] %}
-<li><span>{% if p.page and link(lang, p.page) %}<a href="{{ link(lang, p.page) }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>{% if p.verified %}<span class="small muted">{{ t.verified_on }} {{ p.verified }}</span>{% endif %}</li>
+<li><span>{% if p.page and link(lang, p.page) %}<a href="{{ link(lang, p.page) }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>{% if p.verified and "[" not in p.verified %}<span class="small muted">{{ t.verified_on }} {{ p.verified }}</span>{% endif %}</li>
 {% endfor %}
 </ul>
 </aside>

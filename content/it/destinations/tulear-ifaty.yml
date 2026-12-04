@@ -1,0 +1,66 @@
+template: "destination"
+name: "Tuléar e Ifaty"
+title: "Tuléar e Ifaty: foresta spinosa, laguna e Anakao | MadaTrust"
+description: "Guida pratica di Tuléar e Ifaty: foresta spinosa di Reniala, laguna, immersioni, escursione ad Anakao e Nosy Ve, alla fine della RN7."
+favourite: false
+photo_note: "Foto reale in arrivo: baobab nella foresta spinosa di Reniala"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "Il Sud"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Tuléar e Ifaty al miglior prezzo"
+verdict: "La RN7 finisce a Tuléar, sul canale del Mozambico. Quasi tutti proseguono verso Ifaty, mezz'ora più a nord, per la spiaggia, la laguna e la foresta spinosa. Qui chiudete un viaggio sulla RN7, al sole."
+likes:
+- "I baobab e le piante spinose di Reniala"
+- "Lo snorkeling nella laguna"
+- "Un clima secco"
+dislikes:
+- "Tuléar in sé, poco piacevole da visitare"
+- "Una foresta spinosa minacciata, ridotta a pochi lotti"
+sights:
+- name: "La riserva di Reniala"
+  must: true
+  text: "Foresta spinosa protetta vicino a Ifaty, con baobab antichissimi. Due percorsi, di circa un'ora e di quasi due ore. Al mattino presto vedete uccelli rari."
+- name: "La laguna di Ifaty"
+  text: "Barriera vicina alla spiaggia, snorkeling, immersioni e uscite in piroga con i pescatori vezo."
+- name: "Anakao e Nosy Ve"
+  must: true
+  text: "Villaggio di pescatori vezo una cinquantina di chilometri a sud di Tuléar, raggiungibile in barca. Di fronte, l'isolotto di Nosy Ve ospita colonie di uccelli marini."
+tips:
+- kind: "bonplan"
+  text: "Visitate Reniala all'alba: fa fresco e gli uccelli sono attivi."
+- kind: "avoid"
+  text: "Pianificare Anakao su strada: la pista è pessima, la barca è più veloce."
+getting_there:
+- how: "Dall'Isalo"
+  text: "sulla RN7 verso sud, circa 240 km e 5-6 ore fino a Tuléar."
+- how: "Da Tuléar a Ifaty"
+  text: "27 km di strada asfaltata verso nord, mezz'ora."
+- how: "In aereo"
+  text: "voli da Antananarivo per Tuléar."
+facts:
+- label: "Quanti giorni"
+  value: "2-3 notti"
+- label: "Periodo migliore"
+  value: "Da aprile a novembre; clima secco tutto l'anno"
+- label: "Per chi"
+  value: "Fine di un viaggio sulla RN7, mare e natura"
+related:
+- "destinations/isalo"
+- "itineraires/10-jours"
+faq:
+- q: "Ifaty o Anakao?"
+  a: "Ifaty si raggiunge in auto e ha più hotel. Anakao, raggiungibile in barca, è più tranquilla e isolata."
+- q: "Quanto tempo per Reniala?"
+  a: "Da una a due ore secondo il percorso, con una guida della riserva."
+sources:
+- name: "Lonely Planet: Reniala Nature Reserve (percorsi)"
+  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404"
+- name: "Audley Travel: Anakao"
+  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
+- name: "Road Trip Africa: Tuléar, Ifaty (distanze)"
+  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"

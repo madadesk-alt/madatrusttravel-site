@@ -1,0 +1,63 @@
+template: "destination"
+name: "Antananarivo"
+title: "Antananarivo (Tana): qué ver en la capital | MadaTrust"
+description: "Guía práctica de Antananarivo: palacio de la Reina, colina real de Ambohimanga, mercado de Analakely, Lemurs' Park y consejos para moverse."
+favourite: false
+photo_note: "Foto real próximamente: Tana vista desde la ciudad alta"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinos"
+  page: "destinations"
+- name: "Las Tierras Altas"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Antananarivo al mejor precio"
+verdict: "La capital se extiende sobre colinas, entre 1.250 y 1.400 m de altitud. Casi todos los viajes empiezan y terminan aquí. Un día basta para la ciudad alta, un mercado y Ambohimanga. El resto del tiempo, usted sale hacia las regiones."
+likes:
+- "La vista desde el palacio de la Reina"
+- "La colina real de Ambohimanga"
+dislikes:
+- "Los atascos, mañana y tarde"
+- "Los carteristas en mercados y multitudes"
+sights:
+- name: "El palacio de la Reina (Rova de Manjakamiadana)"
+  must: true
+  text: "Domina la ciudad desde la colina más alta. Un incendio lo arrasó en 1995. La visita se hace con guía."
+- name: "La colina real de Ambohimanga"
+  must: true
+  text: "A 24 km al noreste, la antigua ciudad real fortificada es Patrimonio Mundial de la UNESCO desde 2001. Los malgaches todavía acuden en peregrinación."
+- name: "El mercado de Analakely"
+  text: "En el corazón de la ciudad baja: especias, fruta, ropa, comida callejera. Lleve sus cosas cerca."
+- name: "Lemurs' Park"
+  text: "Parque botánico privado de 5 hectáreas, a 22 km al suroeste por la RN1. Varias especies de lémures viven en libertad. Práctico el día de llegada o de salida."
+tips:
+- kind: "bonplan"
+  text: "Deje Ambohimanga para su último día: el trayecto es corto y evita el centro."
+- kind: "avoid"
+  text: "Cruzar la ciudad en hora punta para tomar un vuelo."
+getting_there:
+- how: "En avión"
+  text: "el aeropuerto internacional de Ivato está a unos diez kilómetros del centro. Calcule tiempo de sobra para el trayecto."
+facts:
+- label: "Cuántos días"
+  value: "1 a 2 noches"
+- label: "Mejor época"
+  value: "Todo el año; noches frescas de junio a agosto"
+- label: "Altitud"
+  value: "1.250 a 1.400 m"
+related:
+- "destinations/andasibe"
+- "destinations/antsirabe"
+faq:
+- q: "¿Merece la pena quedarse en Tana?"
+  a: "Un día basta para la ciudad alta y Ambohimanga. También le sirve de margen antes de un vuelo nacional o del vuelo de regreso."
+- q: "¿Es segura Tana?"
+  a: "El principal riesgo es el tirón. Evite caminar solo de noche, deje los objetos de valor en el hotel y muévase en taxi por la noche."
+sources:
+- name: "UNESCO: Colina real de Ambohimanga"
+  url: "https://whc.unesco.org/es/list/950"
+- name: "Wikipedia: Lemurs' Park (22 km, 5 ha)"
+  url: "https://en.wikipedia.org/wiki/Lemurs%27_Park"
+- name: "Lonely Planet: el Rova (guía obligatorio)"
+  url: "https://www.lonelyplanet.fr/poi/rova"

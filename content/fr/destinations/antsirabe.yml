@@ -1,0 +1,64 @@
+template: "destination"
+name: "Antsirabe"
+title: "Antsirabe : pousse-pousse, lacs volcaniques et artisans | MadaTrust"
+description: "Guide pratique d'Antsirabe : ville d'eau des Hautes Terres, pousse-pousse, lacs Tritriva et Andraikiba, artisans, à 170 km de Tana sur la RN7."
+favourite: false
+photo_note: "Photo réelle à fournir : pousse-pousse colorés d'Antsirabe"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Antsirabe au meilleur prix"
+verdict: "Une ville d'eau des Hautes Terres, à 1 500 m d'altitude, sur la RN7. Les pousse-pousse colorés y remplacent les taxis. Vous y faites la première étape de la descente vers le sud, avec les lacs de cratère et les ateliers d'artisans."
+likes:
+- "Le tour de la ville en pousse-pousse"
+- "Le lac Tritriva, dans un cratère"
+- "Les ateliers de corne de zébu et de miniatures"
+dislikes:
+- "Les nuits froides de juin à août"
+- "Des sollicitations insistantes dans le centre"
+sights:
+- name: "Le lac Tritriva"
+  must: true
+  text: "Un lac de cratère aux eaux sombres, à 15 km de la ville. Un sentier fait le tour par la crête."
+- name: "Le lac Andraikiba"
+  text: "Plus grand et plus proche, à 7 km. Un lieu de promenade et de pique-nique."
+- name: "La ville en pousse-pousse"
+  must: true
+  text: "Antsirabe compte des milliers de pousse-pousse. Un tour vous mène à la gare, au marché, aux thermes et aux ateliers."
+- name: "Les ateliers d'artisans"
+  text: "Objets en corne de zébu, miniatures en métal recyclé, broderie : vous voyez le travail et achetez sur place."
+tips:
+- kind: "bonplan"
+  text: "Fixez le prix du pousse-pousse avant de monter."
+- kind: "avoid"
+  text: "Oublier une veste chaude : il fait froid le soir sur les Hautes Terres."
+getting_there:
+- how: "Depuis Tana"
+  text: "par la RN7 vers le sud, environ 170 km et 4 heures de route."
+- how: "Vers le sud"
+  text: "la RN7 continue vers Ambositra, Ranomafana et Fianarantsoa."
+facts:
+- label: "Combien de jours"
+  value: "1 nuit"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Altitude"
+  value: "Environ 1 500 m"
+related:
+- "destinations/ranomafana"
+- "itineraires/10-jours"
+faq:
+- q: "Faut-il s'arrêter à Antsirabe ?"
+  a: "Sur la RN7, oui : la ville coupe le trajet entre Tana et Ranomafana, trop long pour une seule journée."
+- q: "Combien de temps pour les lacs ?"
+  a: "Une demi-journée pour Tritriva et Andraikiba ensemble."
+sources:
+- name: "Wikipedia : Antsirabe (lacs, RN7, pousse-pousse)"
+  url: "https://en.wikipedia.org/wiki/Antsirabe"
+- name: "Fairmoove : Antsirabe (170 km, 1 500 m)"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau"

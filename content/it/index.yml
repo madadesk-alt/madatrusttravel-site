@@ -42,38 +42,58 @@ top:
 
 regions:
   title: "Destinazioni per regione"
+  all_label: "Tutte le destinazioni"
   items:
-    - name: "Nord"
-      places:
-        - name: "Nosy Be"
-          page: destinations/nosy-be
-        - name: "Diego-Suarez"
-          page: destinations/diego-suarez
-        - name: "Mare di Smeraldo"
-    - name: "Est"
-      places:
-        - name: "Sainte-Marie"
-          page: destinations/sainte-marie
-        - name: "Andasibe"
-          page: destinations/andasibe
-    - name: "Ovest"
-      places:
-        - name: "Morondava"
-          page: destinations/morondava
-        - name: "Tsingy di Bemaraha"
-          page: destinations/tsingy-de-bemaraha
-    - name: "Sud"
-      places:
-        - name: "Isalo"
-          page: destinations/isalo
-        - name: "Tuléar"
-        - name: "Ifaty"
-        - name: "Fort-Dauphin"
-    - name: "Altipiani"
-      places:
-        - name: "Antananarivo"
-        - name: "Ranomafana"
-        - name: "La RN7"
+  - name: "Nord"
+    places:
+    - name: "Nosy Be"
+      page: "destinations/nosy-be"
+    - name: "Diego-Suarez"
+      page: "destinations/diego-suarez"
+    - name: "Ankarana"
+      page: "destinations/ankarana"
+  - name: "Nord-Ovest"
+    places:
+    - name: "Mahajanga"
+      page: "destinations/mahajanga"
+    - name: "Ankarafantsika"
+      page: "destinations/ankarafantsika"
+  - name: "Est"
+    places:
+    - name: "Andasibe"
+      page: "destinations/andasibe"
+    - name: "Canale dei Pangalanes"
+      page: "destinations/canal-des-pangalanes"
+    - name: "Sainte-Marie"
+      page: "destinations/sainte-marie"
+    - name: "Masoala"
+      page: "destinations/masoala"
+  - name: "Ovest"
+    places:
+    - name: "Morondava"
+      page: "destinations/morondava"
+    - name: "Tsingy de Bemaraha"
+      page: "destinations/tsingy-de-bemaraha"
+  - name: "Altopiani"
+    places:
+    - name: "Antananarivo"
+      page: "destinations/antananarivo"
+    - name: "Antsirabe"
+      page: "destinations/antsirabe"
+    - name: "Ranomafana"
+      page: "destinations/ranomafana"
+    - name: "Ambalavao"
+      page: "destinations/ambalavao"
+    - name: "La RN7"
+      page: "itineraires/10-jours"
+  - name: "Sud"
+    places:
+    - name: "Isalo"
+      page: "destinations/isalo"
+    - name: "Tuléar e Ifaty"
+      page: "destinations/tulear-ifaty"
+    - name: "Fort-Dauphin"
+      page: "destinations/fort-dauphin"
 
 prep:
   title: "L'essenziale prima di partire"
