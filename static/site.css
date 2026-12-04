@@ -211,3 +211,5 @@ html[lang="ja"] *:not(.logo):not(.logo *) { text-transform: none !important; }
 html[lang="ja"] .logo, html[lang="ja"] .logo em { font-style: normal !important; }
 html[lang="ja"] .hero-title { font-size: clamp(34px, 10vw, 120px); word-break: keep-all; overflow-wrap: anywhere; }
 html[lang="ja"] .logo { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
+
+.price-note { margin: 10px 0 0; font-size: 13px; line-height: 1.45; color: var(--muted, #6b6b6b); }

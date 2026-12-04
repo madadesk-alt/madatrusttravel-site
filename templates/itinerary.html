@@ -48,6 +48,7 @@
 <dl class="facts">
 {% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}
 </dl>
+{% set fv = page.facts | map(attribute="value") | join(" ") %}{% if "€" in fv or "ユーロ" in fv %}<p class="price-note">{{ t.price_note }}</p>{% endif %}
 </aside>
 {% if page.related %}
 <aside class="box">
