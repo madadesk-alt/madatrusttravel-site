@@ -5,7 +5,7 @@ edition: "2026-2027"
 
 # true tant que le contenu n'est pas relu et vérifié :
 # Google n'indexe pas le site. Passer à false au lancement (semaine 4).
-noindex: true
+noindex: false
 
 # Langues, dans l'ordre du sélecteur. La première est la langue par défaut.
 languages:

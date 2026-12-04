@@ -3,7 +3,7 @@
 <section class="wrap pt">
 {% set ph = photos.get("index") %}
 <div class="hero{{ ' has-photo' if ph }}">
-{% if ph %}{% with ph = ph, eager = true, sizes = "(max-width: 1240px) 100vw, 1200px" %}{% include "photo.html" %}{% endwith %}{% else %}<p class="photo-note photo-note-tr">{{ page.hero.photo_note }}</p>{% endif %}
+{% if ph %}{% with ph = ph, eager = true, sizes = "(max-width: 1240px) 100vw, 1200px" %}{% include "photo.html" %}{% endwith %}{% endif %}
 <p class="kicker">{{ page.hero.kicker }}</p>
 <h1 class="hero-title">{{ page.hero.title }}</h1>
 <form class="search" role="search" action="#" onsubmit="return false">

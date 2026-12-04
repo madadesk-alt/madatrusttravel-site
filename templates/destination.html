@@ -9,7 +9,7 @@
 {% if ph %}{% with ph = ph, eager = true, sizes = "(max-width: 1240px) 100vw, 1200px" %}{% include "photo.html" %}{% endwith %}{% endif %}
 {% if page.favourite %}<span class="badge">{% include "heart.svg" %}{{ t.favourite_editors }}</span>{% endif %}
 <h1 class="hero-title">{{ page.name }}</h1>
-{% if not ph %}<span class="photo-note">{{ page.photo_note }}</span>{% endif %}
+
 </div>
 </section>
 
