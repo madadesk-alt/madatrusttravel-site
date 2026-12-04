@@ -1,0 +1,36 @@
+template: article
+name: Contacto
+title: 'Contacto: email y solicitudes de presupuesto'
+description: 'Escriba al equipo de MadaTrust Travel: una pregunta sobre un viaje a Madagascar, una corrección, una solicitud de presupuesto. Respondemos en 48 horas.'
+kicker: Contacto
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: ¿Una pregunta sobre su viaje, un dato que corregir, un lugar que compartir? Escríbanos. Respondemos en un plazo de 48 horas.
+facts_title: En resumen
+facts:
+- label: Email
+  value: contact@madatrusttravel.com
+- label: Teléfono
+  value: +261 32 05 706 03
+- label: Plazo de respuesta
+  value: 48 horas
+- label: Idiomas
+  value: Francés, inglés
+sections:
+- heading: Por email
+  paragraphs:
+  - Escriba a contact@madatrusttravel.com. Indique en qué idioma desea la respuesta.
+- heading: Por teléfono
+  paragraphs:
+  - 'Llame al +261 32 05 706 03. Tenga en cuenta la diferencia horaria: Madagascar está en UTC+3.'
+- heading: Para un presupuesto
+  paragraphs:
+  - 'Lo más sencillo es el formulario de presupuesto: fechas, número de viajeros y lo que le gustaría hacer. Consultamos a varias agencias locales autorizadas y le enviamos la mejor oferta. Es gratis y sin compromiso.'
+- heading: Quién responde
+  paragraphs:
+  - Un pequeño equipo malgache con sede en Madagascar. Respondemos en francés y en inglés.
+related:
+- devis
+- a-propos
+- preparer

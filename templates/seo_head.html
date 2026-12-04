@@ -13,7 +13,8 @@
 <meta property="og:locale" content="{{ _locales[lang] }}">
 {% for alt in alternates if alt.code != lang %}<meta property="og:locale:alternate" content="{{ _locales[alt.code] }}">
 {% endfor %}<meta name="twitter:card" content="{{ 'summary_large_image' if _ph else 'summary' }}">
-{% set _org = {"@type": "Organization", "@id": config.site_url ~ "/#org", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "logo": config.site_url ~ "/static/logo-512.png", "email": "contact@madatrusttravel.com"} %}
+{% set _org = {"@type": "Organization", "@id": config.site_url ~ "/#org", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "logo": config.site_url ~ "/static/logo-512.png", "email": "contact@madatrusttravel.com", "telephone": "+261320570603", "address": {"@type": "PostalAddress", "addressCountry": "MG"}, "areaServed": {"@type": "Country", "name": "Madagascar"}, "founder": {"@type": "Person", "name": "T. Ramp"}, "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+261320570603", "email": "contact@madatrusttravel.com", "availableLanguage": ["French", "English"]}} %}
+{% if config.same_as %}{% set _ = _org.update({"sameAs": config.same_as}) %}{% endif %}
 {% set _graph = [] %}
 {% if key == 'index' %}
 {% set _ = _graph.append(_org) %}

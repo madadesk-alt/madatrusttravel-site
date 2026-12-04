@@ -1,0 +1,36 @@
+template: article
+name: お問い合わせ
+title: お問い合わせ：メールと見積もり依頼
+description: MadaTrust Travelチームへのご連絡はこちら。マダガスカル旅行のご質問、情報の修正、見積もりのご依頼。48時間以内にご返信します。
+kicker: お問い合わせ
+breadcrumb:
+- name: マダガスカル
+  page: index
+intro: 旅のご質問、修正すべき情報、おすすめの場所などがあればご連絡ください。48時間以内にご返信します。
+facts_title: 概要
+facts:
+- label: メール
+  value: contact@madatrusttravel.com
+- label: 電話
+  value: +261 32 05 706 03
+- label: 返信の目安
+  value: 48時間
+- label: 言語
+  value: フランス語、英語
+sections:
+- heading: メールで
+  paragraphs:
+  - contact@madatrusttravel.com までお送りください。ご希望の返信言語もお知らせください。
+- heading: お電話で
+  paragraphs:
+  - +261 32 05 706 03 までお電話ください。時差にご注意ください。マダガスカルはUTC+3です。
+- heading: 見積もりのご依頼
+  paragraphs:
+  - 見積もりフォームが一番簡単です。日程、人数、ご希望をご記入ください。公認の現地旅行会社数社に問い合わせ、最も良いプランをお送りします。無料で、義務は一切ありません。
+- heading: 返信するのは
+  paragraphs:
+  - マダガスカルを拠点とする小さなマダガスカル人チームです。フランス語と英語でご返信します。
+related:
+- devis
+- a-propos
+- preparer

@@ -1,0 +1,36 @@
+template: article
+name: Contact
+title: 'Nous contacter : email et demande de devis'
+description: 'Écrivez à l''équipe MadaTrust Travel : question sur un voyage à Madagascar, correction d''une info, demande de devis. Réponse sous 48 h.'
+kicker: Contact
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: Une question sur votre voyage, une info à corriger, une adresse à partager ? Écrivez-nous. Nous répondons sous 48 h.
+facts_title: En bref
+facts:
+- label: Email
+  value: contact@madatrusttravel.com
+- label: Téléphone
+  value: +261 32 05 706 03
+- label: Délai de réponse
+  value: 48 h
+- label: Langues
+  value: Français, anglais
+sections:
+- heading: Par email
+  paragraphs:
+  - Écrivez à contact@madatrusttravel.com. Précisez la langue dans laquelle vous souhaitez une réponse.
+- heading: Par téléphone
+  paragraphs:
+  - 'Appelez le +261 32 05 706 03. Pensez au décalage horaire : Madagascar est à UTC+3.'
+- heading: Pour un devis
+  paragraphs:
+  - 'Le plus simple est de remplir le formulaire de devis : vos dates, le nombre de voyageurs et vos envies. Nous consultons plusieurs agences locales agréées et vous envoyons la meilleure offre. C''est gratuit et sans engagement.'
+- heading: Qui vous répond
+  paragraphs:
+  - Une petite équipe malgache, basée à Madagascar. Nous répondons en français et en anglais.
+related:
+- devis
+- a-propos
+- preparer
