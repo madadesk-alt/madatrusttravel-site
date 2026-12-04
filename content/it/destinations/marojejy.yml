@@ -1,0 +1,60 @@
+template: "destination"
+name: "Marojejy"
+title: "Parco nazionale di Marojejy: foresta di montagna e trekking | MadaTrust"
+description: "Guida pratica a Marojejy: foresta primaria di montagna, campi, trekking alla vetta, sifaka setoso, accesso da Sambava via Manantenina."
+favourite: false
+photo_note: "Foto reale in arrivo: foresta e vette di Marojejy"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "Il Nord"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Marojejy al miglior prezzo"
+verdict: "Un massiccio di foresta primaria a nord-est, tutelato dall'UNESCO, tra Sambava e Andapa. Tre campi segnano un sentiero ripido che sale fino alla vetta a 2.132 m. Qui si cerca il sifaka setoso, uno dei lemuri più rari al mondo."
+likes:
+- "Una foresta intatta e pochissimo visitata"
+- "La possibilità di vedere il sifaka setoso"
+dislikes:
+- "Sentieri ripidi, scivolosi e umidi"
+- "Niente elettricità nei campi"
+sights:
+- name: "Il campo Mantella"
+  must: true
+  text: "Il primo campo, a 4-5 ore di cammino da Manantenina, con capanne attrezzate di letti."
+- name: "Il campo Marojejia"
+  text: "Più in alto, con vista sulle vette e sulla foresta. Il settore migliore per il sifaka setoso."
+- name: "La vetta"
+  text: "Il trekking fino alla vetta a 2.132 m richiede almeno quattro giorni andata e ritorno."
+tips:
+- kind: "bonplan"
+  text: "Restate almeno due notti nel parco per avere il tempo di cercare il sifaka setoso."
+- kind: "avoid"
+  text: "Salire senza aver caricato le batterie a Sambava: i campi non hanno corrente."
+getting_there:
+- how: "Da Sambava"
+  text: "circa 65 km di strada asfaltata fino all'ufficio del parco a Manantenina, 1 ora-1 ora e mezza."
+- how: "Verso i campi"
+  text: "a piedi da Manantenina. Biglietti, guide e portatori si prendono all'ufficio del parco, in contanti."
+facts:
+- label: "Quanti giorni"
+  value: "2-4 notti"
+- label: "Periodo migliore"
+  value: "Da agosto a metà novembre"
+- label: "Guida"
+  value: "Obbligatoria nel parco"
+related:
+- "destinations/sambava"
+- "destinations/masoala"
+faq:
+- q: "Bisogna arrivare fino alla vetta?"
+  a: "No. I primi due campi offrono già la foresta, la fauna e la vista. La vetta è per buoni camminatori."
+- q: "Si può pagare con la carta?"
+  a: "No. Ingresso, guide e portatori si pagano in contanti, in ariary, all'ufficio del parco."
+sources:
+- name: "Marojejy.com: visitare il parco (Manantenina, campi, in inglese)"
+  url: "https://marojejy.com/visiting"
+- name: "Marojejy.com: logistica (4 giorni per la vetta, in inglese)"
+  url: "https://marojejy.com/logistics/"

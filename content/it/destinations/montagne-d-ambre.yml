@@ -1,0 +1,60 @@
+template: "destination"
+name: "Montagna d'Ambra"
+title: "Parco nazionale della Montagna d'Ambra: foresta e cascate | MadaTrust"
+description: "Guida pratica alla Montagna d'Ambra: foresta pluviale di montagna, cascate, laghi di cratere, camaleonti, a un'ora da Diego-Suarez via Joffreville."
+favourite: false
+photo_note: "Foto reale in arrivo: cascata della Montagna d'Ambra"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "Il Nord"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "La Montagna d'Ambra al miglior prezzo"
+verdict: "Il primo parco nazionale del Madagascar, creato nel 1958 su un massiccio vulcanico a sud di Diego. La foresta pluviale contrasta con la costa secca. Si cammina verso cascate e laghi di cratere, con buone possibilità di vedere lemuri e camaleonti minuscoli."
+likes:
+- "Il fresco della foresta dopo il caldo di Diego"
+- "Le cascate e i camaleonti"
+dislikes:
+- "Una pista rovinata tra Joffreville e l'ingresso"
+- "Spesso pioggia e fango"
+sights:
+- name: "Le cascate"
+  must: true
+  text: "La Cascata sacra e la cascata di Antomboka, in fondo a sentieri nella foresta."
+- name: "I laghi di cratere"
+  text: "Laghi nel fondo di antichi vulcani, circondati dalla foresta."
+- name: "La fauna"
+  text: "Lemuri coronati, brookesia, gechi dalla coda piatta e molti uccelli."
+tips:
+- kind: "bonplan"
+  text: "Dormite a Joffreville: entrate nel parco presto, quando la fauna è attiva."
+- kind: "avoid"
+  text: "Venire senza giacca antipioggia né scarpe chiuse."
+getting_there:
+- how: "Da Diego-Suarez"
+  text: "circa 30-35 km a sud sulla RN6 e poi una strada locale fino a Joffreville, circa 1 ora."
+- how: "Da Joffreville"
+  text: "l'ingresso è a 3 km, su una pista da fare in 4x4."
+facts:
+- label: "Quanti giorni"
+  value: "Una giornata, o 1 notte a Joffreville"
+- label: "Periodo migliore"
+  value: "Da settembre a novembre"
+- label: "Guida"
+  value: "Obbligatoria nel parco"
+related:
+- "destinations/diego-suarez"
+- "destinations/ankarana"
+faq:
+- q: "Si può visitare la Montagna d'Ambra in giornata da Diego?"
+  a: "Sì, è l'escursione più comune. Una notte a Joffreville permette una passeggiata notturna e una visita più mattutina."
+- q: "Fa freddo?"
+  a: "Più fresco che a Diego, e spesso umido. Bastano un pile leggero e una giacca antipioggia."
+sources:
+- name: "Routard: parco nazionale della Montagna d'Ambra (in francese)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre"
+- name: "WildMadagascar: Montagne d'Ambre (Joffreville, distanza, in inglese)"
+  url: "https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html"

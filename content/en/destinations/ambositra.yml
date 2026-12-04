@@ -1,0 +1,61 @@
+template: "destination"
+name: "Ambositra and Zafimaniry country"
+title: "Ambositra and the Zafimaniry villages: carved wood | MadaTrust"
+description: "Practical guide to Ambositra: marquetry workshops, UNESCO-listed Zafimaniry woodcraft, treks to Antoetra and the villages."
+favourite: false
+photo_note: "Real photo to come: a carved Zafimaniry house"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The Highlands"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Ambositra at the best price"
+verdict: "On the RN7, about 90 km south of Antsirabe, Ambositra is Madagascar's woodworking capital. Marquetry workshops line the street. Some forty kilometres away, the Zafimaniry villages keep houses built without nails, a skill recognised by UNESCO."
+likes:
+- "Workshops where you watch the craftspeople"
+- "The trek through Zafimaniry villages"
+dislikes:
+- "A town where most people stop for an hour"
+- "A difficult track to Antoetra in the rainy season"
+sights:
+- name: "The marquetry workshops"
+  must: true
+  text: "Boxes, pictures and objects in precious woods, made in front of you in the town-centre workshops."
+- name: "Antoetra and the Zafimaniry villages"
+  must: true
+  text: "Antoetra is the only Zafimaniry village reachable by car. From there, treks of one to several days lead to forest hamlets."
+- name: "The upper town"
+  text: "A hill with views over the town and the rice fields around it."
+tips:
+- kind: "bonplan"
+  text: "Spend a night with a family in a Zafimaniry village: that is where you understand this craft."
+- kind: "avoid"
+  text: "Buying rosewood or ebony: trading and exporting them is banned."
+getting_there:
+- how: "From Antsirabe"
+  text: "about 90 km south on the RN7, 2 hours by road."
+- how: "To Antoetra"
+  text: "about 40 km south-east of Ambositra, partly on track."
+facts:
+- label: "How long to stay"
+  value: "A stop, or 2 to 3 days with the trek"
+- label: "Best time"
+  value: "April to November"
+- label: "Altitude"
+  value: "About 1,300 m"
+related:
+- "destinations/antsirabe"
+- "destinations/ranomafana"
+faq:
+- q: "Is Zafimaniry woodcraft listed?"
+  a: "Yes. UNESCO has inscribed it on the list of the Intangible Cultural Heritage of Humanity."
+- q: "Do you need a guide for the villages?"
+  a: "Yes. A local guide organises the trek, introduces the families and helps you respect local customs."
+sources:
+- name: "Wikipedia: Antoetra (42 km from Ambositra)"
+  url: "https://en.wikipedia.org/wiki/Antoetra"
+- name: "Routard: Antoetra and the Zafimaniry villages (in French)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry/antoetra"

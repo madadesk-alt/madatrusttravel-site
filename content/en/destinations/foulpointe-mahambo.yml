@@ -1,0 +1,60 @@
+template: "destination"
+name: "Foulpointe and Mahambo"
+title: "Foulpointe and Mahambo: east-coast beaches and lagoons | MadaTrust"
+description: "Practical guide to Foulpointe and Mahambo: reef-protected lagoons, swimming and an old Merina fort, 60 and 90 km north of Tamatave."
+favourite: false
+photo_note: "Real photo to come: Foulpointe lagoon"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The East"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Foulpointe and Mahambo at the best price"
+verdict: "Two beaches north of Tamatave, among the few on the east coast where you can swim without worry. At Foulpointe a reef protects a shallow lagoon. Mahambo, further on, is quieter and greener. A good break before or after Sainte-Marie."
+likes:
+- "Safe swimming in the lagoon"
+- "Quiet Mahambo on weekdays"
+dislikes:
+- "Foulpointe is busy at weekends"
+- "Rain possible all year"
+sights:
+- name: "Foulpointe lagoon"
+  must: true
+  text: "A shallow bay protected by the coral reef, where the water stays calm."
+- name: "The Merina fort"
+  text: "The ruins of a thick-walled 19th-century fort, north of Foulpointe."
+- name: "Mahambo beach"
+  text: "A long beach lined with greenery, with a larger lagoon and fewer people."
+tips:
+- kind: "bonplan"
+  text: "Choose Mahambo for the calm, Foulpointe for restaurants and a livelier feel."
+- kind: "avoid"
+  text: "Driving the RN5 at night: travel by day."
+getting_there:
+- how: "From Tamatave"
+  text: "north on the RN5: Foulpointe about 60 km away (1.5 hours), Mahambo about 30 km further."
+- how: "Towards Sainte-Marie"
+  text: "the road continues to Soanierana-Ivongo, where boats leave for the island."
+facts:
+- label: "How long to stay"
+  value: "1 to 3 nights"
+- label: "Best time"
+  value: "September to December"
+- label: "Swimming"
+  value: "In the lagoon"
+related:
+- "destinations/tamatave"
+- "destinations/sainte-marie"
+faq:
+- q: "Foulpointe or Mahambo?"
+  a: "Foulpointe is livelier, with a very shallow lagoon. Mahambo is quieter, with a longer beach."
+- q: "Can you go there as a day trip from Tamatave?"
+  a: "Yes for Foulpointe, 1.5 hours away. For Mahambo, it is better to stay the night."
+sources:
+- name: "Routard: Foulpointe, protected lagoon (in French)"
+  url: "https://www.routard.com/guide_voyage_lieu/9954-foulpointe.htm"
+- name: "Lonely Planet: north of Tamatave (Merina fort)"
+  url: "https://www.lonelyplanet.com/madagascar/eastern-madagascar/north-of-toamasina/attractions"

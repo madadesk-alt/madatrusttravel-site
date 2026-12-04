@@ -1,0 +1,60 @@
+template: "destination"
+name: "Amber Mountain"
+title: "Amber Mountain National Park: forest and waterfalls | MadaTrust"
+description: "Practical guide to Amber Mountain: montane rainforest, waterfalls, crater lakes and chameleons, an hour from Diego-Suarez via Joffreville."
+favourite: false
+photo_note: "Real photo to come: Amber Mountain waterfall"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The North"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Amber Mountain at the best price"
+verdict: "Madagascar's first national park, created in 1958 on a volcanic massif south of Diego. The rainforest contrasts with the dry coast. You walk to waterfalls and crater lakes, with a good chance of seeing lemurs and tiny chameleons."
+likes:
+- "The cool forest after the heat of Diego"
+- "Waterfalls and chameleons"
+dislikes:
+- "A damaged track between Joffreville and the entrance"
+- "Frequent rain and mud"
+sights:
+- name: "The waterfalls"
+  must: true
+  text: "The Sacred Waterfall and the Antomboka falls, at the end of forest trails."
+- name: "The crater lakes"
+  text: "Lakes in old volcanic craters, surrounded by forest."
+- name: "The wildlife"
+  text: "Crowned lemurs, Brookesia chameleons, leaf-tailed geckos and many birds."
+tips:
+- kind: "bonplan"
+  text: "Stay in Joffreville: you enter the park early, when the wildlife is active."
+- kind: "avoid"
+  text: "Coming without a rain jacket or closed shoes."
+getting_there:
+- how: "From Diego-Suarez"
+  text: "about 30 to 35 km south on the RN6 and a local road to Joffreville, around 1 hour."
+- how: "From Joffreville"
+  text: "the entrance is 3 km away, on a track best done by 4x4."
+facts:
+- label: "How long to stay"
+  value: "A day, or 1 night in Joffreville"
+- label: "Best time"
+  value: "September to November"
+- label: "Guide"
+  value: "Compulsory in the park"
+related:
+- "destinations/diego-suarez"
+- "destinations/ankarana"
+faq:
+- q: "Can you visit Amber Mountain as a day trip from Diego?"
+  a: "Yes, it is the most common excursion. A night in Joffreville allows a night walk and an earlier start."
+- q: "Is it cold?"
+  a: "Cooler than Diego and often damp. A light fleece and a rain jacket are enough."
+sources:
+- name: "Routard: Amber Mountain National Park (in French)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre"
+- name: "WildMadagascar: Montagne d'Ambre (Joffreville, distance)"
+  url: "https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html"

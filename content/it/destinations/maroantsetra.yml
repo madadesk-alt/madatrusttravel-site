@@ -1,0 +1,60 @@
+template: "destination"
+name: "Maroantsetra e Nosy Mangabe"
+title: "Maroantsetra e Nosy Mangabe: aye-aye e balene | MadaTrust"
+description: "Guida pratica a Maroantsetra e Nosy Mangabe: isola di foresta tropicale, aye-aye, gechi, balene da luglio a settembre, porta del Masoala."
+favourite: false
+photo_note: "Foto reale in arrivo: la spiaggia di Nosy Mangabe"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "L'Est"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Maroantsetra al miglior prezzo"
+verdict: "Una piccola città in fondo alla baia di Antongil, che si raggiunge in aereo. Apre l'accesso al Masoala e a Nosy Mangabe, un'isola di foresta tropicale a 30-45 minuti di barca. Di notte si cerca l'aye-aye, e da luglio a settembre le balene passano al largo."
+likes:
+- "Nosy Mangabe, isola di foresta e spiagge"
+- "Buone possibilità di vedere l'aye-aye"
+dislikes:
+- "Piove molto, quasi tutto l'anno"
+- "Una città di per sé poco interessante"
+sights:
+- name: "Nosy Mangabe"
+  must: true
+  text: "Un'isola di foresta protetta, con gechi dalla coda piatta, lemuri e un bel campeggio sulla spiaggia."
+- name: "Le balene della baia di Antongil"
+  text: "Da luglio a settembre le megattere entrano nella baia per partorire."
+- name: "La riserva di Farankaraina"
+  text: "Una foresta vicino alla città, nota per le passeggiate notturne e l'aye-aye."
+tips:
+- kind: "bonplan"
+  text: "Dormite una notte su Nosy Mangabe: la passeggiata notturna è il momento migliore per la fauna."
+- kind: "avoid"
+  text: "Venire senza abiti antipioggia né sacca stagna."
+getting_there:
+- how: "In aereo"
+  text: "voli interni per Maroantsetra da Tana. La strada da Tamatave è lunga e incerta."
+- how: "Verso Nosy Mangabe"
+  text: "30-45 minuti di barca da Maroantsetra. Permessi all'ufficio di Madagascar National Parks in città."
+facts:
+- label: "Quanti giorni"
+  value: "2-3 notti, di più se andate al Masoala"
+- label: "Periodo migliore"
+  value: "Da settembre a dicembre; balene da luglio a settembre"
+- label: "Guida"
+  value: "Obbligatoria nel parco"
+related:
+- "destinations/masoala"
+- "destinations/sainte-marie"
+faq:
+- q: "Sono sicuro di vedere l'aye-aye?"
+  a: "No, è un animale discreto e notturno. Le guide di Nosy Mangabe e Farankaraina conoscono i suoi alberi, e questo aumenta le possibilità."
+- q: "Nosy Mangabe o Masoala?"
+  a: "Nosy Mangabe si visita facilmente in uno o due giorni. Il Masoala richiede più tempo e più barca. Molti combinano i due."
+sources:
+- name: "Lonely Planet: Nosy Mangabe (aye-aye, balene, barca, in inglese)"
+  url: "https://www.lonelyplanet.com/points-of-interest/nosy-mangabe/1524724"
+- name: "Routard: Maroantsetra (in francese)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/maroantsetra"

@@ -1,0 +1,61 @@
+template: "destination"
+name: "Andringitra et Tsaranoro"
+title: "Andringitra et Tsaranoro : pic Boby et randonnées | MadaTrust"
+description: "Guide pratique de l'Andringitra : ascension du pic Boby, vallée et massif du Tsaranoro, accès depuis Ambalavao, saison et niveau."
+favourite: false
+photo_note: "Photo réelle à fournir : massif du Tsaranoro"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "L'Andringitra au meilleur prix"
+verdict: "Un massif de granit au sud d'Ambalavao, avec le pic Boby, plus haut sommet accessible de l'île à 2 658 m. La vallée du Tsaranoro, à ses pieds, offre des paysages de falaises et de villages de terre. Le meilleur endroit de Madagascar pour la randonnée en montagne."
+likes:
+- "Le lever du soleil au sommet du pic Boby"
+- "Les falaises du Tsaranoro, au-dessus de la vallée"
+dislikes:
+- "Des nuits froides en altitude, parfois sous zéro"
+- "Des pistes d'accès longues et cassantes"
+sights:
+- name: "L'ascension du pic Boby"
+  must: true
+  text: "Deux ou trois jours de marche par le circuit Imarivolanitra, avec une nuit en camp avant le sommet."
+- name: "La vallée du Tsaranoro"
+  must: true
+  text: "Une vallée cernée de falaises de granit, avec des lodges et des randonnées à la journée, dont le tour du massif."
+- name: "Les cascades sacrées"
+  text: "Les chutes de Riandahy et Riambavy, sur le chemin de la vallée de Namoly. Respectez les fady indiqués par le guide."
+tips:
+- kind: "bonplan"
+  text: "Dormez une nuit dans la vallée du Tsaranoro avant de monter : vous marchez mieux et vous profitez du coucher de soleil sur les falaises."
+- kind: "avoid"
+  text: "Monter au pic Boby sans duvet chaud : la nuit au camp est froide."
+getting_there:
+- how: "Vers la vallée du Tsaranoro"
+  text: "par la RN7 au sud d'Ambalavao, puis une vingtaine de kilomètres de piste en 4x4."
+- how: "Vers l'entrée de Namoly"
+  text: "depuis Ambalavao, environ 47 km de piste en 4x4, 3 à 4 heures."
+facts:
+- label: "Combien de jours"
+  value: "2 à 4 nuits"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Guide"
+  value: "Obligatoire dans le parc"
+related:
+- "destinations/ambalavao"
+- "destinations/isalo"
+faq:
+- q: "Le pic Boby est-il difficile ?"
+  a: "L'ascension demande une bonne condition physique, sans technique. Prévoyez deux jours au minimum, trois pour être à l'aise."
+- q: "Faut-il dormir au Tsaranoro ou à Namoly ?"
+  a: "Le Tsaranoro a plus de lodges et de randonnées à la journée. Namoly est l'entrée la plus directe pour le pic Boby."
+sources:
+- name: "Routard : pic Boby (2 658 m, accès depuis Ambalavao)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/plateau-de-diavolana"
+- name: "Routard : vallée du Tsaranoro"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"

@@ -1,0 +1,61 @@
+template: "destination"
+name: "Fianarantsoa"
+title: "Fianarantsoa: upper town, vineyards and tea | MadaTrust"
+description: "Practical guide to Fianarantsoa: historic upper town, Betsileo vineyards, the Sahambavy tea estate and the FCE train."
+favourite: false
+photo_note: "Real photo to come: Fianarantsoa's upper town"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The Highlands"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Fianarantsoa at the best price"
+verdict: "The capital of Betsileo country, founded in 1831 on a hill. The upper town keeps its churches and brick houses. Around it you find the island's only vineyards and a large tea estate. It is also the station for the train to Manakara."
+likes:
+- "The lanes and churches of the upper town"
+- "Tastings at the vineyards"
+dislikes:
+- "A noisy, congested lower town"
+- "Cool nights from June to August"
+sights:
+- name: "The upper town"
+  must: true
+  text: "The protected historic heart, with brick houses, churches and views over the lower town."
+- name: "The vineyards"
+  text: "Estates in Betsileo country, around Fianarantsoa and Ambalavao, where you taste Malagasy wines."
+- name: "The Sahambavy tea estate"
+  text: "About twenty kilometres east: hills of tea bushes and a factory tour."
+tips:
+- kind: "bonplan"
+  text: "Visit the upper town early in the morning, when the light is soft and the streets are quiet."
+- kind: "avoid"
+  text: "Relying on the FCE train with no margin: its timetable is very uncertain."
+getting_there:
+- how: "From Antsirabe"
+  text: "about 240 km south on the RN7, 5 to 6 hours, with a stop in Ambositra."
+- how: "From Ranomafana"
+  text: "about 65 km, 2 hours."
+facts:
+- label: "How long to stay"
+  value: "1 night"
+- label: "Best time"
+  value: "April to November"
+- label: "Altitude"
+  value: "About 1,200 m"
+related:
+- "destinations/ranomafana"
+- "destinations/ambalavao"
+- "destinations/manakara"
+faq:
+- q: "Should you stop in Fianarantsoa?"
+  a: "One night is enough, often between Ranomafana and Ambalavao. It lets you see the upper town and a vineyard."
+- q: "Can you take the train to Manakara?"
+  a: "In principle twice a week, but the line often stops. Ask locally a few days before."
+sources:
+- name: "Lonely Planet: Tanana Ambony, the upper town (in French)"
+  url: "https://www.lonelyplanet.fr/poi/tanana-ambony"
+- name: "Routard: Sahambavy tea estate (in French)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"

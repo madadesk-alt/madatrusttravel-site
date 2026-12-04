@@ -1,0 +1,60 @@
+template: "destination"
+name: "Tsiribihina River trip"
+title: "Tsiribihina River trip: dugout, barge and bush camps | MadaTrust"
+description: "Practical guide to the Tsiribihina river trip from Miandrivazo to Belo-sur-Tsiribihina: dugout or barge, bush camps, season and the onward route to the Tsingy."
+favourite: false
+photo_note: "Real photo to come: dugout canoe on the Tsiribihina"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The West"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "The Tsiribihina at the best price"
+verdict: "About 145 km of river between Miandrivazo and Belo-sur-Tsiribihina, three days by barge or a little longer by dugout. You sleep on sandbanks, pass villages and swim below a waterfall. It is also a fine way to reach the Tsingy de Bemaraha."
+likes:
+- "The slow pace of the river and nights under the stars"
+- "The Anosinampela waterfall and its natural pool"
+dislikes:
+- "Strong sun in a dugout, with no shade"
+- "The noise of motor barges"
+sights:
+- name: "The Tsiribihina gorges"
+  must: true
+  text: "On the first day the river runs through wooded gorges home to lemurs and birds."
+- name: "The Anosinampela waterfall"
+  text: "A classic stop for a swim under a waterfall, halfway down the river."
+- name: "Belo-sur-Tsiribihina"
+  text: "The small town where you arrive, with its market. The track to Bekopaka and the Tsingy starts here."
+tips:
+- kind: "bonplan"
+  text: "Choose a dugout for the quiet, a barge for shade and space on board."
+- kind: "avoid"
+  text: "Setting off without checking that bottled water for three days is included in the price."
+getting_there:
+- how: "From Antsirabe"
+  text: "about 220 km west by road to Miandrivazo, the starting point."
+- how: "After the trip"
+  text: "from Belo-sur-Tsiribihina, a track leads north to Bekopaka (Tsingy) or south to Morondava."
+facts:
+- label: "How long to stay"
+  value: "3 days by barge, 3 to 5 days by dugout"
+- label: "Best time"
+  value: "April to October"
+- label: "Nights"
+  value: "Bush camps on sandbanks"
+related:
+- "destinations/tsingy-de-bemaraha"
+- "destinations/morondava"
+faq:
+- q: "Dugout or barge?"
+  a: "A dugout is quiet and more authentic, but you sit in the sun. A barge is faster, with a roof and room to move."
+- q: "Can you continue to the Tsingy?"
+  a: "Yes, that is the classic plan: the river trip, then the track to Bekopaka and the Tsingy de Bemaraha, in the dry season."
+sources:
+- name: "Lonely Planet: along the Tsiribihina (145 km, duration, in French)"
+  url: "https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina"
+- name: "Routard: Miandrivazo, the starting point (in French)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo"

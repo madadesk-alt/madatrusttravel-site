@@ -1,0 +1,61 @@
+template: "destination"
+name: "Tamatave"
+title: "Tamatave (Toamasina) : port, front de mer et Ivoloina | MadaTrust"
+description: "Guide pratique de Tamatave : front de mer, marché Bazary Be, parc Ivoloina, et départ vers Foulpointe, Sainte-Marie et les Pangalanes."
+favourite: false
+photo_note: "Photo réelle à fournir : front de mer de Tamatave"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "L'Est"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Tamatave au meilleur prix"
+verdict: "Le premier port de Madagascar et la grande ville de la côte est. On y passe souvent une nuit, entre Andasibe et Sainte-Marie ou les Pangalanes. Le front de mer s'anime en fin de journée et le parc Ivoloina, tout près, montre des lémuriens en semi-liberté."
+likes:
+- "Le parc Ivoloina et ses lémuriens"
+- "Le marché Bazary Be, ses épices et ses fleurs"
+dislikes:
+- "Une plage où la baignade est déconseillée"
+- "Une ville chaude et humide toute l'année"
+sights:
+- name: "Le parc Ivoloina"
+  must: true
+  text: "À une douzaine de kilomètres au nord : un parc zoologique et forestier au bord d'un lac, avec une douzaine d'espèces de lémuriens."
+- name: "Le marché Bazary Be"
+  text: "Fruits, épices, vannerie et fleurs, au centre-ville."
+- name: "Le front de mer"
+  text: "Le boulevard où les habitants se promènent le soir, avec ses vieilles maisons créoles."
+tips:
+- kind: "bonplan"
+  text: "Réservez la visite de nuit d'Ivoloina pour voir les lémuriens nocturnes."
+- kind: "avoid"
+  text: "Se baigner sur la plage de la ville : l'eau est agitée et polluée."
+getting_there:
+- how: "Depuis Antananarivo"
+  text: "par la RN2, environ 350 km, une longue journée de route, avec une halte possible à Andasibe."
+- how: "Par avion"
+  text: "vols intérieurs depuis Tana."
+facts:
+- label: "Combien de jours"
+  value: "1 nuit, en étape"
+- label: "Meilleure période"
+  value: "Septembre à décembre, moins de pluie"
+- label: "Climat"
+  value: "Chaud et humide toute l'année"
+related:
+- "destinations/foulpointe-mahambo"
+- "destinations/canal-des-pangalanes"
+- "destinations/sainte-marie"
+faq:
+- q: "Faut-il s'arrêter à Tamatave ?"
+  a: "Une nuit suffit, souvent avant de partir vers Sainte-Marie ou les Pangalanes. Le parc Ivoloina mérite la demi-journée."
+- q: "Peut-on se baigner à Tamatave ?"
+  a: "C'est déconseillé en ville. Pour nager, montez à Foulpointe, protégée par un récif."
+sources:
+- name: "Routard : Tamatave et sa région (Ivoloina)"
+  url: "https://www.routard.com/guide_voyage_lieu/1604-tamatave_(toamasina)_et_sa_region.htm"
+- name: "Lonely Planet : Parc Zoologique Ivoloina"
+  url: "https://www.lonelyplanet.com/madagascar/parc-zoologique-ivoloina/attractions/parc-zoologique-ivoloina/a/poi-sig/1316617/1331392"

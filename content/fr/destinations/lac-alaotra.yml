@@ -1,0 +1,60 @@
+template: "destination"
+name: "Lac Alaotra"
+title: "Lac Alaotra : le bandro, les rizières et les pirogues | MadaTrust"
+description: "Guide pratique du lac Alaotra : plus grand lac de Madagascar, hapalémur bandro, balades en pirogue dans les roseaux, accès par Ambatondrazaka."
+favourite: false
+photo_note: "Photo réelle à fournir : pirogue dans les roseaux du lac Alaotra"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "L'Est"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Le lac Alaotra au meilleur prix"
+verdict: "Le plus grand lac de Madagascar, entouré de rizières, au nord-est de Tana. Ses marais abritent le bandro, un lémurien qu'on ne trouve nulle part ailleurs. On le cherche en pirogue, entre les roseaux, avec des pêcheurs du lac. Une destination hors des circuits classiques."
+likes:
+- "La pirogue dans les roseaux au lever du jour"
+- "Un lémurien qui n'existe qu'ici"
+dislikes:
+- "Une longue route depuis Tana"
+- "Peu d'hébergements, très simples"
+sights:
+- name: "Le parc Bandro"
+  must: true
+  text: "Près d'Andreba, des marais protégés où vit le bandro. Un camp simple accueille les visiteurs."
+- name: "La pirogue sur le lac"
+  text: "Le lac est peu profond. Les pêcheurs vous guident entre roseaux, nénuphars et oiseaux d'eau."
+- name: "Ambatondrazaka"
+  text: "La ville principale, avec son marché de poissons et de produits du riz."
+tips:
+- kind: "bonplan"
+  text: "Sortez en pirogue tôt le matin : les bandros sont actifs et la lumière est belle."
+- kind: "avoid"
+  text: "Y aller en pleine saison des pluies : les pistes autour du lac deviennent difficiles."
+getting_there:
+- how: "Depuis Antananarivo"
+  text: "par la RN2 jusqu'à Moramanga, puis la RN44 vers le nord, environ 160 km de plus jusqu'à Ambatondrazaka."
+- how: "Vers le parc Bandro"
+  text: "environ 45 minutes de route depuis Ambatondrazaka."
+facts:
+- label: "Combien de jours"
+  value: "2 nuits"
+- label: "Meilleure période"
+  value: "Mai à novembre"
+- label: "Statut"
+  value: "Zone humide d'importance internationale (Ramsar)"
+related:
+- "destinations/andasibe"
+- "destinations/tamatave"
+faq:
+- q: "Qu'est-ce que le bandro ?"
+  a: "Un petit hapalémur gris qui vit dans les roseaux du lac. C'est la seule espèce de lémurien qui vit dans un marais."
+- q: "Peut-on combiner avec Andasibe ?"
+  a: "Oui, les deux sont sur la route de Moramanga. Comptez un jour de route entre Andasibe et le lac."
+sources:
+- name: "Routard : Ambatondrazaka et le lac Alaotra"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka"
+- name: "Ramsar : le lac Alaotra"
+  url: "https://rsis.ramsar.org/ris/1312"

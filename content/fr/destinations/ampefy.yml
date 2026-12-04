@@ -1,0 +1,60 @@
+template: "destination"
+name: "Ampefy et le lac Itasy"
+title: "Ampefy et le lac Itasy : chutes de la Lily et geysers | MadaTrust"
+description: "Guide pratique d'Ampefy : lac Itasy, chutes de la Lily, geysers d'Analavory, randonnées sur les volcans, à environ 120 km à l'ouest d'Antananarivo."
+favourite: false
+photo_note: "Photo réelle à fournir : lac Itasy depuis Ampefy"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Ampefy au meilleur prix"
+verdict: "Une petite ville au bord du lac Itasy, à environ 120 km à l'ouest de Tana. Le paysage volcanique offre des chutes, des geysers et des sentiers faciles. C'est l'escapade idéale pour un ou deux jours, ou une étape sur la route de Miandrivazo."
+likes:
+- "Les chutes de la Lily, à pied depuis le village"
+- "Le calme du lac après l'agitation de Tana"
+dislikes:
+- "Peu de choses à faire au-delà de deux jours"
+- "Des week-ends animés quand les Tananariviens arrivent"
+sights:
+- name: "Les chutes de la Lily"
+  must: true
+  text: "Deux cascades de plus de vingt mètres sur la rivière Lily, à rejoindre par un sentier entre rizières et villages."
+- name: "Les geysers d'Analavory"
+  text: "Des sources froides qui jaillissent entre des dômes de dépôts calcaires orange. On s'arrête en venant de Tana."
+- name: "Le lac Itasy et l'îlot de la Vierge"
+  text: "Balade en pirogue sur le lac, puis vue sur les environs depuis la colline de la Vierge."
+tips:
+- kind: "bonplan"
+  text: "Venez en semaine : vous avez les sentiers et le lac presque pour vous."
+- kind: "avoid"
+  text: "Revenir de nuit vers Tana : partez avant la fin d'après-midi."
+getting_there:
+- how: "Depuis Antananarivo"
+  text: "par la RN1 vers l'ouest, environ 120 km et 2 h 30 à 3 heures de route."
+- how: "Vers l'Ouest"
+  text: "Ampefy se trouve sur la route de Tsiroanomandidy et peut servir d'étape vers Miandrivazo."
+facts:
+- label: "Combien de jours"
+  value: "1 à 2 nuits"
+- label: "Meilleure période"
+  value: "Toute l'année, plus sec d'avril à octobre"
+- label: "Altitude"
+  value: "Environ 1 200 m"
+related:
+- "destinations/antananarivo"
+- "destinations/antsirabe"
+faq:
+- q: "Peut-on faire Ampefy dans la journée depuis Tana ?"
+  a: "Oui, mais vous passez cinq à six heures sur la route. Une nuit au bord du lac rend la visite bien plus agréable."
+- q: "Les geysers sont-ils chauds ?"
+  a: "Non, ce sont des geysers d'eau froide et gazeuse. Les dépôts minéraux leur donnent leurs couleurs."
+sources:
+- name: "Routard : Ampefy (chutes de la Lily, geysers)"
+  url: "https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm"
+- name: "Wikipedia : région Itasy (lac, chutes, geysers)"
+  url: "https://en.wikipedia.org/wiki/Itasy_Region"

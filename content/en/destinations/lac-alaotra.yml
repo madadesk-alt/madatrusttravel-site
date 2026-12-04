@@ -1,0 +1,60 @@
+template: "destination"
+name: "Lake Alaotra"
+title: "Lake Alaotra: the bandro, rice fields and dugouts | MadaTrust"
+description: "Practical guide to Lake Alaotra: Madagascar's largest lake, the bandro bamboo lemur, dugout trips through the reeds, access via Ambatondrazaka."
+favourite: false
+photo_note: "Real photo to come: dugout in the reeds of Lake Alaotra"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The East"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Lake Alaotra at the best price"
+verdict: "Madagascar's largest lake, ringed by rice fields, north-east of Tana. Its marshes are home to the bandro, a lemur found nowhere else. You look for it by dugout through the reeds, with lake fishermen. A destination off the classic routes."
+likes:
+- "Dugout trips through the reeds at dawn"
+- "A lemur that lives only here"
+dislikes:
+- "A long drive from Tana"
+- "Few places to stay, all very simple"
+sights:
+- name: "Park Bandro"
+  must: true
+  text: "Near Andreba, protected marshes where the bandro lives. A simple camp welcomes visitors."
+- name: "Dugout trips on the lake"
+  text: "The lake is shallow. Fishermen guide you between reeds, water lilies and waterbirds."
+- name: "Ambatondrazaka"
+  text: "The main town, with its fish and rice market."
+tips:
+- kind: "bonplan"
+  text: "Go out by dugout early in the morning: the bandros are active and the light is beautiful."
+- kind: "avoid"
+  text: "Going in the heart of the rainy season: the tracks around the lake become difficult."
+getting_there:
+- how: "From Antananarivo"
+  text: "on the RN2 to Moramanga, then north on the RN44, about 160 km more to Ambatondrazaka."
+- how: "To Park Bandro"
+  text: "about 45 minutes by road from Ambatondrazaka."
+facts:
+- label: "How long to stay"
+  value: "2 nights"
+- label: "Best time"
+  value: "May to November"
+- label: "Status"
+  value: "Wetland of international importance (Ramsar)"
+related:
+- "destinations/andasibe"
+- "destinations/tamatave"
+faq:
+- q: "What is the bandro?"
+  a: "A small grey bamboo lemur that lives in the lake's reeds. It is the only lemur that lives in a marsh."
+- q: "Can you combine it with Andasibe?"
+  a: "Yes, both lie on the Moramanga road. Allow a day's drive between Andasibe and the lake."
+sources:
+- name: "Routard: Ambatondrazaka and Lake Alaotra (in French)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka"
+- name: "Ramsar: Lake Alaotra"
+  url: "https://rsis.ramsar.org/ris/1312"

@@ -1,0 +1,60 @@
+template: "destination"
+name: "Marojejy"
+title: "Marojejy National Park: mountain forest and trekking | MadaTrust"
+description: "Practical guide to Marojejy: primary mountain forest, camps, summit trek, the silky sifaka, access from Sambava via Manantenina."
+favourite: false
+photo_note: "Real photo to come: Marojejy forest and peaks"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "The North"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Marojejy at the best price"
+verdict: "A massif of primary forest in the north-east, listed by UNESCO, between Sambava and Andapa. Three camps line a steep trail that climbs to the 2,132 m summit. This is where you look for the silky sifaka, one of the world's rarest lemurs."
+likes:
+- "An untouched, rarely visited forest"
+- "A chance to see the silky sifaka"
+dislikes:
+- "Steep, slippery, wet trails"
+- "No electricity at the camps"
+sights:
+- name: "Camp Mantella"
+  must: true
+  text: "The first camp, a 4 to 5-hour walk from Manantenina, with cabins and beds."
+- name: "Camp Marojejia"
+  text: "Higher up, with views of the peaks and forest. The best area for the silky sifaka."
+- name: "The summit"
+  text: "The trek to the 2,132 m summit takes at least four days there and back."
+tips:
+- kind: "bonplan"
+  text: "Stay at least two nights in the park to give yourself time to find the silky sifaka."
+- kind: "avoid"
+  text: "Heading up without charging your batteries in Sambava: the camps have no power."
+getting_there:
+- how: "From Sambava"
+  text: "about 65 km of paved road to the park office in Manantenina, 1 to 1.5 hours."
+- how: "To the camps"
+  text: "on foot from Manantenina. Tickets, guides and porters are arranged at the park office, in cash."
+facts:
+- label: "How long to stay"
+  value: "2 to 4 nights"
+- label: "Best time"
+  value: "August to mid-November"
+- label: "Guide"
+  value: "Compulsory in the park"
+related:
+- "destinations/sambava"
+- "destinations/masoala"
+faq:
+- q: "Do you need to reach the summit?"
+  a: "No. The first two camps already offer the forest, the wildlife and the views. The summit is for strong walkers."
+- q: "Can you pay by card?"
+  a: "No. Entry, guides and porters are paid in cash, in ariary, at the park office."
+sources:
+- name: "Marojejy.com: visiting the park (Manantenina, camps)"
+  url: "https://marojejy.com/visiting"
+- name: "Marojejy.com: logistics (4 days for the summit)"
+  url: "https://marojejy.com/logistics/"

@@ -1,0 +1,61 @@
+template: "destination"
+name: "Ambositra et le pays zafimaniry"
+title: "Ambositra et les villages zafimaniry : bois sculpté | MadaTrust"
+description: "Guide pratique d'Ambositra : ateliers de marqueterie, savoir-faire zafimaniry inscrit à l'UNESCO, trek vers Antoetra et les villages."
+favourite: false
+photo_note: "Photo réelle à fournir : maison zafimaniry sculptée"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Ambositra au meilleur prix"
+verdict: "Sur la RN7, à environ 90 km au sud d'Antsirabe, Ambositra est la capitale malgache du travail du bois. Les ateliers de marqueterie bordent la rue. À une quarantaine de kilomètres, les villages zafimaniry gardent des maisons assemblées sans clou, un savoir-faire reconnu par l'UNESCO."
+likes:
+- "Les ateliers où l'on voit travailler les artisans"
+- "Le trek dans les villages zafimaniry"
+dislikes:
+- "Une ville où l'on ne reste souvent qu'une heure"
+- "Une piste difficile vers Antoetra en saison des pluies"
+sights:
+- name: "Les ateliers de marqueterie"
+  must: true
+  text: "Boîtes, tableaux et objets en bois précieux, fabriqués devant vous dans les ateliers du centre."
+- name: "Antoetra et les villages zafimaniry"
+  must: true
+  text: "Antoetra est le seul village zafimaniry accessible en voiture. De là, des treks d'un à plusieurs jours mènent aux hameaux de la forêt."
+- name: "La ville haute"
+  text: "Une colline avec une vue sur la ville et les rizières alentour."
+tips:
+- kind: "bonplan"
+  text: "Dormez une nuit dans un village zafimaniry chez l'habitant : c'est là que vous comprenez ce savoir-faire."
+- kind: "avoid"
+  text: "Acheter du bois de rose ou d'ébène : leur commerce est interdit et l'exportation aussi."
+getting_there:
+- how: "Depuis Antsirabe"
+  text: "environ 90 km au sud par la RN7, 2 heures de route."
+- how: "Vers Antoetra"
+  text: "environ 40 km au sud-est d'Ambositra, dont une partie en piste."
+facts:
+- label: "Combien de jours"
+  value: "Une étape, ou 2 à 3 jours avec le trek"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Altitude"
+  value: "Environ 1 300 m"
+related:
+- "destinations/antsirabe"
+- "destinations/ranomafana"
+faq:
+- q: "Le savoir-faire zafimaniry est-il classé ?"
+  a: "Oui. L'UNESCO l'a inscrit au patrimoine culturel immatériel de l'humanité."
+- q: "Faut-il un guide pour les villages ?"
+  a: "Oui. Un guide local organise le trek, présente les familles et aide à respecter les usages."
+sources:
+- name: "Wikipedia : Antoetra (42 km d'Ambositra)"
+  url: "https://en.wikipedia.org/wiki/Antoetra"
+- name: "Routard : Antoetra et les villages zafimaniry"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry/antoetra"

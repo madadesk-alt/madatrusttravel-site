@@ -1,0 +1,60 @@
+template: "destination"
+name: "Ambanja e il Sambirano"
+title: "Ambanja e la valle del Sambirano: cacao e spezie | MadaTrust"
+description: "Guida pratica ad Ambanja: piantagioni di cacao, ylang-ylang e spezie della valle del Sambirano, a 18 km dal porto di Ankify."
+favourite: false
+photo_note: "Foto reale in arrivo: cabosse di cacao del Sambirano"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "Il Nord"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Ambanja al miglior prezzo"
+verdict: "Una città del nord-ovest, nel cuore della valle del Sambirano, dove cresce uno dei cacao più pregiati al mondo. Le piantagioni aprono le porte per mostrare raccolta, fermentazione ed essiccazione. Ambanja è a 18 km da Ankify, da dove partono le barche per Nosy Be."
+likes:
+- "La visita di una piantagione, dalla pianta alla fava"
+- "I profumi di ylang-ylang e pepe"
+dislikes:
+- "Una città di passaggio, senza spiaggia"
+- "Un caldo umido tutto l'anno"
+sights:
+- name: "La piantagione Millot"
+  must: true
+  text: "Una piantagione storica fondata nel 1904, tra Ambanja e Ankify: cacao biologico, spezie e oli essenziali."
+- name: "La strada del cacao"
+  text: "Alcuni cioccolatieri di Ambanja fanno scoprire la filiera, dall'albero alla tavoletta."
+- name: "Il mercato di Ambanja"
+  text: "Frutta, spezie e cacao, in una città vivace."
+tips:
+- kind: "bonplan"
+  text: "Fate tappa in una piantagione sulla strada tra Diego e Ankify, prima di attraversare verso Nosy Be."
+- kind: "avoid"
+  text: "Arrivare ad Ankify nel tardo pomeriggio: il mare si alza spesso e le traversate diventano mosse."
+getting_there:
+- how: "Da Diego-Suarez"
+  text: "circa 240 km a sud sulla RN6, 5-6 ore, con l'Ankarana lungo la strada."
+- how: "Da Nosy Be"
+  text: "barca fino ad Ankify (30-45 minuti), poi 18 km di strada."
+facts:
+- label: "Quanti giorni"
+  value: "Una tappa, o 1 notte"
+- label: "Periodo migliore"
+  value: "Da maggio a novembre"
+- label: "Specialità"
+  value: "Cacao fine del Sambirano"
+related:
+- "destinations/nosy-be"
+- "destinations/diego-suarez"
+faq:
+- q: "Si può visitare una piantagione senza prenotare?"
+  a: "Meglio avvisare il giorno prima tramite l'agenzia o l'hotel, soprattutto per una visita guidata con pranzo."
+- q: "Bisogna dormire ad Ambanja?"
+  a: "Non è indispensabile. Molti viaggiatori fanno la visita lungo la strada e dormono a Nosy Be o ad Ankify."
+sources:
+- name: "Routard: Ambanja, valle del Sambirano (in francese)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ambanja"
+- name: "Lonely Planet: Millot Plantations (in inglese)"
+  url: "https://www.lonelyplanet.com/madagascar/ambanja/attractions/millot-plantations/a/poi-sig/1436013/1331376"

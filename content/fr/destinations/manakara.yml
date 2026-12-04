@@ -1,0 +1,60 @@
+template: "destination"
+name: "Manakara et le train FCE"
+title: "Manakara et le train FCE : la côte sud-est | MadaTrust"
+description: "Guide pratique de Manakara : train Fianarantsoa-Côte Est, canal des Pangalanes, plage et pirogues, sur la côte sud-est."
+favourite: false
+photo_note: "Photo réelle à fournir : train FCE en gare"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "L'Est"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Manakara au meilleur prix"
+verdict: "Une ville côtière du sud-est, au terminus du train qui descend de Fianarantsoa. Le voyage en train dure une journée ou plus, à travers 48 tunnels, des forêts et des villages. Une fois arrivé, vous découvrez le sud du canal des Pangalanes en pirogue."
+likes:
+- "La vie des villages vue depuis le train"
+- "Les balades en pirogue sur le canal"
+dislikes:
+- "Un train lent et souvent suspendu"
+- "Une mer trop dangereuse pour se baigner"
+sights:
+- name: "Le train FCE"
+  must: true
+  text: "163 km de voie, 48 tunnels et 67 ponts entre Fianarantsoa et Manakara. Le trajet prend souvent dix heures ou plus."
+- name: "Le canal des Pangalanes"
+  text: "Balades en pirogue entre villages de pêcheurs et forêts au bord de l'eau."
+- name: "Le bord de mer"
+  text: "Une longue plage battue par les vagues, belle pour marcher, pas pour nager."
+tips:
+- kind: "bonplan"
+  text: "Prenez le train de Fianarantsoa vers Manakara : vous passez le plus beau tronçon en plein jour."
+- kind: "avoid"
+  text: "Se baigner dans l'océan : les courants sont forts et il y a des requins."
+getting_there:
+- how: "En train depuis Fianarantsoa"
+  text: "en principe les mardis et samedis, retour les mercredis et dimanches. Confirmez sur place, la ligne s'arrête souvent."
+- how: "Par la route"
+  text: "depuis Ranomafana par la RN25 puis la RN12, plusieurs heures de route."
+facts:
+- label: "Combien de jours"
+  value: "2 nuits"
+- label: "Meilleure période"
+  value: "Septembre à décembre, plus sec"
+- label: "Train"
+  value: "Horaires à confirmer sur place"
+related:
+- "destinations/fianarantsoa"
+- "destinations/canal-des-pangalanes"
+faq:
+- q: "Le train FCE circule-t-il en ce moment ?"
+  a: "La ligne a connu de longues coupures et l'État annonce sa relance. Demandez à votre agence de vérifier juste avant le départ."
+- q: "Combien dure le trajet ?"
+  a: "Comptez au moins une dizaine d'heures. Les pannes peuvent l'allonger beaucoup."
+sources:
+- name: "Lonely Planet : voyager sur le train FCE"
+  url: "https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train"
+- name: "L'Express de Madagascar : le train entame sa résurrection (octobre 2026)"
+  url: "https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html"

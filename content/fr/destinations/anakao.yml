@@ -1,0 +1,60 @@
+template: "destination"
+name: "Anakao et Nosy Ve"
+title: "Anakao et Nosy Ve : plage, pêcheurs vezo et oiseaux | MadaTrust"
+description: "Guide pratique d'Anakao : village de pêcheurs vezo, plage, îlot de Nosy Ve et ses oiseaux marins, accès en bateau depuis Tuléar."
+favourite: false
+photo_note: "Photo réelle à fournir : pirogues vezo à Anakao"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Anakao au meilleur prix"
+verdict: "Un village de pêcheurs vezo à environ 50 km au sud de Tuléar, qu'on rejoint en bateau. La plage est longue et calme, et l'îlot de Nosy Ve, en face, abrite des colonies d'oiseaux marins. Plus isolé qu'Ifaty, Anakao convient à ceux qui veulent finir la RN7 dans le calme."
+likes:
+- "Les pirogues à balancier des pêcheurs vezo"
+- "Nosy Ve et ses oiseaux, dont le phaéton"
+dislikes:
+- "Un accès qui dépend de la mer"
+- "Peu de choix en dehors des hôtels"
+sights:
+- name: "Nosy Ve"
+  must: true
+  text: "Un îlot plat en face du village, avec des colonies de phaétons et un récif pour le snorkeling."
+- name: "Le village vezo"
+  text: "Les pêcheurs partent en pirogue à voile au lever du jour et reviennent au milieu de la journée."
+- name: "Nosy Satrana"
+  text: "Une presqu'île au sud, avec un récif et de bons spots de snorkeling."
+tips:
+- kind: "bonplan"
+  text: "Partez de Tuléar le matin : la mer est plus calme et la traversée plus agréable."
+- kind: "avoid"
+  text: "Venir par la piste depuis Tuléar : elle est longue et mauvaise, le bateau est plus rapide."
+getting_there:
+- how: "Depuis Tuléar"
+  text: "en bateau, environ 1 heure selon la mer. Les hôtels organisent le transfert."
+- how: "Depuis l'Isalo"
+  text: "par la RN7 jusqu'à Tuléar, puis le bateau."
+facts:
+- label: "Combien de jours"
+  value: "2 à 3 nuits"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "Par bateau uniquement en pratique"
+related:
+- "destinations/tulear-ifaty"
+- "destinations/isalo"
+faq:
+- q: "Anakao ou Ifaty ?"
+  a: "Ifaty se rejoint en voiture et propose plus d'hôtels. Anakao, par bateau, est plus calme et plus isolé."
+- q: "Faut-il un permis pour Nosy Ve ?"
+  a: "Une petite taxe d'accès est demandée. Votre hôtel ou votre piroguier s'en occupe."
+sources:
+- name: "Audley Travel : Anakao"
+  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
+- name: "Road Trip Africa : Tuléar, Ifaty (distances)"
+  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"

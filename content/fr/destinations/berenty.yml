@@ -1,0 +1,59 @@
+template: "destination"
+name: "Berenty"
+title: "Réserve de Berenty : propithèques et makis du Sud | MadaTrust"
+description: "Guide pratique de la réserve de Berenty : propithèques de Verreaux qui sautent au sol, makis, forêt-galerie et forêt épineuse, accès depuis Fort-Dauphin."
+favourite: false
+photo_note: "Photo réelle à fournir : propithèque de Verreaux à Berenty"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Berenty au meilleur prix"
+verdict: "Une réserve privée créée en 1936 au bord du fleuve Mandrare, à l'ouest de Fort-Dauphin. Les makis et les propithèques de Verreaux y sont habitués aux visiteurs. Le matin, les propithèques traversent les clairières en bondissant de côté, comme s'ils dansaient."
+likes:
+- "Les propithèques qui « dansent » au sol"
+- "Des makis faciles à observer"
+dislikes:
+- "Une route longue et parfois mauvaise depuis Fort-Dauphin"
+- "Des champs de sisal autour de la réserve"
+sights:
+- name: "La forêt-galerie de tamariniers"
+  must: true
+  text: "Le long du Mandrare, la forêt abrite makis, propithèques et lémuriens bruns."
+- name: "La forêt épineuse"
+  text: "Une parcelle de didiéréacées et de plantes du Sud, au paysage étrange."
+- name: "La balade de nuit"
+  text: "Lépilémurs, microcèbes et caméléons, avec un guide de la réserve."
+tips:
+- kind: "bonplan"
+  text: "Observez les propithèques tôt le matin : c'est là qu'ils traversent les espaces ouverts."
+- kind: "avoid"
+  text: "Prendre la route sans vérifier les conseils de sécurité : une partie de la région Anosy est déconseillée, voyagez avec une agence."
+getting_there:
+- how: "Depuis Fort-Dauphin"
+  text: "environ 90 km vers l'ouest, 3 à 4 heures de route selon l'état de la chaussée."
+- how: "En avion"
+  text: "vol jusqu'à Fort-Dauphin depuis Tana, puis la route."
+facts:
+- label: "Combien de jours"
+  value: "1 à 2 nuits"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Statut"
+  value: "Réserve privée"
+related:
+- "destinations/fort-dauphin"
+faq:
+- q: "Berenty en une journée depuis Fort-Dauphin ?"
+  a: "C'est possible mais long. Une nuit sur place permet la balade de nuit et l'observation au lever du jour."
+- q: "La région est-elle sûre ?"
+  a: "France Diplomatie déconseille une partie de la région Anosy à cause de bandes armées. Le trajet vers Berenty se fait en général avec une agence : vérifiez les conseils en vigueur avant de partir."
+sources:
+- name: "Lonely Planet : Réserve Privée de Berenty"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/reserve-privee-de-berenty/a/poi-sig/1436200/1331347"
+- name: "Routard : Amboasary (Berenty, sécurité)"
+  url: "https://www.routard.com/guide_voyage_lieu/11016-amboasary.htm"

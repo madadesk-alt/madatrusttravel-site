@@ -1,0 +1,60 @@
+template: "destination"
+name: "Discesa della Tsiribihina"
+title: "Discesa della Tsiribihina: piroga, chiatta e bivacco | MadaTrust"
+description: "Guida pratica alla discesa della Tsiribihina, da Miandrivazo a Belo-sur-Tsiribihina: piroga o chiatta, bivacco, stagione e proseguimento verso gli Tsingy."
+favourite: false
+photo_note: "Foto reale in arrivo: piroga sulla Tsiribihina"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "L'Ovest"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "La Tsiribihina al miglior prezzo"
+verdict: "Circa 145 km di fiume tra Miandrivazo e Belo-sur-Tsiribihina, da fare in tre giorni in chiatta o poco di più in piroga. Si dorme sui banchi di sabbia, si incontrano villaggi e una cascata dove fare il bagno. È anche un bel modo per raggiungere gli Tsingy de Bemaraha."
+likes:
+- "Il ritmo lento del fiume e le notti sotto le stelle"
+- "La cascata di Anosinampela e la sua piscina naturale"
+dislikes:
+- "Il sole forte in piroga, senza ombra"
+- "Il rumore delle chiatte a motore"
+sights:
+- name: "Le gole della Tsiribihina"
+  must: true
+  text: "Il primo giorno il fiume attraversa gole boscose dove vivono lemuri e uccelli."
+- name: "La cascata di Anosinampela"
+  text: "Una sosta classica per un bagno sotto la cascata, a metà discesa."
+- name: "Belo-sur-Tsiribihina"
+  text: "La cittadina d'arrivo, con il suo mercato. Da qui parte la pista verso Bekopaka e gli Tsingy."
+tips:
+- kind: "bonplan"
+  text: "Scegliete la piroga per la calma, la chiatta per l'ombra e lo spazio a bordo."
+- kind: "avoid"
+  text: "Partire senza verificare che l'acqua in bottiglia per tre giorni sia compresa nel prezzo."
+getting_there:
+- how: "Da Antsirabe"
+  text: "circa 220 km di strada verso ovest fino a Miandrivazo, il punto di partenza."
+- how: "Dopo la discesa"
+  text: "da Belo-sur-Tsiribihina una pista porta a nord verso Bekopaka (Tsingy) o a sud verso Morondava."
+facts:
+- label: "Quanti giorni"
+  value: "3 giorni in chiatta, 3-5 giorni in piroga"
+- label: "Periodo migliore"
+  value: "Da aprile a ottobre"
+- label: "Notti"
+  value: "Bivacco sui banchi di sabbia"
+related:
+- "destinations/tsingy-de-bemaraha"
+- "destinations/morondava"
+faq:
+- q: "Piroga o chiatta?"
+  a: "La piroga è silenziosa e più autentica, ma si sta seduti al sole. La chiatta è più rapida, con un tetto e spazio per muoversi."
+- q: "Si può proseguire verso gli Tsingy?"
+  a: "Sì, è il programma classico: discesa del fiume, poi pista verso Bekopaka e gli Tsingy de Bemaraha, nella stagione secca."
+sources:
+- name: "Lonely Planet: lungo la Tsiribihina (145 km, durata, in francese)"
+  url: "https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina"
+- name: "Routard: Miandrivazo, punto di partenza (in francese)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo"

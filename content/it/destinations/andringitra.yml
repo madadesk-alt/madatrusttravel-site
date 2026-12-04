@@ -1,0 +1,61 @@
+template: "destination"
+name: "Andringitra e Tsaranoro"
+title: "Andringitra e Tsaranoro: Pic Boby ed escursioni | MadaTrust"
+description: "Guida pratica all'Andringitra: salita al Pic Boby, valle e massiccio dello Tsaranoro, accesso da Ambalavao, stagione e livello."
+favourite: false
+photo_note: "Foto reale in arrivo: il massiccio dello Tsaranoro"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "Gli Altopiani"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "L'Andringitra al miglior prezzo"
+verdict: "Un massiccio di granito a sud di Ambalavao, con il Pic Boby, la vetta accessibile più alta dell'isola a 2.658 m. La valle dello Tsaranoro, ai suoi piedi, offre falesie e villaggi di terra. Il posto migliore del Madagascar per il trekking in montagna."
+likes:
+- "L'alba in cima al Pic Boby"
+- "Le falesie dello Tsaranoro sopra la valle"
+dislikes:
+- "Notti fredde in quota, a volte sotto zero"
+- "Piste d'accesso lunghe e dissestate"
+sights:
+- name: "La salita al Pic Boby"
+  must: true
+  text: "Due o tre giorni di cammino sul circuito Imarivolanitra, con una notte al campo prima della vetta."
+- name: "La valle dello Tsaranoro"
+  must: true
+  text: "Una valle chiusa da falesie di granito, con lodge ed escursioni in giornata, tra cui il giro del massiccio."
+- name: "Le cascate sacre"
+  text: "Le cascate di Riandahy e Riambavy, sulla via della valle di Namoly. Rispettate i fady indicati dalla guida."
+tips:
+- kind: "bonplan"
+  text: "Dormite una notte nella valle dello Tsaranoro prima di salire: camminate meglio e vi godete il tramonto sulle falesie."
+- kind: "avoid"
+  text: "Salire al Pic Boby senza sacco a pelo caldo: la notte al campo è fredda."
+getting_there:
+- how: "Verso la valle dello Tsaranoro"
+  text: "sulla RN7 a sud di Ambalavao, poi una ventina di chilometri di pista in 4x4."
+- how: "Verso l'ingresso di Namoly"
+  text: "da Ambalavao, circa 47 km di pista in 4x4, 3-4 ore."
+facts:
+- label: "Quanti giorni"
+  value: "2-4 notti"
+- label: "Periodo migliore"
+  value: "Da aprile a novembre"
+- label: "Guida"
+  value: "Obbligatoria nel parco"
+related:
+- "destinations/ambalavao"
+- "destinations/isalo"
+faq:
+- q: "Il Pic Boby è difficile?"
+  a: "La salita richiede una buona forma fisica, senza tecnica. Prevedete almeno due giorni, tre per stare tranquilli."
+- q: "Meglio dormire allo Tsaranoro o a Namoly?"
+  a: "Lo Tsaranoro ha più lodge ed escursioni in giornata. Namoly è l'ingresso più diretto per il Pic Boby."
+sources:
+- name: "Routard: Pic Boby (2.658 m, accesso da Ambalavao, in francese)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/plateau-de-diavolana"
+- name: "Routard: valle dello Tsaranoro (in francese)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"

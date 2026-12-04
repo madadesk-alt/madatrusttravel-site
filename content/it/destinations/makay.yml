@@ -1,0 +1,60 @@
+template: "destination"
+name: "Makay"
+title: "Massiccio del Makay: canyon, trekking e spedizioni | MadaTrust"
+description: "Guida pratica al Makay: canyon, piscine naturali, trekking di più giorni con bivacco, accesso in 4x4 e stagione secca."
+favourite: false
+photo_note: "Foto reale in arrivo: un canyon del Makay"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "L'Ovest"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Una spedizione al Makay al miglior prezzo"
+verdict: "Un massiccio di arenaria di quasi 4.000 km² nel sud-ovest, tagliato da centinaia di canyon. Camminate per diversi giorni con portatori e cuochi, tra falesie, fiumi e foreste isolate. Il Makay si apre piano piano al turismo: è una vera spedizione, non un'escursione."
+likes:
+- "Canyon dove non si incontra quasi nessuno"
+- "I bagni nei fiumi e nelle piscine naturali"
+dislikes:
+- "Due o tre giorni di pista in 4x4 da Tana"
+- "Serve una buona forma fisica: guadi e passaggi a carponi"
+sights:
+- name: "I canyon del nord"
+  must: true
+  text: "Gole profonde e umide, orlate di pandanus. Le guide specializzate conoscono i passaggi tra i canyon."
+- name: "Fiumi e piscine naturali"
+  text: "Si attraversa spesso l'acqua a piedi. Le vasche limpide sono la pausa bagno dopo le lunghe camminate."
+- name: "Le notti in bivacco"
+  text: "Tende sui banchi di sabbia e pasti cotti sul fuoco dalla squadra locale."
+tips:
+- kind: "bonplan"
+  text: "Partite con un'agenzia che lavora con guide del Makay formate da anni: conoscono gli itinerari e i villaggi."
+- kind: "avoid"
+  text: "Andarci nella stagione delle piogge: piste e fiumi diventano impraticabili."
+getting_there:
+- how: "Da Antananarivo"
+  text: "sulla RN7 fino ad Antsirabe, poi verso ovest e Malaimbandy. Un'ultima pista porta ai villaggi di partenza, come Tsiazorambo. Calcolate due o tre giorni di strada."
+- how: "Da sud"
+  text: "alcuni circuiti entrano da Ranohira, vicino all'Isalo, prima di lunghe ore di pista."
+facts:
+- label: "Quanti giorni"
+  value: "Da 8 a 15 giorni, di cui 4-10 di cammino"
+- label: "Periodo migliore"
+  value: "Da aprile a novembre (stagione secca)"
+- label: "Livello"
+  value: "Buon camminatore, a proprio agio in acqua"
+related:
+- "destinations/isalo"
+- "destinations/tsingy-de-bemaraha"
+faq:
+- q: "Si può andare al Makay senza agenzia?"
+  a: "È sconsigliato. Servono un 4x4, una guida che conosca i canyon, portatori e tutta l'attrezzatura da bivacco."
+- q: "Bisogna essere molto sportivi?"
+  a: "Si cammina diverse ore al giorno, si attraversano fiumi e a volte si passa a carponi. Basta una buona forma fisica, senza tecnica d'arrampicata."
+sources:
+- name: "L'Express de Madagascar via AllAfrica: il Makay attira sempre più visitatori (in francese)"
+  url: "https://fr.allafrica.com/stories/202411170195.html"
+- name: "Nomade Aventure: trekking al Makay, accesso da Tsiazorambo (in francese)"
+  url: "https://www.nomade-aventure.com/voyage-aventure/madagascar/trek-makay-tsingy-madagascar/mdg71"

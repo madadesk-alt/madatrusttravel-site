@@ -1,0 +1,61 @@
+template: "destination"
+name: "Fianarantsoa"
+title: "Fianarantsoa: città alta, vigneti e tè | MadaTrust"
+description: "Guida pratica a Fianarantsoa: città alta storica, vigneti del paese betsileo, piantagione di tè di Sahambavy e partenza del treno FCE."
+favourite: false
+photo_note: "Foto reale in arrivo: la città alta di Fianarantsoa"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "Gli Altopiani"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Fianarantsoa al miglior prezzo"
+verdict: "La capitale del paese betsileo, fondata nel 1831 su una collina. La città alta conserva chiese e case di mattoni. Intorno si trovano gli unici vigneti dell'isola e una grande piantagione di tè. È anche la stazione di partenza del treno per Manakara."
+likes:
+- "Le stradine e le chiese della città alta"
+- "Le degustazioni nei vigneti"
+dislikes:
+- "Una città bassa rumorosa e congestionata"
+- "Notti fresche da giugno ad agosto"
+sights:
+- name: "La città alta"
+  must: true
+  text: "Il cuore storico protetto, con case di mattoni, chiese e vista sulla città bassa."
+- name: "I vigneti"
+  text: "Tenute del paese betsileo, intorno a Fianarantsoa e Ambalavao, dove si assaggiano vini malgasci."
+- name: "La piantagione di tè di Sahambavy"
+  text: "Una ventina di chilometri a est: colline di tè e visita della fabbrica."
+tips:
+- kind: "bonplan"
+  text: "Visitate la città alta la mattina presto, quando la luce è morbida e le strade tranquille."
+- kind: "avoid"
+  text: "Contare sul treno FCE senza margine: i suoi orari sono molto incerti."
+getting_there:
+- how: "Da Antsirabe"
+  text: "circa 240 km a sud sulla RN7, 5-6 ore, con una sosta ad Ambositra."
+- how: "Da Ranomafana"
+  text: "circa 65 km, 2 ore."
+facts:
+- label: "Quanti giorni"
+  value: "1 notte"
+- label: "Periodo migliore"
+  value: "Da aprile a novembre"
+- label: "Altitudine"
+  value: "Circa 1.200 m"
+related:
+- "destinations/ranomafana"
+- "destinations/ambalavao"
+- "destinations/manakara"
+faq:
+- q: "Vale la pena fermarsi a Fianarantsoa?"
+  a: "Basta una notte, spesso tra Ranomafana e Ambalavao. Permette di vedere la città alta e un vigneto."
+- q: "Si può prendere il treno per Manakara?"
+  a: "In teoria due volte a settimana, ma la linea si ferma spesso. Informatevi sul posto qualche giorno prima."
+sources:
+- name: "Lonely Planet: Tanana Ambony, la città alta (in francese)"
+  url: "https://www.lonelyplanet.fr/poi/tanana-ambony"
+- name: "Routard: Sahambavy, piantagione di tè (in francese)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"

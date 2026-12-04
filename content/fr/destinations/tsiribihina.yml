@@ -1,0 +1,60 @@
+template: "destination"
+name: "Descente de la Tsiribihina"
+title: "Descente de la Tsiribihina : pirogue, chaland et bivouac | MadaTrust"
+description: "Guide pratique de la descente de la Tsiribihina, de Miandrivazo à Belo-sur-Tsiribihina : pirogue ou chaland, bivouac, saison et suite vers les Tsingy."
+favourite: false
+photo_note: "Photo réelle à fournir : pirogue sur la Tsiribihina"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "L'Ouest"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "La Tsiribihina au meilleur prix"
+verdict: "Environ 145 km de fleuve entre Miandrivazo et Belo-sur-Tsiribihina, à faire en trois jours en chaland ou un peu plus en pirogue. Vous dormez sur les bancs de sable, vous croisez des villages et une cascade où l'on se baigne. C'est aussi une belle façon de rejoindre les Tsingy de Bemaraha."
+likes:
+- "Le rythme lent du fleuve et les nuits sous les étoiles"
+- "La cascade d'Anosinampela et sa piscine naturelle"
+dislikes:
+- "Le soleil fort en pirogue, sans ombre"
+- "Le bruit des chalands à moteur"
+sights:
+- name: "Les gorges de la Tsiribihina"
+  must: true
+  text: "Le premier jour, le fleuve traverse des gorges boisées où vivent lémuriens et oiseaux."
+- name: "La cascade d'Anosinampela"
+  text: "Une halte classique pour se baigner sous une chute d'eau, au milieu de la descente."
+- name: "Belo-sur-Tsiribihina"
+  text: "La petite ville d'arrivée, avec son marché. La piste vers Bekopaka et les Tsingy part d'ici."
+tips:
+- kind: "bonplan"
+  text: "Choisissez la pirogue pour le calme, le chaland pour l'ombre et l'espace à bord."
+- kind: "avoid"
+  text: "Partir sans vérifier que l'eau en bouteille pour trois jours est bien prévue dans le prix."
+getting_there:
+- how: "Depuis Antsirabe"
+  text: "environ 220 km de route vers l'ouest jusqu'à Miandrivazo, le point de départ."
+- how: "Après la descente"
+  text: "de Belo-sur-Tsiribihina, une piste mène au nord vers Bekopaka (Tsingy) ou au sud vers Morondava."
+facts:
+- label: "Combien de jours"
+  value: "3 jours en chaland, 3 à 5 jours en pirogue"
+- label: "Meilleure période"
+  value: "Avril à octobre"
+- label: "Nuits"
+  value: "Bivouac sur les bancs de sable"
+related:
+- "destinations/tsingy-de-bemaraha"
+- "destinations/morondava"
+faq:
+- q: "Pirogue ou chaland ?"
+  a: "La pirogue est silencieuse et plus authentique, mais vous restez assis au soleil. Le chaland est plus rapide, avec un toit et de la place pour bouger."
+- q: "Peut-on enchaîner avec les Tsingy ?"
+  a: "Oui, c'est le programme classique : descente du fleuve, puis piste vers Bekopaka et les Tsingy de Bemaraha, en saison sèche."
+sources:
+- name: "Lonely Planet : au fil de la Tsiribihina (145 km, durée)"
+  url: "https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina"
+- name: "Routard : Miandrivazo, point de départ de la descente"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo"

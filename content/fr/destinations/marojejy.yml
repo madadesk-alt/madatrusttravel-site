@@ -1,0 +1,60 @@
+template: "destination"
+name: "Marojejy"
+title: "Parc national de Marojejy : forêt de montagne et trek | MadaTrust"
+description: "Guide pratique de Marojejy : forêt primaire de montagne, camps, trek au sommet, propithèque soyeux, accès depuis Sambava par Manantenina."
+favourite: false
+photo_note: "Photo réelle à fournir : forêt et sommets de Marojejy"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Marojejy au meilleur prix"
+verdict: "Un massif de forêt primaire au nord-est, classé par l'UNESCO, entre Sambava et Andapa. Trois camps jalonnent un sentier raide qui monte jusqu'au sommet à 2 132 m. On y cherche le propithèque soyeux, l'un des lémuriens les plus rares au monde."
+likes:
+- "Une forêt intacte et très peu visitée"
+- "Les chances de voir le propithèque soyeux"
+dislikes:
+- "Des sentiers raides, glissants et humides"
+- "Pas d'électricité dans les camps"
+sights:
+- name: "Le camp Mantella"
+  must: true
+  text: "Le premier camp, à 4 ou 5 heures de marche de Manantenina, avec des cabanes équipées de lits."
+- name: "Le camp Marojejia"
+  text: "Plus haut, avec une vue sur les pics et la forêt. Le meilleur secteur pour le propithèque soyeux."
+- name: "Le sommet"
+  text: "Le trek jusqu'au sommet à 2 132 m demande au moins quatre jours aller-retour."
+tips:
+- kind: "bonplan"
+  text: "Restez au moins deux nuits dans le parc pour avoir le temps de chercher le propithèque soyeux."
+- kind: "avoid"
+  text: "Monter sans avoir chargé vos batteries à Sambava : les camps n'ont pas de courant."
+getting_there:
+- how: "Depuis Sambava"
+  text: "environ 65 km de route goudronnée jusqu'au bureau du parc à Manantenina, 1 heure à 1 h 30."
+- how: "Vers les camps"
+  text: "à pied depuis Manantenina. Billets, guides et porteurs se prennent au bureau du parc, en espèces."
+facts:
+- label: "Combien de jours"
+  value: "2 à 4 nuits"
+- label: "Meilleure période"
+  value: "Août à mi-novembre"
+- label: "Guide"
+  value: "Obligatoire dans le parc"
+related:
+- "destinations/sambava"
+- "destinations/masoala"
+faq:
+- q: "Faut-il aller jusqu'au sommet ?"
+  a: "Non. Les deux premiers camps offrent déjà la forêt, la faune et la vue. Le sommet est réservé aux bons marcheurs."
+- q: "Peut-on payer par carte ?"
+  a: "Non. Entrée, guides et porteurs se payent en espèces, en ariary, au bureau du parc."
+sources:
+- name: "Marojejy.com : visiter le parc (Manantenina, camps)"
+  url: "https://marojejy.com/visiting"
+- name: "Marojejy.com : logistique (4 jours pour le sommet)"
+  url: "https://marojejy.com/logistics/"

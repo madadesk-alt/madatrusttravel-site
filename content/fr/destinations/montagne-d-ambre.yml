@@ -1,0 +1,60 @@
+template: "destination"
+name: "Montagne d'Ambre"
+title: "Parc national de la Montagne d'Ambre : forêt et cascades | MadaTrust"
+description: "Guide pratique de la Montagne d'Ambre : forêt humide de montagne, cascades, lacs de cratère, caméléons, à une heure de Diego-Suarez par Joffreville."
+favourite: false
+photo_note: "Photo réelle à fournir : cascade de la Montagne d'Ambre"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "La Montagne d'Ambre au meilleur prix"
+verdict: "Le premier parc national de Madagascar, créé en 1958, sur un massif volcanique au sud de Diego. La forêt humide y tranche avec la côte sèche. Vous marchez vers des cascades et des lacs de cratère, avec de bonnes chances de voir des lémuriens et de minuscules caméléons."
+likes:
+- "La fraîcheur de la forêt après la chaleur de Diego"
+- "Les cascades et les caméléons"
+dislikes:
+- "Une piste abîmée entre Joffreville et l'entrée"
+- "Souvent de la pluie et de la boue"
+sights:
+- name: "Les cascades"
+  must: true
+  text: "La Cascade sacrée et la cascade d'Antomboka, au bout de sentiers dans la forêt."
+- name: "Les lacs de cratère"
+  text: "Des lacs au fond d'anciens volcans, entourés de forêt."
+- name: "La faune"
+  text: "Lémuriens couronnés, brookesia, geckos à queue plate et nombreux oiseaux."
+tips:
+- kind: "bonplan"
+  text: "Dormez à Joffreville : vous entrez dans le parc tôt, quand la faune est active."
+- kind: "avoid"
+  text: "Venir sans veste de pluie ni chaussures fermées."
+getting_there:
+- how: "Depuis Diego-Suarez"
+  text: "environ 30 à 35 km vers le sud par la RN6 puis une route locale jusqu'à Joffreville, environ 1 heure."
+- how: "Depuis Joffreville"
+  text: "l'entrée est à 3 km, par une piste à faire en 4x4."
+facts:
+- label: "Combien de jours"
+  value: "Une journée, ou 1 nuit à Joffreville"
+- label: "Meilleure période"
+  value: "Septembre à novembre"
+- label: "Guide"
+  value: "Obligatoire dans le parc"
+related:
+- "destinations/diego-suarez"
+- "destinations/ankarana"
+faq:
+- q: "Peut-on visiter la Montagne d'Ambre dans la journée depuis Diego ?"
+  a: "Oui, c'est l'excursion la plus courante. Une nuit à Joffreville permet une balade de nuit et une visite plus tôt le matin."
+- q: "Fait-il froid ?"
+  a: "Plus frais qu'à Diego, et souvent humide. Une petite polaire et une veste de pluie suffisent."
+sources:
+- name: "Routard : parc national de la Montagne d'Ambre"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre"
+- name: "WildMadagascar : Montagne d'Ambre (Joffreville, distance)"
+  url: "https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html"

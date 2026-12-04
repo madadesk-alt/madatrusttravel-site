@@ -1,0 +1,60 @@
+template: "destination"
+name: "Sambava e la costa della vaniglia"
+title: "Sambava e la regione SAVA: la costa della vaniglia | MadaTrust"
+description: "Guida pratica a Sambava e alla regione SAVA: piantagioni e lavorazione della vaniglia, palmeto di cocco, porta del parco di Marojejy."
+favourite: false
+photo_note: "Foto reale in arrivo: baccelli di vaniglia ad essiccare"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinazioni"
+  page: "destinations"
+- name: "Il Nord"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "La SAVA al miglior prezzo"
+verdict: "Sambava è la capitale della SAVA, la regione che produce gran parte della vaniglia mondiale insieme ad Antalaha, Vohémar e Andapa. Si visitano piantagioni e laboratori dove la vaniglia asciuga al sole. La città è anche la porta d'accesso al parco di Marojejy."
+likes:
+- "Capire tutto della vaniglia, dal fiore al baccello"
+- "Una regione pochissimo turistica"
+dislikes:
+- "Un accesso quasi solo in aereo"
+- "Molta pioggia da dicembre a marzo"
+sights:
+- name: "Piantagioni e laboratori di vaniglia"
+  must: true
+  text: "La vaniglia si impollina a mano, poi asciuga per settimane al sole. I preparatori mostrano ogni fase."
+- name: "Il palmeto di Soavoanio"
+  text: "Una delle più grandi piantagioni di cocco al mondo, vicino a Sambava."
+- name: "Antalaha"
+  text: "Una città vicina cresciuta con la vaniglia all'inizio del XX secolo."
+tips:
+- kind: "bonplan"
+  text: "Combinate Sambava con Marojejy: li separano 65 km di strada asfaltata."
+- kind: "avoid"
+  text: "Comprare vaniglia senza sapere come trasportarla: va tenuta all'asciutto, in una confezione chiusa."
+getting_there:
+- how: "In aereo"
+  text: "voli interni per Sambava da Tana, a volte via altre città del Nord."
+- how: "Su strada"
+  text: "la strada del Nord è lunga e in cattivo stato. L'aereo resta la soluzione pratica."
+facts:
+- label: "Quanti giorni"
+  value: "2 notti, di più con Marojejy"
+- label: "Periodo migliore"
+  value: "Da maggio a novembre"
+- label: "Specialità"
+  value: "Vaniglia"
+related:
+- "destinations/marojejy"
+- "destinations/masoala"
+faq:
+- q: "Quando si vede la vaniglia?"
+  a: "La si vede asciugare e lavorare per gran parte dell'anno. La raccolta inizia di solito verso l'inverno australe, secondo gli anni."
+- q: "Si può portare a casa la vaniglia?"
+  a: "Sì, in quantità ragionevole per uso personale. Verificate le regole del vostro paese al rientro."
+sources:
+- name: "Lonely Planet: la costa della Vaniglia (in francese)"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"
+- name: "MadaCamp: Sambava (vaniglia, palmeto, voli, in inglese)"
+  url: "https://madacamp.com/Sambava"
