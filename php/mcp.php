@@ -8,6 +8,8 @@
  * Le guide est seulement lu ; les demandes de devis partent par email, rien n'est stocké.
  */
 
+require_once __DIR__ . '/mailer.php';
+
 const SERVER_NAME    = 'madatrusttravel';
 const SERVER_TITLE   = 'MadaTrust Travel — Madagascar travel guide';
 const SERVER_VERSION = '1.0.0';
@@ -352,14 +354,7 @@ function tool_request_quote(array $a): array {
     $lines[] = '';
     $lines[] = 'Reçue le ' . date('d/m/Y à H:i') . ' (heure du serveur).';
     $lines[] = 'Répondez directement à cet email pour écrire au voyageur.';
-    $headers = [
-        'From: MadaTrust Travel <' . FROM_EMAIL . '>',
-        'Reply-To: ' . $email,
-    'Bcc: madadesk@gmail.com',
-        'Content-Type: text/plain; charset=UTF-8',
-        'X-Mailer: MadaTrust Travel MCP',
-    ];
-    $sent = @mail(DEST_EMAIL, '=?UTF-8?B?' . base64_encode($subject) . '?=', implode("\n", $lines), implode("\r\n", $headers), '-f' . FROM_EMAIL);
+    $sent = mt_send_mail([DEST_EMAIL], ['madadesk@gmail.com'], FROM_EMAIL, 'MadaTrust Travel', $email, $subject, implode("\n", $lines), 'MadaTrust Travel MCP');
     if (!$sent) {
         return text_result('The request could not be sent. Please use the web form: ' . SITE . '/' . $lang . '/devis/ or write to contact@madatrusttravel.com', true);
     }

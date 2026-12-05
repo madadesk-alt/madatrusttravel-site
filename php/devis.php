@@ -7,6 +7,8 @@
  * Aucune donnée n'est stockée sur le serveur.
  */
 
+require_once __DIR__ . '/mailer.php';
+
 // ---- Réglages -------------------------------------------------------------
 const DEST_EMAIL  = 'contact@madatrusttravel.com';   // qui reçoit les demandes (webmail Hostinger)
 const FROM_EMAIL  = 'contact@madatrusttravel.com';   // expéditeur : boîte du site (Hostinger)
@@ -94,20 +96,7 @@ $lines[] = 'Reçue le ' . date('d/m/Y à H:i') . ' (heure du serveur).';
 $lines[] = 'Répondez directement à cet email pour écrire au voyageur.';
 $body = implode("\n", $lines);
 
-$headers = [
-    'From: MadaTrust Travel <' . FROM_EMAIL . '>',
-    'Reply-To: ' . $email,
-    'Bcc: madadesk@gmail.com',
-    'Content-Type: text/plain; charset=UTF-8',
-    'X-Mailer: MadaTrust Travel',
-];
-$sent = mail(
-    DEST_EMAIL,
-    '=?UTF-8?B?' . base64_encode($subject) . '?=',
-    $body,
-    implode("\r\n", $headers),
-    '-f' . FROM_EMAIL
-);
+$sent = mt_send_mail([DEST_EMAIL], ['madadesk@gmail.com'], FROM_EMAIL, 'MadaTrust Travel', $email, $subject, $body);
 
 if (!$sent) {
     back($lang, 'devis', 'erreur=3');
