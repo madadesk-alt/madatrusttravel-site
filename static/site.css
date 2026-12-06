@@ -1,10 +1,11 @@
 /* Polices hébergées sur le site (licence SIL OFL, voir static/fonts/).
-   font-display: optional : si la police n'est pas arrivée au premier affichage, la page garde
-   la police de secours au lieu de changer en cours de chargement (pas de décalage, CLS). */
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 600; font-display: optional; src: url(/static/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2'); }
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: optional; src: url(/static/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2'); }
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 800; font-display: optional; src: url(/static/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2'); }
-@font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 200 900; font-display: optional; src: url(/static/fonts/source-serif-4-latin-wght-normal.woff2) format('woff2'); }
+   Titres (Barlow Condensed, préchargée, 22 Ko) : font-display: block, le titre attend sa police
+   (jusqu'à 3 s) au lieu de s'afficher en police de secours puis de sauter.
+   Texte (Source Serif 4 avec tailles optiques) : font-display: swap, le texte reste lisible tout de suite. */
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 600; font-display: block; src: url(/static/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: block; src: url(/static/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 800; font-display: block; src: url(/static/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 200 900; font-display: swap; src: url(/static/fonts/source-serif-4-latin-opsz-normal.woff2) format('woff2-variations'), url(/static/fonts/source-serif-4-latin-opsz-normal.woff2) format('woff2'); }
 /* MadaTrust Travel — feuille de style (maquette v2, style guide de voyage) */
 :root {
   --paper: #FAF6EE;
