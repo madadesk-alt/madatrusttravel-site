@@ -1,4 +1,6 @@
 {% extends "base.html" %}
+{% block preload %}{% set _hp = photos.get(page.photo) if page.photo else None %}{% if _hp %}<link rel="preload" as="image" href="/static/img/{{ _hp.file }}-1600.webp" imagesrcset="/static/img/{{ _hp.file }}-800.webp 800w, /static/img/{{ _hp.file }}-1200.webp 1200w, /static/img/{{ _hp.file }}-1600.webp 1600w" imagesizes="(max-width: 1240px) 100vw, 1200px" fetchpriority="high">
+{% endif %}{% endblock %}
 {% block content %}
 <section class="wrap pt-s">
 <nav class="crumbs" aria-label="{{ t.breadcrumb }}">
