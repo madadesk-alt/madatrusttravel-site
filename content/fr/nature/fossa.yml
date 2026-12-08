@@ -1,0 +1,65 @@
+template: article
+name: "Fossa"
+title: "Le fossa, le grand prédateur de Madagascar : où et quand le voir"
+description: "Le fossa est le plus grand carnivore de Madagascar et le principal prédateur des lémuriens. À quoi il ressemble, comment il vit, où l'observer et la meilleure saison pour Kirindy."
+kicker: "Faune et flore"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Faune et flore"
+intro: "Le fossa ressemble à un petit puma au corps allongé, avec une queue presque aussi longue que lui. C'est le plus grand carnivore de Madagascar et le seul vrai prédateur des lémuriens adultes. Il grimpe aux arbres avec une agilité étonnante, saute de branche en branche et chasse de jour comme de nuit. Le croiser demande en général beaucoup de chance. Sauf dans quelques forêts de l'Ouest, où il lui arrive de se promener tranquillement entre les bungalows."
+facts_title: "L'essentiel"
+facts:
+  - label: "Famille"
+    value: "Eupléridés, une famille de carnivores propre à Madagascar"
+  - label: "Taille"
+    value: "Environ 1,5 m de la tête au bout de la queue"
+  - label: "Poids"
+    value: "Jusqu'à une dizaine de kilos pour un grand mâle"
+  - label: "Où le voir"
+    value: "Forêt de Kirindy, près de Morondava"
+  - label: "Meilleure période"
+    value: "Octobre et novembre, pendant la saison des amours"
+
+sections:
+  - heading: "Un animal à part"
+    paragraphs:
+      - "Malgré son allure de félin, le fossa n'est pas un chat. Il appartient à une famille de carnivores qui n'existe qu'à Madagascar, et ses plus proches cousins sont les mangoustes. Tous descendent d'un même ancêtre arrivé sur l'île il y a plusieurs millions d'années, qui s'est diversifié en une dizaine d'espèces."
+      - "Le fossa a un pelage court, brun-roux, des oreilles rondes et de grands yeux. Ses griffes semi-rétractiles et ses chevilles très mobiles lui permettent de grimper aux troncs comme un écureuil et de redescendre la tête la première. Sa longue queue l'aide à garder l'équilibre quand il saute d'un arbre à l'autre."
+      - "Il se nourrit surtout de lémuriens, qu'il poursuit jusque dans les branches, mais aussi d'oiseaux, de reptiles, de tenrecs et de petits mammifères. Il chasse seul, sur un très grand territoire, et il a donc besoin de vastes forêts pour survivre."
+  - heading: "Un prédateur mal aimé"
+    paragraphs:
+      - "Dans les villages, le fossa a mauvaise réputation. On l'accuse de voler les volailles, et beaucoup de légendes le décrivent comme un animal rusé et dangereux, capable d'emporter un petit cochon. Il est parfois chassé pour ces raisons, ou parce qu'il porte malheur dans certaines régions."
+      - "En réalité, il évite les humains et ne représente aucun danger pour eux. Sa principale menace, c'est la disparition des forêts. L'UICN le classe parmi les espèces vulnérables. Comme il est au sommet de la chaîne alimentaire, sa présence est un bon signe : une forêt qui abrite des fossas est une forêt encore assez grande et riche pour nourrir tout le monde."
+  - heading: "Où et quand l'observer"
+    photo: "destinations/morondava"
+    caption: "La piste de l'allée des Baobabs, sur la route de la forêt de Kirindy."
+    paragraphs:
+      - "La forêt de Kirindy, au nord de Morondava, est l'endroit où l'on a le plus de chances de le voir. Cette forêt sèche est un site de recherche, et les fossas y sont habitués à la présence humaine. Ils s'approchent parfois du camp, des pistes et des bungalows, surtout en fin de saison sèche."
+      - "En octobre et novembre, c'est la saison des amours. Les femelles se postent dans un grand arbre, souvent toujours le même d'une année à l'autre, et plusieurs mâles se rassemblent autour d'elles pendant plusieurs jours. C'est la meilleure période pour les voir et les photographier, avec un guide qui connaît les arbres concernés."
+      - "Ailleurs, à Ankarafantsika, dans l'Ankarana, à Ranomafana ou dans les forêts de l'Est, on le croise plus rarement, parfois au détour d'un sentier ou de nuit. Un guide local saura vous dire s'il a été vu récemment."
+  - heading: "Bien l'observer"
+    bullets:
+      - "Gardez vos distances et restez calme : le fossa est curieux mais s'enfuit si on le presse."
+      - "Ne laissez jamais de nourriture accessible autour des bungalows."
+      - "Pas de flash la nuit, et une lampe tournée vers le sol quand vous vous déplacez."
+
+tips:
+  - kind: bonplan
+    text: "Combinez Kirindy avec l'allée des Baobabs et passez au moins une nuit sur place. Les visites de nuit permettent aussi de voir le microcèbe de Berthe, l'un des plus petits primates du monde, et plusieurs lémuriens nocturnes."
+  - kind: avoid
+    text: "Attirer un fossa avec de la nourriture pour une photo. Cela change son comportement, le rend dépendant des visiteurs et peut le pousser vers les villages."
+
+faq:
+  - q: "Le fossa est-il dangereux pour l'homme ?"
+    a: "Non. Il évite les humains et ne les attaque pas. Comme tout animal sauvage, il faut simplement le laisser tranquille."
+  - q: "Où a-t-on le plus de chances de voir un fossa ?"
+    a: "Dans la forêt de Kirindy, près de Morondava, surtout en octobre et novembre."
+  - q: "Le fossa est-il un félin ?"
+    a: "Non, malgré les apparences. Il appartient à la famille des Eupléridés, propre à Madagascar, plus proche des mangoustes que des chats."
+
+related:
+  - destinations/morondava
+  - nature/lemuriens
+  - nature/baobabs
+  - destinations/ankarafantsika
