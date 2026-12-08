@@ -80,6 +80,21 @@ def main() -> None:
         for code in codes
     }
     photos = load_yaml(ROOT / "photos.yml") if (ROOT / "photos.yml").exists() else {}
+    # Photos complémentaires (photos-extra.yml) : ajoutées seulement si leurs fichiers
+    # existent dans static/img, puis placées dans la partie « section » de l'article.
+    if (ROOT / "photos-extra.yml").exists():
+        for key, ph in (load_yaml(ROOT / "photos-extra.yml") or {}).items():
+            if not (ROOT / "static" / "img" / f"{ph['file']}-1600.webp").exists():
+                continue
+            photos[key] = ph
+            for code, page in pages.get(key, {}).items():
+                secs = page.get("sections") or []
+                i = ph.get("section", 0)
+                if i < len(secs) and not secs[i].get("photo"):
+                    secs[i]["photo"] = key
+                    cap = (ph.get("caption") or {}).get(code)
+                    if cap:
+                        secs[i]["caption"] = cap
     # Données complémentaires : data/<nom>.yml -> data["<nom>"] (ex. descriptions longues)
     data = {p.stem: load_yaml(p) for p in sorted((ROOT / "data").glob("*.yml"))}
     # Version des CSS/JS dans l'URL (?v=...) : le CDN Hostinger garde ces fichiers 7 jours,
