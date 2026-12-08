@@ -41,7 +41,8 @@
 </div>
 {% if page.regions.all_label and link(lang, 'destinations') %}<p class="regions-all"><a class="card-more" href="{{ link(lang, 'destinations') }}">{{ page.regions.all_label }} →</a></p>{% endif %}
 </div>
-<aside class="box split-side">
+<div class="split-side side-stack">
+<aside class="box">
 <p class="box-title">{{ page.prep.title }}</p>
 <ul class="plain rows">
 {% for p in page.prep['items'] %}
@@ -49,6 +50,15 @@
 {% endfor %}
 </ul>
 </aside>
+{% set promo = config.promo %}{% if promo and link(lang, promo.page) %}
+<style>.side-stack{align-self:stretch;display:flex;flex-direction:column;gap:20px}.promo-box{flex:1;display:flex;flex-direction:column;padding:0;overflow:hidden;border:2px solid var(--laterite);text-decoration:none;color:inherit}.promo-photo{position:relative;flex:1;min-height:96px;background:var(--sand)}@media(max-width:900px){.promo-photo{min-height:180px}}.promo-photo .ph-img{z-index:0}.promo-photo .ph-credit{z-index:1}.promo-body{padding:14px 22px 16px}.promo-label{display:inline-block;margin:0 0 8px;font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--laterite);padding:2px 8px;border-radius:3px}.promo-title{margin:0 0 10px;font-family:var(--cond);font-weight:800;font-size:21px;line-height:1.15;text-transform:uppercase;color:var(--forest)}.promo-box:hover .promo-title{color:var(--laterite)}</style>
+<a class="box promo-box" href="{{ link(lang, promo.page) }}" data-start="{{ promo.start }}" data-end="{{ promo.end }}">
+{% if promo.photo and photos.get(promo.photo) %}<div class="promo-photo">{% with ph = photos[promo.photo], eager = false, nocredit = true, sizes = "(max-width: 760px) 100vw, 360px" %}{% include "photo.html" %}{% endwith %}</div>{% endif %}
+<div class="promo-body"><p class="promo-label">{{ promo.label[lang] }}</p><p class="promo-title">{{ promo.text[lang] }}</p><span class="card-more">{{ promo.cta[lang] }} →</span></div>
+</a>
+<script>(function(){var b=document.querySelector('.promo-box'),d=new Date().toISOString().slice(0,10);if(b&&(d<b.dataset.start||d>b.dataset.end))b.remove()})();</script>
+{% endif %}
+</div>
 </section>
 
 <section class="wrap section">

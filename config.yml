@@ -35,3 +35,33 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 same_as:
   - "https://www.instagram.com/madatrusttravel/"
   - "https://www.facebook.com/profile.php?id=61597218660527"
+
+# Case « À la une » sur la page d'accueil, sous « L'essentiel avant de partir ».
+# Pour mettre un autre article en avant : changer page, start, end et les textes.
+# Pour l'enlever : supprimer ce bloc (elle disparaît aussi seule après la date de fin).
+promo:
+  page: preparer/decembre-janvier
+  start: "2026-12-08"
+  end: "2027-01-31"
+  photo: destinations/anakao
+  label:
+    fr: "À la une"
+    en: "Featured"
+    it: "In evidenza"
+    es: "Destacado"
+    de: "Im Fokus"
+    ja: "注目の記事"
+  text:
+    fr: "Partir pour les fêtes ? Où aller à Madagascar en décembre et janvier"
+    en: "Travelling over the holidays? Where to go in Madagascar in December and January"
+    it: "In viaggio per le feste? Dove andare in Madagascar a dicembre e gennaio"
+    es: "¿Viaja en las fiestas? Adónde ir en Madagascar en diciembre y enero"
+    de: "Über die Feiertage unterwegs? Wohin auf Madagaskar im Dezember und Januar"
+    ja: "年末年始の旅行に：12月・1月のマダガスカル、おすすめの行き先"
+  cta:
+    fr: "Lire l'article"
+    en: "Read the guide"
+    it: "Leggi la guida"
+    es: "Leer la guía"
+    de: "Zum Ratgeber"
+    ja: "記事を読む"
