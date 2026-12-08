@@ -20,7 +20,7 @@ facts:
   - label: "Maximum stay"
     value: "90 days"
   - label: "E-visa price"
-    value: "From €30 (15 days) to €50 (90 days)"
+    value: "From $33 (15 days) to $55 (90 days); official prices €30 to €50"
   - label: "Processing time"
     value: "48 to 72 hours; apply at least 7 days before departure"
   - label: "Passport"
@@ -29,18 +29,18 @@ facts:
 sections:
   - heading: "Prices since February 2026"
     paragraphs:
-      - "The Malagasy government revised tourist visa prices on 16 February 2026. The 15-day e-visa, long priced at €10, now costs €30. The table shows e-visa prices; prices at the airport desk are below."
+      - "The Malagasy government revised tourist visa prices on 16 February 2026. The 15-day e-visa, long priced at €10 (about $11), now costs €30 (about $33). The table shows e-visa prices, set in euros, with the dollar equivalent; prices at the airport desk are below."
     table:
       head: ["Length of stay", "Price"]
       rows:
-        - ["Up to 15 days", "€30"]
-        - ["16 to 30 days", "€35"]
-        - ["31 to 60 days", "€40"]
-        - ["61 to 90 days", "€50"]
+        - ["Up to 15 days", "$33 (€30)"]
+        - ["16 to 30 days", "$38 (€35)"]
+        - ["31 to 60 days", "$44 (€40)"]
+        - ["61 to 90 days", "$55 (€50)"]
   - heading: "E-visa or visa on arrival?"
     paragraphs:
       - "The e-visa is requested online and saves you the queue at the airport desk. It is the simplest option."
-      - "A visa on arrival is still available at the international airports (Antananarivo, Nosy Be), for up to 60 days. For stays under 15 days it is free, but a €10 border-control fee is charged. Allow €35 for 30 days and €40 for 60 days. Allow time on arrival and bring the exact amount in cash."
+      - "A visa on arrival is still available at the international airports (Antananarivo, Nosy Be), for up to 60 days. For stays under 15 days it is free, but a border-control fee of €10 (about $11) is charged. Allow €35 (about $38) for 30 days and €40 (about $44) for 60 days. Allow time on arrival and bring the exact amount in cash."
   - heading: "Documents to prepare"
     bullets:
       - "A passport valid for at least 6 months. To be safe, count 6 months after your return date, with at least two blank pages."
@@ -70,7 +70,7 @@ sources:
 
 faq:
   - q: "Do I need a visa for a one-week trip?"
-    a: "Yes. A visa is required from day one for any tourist stay. For stays under 15 days, allow €30 for an e-visa, or a €10 fee at the airport desk."
+    a: "Yes. A visa is required from day one for any tourist stay. For stays under 15 days, allow €30 (about $33) for an e-visa, or a €10 (about $11) fee at the airport desk."
   - q: "How far in advance should I apply for the e-visa?"
     a: "At least 7 days before departure. Processing usually takes 48 to 72 hours."
   - q: "Are the rules the same if I land in Nosy Be?"
