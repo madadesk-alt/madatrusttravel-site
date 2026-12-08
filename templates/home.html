@@ -94,5 +94,23 @@
 </div>
 </section>
 
+{% if page.discover %}
+<style>.discover { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; } .discover-block .muted { margin: 0 0 16px; } .cloud { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 14px; } .cloud a { font-family: var(--cond); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: none; line-height: 1.1; } .cloud a:hover { text-decoration: underline; } .cloud-1 { font-size: 17px; color: var(--muted); } .cloud-2 { font-size: 22px; color: var(--forest); } .cloud-3 { font-size: 29px; color: var(--laterite); }</style>
+<section class="wrap section">
+<div class="section-head"><h2>{{ page.discover.title }}</h2><span>{{ page.discover.subtitle }}</span></div>
+<div class="discover">
+{% for b in page.discover.blocks %}
+<div class="box discover-block">
+<p class="box-title">{{ b.title }}</p>
+<p class="muted">{{ b.text }}</p>
+<ul class="cloud">
+{% for it in b['items'] %}{% if link(lang, it.page) %}<li><a class="cloud-{{ it.size or 2 }}" href="{{ link(lang, it.page) }}">{{ titles[lang][it.page] }}</a></li>{% endif %}{% endfor %}
+</ul>
+</div>
+{% endfor %}
+</div>
+</section>
+{% endif %}
+
 {% if config.show_reviews %}<section class="wrap section"><div class="placeholder">{{ t.reviews_placeholder }}</div></section>{% endif %}
 {% endblock %}
