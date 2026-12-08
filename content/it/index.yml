@@ -149,15 +149,11 @@ prep:
     - title: "Budget"
       page: preparer/budget
       verified: "[DATA]"
-    - title: "Denaro e cambio"
-      page: preparer/argent
     - title: "Voli e trasporti"
       page: preparer/transports
     - title: "Sicurezza"
       page: preparer/securite
       verified: "[DATA]"
-    - title: "La valigia"
-      page: preparer/valise
 
 favourites:
   title: "I nostri preferiti"

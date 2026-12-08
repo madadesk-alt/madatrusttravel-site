@@ -149,15 +149,11 @@ prep:
     - title: "Budget"
       page: preparer/budget
       verified: "[DATE]"
-    - title: "Money and exchange"
-      page: preparer/argent
     - title: "Flights and transport"
       page: preparer/transports
     - title: "Safety"
       page: preparer/securite
       verified: "[DATE]"
-    - title: "What to pack"
-      page: preparer/valise
 
 favourites:
   title: "Our favourites"

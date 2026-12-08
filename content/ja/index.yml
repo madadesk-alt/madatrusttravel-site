@@ -7,7 +7,7 @@ hero:
   search_placeholder: "地域、公園、アイデア…（例：クジラ、イサロ）"
   photo_note: "実際の写真は準備中：バオバブ並木"
 top:
-  title: "見逃せない10の体験"
+  title: "見逃せなつ10の体験"
   subtitle: "編集部セレクト"
   items:
   - title: "バオバブ並木"
@@ -146,15 +146,11 @@ prep:
   - title: "予算"
     page: "preparer/budget"
     verified: "[日付]"
-  - title: "お金と両替"
-    page: "preparer/argent"
   - title: "フライトと交通"
     page: "preparer/transports"
   - title: "安全"
     page: "preparer/securite"
     verified: "[日付]"
-  - title: "持ち物"
-    page: "preparer/valise"
 favourites:
   title: "編集部のお気に入り"
   items:
