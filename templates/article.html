@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
+<style>.article-figure{margin:0 0 18px}.article-photo{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--sand)}.article-photo .ph-img{z-index:0}.article-photo .ph-credit{z-index:1}.article-figure figcaption{margin-top:8px}</style>
 <section class="wrap pt-s">
 <nav class="crumbs" aria-label="{{ t.breadcrumb }}">
 {% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
@@ -21,6 +22,7 @@
 {% for s in page.sections %}
 <div>
 <div class="section-head"><h2>{{ s.heading }}</h2></div>
+{% if s.photo and photos.get(s.photo) %}<figure class="article-figure"><div class="article-photo">{% with ph = photos[s.photo], eager = false, sizes = "(max-width: 760px) 100vw, 760px" %}{% include "photo.html" %}{% endwith %}</div>{% if s.caption %}<figcaption class="muted small">{{ s.caption }}</figcaption>{% endif %}</figure>{% endif %}
 {% for p in s.paragraphs or [] %}<p class="body-text">{{ p }}</p>{% endfor %}
 {% if s.bullets %}<ul class="bullets">{% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
 {% if s.table %}
