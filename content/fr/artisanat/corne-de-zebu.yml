@@ -1,0 +1,62 @@
+template: article
+name: "Corne de zébu"
+title: "Les objets en corne de zébu d'Antsirabe : fabrication et visite d'atelier"
+description: "Cuillères, peignes, bols, bijoux : à Antsirabe, les artisans transforment la corne de zébu en objets polis. La place du zébu à Madagascar, la fabrication, la visite d'un atelier et l'entretien."
+kicker: "Artisanat"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Artisanat"
+intro: "Le zébu est au cœur de la vie malgache : richesse des familles, animal des cérémonies, compagnon des travaux des champs, viande des grandes fêtes. Rien ne s'en perd. Sa peau devient du cuir, ses os des boutons, et sa corne, entre les mains des artisans, se transforme en cuillères, peignes, bols, bijoux ou figurines aux reflets de miel et d'ébène. Antsirabe, sur les Hautes Terres, est la ville où l'on peut le mieux voir ce travail."
+facts_title: "L'essentiel"
+facts:
+  - label: "Où"
+    value: "Antsirabe, à environ 170 km au sud de Tana"
+  - label: "Matière"
+    value: "Corne de zébu, récupérée après l'abattage"
+  - label: "Visite"
+    value: "Ateliers ouverts, démonstration en une demi-heure"
+  - label: "À rapporter"
+    value: "Couverts à salade, peignes, bijoux, objets de bureau"
+  - label: "Douane"
+    value: "Pas de restriction particulière pour un usage personnel"
+
+sections:
+  - heading: "La place du zébu à Madagascar"
+    paragraphs:
+      - "Pour comprendre la corne, il faut comprendre le zébu. Avec sa bosse et ses grandes cornes en forme de lyre, il est partout : dans les rizières, sur les routes en longues files, sur les marchés, sur les billets de banque. Il tire les charrettes, piétine les rizières avant le repiquage, et représente l'épargne des familles rurales. Posséder un grand troupeau, c'est être respecté."
+      - "Le zébu est aussi l'animal des cérémonies. On le sacrifie pour les funérailles, les circoncisions, les famadihana ou pour remercier les ancêtres. Dans le Sud, ses cornes ornent les tombeaux. Sa viande se partage entre tous les invités. Ce n'est qu'après ces usages que la corne arrive à l'atelier."
+  - heading: "Comment on travaille la corne"
+    paragraphs:
+      - "Le travail de la corne demande de la patience. La matière est dure, fibreuse, et chaque corne est différente. Les artisans d'Antsirabe utilisent des outils simples, souvent fabriqués eux-mêmes, et quelques machines pour le ponçage."
+    bullets:
+      - "La corne est d'abord nettoyée, puis chauffée au feu ou dans l'eau bouillante pour devenir malléable."
+      - "On l'ouvre et on l'aplatit sous presse, ou on la plie selon la forme voulue pendant qu'elle est chaude."
+      - "Les pièces sont découpées à la scie, puis limées pour leur donner leur forme définitive."
+      - "Vient ensuite un long ponçage, avec des papiers de plus en plus fins."
+      - "Le polissage final, parfois à la cire, fait ressortir les nuances, du noir profond au miel translucide."
+  - heading: "Visiter un atelier à Antsirabe"
+    paragraphs:
+      - "Plusieurs ateliers d'Antsirabe accueillent les visiteurs et montrent chaque étape. La démonstration dure une demi-heure environ, et l'on peut ensuite acheter sur place. Les prix sont souvent plus bas qu'à Tana, et vous voyez qui a fabriqué l'objet."
+      - "La visite se combine facilement avec les ateliers de miniatures en métal recyclé, de broderie ou de bonbons artisanaux, et une balade en pousse-pousse dans la ville. Antsirabe, ancienne ville thermale aux larges avenues, mérite une journée entière."
+      - "Chaque corne a ses propres veines et couleurs, et deux objets ne sont jamais tout à fait identiques. Le travail est long et demande beaucoup de ponçage, ce qui explique les écarts de prix entre un objet fini avec soin et une pièce vite faite. Regardez les bords, la surface et la régularité du poli avant d'acheter."
+
+tips:
+  - kind: bonplan
+    text: "Pour un cadeau utile, prenez des couverts à salade, un chausse-pied ou un peigne : légers, solides, et faits pour durer des années."
+  - kind: avoid
+    text: "Mettre les objets en corne au lave-vaisselle ou les laisser tremper. Un rinçage rapide à l'eau tiède et une goutte d'huile alimentaire de temps en temps suffisent."
+
+faq:
+  - q: "Les objets en corne de zébu peuvent-ils sortir de Madagascar ?"
+    a: "Oui, pour un usage personnel, sans formalité particulière. Gardez quand même la facture."
+  - q: "La corne vient-elle d'animaux tués pour elle ?"
+    a: "Non. La corne est un sous-produit de l'abattage des zébus pour la viande ou les cérémonies."
+  - q: "Combien de temps dure la visite d'un atelier ?"
+    a: "Environ une demi-heure, achats compris."
+
+related:
+  - destinations/antsirabe
+  - artisanat/metal-recycle
+  - artisanat/raphia
+  - artisanat/bois-zafimaniry
