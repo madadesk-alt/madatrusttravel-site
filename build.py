@@ -97,6 +97,13 @@ def main() -> None:
                         secs[i]["caption"] = cap
     # Données complémentaires : data/<nom>.yml -> data["<nom>"] (ex. descriptions longues)
     data = {p.stem: load_yaml(p) for p in sorted((ROOT / "data").glob("*.yml"))}
+    # Questions « Vos questions » : data/faq_<langue>_*.yml remplace le champ faq des pages.
+    for name, entries in data.items():
+        if name.startswith("faq_"):
+            code = name.split("_")[1]
+            for key, faq in (entries or {}).items():
+                if code in pages.get(key, {}):
+                    pages[key][code]["faq"] = faq
     # Version des CSS/JS dans l'URL (?v=...) : le CDN Hostinger garde ces fichiers 7 jours,
     # un nouveau numéro à chaque modification force le rechargement.
     def asset(name):
