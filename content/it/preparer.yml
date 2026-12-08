@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Nove guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Dieci guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -27,6 +27,9 @@ items:
 - name: Denaro e cambio
   page: preparer/argent
   text: L'ariary, dove cambiare, bancomat, carte e quanti contanti portare.
+- name: Ariary o franco malgascio?
+  page: preparer/ariary-franc-malgache
+  text: 'Perché i prezzi si dicono ancora in franchi, e come non pagare cinque volte di più.'
 - name: Voli e trasporti
   page: preparer/transports
   text: 'Voli interni, auto con autista, taxi-brousse e barche: come spostarsi.'

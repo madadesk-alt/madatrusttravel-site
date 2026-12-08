@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを9つのガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを10のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -27,6 +27,9 @@ items:
 - name: お金と両替
   page: preparer/argent
   text: アリアリ、両替の場所、ATM、カード、用意する現金の額。
+- name: アリアリ？ それともマダガスカル・フラン？
+  page: preparer/ariary-franc-malgache
+  text: '今もフランで値段を言われる理由と、5倍払わないためのコツ。'
 - name: フライトと交通
   page: preparer/transports
   text: 国内線、運転手付きの車、タクシー・ブルース、船。移動の方法。
