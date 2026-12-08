@@ -1,0 +1,82 @@
+template: article
+name: "Lémuriens"
+title: "Lémuriens de Madagascar : espèces, où les voir et règles d'observation"
+description: "Indri, sifaka, maki catta, aye-aye, microcèbe : les lémuriens à connaître, leur histoire, les meilleurs parcs pour les observer, la meilleure saison et les règles pour ne pas les déranger."
+kicker: "Faune et flore"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Faune et flore"
+intro: "Les lémuriens ne vivent qu'à Madagascar. On en connaît plus d'une centaine d'espèces, du microcèbe qui tient dans le creux de la main à l'indri, qui chante au lever du jour dans les forêts de l'Est. Selon l'UICN, 94 % d'entre elles sont menacées d'extinction. Pour beaucoup de voyageurs, les voir en liberté est le moment fort du séjour, qu'il s'agisse d'entendre l'indri au petit matin ou de voir un sifaka traverser une clairière en sautant de côté."
+facts_title: "L'essentiel"
+facts:
+  - label: "Espèces"
+    value: "112 espèces connues selon l'UICN, toutes endémiques"
+  - label: "Statut"
+    value: "94 % des espèces menacées d'extinction"
+  - label: "Le plus grand"
+    value: "L'indri, de 6 à 9 kg environ"
+  - label: "Le plus petit"
+    value: "Le microcèbe de Berthe, une trentaine de grammes"
+  - label: "Guide"
+    value: "Obligatoire dans les parcs nationaux"
+
+sections:
+  - heading: "Pourquoi ils ne vivent qu'ici"
+    paragraphs:
+      - "Les ancêtres des lémuriens sont arrivés à Madagascar il y a plusieurs dizaines de millions d'années, probablement sur des radeaux de végétation partis du continent africain. Sur une île sans singes et avec peu de prédateurs, ils se sont diversifiés en une multitude de formes, chacune adaptée à son milieu : forêts humides de l'Est, forêts sèches de l'Ouest, forêt épineuse du Sud."
+      - "Il y a quelques milliers d'années, il existait même des lémuriens géants, gros comme des gorilles. Ils ont disparu après l'arrivée des hommes. Ceux qui restent sont les derniers représentants d'une lignée unique au monde, et c'est ce qui rend leur protection si importante."
+      - "Leur nom vient du latin lemures, les esprits des morts. Les premiers naturalistes européens avaient été frappés par leurs grands yeux et leurs cris nocturnes. À Madagascar, beaucoup d'espèces sont d'ailleurs protégées par des fady, des interdits qui empêchent de les chasser ou de les manger."
+  - heading: "Les espèces à connaître"
+    photo: "destinations/andasibe"
+    caption: "Un indri et son petit dans la forêt d'Andasibe."
+    bullets:
+      - "L'indri, le plus grand, noir et blanc, sans queue. Son chant, une sorte de longue plainte modulée, porte à plusieurs kilomètres le matin. Il ne survit pas en captivité. À voir à Andasibe."
+      - "Les propithèques ou sifakas, qui traversent les clairières en sautant de côté, les bras levés, comme s'ils dansaient. Le propithèque de Verreaux, blanc à calotte brune, se voit à Berenty et dans l'Ouest. Le propithèque à diadème, aux couleurs orangées, vit dans les forêts de l'Est."
+      - "Le maki catta, à la queue rayée noir et blanc, qui vit en groupe dans le Sud et passe beaucoup de temps au sol. On le voit à l'Isalo, à Anja près d'Ambalavao et à Berenty. Le matin, il se chauffe au soleil, bras écartés."
+      - "Les lémurs bruns et les varis, très présents dans les forêts de l'Est et du Nord, souvent les premiers qu'on aperçoit dans un parc."
+      - "L'aye-aye, nocturne et rarement vu, avec son long doigt fin qui tapote le bois pour trouver des larves. Il est longtemps resté associé au malheur dans certaines régions."
+      - "Les microcèbes, minuscules et nocturnes, aux grands yeux brillants à la lampe. Le microcèbe de Berthe, qui vit près de Morondava, est l'un des plus petits primates du monde."
+  - heading: "Où les observer"
+    paragraphs:
+      - "Andasibe, à trois ou quatre heures de route de Tana, est l'adresse la plus simple. On y entend l'indri dès le matin, et on voit en général plusieurs autres espèces dans la journée. Ranomafana, sur les Hautes Terres du Sud, offre une forêt plus sauvage et plusieurs espèces rares, dont le grand hapalémur."
+      - "Dans le Sud, l'Isalo, la réserve communautaire d'Anja et Berenty sont réputés pour les makis cattas et les sifakas. À Anja, les makis vivent au pied de grands blocs de granite et se laissent approcher à quelques mètres, sans être nourris. Dans l'Ouest, la forêt de Kirindy, près de Morondava, est la meilleure adresse pour les espèces nocturnes."
+      - "Au Nord, la Montagne d'Ambre et l'Ankarana complètent la liste avec leurs propres espèces. Et près du lac Alaotra, le bandro, un hapalémur qui vit dans les roseaux, ne se trouve nulle part ailleurs."
+      - "Prévoyez une sortie de nuit au moins une fois. De nombreuses espèces ne sortent qu'après le coucher du soleil, et les guides les repèrent à la lampe grâce au reflet de leurs yeux."
+  - heading: "La meilleure saison"
+    paragraphs:
+      - "On voit des lémuriens toute l'année. De septembre à novembre, beaucoup d'espèces ont des petits, que les mères portent sur le ventre ou sur le dos : c'est une très belle période. En saison des pluies, les sentiers sont plus glissants mais la forêt est plus vivante. Dans l'Ouest, certaines espèces nocturnes hibernent en partie pendant la saison sèche, ce qui les rend plus difficiles à voir."
+  - heading: "Les règles d'observation"
+    paragraphs:
+      - "Les lémuriens sont des animaux sauvages, souvent fragiles. Quelques règles simples permettent de les observer sans les déranger, et de garder un bon souvenir sans regret."
+    bullets:
+      - "Ne les nourrissez pas, même dans les réserves privées où d'autres le font."
+      - "Ne les touchez pas et gardez vos distances, surtout avec les mères et leurs petits."
+      - "Parlez bas et n'utilisez pas le flash, en particulier la nuit."
+      - "Restez sur les sentiers et suivez les consignes du guide."
+      - "Refusez les photos avec un lémurien sur l'épaule dans les hôtels ou au bord des routes : ces animaux sont souvent capturés illégalement."
+
+tips:
+  - kind: bonplan
+    text: "Pour entendre les indris, soyez dans le parc d'Andasibe à l'ouverture. Leur chant est plus fréquent le matin, et la lumière est plus belle pour les photos. Réservez aussi une sortie de nuit sur place : c'est souvent là qu'on voit les caméléons et les microcèbes."
+  - kind: avoid
+    text: "Payer pour tenir un lémurien ou se faire photographier avec. C'est le meilleur moyen d'encourager le trafic d'animaux sauvages, qui vide les forêts de leurs habitants."
+
+faq:
+  - q: "Où voir le plus de lémuriens en peu de temps ?"
+    a: "À Andasibe, à quelques heures de Tana, on voit souvent plusieurs espèces en une journée, dont l'indri. Ranomafana et Berenty sont aussi très riches."
+  - q: "Les lémuriens sont-ils dangereux ?"
+    a: "Non, mais ce sont des animaux sauvages qui peuvent mordre ou griffer s'ils se sentent menacés, surtout ceux habitués à être nourris. Gardez vos distances."
+  - q: "Peut-on voir un aye-aye ?"
+    a: "C'est rare dans la nature. Quelques sites, comme l'île aux Aye-Aye près de Mananara ou certaines réserves de l'Est, permettent parfois d'en voir de nuit avec un guide."
+
+related:
+  - destinations/andasibe
+  - destinations/ranomafana
+  - destinations/berenty
+  - destinations/ambalavao
+  - nature/fossa
+
+sources:
+  - name: "UICN Save Our Species : brochure SOS Lémuriens (94 % des 112 espèces menacées)"
+    url: "https://www.iucnsos.org/wp-content/uploads/2025/02/FRENCH-brochure-V2-digital.pdf"
