@@ -1,0 +1,73 @@
+template: article
+name: "La cuisine malgache"
+title: "La cuisine malgache : le riz, le romazava, le ravitoto et ce qu'il faut goûter"
+description: "Découvrir la cuisine malgache : le riz à chaque repas, les plats nationaux romazava et ravitoto, les spécialités de la côte, la cuisine de rue et nos conseils pour manger sans souci."
+kicker: "Culture"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Culture"
+intro: "En malgache, prendre un repas se dit mihinam-bary, littéralement « manger du riz ». Le riz, vary, est au centre de presque chaque repas, matin, midi et soir. Autour, on sert un accompagnement, le laoka : un bouillon de zébu aux brèdes, du poisson au coco, des haricots. La cuisine est parfumée, peu pimentée, et l'on rajoute à table, si l'on veut, une petite cuillère de sakay, le piment."
+
+facts_title: "L'essentiel"
+facts:
+  - label: "La base"
+    value: "Le riz (vary) et son accompagnement (laoka)"
+  - label: "Les plats nationaux"
+    value: "Romazava et ravitoto"
+  - label: "Au petit-déjeuner"
+    value: "Mofo gasy et riz en soupe"
+  - label: "Où manger"
+    value: "Dans une hotely, la gargote malgache"
+  - label: "À boire"
+    value: "Le ranovola, l'eau de riz grillé"
+
+sections:
+  - heading: "Le riz avant tout"
+    photo: "img/rizieres-collines"
+    caption: "Rizières en terrasses sur les Hautes Terres. Le riz fournit plus de la moitié de l'alimentation des Malgaches."
+    paragraphs:
+      - "Le riz représente environ 60 % de l'alimentation quotidienne des Malgaches. On le mange sec à midi, en grande assiette, et souvent en soupe le matin et le soir : c'est le vary sosoa. Le fond de la marmite, grillé, sert à faire le ranovola, une eau de riz légèrement fumée qu'on boit à table à la place de l'eau."
+      - "L'accompagnement, le laoka, change selon la région et les moyens. Sur les Hautes Terres, on mange plus de zébu, de porc et de légumes. Sur les côtes, le poisson, les crevettes et le lait de coco dominent."
+
+  - heading: "Les plats à goûter"
+    bullets:
+      - "Le romazava. Le plat national : un bouillon de zébu avec plusieurs brèdes, ces feuilles vertes locales. La brède mafana, qui picote légèrement la langue, lui donne son goût."
+      - "Le ravitoto. Des feuilles de manioc pilées, cuites longtemps avec du porc, souvent gras. Un plat lourd et très apprécié, servi pour les grandes occasions comme au quotidien."
+      - "Le vary amin'anana. Du riz cuit avec des brèdes et un peu de viande, très courant au petit-déjeuner sur les Hautes Terres."
+      - "Le hen'omby ritra. Du zébu mijoté jusqu'à ce que la sauce ait réduit."
+      - "L'akoho sy voanio. Du poulet au lait de coco, une spécialité des côtes."
+      - "Le kitoza. Des lanières de zébu séchées ou fumées, grillées au feu de bois."
+      - "Les achards, ou lasary. Des légumes au vinaigre, à la mangue verte ou au citron, servis à côté du riz."
+
+  - heading: "La cuisine de rue"
+    photo: "img/marche-legumes"
+    caption: "Tomates, ail, gingembre et épices sur un étal de marché."
+    paragraphs:
+      - "Dans les villes, on mange à toute heure dans la rue. Le matin, les vendeuses cuisent les mofo gasy, de petites galettes de farine de riz légèrement sucrées, dans des moules en fonte posés sur le charbon. On les mange chaudes avec un café. Dans la journée, on trouve des masikita, brochettes de zébu grillées, des sambos, beignets triangulaires farcis, et des koba, une pâte de riz, de banane et d'arachide cuite dans une feuille de bananier."
+
+  - heading: "Où manger"
+    paragraphs:
+      - "La hotely est la gargote malgache. Malgré son nom, on n'y dort pas. On y sert du riz et quelques laoka pour quelques milliers d'ariary, souvent rapidement et en grande quantité. C'est la façon la plus simple de manger comme les Malgaches."
+      - "À Tana et dans les villes touristiques, de nombreux restaurants servent une cuisine malgache plus soignée, à côté de plats français, créoles ou chinois. La cuisine chinoise fait d'ailleurs partie du quotidien : le mine sao, des nouilles sautées, et la soupe chinoise sont partout."
+
+  - heading: "Manger sans souci"
+    bullets:
+      - "Préférez les plats bien cuits et servis chauds."
+      - "Évitez les crudités, les glaçons et les jus coupés d'eau du robinet."
+      - "Buvez de l'eau en bouteille capsulée. Le ranovola, bouilli, est en général sans risque."
+      - "Le ravitoto et certaines sauces sont gras : allez-y doucement les premiers jours."
+      - "Si vous avez une allergie aux arachides, faites attention au koba et à certaines sauces."
+      - "Pas de porc près de certains sites ou dans certains villages : c'est un fady fréquent. Votre guide vous le signalera."
+
+sources:
+  - name: "Le Routard : cuisine et boissons à Madagascar"
+    url: "https://www.routard.com/guide/madagascar/952/cuisine_et_boissons.htm"
+  - name: "Alimentarium : les délices de la cuisine malgache"
+    url: "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+
+related:
+  - culture/fruits
+  - nature/epices
+  - culture/zebu
+  - culture/fady
