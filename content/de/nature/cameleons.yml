@@ -1,0 +1,78 @@
+template: article
+name: "Chamäleons"
+title: "Die Chamäleons Madagaskars: Arten, Farben und wo man sie sieht"
+description: "Fast die Hälfte aller Chamäleons der Welt lebt auf Madagaskar, vom Pantherchamäleon auf Nosy Be bis zu den winzigen Brookesia. Ihre Geheimnisse, die wichtigsten Arten, wo man sie sieht und wie man sie beobachtet."
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Tier- und Pflanzenwelt"
+intro: "Madagaskar beherbergt fast die Hälfte aller bekannten Chamäleonarten der Welt. Es gibt das Parson-Chamäleon, so groß wie ein Unterarm, das Pantherchamäleon in Feuerwerksfarben und Brookesia, die so klein sind, dass sie auf einen Fingernagel passen. Man begegnet ihnen am Wegrand, auf einem Ast über der Straße, manchmal sogar im Hotelgarten. Oft genügt eine Nachtwanderung mit einem guten Führer, um in einer Stunde mehrere Arten zu sehen."
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Vielfalt"
+    value: "Fast die Hälfte aller Arten weltweit"
+  - label: "Das größte"
+    value: "Das Parson-Chamäleon und das Oustalet-Chamäleon"
+  - label: "Das kleinste"
+    value: "Brookesia nana, im Norden entdeckt"
+  - label: "Wann suchen"
+    value: "Nachts, wenn sie blass auf den Ästen schlafen"
+  - label: "Status"
+    value: "Alle Arten stehen unter Schutz"
+
+sections:
+  - heading: "Ein Tier voller Überraschungen"
+    paragraphs:
+      - "Das Chamäleon wirkt wie eine Erfindung. Seine Augen bewegen sich unabhängig voneinander, sodass es gleichzeitig nach vorn und nach hinten schauen kann. Entdeckt es eine Beute, richtet es beide Augen darauf, um die Entfernung abzuschätzen, und schleudert dann in Sekundenbruchteilen seine Zunge heraus, die manchmal länger ist als sein Körper. Mit seinen Greiffüßen und dem eingerollten Schwanz hält es sich an den dünnsten Zweigen fest."
+      - "Es bewegt sich langsam und schaukelt dabei vor und zurück wie ein Blatt im Wind. Das ist eine Form der Tarnung: Ein Fressfeind erkennt nur schwer, was sich wie Laub bewegt."
+      - "Auf Madagaskar haben Chamäleons manchmal einen schlechten Ruf. In manchen Regionen heißt es, sie brächten Unglück, und viele Menschen vermeiden es, sie zu berühren. Dieses Fady schützt sie ein wenig."
+  - heading: "Arten, denen Sie begegnen könnten"
+    photo: "destinations/montagne-d-ambre"
+    caption: "Ein Männchen des Amber-Mountain-Chamäleons (Calumma amber)."
+    bullets:
+      - "Das Pantherchamäleon, sehr farbenfroh, häufig auf Nosy Be, bei Ambanja und im Norden. Die Männchen sind je nach Region rot, grün, blau oder türkis. Man sieht sie oft in Gärten."
+      - "Das Parson-Chamäleon, grün oder türkis, eines der größten der Welt, in den Regenwäldern des Ostens wie Andasibe und Ranomafana. Es ist langsam, unauffällig und beeindruckend."
+      - "Das Oustalet-Chamäleon, ebenfalls groß, häufig sogar in Gärten, Hecken und am Straßenrand in weiten Teilen der Insel."
+      - "Chamäleons mit Hörnern oder langer Nase, von denen manche Arten erstaunliche Fortsätze an der Schnauze tragen."
+      - "Die Brookesia, winzig und braun, die im Falllaub leben. Brookesia nana, 2021 beschrieben, ist eines der kleinsten bekannten Reptilien. Man sucht diese Arten an der Montagne d'Ambre und in anderen Wäldern des Nordens."
+  - heading: "Wozu die Farben dienen"
+    paragraphs:
+      - "Chamäleons wechseln die Farbe nicht, um mit der Umgebung zu verschmelzen, auch wenn das oft behauptet wird. Sie ändern sie vor allem je nach Stimmung, Temperatur und Licht. Unter ihrer Haut enthalten Zellen winzige Kristalle, die das Licht unterschiedlich reflektieren, je nachdem, ob sie dicht beieinander oder weiter auseinander liegen."
+      - "Ein Männchen wird heller und leuchtet auf, um ein Weibchen zu beeindrucken oder einen Rivalen einzuschüchtern. Ein bereits befruchtetes Weibchen nimmt manchmal dunkle Farben mit leuchtenden Flecken an, um zu zeigen, dass es nicht zu haben ist. Ein gestresstes oder frierendes Tier wird dunkler."
+      - "Nachts schlafen Chamäleons an den Spitzen der Zweige und werden sehr blass, fast weiß. Dann entdeckt man sie am besten mit der Lampe: Sie heben sich deutlich vom dunklen Laub ab."
+  - heading: "Wo man sie sieht"
+    paragraphs:
+      - "Die Regenwälder des Ostens, allen voran Andasibe und Ranomafana, beherbergen viele Arten, darunter das Parson-Chamäleon. Im Norden ist die Montagne d'Ambre ideal für Brookesia und mehrere seltene Arten. Nosy Be und seine Region sind das Reich des Pantherchamäleons. Im Westen und Süden sieht man das Oustalet-Chamäleon und andere Arten trockener Lebensräume am Pistenrand."
+      - "Die Regenzeit von November bis März ist am günstigsten: Die Chamäleons sind aktiver, und für viele Arten ist Paarungszeit. Zu sehen sind sie aber das ganze Jahr."
+  - heading: "Richtig beobachten"
+    bullets:
+      - "Schauen, nicht anfassen: Anfassen stresst sie und kann sie verletzen."
+      - "Blenden Sie sie nicht lange mit Lampe oder Blitz."
+      - "Setzen Sie sie für ein besseres Foto nicht um."
+      - "Lehnen Sie Fotos am Straßenrand ab, bei denen man Ihnen gegen Trinkgeld ein Chamäleon auf die Hand setzt."
+
+tips:
+  - kind: bonplan
+    text: "Buchen Sie eine Nachtführung in Andasibe, Ranomafana oder an der Montagne d'Ambre. In zwei Stunden zeigt Ihnen ein guter Führer oft mehrere Chamäleonarten, Frösche und nachtaktive Lemuren. Nehmen Sie eine Stirnlampe und geschlossene Schuhe mit."
+  - kind: avoid
+    text: "Ein Chamäleon kaufen oder einsammeln. Alle Arten stehen unter Schutz, und ihre Ausfuhr ist streng geregelt."
+
+faq:
+  - q: "Wie viele Chamäleonarten leben auf Madagaskar?"
+    a: "Fast die Hälfte der weltweit bekannten Arten. Und es werden noch regelmäßig neue beschrieben, vor allem unter den sehr kleinen Arten im Falllaub. Madagaskar ist mit Abstand das artenreichste Land für diese Tiere."
+  - q: "Wo sieht man das Pantherchamäleon?"
+    a: "Im Norden, vor allem auf Nosy Be und rund um Ambanja und Diego-Suarez. Es zeigt sich oft in Gärten, Hecken und am Wegrand. Die Männchen haben je nach Region unterschiedliche Farben: rot, grün, blau oder türkis."
+  - q: "Sind Chamäleons gefährlich?"
+    a: "Nein. Sie können das Maul aufreißen und fauchen, um Eindruck zu machen, und manchmal zwicken, wenn man sie anfasst, aber sie sind nicht giftig. Das eigentliche Risiko besteht für sie: Berührungen stressen sie und können sie verletzen."
+  - q: "Wann sieht man sie am besten?"
+    a: "Nachts, mit Führer und Lampe. Chamäleons schlafen an den Spitzen der Zweige und werden sehr blass: Dann heben sie sich deutlich vom dunklen Laub ab. Die Regenzeit von November bis März ist am günstigsten, aber man sieht sie das ganze Jahr."
+  - q: "Wechseln Chamäleons zur Tarnung die Farbe?"
+    a: "Nicht wirklich. Sie ändern die Farbe vor allem je nach Stimmung, Temperatur und Licht. Ein Männchen leuchtet auf, um ein Weibchen oder einen Rivalen zu beeindrucken, ein gestresstes oder frierendes Tier wird dunkler. Ihre Tarnung beruht eher auf ihrem langsamen Gang, der ein Blatt im Wind nachahmt."
+
+related:
+  - destinations/montagne-d-ambre
+  - destinations/nosy-be
+  - destinations/andasibe
+  - destinations/ranomafana
+  - nature/lemuriens
