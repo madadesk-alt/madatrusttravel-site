@@ -1,0 +1,78 @@
+template: article
+name: "Camaleones"
+title: "Los camaleones de Madagascar: especies, colores y dónde verlos"
+description: "Casi la mitad de los camaleones del mundo viven en Madagascar, desde el camaleón pantera de Nosy Be hasta los diminutos Brookesia. Sus secretos, las especies que conviene conocer, dónde verlos y cómo observarlos."
+kicker: "Fauna y flora"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Fauna y flora"
+intro: "Madagascar alberga casi la mitad de las especies de camaleones conocidas en el mundo. Allí viven el camaleón de Parson, grande como un antebrazo, el camaleón pantera con colores de fuegos artificiales y unos Brookesia tan pequeños que caben en una uña. Se los encuentra al borde de un sendero, en una rama sobre la carretera, a veces incluso en el jardín del hotel. A menudo basta una salida nocturna con un buen guía para ver varias especies en una hora."
+facts_title: "Lo esencial"
+facts:
+  - label: "Diversidad"
+    value: "Casi la mitad de las especies del mundo"
+  - label: "El más grande"
+    value: "El camaleón de Parson y el camaleón de Oustalet"
+  - label: "El más pequeño"
+    value: "Brookesia nana, descubierto en el Norte"
+  - label: "Cuándo buscarlos"
+    value: "De noche, cuando duermen pálidos en las ramas"
+  - label: "Estado"
+    value: "Todas las especies están protegidas"
+
+sections:
+  - heading: "Un animal lleno de sorpresas"
+    paragraphs:
+      - "El camaleón parece un invento. Sus ojos se mueven de forma independiente, así que puede mirar hacia delante y hacia atrás a la vez. Cuando localiza una presa, hace converger los dos ojos para calcular la distancia y luego lanza la lengua, a veces más larga que su cuerpo, en una fracción de segundo. Sus patas en pinza y su cola enroscada le permiten sujetarse a las ramas más finas."
+      - "Se desplaza despacio, balanceando el cuerpo adelante y atrás como una hoja al viento. Es una forma de camuflaje: a un depredador le cuesta detectar algo que se mueve como el follaje."
+      - "En Madagascar, los camaleones tienen a veces mala fama. En algunas regiones se dice que traen mala suerte, y mucha gente evita tocarlos. Este fady los protege un poco."
+  - heading: "Las especies con las que podría cruzarse"
+    photo: "destinations/montagne-d-ambre"
+    caption: "Un camaleón de la Montagne d'Ambre (Calumma amber), macho."
+    bullets:
+      - "El camaleón pantera, muy colorido, frecuente en Nosy Be, en Ambanja y en el Norte. Los machos son rojos, verdes, azules o turquesa según la región donde viven. Se ven a menudo en los jardines."
+      - "El camaleón de Parson, verde o turquesa, uno de los más grandes del mundo, en los bosques húmedos del Este como Andasibe y Ranomafana. Es lento, discreto e impresionante."
+      - "El camaleón de Oustalet, también grande, común incluso en jardines, setos y bordes de carretera en gran parte de la isla."
+      - "Los camaleones con cuernos o nariz alargada, algunas de cuyas especies llevan apéndices sorprendentes en el hocico."
+      - "Los Brookesia, diminutos y marrones, que viven entre la hojarasca. Brookesia nana, descrito en 2021, es uno de los reptiles más pequeños que se conocen. Estas especies se buscan en la Montagne d'Ambre y en otros bosques del Norte."
+  - heading: "Para qué sirven los colores"
+    paragraphs:
+      - "Los camaleones no cambian de color para confundirse con el entorno, contrariamente a una idea muy extendida. Cambian sobre todo según su estado de ánimo, la temperatura y la luz. Bajo su piel, algunas células contienen diminutos cristales que reflejan la luz de forma distinta según estén juntos o separados."
+      - "Un macho se aclara y se ilumina para impresionar a una hembra o intimidar a un rival. Una hembra ya fecundada adopta a veces colores oscuros con manchas vivas para indicar que no está disponible. Un animal estresado o con frío se oscurece."
+      - "De noche, los camaleones duermen en la punta de las ramas y se vuelven muy pálidos, casi blancos. Es el mejor momento para localizarlos con la linterna: destacan claramente sobre el follaje oscuro."
+  - heading: "Dónde verlos"
+    paragraphs:
+      - "Los bosques húmedos del Este, con Andasibe y Ranomafana a la cabeza, albergan muchas especies, entre ellas el camaleón de Parson. En el Norte, la Montagne d'Ambre es el lugar ideal para los Brookesia y varias especies raras. Nosy Be y su región son el reino del camaleón pantera. En el Oeste y en el Sur, el camaleón de Oustalet y otras especies de medios secos se ven al borde de las pistas."
+      - "La estación de lluvias, de noviembre a marzo, es la más favorable: los camaleones están más activos, y es la época de reproducción de muchas especies. Pero se ven todo el año."
+  - heading: "Observarlos bien"
+    bullets:
+      - "Mire sin tocar: manipularlos les estresa y puede herirlos."
+      - "Evite deslumbrarlos mucho rato con la linterna o el flash."
+      - "No los mueva para conseguir una foto mejor."
+      - "Rechace las fotos en las que, al borde de la carretera, le ponen un camaleón en la mano a cambio de una propina."
+
+tips:
+  - kind: bonplan
+    text: "Reserve una visita nocturna en Andasibe, Ranomafana o la Montagne d'Ambre. En dos horas, un buen guía suele enseñarle varias especies de camaleones, ranas y lémures nocturnos. Lleve una linterna frontal y calzado cerrado."
+  - kind: avoid
+    text: "Comprar o recoger un camaleón. Todas las especies están protegidas, y su salida del país está estrictamente regulada."
+
+faq:
+  - q: "¿Cuántas especies de camaleones viven en Madagascar?"
+    a: "Casi la mitad de las especies conocidas en el mundo. Y todavía se describen nuevas con regularidad, sobre todo entre las especies muy pequeñas que viven en la hojarasca. Madagascar es, de lejos, el país más rico en estos animales."
+  - q: "¿Dónde ver el camaleón pantera?"
+    a: "En el Norte, sobre todo en Nosy Be, alrededor de Ambanja y de Diego-Suarez. Se deja ver a menudo en jardines, setos y bordes de caminos. Los machos tienen colores distintos según la región: rojos, verdes, azules o turquesa."
+  - q: "¿Son peligrosos los camaleones?"
+    a: "No. Pueden abrir la boca y bufar para impresionar, y a veces pellizcar si se los manipula, pero no son venenosos. El verdadero riesgo es para ellos: tocarlos les estresa y puede herirlos."
+  - q: "¿Cuál es el mejor momento para verlos?"
+    a: "De noche, con un guía y una linterna. Los camaleones duermen en la punta de las ramas y se vuelven muy pálidos, así que destacan claramente sobre el follaje oscuro. La estación de lluvias, de noviembre a marzo, es la más favorable, pero se ven todo el año."
+  - q: "¿Los camaleones cambian de color para camuflarse?"
+    a: "No exactamente. Cambian sobre todo según su estado de ánimo, la temperatura y la luz. Un macho se ilumina para impresionar a una hembra o a un rival; un animal estresado o con frío se oscurece. El camuflaje viene más bien de su andar lento, que imita una hoja al viento."
+
+related:
+  - destinations/montagne-d-ambre
+  - destinations/nosy-be
+  - destinations/andasibe
+  - destinations/ranomafana
+  - nature/lemuriens
