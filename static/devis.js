@@ -1,4 +1,4 @@
-// MadaTrust Travel — formulaire de devis.
+// MadaTrust Travel : formulaire de devis.
 // Mesure le temps passé sur la page (anti-robots) et affiche les messages d'erreur.
 (function () {
   var start = Date.now();

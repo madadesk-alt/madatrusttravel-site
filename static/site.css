@@ -12,7 +12,7 @@
 @font-face { font-family: 'Barlow Fallback Roboto'; src: local('Roboto'); size-adjust: 74%; ascent-override: 135%; descent-override: 27%; line-gap-override: 0%; }
 @font-face { font-family: 'Nunito Fallback'; src: local('Arial'), local('Helvetica'), local('Liberation Sans'); size-adjust: 100%; ascent-override: 101%; descent-override: 35%; line-gap-override: 0%; }
 @font-face { font-family: 'Nunito Fallback Roboto'; src: local('Roboto'); size-adjust: 100%; ascent-override: 101%; descent-override: 35%; line-gap-override: 0%; }
-/* MadaTrust Travel — feuille de style (maquette v2, style guide de voyage) */
+/* MadaTrust Travel : feuille de style (maquette v2, style guide de voyage) */
 :root {
   --paper: #FAF6EE;
   --ink: #1C2A22;
