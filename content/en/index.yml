@@ -177,6 +177,40 @@ favourites:
       page: destinations/morondava
       text: "The Avenue of the Baobabs at sunrise and sunset, and Kirindy forest. It is also the dusty starting point for the Tsingy."
 
+discover:
+  title: "Culture, nature and craftsmanship"
+  subtitle: "What you see, what you experience and what you take home"
+  blocks:
+    - title: "Culture"
+      text: "The customs that shape family life, from engagements to tombs."
+      items:
+        - { page: culture/famadihana, size: 3 }
+        - { page: culture/vodiondry, size: 2 }
+        - { page: culture/circoncision, size: 2 }
+        - { page: culture/fady, size: 3 }
+        - { page: culture/kabary, size: 1 }
+        - { page: culture/hira-gasy, size: 2 }
+        - { page: culture/tombeaux, size: 1 }
+    - title: "Wildlife and plants"
+      text: "Animals and plants you won't see anywhere else, and where to find them."
+      items:
+        - { page: nature/lemuriens, size: 3 }
+        - { page: nature/baobabs, size: 3 }
+        - { page: nature/cameleons, size: 2 }
+        - { page: nature/baleines, size: 2 }
+        - { page: nature/fossa, size: 1 }
+        - { page: nature/ravinala, size: 1 }
+        - { page: nature/orchidees, size: 2 }
+    - title: "Crafts"
+      text: "Workshops to visit, what they make and what you can take home without trouble at customs."
+      items:
+        - { page: artisanat/papier-antemoro, size: 3 }
+        - { page: artisanat/bois-zafimaniry, size: 2 }
+        - { page: artisanat/soie, size: 2 }
+        - { page: artisanat/raphia, size: 1 }
+        - { page: artisanat/corne-de-zebu, size: 2 }
+        - { page: artisanat/metal-recycle, size: 1 }
+
 tips:
   - kind: bonplan
     text: "Travel in May–June or September–October rather than July–August: it is still the dry season, but the parks are quieter and accommodation is easier to book, often at better prices. If you take a domestic flight, leave a spare day before your flight home: schedules often change."
