@@ -1,0 +1,70 @@
+template: article
+name: "Plantas medicinales"
+title: "Las plantas medicinales de Madagascar: vincapervinca, ravintsara, centella y tambavy"
+description: "La vincapervinca de Madagascar dio dos grandes medicamentos contra el cáncer, y la isla exporta ravintsara y centella a todo el mundo. Las plantas, sus usos y lo que conviene saber antes de comprar."
+kicker: "Fauna y flora"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Fauna y flora"
+intro: "En los mercados malgaches, las vendedoras ofrecen manojos de hojas, cortezas y raíces para preparar el tambavy, la infusión tradicional. Una pequeña flor rosa de la isla, la vincapervinca de Madagascar, permitió desarrollar dos medicamentos contra la leucemia y la enfermedad de Hodgkin. Hoy la isla exporta aceites esenciales y plantas para la cosmética y la farmacia, a menudo con poco beneficio local."
+facts_title: "Lo esencial"
+facts:
+  - label: "La más famosa"
+    value: "La vincapervinca de Madagascar, fuente de vinblastina y vincristina"
+  - label: "Aceite esencial estrella"
+    value: "El ravintsara"
+  - label: "Planta muy exportada"
+    value: "La centella, o talapetraka"
+  - label: "Uso local"
+    value: "El tambavy, infusión de plantas que se vende en los mercados"
+  - label: "Prudencia"
+    value: "No sustituye a una consulta médica, sobre todo de viaje"
+
+sections:
+  - heading: "La vincapervinca, una flor contra el cáncer"
+    paragraphs:
+      - "La vincapervinca de Madagascar, Catharanthus roseus, es una pequeña planta de flores rosas o blancas. Los curanderos la usaban, entre otras cosas, contra la diabetes. En los años cincuenta, unos investigadores que estudiaban ese uso aislaron dos sustancias, la vinblastina y la vincristina, que impiden que las células se dividan."
+      - "A principios de los años sesenta se convirtieron en dos medicamentos clave contra la leucemia infantil y la enfermedad de Hodgkin. Sin embargo, Madagascar no recibió ninguna parte de los beneficios, y el caso se cita a menudo como ejemplo de biopiratería."
+  - heading: "Ravintsara y otros aceites esenciales"
+    paragraphs:
+      - "El ravintsara, que significa «hoja buena», es un alcanforero introducido y cultivado en el Este. Su aceite esencial, rico en cineol, se vende en todo el mundo para aliviar los resfriados y reforzar las defensas. Se encuentra en todas las tiendas de la isla, a menudo a buen precio."
+      - "Madagascar produce también aceites de clavo, niaulí, geranio e ylang-ylang, este último cultivado sobre todo en Nosy Be. Compruebe el nombre latino y el origen en la etiqueta: los aceites baratos a veces están rebajados."
+  - heading: "La centella y la recolección silvestre"
+    paragraphs:
+      - "La centella, o talapetraka en malgache, crece en zonas húmedas. Localmente, sus hojas se usan para curar heridas. Los laboratorios de cosmética la compran en grandes cantidades para cremas cicatrizantes y antiedad, porque la de Madagascar es especialmente rica en principios activos."
+      - "Gran parte de estas plantas se recolecta en estado silvestre. Un estudio de TRAFFIC publicado en 2024 alerta de una recolección poco regulada, actividades ilegales y cadenas de suministro en las que los recolectores ganan muy poco."
+  - heading: "El tambavy y los mercados"
+    paragraphs:
+      - "En los mercados de Tana y de las grandes ciudades, algunos puestos venden plantas secas para el tambavy: contra la fiebre, la tos, el dolor de estómago o el cansancio. Las vendedoras conocen las mezclas y sus usos."
+      - "Para curarse, en cambio, sea prudente. Algunas plantas son tóxicas en dosis altas, y el tambavy no sustituye a un médico, sobre todo si tiene fiebre en una zona de paludismo."
+
+tips:
+  - kind: bonplan
+    text: "Para llevarse aceites esenciales, cómprelos en una tienda o cooperativa que indique el nombre latino, el lugar de destilación y la fecha. Los frascos pequeños pasan sin problema en el equipaje de mano si tienen menos de 100 ml."
+  - kind: avoid
+    text: "Tomar un tambavy contra la fiebre durante el viaje sin haber consultado a un médico. Una fiebre puede ser paludismo, que requiere un tratamiento rápido."
+
+faq:
+  - q: "¿Qué medicamentos se obtienen de la vincapervinca de Madagascar?"
+    a: "La vinblastina y la vincristina, dos medicamentos contra el cáncer que se usan desde los años sesenta, sobre todo contra la leucemia infantil y la enfermedad de Hodgkin."
+  - q: "¿Qué es el ravintsara?"
+    a: "Un alcanforero cultivado en el este de Madagascar, del que se obtiene un aceite esencial rico en cineol que se usa contra los resfriados. Su nombre significa «hoja buena»."
+  - q: "¿Qué es el tambavy?"
+    a: "La infusión tradicional malgache, preparada con hojas, cortezas o raíces. Se compra en los mercados, a menudo en mezclas según el uso."
+  - q: "¿Puedo llevarme plantas medicinales?"
+    a: "Aceites esenciales y plantas secas comerciales, sí. Plantas vivas y especies protegidas, no, sin permiso."
+
+sources:
+  - name: "Royal Society of Chemistry, «Africa's gift to the world» (en inglés)"
+    url: "https://edu.rsc.org/feature/africas-gift-to-the-world/2000064.article"
+  - name: "TRAFFIC, «Global demand for Madagascar's unique plants fuels unsustainable harvesting», diciembre de 2024 (en inglés)"
+    url: "https://traffic.org/news/global-demand-for-madagascars-unique-plants-fuels-unsustainable-harvesting"
+
+related:
+  - nature/epices
+  - nature/foret-epineuse
+  - destinations/antananarivo
+  - destinations/nosy-be
+  - nature/orchidees
+  - nature/palmiers

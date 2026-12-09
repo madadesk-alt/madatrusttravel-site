@@ -1,0 +1,72 @@
+template: article
+name: "Palmeras"
+title: "Las palmeras de Madagascar: más de 200 especies y la palmera que florece una vez y muere"
+description: "Madagascar alberga más de 200 especies de palmeras, casi todas endémicas, entre ellas la Tahina descubierta en 2008. Las especies que conviene conocer, sus usos y dónde verlas."
+kicker: "Fauna y flora"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Fauna y flora"
+intro: "África continental tiene menos especies de palmeras que Madagascar. La isla alberga más de 200, casi todas endémicas, desde pequeñas palmeras de sotobosque hasta los gigantes de las sabanas del Oeste. En 2007, un plantador del Noroeste llegó a fijarse en una palmera desconocida para la ciencia, de 18 metros, que florece una sola vez y luego muere. Más del 80 % de las especies está amenazado."
+facts_title: "Lo esencial"
+facts:
+  - label: "Especies"
+    value: "Más de 200, casi todas endémicas"
+  - label: "Amenaza"
+    value: "Más del 80 % de las especies está amenazado"
+  - label: "La más famosa"
+    value: "Tahina spectabilis, descubierta en 2008 cerca de Analalava"
+  - label: "Dónde verlas"
+    value: "Bosques del Este, sabanas del Oeste, Masoala"
+  - label: "No confundir"
+    value: "El ravinala, el árbol del viajero, no es una palmera"
+
+sections:
+  - heading: "Una palmera que florece y muere"
+    paragraphs:
+      - "En 2007, Xavier Metz, que dirigía una plantación de anacardos en la zona de Analalava, en el noroeste, se fija con su familia en una palmera gigante cubierta de flores. Las fotos llegan a los botánicos de Kew, en Londres, que no reconocen ni la especie ni el género. La palmera se describe en 2008 con el nombre de Tahina spectabilis. Tahina, que en malgache significa «bendita» o «protegida», es también el nombre de la hija del plantador."
+      - "Su tronco alcanza los 18 metros y sus hojas en abanico superan los 5 metros. Tras varias décadas produce una enorme inflorescencia, agota todas sus reservas para dar frutos y después se desploma. Se conocen menos de un centenar de ejemplares en la naturaleza."
+  - heading: "Del sotobosque a la sabana"
+    paragraphs:
+      - "La gran mayoría de las palmeras de la isla pertenece al género Dypsis, que incluye especies de todos los tamaños. Algunas, diminutas, crecen en el sotobosque de los bosques húmedos. Otras, como la palmera triángulo, Dypsis decaryi, tienen las hojas dispuestas en tres filas. La palmera bambú, Dypsis lutescens, se cultiva hoy como planta de interior en todo el mundo."
+      - "En las sabanas del Oeste, la Bismarckia nobilis alza sus grandes hojas gris plateado sobre la hierba. Se ve a lo largo de la carretera de Morondava y en el Noroeste. Las palmeras de rafia crecen en zonas húmedas y proporcionan la fibra de rafia."
+  - heading: "Palmeras útiles"
+    paragraphs:
+      - "En los pueblos se usan las hojas para los tejados y los trenzados, la fibra de rafia para sombreros, bolsos y esteras, y el corazón de algunas especies se come. Es el palmito, pero cosecharlo mata el árbol."
+      - "Esta cosecha, la agricultura de roza y quema y la explotación forestal explican en gran parte el declive de las palmeras."
+  - heading: "Dónde verlas"
+    photo: "destinations/masoala"
+    caption: "El bosque de Masoala, en el noreste, uno de los más ricos en palmeras de la isla."
+    paragraphs:
+      - "Los bosques húmedos del Este concentran la mayor diversidad. La península de Masoala, Andasibe y Ranomafana permiten ver muchas especies de Dypsis con un guía. El parque botánico de Tsimbazaza, en Tana, también presenta varias especies en un solo lugar."
+      - "La Tahina está en una zona protegida cerca de Analalava y no se visita libremente. Para verla hay que pasar por las autoridades locales o por una organización de conservación. Más fácil: las sabanas de Bismarckia del Oeste se ven desde la carretera."
+
+tips:
+  - kind: bonplan
+    text: "Si pasa por Tana, el parque botánico de Tsimbazaza permite ver en una hora varias palmeras endémicas con su cartel. Es una buena forma de aprender a reconocerlas antes de ir al bosque."
+  - kind: avoid
+    text: "Pedir palmito silvestre en un restaurante. Cosecharlo mata el árbol. Pregunte si viene de una plantación; si no, elija otro plato."
+
+faq:
+  - q: "¿Cuántas especies de palmeras hay en Madagascar?"
+    a: "Más de 200 especies nativas, casi todas endémicas. Son más que en todo el continente africano."
+  - q: "¿Qué es la palmera Tahina?"
+    a: "Una palmera gigante descubierta en 2008 en la zona de Analalava. Puede alcanzar los 18 metros, florece una sola vez tras varias décadas y luego muere. Quedan menos de un centenar en la naturaleza."
+  - q: "¿El ravinala es una palmera?"
+    a: "No. El árbol del viajero parece una palmera, pero pertenece a la familia de las estrelitziáceas, como el ave del paraíso."
+  - q: "¿Dónde ver palmeras endémicas?"
+    a: "En los bosques húmedos del Este, como Masoala, Andasibe y Ranomafana, y en las sabanas del Oeste para la Bismarckia. El parque de Tsimbazaza, en Tana, presenta varias."
+
+sources:
+  - name: "Shapcott et al., «Population modelling and genetics of a critically endangered Madagascan palm Tahina spectabilis», Ecology and Evolution, 2020 (en inglés)"
+    url: "https://doaj.org/article/0b19e9832f3545d791ab6a7885d701a4"
+  - name: "Royal Botanic Garden Edinburgh, Tahina spectabilis (en inglés)"
+    url: "https://stories.rbge.org.uk/?p=8779"
+
+related:
+  - nature/ravinala
+  - destinations/masoala
+  - destinations/andasibe
+  - artisanat/raphia
+  - nature/baobabs
+  - destinations/antananarivo

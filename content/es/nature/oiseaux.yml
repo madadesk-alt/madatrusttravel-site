@@ -1,0 +1,72 @@
+template: article
+name: "Aves"
+title: "Las aves de Madagascar: vangas, cúas, carracas terrestres y dónde observarlas"
+description: "Más de cien especies de aves solo viven en Madagascar, incluidas familias enteras. Las especies que conviene conocer, los mejores lugares de observación y la temporada adecuada."
+kicker: "Fauna y flora"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Fauna y flora"
+intro: "Pocos viajeros van a Madagascar por las aves. Sin embargo, la isla cuenta con unas 300 especies, más de un centenar de las cuales no se ven en ningún otro lugar. Cinco familias enteras son exclusivas de la isla, o casi: mesitos, carracas terrestres, asities, el cuco-carraca y los vangas. Muchas se dejan observar en un simple paseo con un guía."
+facts_title: "Lo esencial"
+facts:
+  - label: "Especies"
+    value: "Unas 300, más de 100 de ellas endémicas"
+  - label: "Familias exclusivas"
+    value: "Mesitos, carracas terrestres, asities, vangas, y el cuco-carraca compartido con las Comoras"
+  - label: "Mejores lugares"
+    value: "Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika"
+  - label: "Mejor época"
+    value: "De septiembre a diciembre, cuando las aves cantan y anidan"
+  - label: "Imprescindible"
+    value: "Un guía especializado y unos prismáticos"
+
+sections:
+  - heading: "Familias que solo se ven aquí"
+    paragraphs:
+      - "Fíjese en los vangas. A partir de un antepasado común, adoptaron formas muy distintas según su alimentación, como los pinzones de Darwin en las Galápagos. El vanga casquiazul tiene un enorme pico azul, el vanga piquihoz un largo pico curvo para hurgar en la corteza y el vanga de Bernier vive en los bosques húmedos del Este."
+      - "Las carracas terrestres parecen martines pescadores que hubieran decidido vivir en el suelo. Corren entre la hojarasca en busca de insectos. Los mesitos apenas vuelan. El cuco-carraca, un ave grande de vuelo lento, lanza llamadas que se oyen lejos por encima del dosel."
+  - heading: "Los cúas y algunas estrellas"
+    paragraphs:
+      - "Los cúas son cucos exclusivos de Madagascar, con una mancha de piel azul alrededor del ojo. Algunos viven en el suelo, como el cúa gigante del Oeste, y otros en los árboles, como el cúa azul del Este. Se ven en casi todos los parques."
+      - "El pigargo de Madagascar, un águila pescadora, es una de las rapaces más raras del mundo. Vive en los lagos y las costas del Oeste. El diminuto y brillante martín pescador malgache se aposta junto a los ríos. Y en el Sur, la carraca terrestre colilarga solo vive en una estrecha franja de bosque espinoso, así que casi todos los ornitólogos pasan por Ifaty."
+  - heading: "Dónde observarlas"
+    photo: "destinations/ranomafana"
+    caption: "El bosque húmedo de Ranomafana, uno de los mejores lugares para vangas, carracas terrestres y asities."
+    paragraphs:
+      - "En el Este, Andasibe-Mantadia y Ranomafana reúnen la mayoría de las especies de bosque húmedo: carracas terrestres, asities, vangas y cúas. Masoala, de acceso más difícil, alberga especies raras como el vanga casquiazul."
+      - "En el Suroeste, el bosque espinoso de Ifaty y Tuléar tiene varias especies que no existen en ningún otro lugar, como el mesito monias y la carraca terrestre colilarga. En el Noroeste, el parque de Ankarafantsika y sus lagos permiten ver el vanga de Van Dam y, con suerte, el pigargo."
+  - heading: "Cuándo ir y cómo organizarse"
+    paragraphs:
+      - "De septiembre a diciembre, las aves anidan y cantan mucho, lo que facilita localizarlas. Las grandes lluvias aún no han empezado. Las salidas se hacen muy temprano, cuando la actividad es máxima."
+      - "Contrate un guía especializado: los buenos conocen los cantos, los territorios y a veces los nidos del año. En los grandes parques, pida expresamente un guía ornitólogo al reservar."
+
+tips:
+  - kind: bonplan
+    text: "Empiece al amanecer. Entre las 6 y las 9 verá más aves en dos horas que en un día entero, y la luz es mejor para las fotos."
+  - kind: avoid
+    text: "Reproducir cantos grabados para atraer a las aves. Las estresa, sobre todo en época de cría, y muchos parques lo desaconsejan."
+
+faq:
+  - q: "¿Cuántas aves endémicas tiene Madagascar?"
+    a: "Más de un centenar de especies, de unas 300 registradas. La isla tiene además varias familias propias, como los mesitos, las carracas terrestres y las asities."
+  - q: "¿Cuál es la mejor época para observar aves?"
+    a: "De septiembre a diciembre, durante la época de cría. Las aves están más activas y es más fácil localizarlas por el canto."
+  - q: "¿Qué parques elegir para un primer viaje?"
+    a: "Andasibe-Mantadia y Ranomafana para el bosque húmedo, Ifaty para el bosque espinoso del Suroeste y Ankarafantsika para el Oeste. Juntos cubren la mayoría de las especies endémicas."
+  - q: "¿Hace falta un guía especializado?"
+    a: "Es muy recomendable. Un guía ornitólogo reconoce los cantos y conoce los territorios, lo que multiplica sus observaciones."
+
+sources:
+  - name: "African Bird Club, Madagascar (en inglés)"
+    url: "https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/"
+  - name: "Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands (en inglés)"
+    url: "https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands"
+
+related:
+  - destinations/andasibe
+  - destinations/ranomafana
+  - destinations/tulear-ifaty
+  - destinations/ankarafantsika
+  - destinations/masoala
+  - nature/foret-epineuse

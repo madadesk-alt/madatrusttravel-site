@@ -1,0 +1,72 @@
+template: article
+name: "Aye-aye"
+title: "El aye-aye, el lémur más extraño de Madagascar: dónde y cómo verlo"
+description: "Dedo esquelético, dientes de roedor, orejas de murciélago: el aye-aye es el mayor primate nocturno del mundo. Cómo vive, por qué da miedo y dónde observarlo de noche."
+kicker: "Fauna y flora"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Fauna y flora"
+intro: "El aye-aye tiene ojos redondos y anaranjados, grandes orejas desnudas, dientes que crecen toda la vida como los de un roedor y un dedo medio largo y fino como una ramita. Con ese dedo golpea la corteza, escucha y luego excava para atrapar las larvas escondidas en la madera. Es el mayor primate nocturno del mundo y el último superviviente de su familia. Para verlo hay que salir de noche con un guía, y tener paciencia."
+facts_title: "Lo esencial"
+facts:
+  - label: "Nombre científico"
+    value: "Daubentonia madagascariensis, único miembro vivo de su familia"
+  - label: "Tamaño"
+    value: "Unos 40 cm, más una cola tupida igual de larga"
+  - label: "Estado"
+    value: "En peligro, según la UICN"
+  - label: "Actividad"
+    value: "Nocturno, de día duerme en un nido de hojas"
+  - label: "Dónde verlo"
+    value: "Nosy Mangabe, isla de los Aye-aye en Mananara, Kianjavato, a veces Ranomafana"
+
+sections:
+  - heading: "Un dedo para escuchar la madera"
+    paragraphs:
+      - "El aye-aye busca comida golpeando las ramas con el dedo medio. Escucha el sonido para localizar las galerías excavadas por las larvas, roe la madera con los incisivos y luego mete el dedo en el agujero para sacar la presa."
+      - "En otras partes del mundo, este trabajo lo hacen los pájaros carpinteros. Madagascar no tiene ninguno. El aye-aye también come semillas, nueces de ramy y la pulpa de los cocos, que abre con los dientes."
+  - heading: "Un animal que da miedo"
+    paragraphs:
+      - "En muchos pueblos, el aye-aye trae mala suerte. Se dice que anuncia una muerte cuando señala a alguien con su largo dedo. Según la región, es fady tocarlo o matarlo, o al contrario se le mata en cuanto se acerca a las casas. Estas creencias varían mucho de un lugar a otro."
+      - "Estas creencias, la destrucción de los bosques y los conflictos con los campesinos, cuando ataca los cocoteros, lo convierten en una especie en peligro. A mediados del siglo XX incluso se le creyó extinto."
+  - heading: "Nosy Mangabe y otros lugares"
+    photo: "destinations/maroantsetra"
+    caption: "La bahía de Antongil, cerca de Maroantsetra. Nosy Mangabe, la isla de los aye-aye, está a media hora en barco."
+    paragraphs:
+      - "En 1966 y 1967, para salvar la especie, se liberaron nueve aye-ayes en Nosy Mangabe, una isla cubierta de bosque en la bahía de Antongil, frente a Maroantsetra. La isla sigue siendo uno de los mejores lugares para verlos en libertad. Hay que pasar allí la noche en camping: las visitas de día bastan para los demás lémures, no para él."
+      - "Cerca de Mananara, más al sur en la misma costa, la isla de los Aye-aye recibe visitantes para salidas nocturnas. Más al sur todavía, la estación de Kianjavato y, con suerte, el parque de Ranomafana permiten también cruzarse con él. En los bosques de la isla grande, su presencia se detecta a menudo por los agujeros característicos que deja en la madera."
+  - heading: "Cómo es una observación"
+    paragraphs:
+      - "La salida empieza al anochecer, con un guía local y una linterna frontal. El aye-aye se mueve en lo alto de los árboles y no se queda mucho tiempo en el mismo sitio. Los guías conocen los árboles donde va a comer, lo que aumenta mucho las posibilidades."
+      - "Guarde silencio, no ilumine al animal todo el rato y nunca lo deslumbre de frente. Una luz roja le molesta menos. Una buena observación suele durar unos minutos, el tiempo de verlo golpear una rama antes de que desaparezca entre las hojas."
+
+tips:
+  - kind: bonplan
+    text: "Para Nosy Mangabe, reserve el barco y el guía en Maroantsetra, lleve una tienda o alquílela allí y prevea al menos una noche en la isla. Dos noches duplican sus posibilidades."
+  - kind: avoid
+    text: "Las salidas en las que se atrae al aye-aye con comida para garantizar la foto. Alteran su comportamiento. Pregunte al guía cómo trabaja antes de reservar."
+
+faq:
+  - q: "¿Por qué se considera al aye-aye un animal de mal agüero?"
+    a: "En muchos pueblos se cree que anuncia una muerte, sobre todo cuando señala a alguien con su largo dedo. Estas creencias varían según la región y contribuyen a que se le cace."
+  - q: "¿El aye-aye es un lémur?"
+    a: "Sí. Es un lémur muy particular, único miembro vivo de su familia, los daubentónidos. Sus dientes de crecimiento continuo hicieron que durante mucho tiempo se le tomara por un roedor."
+  - q: "¿Dónde tengo más posibilidades de verlo?"
+    a: "En Nosy Mangabe, frente a Maroantsetra, pasando la noche en la isla, y en la isla de los Aye-aye cerca de Mananara. Kianjavato y Ranomafana son otras opciones, con menos garantías."
+  - q: "¿Se le puede fotografiar?"
+    a: "Sí, pero con luz suave y sin flashes repetidos. El guía le dirá cuánto puede iluminar al animal sin molestarlo."
+
+sources:
+  - name: "Lemur Conservation Network, ficha del aye-aye (en inglés)"
+    url: "https://www.lemurconservationnetwork.org/wordpress/wp-content/uploads/2023/09/LCN-Aye-aye-LemurFactSheet.pdf"
+  - name: "Mongabay, «Seeking the world's strangest primate on a tropical island paradise», 2005 (en inglés)"
+    url: "https://news.mongabay.com/2005/04/seeking-the-worlds-strangest-primate-on-a-tropical-island-paradise/"
+
+related:
+  - nature/lemuriens
+  - destinations/maroantsetra
+  - destinations/ranomafana
+  - destinations/masoala
+  - nature/especes-disparues
+  - culture/fady
