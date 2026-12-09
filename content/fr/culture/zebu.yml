@@ -1,0 +1,72 @@
+template: article
+name: "Zébu"
+title: "Le zébu à Madagascar : richesse, rituels, marchés et place dans la vie malgache"
+description: "Le zébu est bien plus qu'un bœuf à Madagascar : il sert d'épargne, de monnaie d'échange, d'offrande aux ancêtres et de symbole. Son rôle, les rites, les marchés et où le voir."
+kicker: "Culture"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Culture"
+intro: "À Madagascar, on compte sa fortune en zébus plutôt qu'en ariary. Le zébu, omby en malgache, tire la charrette, piétine les rizières et nourrit la famille aux grandes occasions. Il sert aussi d'épargne, d'offrande aux ancêtres et de signe de rang. On le sacrifie pour les funérailles, les circoncisions et le famadihana, et ses cornes ornent les tombeaux du Sud."
+facts_title: "L'essentiel"
+facts:
+  - label: "Nom malgache"
+    value: "Omby"
+  - label: "Espèce"
+    value: "Bos indicus, reconnaissable à sa bosse"
+  - label: "Rôles"
+    value: "Travail, épargne, sacrifice, prestige, dot et compensation"
+  - label: "Où le voir"
+    value: "Partout, et au grand marché aux zébus d'Ambalavao"
+  - label: "Problème actuel"
+    value: "Les vols de zébus par les dahalo, en particulier dans le Sud et l'Ouest"
+
+sections:
+  - heading: "Le troupeau, un compte en banque"
+    paragraphs:
+      - "Pour une famille rurale, le troupeau sert d'épargne. On achète des zébus quand la récolte est bonne, on en vend un quand il faut payer l'école, un médecin ou des funérailles. Un grand troupeau donne aussi du prestige. Dans le Sud, chez les Bara ou les Antandroy, le nombre de bêtes dit le rang d'un homme."
+      - "Les éleveurs ont un vocabulaire très riche pour décrire la robe, les cornes et la silhouette de leurs bêtes. Chaque zébu se reconnaît, et beaucoup portent une marque à l'oreille. Depuis quelques années, des boucles d'oreille numérotées aident aussi à lutter contre les vols."
+  - heading: "Le zébu des ancêtres"
+    paragraphs:
+      - "Le zébu est au cœur des rites. On en sacrifie pour les funérailles, la circoncision, le famadihana et les grandes demandes faites aux ancêtres. La viande est partagée entre tous les invités, et le nombre de bêtes offertes reflète le respect dû au défunt ou l'importance de la fête."
+      - "Dans le Sud, chez les Mahafaly et les Antandroy, les cornes des zébus sacrifiés lors des funérailles sont posées sur les tombeaux, parfois par dizaines."
+  - heading: "Marchés et dahalo"
+    photo: "destinations/ambalavao"
+    caption: "Ambalavao, sur la RN7. Son marché aux zébus du milieu de semaine est le plus grand des Hautes Terres."
+    paragraphs:
+      - "Les zébus changent de mains dans de grands marchés. Le plus connu des voyageurs est celui d'Ambalavao, au sud de Fianarantsoa, qui se tient en milieu de semaine. Les bouviers arrivent à pied, parfois après plusieurs semaines de marche depuis le Sud et l'Ouest, et les négociations se font en malgache, autour des bêtes."
+      - "Les vols de zébus sont fréquents. Les voleurs, appelés dahalo, opèrent en bandes armées dans le Sud et l'Ouest. Selon le gouvernement, près de 60 000 zébus ont été volés entre 2018 et 2020. Ces vols ruinent des familles et provoquent des violences."
+  - heading: "Dans l'assiette et à l'atelier"
+    paragraphs:
+      - "La viande de zébu se mange en brochettes, en ragoût ou dans le romazava, le plat national. Elle est maigre. Le lait sert moins : la vache zébu en donne peu, et les produits laitiers viennent surtout de races croisées des Hautes Terres."
+      - "Le reste de l'animal sert aussi : le cuir devient sacs et sandales, les os boutons et objets, et les cornes sont travaillées à Antsirabe en couverts, peignes et bijoux. Le zébu est aussi au centre du savika, la lutte entre hommes et zébus du pays betsileo."
+
+tips:
+  - kind: bonplan
+    text: "Si vous passez par Ambalavao en milieu de semaine, allez au marché aux zébus en matinée, avec un guide local. Il vous expliquera la négociation et vous évitera de gêner les transactions."
+  - kind: avoid
+    text: "Photographier de près un zébu sacrifié ou une cérémonie sans y avoir été invité. Demandez toujours, et respectez un refus."
+
+faq:
+  - q: "Pourquoi le zébu est-il si important à Madagascar ?"
+    a: "Parce qu'il sert à la fois d'animal de travail, d'épargne, d'offrande aux ancêtres et de signe de prestige. On en sacrifie lors des funérailles et des grandes fêtes, et un grand troupeau donne du rang à une famille."
+  - q: "Où voir un marché aux zébus ?"
+    a: "À Ambalavao, sur la RN7 au sud de Fianarantsoa, en milieu de semaine. C'est le plus grand marché aux zébus des Hautes Terres."
+  - q: "Qui sont les dahalo ?"
+    a: "Des voleurs de zébus organisés en bandes, actifs surtout dans le Sud et l'Ouest. Leurs vols ruinent des familles et causent des violences."
+  - q: "Que fait-on des cornes de zébu ?"
+    a: "Dans le Sud, on les pose sur les tombeaux après les funérailles. À Antsirabe, des artisans les transforment en couverts, peignes et bijoux."
+
+sources:
+  - name: "IFC, « Un système de marquage moderne pour protéger une race bovine ancienne à Madagascar », 2022"
+    url: "https://www.ifc.org/fr/stories/2022/un-systeme-de-marquage-moderne-pour-proteger-une-race-bovine-ancienne-a-madagascar"
+  - name: "Guillermo, « Le zébu de Madagascar », Revue d'élevage et de médecine vétérinaire des pays tropicaux (CIRAD)"
+    url: "https://revues.cirad.fr/index.php/REMVT/article/download/6854/6848/6855"
+
+related:
+  - destinations/ambalavao
+  - culture/savika
+  - artisanat/corne-de-zebu
+  - culture/famadihana
+  - culture/tombeaux
+  - culture/circoncision
