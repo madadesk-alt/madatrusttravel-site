@@ -192,6 +192,7 @@ discover:
         - { page: culture/hira-gasy, size: 2 }
         - { page: culture/savika, size: 2 }
         - { page: culture/fitampoha, size: 2 }
+        - { page: culture/zebu, size: 2 }
         - { page: culture/tombeaux, size: 1 }
     - title: "Fauna e flora"
       text: "Animali e piante che non si vedono da nessun'altra parte, e dove osservarli."
@@ -203,6 +204,16 @@ discover:
         - { page: nature/fossa, size: 1 }
         - { page: nature/ravinala, size: 1 }
         - { page: nature/orchidees, size: 2 }
+        - { page: nature/aye-aye, size: 2 }
+        - { page: nature/especes-disparues, size: 2 }
+        - { page: nature/tortues, size: 1 }
+        - { page: nature/oiseaux, size: 1 }
+        - { page: nature/geckos-serpents, size: 2 }
+        - { page: nature/foret-epineuse, size: 2 }
+        - { page: nature/palmiers, size: 1 }
+        - { page: nature/orchidees-saison, size: 1 }
+        - { page: nature/plantes-medicinales, size: 2 }
+        - { page: nature/epices, size: 2 }
     - title: "Artigianato"
       text: "I laboratori da visitare, cosa vi si produce e cosa si può portare a casa senza problemi in dogana."
       items:

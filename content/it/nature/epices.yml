@@ -1,0 +1,72 @@
+template: article
+name: "Spezie"
+title: "Le spezie del Madagascar: chiodi di garofano, pepe selvatico, cannella e pepe rosa"
+description: "Il Madagascar è il primo esportatore mondiale di chiodi di garofano e produce un raro pepe selvatico, il voatsiperifery. Le spezie, le loro regioni, e come comprarle e portarle a casa."
+kicker: "Fauna e flora"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Fauna e flora"
+intro: "Il Madagascar non produce solo vaniglia. Lungo la costa Est, i chiodi di garofano seccano su stuoie davanti alle case, e il loro profumo aleggia sui villaggi. Nelle foreste, i raccoglitori colgono un pepe selvatico con la codina, il voatsiperifery. Sui mercati si trovano anche cannella, pepe nero, zenzero e pepe rosa."
+facts_title: "L'essenziale"
+facts:
+  - label: "Chiodi di garofano"
+    value: "Il Madagascar è il primo esportatore mondiale di chiodi di garofano"
+  - label: "Pepe selvatico"
+    value: "Il voatsiperifery, raccolto in foresta"
+  - label: "Altre spezie"
+    value: "Vaniglia, pepe nero, cannella, zenzero, pepe rosa, curcuma"
+  - label: "Regioni"
+    value: "Costa Est per i chiodi di garofano, Nord-Est (Sava) per la vaniglia"
+  - label: "Dove comprare"
+    value: "Mercati locali, cooperative, negozi di Tana"
+
+sections:
+  - heading: "I chiodi di garofano, il profumo della costa Est"
+    paragraphs:
+      - "L'albero dei chiodi di garofano è stato introdotto nell'Ottocento e si è diffuso lungo la costa Est, tra Tamatave e Maroantsetra. La regione si chiama infatti Analanjirofo, «la foresta dei chiodi di garofano». I chiodi sono i boccioli dei fiori, raccolti prima che si aprano e poi seccati al sole per diversi giorni."
+      - "Nel 2022 il Madagascar era il primo esportatore mondiale di chiodi di garofano, soprattutto verso l'Indonesia, che li mescola al tabacco delle sigarette kretek. L'isola è anche il primo esportatore di olio essenziale di chiodi di garofano, distillato dalle foglie. Tra settembre e dicembre, durante il raccolto, la strada della costa Est è fiancheggiata da stuoie coperte di chiodi."
+  - heading: "Il voatsiperifery, pepe selvatico"
+    paragraphs:
+      - "Il voatsiperifery viene da una liana selvatica, Piper borbonense, che si arrampica fino a venti metri sugli alberi delle foreste umide. I grani hanno una piccola coda e un gusto legnoso e fresco, meno piccante del pepe nero. Il nome viene da voa, il frutto, e tsiperifery, il nome della pianta."
+      - "Si raccoglie a mano, spesso tagliando la liana, il che minaccia la risorsa. I ricercatori segnalano uno sfruttamento poco regolamentato da quando la domanda internazionale è esplosa. Preferite i venditori che indicano una raccolta sostenibile."
+  - heading: "Cannella, pepe, pepe rosa e zenzero"
+    paragraphs:
+      - "La cannella del Madagascar, della stessa specie di quella di Ceylon, cresce sulla costa Est. Il pepe nero, coltivato nel Nord e nell'Est, è apprezzato per il suo aroma. Il pepe rosa, che non è un pepe ma il frutto di un arbusto, si raccoglie soprattutto sulla costa Est e viene esportato in Europa."
+      - "Zenzero e curcuma si trovano in tutti i mercati, freschi o secchi. La cucina malgascia li usa poco nei piatti di tutti i giorni, ma entrano negli achard e nelle salse."
+  - heading: "Comprare e portare a casa"
+    photo: "destinations/sambava"
+    caption: "Sambava, nella regione Sava, capitale della vaniglia. Il Nord-Est produce anche chiodi di garofano, pepe e cacao."
+    paragraphs:
+      - "I mercati locali hanno i prezzi migliori, ma la qualità varia. Annusate e guardate: chiodi di garofano ben secchi, con la testa, e grani di pepe interi e profumati. Le cooperative e i negozi specializzati di Tana vendono bustine etichettate, più care ma più affidabili."
+      - "Per la vaniglia, il Nord-Est intorno a Sambava e Antalaha resta il riferimento. Le spezie secche in piccole quantità, per uso personale, si portano a casa senza difficoltà. Conservate le ricevute, in particolare per la vaniglia, che a volte viene controllata."
+
+tips:
+  - kind: bonplan
+    text: "Se percorrete la costa Est tra settembre e dicembre, fermatevi in un villaggio dove si seccano i chiodi di garofano. Le famiglie spiegano volentieri il raccolto, e potrete comprare direttamente dai produttori."
+  - kind: avoid
+    text: "Comprare spezie sfuse lungo le strade turistiche senza annusarle. Alcuni venditori mescolano grani vecchi o umidi, che ammuffiscono in valigia."
+
+faq:
+  - q: "Il Madagascar produce molti chiodi di garofano?"
+    a: "Sì. Nel 2022 l'isola era il primo esportatore mondiale di chiodi di garofano, ed è anche il primo esportatore di olio essenziale di chiodi di garofano. La produzione si concentra sulla costa Est."
+  - q: "Che cos'è il voatsiperifery?"
+    a: "Un pepe selvatico del Madagascar, ricavato da una liana di foresta. I grani hanno una piccola coda e un gusto legnoso e fresco. Si raccoglie a mano in foresta."
+  - q: "Il pepe rosa è un pepe?"
+    a: "No. È il frutto di un arbusto, spesso venduto insieme ai pepi per il suo gusto dolce e leggermente piccante. Il Madagascar ne esporta molto."
+  - q: "Si possono portare a casa spezie dal Madagascar?"
+    a: "Sì, in piccole quantità per uso personale. Conservate le ricevute, soprattutto per la vaniglia, e verificate le regole d'importazione del vostro paese."
+
+sources:
+  - name: "OEC, Cloves in Madagascar (in inglese)"
+    url: "https://www.oec.world/en/profile/bilateral-product/cloves/reporter/mdg"
+  - name: "Razafimandimby et al., «Tsiperifery, the wild pepper from Madagascar», Fruits (CIRAD, in inglese)"
+    url: "https://revues.cirad.fr/index.php/fruits/article/download/32055/31654/34919"
+
+related:
+  - nature/orchidees
+  - destinations/sambava
+  - destinations/tamatave
+  - destinations/foulpointe-mahambo
+  - nature/plantes-medicinales
+  - destinations/nosy-be
