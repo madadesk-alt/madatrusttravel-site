@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Dix guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Vingt-deux guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -21,6 +21,18 @@ items:
 - name: Décembre et janvier
   page: preparer/decembre-janvier
   text: 'Partir pour les fêtes : les régions où il fait beau, que faire et ce qu''il vaut mieux éviter.'
+- name: Février et mars
+  page: preparer/fevrier-mars
+  text: 'La saison des cyclones : les régions qui restent praticables et comment garder un voyage souple.'
+- name: Avril et mai
+  page: preparer/avril-mai
+  text: 'La fin des pluies, la réouverture des Tsingy, les récoltes de riz et les festivals du nord.'
+- name: Juillet et août
+  page: preparer/juillet-aout
+  text: 'La haute saison : baleines à Sainte-Marie, nuits fraîches sur les Hautes Terres, réservations à faire tôt.'
+- name: De septembre à novembre
+  page: preparer/septembre-novembre
+  text: 'Jacarandas à Tana, bébés lémuriens, dernières baleines et premières pluies.'
 - name: Budget
   page: preparer/budget
   text: 'Vols, chauffeur, hébergement, repas et parcs : les fourchettes de prix pour bâtir votre budget.'
@@ -39,3 +51,27 @@ items:
 - name: La valise
   page: preparer/valise
   text: 'Vêtements, santé, matériel et documents : la liste pour ne rien oublier.'
+- name: En famille
+  page: preparer/en-famille
+  text: 'Voyager avec des enfants : itinéraire, santé, documents et activités qui plaisent aux petits.'
+- name: Voyage de noces
+  page: preparer/voyage-de-noces
+  text: 'Les îles, les combinés nature et plage, la bonne saison et les pièges à éviter.'
+- name: Voyager seul(e)
+  page: preparer/voyager-seul
+  text: 'Se déplacer, partager les frais, rester prudent et rencontrer du monde en voyageant seul.'
+- name: Téléphone et internet
+  page: preparer/telephone-internet
+  text: 'Les opérateurs, la carte SIM, l''eSIM, le mobile money et la couverture réseau.'
+- name: Pourboires et marchandage
+  page: preparer/pourboires-marchandage
+  text: 'Combien donner au guide ou au restaurant, et comment négocier au marché sans vexer.'
+- name: Le taxi-brousse
+  page: preparer/taxi-brousse
+  text: 'Gares routières, réservation, compagnies plus confortables, prix et règles de sécurité.'
+- name: Quelques mots de malgache
+  page: preparer/mots-malgaches
+  text: 'Saluer, remercier, demander un prix : les mots utiles et leur prononciation.'
+- name: Photographier avec respect
+  page: preparer/photographier
+  text: 'Les gens, les tombeaux, les cérémonies, les parcs et les drones : ce qu''il faut savoir.'

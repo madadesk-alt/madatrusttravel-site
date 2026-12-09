@@ -6,7 +6,7 @@ hero:
   kicker: "Le guide pratique de l'île Rouge"
   title: "Madagascar"
   search_placeholder: "Une région, un parc, une envie… (ex. baleines, Isalo)"
-  photo_note: "Photo réelle à fournir — allée des Baobabs"
+  photo_note: "Photo réelle à fournir : allée des Baobabs"
 
 top:
   title: "Les 10 expériences à vivre"
@@ -194,6 +194,9 @@ discover:
         - { page: culture/fitampoha, size: 2 }
         - { page: culture/zebu, size: 2 }
         - { page: culture/tombeaux, size: 1 }
+        - { page: culture/cuisine, size: 3 }
+        - { page: culture/fetes, size: 2 }
+        - { page: culture/fruits, size: 1 }
     - title: "Faune et flore"
       text: "Des animaux et des plantes qu'on ne voit nulle part ailleurs, et où les observer."
       items:
