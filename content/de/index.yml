@@ -172,6 +172,40 @@ favourites:
   - name: "Morondava"
     page: "destinations/morondava"
     text: "Die Baobab-Allee bei Sonnenauf- und -untergang und der Wald von Kirindy. Zugleich der staubige Ausgangspunkt zu den Tsingy."
+discover:
+  title: "Kultur, Natur und Handwerk"
+  subtitle: "Was man sieht, was man erlebt und was man mitnimmt"
+  blocks:
+    - title: "Kultur"
+      text: "Bräuche und Sitten, die das Familienleben prägen, von der Verlobung bis zum Grab."
+      items:
+        - { page: culture/famadihana, size: 3 }
+        - { page: culture/vodiondry, size: 2 }
+        - { page: culture/circoncision, size: 2 }
+        - { page: culture/fady, size: 3 }
+        - { page: culture/kabary, size: 1 }
+        - { page: culture/hira-gasy, size: 2 }
+        - { page: culture/tombeaux, size: 1 }
+    - title: "Tier- und Pflanzenwelt"
+      text: "Tiere und Pflanzen, die es nirgendwo sonst gibt, und wo man sie beobachtet."
+      items:
+        - { page: nature/lemuriens, size: 3 }
+        - { page: nature/baobabs, size: 3 }
+        - { page: nature/cameleons, size: 2 }
+        - { page: nature/baleines, size: 2 }
+        - { page: nature/fossa, size: 1 }
+        - { page: nature/ravinala, size: 1 }
+        - { page: nature/orchidees, size: 2 }
+    - title: "Kunsthandwerk"
+      text: "Werkstätten zum Besuchen, was dort entsteht und was Sie problemlos durch den Zoll mitnehmen können."
+      items:
+        - { page: artisanat/papier-antemoro, size: 3 }
+        - { page: artisanat/bois-zafimaniry, size: 2 }
+        - { page: artisanat/soie, size: 2 }
+        - { page: artisanat/raphia, size: 1 }
+        - { page: artisanat/corne-de-zebu, size: 2 }
+        - { page: artisanat/metal-recycle, size: 1 }
+
 tips:
 - kind: "bonplan"
   text: "Reisen Sie lieber im Mai–Juni oder September–Oktober als im Juli–August: Es ist noch Trockenzeit, aber die Parks sind ruhiger und Unterkünfte leichter zu buchen, oft zu besseren Preisen. Wenn Sie einen Inlandsflug nehmen, planen Sie vor dem Rückflug einen Puffertag ein: Flugpläne ändern sich oft."

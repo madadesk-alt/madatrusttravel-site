@@ -177,6 +177,40 @@ favourites:
       page: destinations/morondava
       text: "La avenida de los Baobabs al amanecer y al atardecer, y el bosque de Kirindy. También es el polvoriento punto de partida hacia los Tsingy."
 
+discover:
+  title: "Cultura, naturaleza y saber hacer"
+  subtitle: "Lo que se ve, lo que se vive y lo que se lleva a casa"
+  blocks:
+    - title: "Cultura"
+      text: "Los usos y costumbres que marcan la vida de las familias, del compromiso a las tumbas."
+      items:
+        - { page: culture/famadihana, size: 3 }
+        - { page: culture/vodiondry, size: 2 }
+        - { page: culture/circoncision, size: 2 }
+        - { page: culture/fady, size: 3 }
+        - { page: culture/kabary, size: 1 }
+        - { page: culture/hira-gasy, size: 2 }
+        - { page: culture/tombeaux, size: 1 }
+    - title: "Fauna y flora"
+      text: "Animales y plantas que no se ven en ningún otro lugar, y dónde observarlos."
+      items:
+        - { page: nature/lemuriens, size: 3 }
+        - { page: nature/baobabs, size: 3 }
+        - { page: nature/cameleons, size: 2 }
+        - { page: nature/baleines, size: 2 }
+        - { page: nature/fossa, size: 1 }
+        - { page: nature/ravinala, size: 1 }
+        - { page: nature/orchidees, size: 2 }
+    - title: "Artesanía"
+      text: "Los talleres que visitar, lo que se fabrica en ellos y lo que puede llevarse sin problemas en la aduana."
+      items:
+        - { page: artisanat/papier-antemoro, size: 3 }
+        - { page: artisanat/bois-zafimaniry, size: 2 }
+        - { page: artisanat/soie, size: 2 }
+        - { page: artisanat/raphia, size: 1 }
+        - { page: artisanat/corne-de-zebu, size: 2 }
+        - { page: artisanat/metal-recycle, size: 1 }
+
 tips:
   - kind: bonplan
     text: "Viaje en mayo-junio o septiembre-octubre en lugar de julio-agosto: sigue siendo la estación seca, pero los parques están menos concurridos y es más fácil reservar alojamiento, a menudo a mejor precio. Si toma un vuelo interno, deje un día de margen antes de su vuelo de regreso: los horarios cambian a menudo."
