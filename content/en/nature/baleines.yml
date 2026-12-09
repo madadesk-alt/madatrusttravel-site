@@ -1,0 +1,70 @@
+template: article
+name: "Humpback whales"
+title: "Whale watching in Madagascar: humpback season, sites and rules"
+description: "From July to September, humpback whales come to breed off Madagascar. Their journey, the best sites, the season, what a boat trip is like and the rules for respectful whale watching."
+kicker: "Wildlife and plants"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Wildlife and plants"
+intro: "Every southern winter, humpback whales leave the cold waters of Antarctica to breed and give birth in Madagascar's warm waters. From July to September you can see them leap out of the water, slap the surface with their tails or long fins, or swim calmly with their calves. In Sainte-Marie you sometimes spot them from the beach, coffee in hand. By boat, you sometimes see them a few dozen metres away."
+facts_title: "Key facts"
+facts:
+  - label: "Season"
+    value: "July to September, with a peak in August"
+  - label: "Best site"
+    value: "Sainte-Marie and Antongil Bay"
+  - label: "Other sites"
+    value: "Fort-Dauphin, Anakao, Ifaty, sometimes Nosy Be"
+  - label: "Size"
+    value: "Up to about 15 metres for an adult"
+  - label: "Boat trips"
+    value: "With an operator who respects approach distances"
+
+sections:
+  - heading: "A very long journey"
+    paragraphs:
+      - "Humpback whales spend the southern summer in Antarctic waters, where they feed on krill for months. When winter comes, they head north, travelling several thousand kilometres to tropical waters. There they barely eat. They live on their fat reserves while they give birth, nurse and mate."
+      - "The warm, calm waters of Madagascar's bays are ideal for the calves, which are born without enough blubber to cope with the cold. For a few weeks they suckle and grow fast, before heading south again with their mothers at the end of the season."
+      - "The males sing. Their long, complex songs can last for hours and change from one year to the next. Some operators carry a hydrophone so you can listen from the boat: an astonishing moment."
+  - heading: "Where to see them"
+    paragraphs:
+      - "The channel between Sainte-Marie and the mainland is the best-known site. The whales pass very close to the coast, and you can spot them from some hotels and beaches, especially in the morning when the sea is calm. Boat trips leave from Ambodifotatra and from the island's hotels."
+      - "Further north, Antongil Bay near Maroantsetra is one of the major calving areas. It is quieter, and you can combine the whales with the Masoala forest or the island of Nosy Mangabe."
+      - "In the South, Fort-Dauphin, Anakao and Ifaty also offer good sightings. The whales travel along the coast, and boat trips combine well with a beach stay. More rarely, they are also seen around Nosy Be."
+  - heading: "What a boat trip is like"
+    paragraphs:
+      - "A trip usually lasts two to three hours. The boat leaves in the morning, when the sea is calmer, and the crew looks for blows, the jets of vapour that give away a whale several hundred metres away. Once a group is spotted, the boat slows down and approaches gently, without cutting across the animals' path."
+      - "You then watch for a limited time, with the engine idling or off. With a bit of luck you'll see breaches, tail slaps, or a mother surfacing to breathe with her calf. Sometimes a curious whale even comes up to the boat of its own accord."
+  - heading: "The rules of a good trip"
+    bullets:
+      - "Choose an operator who follows the whale-watching code: minimum distance, slow approach from behind or the side, limited time with each group, no more than a few boats at a time."
+      - "The boat must have life jackets for everyone and must not be overloaded."
+      - "Don't go out if the sea is too rough: better to postpone."
+      - "No swimming with the whales, especially with a mother and her calf."
+      - "Bring a windbreaker, sunscreen and seasickness medication if you are prone to it."
+
+tips:
+  - kind: bonplan
+    text: "Book your trip as soon as you arrive in Sainte-Marie in high season, and keep a spare day: if the sea is rough, you can postpone without missing the whales."
+  - kind: avoid
+    text: "Going out with a boat that races towards the whales for photos. It disturbs them, and it's often a sign of an operator who also neglects passenger safety."
+
+faq:
+  - q: "What is the best month to see whales in Madagascar?"
+    a: "August is often the richest month, but July and September are also very good. The first whales sometimes arrive at the end of June, and some stay until October. If you can choose, aim for the middle of the season."
+  - q: "Can I see whales from the shore?"
+    a: "Yes, especially in Sainte-Marie, and sometimes in Fort-Dauphin. Some hotels look straight out over the channel, and you can see blows and breaches from the terrace. A boat trip, though, lets you see them much closer."
+  - q: "How much does a whale-watching trip cost?"
+    a: "The price varies with the site, the operator and the group size. Before booking, ask what is included: the duration, life jackets, water, sometimes a hydrophone to listen to the songs. A very low price often hides an overloaded boat."
+  - q: "Is a whale-watching trip suitable for children?"
+    a: "Yes, if the sea is calm and the boat has life jackets in their size. A trip usually lasts two to three hours. Bring a windbreaker, water, sunscreen and seasickness medication if your child is prone to it."
+  - q: "Can I swim with whales in Madagascar?"
+    a: "No, and it isn't desirable. Mothers with calves are particularly sensitive to disturbance. Good operators watch from the boat, at a distance, with the engine idling. It's already an impressive sight."
+
+related:
+  - destinations/sainte-marie
+  - destinations/maroantsetra
+  - destinations/fort-dauphin
+  - destinations/anakao
+  - preparer/meilleure-saison
