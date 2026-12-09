@@ -272,3 +272,137 @@
     es: "Una tejedora trabajando en un telar tradicional."
     de: "Eine Weberin bei der Arbeit an einem traditionellen Webstuhl."
     ja: "伝統的な織機で作業する織り手。"
+# Photos Pexels (licence Pexels : usage libre, crédit facultatif, affiché par courtoisie comme Unsplash).
+"nature/tortues":
+  file: "tortue-radiee"
+  credit: "Stéphane Carrara / Pexels"
+  credit_url: "https://www.pexels.com/photo/close-up-of-radiated-tortoise-on-dirt-surface-39335734/"
+  alt:
+    fr: "Une tortue radiée marche sur un sol de terre"
+    en: "A radiated tortoise walking on bare earth"
+    it: "Una testuggine raggiata cammina sulla terra"
+    es: "Una tortuga radiada camina sobre la tierra"
+    de: "Eine Strahlenschildkröte läuft über nackten Boden"
+    ja: "土の上を歩くホウシャガメ"
+  section: 0
+  caption:
+    fr: "Une tortue radiée, photographiée à Madagascar."
+    en: "A radiated tortoise, photographed in Madagascar."
+    it: "Una testuggine raggiata, fotografata in Madagascar."
+    es: "Una tortuga radiada, fotografiada en Madagascar."
+    de: "Eine Strahlenschildkröte, fotografiert auf Madagaskar."
+    ja: "マダガスカルで撮影されたホウシャガメ。"
+"nature/geckos-serpents":
+  file: "uroplatus"
+  credit: "Chen EdisoN / Pexels"
+  credit_url: "https://www.pexels.com/photo/close-up-of-a-malagasy-leaf-tailed-gecko-on-tree-bark-36182690/"
+  alt:
+    fr: "Un uroplatus plaqué contre une écorce, presque invisible"
+    en: "A leaf-tailed gecko pressed against bark, almost invisible"
+    it: "Un uroplatus appiattito contro una corteccia, quasi invisibile"
+    es: "Un uroplatus pegado a una corteza, casi invisible"
+    de: "Ein Plattschwanzgecko an einer Baumrinde, fast unsichtbar"
+    ja: "樹皮に張りつき、ほとんど見分けのつかないヘラオヤモリ"
+  section: 0
+  caption:
+    fr: "Un uroplatus sur une écorce, à Madagascar."
+    en: "A leaf-tailed gecko on bark in Madagascar."
+    it: "Un uroplatus su una corteccia, in Madagascar."
+    es: "Un uroplatus sobre una corteza, en Madagascar."
+    de: "Ein Plattschwanzgecko auf einer Rinde, auf Madagaskar."
+    ja: "マダガスカルで、樹皮にとまるヘラオヤモリ。"
+"nature/oiseaux":
+  file: "coua-bleu"
+  credit: "Berke Can / Pexels"
+  credit_url: "https://www.pexels.com/photo/close-up-of-blue-coua-16561913/"
+  alt:
+    fr: "Un coua bleu perché sur une branche au milieu du feuillage"
+    en: "A blue coua perched on a branch among leaves"
+    it: "Una coua azzurra posata su un ramo tra le foglie"
+    es: "Un coua azul posado en una rama entre las hojas"
+    de: "Ein Blauer Coua sitzt auf einem Ast im Laub"
+    ja: "葉の茂る枝にとまるルリクア"
+  section: 1
+  caption:
+    fr: "Un coua bleu (Coua caerulea) sur une branche."
+    en: "A blue coua (Coua caerulea) on a branch."
+    it: "Una coua azzurra (Coua caerulea) su un ramo."
+    es: "Un coua azul (Coua caerulea) en una rama."
+    de: "Ein Blauer Coua (Coua caerulea) auf einem Ast."
+    ja: "枝にとまるルリクア（Coua caerulea）。"
+"nature/plantes-medicinales":
+  file: "pervenche"
+  credit: "Ankit Rainloure / Pexels"
+  credit_url: "https://www.pexels.com/photo/close-up-photo-of-a-purple-periwinkle-12436887/"
+  alt:
+    fr: "Une fleur rose de pervenche de Madagascar entre des feuilles vertes"
+    en: "A pink Madagascar periwinkle flower among green leaves"
+    it: "Un fiore rosa di pervinca del Madagascar tra foglie verdi"
+    es: "Una flor rosa de vinca de Madagascar entre hojas verdes"
+    de: "Eine rosa Blüte des Madagaskar-Immergrüns zwischen grünen Blättern"
+    ja: "緑の葉のあいだに咲くピンクのニチニチソウ"
+  section: 0
+  caption:
+    fr: "Une fleur de pervenche de Madagascar (Catharanthus roseus)."
+    en: "A Madagascar periwinkle flower (Catharanthus roseus)."
+    it: "Un fiore di pervinca del Madagascar (Catharanthus roseus)."
+    es: "Una flor de vinca de Madagascar (Catharanthus roseus)."
+    de: "Eine Blüte des Madagaskar-Immergrüns (Catharanthus roseus)."
+    ja: "ニチニチソウ（Catharanthus roseus）の花。"
+"nature/epices":
+  file: "girofle"
+  credit: "Eva Bronzini / Pexels"
+  credit_url: "https://www.pexels.com/photo/dried-cloves-in-close-up-shot-6087276/"
+  alt:
+    fr: "Des clous de girofle séchés en gros plan"
+    en: "Close-up of dried cloves"
+    it: "Chiodi di garofano essiccati in primo piano"
+    es: "Clavos de olor secos en primer plano"
+    de: "Getrocknete Gewürznelken in Nahaufnahme"
+    ja: "乾燥したクローブのクローズアップ"
+  section: 0
+  caption:
+    fr: "Des clous de girofle séchés."
+    en: "Dried cloves."
+    it: "Chiodi di garofano essiccati."
+    es: "Clavos de olor secos."
+    de: "Getrocknete Gewürznelken."
+    ja: "乾燥したクローブ。"
+"nature/palmiers":
+  file: "bismarckia"
+  credit: "Marco De Luca / Pexels"
+  credit_url: "https://www.pexels.com/photo/lemurs-between-bismarck-palms-10841265/"
+  alt:
+    fr: "Des makis catta à l'ombre de palmiers de Bismarck"
+    en: "Ring-tailed lemurs in the shade of Bismarck palms"
+    it: "Lemuri catta all'ombra di palme di Bismarck"
+    es: "Lémures de cola anillada a la sombra de palmeras de Bismarck"
+    de: "Kattas im Schatten von Bismarckpalmen"
+    ja: "ビスマルクヤシの木陰にいるワオキツネザル"
+  section: 1
+  caption:
+    fr: "Des makis catta sous des palmiers de Bismarck, dans un parc zoologique."
+    en: "Ring-tailed lemurs under Bismarck palms, in a zoo."
+    it: "Lemuri catta sotto palme di Bismarck, in un parco zoologico."
+    es: "Lémures de cola anillada bajo palmeras de Bismarck, en un parque zoológico."
+    de: "Kattas unter Bismarckpalmen, in einem Zoo."
+    ja: "動物園で、ビスマルクヤシの下にいるワオキツネザル。"
+"culture/zebu":
+  file: "zebus-ambalavao"
+  credit: "Roberto Castano / Pexels"
+  credit_url: "https://www.pexels.com/photo/herders-with-cattle-in-rural-madagascar-landscape-32215502/"
+  alt:
+    fr: "Des bouviers mènent un troupeau de zébus près d'Ambalavao"
+    en: "Herders driving a herd of zebu near Ambalavao"
+    it: "Mandriani guidano una mandria di zebù vicino ad Ambalavao"
+    es: "Pastores conducen una manada de cebúes cerca de Ambalavao"
+    de: "Hirten treiben eine Zeburinderherde bei Ambalavao"
+    ja: "アンバラバオ近くでコブウシの群れを追う牛飼いたち"
+  section: 0
+  caption:
+    fr: "Des bouviers et leurs zébus près d'Ambalavao."
+    en: "Herders and their zebu near Ambalavao."
+    it: "Mandriani con i loro zebù vicino ad Ambalavao."
+    es: "Pastores con sus cebúes cerca de Ambalavao."
+    de: "Hirten mit ihren Zeburindern bei Ambalavao."
+    ja: "アンバラバオ近くの牛飼いとコブウシ。"
