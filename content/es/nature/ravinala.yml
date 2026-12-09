@@ -1,0 +1,65 @@
+template: article
+name: "Ravinala"
+title: "El ravinala, el árbol del viajero, símbolo de Madagascar"
+description: "El ravinala, o árbol del viajero, despliega sus hojas en abanico en la costa este de Madagascar. Su nombre, sus leyendas, sus usos en las casas tradicionales y por qué se ha convertido en símbolo del país."
+kicker: "Fauna y flora"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Fauna y flora"
+intro: "Con sus grandes hojas dispuestas en abanico, el ravinala es una de las siluetas más reconocibles de Madagascar. También se le llama árbol del viajero. Crece sobre todo en la costa este, en zonas húmedas y bosques talados, donde a veces forma extensas masas. Los habitantes lo usan desde siempre para construir sus casas, y aparece en muchos emblemas del país."
+facts_title: "Lo esencial"
+facts:
+  - label: "Nombre científico"
+    value: "Ravenala madagascariensis"
+  - label: "Nombre malgache"
+    value: "Ravinala, «hoja del bosque»"
+  - label: "Dónde"
+    value: "Sobre todo la costa este y los bosques húmedos"
+  - label: "Altura"
+    value: "A menudo de 7 a 15 metros"
+  - label: "Particularidad"
+    value: "No es una palmera, aunque lo parezca"
+
+sections:
+  - heading: "Un abanico que no es una palmera"
+    paragraphs:
+      - "El ravinala parece una palmera, pero pertenece a la misma familia que el ave del paraíso, la flor naranja y azul de los jardines tropicales. Sus hojas, de varios metros de largo y parecidas a las del bananero, crecen todas en un mismo plano, lo que le da su forma de abanico. El viento suele rasgarlas en tiras, lo que realza su aspecto."
+      - "Sus flores blancas salen de grandes brácteas verdes con forma de barca. Producen un néctar abundante que atrae a los lémures, sobre todo al vari, que participa en su polinización. Las semillas están envueltas en una membrana de un azul intenso, un color raro en el mundo vegetal."
+  - heading: "Por qué «árbol del viajero»"
+    paragraphs:
+      - "En la base de las hojas, el agua de lluvia se acumula en vainas huecas. La leyenda dice que un viajero sediento podía beberla perforando la base de una hoja. Es la explicación más extendida de su nombre. En realidad el agua suele estar tibia y llena de restos, y no le aconsejamos probarla."
+      - "Circula otra explicación: el abanico estaría a menudo orientado de este a oeste, lo que ayudaría a orientarse. Los botánicos son prudentes en este punto, y sobre el terreno muchos ravinala hacen lo que quieren."
+  - heading: "Un árbol que sirve para todo"
+    paragraphs:
+      - "En la costa este, sobre todo entre los betsimisaraka, el ravinala es el material de construcción básico. Las hojas secas cubren los tejados. Los nervios, rectos y ligeros, se ensamblan en paneles para hacer las paredes. La corteza del tronco, aplanada, sirve de suelo. Así se puede levantar una casa entera casi con un solo tipo de árbol."
+      - "A lo largo del canal de Pangalanes, en torno a Tamatave, Foulpointe o Manakara, verá pueblos enteros construidos así, a menudo sobre pilotes para protegerse de la humedad. Estas casas son frescas, ligeras y fáciles de reparar después de un ciclón."
+      - "Las hojas también sirven de envoltorio en el mercado, de plato o de mantel en las comidas de fiesta."
+  - heading: "Un símbolo nacional"
+    paragraphs:
+      - "El ravinala aparece en emblemas oficiales malgaches y figuró durante mucho tiempo en el logotipo de Air Madagascar. Se encuentra en letreros de hoteles y en innumerables recuerdos. Para muchos malgaches evoca la hospitalidad: el árbol que da de beber al viajero."
+      - "Plantado en jardines tropicales de todo el mundo, sigue siendo un árbol profundamente malgache. En el bosque se ve entre helechos arborescentes y lianas, a menudo en grandes grupos."
+
+tips:
+  - kind: bonplan
+    text: "En el canal de Pangalanes, pida a su piraguero que pare en un pueblo: le enseñarán cómo se monta una casa de ravinala, y entenderá hasta qué punto este árbol forma parte de la vida diaria."
+  - kind: avoid
+    text: "Cortar hojas para una foto o un recuerdo. Para los aldeanos, son los materiales de sus casas."
+
+faq:
+  - q: "¿El ravinala es una palmera?"
+    a: "No. Pertenece a la familia de las estrelitziáceas, como el ave del paraíso, la flor naranja y azul de los jardines tropicales. Vistas de cerca, sus hojas se parecen más a las del bananero que a las de una palmera."
+  - q: "¿Se puede beber el agua del ravinala?"
+    a: "La leyenda lo dice, y de ahí viene su apodo de árbol del viajero. Pero el agua acumulada en la base de las hojas suele estar tibia y llena de restos. Mejor quedarse con la cantimplora y dejar la leyenda donde está."
+  - q: "¿Dónde ver los ravinalas más bonitos?"
+    a: "En toda la costa este, donde a veces forman extensas masas. A lo largo del canal de Pangalanes, en torno a Tamatave y Manakara, están por todas partes. También se ven en los bosques de Andasibe y Ranomafana, entre helechos arborescentes."
+  - q: "¿Para qué sirve el ravinala?"
+    a: "En la costa este, para casi todo. Las hojas cubren los tejados, los nervios forman las paredes y la corteza del tronco se convierte en suelo. Las hojas también sirven de envoltorio en el mercado o de plato en las comidas de fiesta. En algunos pueblos, casi todas las casas son de ravinala."
+  - q: "¿Por qué el ravinala es un símbolo de Madagascar?"
+    a: "Porque se ve en todas partes y forma parte de la vida diaria. Aparece en emblemas oficiales y figuró durante mucho tiempo en el logotipo de Air Madagascar. Para muchos malgaches evoca la hospitalidad: el árbol que da de beber al viajero."
+
+related:
+  - destinations/canal-des-pangalanes
+  - destinations/tamatave
+  - nature/orchidees
+  - nature/baobabs
