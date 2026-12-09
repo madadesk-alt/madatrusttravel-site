@@ -7,7 +7,7 @@ hero:
   search_placeholder: "地域、公園、アイデア…（例：クジラ、イサロ）"
   photo_note: "実際の写真は準備中：バオバブ並木"
 top:
-  title: "見逃せない10の体験"
+  title: "見逃せなつ10の体験"
   subtitle: "編集部セレクト"
   items:
   - title: "バオバブ並木"
@@ -172,6 +172,40 @@ favourites:
   - name: "ムルンダヴァ"
     page: "destinations/morondava"
     text: "朝日と夕日のバオバブ並木、そしてキリンディの森。ツィンギへ向かう、ほこりっぽい出発点でもあります。"
+discover:
+  title: "文化、自然、ものづくり"
+  subtitle: "見るもの、体験すること、持ち帰るもの"
+  blocks:
+    - title: "文化"
+      text: "婚約から墓まで、家族の暮らしを刻む風習としきたり。"
+      items:
+        - { page: culture/famadihana, size: 3 }
+        - { page: culture/vodiondry, size: 2 }
+        - { page: culture/circoncision, size: 2 }
+        - { page: culture/fady, size: 3 }
+        - { page: culture/kabary, size: 1 }
+        - { page: culture/hira-gasy, size: 2 }
+        - { page: culture/tombeaux, size: 1 }
+    - title: "動植物"
+      text: "ほかでは見られない動物と植物、そしてその観察場所。"
+      items:
+        - { page: nature/lemuriens, size: 3 }
+        - { page: nature/baobabs, size: 3 }
+        - { page: nature/cameleons, size: 2 }
+        - { page: nature/baleines, size: 2 }
+        - { page: nature/fossa, size: 1 }
+        - { page: nature/ravinala, size: 1 }
+        - { page: nature/orchidees, size: 2 }
+    - title: "工芸"
+      text: "訪ねたい工房、そこで作られるもの、税関で心配なく持ち帰れるもの。"
+      items:
+        - { page: artisanat/papier-antemoro, size: 3 }
+        - { page: artisanat/bois-zafimaniry, size: 2 }
+        - { page: artisanat/soie, size: 2 }
+        - { page: artisanat/raphia, size: 1 }
+        - { page: artisanat/corne-de-zebu, size: 2 }
+        - { page: artisanat/metal-recycle, size: 1 }
+
 tips:
 - kind: "bonplan"
   text: "7月〜8月より、5月〜6月か9月〜10月に旅しましょう。乾季のうちですが、公園は空いていて宿も取りやすく、料金も安いことが多いです。国内線を使うなら、帰国便の前に予備日を1日とってください。時刻はよく変わります。"
