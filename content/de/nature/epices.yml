@@ -1,0 +1,72 @@
+template: article
+name: "Gewürze"
+title: "Madagaskars Gewürze: Nelken, wilder Pfeffer, Zimt und rosa Beeren"
+description: "Madagaskar ist der weltweit größte Exporteur von Gewürznelken und erzeugt einen seltenen wilden Pfeffer, den Voatsiperifery. Die Gewürze, ihre Regionen und wie man sie kauft und mitnimmt."
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Tier- und Pflanzenwelt"
+intro: "Madagaskar produziert nicht nur Vanille. Entlang der Ostküste trocknen Gewürznelken auf Matten vor den Häusern, und ihr Duft liegt über den Dörfern. In den Wäldern sammeln Pflücker einen wilden Pfeffer mit kleinem Stiel, den Voatsiperifery. Auf den Märkten gibt es außerdem Zimt, schwarzen Pfeffer, Ingwer und rosa Beeren."
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Nelken"
+    value: "Madagaskar ist der weltweit größte Exporteur von Gewürznelken"
+  - label: "Wilder Pfeffer"
+    value: "Voatsiperifery, im Wald gesammelt"
+  - label: "Weitere Gewürze"
+    value: "Vanille, schwarzer Pfeffer, Zimt, Ingwer, rosa Beeren, Kurkuma"
+  - label: "Regionen"
+    value: "Ostküste für Nelken, Nordosten (Sava) für Vanille"
+  - label: "Wo kaufen"
+    value: "Lokale Märkte, Kooperativen, Läden in Tana"
+
+sections:
+  - heading: "Nelken, der Duft der Ostküste"
+    paragraphs:
+      - "Der Gewürznelkenbaum wurde im 19. Jahrhundert eingeführt und breitete sich entlang der Ostküste zwischen Tamatave und Maroantsetra aus. Die Region heißt sogar Analanjirofo, „Wald der Nelkenbäume“. Die Nelken sind die Blütenknospen, die vor dem Aufblühen gepflückt und dann mehrere Tage in der Sonne getrocknet werden."
+      - "2022 war Madagaskar der weltweit größte Exporteur von Gewürznelken, vor allem nach Indonesien, wo man sie dem Tabak der Kretek-Zigaretten beimischt. Die Insel ist auch der größte Exporteur von Nelkenöl, das aus den Blättern destilliert wird. Zwischen September und Dezember, während der Ernte, säumen Matten voller Nelken die Straße an der Ostküste."
+  - heading: "Voatsiperifery, der wilde Pfeffer"
+    paragraphs:
+      - "Voatsiperifery stammt von einer wilden Kletterpflanze, Piper borbonense, die in den Regenwäldern bis zu zwanzig Meter an Bäumen emporrankt. Die Körner haben einen kleinen Stiel und einen holzigen, frischen Geschmack, weniger scharf als schwarzer Pfeffer. Der Name kommt von voa, Frucht, und tsiperifery, dem Namen der Pflanze."
+      - "Er wird von Hand geerntet, oft indem man die Ranke abschneidet, was den Bestand bedroht. Forscher warnen vor schlecht geregelter Nutzung, seit die internationale Nachfrage stark gestiegen ist. Bevorzugen Sie Verkäufer, die eine nachhaltige Ernte angeben."
+  - heading: "Zimt, Pfeffer, rosa Beeren und Ingwer"
+    paragraphs:
+      - "Der Zimt aus Madagaskar, dieselbe Art wie Ceylon-Zimt, wächst an der Ostküste. Schwarzer Pfeffer, angebaut im Norden und Osten, ist für sein Aroma bekannt. Rosa Beeren, die kein Pfeffer sind, sondern die Früchte eines Strauchs, werden vor allem an der Ostküste geerntet und nach Europa exportiert."
+      - "Ingwer und Kurkuma gibt es auf jedem Markt, frisch oder getrocknet. Die madagassische Küche verwendet sie im Alltag wenig, aber sie kommen in Achards und Saucen."
+  - heading: "Kaufen und mitnehmen"
+    photo: "destinations/sambava"
+    caption: "Sambava in der Region Sava, die Hauptstadt der Vanille. Der Nordosten produziert auch Nelken, Pfeffer und Kakao."
+    paragraphs:
+      - "Lokale Märkte haben die besten Preise, aber die Qualität schwankt. Riechen und schauen Sie: gut getrocknete Nelken mit Köpfchen und ganze, duftende Pfefferkörner. Kooperativen und Fachgeschäfte in Tana verkaufen etikettierte Beutel, teurer, aber verlässlicher."
+      - "Für Vanille bleibt der Nordosten um Sambava und Antalaha die erste Adresse. Getrocknete Gewürze in kleinen Mengen für den Eigenbedarf lassen sich problemlos mitnehmen. Heben Sie die Quittungen auf, besonders für Vanille, die manchmal kontrolliert wird."
+
+tips:
+  - kind: bonplan
+    text: "Wenn Sie zwischen September und Dezember an der Ostküste unterwegs sind, halten Sie in einem Dorf, in dem Nelken trocknen. Die Familien erklären gern die Ernte, und Sie können direkt bei den Erzeugern kaufen."
+  - kind: avoid
+    text: "Lose Gewürze an Touristenstraßen kaufen, ohne daran zu riechen. Manche Verkäufer mischen alte oder feuchte Körner bei, die im Koffer schimmeln."
+
+faq:
+  - q: "Produziert Madagaskar viele Nelken?"
+    a: "Ja. 2022 war die Insel der weltweit größte Exporteur von Gewürznelken und ist auch der größte Exporteur von Nelkenöl. Die Produktion konzentriert sich auf die Ostküste."
+  - q: "Was ist Voatsiperifery?"
+    a: "Ein wilder Pfeffer aus Madagaskar, der von einer Waldkletterpflanze stammt. Die Körner haben einen kleinen Stiel und einen holzigen, frischen Geschmack. Er wird von Hand im Wald gesammelt."
+  - q: "Sind rosa Beeren Pfeffer?"
+    a: "Nein. Es sind die Früchte eines Strauchs, die oft zusammen mit Pfeffer verkauft werden, weil sie mild und leicht scharf schmecken. Madagaskar exportiert viele davon."
+  - q: "Darf ich Gewürze aus Madagaskar mitnehmen?"
+    a: "Ja, in kleinen Mengen für den Eigenbedarf. Heben Sie die Quittungen auf, besonders für Vanille, und prüfen Sie die Einfuhrbestimmungen Ihres Landes."
+
+sources:
+  - name: "OEC, Cloves in Madagascar (englisch)"
+    url: "https://www.oec.world/en/profile/bilateral-product/cloves/reporter/mdg"
+  - name: "Razafimandimby et al., „Tsiperifery, the wild pepper from Madagascar“, Fruits (CIRAD, englisch)"
+    url: "https://revues.cirad.fr/index.php/fruits/article/download/32055/31654/34919"
+
+related:
+  - nature/orchidees
+  - destinations/sambava
+  - destinations/tamatave
+  - destinations/foulpointe-mahambo
+  - nature/plantes-medicinales
+  - destinations/nosy-be

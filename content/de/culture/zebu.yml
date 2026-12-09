@@ -1,0 +1,72 @@
+template: article
+name: "Zebu"
+title: "Das Zebu auf Madagaskar: Reichtum, Rituale, Märkte und sein Platz im madagassischen Leben"
+description: "Auf Madagaskar ist das Zebu viel mehr als ein Rind: Es ist Ersparnis, Zahlungsmittel, Opfergabe an die Ahnen und Symbol. Seine Rolle, die Riten, die Märkte und wo man es sieht."
+kicker: "Kultur"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Kultur"
+intro: "Auf Madagaskar misst man Reichtum eher in Zebus als in Ariary. Das Zebu, auf Madagassisch omby, zieht den Karren, tritt die Reisfelder fest und ernährt die Familie bei großen Anlässen. Es dient auch als Ersparnis, als Opfergabe an die Ahnen und als Zeichen des Ranges. Man opfert es bei Beerdigungen, Beschneidungen und beim Famadihana, und seine Hörner schmücken die Gräber des Südens."
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Madagassischer Name"
+    value: "Omby"
+  - label: "Art"
+    value: "Bos indicus, an seinem Höcker zu erkennen"
+  - label: "Rollen"
+    value: "Arbeit, Ersparnis, Opfer, Ansehen, Brautpreis und Entschädigung"
+  - label: "Wo man es sieht"
+    value: "Überall, und auf dem großen Zebumarkt von Ambalavao"
+  - label: "Aktuelles Problem"
+    value: "Zebudiebstahl durch die Dahalo, besonders im Süden und Westen"
+
+sections:
+  - heading: "Die Herde als Bankkonto"
+    paragraphs:
+      - "Für eine Familie auf dem Land ist die Herde ihre Ersparnis. Man kauft Zebus, wenn die Ernte gut ist, und verkauft eines, wenn Schule, Arzt oder Beerdigung bezahlt werden müssen. Eine große Herde bringt auch Ansehen. Im Süden, bei den Bara oder Antandroy, zeigt die Zahl der Tiere den Rang eines Mannes."
+      - "Die Hirten haben einen sehr reichen Wortschatz, um Fell, Hörner und Gestalt ihrer Tiere zu beschreiben. Jedes Zebu ist erkennbar, und viele tragen eine Ohrmarke. Seit einigen Jahren helfen auch nummerierte Ohrmarken im Kampf gegen Diebstahl."
+  - heading: "Das Zebu der Ahnen"
+    paragraphs:
+      - "Das Zebu steht im Mittelpunkt der Riten. Zebus werden bei Beerdigungen, bei der Beschneidung, beim Famadihana und bei wichtigen Bitten an die Ahnen geopfert. Das Fleisch wird unter allen Gästen verteilt, und die Zahl der geopferten Tiere spiegelt die Achtung vor dem Verstorbenen oder die Bedeutung des Festes."
+      - "Im Süden, bei den Mahafaly und Antandroy, legt man die Hörner der bei Beerdigungen geopferten Zebus auf die Gräber, manchmal Dutzende."
+  - heading: "Märkte und Dahalo"
+    photo: "destinations/ambalavao"
+    caption: "Ambalavao an der RN7. Sein Zebumarkt in der Wochenmitte ist der größte im Hochland."
+    paragraphs:
+      - "Zebus wechseln auf großen Märkten den Besitzer. Am bekanntesten bei Reisenden ist der von Ambalavao südlich von Fianarantsoa, der in der Wochenmitte stattfindet. Die Treiber kommen zu Fuß, manchmal nach wochenlangem Marsch aus dem Süden und Westen, und verhandelt wird auf Madagassisch, mitten zwischen den Tieren."
+      - "Zebudiebstahl ist häufig. Die Diebe, Dahalo genannt, ziehen im Süden und Westen in bewaffneten Banden umher. Laut Regierung wurden zwischen 2018 und 2020 fast 60.000 Zebus gestohlen. Diese Diebstähle ruinieren Familien und führen zu Gewalt."
+  - heading: "Auf dem Teller und in der Werkstatt"
+    paragraphs:
+      - "Zebufleisch isst man als Spieß, im Eintopf oder im Romazava, dem Nationalgericht. Es ist mager. Milch spielt eine kleinere Rolle: Zebukühe geben wenig, und Milchprodukte stammen vor allem von gekreuzten Rassen im Hochland."
+      - "Auch der Rest des Tieres wird genutzt: Aus der Haut werden Taschen und Sandalen, aus den Knochen Knöpfe und kleine Gegenstände, und in Antsirabe verarbeitet man die Hörner zu Besteck, Kämmen und Schmuck. Das Zebu steht auch im Mittelpunkt des Savika, des Ringkampfs zwischen Männern und Zebus im Land der Betsileo."
+
+tips:
+  - kind: bonplan
+    text: "Wenn Sie in der Wochenmitte durch Ambalavao kommen, gehen Sie morgens mit einem lokalen Guide auf den Zebumarkt. Er erklärt Ihnen das Verhandeln und sorgt dafür, dass Sie die Geschäfte nicht stören."
+  - kind: avoid
+    text: "Ein geopfertes Zebu oder eine Zeremonie, zu der Sie nicht eingeladen sind, aus der Nähe fotografieren. Fragen Sie immer und respektieren Sie ein Nein."
+
+faq:
+  - q: "Warum ist das Zebu auf Madagaskar so wichtig?"
+    a: "Weil es zugleich Arbeitstier, Ersparnis, Opfergabe an die Ahnen und Zeichen von Ansehen ist. Zebus werden bei Beerdigungen und großen Festen geopfert, und eine große Herde verleiht einer Familie Rang."
+  - q: "Wo sieht man einen Zebumarkt?"
+    a: "In Ambalavao an der RN7 südlich von Fianarantsoa, in der Wochenmitte. Es ist der größte Zebumarkt im Hochland."
+  - q: "Wer sind die Dahalo?"
+    a: "Zebudiebe, die in Banden organisiert sind und vor allem im Süden und Westen aktiv sind. Ihre Diebstähle ruinieren Familien und verursachen Gewalt."
+  - q: "Was macht man mit Zebuhörnern?"
+    a: "Im Süden legt man sie nach Beerdigungen auf die Gräber. In Antsirabe verarbeiten Handwerker sie zu Besteck, Kämmen und Schmuck."
+
+sources:
+  - name: "IFC, „Un système de marquage moderne pour protéger une race bovine ancienne à Madagascar“, 2022 (französisch)"
+    url: "https://www.ifc.org/fr/stories/2022/un-systeme-de-marquage-moderne-pour-proteger-une-race-bovine-ancienne-a-madagascar"
+  - name: "Guillermo, „Le zébu de Madagascar“, Revue d'élevage et de médecine vétérinaire des pays tropicaux (CIRAD, französisch)"
+    url: "https://revues.cirad.fr/index.php/REMVT/article/download/6854/6848/6855"
+
+related:
+  - destinations/ambalavao
+  - culture/savika
+  - artisanat/corne-de-zebu
+  - culture/famadihana
+  - culture/tombeaux
+  - culture/circoncision

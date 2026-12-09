@@ -1,0 +1,70 @@
+template: article
+name: "Heilpflanzen"
+title: "Madagaskars Heilpflanzen: Immergrün, Ravintsara, Centella und Tambavy"
+description: "Das Madagaskar-Immergrün lieferte zwei wichtige Krebsmedikamente, und die Insel exportiert Ravintsara und Centella in die ganze Welt. Die Pflanzen, ihre Verwendung und was man vor dem Kauf wissen sollte."
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Tier- und Pflanzenwelt"
+intro: "Auf madagassischen Märkten verkaufen Händlerinnen Bündel aus Blättern, Rinden und Wurzeln für Tambavy, den traditionellen Kräutertee. Eine kleine rosa Blume der Insel, das Madagaskar-Immergrün, führte zu zwei Medikamenten gegen Leukämie und Morbus Hodgkin. Heute exportiert die Insel ätherische Öle und Pflanzen für Kosmetik und Pharmazie, oft mit geringem Nutzen vor Ort."
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Die bekannteste"
+    value: "Das Madagaskar-Immergrün, Quelle von Vinblastin und Vincristin"
+  - label: "Wichtigstes ätherisches Öl"
+    value: "Ravintsara"
+  - label: "Viel exportierte Pflanze"
+    value: "Centella, oder talapetraka"
+  - label: "Lokale Verwendung"
+    value: "Tambavy, ein Kräutertee, der auf Märkten verkauft wird"
+  - label: "Vorsicht"
+    value: "Ersetzt keinen ärztlichen Rat, besonders auf Reisen"
+
+sections:
+  - heading: "Das Immergrün, eine Blume gegen Krebs"
+    paragraphs:
+      - "Das Madagaskar-Immergrün, Catharanthus roseus, ist eine kleine Pflanze mit rosa oder weißen Blüten. Heiler nutzten es unter anderem gegen Diabetes. In den 1950er-Jahren isolierten Forscher, die diese Anwendung untersuchten, zwei Substanzen, Vinblastin und Vincristin, die die Zellteilung verhindern."
+      - "Anfang der 1960er-Jahre wurden daraus zwei wichtige Medikamente gegen Leukämie bei Kindern und Morbus Hodgkin. Madagaskar erhielt jedoch keinen Anteil an den Gewinnen, und der Fall gilt oft als Beispiel für Biopiraterie."
+  - heading: "Ravintsara und andere ätherische Öle"
+    paragraphs:
+      - "Ravintsara, was „gutes Blatt“ bedeutet, ist ein Kampferbaum, der im Osten eingeführt und angebaut wird. Sein ätherisches Öl ist reich an Cineol und wird weltweit gegen Erkältungen und zur Stärkung der Abwehrkräfte verkauft. Man findet es in jedem Laden der Insel, oft günstig."
+      - "Madagaskar produziert auch Öle aus Nelken, Niaouli, Geranie und Ylang-Ylang, Letzteres vor allem auf Nosy Be. Prüfen Sie den lateinischen Namen und die Herkunft auf dem Etikett: Billige Öle sind manchmal gestreckt."
+  - heading: "Centella und Wildsammlung"
+    paragraphs:
+      - "Centella, auf Madagassisch talapetraka, wächst in feuchten Gebieten. Vor Ort werden die Blätter zur Wundbehandlung genutzt. Kosmetiklabore kaufen sie in großen Mengen für Heil- und Anti-Aging-Cremes, weil die Centella aus Madagaskar besonders reich an Wirkstoffen ist."
+      - "Ein großer Teil dieser Pflanzen wird wild gesammelt. Eine TRAFFIC-Studie von 2024 warnt vor schlecht geregelter Ernte, illegalen Aktivitäten und Lieferketten, in denen die Sammler sehr wenig verdienen."
+  - heading: "Tambavy und die Märkte"
+    paragraphs:
+      - "Auf den Märkten von Tana und anderen großen Städten verkaufen Stände getrocknete Pflanzen für Tambavy: gegen Fieber, Husten, Bauchweh oder Müdigkeit. Die Händlerinnen kennen die Mischungen und ihre Anwendungen."
+      - "Zur Selbstbehandlung ist dagegen Vorsicht geboten. Manche Pflanzen sind in hoher Dosis giftig, und Tambavy ersetzt keinen Arzt, besonders bei Fieber in einem Malariagebiet."
+
+tips:
+  - kind: bonplan
+    text: "Kaufen Sie ätherische Öle zum Mitnehmen in einem Laden oder einer Kooperative, die den lateinischen Namen, den Ort der Destillation und das Datum angibt. Kleine Fläschchen unter 100 ml dürfen problemlos ins Handgepäck."
+  - kind: avoid
+    text: "Auf Reisen Tambavy gegen Fieber trinken, ohne einen Arzt aufgesucht zu haben. Fieber kann Malaria sein, die schnell behandelt werden muss."
+
+faq:
+  - q: "Welche Medikamente stammen aus dem Madagaskar-Immergrün?"
+    a: "Vinblastin und Vincristin, zwei Krebsmedikamente, die seit den 1960er-Jahren eingesetzt werden, vor allem gegen Leukämie bei Kindern und Morbus Hodgkin."
+  - q: "Was ist Ravintsara?"
+    a: "Ein Kampferbaum, der im Osten Madagaskars angebaut wird. Aus ihm gewinnt man ein cineolreiches ätherisches Öl gegen Erkältungen. Der Name bedeutet „gutes Blatt“."
+  - q: "Was ist Tambavy?"
+    a: "Der traditionelle madagassische Kräutertee aus Blättern, Rinden oder Wurzeln. Man kauft ihn auf Märkten, oft als Mischung für einen bestimmten Zweck."
+  - q: "Darf ich Heilpflanzen mitnehmen?"
+    a: "Handelsübliche ätherische Öle und getrocknete Pflanzen, ja. Lebende Pflanzen und geschützte Arten, nein, nicht ohne Genehmigung."
+
+sources:
+  - name: "Royal Society of Chemistry, „Africa's gift to the world“ (englisch)"
+    url: "https://edu.rsc.org/feature/africas-gift-to-the-world/2000064.article"
+  - name: "TRAFFIC, „Global demand for Madagascar's unique plants fuels unsustainable harvesting“, Dezember 2024 (englisch)"
+    url: "https://traffic.org/news/global-demand-for-madagascars-unique-plants-fuels-unsustainable-harvesting"
+
+related:
+  - nature/epices
+  - nature/foret-epineuse
+  - destinations/antananarivo
+  - destinations/nosy-be
+  - nature/orchidees
+  - nature/palmiers

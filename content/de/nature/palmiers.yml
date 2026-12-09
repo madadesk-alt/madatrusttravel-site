@@ -1,0 +1,72 @@
+template: article
+name: "Palmen"
+title: "Madagaskars Palmen: über 200 Arten und die Palme, die einmal blüht und stirbt"
+description: "Madagaskar hat über 200 Palmenarten, fast alle endemisch, darunter die 2008 entdeckte Tahina. Die wichtigsten Arten, ihre Nutzung und wo man sie sieht."
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Tier- und Pflanzenwelt"
+intro: "Das afrikanische Festland hat weniger Palmenarten als Madagaskar. Die Insel zählt über 200, fast alle endemisch, von kleinen Unterholzpalmen bis zu den Riesen der Savannen im Westen. 2007 entdeckte ein Pflanzer im Nordwesten sogar eine der Wissenschaft unbekannte Palme, 18 Meter hoch, die nur einmal blüht und dann stirbt. Mehr als 80 % der Arten sind bedroht."
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Arten"
+    value: "Über 200, fast alle endemisch"
+  - label: "Bedrohung"
+    value: "Mehr als 80 % der Arten sind bedroht"
+  - label: "Die bekannteste"
+    value: "Tahina spectabilis, 2008 bei Analalava beschrieben"
+  - label: "Wo man sie sieht"
+    value: "Wälder im Osten, Savannen im Westen, Masoala"
+  - label: "Nicht verwechseln"
+    value: "Der Ravinala, der Baum der Reisenden, ist keine Palme"
+
+sections:
+  - heading: "Eine Palme, die blüht und stirbt"
+    paragraphs:
+      - "2007 bemerkte Xavier Metz, der in der Gegend von Analalava im Nordwesten eine Cashewplantage leitete, mit seiner Familie eine riesige Palme voller Blüten. Die Fotos gingen an Botaniker in Kew bei London, die weder Art noch Gattung kannten. 2008 wurde die Palme als Tahina spectabilis beschrieben. Tahina, auf Madagassisch „gesegnet“ oder „geschützt“, ist auch der Vorname der Tochter des Pflanzers."
+      - "Ihr Stamm erreicht 18 Meter, ihre Fächerblätter messen über 5 Meter. Nach mehreren Jahrzehnten bildet sie einen gewaltigen Blütenstand, verbraucht ihre ganzen Reserven für die Früchte und bricht dann zusammen. In der Natur sind weniger als hundert Exemplare bekannt."
+  - heading: "Vom Unterholz bis zur Savanne"
+    paragraphs:
+      - "Die große Mehrheit der Palmen der Insel gehört zur Gattung Dypsis, die Arten jeder Größe umfasst. Manche, winzig klein, wachsen im Unterholz der Regenwälder. Andere, wie die Dreieckspalme Dypsis decaryi, tragen ihre Blätter in drei Reihen. Die Goldfruchtpalme Dypsis lutescens wird heute weltweit als Zimmerpflanze gezogen."
+      - "In den Savannen des Westens hebt Bismarckia nobilis ihre großen silbergrauen Blätter über das Gras. Man sieht sie entlang der Straße nach Morondava und im Nordwesten. Raphiapalmen wachsen in Feuchtgebieten und liefern die Raphiafaser."
+  - heading: "Nützliche Palmen"
+    paragraphs:
+      - "In den Dörfern nutzt man die Blätter für Dächer und Flechtarbeiten, die Raphiafaser für Hüte, Taschen und Matten, und das Herz mancher Arten wird gegessen. Das ist Palmherz, doch die Ernte tötet den Baum."
+      - "Diese Ernte, Brandrodung und Holzeinschlag erklären zu einem großen Teil den Rückgang der Palmen."
+  - heading: "Wo man sie sieht"
+    photo: "destinations/masoala"
+    caption: "Der Wald von Masoala im Nordosten, einer der palmenreichsten der Insel."
+    paragraphs:
+      - "Die Regenwälder im Osten bündeln die größte Vielfalt. Auf der Halbinsel Masoala, in Andasibe und Ranomafana sieht man mit einem Guide viele Dypsis-Arten. Der botanische Park Tsimbazaza in Tana zeigt ebenfalls mehrere Arten an einem Ort."
+      - "Die Tahina steht in einem Schutzgebiet bei Analalava und ist nicht frei zugänglich. Um sie zu sehen, muss man über die lokalen Behörden oder eine Naturschutzorganisation gehen. Einfacher: Die Bismarckia-Savannen des Westens sieht man von der Straße aus."
+
+tips:
+  - kind: bonplan
+    text: "Wenn Sie durch Tana kommen, sehen Sie im botanischen Park Tsimbazaza in einer Stunde mehrere beschilderte endemische Palmen. So lernen Sie sie zu erkennen, bevor Sie in den Wald gehen."
+  - kind: avoid
+    text: "Wildes Palmherz im Restaurant bestellen. Die Ernte tötet den Baum. Fragen Sie, ob es aus einer Plantage stammt, sonst wählen Sie ein anderes Gericht."
+
+faq:
+  - q: "Wie viele Palmenarten gibt es auf Madagaskar?"
+    a: "Über 200 heimische Arten, fast alle endemisch. Das sind mehr als auf dem gesamten afrikanischen Festland."
+  - q: "Was ist die Tahina-Palme?"
+    a: "Eine Riesenpalme, die 2008 in der Gegend von Analalava beschrieben wurde. Sie kann 18 Meter erreichen, blüht nach mehreren Jahrzehnten ein einziges Mal und stirbt dann. In der Natur gibt es weniger als hundert Exemplare."
+  - q: "Ist der Ravinala eine Palme?"
+    a: "Nein. Der Baum der Reisenden sieht aus wie eine Palme, gehört aber zur Familie der Strelitziengewächse, wie die Paradiesvogelblume."
+  - q: "Wo sieht man endemische Palmen?"
+    a: "In den Regenwäldern des Ostens, etwa in Masoala, Andasibe und Ranomafana, und in den Savannen des Westens für die Bismarckia. Der Park Tsimbazaza in Tana zeigt mehrere."
+
+sources:
+  - name: "Shapcott et al., „Population modelling and genetics of a critically endangered Madagascan palm Tahina spectabilis“, Ecology and Evolution, 2020 (englisch)"
+    url: "https://doaj.org/article/0b19e9832f3545d791ab6a7885d701a4"
+  - name: "Royal Botanic Garden Edinburgh, Tahina spectabilis (englisch)"
+    url: "https://stories.rbge.org.uk/?p=8779"
+
+related:
+  - nature/ravinala
+  - destinations/masoala
+  - destinations/andasibe
+  - artisanat/raphia
+  - nature/baobabs
+  - destinations/antananarivo
