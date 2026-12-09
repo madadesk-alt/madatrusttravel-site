@@ -4,6 +4,6 @@
  'es': {'open': 'Ver las fotos', 'photo': 'Foto:', 'mod': 'modificada', 'close': 'Cerrar', 'prev': 'Foto anterior', 'next': 'Foto siguiente'},
  'de': {'open': 'Fotos ansehen', 'photo': 'Foto:', 'mod': 'bearbeitet', 'close': 'Schließen', 'prev': 'Vorheriges Foto', 'next': 'Nächstes Foto'},
  'ja': {'open': '写真を見る', 'photo': '写真：', 'mod': '加工', 'close': '閉じる', 'prev': '前の写真', 'next': '次の写真'}}[lang] %}
-<div class="gal" data-gal data-l-photo="{{ gl.photo }}" data-l-mod="{{ gl.mod }}" data-l-close="{{ gl.close }}" data-l-prev="{{ gl.prev }}" data-l-next="{{ gl.next }}" aria-label="{{ gl.open }} — {{ s.name }}" role="group">
+<div class="gal" data-gal data-l-photo="{{ gl.photo }}" data-l-mod="{{ gl.mod }}" data-l-close="{{ gl.close }}" data-l-prev="{{ gl.prev }}" data-l-next="{{ gl.next }}" aria-label="{{ gl.open }}{% if lang == 'fr' %} : {% else %}: {% endif %}{{ s.name }}" role="group">
 {% for g in gal %}<a class="gal-item"{% if not loop.first %} tabindex="-1" aria-hidden="true"{% else %} data-n="{{ gal | length }} {{ {'fr': 'photos', 'en': 'photos', 'it': 'foto', 'es': 'fotos', 'de': 'Fotos', 'ja': '枚'}[lang] }}"{% endif %} href="{{ g.l }}" data-w="{{ g.w }}" data-h="{{ g.h }}" data-cap="{{ g.cap[lang] }}"{% if g.license %} data-credit="{{ g.credit | replace(' / Wikimedia Commons', '') }}"{% if g.credit_url %} data-credit-url="{{ g.credit_url }}"{% endif %} data-lic="{{ g.license }}" data-lic-url="{{ g.license_url }}"{% endif %}><img src="{{ g.t }}" width="480" height="360" loading="lazy" decoding="async" alt="{{ g.cap[lang] }}"></a>{% endfor %}
 </div>

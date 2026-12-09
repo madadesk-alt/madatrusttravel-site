@@ -25,7 +25,7 @@
 <aside class="box box-strong">
 <p class="box-title">{{ t.service_title }}</p>
 <ol class="steps-list">
-{% for s in t.service_steps %}<li><strong>{{ s.title }}</strong> — {{ s.text }}</li>{% endfor %}
+{% for s in t.service_steps %}<li><strong>{{ s.title }}</strong>{% if lang == 'fr' %} : {% else %}: {% endif %}{{ s.text }}</li>{% endfor %}
 </ol>
 <p class="small muted">{{ t.legal_long }}</p>
 </aside>
