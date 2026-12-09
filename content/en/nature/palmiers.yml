@@ -1,0 +1,72 @@
+template: article
+name: "Palms"
+title: "Madagascar's palms: over 200 species and the palm that flowers once and dies"
+description: "Madagascar has more than 200 palm species, almost all endemic, including Tahina, discovered in 2008. The species to know, their uses and where to see them."
+kicker: "Wildlife and plants"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Wildlife and plants"
+intro: "Mainland Africa has fewer palm species than Madagascar. The island has more than 200, almost all endemic, from small understorey palms to the giants of the western savannas. In 2007, a planter in the North-West even spotted a palm unknown to science, 18 metres tall, that flowers once and then dies. More than 80% of the species are threatened."
+facts_title: "Key facts"
+facts:
+  - label: "Species"
+    value: "More than 200, almost all endemic"
+  - label: "Threat"
+    value: "More than 80% of species are threatened"
+  - label: "Most famous"
+    value: "Tahina spectabilis, discovered in 2008 near Analalava"
+  - label: "Where to see them"
+    value: "Eastern forests, western savannas, Masoala"
+  - label: "Not to be confused with"
+    value: "The ravinala, the traveller's tree, is not a palm"
+
+sections:
+  - heading: "A palm that flowers and dies"
+    paragraphs:
+      - "In 2007, Xavier Metz, who managed a cashew plantation in the Analalava area in the north-west, noticed with his family a giant palm covered in flowers. The photos reached botanists at Kew, in London, who recognised neither the species nor the genus. The palm was described in 2008 as Tahina spectabilis. Tahina, which means \"blessed\" or \"protected\" in Malagasy, is also the name of the planter's daughter."
+      - "Its trunk reaches 18 metres and its fan leaves are more than 5 metres across. After several decades, it produces a huge flower head, uses up all its reserves to make fruit, then collapses. Fewer than a hundred individuals are known in the wild."
+  - heading: "From the undergrowth to the savanna"
+    paragraphs:
+      - "The great majority of the island's palms belong to the genus Dypsis, which includes species of every size. Some tiny ones grow in the undergrowth of the rainforest. Others, like the triangle palm, Dypsis decaryi, have leaves arranged in three rows. The golden cane palm, Dypsis lutescens, is now grown as a houseplant all over the world."
+      - "In the western savannas, Bismarckia nobilis raises its large silver-grey leaves above the grass. You see it along the road to Morondava and in the North-West. Raffia palms grow in wetlands and supply raffia fibre."
+  - heading: "Useful palms"
+    paragraphs:
+      - "In villages, people use the leaves for roofs and weaving, raffia fibre for hats, bags and mats, and the heart of some species is eaten. That is palm heart, but harvesting it kills the tree."
+      - "This harvest, slash-and-burn farming and logging largely explain the decline of the palms."
+  - heading: "Where to see them"
+    photo: "destinations/masoala"
+    caption: "The Masoala forest, in the north-east, one of the richest in palms on the island."
+    paragraphs:
+      - "The eastern rainforests hold the greatest diversity. The Masoala peninsula, Andasibe and Ranomafana let you see many Dypsis species with a guide. The Tsimbazaza botanical park, in Tana, also shows several species in one place."
+      - "Tahina stays in a protected area near Analalava and cannot be visited freely. To see it, you need to go through local authorities or a conservation organisation. More easily, the Bismarckia savannas of the West can be seen from the road."
+
+tips:
+  - kind: bonplan
+    text: "If you pass through Tana, the Tsimbazaza botanical park lets you see several labelled endemic palms in an hour. It is a good way to learn to recognise them before heading into the forest."
+  - kind: avoid
+    text: "Ordering wild palm heart in a restaurant. Harvesting it kills the tree. Ask whether it comes from a plantation, otherwise choose another dish."
+
+faq:
+  - q: "How many palm species are there in Madagascar?"
+    a: "More than 200 native species, almost all endemic. That is more than on the whole African mainland."
+  - q: "What is the Tahina palm?"
+    a: "A giant palm discovered in 2008 in the Analalava area. It can reach 18 metres, flowers once after several decades, then dies. Fewer than a hundred remain in the wild."
+  - q: "Is the ravinala a palm?"
+    a: "No. The traveller's tree looks like a palm, but it belongs to the Strelitziaceae family, like the bird of paradise flower."
+  - q: "Where can I see endemic palms?"
+    a: "In the eastern rainforests, such as Masoala, Andasibe and Ranomafana, and in the western savannas for Bismarckia. Tsimbazaza park, in Tana, shows several."
+
+sources:
+  - name: "Shapcott et al., \"Population modelling and genetics of a critically endangered Madagascan palm Tahina spectabilis\", Ecology and Evolution, 2020"
+    url: "https://doaj.org/article/0b19e9832f3545d791ab6a7885d701a4"
+  - name: "Royal Botanic Garden Edinburgh, Tahina spectabilis"
+    url: "https://stories.rbge.org.uk/?p=8779"
+
+related:
+  - nature/ravinala
+  - destinations/masoala
+  - destinations/andasibe
+  - artisanat/raphia
+  - nature/baobabs
+  - destinations/antananarivo

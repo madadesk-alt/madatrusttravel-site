@@ -1,0 +1,72 @@
+template: article
+name: "Birds"
+title: "Birds of Madagascar: vangas, couas, ground-rollers and where to see them"
+description: "More than a hundred bird species live only in Madagascar, including whole families. The species to know, the best birding sites and the right season."
+kicker: "Wildlife and plants"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Wildlife and plants"
+intro: "Few travellers come to Madagascar for the birds. Yet the island has about 300 species, more than a hundred of which you will not see anywhere else. Five whole families are unique, or almost unique, to it: mesites, ground-rollers, asities, the cuckoo-roller and vangas. Many can be seen on a simple walk with a guide."
+facts_title: "Key facts"
+facts:
+  - label: "Species"
+    value: "About 300, more than 100 of them endemic"
+  - label: "Families unique to the island"
+    value: "Mesites, ground-rollers, asities, vangas, and the cuckoo-roller shared with the Comoros"
+  - label: "Best sites"
+    value: "Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika"
+  - label: "Best time"
+    value: "September to December, when birds sing and nest"
+  - label: "Essential"
+    value: "A specialist guide and binoculars"
+
+sections:
+  - heading: "Families you only see here"
+    paragraphs:
+      - "Take the vangas. From a common ancestor, they took on very different shapes depending on what they eat, like Darwin's finches in the Galápagos. The helmet vanga has a huge blue bill, the sickle-billed vanga a long curved bill for probing bark, and Bernier's vanga lives in the eastern rainforests."
+      - "Ground-rollers look like kingfishers that chose to live on the ground. They run through the leaf litter looking for insects. Mesites barely fly at all. The cuckoo-roller, a large bird with a slow flight, gives calls that carry far above the canopy."
+  - heading: "Couas and a few stars"
+    paragraphs:
+      - "Couas are cuckoos unique to Madagascar, with a patch of bare blue skin around the eye. Some live on the ground, like the giant coua of the West, others in the trees, like the blue coua of the East. You see them in almost every park."
+      - "The Madagascar fish eagle is one of the rarest birds of prey in the world. It lives on the lakes and coasts of the West. The tiny, shimmering Malagasy kingfisher perches by rivers. And in the South, the long-tailed ground-roller lives only in a narrow strip of spiny forest, so almost every birder goes through Ifaty."
+  - heading: "Where to see them"
+    photo: "destinations/ranomafana"
+    caption: "The rainforest of Ranomafana, one of the best sites for vangas, ground-rollers and asities."
+    paragraphs:
+      - "In the East, Andasibe-Mantadia and Ranomafana bring together most rainforest species: ground-rollers, asities, vangas and couas. Masoala, harder to reach, is home to rare species such as the helmet vanga."
+      - "In the South-West, the spiny forest of Ifaty and Tuléar has several species found nowhere else, including subdesert mesite and long-tailed ground-roller. In the North-West, Ankarafantsika National Park and its lakes are the place for Van Dam's vanga and, with luck, the fish eagle."
+  - heading: "When to come and how to plan"
+    paragraphs:
+      - "From September to December, birds nest and sing a lot, which makes them easier to find. The heavy rains have not yet started. Outings take place early in the morning, when activity is at its peak."
+      - "Hire a specialist guide: the good ones know the calls, the territories and sometimes this year's nests. In the big parks, ask specifically for a birding guide when you book."
+
+tips:
+  - kind: bonplan
+    text: "Start at dawn. Between 6 and 9 a.m. you will see more birds in two hours than in a whole day, and the light is better for photos."
+  - kind: avoid
+    text: "Playing recorded calls to attract birds. It stresses them, especially in the nesting season, and many parks advise against it."
+
+faq:
+  - q: "How many endemic birds does Madagascar have?"
+    a: "More than a hundred species, out of about 300 recorded. The island also has several families of its own, such as mesites, ground-rollers and asities."
+  - q: "What is the best season for birdwatching?"
+    a: "September to December, during the nesting season. Birds are more active and easier to find by their song."
+  - q: "Which parks should I choose for a first trip?"
+    a: "Andasibe-Mantadia and Ranomafana for rainforest, Ifaty for the spiny forest of the South-West, Ankarafantsika for the West. Together they cover most of the endemic species."
+  - q: "Do I need a specialist guide?"
+    a: "It is strongly recommended. A birding guide recognises calls and knows the territories, which multiplies your sightings."
+
+sources:
+  - name: "African Bird Club, Madagascar"
+    url: "https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/"
+  - name: "Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands"
+    url: "https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands"
+
+related:
+  - destinations/andasibe
+  - destinations/ranomafana
+  - destinations/tulear-ifaty
+  - destinations/ankarafantsika
+  - destinations/masoala
+  - nature/foret-epineuse

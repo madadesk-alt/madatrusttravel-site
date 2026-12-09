@@ -1,0 +1,72 @@
+template: article
+name: "Spices"
+title: "Madagascar's spices: cloves, wild pepper, cinnamon and pink peppercorns"
+description: "Madagascar is the world's leading exporter of cloves and produces a rare wild pepper, voatsiperifery. The spices, their regions, and how to buy them and take them home."
+kicker: "Wildlife and plants"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Wildlife and plants"
+intro: "Madagascar produces more than vanilla. Along the east coast, cloves dry on mats in front of houses, and their smell hangs over the villages. In the forests, gatherers pick a wild pepper with a little tail, voatsiperifery. At the markets you also find cinnamon, black pepper, ginger and pink peppercorns."
+facts_title: "Key facts"
+facts:
+  - label: "Cloves"
+    value: "Madagascar is the world's leading exporter of cloves"
+  - label: "Wild pepper"
+    value: "Voatsiperifery, gathered in the forest"
+  - label: "Other spices"
+    value: "Vanilla, black pepper, cinnamon, ginger, pink peppercorns, turmeric"
+  - label: "Regions"
+    value: "East coast for cloves, North-East (Sava) for vanilla"
+  - label: "Where to buy"
+    value: "Local markets, cooperatives, shops in Tana"
+
+sections:
+  - heading: "Cloves, the smell of the east coast"
+    paragraphs:
+      - "The clove tree was introduced in the 19th century and settled along the east coast, between Tamatave and Maroantsetra. The region is even called Analanjirofo, \"the clove forest\". Cloves are the flower buds, picked before they open and then dried in the sun for several days."
+      - "In 2022, Madagascar was the world's leading exporter of cloves, mostly to Indonesia, which mixes them with tobacco in its kretek cigarettes. The island is also the leading exporter of clove essential oil, distilled from the leaves. Between September and December, during the harvest, the east coast road is lined with mats covered in cloves."
+  - heading: "Voatsiperifery, wild pepper"
+    paragraphs:
+      - "Voatsiperifery comes from a wild vine, Piper borbonense, that climbs up to twenty metres into rainforest trees. Its berries have a small tail and a woody, fresh taste, less hot than black pepper. Its name comes from voa, fruit, and tsiperifery, the name of the plant."
+      - "It is picked by hand, often by cutting the vine, which threatens the resource. Researchers warn of poorly managed harvesting since international demand took off. Choose sellers who state that it is sustainably gathered."
+  - heading: "Cinnamon, pepper, pink peppercorns and ginger"
+    paragraphs:
+      - "Madagascar's cinnamon, the same species as Ceylon cinnamon, grows on the east coast. Black pepper, grown in the North and East, is known for its aroma. Pink peppercorns, which are not pepper but the fruit of a shrub, are harvested mainly on the east coast and exported to Europe."
+      - "Ginger and turmeric are in every market, fresh or dried. Malagasy cooking uses them little in everyday dishes, but they go into achards and sauces."
+  - heading: "Buying and taking home"
+    photo: "destinations/sambava"
+    caption: "Sambava, in the Sava region, the vanilla capital. The North-East also produces cloves, pepper and cocoa."
+    paragraphs:
+      - "Local markets have the best prices, but quality varies. Smell and look: well-dried cloves with their heads, and whole, fragrant peppercorns. Cooperatives and specialist shops in Tana sell labelled packets, more expensive but more reliable."
+      - "For vanilla, the North-East around Sambava and Antalaha is still the reference. Dried spices in small quantities, for personal use, are easy to take home. Keep your receipts, especially for vanilla, which is sometimes checked."
+
+tips:
+  - kind: bonplan
+    text: "If you drive along the east coast between September and December, stop in a village where cloves are drying. Families are happy to explain the harvest, and you can buy straight from the growers."
+  - kind: avoid
+    text: "Buying loose spices by tourist roads without smelling them. Some sellers mix in old or damp berries, which go mouldy in your suitcase."
+
+faq:
+  - q: "Does Madagascar produce a lot of cloves?"
+    a: "Yes. In 2022 the island was the world's leading exporter of cloves, and it is also the leading exporter of clove essential oil. Production is concentrated on the east coast."
+  - q: "What is voatsiperifery?"
+    a: "A wild pepper from Madagascar, from a forest vine. Its berries have a small tail and a woody, fresh taste. It is picked by hand in the forest."
+  - q: "Are pink peppercorns pepper?"
+    a: "No. They are the fruit of a shrub, often sold alongside peppers for their mild, slightly hot flavour. Madagascar exports a lot of them."
+  - q: "Can I take spices home from Madagascar?"
+    a: "Yes, in small quantities for personal use. Keep your receipts, especially for vanilla, and check your own country's import rules."
+
+sources:
+  - name: "OEC, Cloves in Madagascar"
+    url: "https://www.oec.world/en/profile/bilateral-product/cloves/reporter/mdg"
+  - name: "Razafimandimby et al., \"Tsiperifery, the wild pepper from Madagascar\", Fruits (CIRAD)"
+    url: "https://revues.cirad.fr/index.php/fruits/article/download/32055/31654/34919"
+
+related:
+  - nature/orchidees
+  - destinations/sambava
+  - destinations/tamatave
+  - destinations/foulpointe-mahambo
+  - nature/plantes-medicinales
+  - destinations/nosy-be

@@ -1,0 +1,76 @@
+template: article
+name: "Spiny forest"
+title: "Southern Madagascar's spiny forest: Didiereaceae, pachypodiums and where to see it"
+description: "In the South-West, the spiny forest is full of plants you see nowhere else: Didiereaceae, pachypodiums, euphorbias and baobabs. What it looks like, what lives there and the best sites."
+kicker: "Wildlife and plants"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Wildlife and plants"
+intro: "It makes you think of a Mexican desert, yet none of these plants is a cactus. In south-western Madagascar, the spiny forest is made of thorny trunks rising more than ten metres, bottle-shaped shrubs and pot-bellied baobabs. Rain is scarce and irregular. About 95% of the plant species here grow nowhere else."
+facts_title: "Key facts"
+facts:
+  - label: "Where"
+    value: "The South and South-West, from Tuléar to Fort-Dauphin"
+  - label: "Typical plants"
+    value: "Didiereaceae, pachypodiums, euphorbias, baobabs"
+  - label: "Endemism"
+    value: "About 95% of plant species unique to the region"
+  - label: "Where to see it"
+    value: "Ifaty, Berenty, Tsimanampetsotsa, Andohahela"
+  - label: "Protection"
+    value: "Less than 10% of the area is protected"
+
+sections:
+  - heading: "Didiereaceae, the false cacti"
+    paragraphs:
+      - "The Didiereaceae are a plant family found only in Madagascar. Their eleven species look like cacti, with small leaves and long spines, but their stems are woody rather than fleshy. Alluaudia procera raises grey stems covered in spines and small round leaves, sometimes more than ten metres high."
+      - "Lemurs climb them without getting hurt, especially Verreaux's sifakas, which leap from one thorny trunk to another. You can watch them do it at Berenty."
+  - heading: "Pachypodiums, euphorbias and baobabs"
+    paragraphs:
+      - "Pachypodiums are plants with swollen trunks that store water. Some look like bottles, others like elephant feet. Their yellow or white flowers appear at the end of the dry season, when the shrub sometimes has no leaves left. You also see them on the rocks of Isalo."
+      - "Tree euphorbias, with their white latex, and several baobab species complete the landscape. Near Ifaty, some baobabs have huge trunks for their modest height, which gives them a teapot silhouette."
+  - heading: "Adapted wildlife"
+    paragraphs:
+      - "The spiny forest is home to the radiated tortoise, several bird species found only here, such as the subdesert mesite, and drought-adapted lemurs, including Verreaux's sifaka and the ring-tailed lemur. Reptiles are plentiful, especially iguanas and snakes basking in the sun."
+      - "Animals are mostly active early in the morning and late in the day. At midday the heat is intense and the forest seems empty."
+  - heading: "Where to see it"
+    photo: "destinations/berenty"
+    caption: "Berenty, near Fort-Dauphin. The reserve combines spiny forest and gallery forest, with ring-tailed lemurs and sifakas."
+    paragraphs:
+      - "Near Tuléar, the Ifaty and Mangily area has several small spiny forest reserves, easy to visit on foot early in the morning. Further south, Tsimanampetsotsa National Park combines spiny forest, a salt lake and caves."
+      - "Near Fort-Dauphin, Berenty Reserve and parcel 3 of Andohahela National Park are easy to visit. The road from Fort-Dauphin to Amboasary runs past long stretches of Didiereaceae."
+  - heading: "A threatened forest"
+    paragraphs:
+      - "Less than 10% of the spiny forest is protected. The rest is shrinking because of charcoal making, clearing for crops and livestock. The plants grow very slowly, and a felled forest takes decades to come back, if it comes back at all."
+      - "By visiting reserves run by local associations, you contribute directly to their protection. Avoid buying objects made from Didiereaceae or baobab wood."
+
+tips:
+  - kind: bonplan
+    text: "Visit the spiny forest at sunrise. The low light brings out the spines and trunks, the animals are active and the heat is still bearable."
+  - kind: avoid
+    text: "Touching euphorbias. Their white latex irritates the skin and can burn the eyes. Wash your hands if you touch one by accident."
+
+faq:
+  - q: "Are the spiny forest plants cacti?"
+    a: "No. Didiereaceae look like cacti but form a family found only in Madagascar, with woody stems. Cacti come from the Americas."
+  - q: "Where is the easiest place to see the spiny forest?"
+    a: "Around Ifaty, north of Tuléar, or at Berenty Reserve, near Fort-Dauphin. Both can be visited on foot in a few hours."
+  - q: "What is the best season?"
+    a: "The dry season, from April to November, with milder temperatures from June to August. Pachypodiums flower at the end of the dry season."
+  - q: "Is the spiny forest protected?"
+    a: "Only partly: less than 10% of the area lies in protected areas, such as Tsimanampetsotsa, Berenty or Andohahela."
+
+sources:
+  - name: "WWF, Madagascar spiny thickets"
+    url: "https://ecoregions.worldwildlife.org/ecoregions/at1311"
+  - name: "Madagascar Conservation & Development, \"Desert Trees of Madagascar\", 2018"
+    url: "https://journalmcd.com/index.php/mcd/article/view/572"
+
+related:
+  - destinations/tulear-ifaty
+  - destinations/berenty
+  - destinations/fort-dauphin
+  - nature/baobabs
+  - nature/tortues
+  - nature/lemuriens

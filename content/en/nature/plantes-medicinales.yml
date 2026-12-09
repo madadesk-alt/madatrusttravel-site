@@ -1,0 +1,70 @@
+template: article
+name: "Medicinal plants"
+title: "Madagascar's medicinal plants: periwinkle, ravintsara, centella and tambavy"
+description: "The Madagascar periwinkle gave the world two major cancer drugs, and the island exports ravintsara and centella worldwide. The plants, their uses and what to know before you buy."
+kicker: "Wildlife and plants"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Wildlife and plants"
+intro: "In Malagasy markets, women sell bundles of leaves, bark and roots for tambavy, the traditional herbal tea. A small pink flower from the island, the Madagascar periwinkle, led to two drugs against leukaemia and Hodgkin's disease. Today the island exports essential oils and plants for the cosmetics and pharmaceutical industries, often with little benefit locally."
+facts_title: "Key facts"
+facts:
+  - label: "Most famous"
+    value: "Madagascar periwinkle, source of vinblastine and vincristine"
+  - label: "Flagship essential oil"
+    value: "Ravintsara"
+  - label: "Major export plant"
+    value: "Centella, or talapetraka"
+  - label: "Local use"
+    value: "Tambavy, a herbal tea sold in markets"
+  - label: "Caution"
+    value: "No substitute for medical advice, especially when travelling"
+
+sections:
+  - heading: "Periwinkle, a flower against cancer"
+    paragraphs:
+      - "The Madagascar periwinkle, Catharanthus roseus, is a small plant with pink or white flowers. Healers used it, among other things, against diabetes. In the 1950s, researchers studying that use isolated two substances, vinblastine and vincristine, which stop cells from dividing."
+      - "In the early 1960s they became two major drugs against childhood leukaemia and Hodgkin's disease. Madagascar received no share of the profits, and the story is often cited as an example of biopiracy."
+  - heading: "Ravintsara and other essential oils"
+    paragraphs:
+      - "Ravintsara, which means \"good leaf\", is a camphor tree introduced to and grown in the East. Its essential oil, rich in cineole, is sold worldwide to ease colds and support immunity. You find it in every shop on the island, often at a good price."
+      - "Madagascar also produces clove, niaouli, geranium and ylang-ylang oils, the last grown mostly on Nosy Be. Check the Latin name and origin on the label: cheap oils are sometimes diluted."
+  - heading: "Centella and wild harvesting"
+    paragraphs:
+      - "Centella, or talapetraka in Malagasy, grows in wet areas. Locally, its leaves are used to treat wounds. Cosmetics labs buy it in large quantities for healing and anti-ageing creams, because Madagascar's centella is particularly rich in active compounds."
+      - "Much of this is harvested in the wild. A TRAFFIC study published in 2024 warns of poorly regulated harvesting, illegal activity and supply chains where harvesters earn very little."
+  - heading: "Tambavy and the markets"
+    paragraphs:
+      - "In the markets of Tana and other large towns, stalls sell dried plants for tambavy: for fever, coughs, stomach aches or fatigue. The sellers know the blends and what they are for."
+      - "To treat yourself, though, be careful. Some plants are toxic in large doses, and tambavy is no substitute for a doctor, especially for a fever in a malaria area."
+
+tips:
+  - kind: bonplan
+    text: "To take essential oils home, buy them from a shop or cooperative that gives the Latin name, the place of distillation and the date. Small bottles go in hand luggage without trouble if they are under 100 ml."
+  - kind: avoid
+    text: "Taking tambavy for a fever while travelling without seeing a doctor. A fever can be malaria, which needs prompt treatment."
+
+faq:
+  - q: "Which drugs come from the Madagascar periwinkle?"
+    a: "Vinblastine and vincristine, two cancer drugs used since the 1960s, notably against childhood leukaemia and Hodgkin's disease."
+  - q: "What is ravintsara?"
+    a: "A camphor tree grown in eastern Madagascar, which yields an essential oil rich in cineole, used for colds. Its name means \"good leaf\"."
+  - q: "What is tambavy?"
+    a: "The traditional Malagasy herbal tea, made from leaves, bark or roots. You buy it in markets, often as blends for a given use."
+  - q: "Can I take medicinal plants home?"
+    a: "Commercially sold essential oils and dried plants, yes. Live plants and protected species, no, not without a permit."
+
+sources:
+  - name: "Royal Society of Chemistry, \"Africa's gift to the world\""
+    url: "https://edu.rsc.org/feature/africas-gift-to-the-world/2000064.article"
+  - name: "TRAFFIC, \"Global demand for Madagascar's unique plants fuels unsustainable harvesting\", December 2024"
+    url: "https://traffic.org/news/global-demand-for-madagascars-unique-plants-fuels-unsustainable-harvesting"
+
+related:
+  - nature/epices
+  - nature/foret-epineuse
+  - destinations/antananarivo
+  - destinations/nosy-be
+  - nature/orchidees
+  - nature/palmiers
