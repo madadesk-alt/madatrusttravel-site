@@ -1,0 +1,65 @@
+template: article
+name: "Metal reciclado"
+title: "Las miniaturas de metal reciclado de Madagascar: pousse-pousse, coches y bicicletas"
+description: "Latas de conserva, latas de refresco y cámaras de aire se convierten en pousse-pousse, coches y bicicletas en miniatura. La historia de esta artesanía del ingenio, dónde ver los talleres de Antsirabe y qué comprar."
+kicker: "Artesanía"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Artesanía"
+intro: "En Madagascar no se tira nada. Las latas de conserva, las latas de refresco, las chanclas gastadas y las cámaras de aire se convierten en pousse-pousse, taxis-brousse, bicicletas, aviones o coches en miniatura, a veces con un detalle increíble. Lo que al principio no era más que un juguete que los niños fabricaban con lo que encontraban se ha convertido en una auténtica artesanía. Antsirabe, la ciudad de los pousse-pousse, es el mejor lugar para ver a estos artesanos trabajar."
+facts_title: "Lo esencial"
+facts:
+  - label: "Dónde ver los talleres"
+    value: "Antsirabe, y también los mercados de Tana"
+  - label: "Materiales"
+    value: "Latas de conserva, latas de refresco, alambre, caucho, tela"
+  - label: "El clásico"
+    value: "El pousse-pousse y el taxi-brousse con el equipaje en el techo"
+  - label: "Tiempo de fabricación"
+    value: "De unas horas a varios días según la pieza"
+  - label: "Ventaja"
+    value: "Ligero y fácil de transportar"
+
+sections:
+  - heading: "Una artesanía nacida del ingenio"
+    paragraphs:
+      - "En los pueblos y los barrios populares, los niños malgaches siempre han fabricado sus propios juguetes. Una lata se convierte en un coche, un alambre en una bicicleta, una chancla recortada en ruedas. Todavía se les ve empujar sus camioncitos con un palo por las calles."
+      - "Algunos artesanos retomaron esta tradición y la llevaron mucho más lejos. Sus miniaturas reproducen con precisión los vehículos de la vida diaria: el pousse-pousse de Antsirabe con su conductor, el taxi-brousse sobrecargado, el viejo 2CV o el Renault 4 de los taxis de Tana, el camión de mercancías. También hacen aviones, barcos, motos y animales."
+      - "Esta artesanía dice mucho de Madagascar: el ingenio, el arte de reparar y reutilizar, y también el humor. Los logotipos de las latas suelen seguir visibles en la carrocería, y forman parte de su encanto."
+  - heading: "De la lata al pousse-pousse"
+    paragraphs:
+      - "Los artesanos recuperan el metal de familias, restaurantes y vertederos. Lo limpian, lo aplanan, lo cortan con tijeras de chapa y le dan forma con alicates y martillo. Las piezas se ensamblan doblándolas, con remaches o con soldadura de estaño."
+      - "Las ruedas se tallan a veces en chanclas o en caucho de neumático, los asientos se forran de tela y el equipaje se ata al techo como en la carretera. Las piezas más trabajadas reproducen un taxi-brousse con sus pasajeros, sus gallinas y sus fardos, o un pousse-pousse con su capota plegable. A veces hacen falta varios días para una sola pieza."
+  - heading: "Dónde y cómo comprar"
+    paragraphs:
+      - "En Antsirabe, varios pequeños talleres muestran su trabajo y venden allí mismo. Los conductores de pousse-pousse conocen las direcciones y le llevan con gusto. En Tana, estas miniaturas se encuentran en el mercado artesanal de la Digue y en las tiendas del centro."
+    bullets:
+      - "Revise las soldaduras y los bordes: un buen artesano los dobla para que no corten."
+      - "Fíjese en los detalles: ruedas que giran, puertas, volante, acabados pintados."
+      - "Envuelva las piezas en una prenda en el fondo de la maleta."
+      - "En una pieza pequeña, el precio apenas se negocia: ya es un trabajo largo."
+
+tips:
+  - kind: bonplan
+    text: "Encargue una pieza a medida al principio de su estancia, por ejemplo un taxi-brousse con los colores de su viaje, y recójala al volver a pasar por Antsirabe o Tana. A los artesanos les gusta este tipo de reto."
+  - kind: avoid
+    text: "Regalar estas miniaturas a niños muy pequeños. Los bordes de metal pueden seguir cortando: son objetos de decoración, no juguetes."
+
+faq:
+  - q: "¿Viajan bien las miniaturas de metal?"
+    a: "Sí, son ligeras. Protéjalas bien en la maleta, envueltas en una prenda, para no doblar las piezas pequeñas como los retrovisores o las ruedas. Las piezas más grandes viajan mejor en el equipaje de mano."
+  - q: "¿Dónde encontrar las piezas más bonitas?"
+    a: "En los talleres de Antsirabe, donde ve el trabajo y puede encargar a medida. Los conductores de pousse-pousse conocen las direcciones. En Tana, el mercado artesanal de la Digue también ofrece una buena selección."
+  - q: "¿Se puede encargar una pieza a medida?"
+    a: "Sí, y a los artesanos les gusta este tipo de reto. Haga el encargo al principio de su estancia, por ejemplo un taxi-brousse con los colores de su viaje, y recójalo al volver a pasar por Antsirabe o Tana. Cuente unos días según la complejidad."
+  - q: "¿Son adecuadas estas miniaturas para los niños?"
+    a: "No para los muy pequeños. Los bordes de metal pueden seguir cortando, incluso cuando el artesano los ha doblado. Son objetos de decoración para poner en una estantería, no juguetes."
+  - q: "¿Hay que regatear el precio?"
+    a: "Un poco, con una sonrisa, en las piezas grandes. En las pequeñas, el precio apenas se negocia: el trabajo es largo y el precio ya es bajo. Piense en el tiempo que ha hecho falta para cortar, doblar y montar cada detalle."
+
+related:
+  - destinations/antsirabe
+  - artisanat/corne-de-zebu
+  - artisanat/raphia
+  - destinations/antananarivo
