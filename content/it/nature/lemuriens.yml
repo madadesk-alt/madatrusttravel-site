@@ -1,0 +1,86 @@
+template: article
+name: "Lemuri"
+title: "I lemuri del Madagascar: specie, dove vederli e regole di osservazione"
+description: "Indri, sifaka, lemure catta, aye-aye, microcebo: i lemuri da conoscere, la loro storia, i parchi migliori per osservarli, la stagione migliore e le regole per non disturbarli."
+kicker: "Fauna e flora"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Fauna e flora"
+intro: "I lemuri vivono solo in Madagascar. Se ne conoscono più di cento specie, dal microcebo che sta nel palmo di una mano all'indri, che canta all'alba nelle foreste dell'Est. Secondo l'IUCN, il 94% di esse è minacciato di estinzione. Per molti viaggiatori vederli in libertà è il momento clou del soggiorno, che si tratti di sentire l'indri al mattino presto o di vedere un sifaka attraversare una radura saltando di lato."
+facts_title: "L'essenziale"
+facts:
+  - label: "Specie"
+    value: "112 specie conosciute secondo l'IUCN, tutte endemiche"
+  - label: "Stato"
+    value: "Il 94% delle specie minacciato di estinzione"
+  - label: "Il più grande"
+    value: "L'indri, circa 6-9 kg"
+  - label: "Il più piccolo"
+    value: "Il microcebo di Berthe, una trentina di grammi"
+  - label: "Guida"
+    value: "Obbligatoria nei parchi nazionali"
+
+sections:
+  - heading: "Perché vivono solo qui"
+    paragraphs:
+      - "Gli antenati dei lemuri sono arrivati in Madagascar diverse decine di milioni di anni fa, probabilmente su zattere di vegetazione partite dal continente africano. Su un'isola senza scimmie e con pochi predatori, si sono diversificati in una moltitudine di forme, ognuna adatta al proprio ambiente: foreste umide dell'Est, foreste secche dell'Ovest, foresta spinosa del Sud."
+      - "Qualche migliaio di anni fa esistevano persino lemuri giganti, grandi come gorilla. Sono scomparsi dopo l'arrivo dell'uomo. Quelli che restano sono gli ultimi rappresentanti di una stirpe unica al mondo, ed è questo che rende così importante proteggerli."
+      - "Il loro nome viene dal latino lemures, gli spiriti dei morti. I primi naturalisti europei erano rimasti colpiti dai loro grandi occhi e dai loro richiami notturni. In Madagascar molte specie sono del resto protette da fady, divieti che impediscono di cacciarle o mangiarle."
+  - heading: "Le specie da conoscere"
+    photo: "destinations/andasibe"
+    caption: "Un indri con il suo piccolo nella foresta di Andasibe."
+    bullets:
+      - "L'indri, il più grande, bianco e nero, senza coda. Il suo canto, una sorta di lungo lamento modulato, si sente a diversi chilometri di distanza al mattino. Non sopravvive in cattività. Da vedere ad Andasibe."
+      - "I sifaka, che attraversano le radure saltando di lato con le braccia alzate, come se ballassero. Il sifaka di Verreaux, bianco con la calotta marrone, si vede a Berenty e nell'Ovest. Il sifaka diademato, dai colori aranciati, vive nelle foreste dell'Est."
+      - "Il lemure catta, con la coda a strisce bianche e nere, che vive in gruppo nel Sud e passa molto tempo a terra. Si vede nell'Isalo, ad Anja vicino ad Ambalavao e a Berenty. Al mattino si scalda al sole a braccia aperte."
+      - "I lemuri bruni e i vari, molto presenti nelle foreste dell'Est e del Nord, spesso i primi che si vedono in un parco."
+      - "L'aye-aye, notturno e raramente visto, con il lungo dito sottile che picchietta il legno per trovare le larve. In alcune regioni è stato a lungo associato alla sfortuna."
+      - "I microcebi, minuscoli e notturni, con grandi occhi che brillano alla luce della torcia. Il microcebo di Berthe, che vive vicino a Morondava, è uno dei primati più piccoli del mondo."
+  - heading: "Dove osservarli"
+    paragraphs:
+      - "Andasibe, a tre o quattro ore di strada da Tana, è il posto più semplice. Si sente l'indri fin dal mattino e in genere si vedono diverse altre specie durante la giornata. Ranomafana, sugli Altopiani del Sud, offre una foresta più selvaggia e diverse specie rare, tra cui il grande apalemure."
+      - "Nel Sud, l'Isalo, la riserva comunitaria di Anja e Berenty sono famosi per i lemuri catta e i sifaka. Ad Anja i catta vivono ai piedi di grandi massi di granito e si lasciano avvicinare a pochi metri, senza essere nutriti. Nell'Ovest, la foresta di Kirindy, vicino a Morondava, è il posto migliore per le specie notturne."
+      - "Al Nord, la Montagne d'Ambre e l'Ankarana completano l'elenco con le loro specie. E vicino al lago Alaotra il bandro, un apalemure che vive tra i canneti, non si trova da nessun'altra parte."
+      - "Prevedete almeno un'uscita notturna. Molte specie escono solo dopo il tramonto, e le guide le individuano con la torcia grazie al riflesso dei loro occhi."
+  - heading: "La stagione migliore"
+    paragraphs:
+      - "I lemuri si vedono tutto l'anno. Da settembre a novembre molte specie hanno i piccoli, che le madri portano sulla pancia o sulla schiena: è un periodo bellissimo. Nella stagione delle piogge i sentieri sono più scivolosi ma la foresta è più viva. Nell'Ovest alcune specie notturne vanno in parziale letargo durante la stagione secca, il che le rende più difficili da vedere."
+  - heading: "Le regole di osservazione"
+    paragraphs:
+      - "I lemuri sono animali selvatici, spesso fragili. Qualche regola semplice permette di osservarli senza disturbarli, e di tornare a casa con un bel ricordo e senza rimpianti."
+    bullets:
+      - "Non dategli da mangiare, nemmeno nelle riserve private dove altri lo fanno."
+      - "Non toccateli e mantenete le distanze, soprattutto con le madri e i loro piccoli."
+      - "Parlate a bassa voce e non usate il flash, in particolare di notte."
+      - "Restate sui sentieri e seguite le indicazioni della guida."
+      - "Rifiutate le foto con un lemure sulla spalla negli hotel o ai bordi delle strade: questi animali sono spesso catturati illegalmente."
+
+tips:
+  - kind: bonplan
+    text: "Per sentire gli indri, siate nel parco di Andasibe all'apertura. Il loro canto è più frequente al mattino, e la luce è più bella per le foto. Prenotate anche un'uscita notturna sul posto: è spesso lì che si vedono camaleonti e microcebi."
+  - kind: avoid
+    text: "Pagare per tenere in braccio un lemure o farsi fotografare con lui. È il modo migliore per incoraggiare il traffico di animali selvatici, che svuota le foreste dei loro abitanti."
+
+faq:
+  - q: "Dove vedere più lemuri in poco tempo?"
+    a: "Ad Andasibe, a tre o quattro ore di strada da Tana. In una giornata si vedono spesso diverse specie, e si sente l'indri fin dal mattino. Se avete più tempo, anche Ranomafana e Berenty sono molto ricchi, ognuno con le sue specie. Aggiungete un'uscita notturna per le specie notturne."
+  - q: "I lemuri sono pericolosi?"
+    a: "No, ma sono animali selvatici. Possono mordere o graffiare se si sentono minacciati, soprattutto quelli abituati a essere nutriti dai visitatori. Mantenete le distanze, non porgete loro cibo, e andrà tutto bene."
+  - q: "Si può vedere un aye-aye?"
+    a: "In natura è raro, perché è notturno e schivo. Alcuni siti, come l'isola degli Aye-Aye vicino a Mananara o certe riserve dell'Est, permettono a volte di vederne uno di notte con una guida. Ci vogliono pazienza e un po' di fortuna."
+  - q: "Qual è la stagione migliore per vedere i lemuri?"
+    a: "Si vedono tutto l'anno. Da settembre a novembre molte specie hanno piccoli che le madri portano sulla schiena o sulla pancia, il che rende il periodo molto tenero. Nella stagione delle piogge la foresta è più viva ma i sentieri più scivolosi. Scegliete soprattutto in base al resto del viaggio."
+  - q: "Serve una guida per vedere i lemuri?"
+    a: "Sì, è obbligatoria nei parchi nazionali. Ed è un bene: le guide sanno dove sono i gruppi, sentono i richiami prima di voi e individuano le specie notturne con la torcia. Senza di loro vi perdereste metà degli animali."
+
+related:
+  - destinations/andasibe
+  - destinations/ranomafana
+  - destinations/berenty
+  - destinations/ambalavao
+  - nature/fossa
+
+sources:
+  - name: "IUCN Save Our Species: opuscolo SOS Lemuri (94% delle 112 specie minacciate, in francese)"
+    url: "https://www.iucnsos.org/wp-content/uploads/2025/02/FRENCH-brochure-V2-digital.pdf"
