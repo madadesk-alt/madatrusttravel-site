@@ -1,0 +1,97 @@
+template: article
+name: "Quelques mots de malgache"
+title: "Quelques mots de malgache pour voyager : saluer, remercier, demander un prix"
+description: "Les mots et phrases de malgache les plus utiles en voyage, avec la prononciation : bonjour, merci, s'il vous plaît, combien, les chiffres et quelques expressions qui font sourire."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+intro: "Le malgache est la langue de tout le pays. Le français reste parlé dans les villes, les hôtels et l'administration, mais à la campagne, beaucoup de gens ne parlent que malgache. Personne n'attend de vous que vous le parliez. Quelques mots suffisent pourtant à changer l'accueil : un salama ou un misaotra est toujours bien reçu."
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Bonjour"
+    value: "Salama, ou Manao ahoana"
+  - label: "Merci"
+    value: "Misaotra (missaoutch)"
+  - label: "S'il vous plaît, pardon"
+    value: "Azafady"
+  - label: "Au revoir"
+    value: "Veloma"
+  - label: "Combien ?"
+    value: "Ohatrinona ?"
+
+sections:
+  - heading: "La prononciation en quatre règles"
+    paragraphs:
+      - "Le malgache s'écrit avec l'alphabet latin, et la prononciation est plutôt régulière. Quatre règles suffisent pour se faire comprendre."
+    bullets:
+      - "Le o se prononce « ou ». Veloma se dit « vélouma »."
+      - "La dernière voyelle s'entend à peine. Misaotra se dit presque « missaoutch », et Salama « salam »."
+      - "L'accent tombe en général sur l'avant-dernière syllabe : sa-LA-ma, ve-LOU-ma."
+      - "Le j se prononce « dz », et le y en fin de mot comme un i."
+
+  - heading: "Les mots de tous les jours"
+    photo: "culture/kabary"
+    caption: "Un orateur pendant un kabary. À Madagascar, l'art de la parole est très respecté."
+    table:
+      head: ["Français", "Malgache", "Se prononce à peu près"]
+      rows:
+        - ["Bonjour", "Salama", "salam"]
+        - ["Bonjour, comment allez-vous ?", "Manao ahoana ?", "manaou-ôn"]
+        - ["Ça va bien, merci", "Tsara fa misaotra", "tsar fa missaoutch"]
+        - ["Merci beaucoup", "Misaotra betsaka", "missaoutch bétsak"]
+        - ["S'il vous plaît, excusez-moi", "Azafady", "azafad"]
+        - ["Pardon, désolé", "Miala tsiny", "mial tsin"]
+        - ["Oui / Non", "Eny / Tsia", "én / tsi"]
+        - ["Bienvenue", "Tonga soa", "toung soua"]
+        - ["Au revoir", "Veloma", "vélouma"]
+        - ["À bientôt", "Mandra-pihaona", "mandrapi-aoun"]
+
+  - heading: "Au marché et dans la rue"
+    table:
+      head: ["Français", "Malgache"]
+      rows:
+        - ["Combien ça coûte ?", "Ohatrinona ?"]
+        - ["C'est trop cher", "Lafo loatra"]
+        - ["Non merci", "Tsia fa misaotra"]
+        - ["C'est bon, délicieux", "Matsiro"]
+        - ["Où sont les toilettes ?", "Aiza ny toilety ?"]
+        - ["Je ne comprends pas", "Tsy azoko"]
+        - ["Qu'est-ce qui est fady ici ?", "Inona no fady eto ?"]
+        - ["Doucement, sans se presser", "Mora mora"]
+
+  - heading: "Compter jusqu'à dix"
+    paragraphs:
+      - "Un : iray. Deux : roa. Trois : telo. Quatre : efatra. Cinq : dimy. Six : enina. Sept : fito. Huit : valo. Neuf : sivy. Dix : folo."
+      - "Les prix se disent en ariary, mais aussi parfois en francs malgaches, qui valent cinq fois moins. En cas de doute, faites écrire le chiffre."
+
+  - heading: "Quelques mots qui font sourire"
+    photo: "destinations/ambalavao"
+    caption: "Le site d'Anja, près d'Ambalavao. Dans les villages, un simple salama ouvre souvent la conversation."
+    bullets:
+      - "Mora mora : doucement, tranquillement. Vous l'entendrez souvent, pour vous rappeler qu'ici on ne se presse pas."
+      - "Vazaha : l'étranger, en général blanc. Les enfants le crient sur votre passage. Ce n'est pas une insulte."
+      - "Tsara be : très bien, super."
+      - "Mazotoa : bon appétit, et plus largement bon courage dans ce que vous faites."
+      - "Tratry ny taona : bonne année. On l'entend autour du 1er janvier et lors des fêtes."
+
+  - heading: "Bon à savoir"
+    bullets:
+      - "Le malgache change d'une région à l'autre. Dans le nord, on dit souvent Mbola tsara pour bonjour, et Karibo pour bienvenue."
+      - "Les Malgaches s'adressent souvent aux aînés avec Tompoko, une marque de respect qu'on peut ajouter après un salut."
+      - "Un petit carnet avec ces mots, ou une capture d'écran, rend service les premiers jours."
+
+sources:
+  - name: "Evaneos : le vocabulaire de survie à Madagascar"
+    url: "https://www.evaneos.fr/madagascar/voyage/vocabulaire-de-survie/"
+  - name: "Omniglot : phrases utiles en malgache"
+    url: "https://omniglot.com/language/phrases/malagasy.htm"
+
+related:
+  - culture/fady
+  - culture/kabary
+  - preparer/pourboires-marchandage
+  - preparer/voyager-seul

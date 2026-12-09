@@ -19,7 +19,7 @@ facts:
     value: "Ariary (MGA)"
   - label: "Visa"
     value: "30 à 50 € selon la durée"
-  - label: "Vol Tana–Nosy Be"
+  - label: "Vol Tana-Nosy Be"
     value: "Environ 300 à 400 € aller-retour"
   - label: "Plus gros poste"
     value: "Transports intérieurs"
@@ -31,7 +31,7 @@ sections:
       rows:
         - ["Vol international", "750 à 1 400 € aller-retour depuis Paris", "Selon la saison et la ville de départ."]
         - ["Visa", "30 à 50 €", "Tarifs en vigueur depuis février 2026."]
-        - ["Vol intérieur", "200 à 400 € aller-retour", "Tana–Nosy Be : environ 300 € aller-retour en moyenne observée par les comparateurs."]
+        - ["Vol intérieur", "200 à 400 € aller-retour", "Tana-Nosy Be : environ 300 € aller-retour en moyenne observée par les comparateurs."]
         - ["Voiture avec chauffeur", "40 à 60 € par jour hors carburant ; 70 à 120 € carburant compris", "Carburant et frais du chauffeur souvent inclus : à vérifier sur chaque devis."]
         - ["Hébergement simple", "15 à 35 € la chambre", ""]
         - ["Hébergement confort", "50 à 150 € la chambre", ""]
@@ -59,17 +59,25 @@ related:
   - preparer/sante
 
 sources:
-  - name: "Mada360 — Tarifs du visa 2026"
+  - name: "Mada360 : Tarifs du visa 2026"
     url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
-  - name: "Liligo — Prix moyen du vol Antananarivo–Nosy Be"
+  - name: "Liligo : Prix moyen du vol Antananarivo-Nosy Be"
     url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
-  - name: "L'Express de Madagascar — Hausse des droits d'entrée des parcs suspendue (novembre 2026)"
+  - name: "L'Express de Madagascar : Hausse des droits d'entrée des parcs suspendue (novembre 2026)"
     url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
-  - name: "KAYAK — Prix des vols Paris–Antananarivo"
+  - name: "KAYAK : Prix des vols Paris-Antananarivo"
     url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
 
 faq:
   - q: "Quel budget pour 15 jours à Madagascar ?"
-    a: "Comptez environ 1 600 à 2 000 € par personne en petit budget, 2 500 à 3 200 € en confort moyen et 4 000 € ou plus en confort, vol international compris. Les vols intérieurs et la voiture avec chauffeur font la plus grosse différence."
+    a: "Comptez environ 1 600 à 2 000 € par personne en petit budget, 2 500 à 3 200 € en confort moyen et 4 000 € ou plus en confort, vol international compris, pour un voyage à deux. Les vols intérieurs et la voiture avec chauffeur font la plus grosse différence. Ce sont des estimations : seul le devis de l'agence donne le prix réel."
   - q: "Faut-il emporter des euros ?"
-    a: "Oui, des euros en espèces sont pratiques pour le change sur place. Gardez-en une réserve en cas de distributeur hors service."
+    a: "Oui, des euros en espèces sont pratiques pour le change sur place, puisque l'ariary ne s'achète pas avant le départ. Gardez-en une réserve en cas de distributeur hors service, surtout avant de partir sur les pistes."
+  - q: "Quel est le plus gros poste de dépense ?"
+    a: "Les transports intérieurs. Les distances sont grandes et les routes lentes : vols intérieurs et voiture avec chauffeur représentent souvent la plus grosse part du budget. Un itinéraire moins chargé coûte moins cher et se vit mieux."
+  - q: "Peut-on payer par carte bancaire ?"
+    a: "Surtout dans les hôtels et les restaurants de bon niveau. Partout ailleurs, on paie en espèces. Les distributeurs se trouvent dans les villes, rarement en brousse : retirez avant de partir."
+  - q: "Faut-il prévoir des pourboires ?"
+    a: "Oui, ils sont d'usage pour les guides et les chauffeurs. Pensez à les inclure dans votre budget dès le départ. Votre agence peut vous indiquer ce qui se fait."
+  - q: "Quand partir pour payer moins cher ?"
+    a: "En mai-juin ou en septembre-octobre. La météo est aussi agréable qu'en juillet-août, mais il y a plus de disponibilités et souvent de meilleurs prix. En juillet-août, réservez plusieurs mois à l'avance."

@@ -1,0 +1,75 @@
+template: article
+name: "Le taxi-brousse en pratique"
+title: "Le taxi-brousse à Madagascar : mode d'emploi, prix et précautions"
+description: "Prendre le taxi-brousse à Madagascar : les gares routières, la réservation, les compagnies plus confortables, les bagages, les prix et les règles de sécurité à connaître."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+intro: "Le taxi-brousse est le transport des Malgaches. Ce sont des minibus ou des camionnettes aménagées qui relient les villes et les villages, au départ de gares routières souvent bruyantes et animées. C'est le moyen le moins cher de traverser l'île, et une bonne façon de partager le quotidien des voyageurs malgaches. C'est aussi le plus lent et le moins sûr."
+warning: "Ne voyagez jamais de nuit sur les routes nationales, même avec une compagnie réputée. Les ministères des Affaires étrangères le déconseillent fortement, en raison des accidents et des attaques."
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Où le prendre"
+    value: "À la gare routière, souvent près du marché"
+  - label: "Réserver"
+    value: "La veille pour les longs trajets"
+  - label: "Plus confortable"
+    value: "Les compagnies Cotisse ou Soatrans, sur les grands axes"
+  - label: "Départ"
+    value: "Quand le véhicule est plein, pas à heure fixe"
+  - label: "À éviter"
+    value: "Les trajets de nuit"
+
+sections:
+  - heading: "Comment ça marche"
+    photo: "preparer/securite"
+    caption: "Une route mouillée traverse un village. Sur les nationales, les taxis-brousse s'arrêtent souvent pour prendre ou déposer des passagers."
+    paragraphs:
+      - "Chaque ville a sa gare routière, parfois plusieurs selon la direction. À Tana, les départs vers le nord partent d'Ambodivona, ceux vers l'est d'Ampasampito, et ceux vers le sud, par la RN7, d'une gare au sud de la ville. Les taxis-brousse sont gérés par des coopératives : chacune a son guichet, ses véhicules et ses destinations."
+      - "En arrivant, vous serez entouré de rabatteurs qui vous demandent où vous allez. Restez calme, annoncez votre destination, et achetez votre billet au guichet de la coopérative, jamais à quelqu'un dans la rue. Le prix doit être écrit sur le ticket."
+      - "Le véhicule part quand il est plein. Il peut attendre une heure, parfois plus. En route, il s'arrête souvent, pour charger un sac de riz, déposer un passager ou manger dans une gargote."
+
+  - heading: "Réserver et choisir sa place"
+    paragraphs:
+      - "Pour un trajet de plusieurs heures, passez à la gare la veille pour réserver. Demandez une place à l'avant, à côté du chauffeur : elle coûte parfois un peu plus cher, mais on y a plus de place pour les jambes et une meilleure vue sur la route."
+      - "Sur les grands axes, comme Tana-Tamatave, Tana-Fianarantsoa, Tana-Majunga ou Tana-Diego, des compagnies comme Cotisse et Soatrans proposent des bus plus récents, avec des horaires fixes et parfois une classe plus confortable. Elles coûtent plus cher, mais restent bien moins chères qu'une voiture avec chauffeur. Leurs billets se réservent à l'avance, à la gare ou par téléphone."
+
+  - heading: "Les prix"
+    paragraphs:
+      - "Les tarifs sont fixés par les coopératives et augmentent avec le prix du carburant. En 2024, un Tuléar-Tana coûtait autour de 75 000 Ar dans un taxi-brousse classique. Les trajets courts coûtent quelques milliers d'ariary. Demandez le prix au guichet, et vérifiez qu'il correspond à celui payé par les passagers malgaches."
+
+  - heading: "Bagages et confort"
+    photo: "preparer/transports"
+    caption: "La piste de l'allée des Baobabs. Sur les pistes, les trajets en taxi-brousse peuvent durer bien plus longtemps que prévu."
+    bullets:
+      - "Les gros sacs voyagent sur le toit, sous une bâche. Mettez vos affaires dans un sac solide et fermé, et gardez avec vous passeport, argent, téléphone et médicaments."
+      - "Les sièges sont étroits et le véhicule est souvent bondé. Prévoyez des vêtements confortables, un pull pour les zones d'altitude et un foulard contre la poussière."
+      - "Emportez de l'eau, un peu à manger, du papier toilette et de la monnaie pour les arrêts."
+      - "Si vous êtes sujet au mal des transports, prenez vos précautions : les routes des Hautes Terres tournent beaucoup."
+
+  - heading: "Sécurité"
+    paragraphs:
+      - "Le taxi-brousse est pratique et convivial, mais l'état des véhicules et la conduite laissent parfois à désirer. Ne montez pas si le chauffeur semble ivre ou épuisé, ou si le véhicule est manifestement surchargé. Sur un trajet long, une compagnie réputée vaut le supplément."
+      - "Organisez vos étapes pour arriver avant la tombée de la nuit. Certains départs de nuit sont proposés pour gagner du temps : refusez-les. Un trajet qui finit tard oblige aussi à chercher un hôtel ou un taxi dans le noir."
+
+  - heading: "Quand préférer une autre solution"
+    bullets:
+      - "Si vous n'avez qu'une ou deux semaines : la voiture avec chauffeur ou l'avion font gagner des jours."
+      - "Pour les pistes de l'ouest et du nord-est : il faut un 4x4, et les taxis-brousse y sont rares et très lents."
+      - "En pleine saison des pluies, quand les routes peuvent être coupées pendant des heures."
+
+sources:
+  - name: "Le Routard : transports et déplacements à Madagascar"
+    url: "https://www.routard.com/guide/madagascar/945/transport.htm"
+  - name: "L'Express de Madagascar via AllAfrica : hausse des tarifs Toliara-Antananarivo"
+    url: "https://fr.allafrica.com/stories/202408270134.html"
+
+related:
+  - preparer/transports
+  - preparer/securite
+  - preparer/voyager-seul
+  - preparer/budget
