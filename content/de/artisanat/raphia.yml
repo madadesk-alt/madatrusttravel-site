@@ -1,0 +1,65 @@
+template: article
+name: "Raffia"
+title: "Raffia auf Madagaskar: Körbe, Hüte und wo man sie kauft"
+description: "Körbe, Hüte, Taschen und Matten: Raffia ist das verbreitetste Kunsthandwerk Madagaskars. Woher es kommt, wie es vorbereitet und geflochten wird, wo man es kauft und woran man ein schönes Stück erkennt."
+kicker: "Kunsthandwerk"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Kunsthandwerk"
+intro: "Raffia ist auf Madagaskar überall: Hüte, Körbe, Taschen, Tischsets, Matten, Puppen, Hausschuhe. Es stammt aus den Blättern einer Palme, die in den Feuchtgebieten der Insel wächst, und Madagaskar gehört zu den wichtigsten Erzeugern der Welt. Leicht, robust und hübsch gefärbt, ist es eines der Mitbringsel, die sich am leichtesten transportieren lassen. Hinter jedem Stück stecken Stunden Arbeit, fast immer die einer Frau."
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Herkunft"
+    value: "Fasern aus den jungen Blättern der Raffiapalme"
+  - label: "Wo sie wächst"
+    value: "Feuchtgebiete, vor allem im Nordwesten und Osten"
+  - label: "Wo kaufen"
+    value: "Kunsthandwerksmarkt La Digue in Tana, Märkte und Kooperativen in der Provinz"
+  - label: "Preis"
+    value: "Auf Märkten oft verhandelbar, in Kooperativen fest"
+  - label: "Transport"
+    value: "Leicht und unempfindlich, ideal für den Koffer"
+
+sections:
+  - heading: "Von der Palme zum Korb"
+    paragraphs:
+      - "Die Raffia ist eine Palme mit riesigen Blättern, die zu den längsten der Pflanzenwelt zählen. Man zieht die dünne Haut ab, die die noch gefalteten jungen Fiederblättchen bedeckt. Diese Streifen trocknen in der Sonne und werden dabei geschmeidig, hell und leicht glänzend."
+      - "Danach können sie mit natürlichen oder chemischen Farben gefärbt und geflochten, gehäkelt, bestickt oder am Webstuhl gewebt werden. Der Raffiastoff, Rabane genannt, dient für Taschen, Tischdecken, Vorhänge und früher für Kleidung. Bevor importierte Stoffe aufkamen, kleidete sich ein großer Teil der Madagassen in Raffia."
+      - "Die Frauen erledigen diese Arbeit zu Hause, oft in Gruppen und im Gespräch zwischen anderen Aufgaben. Ein großer Hut mit breiter Krempe kann mehrere Tage dauern, ein fein geflochtener Korb noch länger."
+  - heading: "Stile je nach Region"
+    paragraphs:
+      - "Je nach Region ändern sich die Stile. Im Hochland sieht man viele Hüte aus Stroh und Raffia, die man auf dem Markt wie auf dem Feld trägt. Bunte gemusterte Körbe werden vor allem in den Städten verkauft. An den Küsten dienen dicke Matten zum Schlafen, Sitzen oder zum Trocknen von Reis."
+      - "Madagassisches Raffia wird auch viel exportiert. Man findet es in Bastelabteilungen in Europa, und Modedesigner verwenden es für Taschen und Schuhe."
+  - heading: "Gut einkaufen"
+    paragraphs:
+      - "Der Kunsthandwerksmarkt La Digue an der Straße zum Flughafen in Tana vereint Dutzende Stände: praktisch am Ende der Reise. In der Provinz verkaufen Märkte und Frauenkooperativen oft günstiger, und das Geld geht direkter an die Kunsthandwerkerinnen. Mahajanga, Ambositra, Antsirabe und die Städte der Ostküste haben alle ihre Raffia-Verkäuferinnen."
+    bullets:
+      - "Achten Sie auf ein gleichmäßiges Geflecht und saubere Ränder: Ein schönes Stück hat keine abstehenden Fäden."
+      - "Fahren Sie mit der Hand in einen Korb: Innen sollte er so sorgfältig gearbeitet sein wie außen."
+      - "Handeln Sie mit einem Lächeln, ohne die Preise zu drücken: Die Arbeit ist aufwendig."
+      - "Legen Sie Hüte flach in den Koffer: Raffia nimmt bei Feuchtigkeit seine Form wieder an."
+
+tips:
+  - kind: bonplan
+    text: "Kaufen Sie Ihre Körbe bei einer Frauenkooperative in der Provinz: Die Preise sind oft angeschrieben, die Qualität oft besser, und Sie wissen, wem Ihr Geld zugutekommt."
+  - kind: avoid
+    text: "Alles in letzter Minute am Flughafen kaufen. Die Auswahl ist klein und die Preise viel höher als in der Stadt."
+
+faq:
+  - q: "Lässt sich Raffia leicht mitnehmen?"
+    a: "Ja. Es ist leicht, unempfindlich und macht beim Zoll für den Eigenbedarf keine Probleme. Hüte lassen sich flach unten in den Koffer legen: Raffia nimmt bei Feuchtigkeit oder nach einer Nacht an der Luft seine Form wieder an."
+  - q: "Wie pflegt man einen Gegenstand aus Raffia?"
+    a: "Mit einer weichen Bürste abstauben. Falls nötig, mit einem kaum feuchten Tuch abwischen und an der Luft trocknen lassen, fern von direkter Sonne, die die Farben ausbleicht. Nicht einweichen."
+  - q: "Wo findet man die größte Auswahl?"
+    a: "Auf dem Kunsthandwerksmarkt La Digue an der Straße zum Flughafen in Tana, mit Dutzenden Ständen. Für bessere Preise und originellere Stücke lohnen sich die Märkte in der Provinz und die Frauenkooperativen."
+  - q: "Muss man handeln?"
+    a: "Auf Märkten ja, mit einem Lächeln und ohne die Preise zu drücken: Hinter jedem Korb stecken Stunden Arbeit. In Kooperativen sind die Preise oft angeschrieben und nicht verhandelbar. Sie sind in der Regel schon fair."
+  - q: "Woran erkennt man ein schönes Stück?"
+    a: "Achten Sie auf ein gleichmäßiges Geflecht und saubere Ränder: Ein schönes Stück hat keine abstehenden Fäden. Fahren Sie mit der Hand in einen Korb, innen sollte er so sorgfältig sein wie außen. Die Farben sollten gleichmäßig sein."
+
+related:
+  - artisanat/soie
+  - artisanat/corne-de-zebu
+  - destinations/antananarivo
+  - preparer/valise
