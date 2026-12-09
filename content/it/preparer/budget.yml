@@ -19,7 +19,7 @@ facts:
     value: "Ariary (MGA)"
   - label: "Visto"
     value: "Da 30 a 50 € secondo la durata"
-  - label: "Volo Tana–Nosy Be"
+  - label: "Volo Tana-Nosy Be"
     value: "Circa 300-400 € andata e ritorno"
   - label: "Voce più pesante"
     value: "Trasporti interni"
@@ -31,7 +31,7 @@ sections:
       rows:
         - ["Volo internazionale", "750-1.400 € andata e ritorno da Parigi", "Secondo la stagione e la città di partenza."]
         - ["Visto", "Da 30 a 50 €", "Tariffe in vigore da febbraio 2026."]
-        - ["Volo interno", "200-400 € andata e ritorno", "Tana–Nosy Be: circa 300 € andata e ritorno, media osservata sui comparatori."]
+        - ["Volo interno", "200-400 € andata e ritorno", "Tana-Nosy Be: circa 300 € andata e ritorno, media osservata sui comparatori."]
         - ["Auto con autista", "40-60 € al giorno senza carburante; 70-120 € con carburante", "Carburante e spese dell'autista spesso inclusi: verificalo in ogni preventivo."]
         - ["Alloggio semplice", "15-35 € a camera", ""]
         - ["Alloggio confortevole", "50-150 € a camera", ""]
@@ -59,13 +59,13 @@ related:
   - preparer/sante
 
 sources:
-  - name: "Mada360 — Prezzi del visto 2026 (in francese)"
+  - name: "Mada360: Prezzi del visto 2026 (in francese)"
     url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
-  - name: "Liligo — Prezzo medio del volo Antananarivo–Nosy Be (in francese)"
+  - name: "Liligo: Prezzo medio del volo Antananarivo-Nosy Be (in francese)"
     url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
-  - name: "L'Express de Madagascar — Aumento dei biglietti dei parchi sospeso (novembre 2026, in francese)"
+  - name: "L'Express de Madagascar: Aumento dei biglietti dei parchi sospeso (novembre 2026, in francese)"
     url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
-  - name: "KAYAK — Prezzi dei voli Parigi–Antananarivo (in francese)"
+  - name: "KAYAK: Prezzi dei voli Parigi-Antananarivo (in francese)"
     url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
 
 faq:
