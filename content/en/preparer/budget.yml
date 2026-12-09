@@ -19,7 +19,7 @@ facts:
     value: "Ariary (MGA)"
   - label: "Visa"
     value: "$33 to $55 depending on length of stay (official prices €30 to €50)"
-  - label: "Tana–Nosy Be flight"
+  - label: "Tana-Nosy Be flight"
     value: "About $330 to $440 return"
   - label: "Biggest cost"
     value: "Domestic transport"
@@ -31,7 +31,7 @@ sections:
       rows:
         - ["International flight", "$820 to $1,550 return from Paris", "Depends on season and departure city."]
         - ["Visa", "$33 to $55", "Official prices of €30 to €50, in force since February 2026."]
-        - ["Domestic flight", "$220 to $440 return", "Tana–Nosy Be: about $330 return, average seen on comparison sites."]
+        - ["Domestic flight", "$220 to $440 return", "Tana-Nosy Be: about $330 return, average seen on comparison sites."]
         - ["Car with driver", "$45 to $65 a day without fuel; $75 to $130 with fuel", "Fuel and driver's costs often included: check each quote."]
         - ["Simple accommodation", "$16 to $40 per room", ""]
         - ["Comfortable accommodation", "$55 to $165 per room", ""]
@@ -59,13 +59,13 @@ related:
   - preparer/sante
 
 sources:
-  - name: "Mada360 — 2026 visa prices (in French)"
+  - name: "Mada360: 2026 visa prices (in French)"
     url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
-  - name: "Liligo — Average Antananarivo–Nosy Be flight price (in French)"
+  - name: "Liligo: Average Antananarivo-Nosy Be flight price (in French)"
     url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
-  - name: "L'Express de Madagascar — Park entry fee rise suspended (November 2026, in French)"
+  - name: "L'Express de Madagascar: Park entry fee rise suspended (November 2026, in French)"
     url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
-  - name: "KAYAK — Paris–Antananarivo flight prices (in French)"
+  - name: "KAYAK: Paris-Antananarivo flight prices (in French)"
     url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
 
 faq:
