@@ -1,0 +1,72 @@
+template: article
+name: "Tortues"
+title: "Les tortues de Madagascar : tortue radiée, angonoka et où les voir"
+description: "Madagascar abrite certaines des tortues les plus menacées du monde, dont la tortue radiée et l'angonoka. Les espèces, les menaces, les lieux où les observer et ce qu'il ne faut jamais acheter."
+kicker: "Faune et flore"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Faune et flore"
+intro: "La tortue radiée porte sur sa carapace des étoiles jaunes sur fond noir. On la croise encore dans la forêt épineuse du Sud, au bord des pistes. L'angonoka, elle, ne vit que dans une petite région du Nord-Ouest, et il n'en resterait que quelques dizaines d'adultes à l'état sauvage. Ces deux espèces et trois autres tortues de l'île sont classées en danger critique d'extinction. La principale menace vient du trafic d'animaux de compagnie."
+facts_title: "L'essentiel"
+facts:
+  - label: "Espèces terrestres"
+    value: "Tortue radiée, angonoka, tortue-araignée, tortue à queue plate"
+  - label: "Statut"
+    value: "Toutes en danger critique d'extinction (UICN)"
+  - label: "Où les voir"
+    value: "Forêt épineuse du Sud, village des Tortues près d'Ifaty, centre d'Ampijoroa à Ankarafantsika"
+  - label: "Protection"
+    value: "Annexe I de la CITES, commerce international interdit"
+  - label: "À ne jamais faire"
+    value: "En acheter une, même jeune, même sur un marché"
+
+sections:
+  - heading: "La tortue radiée, sokake"
+    paragraphs:
+      - "La tortue radiée vit dans l'extrême sud et le sud-ouest de l'île, dans la forêt épineuse et les fourrés secs. Les Malgaches l'appellent sokake. Elle peut vivre très vieille : Tu'i Malila, une tortue radiée offerte au roi des Tonga, serait morte à environ 188 ans."
+      - "Dans certaines régions, la tuer ou la manger est fady, ce qui l'a longtemps protégée. Mais les adultes sont vendus pour leur viande sur les marchés de Tuléar et de Fort-Dauphin, et les jeunes partent en contrebande vers l'Asie, où ils deviennent des animaux de compagnie."
+  - heading: "L'angonoka, la plus rare"
+    paragraphs:
+      - "L'angonoka, aussi appelée tortue à soc, vit uniquement dans la région de la baie de Baly, au nord-ouest. Elle doit son nom anglais de ploughshare à une écaille de son plastron qui ressemble à un soc de charrue. Un rapport de 2025 estime qu'il ne reste sans doute que quelques dizaines d'adultes dans la nature."
+      - "Le parc national de la baie de Baly a été créé en 1997 pour la protéger. Le centre d'Ampijoroa, dans le parc d'Ankarafantsika, élève des angonoka en captivité pour les relâcher. On peut le visiter et voir des jeunes tortues des deux grandes espèces."
+  - heading: "Les petites tortues"
+    paragraphs:
+      - "La tortue-araignée, Pyxis arachnoides, tient dans la main. Elle vit sur la côte sud-ouest, dans le sable de la forêt épineuse. La tortue à queue plate, ou kapidolo, ne vit que dans le Menabe, autour de Morondava. Toutes deux sont recherchées par les collectionneurs et classées en danger critique."
+      - "Madagascar compte aussi une tortue d'eau douce menacée, la rere, ou podocnémide de Madagascar, et des tortues marines qui pondent sur certaines plages du Nord et de l'Ouest."
+  - heading: "Où les observer"
+    photo: "destinations/tulear-ifaty"
+    caption: "La côte d'Ifaty, au nord de Tuléar. La forêt épineuse voisine abrite encore des tortues radiées."
+    paragraphs:
+      - "Près d'Ifaty, au nord de Tuléar, le village des Tortues recueille des tortues radiées et des tortues-araignées saisies aux trafiquants. La visite explique leur biologie et les efforts pour les relâcher. Dans le parc de Tsimanampetsotsa, plus au sud, on peut voir des tortues radiées en liberté."
+      - "Dans le Nord-Ouest, le centre d'Ampijoroa, à l'entrée du parc d'Ankarafantsika, montre les programmes d'élevage de l'angonoka. Ne comptez pas voir d'angonoka sauvage : leurs sites sont tenus secrets pour les protéger des braconniers."
+
+tips:
+  - kind: bonplan
+    text: "Si vous passez par Ifaty, réservez une heure pour le village des Tortues. Le droit d'entrée finance les soins aux animaux saisis, et les guides expliquent très bien le trafic."
+  - kind: avoid
+    text: "Acheter une tortue ou une carapace, même si on vous la présente comme élevée en captivité. C'est illégal, vous serez arrêté à l'aéroport, et chaque achat encourage le braconnage."
+
+faq:
+  - q: "Les tortues de Madagascar sont-elles protégées ?"
+    a: "Oui. Les tortues terrestres de l'île sont inscrites à l'annexe I de la CITES, qui interdit leur commerce international, et sont protégées par la loi malgache. Toutes sont classées en danger critique d'extinction."
+  - q: "Combien reste-t-il d'angonoka ?"
+    a: "Très peu. Un rapport de 2025 estime qu'il ne reste sans doute que quelques dizaines d'adultes à l'état sauvage, dans la région de la baie de Baly."
+  - q: "Où voir des tortues radiées ?"
+    a: "Au village des Tortues près d'Ifaty, qui recueille des animaux saisis, et en liberté dans la forêt épineuse du Sud, par exemple dans le parc de Tsimanampetsotsa."
+  - q: "Que faire si l'on me propose une tortue à vendre ?"
+    a: "Refusez et, si vous le pouvez, signalez-le à votre guide ou aux autorités du parc le plus proche. N'achetez pas pour « sauver » l'animal : cela paie le trafiquant."
+
+sources:
+  - name: "Wildlife Conservation Society, « A Slow and Steady Decline »"
+    url: "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/4626/A-Slow-and-Steady-Decline.aspx"
+  - name: "Mongabay, « New report warns 54% of turtles and tortoises are at risk of extinction », août 2025"
+    url: "https://news.mongabay.com/2025/08/new-report-warns-54-of-turtles-and-tortoises-are-at-risk-of-extinction/"
+
+related:
+  - destinations/tulear-ifaty
+  - destinations/ankarafantsika
+  - nature/foret-epineuse
+  - nature/especes-disparues
+  - culture/fady
+  - destinations/morondava

@@ -1,0 +1,72 @@
+template: article
+name: "Aye-aye"
+title: "L'aye-aye, le lémurien le plus étrange de Madagascar : où et comment le voir"
+description: "Doigt squelettique, dents de rongeur, oreilles de chauve-souris : l'aye-aye est le plus grand primate nocturne du monde. Comment il vit, pourquoi il fait peur et où l'observer de nuit."
+kicker: "Faune et flore"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Faune et flore"
+intro: "L'aye-aye a des yeux ronds et orange, de grandes oreilles nues, des dents qui poussent toute sa vie comme celles d'un rongeur, et un majeur long et fin comme une brindille. Avec ce doigt, il tapote l'écorce, écoute, puis creuse pour attraper les larves cachées dans le bois. C'est le plus grand primate nocturne du monde et le seul survivant de sa famille. Pour le voir, il faut sortir de nuit avec un guide, et être patient."
+facts_title: "L'essentiel"
+facts:
+  - label: "Nom scientifique"
+    value: "Daubentonia madagascariensis, seul membre vivant de sa famille"
+  - label: "Taille"
+    value: "Environ 40 cm, plus une queue touffue aussi longue"
+  - label: "Statut"
+    value: "En danger, selon l'UICN"
+  - label: "Activité"
+    value: "Nocturne, il dort le jour dans un nid de feuilles"
+  - label: "Où le voir"
+    value: "Nosy Mangabe, île aux Aye-aye à Mananara, Kianjavato, parfois Ranomafana"
+
+sections:
+  - heading: "Un doigt pour écouter le bois"
+    paragraphs:
+      - "L'aye-aye cherche sa nourriture en tapotant les branches avec son majeur. Il écoute le son pour repérer les galeries creusées par les larves, ronge le bois avec ses incisives, puis glisse le doigt dans le trou pour en sortir la proie."
+      - "Ailleurs dans le monde, ce sont les pics qui font ce travail. Madagascar n'en a pas. Il mange aussi des graines, des noix de ramy et la pulpe des noix de coco, qu'il perce avec ses dents."
+  - heading: "Un animal qui fait peur"
+    paragraphs:
+      - "Dans beaucoup de villages, l'aye-aye porte malheur. On raconte qu'il annonce une mort quand il pointe son long doigt vers quelqu'un. Selon les régions, il est fady de le toucher, de le tuer, ou au contraire on le tue dès qu'il s'approche des maisons. Ces croyances varient beaucoup d'un endroit à l'autre."
+      - "Ces croyances, la destruction des forêts et les conflits avec les cultivateurs, quand il s'attaque aux cocotiers, font de lui une espèce en danger. On l'a même cru éteint au milieu du XXe siècle."
+  - heading: "Nosy Mangabe et les autres sites"
+    photo: "destinations/maroantsetra"
+    caption: "La baie d'Antongil, près de Maroantsetra. Nosy Mangabe, l'île des aye-aye, est à une demi-heure de bateau."
+    paragraphs:
+      - "En 1966 et 1967, pour sauver l'espèce, on a relâché neuf aye-aye sur Nosy Mangabe, une île couverte de forêt dans la baie d'Antongil, au large de Maroantsetra. L'île reste l'un des meilleurs endroits pour en voir en liberté. Il faut y passer la nuit en camping : les visites de jour suffisent pour les autres lémuriens, pas pour lui."
+      - "Près de Mananara, plus au sud sur la même côte, l'île aux Aye-aye accueille des visiteurs pour des sorties de nuit. Plus au sud encore, la station de Kianjavato et, avec de la chance, le parc de Ranomafana permettent aussi de le croiser. Dans les forêts du continent, on repère souvent sa présence aux trous caractéristiques qu'il laisse dans le bois."
+  - heading: "Comment se passe une observation"
+    paragraphs:
+      - "La sortie commence à la tombée de la nuit, avec un guide local et une lampe frontale. L'aye-aye se déplace haut dans les arbres et ne reste pas longtemps au même endroit. Les guides connaissent les arbres où il vient manger, ce qui augmente beaucoup les chances."
+      - "Restez silencieux, n'éclairez pas l'animal en continu et ne l'éblouissez jamais en pleine face. Une lampe rouge le dérange moins. Une bonne observation dure souvent quelques minutes, le temps de le voir tapoter une branche avant qu'il disparaisse dans le feuillage."
+
+tips:
+  - kind: bonplan
+    text: "Pour Nosy Mangabe, réservez le bateau et le guide à Maroantsetra, emportez une tente ou louez-en une sur place, et prévoyez au moins une nuit sur l'île. Deux nuits doublent vos chances."
+  - kind: avoid
+    text: "Les sorties où l'on appâte l'aye-aye avec de la nourriture pour garantir la photo. Elles modifient son comportement. Demandez à votre guide comment il travaille avant de réserver."
+
+faq:
+  - q: "Pourquoi l'aye-aye est-il considéré comme un porte-malheur ?"
+    a: "Dans de nombreux villages, on croit qu'il annonce une mort, en particulier quand il pointe son long doigt vers quelqu'un. Ces croyances varient selon les régions, et elles contribuent à ce que l'animal soit chassé."
+  - q: "L'aye-aye est-il un lémurien ?"
+    a: "Oui. C'est un lémurien très particulier, seul membre vivant de sa famille, les Daubentoniidés. Ses dents qui poussent sans arrêt lui ont longtemps valu d'être pris pour un rongeur."
+  - q: "Où a-t-on le plus de chances de le voir ?"
+    a: "Sur Nosy Mangabe, au large de Maroantsetra, en passant la nuit sur l'île, et sur l'île aux Aye-aye près de Mananara. Kianjavato et Ranomafana sont d'autres options, avec moins de garanties."
+  - q: "Peut-on le photographier ?"
+    a: "Oui, mais avec une lumière douce et sans flash répété. Le guide vous dira jusqu'où vous pouvez éclairer l'animal sans le déranger."
+
+sources:
+  - name: "Lemur Conservation Network, fiche aye-aye"
+    url: "https://www.lemurconservationnetwork.org/wordpress/wp-content/uploads/2023/09/LCN-Aye-aye-LemurFactSheet.pdf"
+  - name: "Mongabay, « Seeking the world's strangest primate on a tropical island paradise », 2005"
+    url: "https://news.mongabay.com/2005/04/seeking-the-worlds-strangest-primate-on-a-tropical-island-paradise/"
+
+related:
+  - nature/lemuriens
+  - destinations/maroantsetra
+  - destinations/ranomafana
+  - destinations/masoala
+  - nature/especes-disparues
+  - culture/fady
