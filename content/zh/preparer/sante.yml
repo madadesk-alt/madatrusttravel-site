@@ -1,0 +1,70 @@
+template: article
+name: "健康与疟疾"
+title: "马达加斯加健康指南：疫苗、疟疾、预防措施 | MadaTrust"
+description: "推荐的疫苗、疟疾预防、饮水、狂犬病和保险：去马达加斯加旅行前要做的健康准备。"
+kicker: "行前准备"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "行前准备"
+    page: preparer
+verified_on: "[DATE]"
+verified_by: "[NAME / HEALTH PROFESSIONAL]"
+intro: "大多数旅行者去马达加斯加不需要强制接种疫苗，但有几项预防措施必不可少。全岛都有疟疾。请在出发前4至6周看医生或去旅行门诊。"
+warning: "本页提供的是一般性指导，不能代替医疗建议：只有医疗专业人员才能根据您的健康状况、年龄和行程调整疫苗和预防用药。"
+
+facts_title: "要点"
+facts:
+  - label: "强制疫苗"
+    value: "黄热病，仅在从风险国家前来时需要"
+  - label: "建议所有人接种"
+    value: "甲肝疫苗，以及补齐常规疫苗"
+  - label: "疟疾"
+    value: "全岛都有，尤其是沿海地区"
+  - label: "就诊时间"
+    value: "出发前4至6周"
+  - label: "保险"
+    value: "医疗救援和遣返必不可少"
+
+sections:
+  - heading: "疫苗"
+    paragraphs:
+      - "补齐常规疫苗（包括白喉、破伤风、脊髓灰质炎和麻疹）。巴斯德研究所还建议所有旅行者接种甲肝疫苗。"
+      - "根据旅行时长和类型，可能还会建议接种其他疫苗：伤寒、乙肝、狂犬病。由医生决定。"
+      - "只有9个月及以上、从黄热病流行国家前来（包括在此类国家中转超过12小时）的旅行者才需要黄热病疫苗接种证明。"
+  - heading: "疟疾"
+    paragraphs:
+      - "全国都有疟疾，沿海地区风险更高。传播疟疾的蚊子主要在黄昏到黎明之间叮咬。"
+      - "医生常会开预防用药：请问医生哪种适合您的行程。"
+    bullets:
+      - "从日落开始：穿浅色长袖长裤，使用适合热带地区的驱蚊剂。"
+      - "睡在浸过杀虫剂的蚊帐里（当地也能买到）。"
+      - "旅行期间或回国后几个月内出现任何发烧，都要尽快就医，并说明您去过马达加斯加。"
+  - heading: "饮水、饮食和小风险"
+    bullets:
+      - "喝密封的瓶装水或处理过的水，避免来源不明的冰块。"
+      - "在可靠的店家之外，避免吃生蔬菜和未削皮的水果。"
+      - "不要触摸动物，即使是习惯游客的狐猴。被咬伤或抓伤后立即就医：塔那那利佛的马达加斯加巴斯德研究所是首选，请在48小时内前往。"
+      - "带一个基本的急救包：消毒剂、创可贴、止泻药、口服补液盐、防晒霜。"
+  - heading: "当地医疗"
+    paragraphs:
+      - "高质量的医疗设施集中在塔那那利佛。在乡村，医疗点可能非常遥远。因此，涵盖医疗救援和遣返的保险必不可少。"
+
+tips:
+  - kind: bonplan
+    text: "在本国的出行预警服务登记，以便在旅途中收到健康和安全信息。"
+  - kind: avoid
+    text: "不买遣返保险就出行：从偏远地区紧急转运费用非常高。"
+
+related:
+  - preparer/visa
+  - preparer/meilleure-saison
+  - preparer/budget
+
+sources:
+  - name: "巴斯德研究所：马达加斯加国家信息（法语）"
+    url: "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar"
+  - name: "巴斯德研究所：旅行者健康建议（法语）"
+    url: "https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/conseils-sante-aux-voyageurs-avant-pendant-et-apres-le-sejour"
+  - name: "法国外交部：马达加斯加旅行建议（法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"

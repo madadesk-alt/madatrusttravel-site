@@ -1,0 +1,72 @@
+template: article
+name: "机票与交通"
+title: "前往马达加斯加及岛内交通：航班与公路"
+description: "飞往塔那那利佛的直飞和中转航班、国内航班、带司机的车、出租丛林车和船：在马达加斯加如何出行。"
+kicker: "行前准备"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "行前准备"
+    page: preparer
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "马达加斯加面积比法国还大，道路又慢。航班和出行方式决定了您的行程能实际安排几个停留点。"
+warning: "法国外交部强烈建议不要夜间在国道上行驶。请安排行程，在天黑前到达。"
+
+facts_title: "要点"
+facts:
+  - label: "主要机场"
+    value: "塔那那利佛伊瓦托机场（TNR）"
+  - label: "巴黎直飞"
+    value: "约10.5至11小时"
+  - label: "国家航空公司"
+    value: "马达加斯加航空（Air Madagascar，原Madagascar Airlines；2026年10月31日恢复旧名）"
+  - label: "岛内出行"
+    value: "推荐带司机的车，长距离乘国内航班"
+  - label: "避免"
+    value: "夜间行车"
+
+sections:
+  - heading: "如何前往马达加斯加"
+    paragraphs:
+      - "法航每周有几班从巴黎戴高乐机场直飞塔那那利佛，飞行10个多小时。法国海外航空（Corsair）也从巴黎奥利机场经留尼汪飞往塔那那利佛，每周约两班。"
+      - "中转一次的选择很多：法国南方航空经留尼汪、毛里求斯航空经毛里求斯、埃塞俄比亚航空经亚的斯亚贝巴、肯尼亚航空经内罗毕、土耳其航空经伊斯坦布尔，或阿联酋航空经迪拜。请比较总行程时间和转机，尤其是还要转乘国内航班时。"
+    bullets:
+      - "7至8月和圣诞假期是最繁忙的时期，请尽早预订。"
+      - "贵重物品请放在手提行李中：法国外交部报告伊瓦托机场有托运行李被盗的情况。"
+  - heading: "国内航班"
+    paragraphs:
+      - "国家航空公司马达加斯加航空（原Madagascar Airlines）运营从塔那出发的大部分国内航班，包括飞往诺西贝、迪耶戈-苏亚雷斯、圣玛丽岛、穆龙达瓦、图莱亚尔和多凡堡。它将从2026年10月31日起恢复旧名Air Madagascar。航班通常1至2小时，能省下一两天的车程。"
+      - "机队规模小：航班时刻常常变动，有时就在前一天。请始终留出余量，尤其是在国际航班之前在塔那住一晚。"
+  - heading: "公路出行"
+    paragraphs:
+      - "最舒适、最安全的选择是通过持证旅行社预订带司机的车：司机熟悉道路、土路状况和最佳停靠点。在西部和前往钦吉，四驱车必不可少。"
+      - "出租丛林车是一种合乘小巴，是马达加斯加人的出行方式：非常便宜，但很慢，常常超载，长途也不太安全。它适合有经验的旅行者短途乘坐。"
+    bullets:
+      - "留足时间：视路况，200公里可能要半天甚至更久。"
+      - "必须系安全带。"
+      - "雨季时有些土路无法通行：出发前请确认。"
+  - heading: "乘船"
+    paragraphs:
+      - "前往海岛（诺西贝、圣玛丽岛）和一些沿海地区要乘船。绝不要登上超载或没有救生衣的船，海况恶劣时请推迟行程。"
+
+tips:
+  - kind: bonplan
+    text: "第一次来，可以把一两趟国内航班和带司机的车结合起来：既能省下整天的时间，又不会错过沿途风景。"
+  - kind: avoid
+    text: "把国内航班和国际航班订在同一天：一次延误或时刻变动就足以让您错过回程航班。"
+
+related:
+  - itineraires
+  - preparer/securite
+  - preparer/meilleure-saison
+
+sources:
+  - name: "法国外交部：马达加斯加旅行建议（夜间行车、交通，法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "法国外交部：马达加斯加实用信息（伊瓦托机场行李，法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"
+  - name: "Air Journal：Madagascar Airlines恢复为Air Madagascar（2026年9月，法语）"
+    url: "https://www.air-journal.fr/2026-09-15-madagascar-airlines-redevient-air-madagascar-moroni-relancee-la-reunion-marseille-et-guangzhou-dans-le-viseur-5277496.html"
+  - name: "法航：飞往塔那那利佛的航班（法语）"
+    url: "https://wwws.airfrance.fr/fr-fr/vols-pour-antananarivo"

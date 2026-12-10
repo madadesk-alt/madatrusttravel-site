@@ -1,0 +1,72 @@
+template: article
+name: "马达加斯加蜜月旅行"
+title: "马达加斯加蜜月：去哪里、什么时候、如何安排"
+description: "规划马达加斯加蜜月：海岛和海滩、自然加海滩的组合、最佳季节、预算，以及时间不多时要避开的陷阱。"
+kicker: "行前准备"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "行前准备"
+    page: preparer
+intro: "如果您想要的不只是在泳池边待一周，马达加斯加很适合度蜜月。可以先在森林里和狐猴待上几天，再在一座几乎无人的小岛上结束旅程。不要什么都想去：两三站就够了，距离远时用飞机连接。"
+
+facts_title: "要点"
+facts:
+  - label: "理想时长"
+    value: "12至15天"
+  - label: "季节"
+    value: "5月至11月"
+  - label: "海岛"
+    value: "诺西贝及其小岛、圣玛丽岛、伊兰贾岛"
+  - label: "锦上添花"
+    value: "圣玛丽岛的鲸鱼，7月至9月"
+  - label: "避免"
+    value: "开车环游三周"
+
+sections:
+  - heading: "诺西贝及其小岛"
+    photo: "destinations/nosy-iranja"
+    caption: "伊兰贾岛的沙洲，退潮时连接两座小岛。"
+    paragraphs:
+      - "这是最简单的选择，有直飞或从塔那出发的短途转机。诺西贝的酒店选择很多，从小型海滩旅舍到高档住所都有。最美好的时刻常在岛的周边：在伊兰贾岛或察拉班吉纳这样的小岛上住一晚，在诺西塔尼凯利浮潜一天，日落时登上帕索山。"
+      - "岛上飘着依兰和香草的香气，因此被称为「香岛」。如果有一天空闲，可以去参观依兰蒸馏坊和安班贾一带的可可种植园。"
+
+  - heading: "更原生态的圣玛丽岛"
+    photo: "destinations/sainte-marie"
+    caption: "东海岸的海滩、独木舟和椰树。圣玛丽岛适合骑摩托车或自行车游览。"
+    paragraphs:
+      - "在东海岸，圣玛丽岛比诺西贝更安静，开发也更少。住在水边的小木屋，骑摩托车环岛，再乘独木舟去南边的纳特岛。7月至9月，座头鲸从海峡经过，就在海滩正前方。"
+      - "东海岸全年潮湿。观鲸季之外，预计会有几场阵雨，通常很短。"
+
+  - heading: "在海滩之前加入自然"
+    paragraphs:
+      - "很多夫妻先在本岛待三四天，最后在海边休息。几个建议："
+    bullets:
+      - "离塔那几小时的安达西贝，看大狐猴和夜游。"
+      - "日落时的猴面包树大道，然后是贝马拉哈钦吉，适合喜欢冒险的人。至少安排四天。"
+      - "前往圣玛丽岛之前，乘船游览塔马塔夫和海岸之间的潘加拉内斯运河。"
+      - "喜欢西南部阳光的，可以沿7号国道南下到伊萨卢，在伊法蒂或阿纳考收尾。"
+
+  - heading: "什么时候去"
+    paragraphs:
+      - "5月至11月，大部分海岛和公园都很干燥。7月和8月最受欢迎，价格也更高。9月、10月和11月初常常是很好的折中：温暖、海水美丽、人少。1月至3月是气旋季节：不想改日期的旅行最好避开。"
+
+  - heading: "预算与安排"
+    paragraphs:
+      - "预算因住宿不同差别很大。国内航班占比很重：确定路线前请查看时刻和价格，有些航线不是每天都飞。为节省时间，请让当地旅行社或酒店安排接送。"
+    bullets:
+      - "预订时说明是蜜月：很多酒店会安排小惊喜、海滩晚餐或位置更好的房间。"
+      - "回程航班前留一天空闲，尤其是从海岛返回时。"
+      - "记得防疟：海岛和沿海都是风险地区。"
+
+sources:
+  - name: "Fairmoove：诺西贝和圣玛丽岛之间的蜜月（法语）"
+    url: "https://www.fairmoove.fr/guide-voyage/madagascar/types-voyages/voyage-noces"
+  - name: "Evaneos：马达加斯加蜜月（法语）"
+    url: "https://www.evaneos.fr/madagascar/circuits-voyage-de-noces/"
+
+related:
+  - destinations/nosy-be
+  - destinations/sainte-marie
+  - destinations/nosy-iranja
+  - preparer/meilleure-saison

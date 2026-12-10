@@ -1,0 +1,97 @@
+template: article
+name: "几句马达加斯加语"
+title: "旅行用马达加斯加语：打招呼、道谢、问价"
+description: "旅行中最有用的马达加斯加语单词和句子，附读音：你好、谢谢、请、多少钱、数字，以及几个能逗人一笑的表达。"
+kicker: "行前准备"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "行前准备"
+    page: preparer
+intro: "马达加斯加语是全国通用的语言。城市、酒店和政府机关里仍说法语，但在乡下很多人只说马达加斯加语。没人指望您会说，但只要几个词就能改变别人对您的态度：一句salama或misaotra总能受到欢迎。"
+
+facts_title: "要点"
+facts:
+  - label: "你好"
+    value: "Salama 或 Manao ahoana"
+  - label: "谢谢"
+    value: "Misaotra（读作「米骚恰」）"
+  - label: "请、劳驾"
+    value: "Azafady"
+  - label: "再见"
+    value: "Veloma"
+  - label: "多少钱？"
+    value: "Ohatrinona?"
+
+sections:
+  - heading: "四条发音规则"
+    paragraphs:
+      - "马达加斯加语用拉丁字母书写，发音相当规则。记住四条规则就足以让人听懂。"
+    bullets:
+      - "o读作「乌」。Veloma听起来像「维卢马」。"
+      - "最后一个元音几乎听不见。Misaotra接近「米骚恰」，Salama接近「萨拉姆」。"
+      - "重音通常在倒数第二个音节：sa-LA-ma、ve-LO-ma。"
+      - "j接近「兹」的音，词尾的y读作i。"
+
+  - heading: "日常用语"
+    photo: "culture/kabary"
+    caption: "卡巴里上的一位演说者。在马达加斯加，演说艺术备受尊重。"
+    table:
+      head: ["中文", "马达加斯加语", "近似读音"]
+      rows:
+        - ["你好", "Salama", "萨拉姆"]
+        - ["你好，您好吗？", "Manao ahoana?", "马瑙·奥恩"]
+        - ["很好，谢谢", "Tsara fa misaotra", "察拉·法·米骚恰"]
+        - ["非常感谢", "Misaotra betsaka", "米骚恰·贝察克"]
+        - ["请、劳驾", "Azafady", "阿扎法迪"]
+        - ["对不起", "Miala tsiny", "米亚拉·钦"]
+        - ["是／不是", "Eny / Tsia", "埃恩／齐"]
+        - ["欢迎", "Tonga soa", "通加·苏阿"]
+        - ["再见", "Veloma", "维卢马"]
+        - ["回头见", "Mandra-pihaona", "曼德拉皮奥恩"]
+
+  - heading: "在市场和路上"
+    table:
+      head: ["中文", "马达加斯加语"]
+      rows:
+        - ["这个多少钱？", "Ohatrinona?"]
+        - ["太贵了", "Lafo loatra"]
+        - ["不用了，谢谢", "Tsia fa misaotra"]
+        - ["好吃", "Matsiro"]
+        - ["厕所在哪里？", "Aiza ny toilety?"]
+        - ["我听不懂", "Tsy azoko"]
+        - ["这里有什么法迪（禁忌）？", "Inona no fady eto?"]
+        - ["慢慢来，别着急", "Mora mora"]
+
+  - heading: "数到十"
+    paragraphs:
+      - "1：iray，2：roa，3：telo，4：efatra，5：dimy，6：enina，7：fito，8：valo，9：sivy，10：folo。"
+      - "价格用阿里亚里报，但有时也用价值只有五分之一的马达加斯加法郎。有疑问时，请对方把数字写下来。"
+
+  - heading: "几个能逗人一笑的词"
+    photo: "destinations/ambalavao"
+    caption: "安巴拉瓦附近的安加保护区。在村子里，一句简单的salama常常就能打开话匣子。"
+    bullets:
+      - "Mora mora：慢慢来，不慌不忙。您会经常听到，提醒人们这里不必匆忙。"
+      - "Vazaha：外国人，通常指白人。您经过时孩子们会喊出来，这不是骂人。"
+      - "Tsara be：非常好，太棒了。"
+      - "Mazotoa：祝您好胃口，也广泛用于祝人做事顺利。"
+      - "Tratry ny taona：新年快乐。1月1日前后和节日里会听到。"
+
+  - heading: "须知"
+    bullets:
+      - "马达加斯加语因地区而有差异。在北部，打招呼常说Mbola tsara，欢迎常说Karibo。"
+      - "对长者常用Tompoko以示尊敬，可以在问候之后加上。"
+      - "最初几天，一个写着这些词的小本子或一张截图很有帮助。"
+
+sources:
+  - name: "Evaneos：马达加斯加旅行救急词汇（法语）"
+    url: "https://www.evaneos.fr/madagascar/voyage/vocabulaire-de-survie/"
+  - name: "Omniglot：马达加斯加语实用短语（英语）"
+    url: "https://omniglot.com/language/phrases/malagasy.htm"
+
+related:
+  - culture/fady
+  - culture/kabary
+  - preparer/pourboires-marchandage
+  - preparer/voyager-seul

@@ -1,0 +1,69 @@
+template: article
+name: "预算"
+title: "马达加斯加旅行预算：要准备多少？ | MadaTrust"
+description: "机票、签证、带司机的车、住宿、餐饮、公园：马达加斯加旅行的主要开支和价格区间。"
+kicker: "行前准备"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "行前准备"
+    page: preparer
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "在当地，马达加斯加的消费仍然不高。真正花钱的是距离：国内航班和带司机的车往往占预算的大头。以下是需要准备的费用。"
+warning: "这些价格是区间，不是确切费率：它们因旅行社、季节、舒适程度和汇率（2026年底约4,500阿里亚里兑1美元）而异。这些区间是2026年12月根据机票比价网站、旅行者论坛和公开价格做出的估算。只有旅行社的报价才具有约束力。马达加斯加国家公园管理局曾宣布将公园门票翻倍，后于2026年11月暂停涨价：出发前请核实。"
+
+facts_title: "要点"
+facts:
+  - label: "货币"
+    value: "阿里亚里（MGA）"
+  - label: "签证"
+    value: "视停留时间33至55美元（官方价格30至50欧元）"
+  - label: "塔那-诺西贝航班"
+    value: "往返约330至440美元"
+  - label: "最大开支"
+    value: "国内交通"
+
+sections:
+  - heading: "主要开支"
+    table:
+      head: ["项目", "参考区间", "备注"]
+      rows:
+        - ["国际航班", "从巴黎往返820至1,550美元", "取决于季节和出发城市。"]
+        - ["签证", "33至55美元", "官方价格30至50欧元，自2026年2月起实行。"]
+        - ["国内航班", "往返220至440美元", "塔那-诺西贝：往返约330美元，为比价网站上的平均价。"]
+        - ["带司机的车", "不含油每天45至65美元；含油75至130美元", "燃油和司机费用常已包含：请逐份核对报价。"]
+        - ["简朴住宿", "每间16至40美元", ""]
+        - ["舒适住宿", "每间55至165美元", ""]
+        - ["餐饮", "当地小饭馆3至9美元，餐厅11至20美元", "当地小饭馆非常便宜。"]
+        - ["国家公园", "每天门票45,000至65,000阿里亚里（10至14美元），另加每条路线20,000至80,000阿里亚里的向导费", "公园内必须聘请当地向导。"]
+  - heading: "预算示例"
+    paragraphs:
+      - "15天，两人同行，每人含国际机票：经济型约1,750至2,200美元（简朴房间、出租丛林车、很少的国内航班）；中档2,700至3,500美元（带司机的车、一两趟国内航班、好酒店）；舒适型4,350至6,000美元（旅舍、多趟国内航班、私人游览）。这些只是估算：旅行社的报价才是真实价格。"
+  - heading: "当地用钱"
+    bullets:
+      - "出发前买不到阿里亚里：到达后在机场或城里兑换。"
+      - "取款机在城镇有，乡村很少。走土路前请先取好现金。"
+      - "银行卡主要在较好的酒店和餐厅可用。"
+      - "给向导和司机小费是惯例：请算进预算。"
+
+tips:
+  - kind: bonplan
+    text: "5至6月或9至10月出行：天气同样宜人，但空位更多，价格也常比7至8月好。"
+  - kind: avoid
+    text: "低估距离。过于紧凑的行程会在机票和路上的天数上花更多钱。"
+
+related:
+  - preparer/visa
+  - preparer/meilleure-saison
+  - preparer/sante
+
+sources:
+  - name: "Mada360：2026年签证价格（法语）"
+    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
+  - name: "Liligo：塔那那利佛-诺西贝航班平均价格（法语）"
+    url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
+  - name: "L'Express de Madagascar：公园门票涨价暂停（2026年11月，法语）"
+    url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
+  - name: "KAYAK：巴黎-塔那那利佛机票价格（法语）"
+    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"

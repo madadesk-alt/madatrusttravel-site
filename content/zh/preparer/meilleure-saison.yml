@@ -1,0 +1,68 @@
+template: article
+name: "最佳旅行时间"
+title: "什么时候去马达加斯加？各地区的季节 | MadaTrust"
+description: "旱季、雨季、气旋、鲸鱼：根据地区和您想做的事，选择去马达加斯加的最佳时间。"
+kicker: "行前准备"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "行前准备"
+    page: preparer
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "马达加斯加位于南半球，季节与中国相反。一般来说，旱季为4月至10月，雨季为11月至3月。但这座岛很大，各地区的气候差别很大。"
+warning: "主要在1月至3月，气旋可能袭击岛屿，切断公路和土路。2026年11月，法国外交部就一次非常强的厄尔尼诺事件发布了警告：请在出发前和旅途中关注官方预警。"
+
+facts_title: "要点"
+facts:
+  - label: "最佳时间"
+    value: "4至5月到10月（旱季）"
+  - label: "雨季"
+    value: "11月至3月"
+  - label: "气旋风险"
+    value: "主要在1月至3月"
+  - label: "旺季"
+    value: "7至8月：请尽早预订"
+  - label: "座头鲸"
+    value: "7月至9月，东海岸"
+
+sections:
+  - heading: "分地区"
+    table:
+      head: ["地区", "最佳时间", "须知"]
+      rows:
+        - ["高原（塔那、安齐拉贝、7号国道）", "5月至9月", "夜晚凉爽，6至8月甚至寒冷。"]
+        - ["西部（穆龙达瓦、钦吉）", "5月至10月", "雨季时土路常无法通行。"]
+        - ["南部（伊萨卢、图莱亚尔、伊法蒂）", "4月至11月", "最干燥的地区；南半球夏季非常炎热。"]
+        - ["东部（圣玛丽岛、安达西贝）", "9月至11月", "全年都可能下雨；6至8月有时雨大，1月至4月可能有气旋。"]
+        - ["北部（迪耶戈、诺西贝）", "5月至11月", "旱季时迪耶戈周边风很大。"]
+  - heading: "按季节"
+    paragraphs:
+      - "4月至6月：雨季结束，景色葱绿，游客少，气温宜人。非常好的时期，不过4月时西部有些土路可能仍难走。"
+      - "7月和8月：旺季。天气干燥，高原夜晚凉爽。欧洲假期让酒店爆满：请提前几个月预订。"
+      - "9月至11月：更暖和，大自然复苏，游客减少。观赏野生动物的绝佳时期。"
+      - "12月至3月：炎热潮湿，气旋季节。有些地区难以到达，但价格更低。"
+  - heading: "按兴趣"
+    bullets:
+      - "座头鲸：圣玛丽岛7月至9月，诺西贝周边可到10至11月。"
+      - "贝马拉哈钦吉：5月至10月，土路可通行时。"
+      - "伊萨卢和7号国道沿线徒步：4月至6月和9至10月，在酷热之前。"
+      - "西北部的海滩和潜水：4月至11月。"
+
+tips:
+  - kind: bonplan
+    text: "5月、6月、9月和10月常是天气、人流和价格之间的最佳平衡。"
+  - kind: avoid
+    text: "在雨季中期计划西部环线：通往钦吉的土路会无法通行。"
+
+related:
+  - destinations/nosy-be
+  - destinations/tsingy-de-bemaraha
+  - destinations/sainte-marie
+  - preparer/budget
+
+sources:
+  - name: "法国外交部：马达加斯加旅行建议（法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "法国外交部：厄尔尼诺预警，2026年11月（法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/phenomene-meteorologique-el-nino-appel-a-la-vigilance-51"

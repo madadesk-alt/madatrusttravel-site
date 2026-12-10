@@ -1,0 +1,69 @@
+template: article
+name: "签证与入境"
+title: "马达加斯加签证2026：价格、电子签证、护照 | MadaTrust"
+description: "签证要求、2026年2月以来的电子签证价格、护照规定、办理时间，以及入境马达加斯加时要避开的陷阱。"
+kicker: "行前准备"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "行前准备"
+    page: preparer
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "去马达加斯加旅游，即使只待几天也需要签证。可以出发前在网上申请（电子签证），也可以在机场办理落地签。价格自2026年2月起上涨。"
+warning: "只使用马达加斯加政府的官方门户。一些中介网站对同样的签证收费高得多。官方门户是 evisamada-mg.com。"
+
+facts_title: "要点"
+facts:
+  - label: "签证"
+    value: "所有旅游停留均需签证"
+  - label: "最长停留"
+    value: "90天"
+  - label: "电子签证价格"
+    value: "33美元（15天）至55美元（90天）；官方价格30至50欧元"
+  - label: "办理时间"
+    value: "48至72小时；至少在出发前7天申请"
+  - label: "护照"
+    value: "有效期至少6个月，并有空白页"
+
+sections:
+  - heading: "2026年2月以来的价格"
+    paragraphs:
+      - "马达加斯加政府于2026年2月16日调整了旅游签证价格。15天电子签证长期为10欧元（约11美元），现在为30欧元（约33美元）。下表列出以欧元定价的电子签证价格及其美元折算；机场柜台的价格见下文。"
+    table:
+      head: ["停留时间", "价格"]
+      rows:
+        - ["最多15天", "33美元（30欧元）"]
+        - ["16至30天", "38美元（35欧元）"]
+        - ["31至60天", "44美元（40欧元）"]
+        - ["61至90天", "55美元（50欧元）"]
+  - heading: "电子签证还是落地签？"
+    paragraphs:
+      - "电子签证在网上申请，可以省去在机场柜台排队。这是最简单的选择。"
+      - "国际机场（塔那那利佛、诺西贝）仍可办理最长60天的落地签。停留少于15天免签证费，但要缴纳10欧元（约11美元）的边检费。30天约35欧元（约38美元），60天约40欧元（约44美元）。到达时请预留时间，并准备好现金整数。"
+  - heading: "需要准备的文件"
+    bullets:
+      - "有效期至少6个月的护照。为保险起见，从回程日起算6个月，至少有两页空白页。"
+      - "回程或续程机票。"
+      - "申请电子签证需要：电子证件照和用于付款的银行卡。"
+      - "第一处住宿的地址。"
+  - heading: "延长停留"
+    paragraphs:
+      - "旅游签证既不能延长，也不能转换为长期签证。唯一的例外：为了总共达到90天，可以在塔那那利佛阿诺西的移民局申请额外30天（表格、住宿证明、2张证件照、80,000阿里亚里）。"
+
+tips:
+  - kind: bonplan
+    text: "出发前一到两周申请电子签证，并把打印件和护照放在一起。"
+  - kind: avoid
+    text: "收取服务费「帮忙」办理电子签证的网站。官方门户只收基本价格。"
+
+related:
+  - preparer/sante
+  - preparer/budget
+  - preparer/meilleure-saison
+
+sources:
+  - name: "法国外交部：马达加斯加入境与停留（2026年11月13日更新，法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour"
+  - name: "Mada360：马达加斯加签证2026，价格与电子签证（法语）"
+    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"

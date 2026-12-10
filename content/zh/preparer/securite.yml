@@ -1,0 +1,71 @@
+template: article
+name: "安全"
+title: "马达加斯加安全：官方建议和好习惯 | MadaTrust"
+description: "警戒级别、有风险的地区和情况、夜间行车、盗窃和骗局：在马达加斯加旅行的安全建议。"
+kicker: "行前准备"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "行前准备"
+    page: preparer
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+intro: "绝大多数马达加斯加之旅都很顺利，尤其是通过当地旅行社和司机安排的行程。几条简单的规则就能大大降低风险。本页汇总了官方建议；出发前请务必查看您本国政府最新的旅行建议。"
+warning: "根据法国外交部（2026年3月10日更新），全国处于「加强警惕」状态。形势可能变化：请在出发前和旅途中查看官方建议，并在您国家大使馆的出行预警服务登记。"
+
+facts_title: "要点"
+facts:
+  - label: "官方级别（法国）"
+    value: "全国加强警惕"
+  - label: "第一条规则"
+    value: "不要夜间在国道上行驶"
+  - label: "城市里"
+    value: "扒窃常见，尤其是在塔那"
+  - label: "偏远地区游览"
+    value: "始终通过旅行社或官方向导"
+  - label: "保险"
+    value: "医疗遣返保险必不可少"
+
+sections:
+  - heading: "官方建议"
+    paragraphs:
+      - "法国外交部将全国置于加强警惕状态。它建议不要在没有旅行社等支持的情况下独自前往偏远地区和地点，也不要进行任何非持证经营者组织的野外露营。"
+      - "2025年9月底的抗议活动导致政权更迭之后，外交部指出塔那和各省已恢复平静，同时建议旅行者保持关注，尤其是在9月25日周年纪念日前后。"
+  - heading: "在路上"
+    paragraphs:
+      - "强烈不建议夜间在国道上行驶：没有标志的障碍物、不开灯的车辆以及遭袭的风险。交通事故是该国的主要危险之一。与经验丰富的司机同行、以合理车速行驶是最好的保护。"
+  - heading: "城市与日常"
+    paragraphs:
+      - "在塔那和其他地方，小偷小摸针对游客：在人群中抢包和扒窃。法国外交部特别提到阿纳拉凯利市场、独立大道以及通往女王宫的台阶。"
+    bullets:
+      - "不要夜间步行；乘坐酒店推荐的出租车。"
+      - "手机、钱和证件不要外露，首饰和贵重物品留在酒店。"
+      - "乘飞机时贵重物品放在手提行李中：伊瓦托机场有托运行李被盗的报告。"
+      - "复印证件，分开保存或存在网上。"
+  - heading: "徒步、公园和游览"
+    paragraphs:
+      - "在国家公园，必须聘请当地向导，这也是一项安全措施。在迪耶戈-苏亚雷斯周边徒步，如琥珀山或法国人山，法国外交部要求游客始终聘请官方向导。"
+  - heading: "健康、电力和意外"
+    paragraphs:
+      - "马达加斯加经常停水停电：请确认住处有发电机或储水，并带上头灯。主要城镇之外，急救服务有限：涵盖医疗遣返的保险必不可少。"
+
+tips:
+  - kind: bonplan
+    text: "把旅行社、司机和大使馆的电话存进手机，并把行程告诉一位亲近的人。"
+  - kind: avoid
+    text: "在偏远地区独自徒步或不经持证经营者露营：这正是当局建议避免的。"
+
+related:
+  - preparer/sante
+  - preparer/transports
+  - preparer/visa
+
+sources:
+  - name: "法国外交部：马达加斯加安全（2026年3月10日更新，法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-securite"
+  - name: "法国外交部：马达加斯加最新消息（法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "法国外交部：马达加斯加实用信息（法语）"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"
+  - name: "法国驻马达加斯加大使馆：安全（法语）"
+    url: "https://mg.diplomatie.gouv.fr/securite-0"
