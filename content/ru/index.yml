@@ -1,0 +1,236 @@
+template: home
+title: "MadaTrust: практический гид по Мадагаскару"
+description: "Визы, здоровье, сезоны, бюджет, направления и маршруты по Мадагаскару с информацией, проверенной на месте. Расчёты от лицензированных местных агентств."
+
+hero:
+  kicker: "Практический гид по Красному острову"
+  title: "Мадагаскар"
+  search_placeholder: "Регион, парк, идея… (например, киты, Исалу)"
+  photo_note: "Настоящее фото скоро: Аллея баобабов"
+
+top:
+  title: "10 впечатлений, которые нельзя пропустить"
+  subtitle: "выбор редакции"
+  items:
+    - title: "Аллея баобабов"
+      page: destinations/morondava
+      text: "На закате, у Морондавы."
+    - title: "Цинги-де-Бемараха"
+      page: destinations/tsingy-de-bemaraha
+      text: "Верёвочные мосты и каменные леса."
+    - title: "Киты у Сент-Мари"
+      page: destinations/sainte-marie
+      text: "В сезон, на восточном побережье."
+    - title: "Песня индри"
+      page: destinations/andasibe
+      text: "На рассвете, в лесу Андасибе."
+    - title: "Острова вокруг Нуси-Бе"
+      page: destinations/nosy-be
+      text: "Комба, Таникели, Иранджа."
+    - title: "Каньоны Исалу"
+      page: destinations/isalo
+      text: "Походы и природные бассейны."
+    - title: "Трасса RN7"
+      text: "Великая классика, от Таны до Тулеара."
+    - title: "Изумрудное море"
+      page: destinations/diego-suarez
+      text: "Бирюзовая лагуна у Диего."
+    - title: "Раномафана"
+      text: "Дождевой лес и лемуры."
+    - title: "Рынки Таны"
+      text: "Первое знакомство с мадагаскарской жизнью."
+
+regions:
+  title: "Направления по регионам"
+  all_label: "Все направления"
+  items:
+  - name: "Север"
+    places:
+    - name: "Нуси-Бе"
+      page: "destinations/nosy-be"
+    - name: "Диего-Суарес"
+      page: "destinations/diego-suarez"
+    - name: "Анкарана"
+      page: "destinations/ankarana"
+    - name: "Нуси-Иранджа"
+      page: "destinations/nosy-iranja"
+    - name: "Янтарная гора"
+      page: "destinations/montagne-d-ambre"
+    - name: "Амбанджа и Самбирану"
+      page: "destinations/ambanja"
+    - name: "Самбава и Ванильный берег"
+      page: "destinations/sambava"
+    - name: "Маруджедзи"
+      page: "destinations/marojejy"
+  - name: "Северо-запад"
+    places:
+    - name: "Махадзанга"
+      page: "destinations/mahajanga"
+    - name: "Анкарафанцика"
+      page: "destinations/ankarafantsika"
+  - name: "Восток"
+    places:
+    - name: "Андасибе"
+      page: "destinations/andasibe"
+    - name: "Канал Пангалан"
+      page: "destinations/canal-des-pangalanes"
+    - name: "Сент-Мари"
+      page: "destinations/sainte-marie"
+    - name: "Масуала"
+      page: "destinations/masoala"
+    - name: "Манакара и поезд FCE"
+      page: "destinations/manakara"
+    - name: "Таматаве"
+      page: "destinations/tamatave"
+    - name: "Фульпуэнт и Махамбу"
+      page: "destinations/foulpointe-mahambo"
+    - name: "Маруанцетра и Нуси-Мангабе"
+      page: "destinations/maroantsetra"
+    - name: "Озеро Алаутра"
+      page: "destinations/lac-alaotra"
+  - name: "Запад"
+    places:
+    - name: "Морондава"
+      page: "destinations/morondava"
+    - name: "Цинги-де-Бемараха"
+      page: "destinations/tsingy-de-bemaraha"
+    - name: "Макай"
+      page: "destinations/makay"
+    - name: "Сплав по Цирибихине"
+      page: "destinations/tsiribihina"
+    - name: "Киринди-Митеа и Белу-сюр-Мер"
+      page: "destinations/kirindy-mitea"
+  - name: "Центральное плато"
+    places:
+    - name: "Антананариву"
+      page: "destinations/antananarivo"
+    - name: "Анцирабе"
+      page: "destinations/antsirabe"
+    - name: "Раномафана"
+      page: "destinations/ranomafana"
+    - name: "Амбалавау"
+      page: "destinations/ambalavao"
+    - name: "Ампефи и озеро Итаси"
+      page: "destinations/ampefy"
+    - name: "Андрингитра и Царанору"
+      page: "destinations/andringitra"
+    - name: "Амбуситра и край зафиманири"
+      page: "destinations/ambositra"
+    - name: "Фианаранцуа"
+      page: "destinations/fianarantsoa"
+    - name: "Трасса RN7"
+      page: "itineraires/10-jours"
+  - name: "Юг"
+    places:
+    - name: "Исалу"
+      page: "destinations/isalo"
+    - name: "Тулеар и Ифати"
+      page: "destinations/tulear-ifaty"
+    - name: "Форт-Дофин"
+      page: "destinations/fort-dauphin"
+    - name: "Анакау и Нуси-Ве"
+      page: "destinations/anakao"
+    - name: "Беренти"
+      page: "destinations/berenty"
+    - name: "Зомбице-Вухибазиа"
+      page: "destinations/zombitse"
+
+prep:
+  title: "Перед поездкой"
+  items:
+    - title: "Визы и въезд"
+      page: preparer/visa
+      verified: "[DATE]"
+    - title: "Здоровье и малярия"
+      page: preparer/sante
+      verified: "[DATE]"
+    - title: "Лучшее время для поездки"
+      page: preparer/meilleure-saison
+    - title: "Бюджет"
+      page: preparer/budget
+      verified: "[DATE]"
+    - title: "Перелёты и транспорт"
+      page: preparer/transports
+    - title: "Безопасность"
+      page: preparer/securite
+      verified: "[DATE]"
+
+favourites:
+  title: "Наши любимые места"
+  items:
+    - name: "Нуси-Бе"
+      page: destinations/nosy-be
+      text: "Окрестные острова, дайвинг и закат с горы Пассо. Обратная сторона: самое туристическое место страны с соответствующими ценами."
+    - name: "Исалу"
+      page: destinations/isalo
+      text: "Каньоны, природные бассейны и кошачьи лемуры на тропах. Выходите рано: жара и отсутствие тени на плато быстро дают о себе знать."
+    - name: "Сент-Мари"
+      page: destinations/sainte-marie
+      text: "Киты с июля по сентябрь и остров Натт без машин. Погода меняется быстро, а добраться можно самолётом или морем."
+    - name: "Цинги-де-Бемараха"
+      page: destinations/tsingy-de-bemaraha
+      text: "Подвесные мосты над лесом известняковых пиков. Дорога занимает долгий день по грунтовке и возможна только в сухой сезон."
+    - name: "Андасибе"
+      page: destinations/andasibe
+      text: "Песня индри на рассвете, в нескольких часах от Таны. Будьте готовы к дождю и людным тропам в высокий сезон."
+    - name: "Морондава"
+      page: destinations/morondava
+      text: "Аллея баобабов на рассвете и закате и лес Киринди. А ещё пыльная отправная точка для поездки к Цинги."
+
+discover:
+  title: "Культура, природа и ремёсла"
+  subtitle: "Что вы увидите, переживёте и увезёте с собой"
+  blocks:
+    - title: "Культура"
+      text: "Обычаи, которые определяют семейную жизнь, от помолвки до гробниц."
+      items:
+        - { page: culture/famadihana, size: 3 }
+        - { page: culture/vodiondry, size: 2 }
+        - { page: culture/circoncision, size: 2 }
+        - { page: culture/fady, size: 3 }
+        - { page: culture/kabary, size: 1 }
+        - { page: culture/hira-gasy, size: 2 }
+        - { page: culture/savika, size: 2 }
+        - { page: culture/fitampoha, size: 2 }
+        - { page: culture/zebu, size: 2 }
+        - { page: culture/tombeaux, size: 1 }
+        - { page: culture/cuisine, size: 3 }
+        - { page: culture/fetes, size: 2 }
+        - { page: culture/fruits, size: 1 }
+    - title: "Животные и растения"
+      text: "Животные и растения, которых больше нигде не увидеть, и где их найти."
+      items:
+        - { page: nature/lemuriens, size: 3 }
+        - { page: nature/baobabs, size: 3 }
+        - { page: nature/cameleons, size: 2 }
+        - { page: nature/baleines, size: 2 }
+        - { page: nature/fossa, size: 1 }
+        - { page: nature/ravinala, size: 1 }
+        - { page: nature/orchidees, size: 2 }
+        - { page: nature/aye-aye, size: 2 }
+        - { page: nature/especes-disparues, size: 2 }
+        - { page: nature/tortues, size: 1 }
+        - { page: nature/oiseaux, size: 1 }
+        - { page: nature/geckos-serpents, size: 2 }
+        - { page: nature/foret-epineuse, size: 2 }
+        - { page: nature/palmiers, size: 1 }
+        - { page: nature/orchidees-saison, size: 1 }
+        - { page: nature/plantes-medicinales, size: 2 }
+        - { page: nature/epices, size: 2 }
+    - title: "Ремёсла"
+      text: "Мастерские, которые стоит посетить, что в них делают и что можно увезти без проблем на таможне."
+      items:
+        - { page: artisanat/papier-antemoro, size: 3 }
+        - { page: artisanat/bois-zafimaniry, size: 2 }
+        - { page: artisanat/soie, size: 2 }
+        - { page: artisanat/raphia, size: 1 }
+        - { page: artisanat/corne-de-zebu, size: 2 }
+        - { page: artisanat/metal-recycle, size: 1 }
+
+tips:
+  - kind: bonplan
+    text: "Езжайте в мае-июне или сентябре-октябре, а не в июле-августе: это всё ещё сухой сезон, но в парках спокойнее, жильё легче забронировать, часто по лучшим ценам. Если летите внутренним рейсом, оставьте запасной день перед вылетом домой: расписание часто меняется."
+  - kind: avoid
+    text: "Недооценивать время в пути: дороги медленные, а некоторые грунтовки в сезон дождей становятся непроходимыми. Оставляйте большой запас между остановками и избегайте долгих переездов накануне или в день вылета."
+  - kind: fady
+    text: "Фади являются местными запретами, которые меняются от деревни к деревне: еда, жест, священное место, куда нельзя входить. Прежде чем посетить место, подойти к гробнице или искупаться в озере, спросите гида и соблюдайте ответ, даже если никто не смотрит."
