@@ -1,0 +1,62 @@
+template: article
+kicker: 文化
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 文化
+name: 慢慢来
+title: Mora mora：马达加斯加人的时间观
+description: “Mora mora”，慢慢来：这句话说出了马达加斯加人怎样看待时间、fihavanana和尊重长辈，以及怎样顺着这种节奏旅行，而不是与之对抗。
+intro: 来到这里的头几天就会听到：“mora mora”，慢慢来，别着急。赶时间的旅行者有时把它当成拖延的借口。但它首先是一种生活方式，把人际关系放在钟表之前，把耐心放在效率之前。理解这种节奏，旅行会愉快得多。
+facts_title: 要点
+facts:
+- label: Mora mora
+  value: 慢慢来，别着急
+- label: Fihavanana
+  value: 亲人、邻居和村庄之间的互助纽带
+- label: 实际上
+  value: 时间只是参考，讨论很长
+- label: 关键
+  value: 留出余地，永远不要发火
+sections:
+- heading: 一种生活方式
+  photo: culture/zebu
+  caption: 安巴拉瓦附近，牧人赶着瘤牛缓缓前行。
+  paragraphs:
+  - Mora mora并不意味着懒惰。在一个道路漫长、天气难测、资源有限的国家，慢慢走往往是最稳妥的到达方式。丛林出租车坐满了才出发，火生好了才做饭，人到齐了才开会。
+  - 这种节奏也体现在语言里。约好“九点”，可能意思是上午某个时候。以“mbola”（还）开头的回答，往往意味着不会马上实现。
+- heading: Fihavanana与人际关系
+  paragraphs:
+  - 马达加斯加文化建立在fihavanana之上，即联结家庭、邻居和村庄的纽带。它比很多事情都重要，包括时间安排。人们会花时间打招呼、问候近况、倾听。公开冲突被人看不起：大家更愿意绕开、缓和、等待。
+  - 尊重长辈和祖先也很重要。重要的决定常常由全家一起做出，在大家轮流发言的演说kabary之后。这需要时间。
+- heading: 顺着这种节奏旅行
+  paragraphs:
+  - 每天都留出余地，偶尔安排一天空闲。如果出发推迟了，就趁机和司机聊天或看看市场。保持冷静的旅行者，几乎总比发火的人得到更多，也更快。
+  - 提高嗓门或表现出不耐烦，会让您和对方都丢面子。一个微笑、一个温和的问题和一点耐心，能解决大多数情况。
+  bullets:
+  - 估算路程时间要宽裕，绝不要卡得太紧。
+  - 先打招呼，再提要求。
+  - 没有得到明确回答的问题，换个说法再问。
+  - 永远保持冷静。
+tips:
+- kind: bonplan
+  text: 出发迟迟不走时，请司机教您三个马达加斯加语单词。时间过得更快，您还会多一个新朋友。
+- kind: avoid
+  text: 在长途路程之后紧接着安排紧凑的转乘、航班或重要约会。
+faq:
+- q: “mora mora”是什么意思？
+  a: 慢慢来，别着急。这句话概括了一种把人际关系和谨慎放在钟表之前的时间观。
+- q: 什么是fihavanana？
+  a: 联结家庭、邻居和村庄的互助与和睦纽带。它是马达加斯加文化的核心价值之一。
+- q: 在马达加斯加怎样应对延误？
+  a: 在行程中留出余地，保持冷静，利用等待的时间聊天。发火几乎总会让事情更糟。
+sources:
+- name: 维基百科：fihavanana（法语）
+  url: https://fr.wikipedia.org/wiki/Fihavanana
+- name: 维基百科：马达加斯加文化（法语）
+  url: https://fr.wikipedia.org/wiki/Culture_de_Madagascar
+related:
+- culture/kabary
+- culture/fady
+- preparer/temps-de-trajet
+- preparer/taxi-brousse
