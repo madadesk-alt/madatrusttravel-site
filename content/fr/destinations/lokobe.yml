@@ -1,0 +1,64 @@
+template: "destination"
+name: "Lokobe"
+title: "Parc national de Lokobe : la dernière forêt primaire de Nosy Be | MadaTrust"
+description: "Guide pratique de Lokobe : lémuriens noirs, caméléon panthère de Nosy Be, accès en pirogue depuis Ambatozavavy, visite guidée de la forêt."
+favourite: false
+photo_note: "Photo réelle à fournir : pirogue vers Lokobe"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Lokobe au meilleur prix"
+verdict: "Le dernier grand morceau de forêt primaire de Nosy Be, au sud-est de l'île. Réserve depuis 1927 et parc national depuis 2011, Lokobe abrite le lémurien noir, le lépilémur de Nosy Be et le caméléon panthère aux couleurs vives. On y arrive en pirogue depuis le village d'Ambatozavavy, puis on marche quelques heures avec un guide. C'est une sortie facile depuis les hôtels de Nosy Be, qui change des plages. La visite se fait en général à la demi-journée, déjeuner au village compris."
+likes:
+- "L'arrivée en pirogue le long de la côte"
+- "Le caméléon panthère, souvent facile à repérer"
+dislikes:
+- "Une forêt petite, qu'on parcourt en quelques heures"
+- "Chaleur et humidité, surtout en fin de matinée"
+sights:
+- name: "La forêt et ses lémuriens"
+  must: true
+  text: "Des sentiers guidés dans la forêt primaire, à la recherche des lémuriens noirs et des lépilémurs."
+- name: "La traversée en pirogue"
+  text: "D'Ambatozavavy au village d'Ampasipohy, à la pagaie le long de la mangrove."
+- name: "Le village d'Ampasipohy"
+  text: "Le point de départ des marches, où l'on déjeune souvent chez l'habitant."
+tips:
+- kind: "bonplan"
+  text: "Partez le matin : les animaux sont plus actifs et la chaleur moins forte dans la forêt."
+- kind: "avoid"
+  text: "Venir en sandales. Les sentiers sont humides et racineux : prenez des chaussures fermées."
+getting_there:
+- how: "Depuis Hell-Ville"
+  text: "en voiture jusqu'au village d'Ambatozavavy, puis en pirogue jusqu'à Ampasipohy."
+- how: "Depuis les plages de l'ouest"
+  text: "en taxi jusqu'à Ambatozavavy, ou en bateau en faisant le tour par la côte."
+facts:
+- label: "Combien de jours"
+  value: "Une demi-journée"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "Voiture puis pirogue"
+related:
+- "destinations/nosy-be"
+- "destinations/nosy-komba"
+faq:
+- q: "Que voit-on à Lokobe ?"
+  a: "Surtout le lémurien noir, dont seuls les mâles sont noirs, les femelles étant brun roux, et le lépilémur de Nosy Be, qui dort le jour dans les arbres creux. Le caméléon panthère de Nosy Be, turquoise et rouge, est la vedette des reptiles. On croise aussi des boas et de nombreux oiseaux."
+- q: "Comment aller à Lokobe ?"
+  a: "On rejoint en voiture le village d'Ambatozavavy, puis une pirogue à pagaie longe la côte et la mangrove jusqu'au village d'Ampasipohy, d'où partent les marches. La traversée peut durer jusqu'à une heure. La plupart des hôtels de Nosy Be organisent la sortie."
+- q: "Faut-il un guide ?"
+  a: "Oui. La visite du parc se fait avec un guide local, qui connaît les sentiers et repère les animaux. C'est aussi l'une des sources de revenus des villages voisins."
+- q: "Lokobe ou Nosy Komba pour les lémuriens ?"
+  a: "À Nosy Komba, les lémuriens noirs sont habitués et viennent tout près. À Lokobe, ils sont sauvages et il faut les chercher dans la forêt. Lokobe plaira à ceux qui veulent une vraie balade en forêt, Nosy Komba à ceux qui veulent les voir à coup sûr."
+sources:
+- name: "Wikipédia : parc national de Lokobe"
+  url: "https://en.wikipedia.org/wiki/Lokobe_National_Park"
+- name: "Lonely Planet : parc national de Lokobe"
+  url: "https://www.lonelyplanet.com/pois/1526261"

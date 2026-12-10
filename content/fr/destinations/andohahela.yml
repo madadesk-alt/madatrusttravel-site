@@ -1,0 +1,64 @@
+template: "destination"
+name: "Andohahela"
+title: "Parc national d'Andohahela : forêt humide et forêt épineuse côte à côte | MadaTrust"
+description: "Guide pratique d'Andohahela : forêt humide de Malio, forêt épineuse d'Ihazofotsy, palmier triangle de Tsimelahy, lémuriens, accès depuis Fort-Dauphin."
+favourite: false
+photo_note: "Photo réelle à fournir : palmiers triangle à Tsimelahy"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Andohahela au meilleur prix"
+verdict: "Un grand parc national au nord-ouest de Fort-Dauphin, qui réunit deux mondes opposés à quelques dizaines de kilomètres d'écart. À l'est, la forêt humide de Malio couvre les montagnes de l'Anosy. À l'ouest, la forêt épineuse d'Ihazofotsy ressemble au Grand Sud. Entre les deux, la vallée de Tsimelahy abrite le palmier triangle, qui ne pousse à l'état sauvage nulle part ailleurs. La forêt humide est inscrite au patrimoine mondial de l'Unesco depuis 2007. On visite un ou plusieurs secteurs depuis Fort-Dauphin, en une ou deux journées."
+likes:
+- "Deux forêts très différentes dans un seul parc"
+- "Le palmier triangle, qu'on ne voit qu'ici"
+dislikes:
+- "Des secteurs éloignés les uns des autres"
+- "Des infrastructures simples, peu de visiteurs"
+sights:
+- name: "Malio, la forêt humide"
+  must: true
+  text: "Fougères arborescentes, orchidées, cascades et lémuriens dans les montagnes de l'Anosy."
+- name: "Tsimelahy et le palmier triangle"
+  text: "Une forêt de transition le long d'une rivière, avec ses palmiers triangle."
+- name: "Ihazofotsy, la forêt épineuse"
+  text: "Didiéréacées, pachypodiums, propithèques de Verreaux et makis."
+tips:
+- kind: "bonplan"
+  text: "Choisissez un secteur par journée : Malio pour la forêt humide, Tsimelahy et Ihazofotsy pour la forêt sèche."
+- kind: "avoid"
+  text: "Venir sans guide réservé. Organisez la visite avec Madagascar National Parks ou une agence de Fort-Dauphin."
+getting_there:
+- how: "Depuis Fort-Dauphin"
+  text: "par la route puis des pistes, environ 40 km jusqu'aux premiers secteurs."
+- how: "Vers Berenty"
+  text: "les secteurs ouest sont sur le chemin de Berenty et de la forêt épineuse."
+facts:
+- label: "Combien de jours"
+  value: "1 à 2 jours depuis Fort-Dauphin"
+- label: "Meilleure période"
+  value: "Juin à octobre"
+- label: "Accès"
+  value: "Route et piste depuis Fort-Dauphin"
+related:
+- "destinations/fort-dauphin"
+- "destinations/berenty"
+faq:
+- q: "Pourquoi Andohahela est-il unique ?"
+  a: "C'est le seul parc de Madagascar qui réunit la forêt humide de l'est et la forêt épineuse du sud, avec une zone de transition entre les deux. Les montagnes de l'Anosy arrêtent les pluies : d'un côté il tombe beaucoup d'eau, de l'autre très peu."
+- q: "Qu'est-ce que le palmier triangle ?"
+  a: "Un palmier dont les feuilles partent du tronc sur trois côtés, ce qui lui donne une forme de triangle vu d'en haut. Il ne pousse à l'état sauvage que dans la région d'Andohahela, notamment dans le secteur de Tsimelahy."
+- q: "Quels lémuriens voit-on ?"
+  a: "Le parc compte une douzaine d'espèces. Dans la forêt sèche, les makis et les propithèques de Verreaux. Dans la forêt humide, des lémurs bruns et des espèces nocturnes."
+- q: "Quelle est la meilleure période ?"
+  a: "De juin à octobre, pendant la saison la plus sèche. Les pistes sont plus faciles et les sentiers moins glissants dans la forêt humide."
+sources:
+- name: "Wikipédia : parc national d'Andohahela"
+  url: "https://en.wikipedia-on-ipfs.org/wiki/Andohahela_National_Park"
+- name: "Madagascar National Parks : Andohahela"
+  url: "https://parcs-madagascar.com/en/parc/andohahela-2/"

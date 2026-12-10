@@ -1,0 +1,64 @@
+template: "destination"
+name: "Ambatolampy"
+title: "Ambatolampy : les fonderies d'aluminium de la RN7 | MadaTrust"
+description: "Guide pratique d'Ambatolampy : ateliers de marmites en aluminium recyclé, forêt de Manjakatompo et massif de l'Ankaratra, étape sur la RN7 entre Tana et Antsirabe."
+favourite: false
+photo_note: "Photo réelle à fournir : fonderie de marmites à Ambatolampy"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Ambatolampy au meilleur prix"
+verdict: "Une petite ville des Hautes Terres à environ 70 km au sud d'Antananarivo, sur la RN7. Presque toutes les marmites en aluminium de Madagascar sortent de ses fonderies, où l'on fond des métaux de récupération pour les couler dans des moules de sable. La visite d'un atelier est la halte classique entre Tana et Antsirabe. Autour, le massif de l'Ankaratra et la forêt de Manjakatompo offrent de belles balades au frais. À plus de 1 600 m d'altitude, Ambatolampy est l'une des villes les plus fraîches du pays."
+likes:
+- "Voir couler une marmite en quelques minutes"
+- "Une halte utile sur la longue route de la RN7"
+dislikes:
+- "Des ateliers chauds, sans protection pour les ouvriers"
+- "Des nuits froides en hiver austral"
+sights:
+- name: "Les fonderies d'aluminium"
+  must: true
+  text: "Des ateliers familiaux où l'on coule marmites, cuillères et petites figurines."
+- name: "La forêt de Manjakatompo"
+  text: "Une forêt de montagne au pied de l'Ankaratra, avec des sentiers et des cascades."
+- name: "Le marché et la campagne"
+  text: "Rizières, maisons de brique et marché, au cœur du Vakinankaratra."
+tips:
+- kind: "bonplan"
+  text: "Achetez une petite marmite ou des couverts directement à l'atelier : c'est un souvenir utile, solide et bon marché."
+- kind: "avoid"
+  text: "Photographier les ouvriers sans demander. Laissez un pourboire à l'atelier après la démonstration."
+getting_there:
+- how: "Depuis Antananarivo"
+  text: "par la RN7 vers le sud, environ 70 km et deux heures de route."
+- how: "Depuis Antsirabe"
+  text: "par la RN7 vers le nord, environ une heure et demie."
+facts:
+- label: "Combien de jours"
+  value: "Une halte, ou une nuit"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "Sur la RN7"
+related:
+- "destinations/antsirabe"
+- "destinations/antananarivo"
+faq:
+- q: "Comment fabrique-t-on les marmites d'Ambatolampy ?"
+  a: "Les ouvriers récupèrent des déchets d'aluminium, les font fondre dans un four, puis versent le métal dans un moule de sable tassé autour d'un modèle. En moins d'une minute, le métal se solidifie. On démoule, on ébarbe, on polit, et la marmite est prête."
+- q: "Peut-on visiter une fonderie ?"
+  a: "Oui. Plusieurs ateliers familiaux, le long de la RN7, accueillent les visiteurs pour une démonstration. La visite est courte et gratuite dans la plupart des cas, mais un pourboire ou un achat est apprécié."
+- q: "Faut-il dormir à Ambatolampy ?"
+  a: "Ce n'est pas nécessaire : la plupart des voyageurs s'y arrêtent une heure ou deux entre Tana et Antsirabe. Une nuit permet de randonner dans la forêt de Manjakatompo ou sur les pentes de l'Ankaratra."
+- q: "Fait-il froid à Ambatolampy ?"
+  a: "Oui, surtout de juin à août. La ville est à plus de 1 600 m d'altitude et les nuits sont fraîches. Prévoyez une polaire et une veste chaude."
+sources:
+- name: "Wikipédia : Ambatolampy"
+  url: "https://en.wikipedia.org/wiki/Ambatolampy"
+- name: "Madamagazine : les fonderies d'aluminium d'Ambatolampy"
+  url: "https://www.madamagazine.com/en/?p=1281"

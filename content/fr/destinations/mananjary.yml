@@ -1,0 +1,64 @@
+template: "destination"
+name: "Mananjary"
+title: "Mananjary : canal des Pangalanes et côte sud-est | MadaTrust"
+description: "Guide pratique de Mananjary : ville du canal des Pangalanes, pays antambahoaka et fête du Sambatra, accès par la route depuis Ranomafana et Fianarantsoa."
+favourite: false
+photo_note: "Photo réelle à fournir : pirogues sur le canal à Mananjary"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "L'Est"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Mananjary au meilleur prix"
+verdict: "Une petite ville de la côte sud-est, à l'embouchure de la rivière Mananjary, coupée en deux par le canal des Pangalanes. C'est le pays des Antambahoaka, le plus petit groupe ethnique de Madagascar, connu pour sa grande fête du Sambatra, organisée environ tous les sept ans. On y arrive par la route depuis Ranomafana, en continuant vers la côte. Mananjary sert surtout de point de départ ou d'arrivée pour une descente du canal en pirogue ou en bateau. La ville se remet encore du cyclone Batsirai, qui l'a frappée en 2022."
+likes:
+- "Le canal des Pangalanes et la vie au bord de l'eau"
+- "Une ville peu touristique, sans mise en scène"
+dislikes:
+- "Une mer agitée, peu propice à la baignade"
+- "Des hébergements simples et peu nombreux"
+sights:
+- name: "Le canal des Pangalanes"
+  must: true
+  text: "En pirogue ou en bateau, entre lagunes, villages de pêcheurs et forêts de ravenala."
+- name: "La ville et son marché"
+  text: "Le centre, le port et le marché, où arrivent poissons, épices et fruits de la région."
+- name: "Le Sambatra"
+  text: "La grande fête antambahoaka de circoncision, organisée environ tous les sept ans."
+tips:
+- kind: "bonplan"
+  text: "Combinez Mananjary avec Ranomafana : la route descend du parc vers la côte en quelques heures."
+- kind: "avoid"
+  text: "Se baigner dans l'océan. Les courants sont forts sur cette côte : profitez plutôt des lagunes."
+getting_there:
+- how: "Depuis Ranomafana"
+  text: "par la route nationale 25 jusqu'à la côte, puis vers le sud."
+- how: "Depuis Manakara"
+  text: "par la route côtière vers le nord, ou par le canal des Pangalanes."
+facts:
+- label: "Combien de jours"
+  value: "1 à 2 nuits"
+- label: "Meilleure période"
+  value: "Septembre à décembre"
+- label: "Accès"
+  value: "Par la route depuis Ranomafana"
+related:
+- "destinations/canal-des-pangalanes"
+- "destinations/ranomafana"
+faq:
+- q: "Qu'est-ce que le Sambatra ?"
+  a: "La grande cérémonie de circoncision collective des Antambahoaka, organisée environ tous les sept ans à Mananjary. Les familles venues de toute la région s'y retrouvent pendant plusieurs semaines de fête. Le mot sambatra veut dire bonheur. Si votre voyage tombe une année de Sambatra, renseignez-vous sur les dates avant de partir."
+- q: "Peut-on descendre le canal des Pangalanes depuis Mananjary ?"
+  a: "Oui. Mananjary est l'un des points de départ ou d'arrivée des descentes du canal. On peut faire une courte sortie en pirogue autour de la ville, ou un trajet de plusieurs jours en bateau vers le nord."
+- q: "Comment aller à Mananjary ?"
+  a: "Par la route nationale 25, qui descend de Fianarantsoa et Ranomafana vers la côte est. La ville est aussi reliée à Manakara par la route côtière. Un petit aéroport existe mais les vols sont rares et irréguliers."
+- q: "La ville est-elle remise du cyclone ?"
+  a: "Le cyclone Batsirai a frappé Mananjary en 2022 et a détruit une grande partie de la ville. La reconstruction avance, mais certains bâtiments et équipements restent abîmés. Vérifiez l'état des hébergements avant de réserver."
+sources:
+- name: "Wikipédia : Mananjary"
+  url: "https://en.wikipedia.org/wiki/Mananjary"
+- name: "Wikipédia : Antambahoaka"
+  url: "https://www.wikipedia.com/wiki/Antambahoaka"

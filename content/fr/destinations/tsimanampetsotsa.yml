@@ -1,0 +1,64 @@
+template: "destination"
+name: "Tsimanampetsotsa"
+title: "Parc national de Tsimanampetsotsa : lac salé, flamants et forêt épineuse | MadaTrust"
+description: "Guide pratique de Tsimanampetsotsa : lac salé aux flamants roses, tortues radiées, baobabs et forêt épineuse, accès en 4x4 depuis Anakao par Efoetse."
+favourite: false
+photo_note: "Photo réelle à fournir : lac de Tsimanampetsotsa"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Tsimanampetsotsa au meilleur prix"
+verdict: "Un parc national de la côte sud-ouest, au pied du plateau calcaire mahafaly, au sud de Tuléar. Son centre est un grand lac salé d'une quinzaine de kilomètres, aux eaux laiteuses, où se rassemblent des flamants roses et des flamants nains d'avril à octobre. Autour, la forêt épineuse abrite des tortues radiées, des makis, de vieux baobabs et des grottes où vivent des poissons aveugles. On y va en 4x4 depuis Anakao, sur une piste longue et difficile. C'est une journée rude, à réserver aux curieux de nature."
+likes:
+- "Le lac salé et ses flamants"
+- "La forêt épineuse et ses baobabs très anciens"
+dislikes:
+- "Une piste longue et cahoteuse"
+- "Peu d'ombre et une forte chaleur"
+sights:
+- name: "Le lac salé"
+  must: true
+  text: "Un lac laiteux de 15 km, observé depuis plusieurs points de vue, avec flamants et oiseaux d'eau."
+- name: "La forêt épineuse et ses baobabs"
+  text: "Des euphorbes, des pachypodiums et un baobab très ancien, surnommé la grand-mère."
+- name: "Les grottes"
+  text: "Des grottes et gouffres d'eau douce où vivent des poissons aveugles."
+tips:
+- kind: "bonplan"
+  text: "Partez d'Anakao à l'aube : la piste est longue et les animaux sont plus actifs le matin."
+- kind: "avoid"
+  text: "Y aller sans eau ni chapeau. Il fait très chaud et l'ombre est rare."
+getting_there:
+- how: "Depuis Anakao"
+  text: "environ deux heures de piste en 4x4 jusqu'à l'entrée d'Efoetse."
+- how: "Depuis Tuléar"
+  text: "par Anakao, en bateau puis en 4x4, ou par la piste du sud."
+facts:
+- label: "Combien de jours"
+  value: "Une journée depuis Anakao"
+- label: "Meilleure période"
+  value: "Avril à octobre"
+- label: "Accès"
+  value: "Piste en 4x4"
+related:
+- "destinations/anakao"
+- "destinations/tulear-ifaty"
+faq:
+- q: "Quand voir les flamants ?"
+  a: "Les flamants roses et les flamants nains sont présents sur le lac d'avril à octobre, pendant la saison sèche. Ils se tiennent souvent loin des berges : des jumelles sont utiles."
+- q: "Comment aller à Tsimanampetsotsa ?"
+  a: "Le plus simple est de partir d'Anakao, à environ deux heures de piste en 4x4. L'entrée et le bureau du parc se trouvent au village d'Efoetse, où l'on prend obligatoirement un guide. Les hôtels d'Anakao organisent l'excursion."
+- q: "Peut-on dormir dans le parc ?"
+  a: "Seulement en camping, sur une aire simple. La plupart des voyageurs font l'aller-retour dans la journée depuis Anakao ou dorment dans un hôtel de la côte, à Ambola."
+- q: "Quels animaux voit-on ?"
+  a: "Des tortues radiées, une espèce en danger critique, des makis, des oiseaux de la forêt épineuse comme les couas, et sur le lac des flamants et d'autres oiseaux d'eau. Dans les grottes vivent des poissons aveugles."
+sources:
+- name: "Wikipédia : parc national de Tsimanampetsotsa"
+  url: "https://en.Wikipedia.com/wiki/Tsimanampetsotse_National_Park"
+- name: "Lonely Planet : parc national de Tsimanampetsotse"
+  url: "https://www.lonelyplanet.com/points-of-interest/parc-national-tsimanampetsotse/1523839"

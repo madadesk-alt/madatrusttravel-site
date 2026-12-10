@@ -1,0 +1,64 @@
+template: "destination"
+name: "Nosy Komba"
+title: "Nosy Komba : l'île aux lémuriens, face à Nosy Be | MadaTrust"
+description: "Guide pratique de Nosy Komba : lémuriens noirs du village d'Ampangorinana, broderies, randonnée sur l'île sans voitures, accès en bateau depuis Nosy Be."
+favourite: false
+photo_note: "Photo réelle à fournir : lémurien noir à Ampangorinana"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Nosy Komba au meilleur prix"
+verdict: "Une petite île volcanique couverte de forêt, à vingt ou trente minutes de bateau de Nosy Be. On y vient d'abord pour les lémuriens noirs, que les villageois d'Ampangorinana ne chassent pas : un fady les protège depuis longtemps. Il n'y a ni route ni voiture, seulement des sentiers et des plages. Le village vit de la pêche, de la broderie et de la sculpture sur bois. La plupart des visiteurs passent une demi-journée sur l'île, souvent avec Nosy Tanikely, mais quelques lodges permettent d'y dormir au calme."
+likes:
+- "Les lémuriens noirs, très faciles à observer"
+- "L'île sans voitures, qu'on traverse à pied"
+dislikes:
+- "Le village très tourné vers la vente aux visiteurs"
+- "Des lémuriens habitués à être nourris"
+sights:
+- name: "Le parc aux lémuriens d'Ampangorinana"
+  must: true
+  text: "Un petit enclos forestier à la sortie du village, où vivent des lémuriens noirs en liberté."
+- name: "Le village et ses brodeuses"
+  text: "Nappes brodées, paniers et objets sculptés sont étalés le long des ruelles."
+- name: "La montée au sommet"
+  text: "Une randonnée à travers la forêt jusqu'au point culminant de l'île, avec vue sur l'archipel."
+tips:
+- kind: "bonplan"
+  text: "Combinez Nosy Komba et Nosy Tanikely dans la même journée : les deux îles sont proches et la plupart des bateaux font le circuit."
+- kind: "avoid"
+  text: "Donner à manger aux lémuriens pour la photo. Payez l'entrée du parc, mais laissez-les se nourrir seuls."
+getting_there:
+- how: "Depuis Nosy Be"
+  text: "en bateau à moteur depuis Hell-Ville ou les plages de l'ouest, en vingt à trente minutes."
+- how: "Depuis Ankify"
+  text: "en bateau depuis la Grande Terre, en complément d'une traversée vers Nosy Be."
+facts:
+- label: "Combien de jours"
+  value: "Une demi-journée, ou 1 à 2 nuits"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "En bateau uniquement"
+related:
+- "destinations/nosy-be"
+- "destinations/nosy-tanikely"
+faq:
+- q: "Peut-on voir des lémuriens à Nosy Komba ?"
+  a: "Oui, et très facilement. Les lémuriens noirs vivent en liberté dans un petit parc à la sortie du village d'Ampangorinana. Un fady interdit de les chasser, ce qui les rend peu farouches. Une petite entrée est demandée et elle revient au village."
+- q: "Faut-il nourrir les lémuriens ?"
+  a: "Non. Beaucoup de visiteurs le font pour la photo, mais cela habitue les animaux à dépendre de l'homme et peut les rendre malades. Regardez-les sans les toucher, ils s'approchent souvent d'eux-mêmes."
+- q: "Comment aller à Nosy Komba ?"
+  a: "En bateau depuis Nosy Be, en vingt à trente minutes. Votre hôtel ou un prestataire de la plage organise la traversée, souvent en circuit avec Nosy Tanikely. Il n'y a pas de route sur l'île : on débarque directement sur la plage."
+- q: "Peut-on dormir sur l'île ?"
+  a: "Oui, quelques lodges sont installés sur les plages. Le soir, une fois les bateaux repartis, l'île retrouve un calme qu'on ne connaît plus à Nosy Be."
+sources:
+- name: "Audley Travel : Nosy Komba"
+  url: "https://www.audleytravel.com/ca/madagascar/places-to-go/the-islands-and-beaches-of-madagascar/nosy-komba"
+- name: "Wikivoyage : Nosy Komba"
+  url: "https://guides.travel.sygic.com/production/en/Nosy_Komba"

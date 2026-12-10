@@ -1,0 +1,64 @@
+template: "destination"
+name: "Cap Sainte-Marie et Lavanono"
+title: "Cap Sainte-Marie : la pointe sud de Madagascar et la plage de Lavanono | MadaTrust"
+description: "Guide pratique du cap Sainte-Marie : réserve spéciale des tortues radiées, falaises de la pointe sud, plage de surf de Lavanono, accès en 4x4 par Tsihombe ou Beloha."
+favourite: false
+photo_note: "Photo réelle à fournir : falaises du cap Sainte-Marie"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Cap Sainte-Marie au meilleur prix"
+verdict: "La pointe la plus au sud de Madagascar, là où l'océan Indien rencontre le canal du Mozambique. Une réserve spéciale y protège les tortues radiées et les tortues araignées, présentes en densités parmi les plus fortes au monde. Les falaises, le vent et les dunes donnent l'impression d'être au bout du monde. À une vingtaine de kilomètres, le village de Lavanono attire les surfeurs avec ses vagues et ses quelques bungalows. Il faut plusieurs jours de 4x4 pour venir jusqu'ici."
+likes:
+- "Les tortues radiées, faciles à observer"
+- "Le bout du monde, ses falaises et son vent"
+dislikes:
+- "Des pistes de sable longues et difficiles"
+- "Très peu d'hébergements, et simples"
+sights:
+- name: "La réserve et ses tortues"
+  must: true
+  text: "Le bush épineux où vivent des milliers de tortues radiées et de tortues araignées."
+- name: "Les falaises et le phare"
+  text: "La pointe sud de l'île, avec ses falaises calcaires battues par la houle."
+- name: "Lavanono"
+  text: "Un village de pêcheurs et une plage de surf, à une vingtaine de kilomètres du cap."
+tips:
+- kind: "bonplan"
+  text: "Dormez à Lavanono et allez au cap tôt le matin : la lumière est belle et le vent plus faible."
+- kind: "avoid"
+  text: "Prévoir ce voyage en février ou mars : la saison des cyclones rend les pistes difficiles."
+getting_there:
+- how: "Depuis Lavanono"
+  text: "environ 45 minutes de piste vers l'est jusqu'à la réserve."
+- how: "Depuis Tsihombe"
+  text: "par la RN10 puis la piste, environ 2 h 30 en 4x4."
+facts:
+- label: "Combien de jours"
+  value: "1 à 2 nuits sur place, plusieurs jours de route"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "Piste de sable en 4x4"
+related:
+- "destinations/fort-dauphin"
+- "destinations/berenty"
+faq:
+- q: "Que voit-on au cap Sainte-Marie ?"
+  a: "Surtout des tortues radiées, au dos étoilé, et des tortues araignées, deux espèces en danger critique. La réserve en abrite des milliers. On y voit aussi les falaises de la pointe sud, le phare et, en saison, des baleines au large."
+- q: "Comment aller au cap Sainte-Marie ?"
+  a: "En 4x4, par des pistes de sable. Depuis Tsihombe, sur la RN10, comptez environ 2 h 30. Depuis Lavanono, environ 45 minutes. Le cap est loin de tout : il faut l'intégrer dans un circuit de plusieurs jours dans le Grand Sud, depuis Fort-Dauphin ou Tuléar."
+- q: "Lavanono est-elle une bonne plage de surf ?"
+  a: "Oui, elle est connue des surfeurs pour ses vagues régulières. Le village compte quelques bungalows simples. La baignade y demande de la prudence, car la houle et les courants sont forts."
+- q: "Faut-il un guide dans la réserve ?"
+  a: "Oui. Un guide du parc vous accompagne depuis le petit bureau à l'entrée de la réserve. Il vous aide à repérer les tortues sans les déranger."
+sources:
+- name: "Madagascar National Parks : cap Sainte-Marie"
+  url: "https://parcs-madagascar.com/en/parc/cap-sainte-marie-2/"
+- name: "FAPBM : réserve spéciale du cap Sainte-Marie"
+  url: "https://www.fapbm.org/en/aire_protegee/cap-sainte-marie-2/"

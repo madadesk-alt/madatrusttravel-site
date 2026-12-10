@@ -1,0 +1,64 @@
+template: "destination"
+name: "Sainte-Luce"
+title: "Sainte-Luce : forêt littorale et baie sauvage près de Fort-Dauphin | MadaTrust"
+description: "Guide pratique de Sainte-Luce (Manafiafy) : réserve de forêt littorale, lémur à collier, baie, baleines en saison, accès par la piste depuis Fort-Dauphin."
+favourite: false
+photo_note: "Photo réelle à fournir : baie de Sainte-Luce"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Sainte-Luce au meilleur prix"
+verdict: "Une baie isolée au nord-est de Fort-Dauphin, aussi appelée Manafiafy, bordée de plages, de rivières et de l'une des dernières forêts littorales intactes de Madagascar. Cette forêt qui pousse sur le sable est l'un des milieux les plus menacés de l'île. Une petite réserve privée y protège le lémur à collier, qu'on ne trouve que dans cette région. Entre juin et novembre, les baleines à bosse viennent mettre bas dans la baie. On y vient pour quelques jours au calme, loin de toute route goudronnée, avec un hébergement très limité."
+likes:
+- "La forêt littorale et ses lémuriens"
+- "Une baie sauvage, avec les baleines en saison"
+dislikes:
+- "Une piste difficile, parfois coupée par les pluies"
+- "Très peu d'hébergements, fermés en début d'année"
+sights:
+- name: "La réserve de Sainte-Luce"
+  must: true
+  text: "Une forêt littorale sur sable, avec lémurs à collier, microcèbes et orchidées."
+- name: "Les rivières et la mangrove"
+  text: "Des balades en pirogue sur les rivières qui longent la forêt."
+- name: "La baie et les baleines"
+  text: "Plages, villages de pêcheurs et, de juin à novembre, baleines à bosse."
+tips:
+- kind: "bonplan"
+  text: "Venez entre juin et novembre : vous combinez la forêt et les baleines dans la baie."
+- kind: "avoid"
+  text: "Prévoir le trajet en début d'année : la piste peut être inondée et l'hébergement fermé."
+getting_there:
+- how: "Depuis Fort-Dauphin"
+  text: "par la piste vers le nord-est, plusieurs heures en 4x4 selon l'état de la route."
+- how: "En saison des pluies"
+  text: "la piste peut être coupée ; renseignez-vous avant de partir."
+facts:
+- label: "Combien de jours"
+  value: "2 à 3 nuits"
+- label: "Meilleure période"
+  value: "Juin à novembre"
+- label: "Accès"
+  value: "Piste en 4x4 depuis Fort-Dauphin"
+related:
+- "destinations/fort-dauphin"
+- "destinations/andohahela"
+faq:
+- q: "Qu'est-ce qu'une forêt littorale ?"
+  a: "Une forêt humide qui pousse directement sur le sable, juste derrière la plage. Il en reste très peu à Madagascar, car elle a été défrichée et, autour de Fort-Dauphin, menacée par l'extraction de sables riches en titane. Elle abrite pourtant une part importante des plantes de l'île sur une surface minuscule."
+- q: "Quels lémuriens voit-on à Sainte-Luce ?"
+  a: "Le lémur à collier, une espèce qu'on ne trouve que dans le sud-est, et plusieurs lémuriens nocturnes, dont un microcèbe qui porte le nom de Sainte-Luce. Une sortie de nuit avec un guide permet d'en voir davantage."
+- q: "Quand voir les baleines ?"
+  a: "Les baleines à bosse viennent dans la baie de juin à novembre pour mettre bas et élever leurs petits. Elles sont souvent visibles depuis la plage."
+- q: "Comment aller à Sainte-Luce ?"
+  a: "Par une piste depuis Fort-Dauphin, vers le nord-est. Le trajet prend plusieurs heures en 4x4 et peut devenir impossible après de fortes pluies. Organisez-le avec votre hébergement ou une agence de Fort-Dauphin."
+sources:
+- name: "Wikipédia : réserve de Sainte-Luce"
+  url: "https://en.wikipedia.org/wiki/Sainte_Luce_Reserve"
+- name: "SafariBookings : réserve de Sainte-Luce"
+  url: "https://www.safaribookings.com/sainte-luce?_menu&_dir"

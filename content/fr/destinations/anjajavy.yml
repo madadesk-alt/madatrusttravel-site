@@ -1,0 +1,64 @@
+template: "destination"
+name: "Anjajavy"
+title: "Anjajavy : réserve privée, tsingy et baobabs sur la côte nord-ouest | MadaTrust"
+description: "Guide pratique d'Anjajavy : réserve privée en forêt sèche, propithèques de Coquerel, tsingy, baie de Moramba et ses baobabs, accès en avion privé depuis Antananarivo."
+favourite: false
+photo_note: "Photo réelle à fournir : baie de Moramba et ses baobabs"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Nord-Ouest"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Anjajavy au meilleur prix"
+verdict: "Une presqu'île isolée de la côte nord-ouest, entre les baies de Narinda et de Majajamba, qu'on ne rejoint qu'en avion. La forêt sèche y pousse sur des tsingy, des rochers calcaires découpés, avec des baobabs, des mangroves et des plages désertes. Les propithèques de Coquerel et d'autres lémuriens vivent autour du seul hébergement de la réserve, un lodge haut de gamme. Anjajavy s'adresse à ceux qui veulent finir un voyage en combinant faune et plage, avec un budget en conséquence."
+likes:
+- "La faune et la plage au même endroit"
+- "La baie de Moramba, ses îlots de tsingy et ses baobabs"
+dislikes:
+- "Un accès uniquement en avion privé"
+- "Un seul hébergement, au tarif élevé"
+sights:
+- name: "La forêt de la réserve"
+  must: true
+  text: "Des sentiers balisés à travers la forêt sèche, les tsingy et les grottes, avec un guide."
+- name: "La baie de Moramba"
+  text: "Des îlots de calcaire couronnés de baobabs, qu'on visite en bateau."
+- name: "Les villages de pêcheurs"
+  text: "Des villages sakalava voisins, reliés à la réserve par des projets locaux."
+tips:
+- kind: "bonplan"
+  text: "Réservez le vol en même temps que le séjour : les places sur les vols privés sont limitées."
+- kind: "avoid"
+  text: "Prévoir une seule nuit. Le vol prend une demi-journée, comptez au moins trois nuits pour en profiter."
+getting_there:
+- how: "Depuis Antananarivo"
+  text: "en avion privé jusqu'à la piste de la réserve, en 1 h 30 environ, puis 30 minutes de voiture."
+- how: "Depuis Nosy Be ou Majunga"
+  text: "en vol privé, environ 1 heure depuis Nosy Be et 40 minutes depuis Majunga."
+facts:
+- label: "Combien de jours"
+  value: "3 à 5 nuits"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "En avion privé uniquement"
+related:
+- "destinations/mahajanga"
+- "destinations/ankarafantsika"
+faq:
+- q: "Comment aller à Anjajavy ?"
+  a: "Uniquement en avion. Des vols privés partent d'Antananarivo plusieurs fois par semaine et se posent sur la piste de la réserve, en 1 h 30 environ. Des vols existent aussi depuis Nosy Be et Majunga. Le lodge organise le transfert jusqu'à la piste."
+- q: "Quels lémuriens voit-on à Anjajavy ?"
+  a: "Le propithèque de Coquerel, blanc avec des taches marron, est le plus visible : il vit souvent autour du lodge. On peut voir aussi le lémur brun et, lors des sorties de nuit, des microcèbes et des lépilémurs."
+- q: "Où dormir à Anjajavy ?"
+  a: "La réserve ne compte qu'un hébergement, un lodge haut de gamme installé au bord de la plage. Le séjour se réserve en général avec le vol."
+- q: "Quelle est la meilleure saison ?"
+  a: "La côte ouest est ensoleillée presque toute l'année. La saison sèche, d'avril à novembre, reste la plus agréable pour les balades en forêt et en bateau."
+sources:
+- name: "Wikipédia : forêt d'Anjajavy"
+  url: "https://Www.Wikipedia.org/wiki/Anjajavy_Forest"
+- name: "Audley Travel : réserve privée d'Anjajavy"
+  url: "https://www.audleytravel.com/us/madagascar/places-to-go/the-remote-west-of-madagascar/anjajavy-private-nature-reserve"

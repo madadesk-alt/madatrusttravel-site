@@ -1,0 +1,64 @@
+template: "destination"
+name: "Ambohimanga"
+title: "Ambohimanga : la colline royale, patrimoine mondial de l'Unesco | MadaTrust"
+description: "Guide pratique d'Ambohimanga : colline sacrée et ancienne cité royale merina, palais d'Andrianampoinimerina, inscrite à l'Unesco, à une vingtaine de kilomètres d'Antananarivo."
+favourite: false
+photo_note: "Photo réelle à fournir : porte et palais d'Ambohimanga"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Ambohimanga au meilleur prix"
+verdict: "Une colline boisée à environ 24 km au nord-est d'Antananarivo, berceau du royaume merina et lieu sacré pour les Malgaches. Le roi Andrianampoinimerina en a fait sa capitale à la fin du XVIIIe siècle, avant de s'installer à Tana. On y visite l'enceinte royale, ses portes de pierre, le palais en bois du roi et les pavillons des reines. Inscrite au patrimoine mondial de l'Unesco en 2001, Ambohimanga se visite en une demi-journée depuis la capitale. Une bonne introduction à l'histoire du pays."
+likes:
+- "Une plongée dans l'histoire du royaume merina"
+- "Une sortie facile, à une heure de Tana"
+dislikes:
+- "Peu d'explications sans guide"
+- "Des embouteillages à la sortie de Tana"
+sights:
+- name: "L'enceinte royale"
+  must: true
+  text: "Le palais en bois d'Andrianampoinimerina, les pavillons des reines et la cour des cérémonies."
+- name: "Les portes de pierre"
+  text: "Les portes de l'ancienne cité, dont celle fermée par un grand disque de pierre."
+- name: "La forêt sacrée"
+  text: "Les bois de la colline, avec des lieux de culte encore fréquentés par les Malgaches."
+tips:
+- kind: "bonplan"
+  text: "Prenez un guide sur place : sans lui, les bâtiments en bois et les lieux sacrés restent muets."
+- kind: "avoid"
+  text: "Partir de Tana en fin de matinée. Partez tôt pour éviter les embouteillages."
+getting_there:
+- how: "Depuis Antananarivo"
+  text: "en voiture, à environ 24 km au nord-est, en une heure selon la circulation."
+- how: "En taxi-brousse"
+  text: "depuis la gare routière du nord de Tana, puis une courte montée à pied."
+facts:
+- label: "Combien de jours"
+  value: "Une demi-journée"
+- label: "Meilleure période"
+  value: "Toute l'année"
+- label: "Accès"
+  value: "En voiture depuis Tana"
+related:
+- "destinations/antananarivo"
+- "destinations/ampefy"
+faq:
+- q: "Pourquoi Ambohimanga est-elle sacrée ?"
+  a: "C'est le berceau de la dynastie merina et le lieu où reposent plusieurs souverains et ancêtres. Le roi Andrianampoinimerina en a fait sa capitale, puis l'a déclarée capitale spirituelle du royaume quand il s'est installé à Antananarivo. Des Malgaches viennent encore y prier et faire des offrandes."
+- q: "Combien de temps faut-il pour la visite ?"
+  a: "Comptez une demi-journée depuis Tana, trajet compris. La visite guidée de l'enceinte royale prend environ une heure. Une promenade dans la forêt sacrée demande deux heures de plus."
+- q: "Y a-t-il des règles à respecter ?"
+  a: "Oui. C'est un lieu sacré : parlez à voix basse, suivez les consignes du guide et ne touchez pas aux autels ni aux offrandes. Certains interdits s'appliquent dans l'enceinte, le guide vous les indiquera."
+- q: "Ambohimanga ou le Rova de Tana ?"
+  a: "Les deux se complètent. Le Rova d'Antananarivo a brûlé en 1995 et a été en partie reconstruit. Ambohimanga a conservé son palais en bois et son cadre boisé : c'est le site le mieux préservé du royaume merina."
+sources:
+- name: "Unesco : colline royale d'Ambohimanga"
+  url: "https://whc.unesco.org/fr/list/950"
+- name: "Wikipédia : Ambohimanga"
+  url: "https://en.wikipedia.org/wiki/Ambohimanga"

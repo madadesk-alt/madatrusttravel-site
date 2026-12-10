@@ -1,0 +1,64 @@
+template: "destination"
+name: "Ilakaka"
+title: "Ilakaka : la ville du saphir sur la RN7 | MadaTrust"
+description: "Guide pratique d'Ilakaka : ville champignon née de la ruée vers le saphir en 1998, comptoirs de pierres sur la RN7, conseils de prudence, à deux pas de l'Isalo."
+favourite: false
+photo_note: "Photo réelle à fournir : rue principale d'Ilakaka"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Ilakaka au meilleur prix"
+verdict: "Un hameau de quelques dizaines d'habitants devenu, après la découverte d'un immense gisement de saphirs en 1998, une ville de plusieurs dizaines de milliers de personnes. Ilakaka s'étire le long de la RN7, juste à l'ouest du parc de l'Isalo, avec ses comptoirs d'achat de pierres, ses boutiques et ses baraques en planches. On ne vient pas y faire du tourisme au sens classique : on s'arrête pour voir une ville de ruée minière et comprendre d'où viennent les saphirs. La halte dure une heure ou deux, avec un guide ou un chauffeur qui connaît les lieux."
+likes:
+- "Une ville qui raconte la ruée vers le saphir"
+- "Une halte facile entre l'Isalo et Tuléar"
+dislikes:
+- "Une ambiance tendue et une sécurité incertaine"
+- "Des pierres fausses ou trafiquées vendues aux voyageurs"
+sights:
+- name: "La rue principale et ses comptoirs"
+  must: true
+  text: "La RN7 bordée de comptoirs où les mineurs vendent leurs pierres aux négociants."
+- name: "Les exploitations autour de la ville"
+  text: "Des puits et des chantiers de lavage du gravier, à voir avec un guide."
+- name: "L'Isalo voisin"
+  text: "Le parc national commence de l'autre côté de la rivière Ilakaka."
+tips:
+- kind: "bonplan"
+  text: "Si vous voulez acheter un saphir, faites-le dans une boutique établie qui délivre un certificat, jamais dans la rue."
+- kind: "avoid"
+  text: "Vous promener seul avec un appareil photo bien visible, ou de nuit. Restez avec votre chauffeur ou un guide."
+getting_there:
+- how: "Depuis l'Isalo"
+  text: "par la RN7 vers l'ouest, à quelques kilomètres de Ranohira."
+- how: "Depuis Tuléar"
+  text: "par la RN7 vers le nord-est, en passant par Sakaraha."
+facts:
+- label: "Combien de jours"
+  value: "Une halte d'une ou deux heures"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "Sur la RN7"
+related:
+- "destinations/isalo"
+- "destinations/zombitse"
+faq:
+- q: "Ilakaka est-elle dangereuse ?"
+  a: "La ville a une réputation de ville minière où l'argent circule vite et où les tensions sont fréquentes. Une halte de jour, avec votre chauffeur ou un guide, se passe en général sans souci. Évitez de vous promener seul, de sortir la nuit et de montrer des objets de valeur."
+- q: "Peut-on visiter une mine de saphir ?"
+  a: "Certains guides proposent de voir des puits et des chantiers de lavage autour de la ville. Les conditions de travail y sont très dures. Demandez toujours avant de photographier les mineurs."
+- q: "Faut-il acheter un saphir à Ilakaka ?"
+  a: "Seulement si vous savez ce que vous faites. Beaucoup de pierres vendues aux voyageurs sont du verre, des synthétiques ou des saphirs chauffés vendus comme naturels. Préférez une boutique établie qui délivre une facture et un certificat, et gardez-les pour la douane."
+- q: "Quand Ilakaka est-elle née ?"
+  a: "Le gisement a été découvert en 1998 dans la vallée de la rivière Ilakaka. Le hameau d'une quarantaine d'habitants a vu arriver des milliers de chercheurs en quelques mois, et la population a approché 60 000 personnes au milieu des années 2000."
+sources:
+- name: "Wikipédia : Ilakaka"
+  url: "https://wikipedia.com/wiki/Ilakaka"
+- name: "GIA : l'exploitation du saphir à Ilakaka-Sakaraha"
+  url: "https://gia.edu/gia-news-research-sapphire-mining-ilakaka-madagascar"

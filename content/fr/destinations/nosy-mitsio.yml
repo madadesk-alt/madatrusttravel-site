@@ -1,0 +1,64 @@
+template: "destination"
+name: "Nosy Mitsio"
+title: "L'archipel des Mitsio : orgues basaltiques et plongée au nord de Nosy Be | MadaTrust"
+description: "Guide pratique de l'archipel des Mitsio : îles volcaniques, orgues basaltiques de la Grande Mitsio, plongée et snorkeling, accès en bateau depuis Nosy Be."
+favourite: false
+photo_note: "Photo réelle à fournir : orgues basaltiques de la Grande Mitsio"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Nosy Mitsio au meilleur prix"
+verdict: "Une douzaine d'îles volcaniques au nord-est de Nosy Be, à plusieurs heures de bateau. La Grande Mitsio, la plus grande et la seule habitée, est connue pour ses orgues basaltiques, des colonnes de roche hexagonales qui tombent dans la mer. Autour, les récifs comptent parmi les plus préservés du nord de Madagascar. On y va surtout en croisière de plusieurs jours en catamaran ou en voilier, ou en séjournant dans l'unique lodge de l'archipel, sur l'île de Tsarabanjina."
+likes:
+- "Les orgues basaltiques qui plongent dans la mer"
+- "Des récifs peu fréquentés pour la plongée"
+dislikes:
+- "Trop loin pour une simple excursion à la journée"
+- "Très peu d'hébergements, et chers"
+sights:
+- name: "Les orgues de la Grande Mitsio"
+  must: true
+  text: "Des colonnes de basalte d'une vingtaine de mètres, formées par la lave il y a des millions d'années."
+- name: "La plongée autour de l'archipel"
+  text: "Des récifs coralliens riches, dont certains accessibles aux débutants."
+- name: "Les Quatre Frères"
+  text: "Des îlots de basalte où nichent des oiseaux marins, à voir au lever ou au coucher du soleil."
+tips:
+- kind: "bonplan"
+  text: "Prévoyez au moins trois jours de croisière depuis Nosy Be : vous combinerez les Mitsio avec les autres îles de l'archipel."
+- kind: "avoid"
+  text: "Partir quand le vent forcit. Choisissez la saison où la mer est calme, de juillet à décembre."
+getting_there:
+- how: "Depuis Nosy Be"
+  text: "en bateau, plusieurs heures de navigation vers le nord-est. Le plus simple est une croisière en catamaran ou en voilier."
+- how: "En séjour"
+  text: "le lodge de Tsarabanjina organise le transfert en bateau depuis Nosy Be."
+facts:
+- label: "Combien de jours"
+  value: "3 à 5 jours en croisière"
+- label: "Meilleure période"
+  value: "Juillet à décembre"
+- label: "Accès"
+  value: "En bateau, depuis Nosy Be"
+related:
+- "destinations/nosy-be"
+- "destinations/nosy-iranja"
+faq:
+- q: "Peut-on aller aux Mitsio à la journée depuis Nosy Be ?"
+  a: "C'est possible en bateau rapide, mais la distance rend la journée très longue et laisse peu de temps sur place. Une croisière de plusieurs jours ou un séjour sur place sont plus adaptés."
+- q: "Que sont les orgues de la Grande Mitsio ?"
+  a: "Des colonnes de basalte aux faces hexagonales, formées par le refroidissement rapide d'une coulée de lave. Elles s'élèvent jusqu'à une vingtaine de mètres et descendent dans la mer. On les compare souvent à la Chaussée des Géants en Irlande."
+- q: "La plongée y est-elle bonne ?"
+  a: "Oui. Les récifs des Mitsio sont parmi les mieux préservés du nord de Madagascar, avec coraux, tortues et nombreux poissons. Il existe des sites pour débutants et d'autres pour plongeurs confirmés."
+- q: "Où dormir dans l'archipel ?"
+  a: "Les possibilités sont très limitées. L'île de Tsarabanjina accueille le seul lodge de l'archipel. Sinon, on dort à bord du bateau pendant une croisière."
+sources:
+- name: "Madacamp : Nosy Mitsio"
+  url: "https://madacamp.com/Nosy_Mitsio"
+- name: "Reef and Rainforest : l'archipel des Mitsio"
+  url: "https://reefandrainforest.co.uk/highlights/mitsio-archipelago"

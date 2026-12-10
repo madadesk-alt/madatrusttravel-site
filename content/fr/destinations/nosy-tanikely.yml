@@ -1,0 +1,64 @@
+template: "destination"
+name: "Nosy Tanikely"
+title: "Nosy Tanikely : snorkeling avec les tortues près de Nosy Be | MadaTrust"
+description: "Guide pratique de Nosy Tanikely : parc marin, tortues vertes et imbriquées, récif peu profond, phare, accès en bateau depuis Nosy Be."
+favourite: false
+photo_note: "Photo réelle à fournir : tortue au récif de Nosy Tanikely"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Nosy Tanikely au meilleur prix"
+verdict: "Un petit îlot inhabité à une dizaine de kilomètres de Nosy Be, protégé en parc national marin depuis 2011. On y vient pour nager au-dessus d'un récif très peu profond, où les tortues vertes et imbriquées broutent à quelques mètres de la plage. Le tour de l'île se fait à pied en moins d'une heure, avec un phare au sommet. On ne peut pas y dormir : la visite se fait à la journée, souvent avec Nosy Komba. C'est l'un des meilleurs spots de snorkeling de Madagascar pour les débutants."
+likes:
+- "Les tortues qui broutent tout près de la plage"
+- "Un récif accessible à tous, même sans savoir plonger"
+dislikes:
+- "Du monde sur la plage à partir de la fin de matinée"
+- "Un droit d'entrée qui s'ajoute au prix du bateau"
+sights:
+- name: "Le récif et les tortues"
+  must: true
+  text: "Un jardin de corail à deux ou trois mètres de profondeur, avec des tortues et des centaines de poissons."
+- name: "Le phare"
+  text: "Un sentier monte au phare, d'où l'on voit Nosy Be, Nosy Komba et la Grande Terre."
+- name: "Le tour de l'île"
+  text: "Une balade sur la plage et dans la petite forêt, avec des chauves-souris frugivores et des oiseaux."
+tips:
+- kind: "bonplan"
+  text: "Partez tôt : vous serez dans l'eau avant l'arrivée des bateaux de groupe, quand les tortues sont plus tranquilles."
+- kind: "avoid"
+  text: "Toucher les tortues ou le corail, ou se tenir debout sur le récif. Restez à plat ventre à la surface."
+getting_there:
+- how: "Depuis Nosy Be"
+  text: "en bateau, en général dans une excursion à la journée qui inclut Nosy Komba."
+- how: "Sur place"
+  text: "le droit d'entrée du parc se règle sur l'îlot, si votre prestataire ne l'a pas inclus."
+facts:
+- label: "Combien de jours"
+  value: "Une demi-journée"
+- label: "Meilleure période"
+  value: "Avril à décembre, mer calme"
+- label: "Accès"
+  value: "En bateau, pas d'hébergement sur l'îlot"
+related:
+- "destinations/nosy-be"
+- "destinations/nosy-komba"
+faq:
+- q: "Voit-on vraiment des tortues à Nosy Tanikely ?"
+  a: "Oui, c'est l'un des endroits les plus fiables de Madagascar pour en voir. Des tortues vertes et imbriquées broutent l'herbier et le récif à quelques mètres de la plage, dans deux ou trois mètres d'eau."
+- q: "Faut-il savoir plonger ?"
+  a: "Non. Un masque, un tuba et des palmes suffisent, et l'eau est peu profonde. Du matériel se loue sur l'îlot si vous n'avez pas le vôtre. Les plongeurs y trouvent aussi des sites un peu plus profonds autour de l'île."
+- q: "L'entrée est-elle comprise dans l'excursion ?"
+  a: "Pas toujours. Le droit d'entrée du parc marin est distinct du prix du bateau, ce qui explique que certaines excursions paraissent bon marché. Demandez-le clairement à la réservation."
+- q: "Peut-on dormir à Nosy Tanikely ?"
+  a: "Non, l'îlot est inhabité et l'on ne peut pas y passer la nuit. On loge à Nosy Be ou à Nosy Komba et l'on vient pour la journée."
+sources:
+- name: "Lonely Planet : Parc national marin de Nosy Tanikely"
+  url: "https://www.lonelyplanet.com/madagascar/nosy-tanikely/attractions/nosy-tanikely-marine-reserve/a/poi-sig/1436017/1331371"
+- name: "International Parks : Nosy Tanikely"
+  url: "https://www.internationalparks.org/madagascar/Nosy%20Tanikely"

@@ -1,0 +1,64 @@
+template: "destination"
+name: "Daraina et Loky-Manambato"
+title: "Daraina et Loky-Manambato : le propithèque à couronne dorée | MadaTrust"
+description: "Guide pratique de Daraina : aire protégée de Loky-Manambato, propithèque à couronne dorée, forêt sèche, accès par la RN5a entre Ambilobe et Vohémar."
+favourite: false
+photo_note: "Photo réelle à fournir : propithèque à couronne dorée"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Daraina au meilleur prix"
+verdict: "Une petite ville du nord-est, sur la piste entre Ambilobe et Vohémar, au cœur de l'aire protégée de Loky-Manambato. C'est le seul endroit au monde où vit le propithèque à couronne dorée, un lémurien blanc à la calotte orangée, en grand danger d'extinction. L'aire protégée est gérée par l'ONG malgache Fanamby, qui organise les visites avec des guides du village. On y vient en connaisseur, pour un ou deux jours, entre Diego-Suarez et la côte de la vanille. L'accès reste long et l'hébergement simple."
+likes:
+- "Le propithèque à couronne dorée, qu'on ne voit nulle part ailleurs"
+- "Des visites en petit groupe, loin des circuits"
+dislikes:
+- "Une piste longue et difficile en saison des pluies"
+- "Un hébergement très simple"
+sights:
+- name: "Les forêts du propithèque"
+  must: true
+  text: "Des forêts sèches et des forêts-galeries où vivent les groupes de propithèques à couronne dorée."
+- name: "Les autres lémuriens"
+  text: "Le lépilémur de Daraina, le lémur couronné et plusieurs espèces nocturnes."
+- name: "Les orpailleurs"
+  text: "Autour de Daraina, des villageois cherchent de l'or à la main dans les rivières."
+tips:
+- kind: "bonplan"
+  text: "Dormez sur place pour partir à l'aube : les propithèques sont actifs tôt et se reposent pendant les heures chaudes."
+- kind: "avoid"
+  text: "Arriver sans guide réservé. Les visites sont organisées par Fanamby, avec un nombre de personnes limité."
+getting_there:
+- how: "Depuis Diego-Suarez"
+  text: "par la RN6 jusqu'à Ambilobe, puis la piste de la RN5a vers Vohémar. Prévoyez une journée en 4x4."
+- how: "Depuis Sambava"
+  text: "par la route jusqu'à Vohémar, puis la piste vers le nord-ouest."
+facts:
+- label: "Combien de jours"
+  value: "1 à 2 nuits"
+- label: "Meilleure période"
+  value: "Mai à novembre"
+- label: "Accès"
+  value: "En 4x4 par la RN5a"
+related:
+- "destinations/sambava"
+- "destinations/ankarana"
+faq:
+- q: "Qu'est-ce que le propithèque à couronne dorée ?"
+  a: "Un lémurien au pelage blanc crème, avec une calotte orangée sur la tête. Il ne vit que dans les forêts autour de Daraina, entre les rivières Loky et Manambato. L'espèce est en danger critique d'extinction, et on estime qu'il en reste environ un millier dans la région."
+- q: "Qui gère l'aire protégée ?"
+  a: "L'ONG malgache Fanamby gère l'aire protégée de Loky-Manambato depuis sa création en 2005. Elle forme les guides locaux et organise les visites, ce qui permet aux villages de tirer un revenu de la forêt."
+- q: "Comment organiser la visite ?"
+  a: "Réservez à l'avance un guide officiel auprès de Fanamby, dont le bureau se trouve à Diego-Suarez. Les groupes sont petits, quelques personnes au plus. Partez tôt le matin, quand les lémuriens sont actifs."
+- q: "Peut-on combiner Daraina avec d'autres étapes ?"
+  a: "Oui. Daraina se place bien entre Diego-Suarez et l'Ankarana d'un côté, Vohémar et Sambava de l'autre. C'est une étape naturelle si vous traversez le nord vers la côte de la vanille."
+sources:
+- name: "Wikipédia : Loky-Manambato"
+  url: "https://wikipedia.com/wiki/Loky_Manambato"
+- name: "Lonely Planet : aire protégée de Loky-Manambato"
+  url: "https://www.lonelyplanet.com/pois/1520742"

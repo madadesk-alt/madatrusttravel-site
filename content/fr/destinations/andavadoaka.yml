@@ -1,0 +1,64 @@
+template: "destination"
+name: "Andavadoaka"
+title: "Andavadoaka : village vezo et récifs du sud-ouest | MadaTrust"
+description: "Guide pratique d'Andavadoaka : village de pêcheurs vezo, récifs coralliens et aires marines gérées par les villages, accès par la piste depuis Tuléar ou Morombe."
+favourite: false
+photo_note: "Photo réelle à fournir : pirogues vezo à Andavadoaka"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Le Sud"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Andavadoaka au meilleur prix"
+verdict: "Un village de pêcheurs vezo sur la côte sud-ouest, à 45 km au sud de Morombe, posé au bord d'un lagon protégé par le récif. Les récifs d'Andavadoaka comptent parmi les plus riches de l'océan Indien occidental. Le village est connu pour ses réserves de pêche gérées par les habitants, d'abord pour le poulpe, puis pour les récifs et les mangroves. Isolé et long à rejoindre, Andavadoaka convient aux voyageurs qui veulent du temps, de la mer et la vie d'un village vezo, loin de la RN7."
+likes:
+- "Des récifs riches pour le snorkeling et la plongée"
+- "Une conservation menée par les villages eux-mêmes"
+dislikes:
+- "Un accès long par la piste de sable"
+- "Peu d'hébergements et un confort simple"
+sights:
+- name: "Le lagon et les récifs"
+  must: true
+  text: "Un lagon peu profond, des récifs coralliens et des poissons en grand nombre."
+- name: "Le village vezo"
+  text: "Les pirogues à voile qui partent à l'aube et reviennent chargées de poisson."
+- name: "Les baobabs et la côte"
+  text: "Des baobabs, des mangroves et des plages le long de la côte vers le nord et le sud."
+tips:
+- kind: "bonplan"
+  text: "Restez au moins trois nuits : le trajet est long, et le rythme du village se découvre avec le temps."
+- kind: "avoid"
+  text: "Acheter des coquillages, du corail ou des carapaces de tortue. C'est interdit et cela vide les récifs."
+getting_there:
+- how: "Depuis Tuléar"
+  text: "par la piste côtière vers le nord, une longue journée en 4x4."
+- how: "Depuis Morombe"
+  text: "par la piste vers le sud, environ 45 km."
+facts:
+- label: "Combien de jours"
+  value: "3 à 5 nuits"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "Piste en 4x4"
+related:
+- "destinations/tulear-ifaty"
+- "destinations/anakao"
+faq:
+- q: "Comment aller à Andavadoaka ?"
+  a: "Par la piste côtière depuis Tuléar vers le nord, en passant par Ifaty. Le trajet prend une longue journée en 4x4, sur du sable. On peut aussi rejoindre Morombe, puis descendre 45 km vers le sud."
+- q: "Qui sont les Vezo ?"
+  a: "Un peuple de pêcheurs de la côte sud-ouest, dont la vie tourne autour de la mer. Ils naviguent sur des pirogues à balancier et à voile, et certains se déplacent le long de la côte au fil des saisons de pêche."
+- q: "Que sont les réserves gérées par les villages ?"
+  a: "À partir de 2004, le village a fermé temporairement certaines zones à la pêche au poulpe pour laisser les populations se reconstituer. Le succès a convaincu les villages voisins, qui gèrent aujourd'hui ensemble un réseau de réserves de récifs et de mangroves, appelé Velondriake."
+- q: "Peut-on y voir des baleines ?"
+  a: "Oui, les baleines à bosse passent au large pendant leur migration, en hiver austral. Des dauphins et des tortues fréquentent aussi les eaux d'Andavadoaka."
+sources:
+- name: "Wikipédia : Andavadoaka"
+  url: "https://en.wikipedia.org/wiki/Andavadoaka"
+- name: "Wikipédia : Velondriake"
+  url: "https://en.wikipedia.com/wiki/Velondriake"

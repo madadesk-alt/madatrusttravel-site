@@ -1,0 +1,64 @@
+template: "destination"
+name: "Betafo"
+title: "Betafo : rizières en terrasses, lac de cratère et sources chaudes | MadaTrust"
+description: "Guide pratique de Betafo : rizières en terrasses, lac Tatamarina, chutes d'Antafofo et sources thermales, à 22 km à l'ouest d'Antsirabe."
+favourite: false
+photo_note: "Photo réelle à fournir : rizières de Betafo"
+breadcrumb:
+- name: "Madagascar"
+  page: "index"
+- name: "Destinations"
+  page: "destinations"
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Betafo au meilleur prix"
+verdict: "Une petite ville des Hautes Terres à 22 km à l'ouest d'Antsirabe, sur la route de Morondava. Elle est entourée de volcans éteints et de rizières en terrasses parmi les plus belles du pays. Au bord de la ville, le lac Tatamarina occupe un ancien cratère, et des sources chaudes alimentent un petit établissement thermal. Ancienne capitale du Vakinankaratra, Betafo a gardé des tombeaux royaux et la première église luthérienne de Madagascar. On y passe une journée depuis Antsirabe, souvent avec le lac Tritriva."
+likes:
+- "Les rizières en terrasses, autour de la ville"
+- "Une journée à pied entre lac, chutes et villages"
+dislikes:
+- "Peu d'hébergements, on dort à Antsirabe"
+- "Des chemins boueux en saison des pluies"
+sights:
+- name: "Les rizières en terrasses"
+  must: true
+  text: "Des terrasses irriguées qui couvrent les vallées et les pentes autour de la ville."
+- name: "Le lac Tatamarina"
+  text: "Un petit lac de cratère au bord de la ville, avec un sentier tout autour."
+- name: "Les chutes d'Antafofo"
+  text: "Des cascades à quelques kilomètres, qu'on rejoint à pied à travers les rizières."
+tips:
+- kind: "bonplan"
+  text: "Faites la boucle à pied depuis Betafo jusqu'aux chutes d'Antafofo, avec un guide du village."
+- kind: "avoid"
+  text: "Venir en voiture jusqu'au bout des pistes en saison des pluies : elles deviennent vite impraticables."
+getting_there:
+- how: "Depuis Antsirabe"
+  text: "par la RN34 vers l'ouest, 22 km, environ une demi-heure."
+- how: "En taxi-brousse"
+  text: "depuis la gare routière d'Antsirabe, direction Betafo ou Miandrivazo."
+facts:
+- label: "Combien de jours"
+  value: "Une journée depuis Antsirabe"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Accès"
+  value: "Par la RN34"
+related:
+- "destinations/antsirabe"
+- "destinations/ambatolampy"
+faq:
+- q: "Comment aller à Betafo ?"
+  a: "Par la RN34, qui part d'Antsirabe vers l'ouest. La ville est à 22 km, soit une demi-heure en voiture ou en taxi-brousse. La plupart des voyageurs y vont pour la journée depuis Antsirabe."
+- q: "Peut-on se baigner dans les sources chaudes ?"
+  a: "Betafo a un petit établissement thermal alimenté par des sources chaudes. Les installations sont simples et fréquentées par les habitants. Renseignez-vous sur place pour les horaires."
+- q: "Betafo et Tritriva se visitent-ils ensemble ?"
+  a: "Oui. Le lac de cratère de Tritriva se trouve dans la même région, entre Antsirabe et Betafo. On combine facilement les deux dans une journée, avec le lac Andraikiba sur le chemin."
+- q: "Quelle est la meilleure période ?"
+  a: "La saison sèche, d'avril à novembre, pour marcher sans boue. Les rizières sont les plus vertes au début de l'année, après les pluies, et dorées au moment des récoltes."
+sources:
+- name: "Wikipédia : Betafo"
+  url: "https://www.wikiwand.com/en/articles/Betafo"
+- name: "Routard : Betafo"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/betafo"
