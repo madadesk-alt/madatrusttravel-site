@@ -6,7 +6,7 @@ kicker: Plan
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ten guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
+intro: Twenty-two guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
 more: Read the guide
 items:
 - name: Visas and entry
@@ -21,6 +21,18 @@ items:
 - name: December and January
   page: preparer/decembre-janvier
   text: 'Travelling over the holidays: where the weather is good, what to do and what to skip.'
+- name: "February and March"
+  page: preparer/fevrier-mars
+  text: "Cyclone season: the regions that stay accessible and how to keep your trip flexible."
+- name: "April and May"
+  page: preparer/avril-mai
+  text: "The end of the rains, the Tsingy reopening, the rice harvests and the northern festivals."
+- name: "July and August"
+  page: preparer/juillet-aout
+  text: "High season: whales at Sainte-Marie, cool Highland nights, bookings to make early."
+- name: "September to November"
+  page: preparer/septembre-novembre
+  text: "Jacarandas in Tana, baby lemurs, the last whales and the first rains."
 - name: Budget
   page: preparer/budget
   text: 'Flights, driver, lodging, meals and parks: price ranges to build your budget.'
@@ -39,3 +51,27 @@ items:
 - name: What to pack
   page: preparer/valise
   text: 'Clothes, health kit, gear and documents: the list so you forget nothing.'
+- name: "With kids"
+  page: preparer/en-famille
+  text: "Travelling with children: route, health, documents and activities kids enjoy."
+- name: "Honeymoon"
+  page: preparer/voyage-de-noces
+  text: "The islands, nature-and-beach combinations, the right season and the traps to avoid."
+- name: "Travelling solo"
+  page: preparer/voyager-seul
+  text: "Getting around, sharing costs, staying safe and meeting people when you travel alone."
+- name: "Phone and internet"
+  page: preparer/telephone-internet
+  text: "Operators, SIM cards, eSIMs, mobile money and network coverage."
+- name: "Tipping and bargaining"
+  page: preparer/pourboires-marchandage
+  text: "How much to give a guide or a restaurant, and how to haggle at the market without offending."
+- name: "The taxi-brousse"
+  page: preparer/taxi-brousse
+  text: "Bus stations, booking, more comfortable companies, prices and safety rules."
+- name: "A few words of Malagasy"
+  page: preparer/mots-malgaches
+  text: "Greeting, thanking, asking a price: useful words and how to say them."
+- name: "Taking photos respectfully"
+  page: preparer/photographier
+  text: "People, tombs, ceremonies, parks and drones: what you need to know."
