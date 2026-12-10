@@ -6,7 +6,7 @@ breadcrumb:
   - name: "Madagascar"
     page: index
 intro: "We only collect what we need to find you the best quote. Here is what we do with your information."
-updated: "Last updated: 4 December 2026"
+updated: "Last updated: 10 December 2026"
 
 sections:
   - heading: "Who is responsible for your data"
@@ -52,7 +52,7 @@ sections:
   - heading: "Cookies and outside services"
     paragraphs:
       - "The site uses no cookies, for advertising or for audience measurement, so there is no cookie banner to accept. To count visits we use Umami, a cookie-free tool: it records the pages viewed, the country, the language and the site you came from, without identifying you."
-      - "Fonts are loaded from Google Fonts servers: your browser then shares your IP address with Google. Photo albums open on the site, without any outside service."
+      - "Fonts are hosted on the site itself: your browser does not contact Google or any other font service. Photo albums open on the site, without any outside service."
 
   - heading: "Security"
     paragraphs:
