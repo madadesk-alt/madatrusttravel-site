@@ -1,0 +1,65 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Die kleinen Tiere der Reise
+title: 'Blutegel, Skorpione, Bettwanzen, Mücken: die kleinen Tiere Madagaskars'
+description: 'Blutegel in den Regenwäldern, Skorpione im Süden, Bettwanzen, Sandflöhe und Mücken: wie Sie sich in Madagaskar vor kleinen Tieren schützen, ohne sich die Reise zu verderben.'
+intro: 'Zuerst die gute Nachricht: Madagaskar hat keine für Menschen tödliche Schlange und keine großen Raubtiere. Ärger machen die kleinen Tiere, und der bleibt fast immer harmlos. Mit ein paar Gewohnheiten halten Sie sie fern und genießen die Wälder entspannt.'
+facts_title: Das Wichtigste
+facts:
+- label: Schlangen
+  value: Keine für Menschen gefährliche Art
+- label: Blutegel
+  value: Regenwälder im Osten, vor allem in der Regenzeit
+- label: Skorpione
+  value: Trockene Regionen im Süden und Westen
+- label: Das echte Risiko
+  value: Mücken, Überträger von Malaria und Dengue
+sections:
+- heading: Blutegel in den Regenwäldern
+  photo: destinations/ranomafana
+  caption: Der Regenwald von Ranomafana, nach Regen das Reich der Blutegel.
+  paragraphs:
+  - In Ranomafana, Andasibe, Masoala oder Marojejy leben auf den feuchten Pfaden Landblutegel, besonders nach Regen. Sie klettern über die Schuhe hoch und schlüpfen unter die Kleidung. Der Biss tut nicht weh und überträgt keine Krankheiten, blutet aber eine Weile.
+  - Stecken Sie die Hose in lange Socken und kontrollieren Sie die Beine bei jeder Pause. Zum Entfernen schieben Sie einen Fingernagel unter den Saugnapf, statt zu ziehen, oder warten, bis der Egel abfällt. Etwas Salz oder Mückenschutz bringt ihn auch zum Loslassen.
+- heading: Skorpione und Spinnen
+  paragraphs:
+  - Im Süden und Westen, rund um den Isalo, Tuléar oder die Tsingy, kommen Skorpione nachts heraus. Ihr Stich ist schmerzhaft, bei gesunden Erwachsenen aber selten gefährlich. Schütteln Sie morgens die Schuhe aus, laufen Sie abends nicht barfuß und drehen Sie keine Steine mit bloßen Händen um.
+  - Die großen Spinnen im Wald, etwa die Seidenspinne mit ihrem goldenen Netz, sind beeindruckend und harmlos. Ihr Guide zeigt sie Ihnen gern.
+- heading: Bettwanzen und Sandflöhe
+  paragraphs:
+  - 'Bettwanzen gibt es hier wie überall, vor allem in sehr billigen Unterkünften. Kontrollieren Sie bei der Ankunft mit der Lampe die Matratzennähte: Kleine schwarze Punkte sind ein schlechtes Zeichen. Lassen Sie Ihre Tasche geschlossen auf einem Stuhl, nicht auf dem Bett oder dem Boden.'
+  - Sandflöhe leben im Sand und Staub der Dörfer. Das Weibchen nistet sich unter der Haut eines Zehs ein und bildet eine kleine, juckende Beule. Tragen Sie abseits des Strandes geschlossene Schuhe oder Sandalen, und lassen Sie den Floh im Fall der Fälle sauber von einer Pflegekraft entfernen.
+- heading: Die Mücken
+  paragraphs:
+  - Mücken übertragen nachts Malaria und tagsüber Dengue oder Chikungunya. Sie verdienen die meiste Aufmerksamkeit. Wirksamer Mückenschutz, lange Kleidung am Abend und ein Moskitonetz in der Nacht reichen in den allermeisten Fällen.
+  bullets:
+  - Ein Mückenschutz mit DEET oder Icaridin.
+  - Lange Socken und eine leichte Hose für den Wald.
+  - Eine Stirnlampe, um das Zimmer zu prüfen.
+  - Eine Pinzette im Gepäck.
+tips:
+- kind: bonplan
+  text: Für die Regenwälder machen leichte Gamaschen oder Egelsocken den Tag angenehmer. Manchmal bekommt man sie am Parkeingang.
+- kind: avoid
+  text: Barfuß durch Dörfer oder abends um die Bungalows gehen. So holt man sich Sandflöhe und Skorpionstiche.
+faq:
+- q: Gibt es in Madagaskar gefährliche Schlangen?
+  a: Nein. Madagaskars Schlangen sind für Menschen nicht gefährlich. Die echten Risiken kommen von Mücken.
+- q: Sind Blutegel gefährlich?
+  a: 'Nein. Ihr Biss tut nicht weh und überträgt keine Krankheiten. Er blutet ein wenig: desinfizieren und ein Pflaster drauf.'
+- q: Wie vermeidet man Bettwanzen?
+  a: Prüfen Sie bei der Ankunft die Matratze, lassen Sie die Tasche geschlossen und erhöht stehen und wechseln Sie beim geringsten Zweifel das Zimmer. Zu Hause waschen Sie die Kleidung bei 60 Grad.
+sources:
+- name: 'CDC: Madagaskar, Gesundheitsinformationen für Reisende'
+  url: https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar
+- name: Institut Pasteur de Madagascar
+  url: https://www.pasteur.mg/
+related:
+- preparer/sante
+- preparer/peste-dengue-rougeole
+- preparer/valise

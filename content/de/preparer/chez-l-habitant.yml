@@ -1,0 +1,63 @@
+template: article
+name: Bei Einheimischen übernachten
+title: 'Bei Familien in Madagaskar übernachten: Dorfaufenthalte und gemeindebasierter Tourismus'
+description: Wo und wie man in Madagaskar bei Familien übernachtet, was einen in einem Dorfhaus erwartet, wie viel man zahlt und welche Höflichkeitsregeln gelten.
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+intro: 'In einer Familie schlafen, den Reis am Abend teilen und im Dorf im Hochland vom Hahn geweckt werden: Das ist in Madagaskar möglich, und solche Nächte gehören oft zu den stärksten Erinnerungen einer Reise. Der Komfort ist einfach, die Gastfreundschaft groß.'
+facts_title: Das Wichtigste
+facts:
+- label: Wo
+  value: Vor allem in den Dörfern des Hochlands und am Rand der Parks
+- label: Wie
+  value: Über einen lokalen Guide, eine Agentur oder einen Dorfverein
+- label: Komfort
+  value: 'Einfach: Eimerdusche, Toilette draußen, kaum Strom'
+- label: Zu beachten
+  value: Die Fady, lokale Tabus, und die Essenszeiten
+sections:
+- heading: Wo man bei Familien wohnt
+  photo: preparer/budget
+  caption: Hügel und Dörfer des Hochlands rund um Fianarantsoa.
+  paragraphs:
+  - Familienaufenthalte gibt es vor allem in den Dörfern des Hochlands, rund um Ambositra und die Zafimaniry-Dörfer, in der Gegend von Ambalavao und in der Nähe einiger Parks, wo Gemeinden Wanderer aufnehmen. An der Küste nehmen auch Fischerfamilien Gäste auf, oft über einen Guide.
+  - 'Man klopft nicht an irgendeine Tür. Gehen Sie über einen lokalen Guide, eine Agentur oder einen Dorfverein: Sie kennen die Gastfamilien, legen einen fairen Preis fest und kündigen Sie beim Dorfvorsteher, dem Fokontany, an. So stellen Sie auch sicher, dass das Geld bei der Familie ankommt.'
+- heading: Was Sie erwartet
+  paragraphs:
+  - Das Haus ist oft aus Ziegeln oder Holz, im Hochland zweistöckig. Meist bekommen Sie das beste Zimmer, mit Bett oder Matte. Gewaschen wird mit dem Eimer, die Toilette ist eine Hütte hinten im Hof. Strom gibt es, wenn überhaupt, als eine Glühbirne am Solarpaneel.
+  - 'Gegessen wird früh, bei Einbruch der Dunkelheit: ein großer Teller Reis mit Beilage, Blattgemüse, Bohnen, manchmal Fleisch oder Fisch. Man isst mit dem Löffel, oft auf einer Matte sitzend. Probieren Sie alles, wenigstens ein wenig: Ein Gericht abzulehnen kann kränken.'
+- heading: Höflichkeitsregeln
+  paragraphs:
+  - Jede Region, manchmal jedes Dorf, hat ihre Fady, Tabus, die ein Lebensmittel, eine Geste, einen Ort oder einen Tag betreffen können. Fragen Sie Ihren Guide vor der Ankunft, was zu vermeiden ist. Zeigen Sie nie mit dem Finger auf ein Grab und fragen Sie immer, bevor Sie jemanden fotografieren.
+  - 'Bringen Sie ein kleines, nützliches Geschenk für die Familie mit: Kaffee, Zucker, Hefte für die Schulkinder. Zahlen Sie den vereinbarten Preis dem Erwachsenen, der Sie aufnimmt, nie den Kindern. Wenn Sie mehrere Tage bleiben, bieten Sie Hilfe an: Reis stampfen oder Wasser holen bringt viele Gespräche in Gang.'
+  bullets:
+  - Eine Stirnlampe und Toilettenpapier.
+  - Ein leichter Schlafsack oder ein Seideninlett.
+  - Ein imprägniertes Moskitonetz an der Küste.
+  - 'Ein paar Wörter Madagassisch: misaotra, danke, und veloma, auf Wiedersehen.'
+tips:
+- kind: bonplan
+  text: Lernen Sie beim ersten Essen „Tsara be!“ zu sagen, das ist sehr gut. Ihre Gastgeberin wird es nicht vergessen.
+- kind: avoid
+  text: Den Dorfkindern Süßigkeiten oder Geld verteilen. Gehen Sie stattdessen über die Eltern oder die Schule, in Absprache mit dem Guide.
+faq:
+- q: Kann man in Madagaskar bei Familien übernachten?
+  a: Ja, vor allem in den Dörfern des Hochlands und in der Nähe einiger Parks. Gehen Sie über einen lokalen Guide, eine Agentur oder einen Dorfverein, die die Familien kennen und einen fairen Preis festlegen.
+- q: Wie viel zahlt man für eine Nacht bei einer Familie?
+  a: Der Preis wird vorab mit dem Guide oder dem Verein vereinbart, meist mit Mahlzeiten. Zahlen Sie den vereinbarten Betrag an den Erwachsenen, der Sie aufnimmt, und bringen Sie ein kleines nützliches Geschenk mit.
+- q: Welchen Komfort kann man erwarten?
+  a: 'Einfachen Komfort: Bett oder Matte, Eimerdusche, Toilette draußen und wenig oder gar keinen Strom. Die Gastfreundschaft macht das mehr als wett.'
+sources:
+- name: 'Wikipedia: die Zafimaniry und ihre Dörfer im Hochland (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Zafimaniry
+- name: 'France Diplomatie: Madagaskar, Reisehinweise (abgelegene Regionen)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- culture/fady
+- preparer/mots-malgaches
+- preparer/hotels
+- artisanat/bois-zafimaniry

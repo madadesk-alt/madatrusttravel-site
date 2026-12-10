@@ -1,0 +1,67 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: In einer Garküche essen
+title: 'Garküchen (Hotely) in Madagaskar: so isst man gut, ohne krank zu werden'
+description: Wie man eine Hotely auswählt, was man bestellt, was man zahlt und die einfachen Regeln, um in madagassischen Garküchen zu essen, ohne krank zu werden.
+intro: 'Die Hotely ist die madagassische Garküche: ein paar Tische, eine offene Küche, eine Tafel und Töpfe, die schon am Morgen dampfen. Für wenige Euro bekommt man einen großen Teller Reis, zwischen Fahrern, Angestellten und Familien. Es ist die beste Art, die echte Küche des Landes zu probieren, vorausgesetzt, man wählt die richtige.'
+facts_title: Das Wichtigste
+facts:
+- label: Preis einer Mahlzeit
+  value: Etwa 3 bis 8 €
+- label: Das gute Zeichen
+  value: Ein Raum voller Madagassen
+- label: Zu trinken
+  value: Verschlossenes Flaschenwasser oder heißes Ranovola
+- label: Bezahlen
+  value: In Ariary, in kleinen Scheinen
+sections:
+- heading: Die richtige Hotely finden
+  photo: destinations/ambositra
+  caption: Der Markt von Ambositra. Hotely liegen oft direkt neben den Märkten.
+  paragraphs:
+  - 'Der beste Hinweis ist der Andrang. Ein voller Raum am Mittag bedeutet eine Küche mit schnellem Umsatz, frische Gerichte und ehrliche Preise. Schauen Sie sich auch die Küche an: Die Töpfe sollten auf dem Feuer stehen, zugedeckt, und das Geschirr sauber sein.'
+  - Kommen Sie zu den Essenszeiten, gegen Mittag oder am frühen Abend. Am Nachmittag warten die Gerichte schon seit Stunden.
+- heading: Was man bestellt
+  paragraphs:
+  - 'Man isst Reis, Vary, mit einem Laoka, der Beilage. Die Klassiker: Romazava, Brühe aus Blattgemüse und Zebu, Henakisoa, Schwein mit Blattgemüse, Akoho, Huhn in Soße, oder Ravitoto, gestampfte Maniokblätter mit Schwein. Chinesisch inspirierte Gerichte, Mi Sao, gebratene Nudeln, und chinesische Suppe gibt es überall.'
+  - Morgens trinkt man Kafe Gasy zu Mofo Gasy, kleinen Reiskuchen, oder Krapfen. Abends brutzeln an den Straßenecken Zebuspieße, Masikita.
+- heading: Essen, ohne krank zu werden
+  paragraphs:
+  - Es gelten die Regeln jedes heißen Landes. Essen Sie heiß und gut gegart, was direkt aus dem Topf oder vom Grill kommt. Meiden Sie Rohkost, Salate, mit Wasser gemischte Säfte und Eis. Obst, das Sie selbst schälen, ist unbedenklich.
+  - 'Oft wird Ihnen Ranovola serviert, Reiswasser: Wasser, das mit dem angerösteten Reis vom Topfboden gekocht wurde. Sehr heiß serviert ist es abgekocht und daher sicher. Sonst verlangen Sie verschlossenes Flaschenwasser.'
+  bullets:
+  - Heiße Gerichte, vor Ihnen gegart oder frisch vom Feuer.
+  - Keine Rohkost und kein Eis.
+  - Verschlossenes Wasser oder sehr heißes Ranovola.
+  - Desinfektionsgel vor dem Essen.
+- heading: Bezahlen und Umgangsformen
+  paragraphs:
+  - 'Bezahlt wird am Ende, in Ariary, oft an der Theke. Halten Sie kleine Scheine bereit: Wechselgeld fehlt oft. Der Preis ist für alle gleich, und Trinkgeld lässt man nur für einen besonderen Dienst.'
+  - Einen Tisch mit Fremden zu teilen ist normal. Ein „Salama“, guten Tag, beim Hereinkommen und ein „Misaotra“, danke, beim Gehen öffnen oft das Gespräch.
+tips:
+- kind: bonplan
+  text: 'Fragen Sie Ihren Fahrer, wo er isst: Das ist fast immer eine gute Hotely, und er nimmt Sie gern mit.'
+- kind: avoid
+  text: In einer Garküche an der Straße einen gemischten Salat oder frisch gepressten Saft mit Eis bestellen.
+faq:
+- q: Kann man in Madagaskar in Garküchen essen?
+  a: Ja. Wählen Sie eine gut besuchte Hotely, essen Sie heiß und gut gegart, meiden Sie Rohkost und Eis, und trinken Sie verschlossenes Wasser oder sehr heißes Ranovola.
+- q: Was kostet eine Mahlzeit in einer Hotely?
+  a: Etwa 3 bis 8 € für einen Teller Reis mit Beilage, ein Getränk und einen Kaffee. Die Preise hängen von Stadt und Gericht ab.
+- q: Was ist Ranovola?
+  a: 'Reiswasser: Wasser, das mit dem angerösteten Reis vom Topfboden gekocht wurde. Sehr heiß serviert kann man es bedenkenlos trinken.'
+sources:
+- name: 'Wikipedia: die madagassische Küche (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Cuisine_malgache
+- name: 'CDC: sicher essen und trinken auf Reisen (auf Englisch)'
+  url: https://wwwnc.cdc.gov/travel/page/food-water-safety
+related:
+- culture/cuisine
+- preparer/vegetarien-allergies
+- preparer/budget
+- preparer/sante

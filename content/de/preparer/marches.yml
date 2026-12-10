@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Die Märkte Madagaskars
+title: 'Die Märkte Madagaskars: Analakely, Andravoahangy, La Digue und die Märkte in der Provinz'
+description: 'Die großen Märkte von Antananarivo und in der Provinz: was man dort findet, wann man hingeht, wie man handelt und seine Sachen schützt.'
+intro: 'Ein madagassischer Markt ist eine Stadt in der Stadt: Stände mit Gemüse, Reis und getrocknetem Fisch, Berge von Kleidung, Schmiede, Verkäufer traditioneller Heilmittel, und überall Sonnenschirme. Hier spürt man das Land wie kaum anderswo, und man kann gut einkaufen.'
+facts_title: Das Wichtigste
+facts:
+- label: Für Kunsthandwerk in Tana
+  value: Der Markt La Digue an der Straße zum Flughafen
+- label: Für die Atmosphäre
+  value: Analakely im Zentrum von Tana
+- label: Der größte
+  value: Andravoahangy, nördlich des Zentrums
+- label: Aufpassen auf
+  value: Taschendiebe im Gedränge
+sections:
+- heading: In Antananarivo
+  photo: img/marche-parasols
+  caption: Eine Marktstraße unter bunten Sonnenschirmen, von oben gesehen.
+  paragraphs:
+  - Analakely im Herzen der Unterstadt ist der lebendigste Markt von Tana. Seine Pavillons mit Ziegeldächern und die Nachbarstraßen bieten Obst, Gemüse, Gewürze, Kleidung und Alltagsdinge. Er nimmt einen Teil der Fläche des alten Zoma ein, des großen Freitagsmarkts, der die Stadt berühmt machte.
+  - 'Andravoahangy nördlich des Zentrums ist riesig und weniger touristisch: Stoffe, Flechtwaren, Eisenwaren, Ersatzteile und ein Bereich für Kunsthandwerk. Der Markt La Digue an der Straße zum Flughafen vereint Dutzende Kunsthandwerksstände: Raffia, Stickereien, geschnitztes Holz, Steine, Gewürze. Der praktische Ort für Souvenirs, besonders am letzten Tag.'
+- heading: In der Provinz
+  paragraphs:
+  - Jede Stadt hat ihren großen Markt, und an Markttagen kommen die Dörfer der Umgebung. In Antsirabe ist der Samstagsmarkt, Asabotsy, einer der lebhaftesten im Hochland. In Ambalavao versammelt der Zebumarkt, der größte des Landes, jede Woche die Hirten aus dem Süden mit ihren Herden.
+  - An der Küste finden Fischmärkte früh am Morgen statt, wenn die Pirogen zurückkommen. In Ambositra und Fianarantsoa mischen sich auf den Märkten landwirtschaftliche Produkte und Kunsthandwerk aus dem Hochland.
+- heading: Handeln und bezahlen
+  paragraphs:
+  - Auf Kunsthandwerksmärkten wird gehandelt, gut gelaunt. Fragen Sie nach dem Preis, bieten Sie weniger und einigen Sie sich. Auf Lebensmittelmärkten sind die Preise meist fest und oft für alle gleich.
+  - Zahlen Sie in Ariary, mit kleinen Scheinen, und verteilen Sie Ihr Geld auf mehrere Taschen. Ein Verkäufer ohne Wechselgeld für einen großen Schein holt es beim Nachbarn.
+- heading: Seine Sachen schützen
+  paragraphs:
+  - 'Märkte sind voll, und Taschendiebe arbeiten dort. Lassen Sie Pass und Wertsachen im Hotel, tragen Sie die Tasche vor dem Körper und holen Sie nur den nötigen Betrag heraus. Kameras ziehen Blicke auf sich: Fragen Sie, bevor Sie einen Verkäufer fotografieren.'
+tips:
+- kind: bonplan
+  text: 'Gehen Sie früh auf den Markt, gegen 7 oder 8 Uhr: Es ist kühl, die Ware frisch, und die Verkäufer haben Zeit für ein Gespräch.'
+- kind: avoid
+  text: Mit offener Tasche, dem Handy in der Gesäßtasche und allen Scheinen in einem Portemonnaie auf den Markt gehen.
+faq:
+- q: Welcher ist der beste Kunsthandwerksmarkt in Antananarivo?
+  a: Der Markt La Digue an der Straße zum Flughafen mit Dutzenden Kunsthandwerksständen. Auch Andravoahangy hat einen weniger touristischen Kunsthandwerksbereich.
+- q: Gibt es den Zoma noch?
+  a: Der große Freitagsmarkt von Analakely ist stark geschrumpft. Das Viertel bleibt aber jeden Tag ein sehr lebendiger Markt.
+- q: Sollte man auf Märkten handeln?
+  a: Auf Kunsthandwerksmärkten ja, gut gelaunt. Auf Lebensmittelmärkten sind die Preise meist fest.
+sources:
+- name: 'Wikipedia: Analakely, Viertel und Markt von Antananarivo (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Analakely
+- name: 'France Diplomatie: Madagaskar, Reisehinweise (Taschendiebstahl an belebten Orten)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- destinations/antananarivo
+- preparer/pourboires-marchandage
+- preparer/souvenirs
+- culture/zebu

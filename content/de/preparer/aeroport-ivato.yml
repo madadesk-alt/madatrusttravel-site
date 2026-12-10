@@ -1,0 +1,66 @@
+template: article
+name: Ankunft in Ivato
+title: 'Ankunft am Flughafen Ivato: Formalitäten, Geldwechsel, Transfer und Ankunft bei Nacht'
+description: 'Visum, Zoll, Geldwechsel, SIM-Karte und Taxi: was Sie am Flughafen Ivato erwartet und wie Sie Antananarivo entspannt erreichen, auch spät am Abend.'
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+intro: Fast jede Madagaskar-Reise beginnt in Ivato, dem internationalen Flughafen von Antananarivo, etwa fünfzehn Kilometer nordwestlich des Zentrums. Zwischen Flugzeugtür und Ausgang vergeht eine Stunde, manchmal mehr. Wenn Sie vorher wissen, in welcher Reihenfolge alles abläuft, wird diese erste Stunde viel leichter, besonders wenn das Flugzeug nach Einbruch der Dunkelheit landet.
+warning: Die französischen Behörden raten von Fahrten bei Nacht ab. Wenn Sie spät landen, lassen Sie sich von Ihrem Hotel oder Ihrer Agentur abholen oder übernachten Sie in Flughafennähe.
+facts_title: Das Wichtigste
+facts:
+- label: Entfernung zum Zentrum
+  value: Etwa fünfzehn Kilometer, 30 Minuten bis über eine Stunde je nach Verkehr
+- label: Visum
+  value: E-Visum vor der Abreise oder Schalter bei der Ankunft
+- label: In der Halle
+  value: Wechselstuben, Geldautomaten, Schalter der Mobilfunkanbieter
+- label: Taxi ins Zentrum
+  value: Rund 50.000 Ar im Jahr 2026, nachts teurer
+sections:
+- heading: Vom Flugzeug zum Ausgang
+  photo: preparer/visa
+  caption: 'Pass und Tickets: ab dem Verlassen des Flugzeugs griffbereit halten.'
+  paragraphs:
+  - 'Zuerst kommt die Passkontrolle. Mit E-Visum zeigen Sie es ausgedruckt zusammen mit dem Pass. Ohne gehen Sie vor der Grenzpolizei zum Visumschalter: Halten Sie den Betrag in bar und einen Stift für das Formular bereit. Danach folgen Gepäck und Zoll.'
+  - 'Die Gepäckbänder sind manchmal langsam, und die Schlange am Visumschalter wird lang, wenn zwei Langstreckenflüge gleichzeitig ankommen. Wertsachen gehören ins Handgepäck: France Diplomatie meldet Diebstähle aus aufgegebenem Gepäck in Ivato.'
+- heading: Geldwechsel, Geldautomaten und SIM-Karte
+  paragraphs:
+  - 'In der Ankunftshalle finden Sie Wechselstuben, Geldautomaten und die Schalter der drei Anbieter Yas, Orange und Airtel. Wechseln Sie genug für zwei oder drei Tage: Der Kurs ist dort nicht immer der beste, aber Sie haben Ariary für das Taxi, das Trinkgeld des Gepäckträgers und das erste Abendessen.'
+  - Bewahren Sie die Wechselbelege auf. Der Zoll kann sie bei der Ausreise verlangen, und Sie brauchen sie zum Rücktausch von Ariary.
+  bullets:
+  - 'Verlangen Sie kleine Scheine: Fahrer und Garküchen haben selten Wechselgeld.'
+  - Für die SIM-Karte brauchen Sie Ihren Pass. Das Telefon muss entsperrt sein.
+- heading: Nach Antananarivo
+  paragraphs:
+  - 'Die Flughafentaxis warten am Ausgang. Den Preis vereinbaren Sie vor dem Einsteigen: 2026 rechnen Sie mit rund 50.000 Ariary ins Zentrum, abends mit mehr. Inoffizielle Taxis sind billiger, aber bei Problemen haben Sie keinerlei Handhabe.'
+  - 'Am einfachsten ist ein Transfer über Ihr Hotel oder Ihre Agentur: Jemand wartet mit einem Namensschild auf Sie. Die meisten Hotels in Tana bieten das an, oft zu einem ähnlichen Preis wie ein Taxi.'
+- heading: Ankunft bei Nacht
+  paragraphs:
+  - 'Mehrere Flüge aus Europa landen abends oder mitten in der Nacht. Die Straßen von Tana sind schlecht beleuchtet, und die französischen Behörden raten, nach Einbruch der Dunkelheit nicht unterwegs zu sein. Zwei Lösungen haben sich bewährt: ein vorab gebuchter Transfer oder eine erste Nacht in einem der Hotels nahe dem Flughafen, fünf bis zehn Minuten entfernt.'
+  - 'Eine Nacht in Ivato hat noch einen Vorteil: Am nächsten Morgen fahren Sie nach Andasibe, Antsirabe oder zu einem Inlandsflug, ohne die Stadt im Berufsverkehr zu durchqueren.'
+tips:
+- kind: bonplan
+  text: Schicken Sie dem Hotel am Tag vor der Abreise Ihre Flugnummer. Bei Verspätung weiß es, wann es Sie erwarten soll.
+- kind: avoid
+  text: Dem ersten Gepäckträger oder Schlepper folgen, der Ihren Wagen nimmt. Lehnen Sie höflich ab oder vereinbaren Sie vorher den Preis.
+faq:
+- q: Wie lange dauert es, aus dem Flughafen Ivato herauszukommen?
+  a: Etwa eine Stunde, manchmal mehr, wenn mehrere Flüge gleichzeitig landen oder Sie das Visum am Schalter holen. Ein E-Visum vor der Abreise spart Zeit.
+- q: Was kostet ein Taxi von Ivato ins Zentrum von Tana?
+  a: Rund 50.000 Ariary im Jahr 2026, nachts etwas mehr. Der Preis wird vor dem Einsteigen ausgehandelt. Ein über das Hotel gebuchter Transfer kostet oft etwa gleich viel.
+- q: Kann man am Flughafen Geld abheben?
+  a: Ja, in der Ankunftshalle gibt es Geldautomaten und Wechselstuben. Heben Sie genug für die ersten Tage ab oder wechseln Sie es, in kleinen Scheinen.
+sources:
+- name: 'France Diplomatie: Madagaskar, Reisehinweise (Gepäckdiebstahl, Fahrten bei Nacht)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: Ravinala Airports, Betreiber des Flughafens Ivato
+  url: https://www.ravinala-airports.aero/
+related:
+- preparer/visa
+- preparer/argent
+- preparer/derniere-nuit-tana
+- preparer/telephone-internet

@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Sicher baden
+title: 'Baden in Madagaskar: sichere Strände, Haie, Strömungen und Seeigel'
+description: Wo man in Madagaskar gefahrlos baden kann, warum man die Ostküste außerhalb der Lagunen meiden sollte und wie man sich vor Strömungen, Seeigeln, Steinfischen und Bilharziose schützt.
+intro: Madagaskar hat über 5.000 Kilometer Küste, aber nicht überall kann man baden. An der Ostküste ist der Ozean kraftvoll, und Haie sind in den Gewässern unterwegs. Anderswo bieten vom Riff geschützte Lagunen ruhiges, warmes Wasser. Entscheidend ist zu wissen, wohin und worauf man tritt.
+facts_title: Das Wichtigste
+facts:
+- label: Wo baden
+  value: 'In riffgeschützten Lagunen: Nosy Be, Ifaty, Anakao, Sainte-Marie, Foulpointe'
+- label: Meiden
+  value: Den offenen Ozean an der Ostküste, auch den Strand von Tamatave
+- label: Süßwasser
+  value: 'Kein Baden in Seen und Flüssen: Bilharziose-Risiko'
+- label: Mitnehmen
+  value: Badeschuhe
+sections:
+- heading: Lagunen ja, offener Ozean nein
+  photo: destinations/anakao
+  caption: 'Die Lagune von Anakao, vom Riff geschützt: ruhiges Wasser zum Schwimmen.'
+  paragraphs:
+  - 'Am schönsten badet man dort, wo ein Korallenriff die Dünung bricht: rund um Nosy Be und seine Inselchen, in den Lagunen von Ifaty und Anakao im Südwesten, auf der Lagunenseite von Sainte-Marie oder in Foulpointe nördlich von Tamatave. Das Wasser ist dort fast das ganze Jahr ruhig, klar und warm.'
+  - 'An der Ostküste, außerhalb dieser Lagunen, trifft der Ozean ungebremst auf den Strand. Die Wellen sind stark, Strömungen ziehen hinaus, und es gibt Haie. In Tamatave ist der Stadtstrand nicht zum Schwimmen da: Jedes Jahr werden dort Ertrinkungsfälle gemeldet. Wenn die Einheimischen nicht baden, baden Sie auch nicht.'
+- heading: Strömungen und Gezeiten
+  paragraphs:
+  - An der Westküste, in Morondava oder Majunga, sind die Gezeiten stark, und das Meer kann sich mehrere hundert Meter zurückziehen. Informieren Sie sich vor einem Ausflug zu Fuß oder mit der Piroge über die Zeiten.
+  - 'Wenn Sie eine Strömung erfasst, schwimmen Sie nicht dagegen an. Schwimmen Sie parallel zum Strand, bis Sie heraus sind, und dann zurück ans Ufer. Nur wenige Strände sind bewacht: Schwimmen Sie nie allein und nie nach Alkohol.'
+- heading: Seeigel, Steinfische und Korallen
+  paragraphs:
+  - Auf dem Grund der Lagunen leben Seeigel und seltener Steinfische, die fast unsichtbar auf dem Sand liegen. Ihr Stich ist sehr schmerzhaft. Tragen Sie Badeschuhe und treten Sie nicht auf Felsen und Korallen, die Sie dabei auch beschädigen würden.
+  - Nach einem Steinfischstich tauchen Sie den Fuß in so heißes Wasser, wie Sie es ohne Verbrühung aushalten, und gehen zum Arzt. Bei einem Seeigel entfernen Sie die sichtbaren Stacheln und desinfizieren.
+- heading: 'Seen und Flüsse: Vorsicht'
+  paragraphs:
+  - Bilharziose, eine Krankheit durch einen winzigen Wurm, der durch die Haut eindringt, kommt in Madagaskars Süßwasser vor. Baden oder waten Sie nicht barfuß in Seen, Flüssen und Reisfeldern. Hotelpools, Meerwasser und stark strömende Wasserfälle in den Parks, wenn der Guide es erlaubt, sind davon nicht betroffen.
+tips:
+- kind: bonplan
+  text: 'Fragen Sie den Hotelchef, wo und wann man baden kann: Er kennt Strömungen, Gezeiten und die Stellen, an denen Familien schwimmen.'
+- kind: avoid
+  text: Im Ozean bei Tamatave oder an den offenen Stränden der Ostküste baden.
+faq:
+- q: Gibt es in Madagaskar Haie?
+  a: Ja, vor allem an der Ostküste, wo kein Riff den Ozean abschirmt. In den geschlossenen Lagunen von Nosy Be, Ifaty, Anakao oder Sainte-Marie badet man ohne Sorge.
+- q: Kann man in Tamatave baden?
+  a: Besser nicht. Der Stadtstrand ist Strömungen, Wellen und Haien ausgesetzt. Fahren Sie lieber nach Foulpointe oder Mahambo im Norden, wo ein Riff die Lagune schützt.
+- q: Kann man in Seen baden?
+  a: Davon wird abgeraten. Im Süßwasser kommt Bilharziose vor. Bleiben Sie beim Meer, bei Pools und bei Orten, die Ihr Guide kennt.
+sources:
+- name: 'Weltgesundheitsorganisation: Schistosomiasis (Bilharziose)'
+  url: https://www.who.int/fr/news-room/fact-sheets/detail/schistosomiasis
+- name: 'Jean-Michel Dewailly, Géographie et cultures: ein Stadtstrand ohne Badegäste, Toamasina (auf Französisch)'
+  url: https://journals.openedition.org/gc/1062
+related:
+- destinations/nosy-be
+- destinations/tulear-ifaty
+- destinations/foulpointe-mahambo
+- preparer/sante

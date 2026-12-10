@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Streiks, Stromausfälle, Engpässe
+title: 'Unvorhergesehenes in Madagaskar: Demonstrationen, Stromausfälle, Treibstoffmangel'
+description: 'Demonstrationen, Stromabschaltungen, Wasserausfälle, Treibstoffmangel, leere Geldautomaten: wie man in Madagaskar reist, wenn Unvorhergesehenes passiert, und wie man sich vorbereitet.'
+intro: 'In Madagaskar kann ein gut geplantes Programm aus Gründen entgleisen, die nichts mit dem Wetter zu tun haben: ein Stromausfall, der den ganzen Abend dauert, eine Tankstelle ohne Diesel, eine Demonstration, die das Zentrum von Tana blockiert. Nichts davon verhindert das Reisen. Man braucht nur Puffer und ein paar Reserven.'
+facts_title: Das Wichtigste
+facts:
+- label: Strom
+  value: Regelmäßige Abschaltungen in den großen Städten
+- label: Wasser
+  value: Häufige Ausfälle in Tana, Hotels haben oft eine Reserve
+- label: Demonstrationen
+  value: Fernhalten
+- label: Immer dabei
+  value: Bargeld, ein geladener Akku, ein Puffertag
+sections:
+- heading: Demonstrationen und politische Lage
+  photo: destinations/tamatave
+  caption: Tamatave, eine der großen Städte mit Stromabschaltungen.
+  paragraphs:
+  - Ende September 2025 führten Demonstrationen, die aus dem Ärger über Wasser- und Stromausfälle entstanden, zu einem Regimewechsel. In Tana und in der Provinz ist wieder Ruhe eingekehrt, aber Kundgebungen sind weiterhin möglich, besonders um Jahrestage herum.
+  - 'Halten Sie sich von jeder Ansammlung fern, auch einer friedlichen, und folgen Sie dem Rat Ihres Hotels oder Guides. Demonstrationen finden meist im Zentrum von Antananarivo statt, rund um den Platz des 13. Mai: Ein Umweg genügt oft.'
+- heading: Stromabschaltungen und Wasserausfälle
+  paragraphs:
+  - Jirama, der staatliche Wasser- und Stromversorger, schaltet in Antananarivo, Tamatave oder Diego-Suarez regelmäßig für einige Stunden reihum den Strom ab. 2026 hat sich die Lage verbessert, aber die Abschaltungen gehen weiter, besonders in der Trockenzeit, wenn die Stauseen wenig Wasser haben.
+  - Gute Hotels haben einen Generator und eine Wasserreserve, kleine nicht immer. Halten Sie eine Stirnlampe griffbereit, laden Sie alles, sobald es geht, und wundern Sie sich nicht über eine kalte Dusche an einem Abend.
+- heading: Treibstoff und Verkehr
+  paragraphs:
+  - 'Manchmal geht Tankstellen der Treibstoff aus, meist für einige Tage. Taxi-brousse fahren dann seltener und erhöhen die Preise. Mit Fahrer ist das vorher geregelt: Er kennt die zuverlässigen Tankstellen und tankt, wann er kann.'
+  - Streiks betreffen manchmal den Verkehr oder Behörden. Sie werden meist vorher in der lokalen Presse angekündigt. Ihre Agentur oder Ihr Hotel informiert Sie.
+- heading: Geld und Geldautomaten
+  paragraphs:
+  - Bei Strom- oder Netzausfall stehen Geldautomaten und Kartenterminals still. Außerhalb der großen Städte sind sie ohnehin selten. Haben Sie immer Bargeld für zwei oder drei Tage dabei, auf mehrere Taschen verteilt.
+tips:
+- kind: bonplan
+  text: 'Lesen Sie jeden Morgen die Schlagzeilen von L''Express de Madagascar oder Midi Madagasikara: In zwei Minuten wissen Sie, ob eine Demonstration, ein Streik oder eine Abschaltung angekündigt ist.'
+- kind: avoid
+  text: Am Tag vor einem internationalen Flug eine lange Straßenetappe einplanen. Eine Straßensperre, Treibstoffmangel oder ein Stau genügen, um alles durcheinanderzubringen.
+faq:
+- q: Ist eine Reise nach Madagaskar nach den Demonstrationen von 2025 sicher?
+  a: Laut den französischen Behörden ist in Tana und in der Provinz wieder Ruhe eingekehrt; sie raten, informiert zu bleiben und Menschenansammlungen zu meiden. Die touristischen Rundreisen laufen normal.
+- q: Sind Stromausfälle häufig?
+  a: Ja, in den großen Städten, als reihum geschaltete Abschaltungen von einigen Stunden. Gute Hotels haben einen Generator. Nehmen Sie Stirnlampe und Powerbank mit.
+- q: Was tun bei Treibstoffmangel?
+  a: 'Mit Fahrer überlassen Sie ihm die Organisation: Er kennt die Tankstellen. Mit dem Taxi-brousse rechnen Sie mit selteneren und teureren Abfahrten und planen einen Puffertag ein.'
+sources:
+- name: 'L''Express de Madagascar über AllAfrica: Jirama startet mehrere Projekte (November 2026)'
+  url: https://fr.allafrica.com/stories/202611070094.html
+- name: 'France Diplomatie: Madagaskar, Reisehinweise (Sicherheitslage)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/securite
+- preparer/argent
+- preparer/hotels
+- preparer/cyclone

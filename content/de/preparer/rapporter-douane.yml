@@ -1,0 +1,66 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Was man mitnehmen darf
+title: Was man aus Madagaskar mitnehmen darf und was der Zoll verbietet
+description: 'Vanille, Gewürze, Kunsthandwerk, Steine, Holz, Rum, Bargeld: was der madagassische Zoll bei der Ausreise erlaubt, welche Grenzen gelten und was verboten ist, etwa Tiere, bestimmte Pflanzen und Rosenholz.'
+intro: 'Vanille, Raffia, polierte Steine, Rhum arrangé: In Madagaskar füllen sich die Koffer schnell. Die meisten Einkäufe passieren den Zoll problemlos. Manche Produkte sind mengenmäßig begrenzt, andere brauchen eine Genehmigung, einige sind verboten. Hier die Regeln an einem Ort.'
+warning: 'Es ist verboten, geschützte Tiere und Pflanzen mitzunehmen: Lemuren, Schildkröten, Chamäleons, Orchideen, Pachypodien oder Rosenholz. Beschlagnahmungen sind häufig und die Strafen hoch.'
+facts_title: Das Wichtigste
+facts:
+- label: Bargeld bei der Ausreise
+  value: Höchstens 1.000 € ohne Wechselbescheinigung
+- label: Vanille
+  value: Angegebene Grenze von 2 kg pro Reisendem
+- label: Bearbeitete Steine
+  value: 250 g, darüber Genehmigung des Bergbauministeriums
+- label: Aufbewahren
+  value: Alle Rechnungen und Bescheinigungen
+sections:
+- heading: Was problemlos durchgeht
+  photo: nature/epices
+  caption: 'Getrocknete Gewürznelken: Gewürze passieren den Zoll ohne Schwierigkeiten.'
+  paragraphs:
+  - 'Gewöhnliches Kunsthandwerk reist problemlos: Raffia, Flechtwaren, Stickereien, Tischdecken, Seide, Antemoro-Papier, Gegenstände aus Zebuhorn und recyceltem Metall. Ebenso Gewürze, wilder Pfeffer, rosa Pfeffer, Kaffee und Schokolade für den Eigenbedarf.'
+  - Für pflanzliche Produkte nennt ein Dokument der madagassischen Zivilluftfahrt Grenzen von 2 kg Vanille und 1 kg für andere Produkte pro Reisendem. Bewahren Sie die Rechnungen auf, besonders für Vanille, die manchmal kontrolliert wird.
+- heading: Was ein Dokument braucht
+  paragraphs:
+  - Holzgegenstände, auch kleine, können eine Genehmigung der Behörde für Wasser und Wald erfordern. Seriöse Geschäfte liefern sie mit dem Gegenstand oder wissen, wie man sie bekommt. Für eine Statuette oder ein Tablett fragen Sie beim Kauf danach.
+  - Edel- und Schmucksteine unterliegen dem Bergbauministerium. Für Reisende sind die ohne Formalitäten erlaubten Mengen gering, etwa 250 g bearbeitete Steine. Darüber, oder für wertvolle Rohsteine, braucht man eine Genehmigung und eine Plombe. Verlangen Sie vom Verkäufer immer eine Rechnung und ein Herkunftszertifikat.
+- heading: Was verboten ist
+  bullets:
+  - 'Lebende oder tote Tiere und Teile davon: Lemuren, Schildkröten und ihre Panzer, Chamäleons, Geckos, Vögel, geschützte Muscheln.'
+  - 'Geschützte Pflanzen: Orchideen, Pachypodien, Aloen, Sukkulenten, Baobabsamen, außer mit amtlicher Genehmigung.'
+  - Rosenholz und Palisander, deren Einschlag verboten ist.
+  - Grab- und Kultgegenstände wie von Gräbern entfernte Aloalo sowie Antiquitäten.
+  - Gold, außer innerhalb der festgelegten Grenzen und mit Anmeldung.
+- heading: Bargeld und Heimkehr
+  paragraphs:
+  - Bei der Ausreise aus Madagaskar dürfen Sie nur den Gegenwert von 1.000 € in bar mitnehmen, außer Sie legen eine Wechselbescheinigung vor. Der Zoll hat die Kontrollen 2026 verschärft, in Ivato wie in Nosy Be.
+  - 'Bei der Ankunft in der Europäischen Union gelten die Regeln Ihres Landes: 1 Liter Spirituosen pro Erwachsenem, Verbot lebender Pflanzen und frischen Obsts ohne Zeugnis und das Washingtoner Artenschutzabkommen CITES. Ein verbotenes Souvenir kann bei der Ausreise wie bei der Einreise beschlagnahmt werden.'
+tips:
+- kind: bonplan
+  text: Stecken Sie alle Rechnungen samt Holz- und Steinzertifikaten in einen Umschlag. Am Zoll haben Sie sie in einer Sekunde parat.
+- kind: avoid
+  text: Einen Schildkrötenpanzer, eine seltene Muschel oder eine Orchidee kaufen, „weil der Verkäufer sagt, das sei erlaubt“. Das ist es nicht.
+faq:
+- q: Darf man Vanille aus Madagaskar mitnehmen?
+  a: Ja, für den Eigenbedarf. Ein amtliches Dokument nennt eine Grenze von 2 kg pro Reisendem. Bewahren Sie die Rechnung auf.
+- q: Braucht man für Holzgegenstände eine Bescheinigung?
+  a: 'Oft ja: Holzgegenstände können eine Genehmigung von Wasser und Wald erfordern. Fragen Sie beim Kauf im Geschäft danach. Rosenholz ist verboten.'
+- q: Wie viel Bargeld darf man aus Madagaskar ausführen?
+  a: Höchstens den Gegenwert von 1.000 €, außer mit einer Wechselbescheinigung einer zugelassenen Stelle.
+sources:
+- name: 'Zivilluftfahrt Madagaskar über die ICAO: Zoll-, Bergbau- und Pflanzenschutzregeln für Reisende'
+  url: https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf
+- name: 'L''Express de Madagascar über AllAfrica: verschärfte Kontrollen bei Devisen und Gold (Februar 2026)'
+  url: https://fr.allafrica.com/stories/202602260532.html
+related:
+- preparer/vanille
+- preparer/pierres-precieuses
+- preparer/souvenirs
+- preparer/derniere-nuit-tana

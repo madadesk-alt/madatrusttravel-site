@@ -1,0 +1,62 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Senioren, Schwangerschaft, eingeschränkte Mobilität
+title: Madagaskar für Senioren, Schwangere und Reisende mit eingeschränkter Mobilität
+description: 'Anstrengende Straßen, Hitze, begrenzte medizinische Versorgung, Malaria: wie man eine Madagaskar-Reise als Senior, Schwangere oder mit eingeschränkter Mobilität anpasst.'
+intro: 'Madagaskar ist nicht nur etwas für junge Wanderer. Viele Reisende über 70 verbringen dort wunderbare Reisen. Trotzdem verlangt das Land Ausdauer: lange Stunden auf der Straße, Hitze, wenige barrierefreie Einrichtungen, begrenzte Versorgung außerhalb der Hauptstadt. Mit einer passenden Route wird vieles einfacher.'
+warning: Internationale Gesundheitsbehörden raten Schwangeren, Malariagebiete nach Möglichkeit zu meiden. Sprechen Sie vor der Buchung mit Ihrem Arzt.
+facts_title: Das Wichtigste
+facts:
+- label: Versicherung
+  value: Mit Rücktransport, unverzichtbar
+- label: Tempo
+  value: Höchstens vier bis fünf Stunden Fahrt pro Tag
+- label: Barrierefreiheit
+  value: Sehr wenige angepasste Hotels und Orte
+- label: Medizinische Versorgung
+  value: In Tana ordentlich, anderswo sehr begrenzt
+sections:
+- heading: Für Senioren
+  photo: destinations/canal-des-pangalanes
+  caption: Den Pangalanes-Kanal entdeckt man mühelos per Boot.
+  paragraphs:
+  - Am anstrengendsten sind die Straßen. Ein bequemes Auto mit Fahrer, kürzere Etappen und alle zwei, drei Tage zwei Nächte am selben Ort machen die Reise viel erholsamer. Ein oder zwei Inlandsflüge ersparen lange Tage auf Pisten.
+  - 'Wählen Sie in den Parks die kurzen Rundwege: In Andasibe, Ranomafana oder am Montagne d''Ambre bieten Guides Runden von ein bis zwei Stunden an. Isalo, Tsingy oder Ankarana verlangen mehr Anstrengung und gute Beine. Sagen Sie dem Guide vorher, was Sie sich zutrauen: Er passt sich an.'
+- heading: In der Schwangerschaft
+  paragraphs:
+  - Malaria verläuft in der Schwangerschaft schwerer, und nicht jede Prophylaxe ist für Schwangere geeignet. Dengue, Chikungunya und holprige Straßen kommen hinzu. Gesundheitsbehörden raten, Malariagebiete in der Schwangerschaft zu meiden, wenn die Reise warten kann.
+  - Wenn Sie trotzdem fahren, dann in Absprache mit Ihrem Arzt, mit einem einfachen Aufenthalt nahe Antananarivo oder einem Krankenhaus, und prüfen Sie, ob Ihre Versicherung Schwangerschaft und Rücktransport abdeckt.
+- heading: Mit eingeschränkter Mobilität
+  paragraphs:
+  - 'Barrierefreie Einrichtungen sind selten. Gehsteige sind hoch oder fehlen, Tana ist eine Stadt der Hügel und Treppen, und wenige Hotels haben angepasste Zimmer. Bei Inlandsflügen geht man oft zu Fuß oder über eine Treppe an Bord: Bitten Sie bei der Buchung um Hilfe.'
+  - Mit einer Agentur, die Ihre Bedürfnisse kennt, ist die Reise trotzdem möglich. Sie wählt ebenerdige Hotels, ein passendes Fahrzeug und leicht zugängliche Orte, etwa die Strandpromenaden von Nosy Be oder einige flache Wege nahe den Parks. Lassen Sie sich vor der Bestätigung Fotos von Zimmern und Bädern schicken.
+- heading: Gesundheit und Versicherung
+  paragraphs:
+  - Außerhalb von Antananarivo fehlt es den Krankenhäusern oft an Mitteln, und eine Evakuierung nach La Réunion oder Europa ist sehr teuer. Eine Reiseversicherung mit Assistance und Rücktransport ist unverzichtbar. Nehmen Sie Ihre Medikamente in ausreichender Menge mit Rezept im Handgepäck mit.
+tips:
+- kind: bonplan
+  text: 'Bitten Sie die Agentur um einen Vordersitz oder einen Minibus mit Trittstufe: ein Detail, das die Knie über Hunderte Kilometer schont.'
+- kind: avoid
+  text: Mehrere lange Fahrtage aneinanderreihen. Besser weniger Regionen sehen und sie genießen.
+faq:
+- q: Kann man mit 75 nach Madagaskar reisen?
+  a: Ja, viele Reisende in diesem Alter tun das. Planen Sie ein bequemes Auto, kurze Etappen, Inlandsflüge für lange Strecken und eine gute Versicherung mit Rücktransport.
+- q: Kann man schwanger nach Madagaskar reisen?
+  a: Gesundheitsbehörden raten, Malariagebiete in der Schwangerschaft nach Möglichkeit zu meiden. Wenn Sie reisen, dann mit dem Einverständnis Ihres Arztes und einer Versicherung, die die Schwangerschaft abdeckt.
+- q: Ist Madagaskar rollstuhlgerecht?
+  a: 'Schwierig, aber mit einer Agentur, die Ihre Bedürfnisse kennt, möglich: ebenerdige Hotels, passendes Fahrzeug, ausgewählte Orte. Öffentliche Einrichtungen sind selten angepasst.'
+sources:
+- name: 'CDC: Madagaskar, Gesundheitsinformationen für Reisende (Malaria, Schwangerschaft)'
+  url: https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar
+- name: 'France Diplomatie: Madagaskar, Reisehinweise (Gesundheit, medizinische Einrichtungen)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/sante
+- preparer/temps-de-trajet
+- preparer/chauffeur-guide
+- preparer/en-famille

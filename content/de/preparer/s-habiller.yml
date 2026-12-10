@@ -1,0 +1,67 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Richtig anziehen
+title: Was man in Madagaskar trägt, in der Stadt, am Strand und im Dorf
+description: 'Kleidung in der Stadt, im Dorf, in der Kirche und am Strand, Tipps für Frauen, kalte Nächte im Hochland: wie man sich in Madagaskar kleidet, um sich wohlzufühlen und die Gepflogenheiten zu respektieren.'
+intro: Madagassen achten auf ihr Äußeres. In der Stadt wie im Dorf geht man sauber und ordentlich gekleidet aus dem Haus, auch mit wenig Geld, und sonntags zieht man sich für die Kirche schön an. Niemand verlangt das von Ihnen, aber schlichte, bedeckende Kleidung öffnet viele Türen. Sie schützt auch vor Sonne, Mücken und der Kälte im Hochland.
+facts_title: Das Wichtigste
+facts:
+- label: In Stadt und Dorf
+  value: Möglichst Schultern bedeckt und Kleidung bis zum Knie
+- label: Am Strand
+  value: Badeanzug ja, oben ohne nein
+- label: Hochland
+  value: Fleece und warme Jacke von Juni bis September
+- label: In der Kirche
+  value: Ordentliche Kleidung, lange Hosen für Männer
+sections:
+- heading: In Stadt und Dorf
+  photo: preparer/valise
+  caption: Leichte, bedeckende Kleidung und eine warme Schicht fürs Hochland.
+  paragraphs:
+  - 'In Antananarivo, Antsirabe oder Fianarantsoa kleiden sich die Leute eher klassisch: Hose oder Rock, sauberes Hemd oder T-Shirt. Kurze Shorts oder ein Trägertop stören in touristischen Straßen niemanden, ziehen aber in einfachen Vierteln und auf dem Land Blicke auf sich.'
+  - Im Dorf sind bedeckte Schultern und Kleidung bis zum Knie besser, für Frauen wie für Männer. Werden Sie in ein Haus oder zum Dorfvorsteher eingeladen, ist gepflegte Kleidung ein Zeichen von Respekt, das bemerkt wird.
+- heading: Für Frauen
+  paragraphs:
+  - 'Eine Frau kann problemlos in leichter Hose, langem Rock oder knielangem Kleid reisen. Der Sarong, Lambahoany genannt, ist der perfekte Begleiter: Er bedeckt im Dorf die Beine, schützt vor der Sonne und dient als Handtuch. Im Nordwesten, besonders in Majunga, ist ein Teil der Bevölkerung muslimisch; dort wird bedeckendere Kleidung geschätzt.'
+  - Unpassende Bemerkungen sind selten, und unauffällige Kleidung macht sie noch seltener, vor allem wenn Sie allein reisen.
+- heading: Am Strand
+  paragraphs:
+  - Badekleidung trägt man am Strand und am Pool; danach zieht man sich wieder an, um durchs Dorf oder ins Restaurant zu gehen. Oben ohne und Nacktbaden sind nicht üblich, auch nicht in den Badeorten von Nosy Be.
+  - 'Ein UV-Shirt und ein Hut schützen bei Pirogenfahrten und beim Schnorcheln: Die Sonne brennt, auch unter Wolken.'
+- heading: Kälte im Hochland und Regen
+  paragraphs:
+  - 'Das wird oft vergessen: Zwischen Juni und September sind die Nächte im Hochland kalt, in Antsirabe, Fianarantsoa oder im Andringitra. Die Zimmer sind nicht beheizt. Nehmen Sie Fleece, warme Jacke, leichte Mütze und dicke Socken mit.'
+  - Für Regenwälder und die Regenzeit reichen eine leichte Regenjacke und schnell trocknende Wanderschuhe.
+  bullets:
+  - Leichte Hosen und ein langer Rock oder Sarong.
+  - Langärmelige Hemden oder T-Shirts gegen Sonne und Mücken.
+  - Ein Fleece und eine warme Jacke.
+  - Etwas Schickeres für den Sonntag oder eine Einladung.
+tips:
+- kind: bonplan
+  text: 'Kaufen Sie gleich am ersten Tag einen Lambahoany auf dem Markt: Sarong, Rock, Schal, Handtuch oder Laken, er taugt für alles und kostet wenig.'
+- kind: avoid
+  text: In Badekleidung durchs Dorf laufen oder eine Gargote betreten.
+faq:
+- q: Wie kleidet man sich als Frau in Madagaskar?
+  a: Leichte Hose, langer Rock oder knielanges Kleid, im Dorf Schultern bedeckt. Badekleidung bleibt am Strand, oben ohne ist nicht üblich.
+- q: Wird es in Madagaskar kalt?
+  a: Ja, nachts im Hochland zwischen Juni und September. Nehmen Sie Fleece und warme Jacke mit, die Zimmer sind nicht beheizt.
+- q: Kann man Shorts tragen?
+  a: In Touristenorten und am Strand kein Problem. Im Dorf und in der Kirche lieber etwas, das die Knie bedeckt.
+sources:
+- name: 'Wikipedia: Kultur Madagaskars (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Culture_de_Madagascar
+- name: 'France Diplomatie: Madagaskar, Reisehinweise (Gepflogenheiten)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/valise
+- preparer/meilleure-saison
+- culture/messes-chorales
+- preparer/voyager-seul

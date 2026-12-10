@@ -1,0 +1,63 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Vegetarisch oder mit Allergien
+title: Vegetarisch, glutenfrei oder mit Allergien essen in Madagaskar
+description: 'Die madagassische Küche dreht sich um Reis: ein Glück für Glutenfreie, eine Herausforderung für Vegetarier. Welche Gerichte man bestellt, welche Fallen man meidet und nützliche Wörter auf Madagassisch.'
+intro: In Madagaskar isst man dreimal am Tag Reis, mit einem Laoka, der Beilage dazu. Dieses Laoka enthält oft Fleisch, auch wenn man es nicht sieht. Vegetarisch essen ist trotzdem möglich, glutenfrei sogar recht einfach, und bei einer Allergie muss man vor allem auf Erdnüsse achten.
+facts_title: Das Wichtigste
+facts:
+- label: Grundlage jeder Mahlzeit
+  value: Reis, von Natur aus glutenfrei
+- label: Vegetarische Gerichte
+  value: Blattgemüse, Bohnen, Gemüse, Pickles, ohne Fleisch bestellen
+- label: Allergie im Blick
+  value: Erdnüsse, sehr häufig in Soßen
+- label: Sagen Sie
+  value: „Tsy misy hena“, ohne Fleisch
+sections:
+- heading: 'Vegetarisch: möglich, mit ein paar Worten'
+  photo: img/marche-legumes
+  caption: Gemüse, Knoblauch, Ingwer und Gewürze auf einem Marktstand.
+  paragraphs:
+  - Das bekannteste Gericht, Romazava, ist eine Brühe aus Brèdes, Blattgemüse, die fast immer mit Zebufleisch gekocht wird. Bohnen, Tsaramaso, und Bambara-Erdnüsse, Voanjobory, werden oft mit Schweinefleisch geschmort. Das Gemüse ist da, das Fleisch auch.
+  - Verlangen Sie „tsy misy hena“, ohne Fleisch, und sagen Sie, ob Fisch für Sie in Ordnung ist. Garküchen und Restaurants bereiten gern gebratenes Blattgemüse, Gemüse, Pickles namens Lasary oder ein Omelett zu. In Touristenhotels steht fast immer ein vegetarisches Gericht auf der Karte.
+  - 'Vegan ist außerhalb der großen Städte schwieriger: Butter, Eier und Kondensmilch stecken überall, sogar im Kaffee. Antananarivo, Nosy Be und Diego-Suarez haben einige vegetarische und vegane Adressen.'
+- heading: 'Glutenfrei: Reis hilft'
+  paragraphs:
+  - Die madagassische Küche baut auf Reis, und viele kleine Kuchen sind daraus gemacht, etwa Mofo Gasy, Reismehlküchlein, die frühmorgens verkauft werden. Reisgerichte mit einer Beilage ohne Soße machen selten Probleme.
+  - Vorsicht bei Brot und Gebäck, seit der Kolonialzeit sehr verbreitet, bei Sojasoße in chinesisch inspirierten Gerichten wie Mi Sao und chinesischer Suppe, und bei Krapfen. Bei Zöliakie hilft eine Karte auf Französisch, die Ihre Ernährung erklärt.
+- heading: 'Allergien: vor allem Erdnüsse'
+  paragraphs:
+  - 'Erdnüsse, auf Madagassisch Voanjo, sind überall: in Soßen, Spießen, Gegrilltem und Kuchen wie Koba, einer Masse aus Reis, Banane und Erdnüssen. Bei einer schweren Allergie sagen Sie es bei jeder Mahlzeit, tragen Ihr Notfallmedikament bei sich und bevorzugen Hotelrestaurants, wo man die Bitte besser versteht.'
+  - 'An der Küste bilden Meeresfrüchte und Fisch die Grundlage vieler Gerichte. Die Küchen sind klein, und für alles werden dieselben Utensilien benutzt: Das Risiko einer Kreuzkontamination besteht immer.'
+  bullets:
+  - 'Tsy misy hena: ohne Fleisch.'
+  - 'Tsy misy voanjo: ohne Erdnüsse.'
+  - 'Tsy misy trondro: ohne Fisch.'
+  - 'Misaotra: danke.'
+tips:
+- kind: bonplan
+  text: Drucken Sie eine kleine Karte auf Französisch und Madagassisch aus, die Ihre Ernährung oder Allergie beschreibt, und zeigen Sie sie beim Bestellen.
+- kind: avoid
+  text: Annehmen, ein Gemüsegericht sei vegetarisch. Fragen Sie immer, wie es zubereitet wurde.
+faq:
+- q: Kann man in Madagaskar vegetarisch essen?
+  a: Ja, mit etwas Aufmerksamkeit. Viele Gemüsegerichte werden mit Fleisch gekocht, aber es genügt, „tsy misy hena“, ohne Fleisch, zu verlangen. Touristenhotels haben fast immer ein vegetarisches Gericht.
+- q: Ist die madagassische Küche glutenfrei?
+  a: Sie beruht auf Reis, was sehr hilft. Meiden Sie Brot, Krapfen und Gerichte mit Sojasoße.
+- q: Wie sagt man „ohne Erdnüsse“ auf Madagassisch?
+  a: „Tsy misy voanjo“. Bei einer schweren Allergie wiederholen Sie es bei jeder Mahlzeit und tragen Ihr Notfallmedikament bei sich.
+sources:
+- name: 'Wikipedia: die madagassische Küche (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Cuisine_malgache
+- name: 'HappyCow: vegetarische und vegane Adressen in Madagaskar'
+  url: https://www.happycow.net/africa/madagascar/
+related:
+- culture/cuisine
+- preparer/gargotes
+- preparer/mots-malgaches

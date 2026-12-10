@@ -1,0 +1,64 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Welche Sprache sprechen?
+title: 'Welche Sprache man in Madagaskar spricht: Madagassisch, Französisch, Englisch'
+description: 'Madagassisch wird überall gesprochen, Französisch in Städten und im Tourismus, Englisch vor allem auf Nosy Be und mit Guides: was man wissen muss, um sich in Madagaskar verständlich zu machen.'
+intro: Alle Madagassen sprechen dieselbe Sprache, Madagassisch, von einem Ende der Insel zum anderen, mit regionalen Akzenten und Wörtern. Französisch ist noch sehr präsent, ein Erbe der Kolonialzeit und der Schule, auf dem Land aber viel weniger als in der Stadt. Englisch gewinnt im Tourismus an Boden.
+facts_title: Das Wichtigste
+facts:
+- label: Nationalsprache
+  value: Madagassisch, von allen gesprochen
+- label: Amtssprachen
+  value: Madagassisch und Französisch
+- label: Französisch
+  value: Verbreitet in Städten, Hotels und bei Guides
+- label: Englisch
+  value: Vor allem auf Nosy Be, in großen Hotels und mit manchen Guides
+sections:
+- heading: Madagassisch, die Sprache aller
+  photo: culture/kabary
+  caption: Ein Redner bei einer Kabary-Vorführung, der Redekunst auf Madagassisch.
+  paragraphs:
+  - 'Madagassisch gehört zur Familie der austronesischen Sprachen, wie Indonesisch oder Tagalog: eine Spur der ersten Bewohner, die vor über tausend Jahren aus Südostasien kamen. Es wird seit Anfang des 19. Jahrhunderts mit lateinischem Alphabet geschrieben und etwa so ausgesprochen, wie es geschrieben wird, abgesehen von einigen verschluckten Endvokalen.'
+  - Die Standardsprache stammt aus dem Merina-Dialekt des Hochlands. An der Küste unterscheiden sich die Dialekte stark, aber alle verstehen einander.
+- heading: Französisch, vor allem in der Stadt
+  paragraphs:
+  - 'Französisch ist neben Madagassisch Amtssprache. Man hört es in Behörden, Zeitungen, Hotels, Restaurants und bei Guides. In Antananarivo sprechen es viele gut. Auf dem Land verstehen Erwachsene, die wenig zur Schule gingen, es kaum: Eine Geste, ein Lächeln und ein paar Wörter Madagassisch reichen dann.'
+  - 'Sprechen Sie langsam, in einfachen Sätzen und ohne laut zu werden. Madagassen sind oft zu höflich, um zu sagen, dass sie nicht verstanden haben: Prüfen Sie es, indem Sie anders formulieren.'
+- heading: Und Englisch?
+  paragraphs:
+  - Englisch war von 2007 bis 2010 Amtssprache, ist aber wenig verbreitet. Man spricht es in großen Hotels, auf Nosy Be und mit vielen Parkguides, die mit Reisenden aus aller Welt arbeiten. Wenn Sie kein Französisch sprechen, fragen Sie bei der Buchung nach einem englischsprachigen Guide.
+- heading: Wörter, die Türen öffnen
+  bullets:
+  - 'Salama: hallo.'
+  - 'Manao ahoana: hallo, wie geht''s.'
+  - 'Misaotra: danke. Misaotra betsaka: vielen Dank.'
+  - 'Azafady: bitte, Entschuldigung.'
+  - 'Tsara be: sehr gut.'
+  - 'Veloma: auf Wiedersehen.'
+tips:
+- kind: bonplan
+  text: Lernen Sie „misaotra“ und „azafady“ vor der Ankunft. Mit einem Lächeln gesagt, verändern sie den Empfang.
+- kind: avoid
+  text: Schweigen für Zustimmung halten. Nickt Ihr Gegenüber, ohne zu antworten, formulieren Sie Ihre Frage anders.
+faq:
+- q: Spricht man in Madagaskar Französisch?
+  a: Ja, in Städten, Hotels, Restaurants und bei Guides. Auf dem Land viel weniger. Französisch ist neben Madagassisch Amtssprache.
+- q: Kann man Madagaskar mit Englisch bereisen?
+  a: Ja, mit einem englischsprachigen Guide und in touristischen Hotels. Im Alltag wird Englisch wenig gesprochen.
+- q: Was heißt danke auf Madagassisch?
+  a: „Misaotra“, ungefähr „missautr“ ausgesprochen. „Misaotra betsaka“ heißt vielen Dank.
+sources:
+- name: 'Wikipedia: Madagassische Sprache (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Malgache
+- name: 'Wikipedia: Sprachen in Madagaskar (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Langues_%C3%A0_Madagascar
+related:
+- preparer/mots-malgaches
+- preparer/chauffeur-guide
+- culture/peuples

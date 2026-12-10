@@ -1,0 +1,67 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Ein Zyklon während der Reise
+title: 'Ein Zyklon während einer Madagaskar-Reise: was vorher, währenddessen und danach zu tun ist'
+description: Zyklonsaison, gefährdete Regionen, Warnungen, was zu tun ist, wenn ein Zyklon naht, und wie man die Reise danach neu organisiert.
+intro: Jedes Jahr zwischen November und April bilden sich im Indischen Ozean Zyklone, und manche treffen Madagaskar. 2026 trafen zwei davon, erst Fytia, dann Gezani, die Insel im Abstand von zehn Tagen. Wer in dieser Zeit reist, sollte wissen, wie man reagiert. Ein Zyklon wird mehrere Tage im Voraus verfolgt, das lässt Zeit, sich zu organisieren.
+facts_title: Das Wichtigste
+facts:
+- label: Saison
+  value: November bis April, vor allem Januar bis März
+- label: Gefährdete Regionen
+  value: Die Ostküste und der Norden, aber keine Region ist sicher
+- label: Wem folgen
+  value: Météo Madagascar und Météo-France La Réunion
+- label: Danach
+  value: Gesperrte Straßen und gestrichene Flüge für mehrere Tage
+sections:
+- heading: Vor der Abreise
+  photo: destinations/maroantsetra
+  caption: Die Berge um Maroantsetra an der Ostküste, der am stärksten von Zyklonen bedrohten Region.
+  paragraphs:
+  - Wenn Sie zwischen Januar und März reisen, buchen Sie umbuchbare Tickets und eine Versicherung, die Stornierungen wegen Naturkatastrophen abdeckt. Planen Sie ein oder zwei freie Tage ein, besonders vor dem Rückflug.
+  - Bevorzugen Sie den Westen und Süden, die weniger gefährdet sind als die Ostküste, und denken Sie daran, dass die Pisten im Westen in der Regenzeit unpassierbar werden. Ihre Agentur kann eine Ausweichroute planen.
+- heading: Wenn ein Zyklon naht
+  paragraphs:
+  - Zyklone werden über mehrere Tage verfolgt. Météo Madagascar und das Wetterzentrum von Météo-France auf La Réunion veröffentlichen die wahrscheinliche Zugbahn, und die madagassischen Behörden geben im Radio Warnstufen durch. Ihr Hotel und Ihr Guide wissen es oft als Erste.
+  - Liegt Ihre Etappe auf der Zugbahn, reisen Sie weiter, solange Straßen und Flüge funktionieren, oder bleiben Sie in einem soliden Hotel abseits von Meer und Flüssen. Befolgen Sie die örtlichen Anweisungen, auch wenn der Himmel ruhig wirkt.
+  bullets:
+  - Legen Sie einen Vorrat an Flaschenwasser und etwas Proviant an.
+  - 'Heben Sie Bargeld ab: Geldautomaten können ausfallen.'
+  - Laden Sie Telefon, Powerbank und Stirnlampe.
+  - Stecken Sie Pass und Dokumente in einen wasserdichten Beutel.
+  - Sagen Sie Angehörigen und Ihrer Agentur, wo Sie sind.
+- heading: Während des Durchzugs
+  paragraphs:
+  - 'Bleiben Sie drinnen, weg von den Fenstern, bis Behörden oder Hotel das Ende der Gefahr melden. Die Ruhe im Auge des Zyklons heißt nicht, dass es vorbei ist: Der Wind setzt oft von der anderen Seite wieder ein. Gehen Sie nicht zum Fotografieren hinaus.'
+- heading: Nach dem Zyklon
+  paragraphs:
+  - 'Straßen können durch Überschwemmungen, Erdrutsche oder weggerissene Brücken tagelang gesperrt bleiben. Flüge laufen meist schneller wieder an. Versuchen Sie nicht, eine überflutete Straße zu durchqueren: Die Strömung reißt leicht ein Auto mit.'
+  - 'Leitungswasser wird noch unsicherer, und die Mücken vermehren sich. Trinken Sie Flaschenwasser und verstärken Sie den Mückenschutz. Wenn Sie können, seien Sie geduldig und großzügig: Die Menschen um Sie herum haben oft viel verloren.'
+tips:
+- kind: bonplan
+  text: 'Abonnieren Sie während Ihres Aufenthalts die Zyklon-Bulletins von Météo-France La Réunion: Sie sind präzise und kündigen Zugbahnen mehrere Tage im Voraus an.'
+- kind: avoid
+  text: Am Tag, an dem der Zyklon kommt, mit dem Auto oder Boot aufbrechen. Reisen Sie vorher ab oder warten Sie, bis er durchgezogen ist.
+faq:
+- q: Wann ist Zyklonsaison in Madagaskar?
+  a: Von November bis April, mit höherem Risiko von Januar bis März. Ab Ende März wird das Risiko gering.
+- q: Welche Regionen sind am stärksten betroffen?
+  a: Die Ostküste und der Norden, rund um Tamatave, Sainte-Marie, Maroantsetra und die Sava. Zyklone treffen manchmal auch den Westen und Süden.
+- q: Was tun, wenn während meines Aufenthalts ein Zyklon angekündigt wird?
+  a: Verfolgen Sie die Bulletins, hören Sie auf Hotel und Guide, verlassen Sie das Gebiet, solange der Verkehr läuft, oder bleiben Sie in einem soliden Gebäude, mit Wasser, Bargeld und geladenen Akkus.
+sources:
+- name: 'OCHA über ReliefWeb: Madagaskar, humanitäre Lage Januar bis März 2026 (Zyklone Fytia und Gezani)'
+  url: https://reliefweb.int/report/madagascar/madagascar-humanitarian-snapshot-january-march-2026
+- name: 'Météo-France La Réunion: die Zyklonsaison im südwestlichen Indischen Ozean (auf Französisch)'
+  url: https://meteofrance.re/fr/cyclone
+related:
+- preparer/fevrier-mars
+- preparer/decembre-janvier
+- preparer/meilleure-saison
+- preparer/imprevus

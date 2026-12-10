@@ -1,0 +1,71 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: 15 madagassische Souvenirs
+title: 15 Souvenirs aus Madagaskar, die nützlich und lokal sind und Kunsthandwerker unterstützen
+description: 'Raffia, Lambahoany, Seide, Antemoro-Papier, wilder Pfeffer, Vanille, Schokolade: fünfzehn in Madagaskar hergestellte Souvenirs, wo man sie kauft und wie man sie mitnimmt.'
+intro: 'Die besten Souvenirs aus Madagaskar benutzt man zu Hause: einen Raffiakorb für den Markt, einen Sarong für den Strand, wilden Pfeffer für die Küche. Sie werden vor Ort hergestellt, oft von Frauen in Kooperativen, und das Geld bleibt im Land.'
+facts_title: Das Wichtigste
+facts:
+- label: Wo kaufen
+  value: Beim Kunsthandwerker, in der Kooperative oder auf dem Markt La Digue in Tana
+- label: Die leichtesten
+  value: Raffia, Lambahoany, Antemoro-Papier, Gewürze
+- label: Aufbewahren
+  value: Die Rechnungen, besonders für Holz und Vanille
+- label: Meiden
+  value: Tiere, geschützte Pflanzen, Rosenholz
+sections:
+- heading: Zum Tragen und Benutzen
+  photo: artisanat/papier-antemoro
+  caption: Antemoro-Papier mit getrockneten Blüten, handgeschöpft in Ambalavao.
+  bullets:
+  - Ein handgeflochtener Korb oder eine Tasche aus Raffia, robust und leicht.
+  - Ein Strohhut, vor Ort unverzichtbar und zu Hause nützlich.
+  - 'Ein Lambahoany, der bedruckte Sarong, mit einem madagassischen Sprichwort am unteren Rand: Lassen Sie es sich übersetzen.'
+  - Ein Schal aus Wildseide, gewebt im Hochland rund um Ambalavao und Soatanana.
+  - Eine bestickte Tischdecke oder Servietten, eine Spezialität von Tana und Antsirabe.
+- heading: Zum Aufhängen und Hinstellen
+  bullets:
+  - Antemoro-Papier, in Ambalavao von Hand geschöpft, mit getrockneten Blüten in der Masse.
+  - Eine Zafimaniry-Intarsie, etwa eine Schachtel oder ein Tablett, gekauft in Ambositra.
+  - 'Ein Gegenstand aus Zebuhorn: Löffel, Kamm, Armreif.'
+  - Ein Spielzeug aus recyceltem Metall, ein Auto oder Taxi-brousse aus Dosen, in Antsirabe.
+  - Ein polierter Dekorstein, Labradorit oder Quarz, mit Rechnung.
+- heading: Zum Essen und Trinken
+  bullets:
+  - Vanille aus der Sava, geschmeidig und duftend.
+  - Wilder Pfeffer, Voatsiperifery, im Wald gesammelt, mit holzigem, zitronigem Duft.
+  - Rosa Pfeffer und Gewürznelken für die Alltagsküche.
+  - In Madagaskar hergestellte Schokolade aus Sambirano-Kakao.
+  - Ein Rhum arrangé in etikettierter Flasche, gut verpackt im aufgegebenen Gepäck.
+- heading: Fair einkaufen
+  paragraphs:
+  - 'Kaufen Sie möglichst beim Kunsthandwerker, in seiner Werkstatt oder Kooperative: in Ambalavao für Seide und Papier, in Ambositra für Holz, in Antsirabe für Stickerei und Spielzeug, in der Sava für Vanille. Sie zahlen den fairen Preis und sehen oft die Arbeit.'
+  - 'Der Markt La Digue in Tana, an der Straße zum Flughafen, bietet fast alles für die letzten Einkäufe. Handeln Sie mit einem Lächeln, aber ohne den Preis zu drücken: Ein paar tausend Ariary bedeuten Ihnen wenig, dem Kunsthandwerker viel.'
+tips:
+- kind: bonplan
+  text: 'Lassen Sie von Anfang an Platz im Koffer oder nehmen Sie eine Falttasche mit: Raffia und Stoffe brauchen Platz, nicht Gewicht.'
+- kind: avoid
+  text: Einen Schildkrötenpanzer, seltene Muscheln, eine Orchidee oder einen Gegenstand aus Rosenholz mitbringen. Das ist verboten, und solche Käufe befeuern die Plünderung.
+faq:
+- q: Welches Souvenir sollte man aus Madagaskar mitbringen?
+  a: Etwas aus Raffia, ein Lambahoany, einen Seidenschal, Antemoro-Papier, wilden Pfeffer oder Vanille. Sie sind leicht, nützlich und vor Ort hergestellt.
+- q: Wo kauft man in Madagaskar Kunsthandwerk?
+  a: Bei den Kunsthandwerkern im Hochland, in Ambalavao, Ambositra und Antsirabe, oder auf dem Markt La Digue in Antananarivo an der Straße zum Flughafen.
+- q: Welche Souvenirs sind verboten?
+  a: Tiere und Teile davon, geschützte Pflanzen wie Orchideen, Rosenholz und Grabgegenstände. Sie werden beim Zoll beschlagnahmt.
+sources:
+- name: 'Wikipedia: der Lambahoany, madagassischer Sarong (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Lambahoany
+- name: 'Wikipedia: Voatsiperifery, der wilde Pfeffer Madagaskars (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Voatsiperifery
+related:
+- artisanat/soie
+- artisanat/papier-antemoro
+- preparer/rapporter-douane
+- preparer/marches

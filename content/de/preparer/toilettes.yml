@@ -1,0 +1,64 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Toiletten und Hygiene unterwegs
+title: 'Toiletten und Hygiene unterwegs in Madagaskar: was Ihnen keiner sagt'
+description: 'Hocktoiletten, Stopps in der Natur, Fady, Papier und Desinfektionsgel: wie man auf einer Rundreise in Madagaskar mit Toiletten und Hygiene zurechtkommt.'
+intro: 'In Reiseführern steht wenig darüber, und doch stellt sich die Frage schon am ersten Fahrtag: Wo geht man zwischen zwei Städten auf die Toilette? Öffentliche Toiletten sind in Madagaskar selten, und die vorhandenen oft sehr einfach. Mit etwas Organisation kein Problem, dazu ein paar Gepflogenheiten, die man kennen sollte.'
+facts_title: Das Wichtigste
+facts:
+- label: Unterwegs
+  value: In den Hotels, Restaurants und Tankstellen, an denen man hält
+- label: In der Natur
+  value: Diskret, fern von Gräbern und heiligen Orten
+- label: Immer dabei
+  value: Papier, Desinfektionsgel, Kleingeld
+- label: In den Parks
+  value: Toiletten am Eingang, keine auf den Wegen
+sections:
+- heading: Unterwegs
+  photo: preparer/transports
+  caption: Auf den Pisten hält man oft mitten in der Natur.
+  paragraphs:
+  - 'Die besten Toiletten finden Sie in den Hotels und Restaurants, in denen Sie zu Mittag essen. Ihr Fahrer kennt die sauberen Adressen auf seiner Route: Sagen Sie ihm einfach, wenn Sie anhalten müssen, das ist eine ganz normale Bitte.'
+  - In Städten kosten manche öffentliche Toiletten ein paar hundert Ariary. Oft sind es Hocktoiletten ohne Papier, mit einem Eimer Wasser zum Spülen. Halten Sie Kleingeld und eigenes Papier bereit.
+- heading: In der Natur
+  paragraphs:
+  - Zwischen zwei Dörfern bleibt oft nur die Natur, und das weiß jeder. Entfernen Sie sich von der Straße, bleiben Sie diskret und nehmen Sie Ihr Papier in einem kleinen Beutel mit, statt es liegen zu lassen.
+  - 'Achten Sie auf Fady, die lokalen Tabus. Manche Orte sind heilig: Gräber, Bäume oder Felsen, an denen Opfergaben liegen, die Ufer bestimmter Flüsse. In ihrer Nähe zu urinieren ist eine schwere Beleidigung. Fragen Sie Fahrer oder Guide, wohin Sie gehen können: Sie zeigen Ihnen eine unbedenkliche Stelle.'
+- heading: In den Parks und Dörfern
+  paragraphs:
+  - Nationalparks haben Toiletten am Besucherzentrum und keine auf den Wegen. Gehen Sie vor einer dreistündigen Wanderung noch einmal hin. In Dörfern ist die Toilette eine kleine Hütte hinten im Hof, mit einem Loch. Nachts hilft eine Stirnlampe.
+- heading: Die Hygienetasche, die den Tag rettet
+  bullets:
+  - Eine Rolle Toilettenpapier im Tagesrucksack, in einem Beutel geschützt.
+  - Desinfektionsgel und ein paar Feuchttücher.
+  - Kleine Beutel, um Abfall mitzunehmen.
+  - 'Genügend Hygieneartikel für Frauen: In Städten bekommt man sie, auf dem Land selten.'
+  - Für Frauen macht ein langer Rock oder ein Sarong Stopps in der Natur diskreter.
+tips:
+- kind: bonplan
+  text: Nutzen Sie jeden Halt in einem guten Hotel oder Restaurant, auch ohne dringendes Bedürfnis. Die nächste Gelegenheit kann drei Fahrstunden entfernt sein.
+- kind: avoid
+  text: Sich neben einem Grab, einem heiligen Baum oder einem Opferplatz zurückziehen. Fragen Sie immer den Guide.
+faq:
+- q: Gibt es in Madagaskar Toiletten an der Straße?
+  a: Wenige. Man hält in Hotels, Restaurants und an manchen Tankstellen. Zwischen zwei Städten bleibt oft nur die Natur.
+- q: Kosten öffentliche Toiletten Geld?
+  a: Oft ein paar hundert Ariary. Sie sind einfach und haben selten Papier.
+- q: Was sollte man in der Natur vermeiden?
+  a: Die Umgebung von Gräbern, heiligen Bäumen und Opferplätzen, die durch Fady geschützt sind. Fragen Sie Guide oder Fahrer, wohin Sie gehen können, und nehmen Sie Ihr Papier mit.
+sources:
+- name: 'Wikipedia: Fady, Tabus der madagassischen Kultur (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Fady
+- name: 'France Diplomatie: Madagaskar, Reisehinweise (Hygiene, Gesundheit)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- culture/fady
+- preparer/valise
+- preparer/temps-de-trajet
+- preparer/sante
