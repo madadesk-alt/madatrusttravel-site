@@ -1,0 +1,87 @@
+template: article
+name: "¿Cuántos días para Madagascar?"
+title: "¿Cuántos días hacen falta para Madagascar? Lo que se puede ver en 7, 10, 15 o 21 días"
+description: "Una semana, diez días, dos o tres semanas: lo que se puede ver de forma realista en Madagascar según la duración del viaje, y los errores que hacen perder días."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+    page: preparer
+intro: "En el mapa todo parece cerca. Una vez allí, uno comprende enseguida que Madagascar es más grande que Francia, con carreteras lentas y pocos vuelos. El número de días fija lo que verá, el tiempo que pasará en el coche y cuántos vuelos internos tendrá que pagar."
+warning: "Guarde siempre una noche en Antananarivo antes del vuelo de regreso. France Diplomatie señala que los retrasos, aplazamientos y cancelaciones de vuelos internos son frecuentes."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Mínimo aconsejado"
+    value: "10 días en el país para un primer viaje"
+  - label: "Ideal"
+    value: "De 15 a 21 días"
+  - label: "Una semana"
+    value: "Posible, limitándose a una o dos regiones"
+  - label: "Regla sencilla"
+    value: "Una región por semana, dos con un vuelo interno"
+
+sections:
+  - heading: "Por qué todo lleva tiempo"
+    photo: "preparer/transports"
+    caption: "La pista de la avenida de los Baobabs, cerca de Morondava. En el oeste, las distancias se cuentan en horas más que en kilómetros."
+    paragraphs:
+      - "Madagascar mide unos 1.600 km de norte a sur. La RN7, la carretera más recorrida por los viajeros, une Tana con Tulear a lo largo de casi 1.000 km. Se recorre en una semana como mínimo, con las paradas. En otras zonas, las carreteras suelen ser estrechas, estar dañadas o sin asfaltar, y la media cae a menudo por debajo de los 50 km/h."
+      - "Añada dos limitaciones: no se circula de noche, y los vuelos internos cambian a menudo de horario. Uno de cada dos días de viaje es, en parte, un día de carretera. También forma parte del placer, siempre que no se prevean demasiados."
+
+  - heading: "7 días: una o dos regiones"
+    paragraphs:
+      - "Con una semana en el país, hay que elegir. La fórmula que funciona bien: el bosque de Andasibe para los lémures y después un vuelo a Morondava para la avenida de los Baobabs. Otra opción, más tranquila: unos días por la RN7 hasta Antsirabe o Ranomafana. O una semana entera en Nosy Be, si lo que busca es sobre todo el mar."
+      - "Una semana no permite recorrer la RN7 hasta Isalo y Tulear, ni añadir los Tsingy, que por sí solos requieren tres o cuatro días desde Morondava."
+
+  - heading: "10 días: un verdadero circuito"
+    paragraphs:
+      - "Diez días bastan para la RN7 de Tana a Isalo, con Antsirabe, Ranomafana, Ambalavao y sus talleres, y después los cañones de Isalo. Se vuelve a Tana en avión desde Tulear. Es el circuito más clásico y un buen primer viaje."
+      - "Otra posibilidad en diez días, para los más aventureros y en época seca: el descenso del Tsiribihina en barco, los Tsingy de Bemaraha y los baobabs de Morondava."
+
+  - heading: "15 días: dos o tres caras de la isla"
+    paragraphs:
+      - "Con dos semanas puede añadir el mar a un circuito. Por ejemplo: Andasibe, el oeste con los baobabs y los Tsingy, y después unos días en Nosy Be. O la RN7 completa, con un final en Ifaty o Anakao, en la costa suroeste. Es la duración que da el mejor equilibrio entre descubrimiento y descanso."
+
+  - heading: "21 días o más: la gran vuelta"
+    paragraphs:
+      - "Tres semanas permiten ver las grandes caras de la isla: el bosque húmedo, las Tierras Altas, el sur y sus cañones, el oeste y luego las islas. Hacen falta varios vuelos internos para evitar largas vueltas atrás. Más allá de tres semanas, puede añadir el norte, de Diego-Suarez a Nosy Be, o una región menos visitada como Masoala o el Makay."
+
+  - heading: "Los errores que hacen perder días"
+    bullets:
+      - "Querer verlo todo en dos semanas: pasará los días en el coche."
+      - "Poner un vuelo interno y el vuelo internacional el mismo día."
+      - "Olvidar los días de llegada y de salida: con los horarios de los vuelos de largo recorrido, suelen ser medias jornadas perdidas."
+      - "Prever los Tsingy o el Tsiribihina en época de lluvias, cuando las pistas están cortadas."
+      - "No dejar ningún día de margen para un vuelo aplazado o una carretera cortada."
+
+tips:
+  - kind: bonplan
+    text: "Para un primer viaje de dos semanas, elija dos regiones y un final junto al mar. Verá menos lugares, pero con tiempo para disfrutarlos."
+  - kind: avoid
+    text: "Medir las distancias en el mapa. Pregunte siempre el tiempo real de carretera a su agencia o a su chófer."
+
+faq:
+  - q: "¿Una semana en Madagascar es suficiente?"
+    a: "Sí, si se limita a una o dos regiones. Andasibe y la avenida de los Baobabs con un vuelo interno, o una semana en Nosy Be, son fórmulas realistas. Hay que renunciar a dar la vuelta a la isla."
+  - q: "¿Cuántos días para la RN7?"
+    a: "Cuente al menos diez días para bajar de Tana a Isalo con paradas, y de doce a quince si llega hasta el mar, en Ifaty o Anakao. La vuelta suele hacerse en avión desde Tulear."
+  - q: "¿Cuántos días para los Tsingy de Bemaraha?"
+    a: "De tres a cuatro días desde Morondava, ida y vuelta, con uno o dos días de visita. La pista es larga, y el parque solo es accesible en época seca."
+  - q: "¿Se puede combinar circuito y playa en diez días?"
+    a: "Es posible, pero justo. Lo más sencillo es elegir una sola región para visitar y después tres o cuatro días de playa en Nosy Be, Sainte-Marie o Ifaty, según la época."
+  - q: "¿Hay que prever una noche en Tana al final?"
+    a: "Sí. Los vuelos internos cambian a menudo de horario. Una noche en Tana antes del vuelo internacional evita perder el regreso."
+
+sources:
+  - name: "France Diplomatie: consejos a los viajeros para Madagascar (carreteras, vuelos internos; en francés)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Le Routard: transportes en Madagascar (en francés)"
+    url: "https://www.routard.com/guide/madagascar/945/transport.htm"
+
+related:
+  - itineraires
+  - preparer/quelle-region
+  - preparer/vols-interieurs
+  - preparer/meilleure-saison

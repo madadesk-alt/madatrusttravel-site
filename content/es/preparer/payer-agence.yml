@@ -1,0 +1,92 @@
+template: article
+name: "Pagar a una agencia local"
+title: "Pagar el viaje a una agencia local malgache: anticipo, transferencia, garantías"
+description: "Anticipo, saldo, transferencia internacional o tarjeta, contrato y protección en caso de problema: lo que hay que saber antes de pagar un circuito a una agencia con sede en Madagascar."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+    page: preparer
+intro: "Reservar directamente con una agencia con sede en Madagascar suele costar menos que pasar por un turoperador en Europa, y una parte mayor del dinero se queda en la economía local. A cambio, paga a una empresa extranjera, con menos protecciones que en Europa. Algunas precauciones limitan los riesgos."
+warning: "Una agencia establecida en Madagascar no está sujeta a las normas europeas de los viajes combinados del mismo modo que un organizador establecido en la Unión Europea. En caso de quiebra o de litigio, sus recursos son más difíciles. Elija una agencia con licencia y guarde todo por escrito."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Uso habitual"
+    value: "Un anticipo al reservar, el saldo antes de salir o a la llegada"
+  - label: "Medios de pago"
+    value: "Transferencia internacional, tarjeta bancaria o efectivo allí"
+  - label: "Exigir"
+    value: "Un presupuesto detallado y un contrato escrito a nombre de la empresa"
+  - label: "Comprobar"
+    value: "La licencia de la agencia ante el Ministerio de Turismo"
+
+sections:
+  - heading: "Cómo suele hacerse el pago"
+    photo: "preparer/argent"
+    caption: "Antananarivo, donde tienen su sede la mayoría de las agencias de viaje del país."
+    paragraphs:
+      - "La mayoría de las agencias locales pide un anticipo al reservar, para bloquear los hoteles, los vuelos internos y el vehículo. El saldo se paga después, antes de salir o a su llegada a Tana. El importe del anticipo y las fechas de pago varían de una agencia a otra: deben figurar por escrito en el presupuesto."
+      - "Los vuelos internos y algunos lodges muy solicitados suelen tener que pagarse pronto y no siempre son reembolsables. Pregunte a la agencia qué se perdería en caso de cancelación, y a partir de qué fecha."
+
+  - heading: "Transferencia, tarjeta o efectivo"
+    table:
+      head: ["Medio", "Ventajas", "Puntos de atención"]
+      rows:
+        - ["Transferencia internacional", "La más habitual para el anticipo", "Comisiones bancarias en ambos lados, plazo de algunos días, recurso difícil si hay un problema"]
+        - ["Tarjeta bancaria, en línea o allí", "Más sencilla, y su banco a veces puede impugnar una operación", "Comisión de pago a veces añadida por la agencia"]
+        - ["Efectivo a la llegada", "Sin comisiones de transferencia", "Sumas grandes que transportar, a evitar para la totalidad del viaje"]
+    paragraphs:
+      - "Compruebe siempre que la cuenta bancaria está a nombre de la empresa que le envió el presupuesto, y no de un particular. Si la agencia le pide de repente pagar en otra cuenta, llámela a un número que ya conozca antes de hacer nada: es una técnica de estafa clásica."
+
+  - heading: "Lo que debe contener el contrato"
+    bullets:
+      - "El nombre de la empresa, su dirección y su número de licencia."
+      - "El programa día a día, con los hoteles y la categoría de habitación."
+      - "Lo que está incluido y lo que no: vuelos internos, comidas, entradas, guías de parque, carburante."
+      - "El precio total, el anticipo, las fechas de pago y la moneda."
+      - "Las condiciones de cancelación y modificación, para usted y para la agencia."
+      - "Lo que prevé la agencia si se cancela un vuelo interno o se corta una carretera."
+
+  - heading: "Qué protección en caso de problema"
+    paragraphs:
+      - "Cuando compra un viaje combinado a un organizador establecido en la Unión Europea, el derecho europeo le protege: el organizador responde de todas las prestaciones y debe tener una garantía en caso de quiebra. Una agencia establecida en Madagascar no ofrece en la práctica las mismas garantías, y un litigio se resuelve mucho más difícilmente a distancia."
+      - "Para reducir el riesgo: elija una agencia con licencia del Ministerio de Turismo, lea opiniones recientes de viajeros, no pague todo el precio con varios meses de antelación y contrate un seguro de viaje que cubra la cancelación. Lea bien sus condiciones: muchos contratos no cubren la quiebra de un proveedor."
+
+  - heading: "Lo que hace MadaTrust Travel, y lo que no hace"
+    paragraphs:
+      - "MadaTrust Travel es un servicio gratuito de puesta en contacto. Pedimos presupuestos a varias agencias locales acreditadas, los comparamos y los negociamos por usted. No somos el organizador del viaje: usted firma y paga directamente a la agencia que elige, que es responsable del viaje."
+      - "MadaTrust Travel nunca toca el dinero de su viaje: ningún anticipo, ningún saldo, ninguna comisión pasa por nosotros. Si alguien le pide pagar a MadaTrust Travel, no pague y escríbanos."
+
+tips:
+  - kind: bonplan
+    text: "Pague el anticipo por transferencia o con tarjeta, y el saldo a la llegada, una vez que haya conocido a su chófer y visto el vehículo."
+  - kind: avoid
+    text: "Enviar dinero por un servicio de transferencia a un particular, o a una cuenta que cambia en el último momento."
+
+faq:
+  - q: "¿Qué anticipo pide una agencia malgache?"
+    a: "Varía de una agencia a otra. El anticipo sirve para bloquear hoteles, vuelos internos y vehículo. El importe y las fechas de pago deben estar escritos en el presupuesto antes de que pague."
+  - q: "¿Se puede pagar con tarjeta?"
+    a: "A menudo sí, en línea o allí, a veces con comisión. La tarjeta tiene una ventaja: si hay un problema, su banco puede en algunos casos impugnar la operación."
+  - q: "¿Estoy protegido como con una agencia europea?"
+    a: "No de la misma manera. Las normas europeas de los viajes combinados se aplican a los organizadores establecidos en la Unión Europea. Con una agencia con sede en Madagascar, los recursos son más difíciles: elija una agencia con licencia y guarde un contrato escrito."
+  - q: "¿Cómo evitar una estafa en el pago?"
+    a: "Pague solo en una cuenta a nombre de la empresa, nunca a un particular. Si la agencia le anuncia un cambio de cuenta, llámela a un número conocido antes de pagar. Desconfíe de los precios muy por debajo de los demás presupuestos."
+  - q: "¿Hay que pagar a MadaTrust Travel?"
+    a: "No. Nuestro servicio es gratuito y nunca tocamos el dinero de su viaje. Usted paga directamente a la agencia que ha elegido. Si alguien le pide pagar a MadaTrust Travel, es un intento de estafa: no pague y escríbanos."
+  - q: "¿Hace falta un seguro de cancelación?"
+    a: "Es prudente, sobre todo si una parte del precio no es reembolsable. Lea las condiciones: muchos contratos no cubren la quiebra de una agencia."
+
+sources:
+  - name: "Tu Europa: viajes combinados y servicios de viaje vinculados"
+    url: "https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm"
+  - name: "L'Express de Madagascar vía AllAfrica: la licencia C exigida a los operadores turísticos (noviembre de 2026, en francés)"
+    url: "https://fr.allafrica.com/stories/202611190437.html"
+
+related:
+  - preparer/chauffeur-guide
+  - preparer/argent
+  - preparer/budget
+  - preparer/quand-reserver

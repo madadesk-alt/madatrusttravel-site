@@ -1,0 +1,88 @@
+template: article
+name: "Los vuelos internos"
+title: "Vuelos internos en Madagascar: retrasos, cancelaciones, equipaje y plan B"
+description: "Air Madagascar, red, equipaje permitido, retrasos y cancelaciones, vuelos chárter: cómo usar los vuelos internos en Madagascar sin poner en peligro el viaje."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+    page: preparer
+intro: "Un vuelo interno sustituye a una o dos jornadas de carretera. Para ir a Morondava, Tulear, Nosy Be, Sainte-Marie o Fort-Dauphin, suele ser la única forma razonable de cumplir un itinerario de dos semanas. Pero la red cuenta con pocos aviones, y los cambios de horario forman parte del viaje."
+warning: "France Diplomatie indica que los retrasos, aplazamientos y cancelaciones de vuelos internos son frecuentes, y que la ayuda para el hotel es prácticamente inexistente en ese caso. Compruebe sus horarios la víspera y el mismo día."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Compañía"
+    value: "Air Madagascar (nombre recuperado el 31 de octubre de 2026, antes Madagascar Airlines)"
+  - label: "Flota"
+    value: "ATR 72, aviones de hélice de unas 60 a 70 plazas"
+  - label: "Equipaje facturado"
+    value: "20 kg en clase económica"
+  - label: "Equipaje de mano"
+    value: "5 kg en clase económica"
+  - label: "Regla de oro"
+    value: "Una noche en Tana antes del vuelo internacional"
+
+sections:
+  - heading: "Quién vuela, y adónde"
+    photo: "preparer/transports"
+    caption: "La avenida de los Baobabs, cerca de Morondava. La mayoría de los viajeros llega al oeste en avión desde Tana."
+    paragraphs:
+      - "La compañía nacional asegura la mayor parte de los vuelos regulares desde Antananarivo. Creada en 2021 con el nombre de Madagascar Airlines para retomar la actividad de Air Madagascar y de su filial Tsaradia, recuperó el nombre de Air Madagascar el 31 de octubre de 2026. Vuela sobre todo en ATR 72 hacia las grandes ciudades de provincia: Nosy Be, Diego-Suarez, Sainte-Marie, Tamatave, Morondava, Tulear, Fort-Dauphin, Mahajanga, Sambava y otras."
+      - "En enero de 2026, la Aviación Civil de Madagascar publicó la lista de compañías autorizadas para el transporte público. Madagascar Airlines era la única autorizada para los vuelos regulares. Otras cuatro compañías estaban autorizadas solo para vuelos a la demanda: Madagascar Trans Air, GS Aviation, HFF Travel Airways y Madagascar Fly Alliance."
+
+  - heading: "Retrasos y cancelaciones: qué esperar"
+    paragraphs:
+      - "Con pocos aviones, una avería o un retraso repercute en todo el día, a veces en varios días. En septiembre de 2026, un ATR se quedó en tierra por falta de motor de reserva, con vuelos aplazados. La compañía anuncia un plan de recuperación y una flota reforzada, pero conviene seguir siendo prudente."
+      - "También ocurre que un horario se adelante o se cambie la víspera. Por eso su agencia, su chófer o su hotel deben poder localizarle en todo momento."
+    bullets:
+      - "Confirme el horario la víspera y la mañana del vuelo, con la compañía o con su agencia."
+      - "Llegue pronto al aeropuerto, sobre todo si el horario se ha adelantado."
+      - "No prevea nunca un vuelo interno y el vuelo internacional el mismo día."
+      - "Guarde un día de margen en el programa, idealmente justo antes de volver a Tana."
+      - "Tenga con qué pagar una noche de hotel imprevista: la ayuda es rara en caso de cancelación."
+
+  - heading: "El equipaje"
+    paragraphs:
+      - "En los vuelos internos, las tarifas económicas de Air Madagascar incluyen un equipaje facturado de 20 kg y un equipaje de mano de 5 kg. La tarifa Privilège da derecho a 30 kg en bodega y 10 kg en cabina. Es menos que en los vuelos de largo recorrido: si llega con 23 kg, pagará un suplemento en el primer vuelo interno."
+      - "Los compartimentos de equipaje de los ATR son pequeños. Lleve en cabina una bolsa pequeña con sus papeles, medicamentos, cámara y una muda. Guarde los objetos de valor encima: France Diplomatie señala robos en el equipaje facturado en Ivato."
+
+  - heading: "El plan B"
+    paragraphs:
+      - "Si se cancela un vuelo, hay varias soluciones según el lugar: esperar el vuelo siguiente, llegar a otra ciudad por carretera con su chófer o, para presupuestos más holgados, fletar una avioneta con una compañía autorizada para vuelos a la demanda. Una agencia local que conoce el terreno sabe qué soluciones existen y reorganiza el programa por usted."
+      - "Para las etapas cortas, compare con la carretera. Tana-Andasibe o Tana-Antsirabe se hacen muy bien en coche. Para Tana-Morondava o Tana-Tulear, el avión ahorra uno o dos días."
+
+tips:
+  - kind: bonplan
+    text: "Reserve los vuelos internos con la agencia que organiza el circuito. Ajusta los horarios a las etapas y se encarga de reorganizarlo todo si un vuelo cambia."
+  - kind: avoid
+    text: "Llegar al aeropuerto con 23 kg de equipaje facturado. Prepare una maleta de 20 kg como máximo, o prevea el suplemento."
+
+faq:
+  - q: "¿Son fiables los vuelos internos?"
+    a: "Son útiles, pero los retrasos, aplazamientos y cancelaciones son frecuentes, según France Diplomatie. Guarde un día de margen y confirme cada vuelo la víspera y el mismo día."
+  - q: "¿Qué equipaje se permite?"
+    a: "En clase económica, un equipaje facturado de 20 kg y un equipaje de mano de 5 kg. La tarifa Privilège permite 30 kg en bodega y 10 kg en cabina."
+  - q: "¿Madagascar Airlines y Air Madagascar son la misma compañía?"
+    a: "Sí. La compañía nacional, creada en 2021 con el nombre de Madagascar Airlines, recuperó el nombre histórico de Air Madagascar el 31 de octubre de 2026."
+  - q: "¿Qué hacer si cancelan mi vuelo?"
+    a: "Avise enseguida a su agencia. Según el caso, se espera el vuelo siguiente, se llega a la etapa por carretera o se fleta una avioneta. Prevea con qué pagar una noche de hotel: la ayuda de la compañía es rara."
+  - q: "¿Se puede tomar un vuelo interno el día del regreso a Europa?"
+    a: "Se desaconseja totalmente. Duerma en Tana la víspera del vuelo internacional: basta un retraso para perder el regreso."
+
+sources:
+  - name: "France Diplomatie: consejos a los viajeros para Madagascar (transporte aéreo; en francés)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Air Madagascar: equipaje permitido (en inglés)"
+    url: "https://airmadagascar.com/en/informations/all-about-luggage-on-board/allowed-baggage-weight-size-number-of-bags"
+  - name: "Midi Madagasikara vía AllAfrica: cinco compañías aéreas autorizadas (enero de 2026, en francés)"
+    url: "https://fr.allafrica.com/stories/202601280329.html"
+  - name: "Newsmada: un ATR en tierra por falta de motores de reserva (septiembre de 2026, en francés)"
+    url: "https://newsmada.com/2026/09/02/madagascar-airlines-un-atr-cloue-au-sol-faute-de-moteurs-de-reserve/"
+
+related:
+  - preparer/transports
+  - preparer/combien-de-jours
+  - preparer/valise
+  - preparer/quand-reserver

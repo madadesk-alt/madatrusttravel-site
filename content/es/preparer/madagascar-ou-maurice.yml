@@ -1,0 +1,90 @@
+template: article
+name: "¿Madagascar o Mauricio?"
+title: "Madagascar o Mauricio: dos viajes muy distintos en el océano Índico"
+description: "Tamaño, paisajes, fauna, playas, confort, carreteras, presupuesto y época: lo que separa un viaje a Madagascar de una estancia en Mauricio, para elegir el que le conviene."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+    page: preparer
+intro: "Las dos islas son vecinas, a unas dos horas de avión, y a menudo se comparan. Sin embargo, ofrecen dos viajes que no tienen casi nada en común. Mauricio es una isla pequeña hecha para descansar junto a una laguna. Madagascar es un país-continente que se recorre, con sus carreteras, sus bosques y sus pueblos."
+warning: "Esta comparación es general. Los precios, los vuelos y las condiciones de entrada cambian: compruébelos para sus fechas antes de reservar."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Tamaño"
+    value: "Madagascar es casi 300 veces más grande que Mauricio"
+  - label: "Para descansar"
+    value: "Mauricio"
+  - label: "Para descubrir"
+    value: "Madagascar"
+  - label: "Las dos a la vez"
+    value: "Un circuito por Madagascar y después unos días en Mauricio"
+
+sections:
+  - heading: "Dos escalas que no tienen nada que ver"
+    photo: "destinations/nosy-be"
+    caption: "El archipiélago de Nosy Be. En Madagascar también hay playas, pero a menudo se llega a ellas tras días de carretera."
+    paragraphs:
+      - "Madagascar tiene unos 587.000 km², más que Francia. Mauricio supera por poco los 2.000 km²: se le da la vuelta en coche en un día. En Mauricio se elige un hotel y se hacen excursiones desde él. En Madagascar se cambia de hotel casi cada noche, se pasan horas en la carretera y a menudo se toman uno o dos vuelos internos."
+
+  - heading: "Lo que se viene a buscar"
+    table:
+      head: ["", "Madagascar", "Mauricio"]
+      rows:
+        - ["Paisajes", "Bosques húmedos, baobabs, tsingy, cañones, arrozales, playas", "Lagunas, playas, montañas volcánicas, campos de caña"]
+        - ["Fauna", "Lémures, camaleones, ballenas: una fauna única en el mundo", "Fauna más limitada, buen buceo y delfines"]
+        - ["Ritmo", "Circuito, jornadas de carretera, varias etapas", "Estancia en un lugar, excursiones de un día"]
+        - ["Confort", "Muy variable: del lodge con encanto al hotel muy sencillo", "Hotelería de buen nivel casi en todas partes"]
+        - ["Carreteras", "Lentas, a menudo dañadas, nunca de noche", "Buenas, distancias cortas"]
+        - ["Salud", "Paludismo en gran parte de la isla, atención limitada fuera de Tana", "Sin paludismo"]
+        - ["Trámites para los franceses", "Visado obligatorio, en línea o a la llegada", "Sin visado para una estancia turística de menos de tres meses"]
+
+  - heading: "El presupuesto"
+    paragraphs:
+      - "En el día a día, Madagascar cuesta menos: comidas, hoteles pequeños, artesanía. Pero el precio de un circuito sube rápido con el coche y el chófer, los vuelos internos y los lodges de los parques. Mauricio, al contrario, cuesta más por noche, sobre todo en los grandes hoteles junto al mar, pero se gasta poco en transporte."
+      - "Dos semanas en cada una de las islas pueden costar un precio parecido. La diferencia depende sobre todo del nivel de confort elegido y del número de vuelos internos."
+
+  - heading: "Qué isla para quién"
+    bullets:
+      - "Mauricio si quiere sobre todo descansar, viajar con niños pequeños sin complicaciones o hacer un viaje de novios con todo el confort."
+      - "Madagascar si quiere descubrir, ver animales que no existen en ningún otro lugar, conocer gente y aceptar algo de imprevisto."
+      - "Madagascar con un final en Nosy Be o Sainte-Marie si quiere las dos cosas sin cambiar de país."
+      - "Un combinado Madagascar y después Mauricio si quiere un verdadero circuito y una verdadera pausa, con un hotel de gran confort al final."
+
+  - heading: "¿Y la época?"
+    paragraphs:
+      - "Las dos islas siguen el mismo ritmo general: una época más seca y fresca de mayo a octubre, y una época cálida y húmeda de noviembre a abril, con riesgo de ciclones, sobre todo de enero a marzo. En Madagascar, la época decide lo que se puede ver, porque algunas pistas se vuelven impracticables con la lluvia. En Mauricio, cambia sobre todo la temperatura del agua y el número de días soleados."
+
+tips:
+  - kind: bonplan
+    text: "¿Duda? Haga las dos. Air Mauritius une Mauricio con Antananarivo: un circuito de dos semanas por Madagascar seguido de cuatro días en Mauricio es un combinado clásico."
+  - kind: avoid
+    text: "Elegir Madagascar esperando encontrar el confort y la facilidad de Mauricio. El viaje será magnífico, pero requiere paciencia."
+
+faq:
+  - q: "¿Madagascar o Mauricio para un viaje de novios?"
+    a: "Mauricio para una estancia con todo el confort junto a una laguna. Madagascar para un viaje más aventurero, con un final en Nosy Be o Sainte-Marie. Muchas parejas combinan los dos."
+  - q: "¿Cuál es más barata?"
+    a: "La vida diaria cuesta menos en Madagascar, pero un circuito con chófer y vuelos internos sale caro rápido. Mauricio cuesta más por noche, pero poco en transporte. En dos semanas, los presupuestos pueden ser parecidos."
+  - q: "¿Se pueden ver lémures en Mauricio?"
+    a: "No. En estado salvaje, los lémures solo viven en Madagascar y en el archipiélago de las Comoras, incluida Mayotte, donde los introdujo el ser humano. Es una de las grandes razones para elegir Madagascar."
+  - q: "¿Hace falta visado para las dos?"
+    a: "Para Madagascar, sí: se obtiene en línea o a la llegada. Para Mauricio, los viajeros franceses no necesitan visado para una estancia turística de menos de tres meses. Compruebe las normas para su nacionalidad."
+  - q: "¿Cuánto dura el vuelo entre las dos islas?"
+    a: "Unas dos horas entre Antananarivo y Mauricio, con Air Mauritius."
+
+sources:
+  - name: "France Diplomatie: consejos a los viajeros para Mauricio (entrada y estancia; en francés)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice"
+  - name: "France Diplomatie: consejos a los viajeros para Madagascar (en francés)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Air Mauritius: vuelos desde Antananarivo"
+    url: "https://www.airmauritius.com/flights/fr/vols-de-antananarivo"
+
+related:
+  - preparer/combiner-iles
+  - preparer/voyage-de-noces
+  - preparer/quelle-region
+  - destinations/nosy-be
