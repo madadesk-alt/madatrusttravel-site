@@ -1,0 +1,60 @@
+template: article
+kicker: Culture
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Culture
+name: The peoples of Madagascar
+title: 'The peoples of Madagascar: Merina, Betsileo, Sakalava and the others'
+description: The eighteen groups recognised in Madagascar, where they come from, where they live and what sets them apart, from Highland rice growers to the herders of the South and the Vezo fishers.
+intro: 'People often say there are eighteen ethnic groups in Madagascar. The figure comes from a division drawn up in colonial times, and Malagasy people themselves debate it. It still helps to understand the island''s diversity: Highland rice growers, zebu herders in the South, fishers on the west coast. They all speak the same language, with their own accents, and share ancestor worship.'
+facts_title: Key points
+facts:
+- label: Origins
+  value: Austronesian, from South-East Asia, and African
+- label: Number
+  value: Eighteen groups often cited
+- label: The largest
+  value: Merina and Betsimisaraka
+- label: What unites them
+  value: The Malagasy language, ancestor worship, fihavanana
+sections:
+- heading: Origins from two oceans
+  photo: culture/tombeaux
+  caption: A Mahafaly tomb decorated with carved aloalo, in the South.
+  paragraphs:
+  - The first inhabitants arrived by sea during the first millennium, from South-East Asia, probably from the Borneo region. They brought the language, rice growing and the outrigger canoe. Peoples from East Africa joined them, then Arab traders, and later Europeans, Indians and Chinese.
+  - Genetic studies show that all Malagasy people have both Asian and African ancestors, in proportions that vary by region.
+- heading: The Highlands
+  paragraphs:
+  - The Merina, around Antananarivo, are the most numerous. Their kingdom unified a large part of the island in the 19th century. They are rice growers, and their dialect is the basis of official Malagasy.
+  - Further south, the Betsileo, around Fianarantsoa and Ambositra, are known for their terraced rice fields carved into the hillsides. Their forests are also home to the Zafimaniry, famous for their woodcraft.
+- heading: The coasts and the South
+  paragraphs:
+  - On the east coast, the Betsimisaraka live from fishing, cloves, coffee and vanilla. In the west, the Sakalava founded powerful kingdoms, the Menabe and the Boina. The Vezo, often linked to the Sakalava, are nomadic sea fishers on their sailing pirogues in the Mozambique Channel.
+  - The arid South is home to the Antandroy, the people of the thorns, the Mahafaly, known for their tombs decorated with carved aloalo, and the Bara, zebu herders around Isalo. In the north live the Tsimihety and the Antakarana. In the south-east, the Antaimoro are the keepers of the Arabic-Malagasy scripts, the sorabe, and of the paper that bears their name.
+- heading: The list of eighteen
+  paragraphs:
+  - The eighteen groups most often cited are the Antaifasy, Antaimoro, Antaisaka, Antakarana, Antambahoaka, Antandroy, Antanosy, Bara, Betsileo, Betsimisaraka, Bezanozano, Mahafaly, Makoa, Merina, Sakalava, Sihanaka, Tanala and Tsimihety. Many Malagasy people today stress what unites them rather than these divisions.
+tips:
+- kind: bonplan
+  text: Ask your guide which people he belongs to, and which fady his village observes. The conversation often lasts for miles.
+- kind: avoid
+  text: Sorting people by their appearance. Origins have mixed for centuries, and the subject can be sensitive.
+faq:
+- q: How many ethnic groups are there in Madagascar?
+  a: Eighteen are often cited, a division inherited from the colonial period. They all speak Malagasy, with regional variations.
+- q: Where do Malagasy people come from?
+  a: From South-East Asia, probably the Borneo region, and from East Africa. All Malagasy people have ancestors from both regions.
+- q: Which is the largest people?
+  a: The Merina, in the Highlands around Antananarivo, followed by the Betsimisaraka of the east coast.
+sources:
+- name: 'Wikipedia: Ethnic groups of Madagascar (in French)'
+  url: https://fr.wikipedia.org/wiki/Groupes_ethniques_de_Madagascar
+- name: 'Wikipedia: Settlement of Madagascar (in French)'
+  url: https://fr.wikipedia.org/wiki/Peuplement_de_Madagascar
+related:
+- culture/histoire
+- culture/tombeaux
+- preparer/langues
+- artisanat/bois-zafimaniry
