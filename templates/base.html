@@ -48,7 +48,7 @@
 </a>
 <nav class="mainnav" aria-label="{{ t.menu }}">
 {% for item in t.nav %}
-<a href="{{ link(lang, item.key) or '#' }}"{% if key.startswith(item.key) %} aria-current="page"{% endif %}>{{ item.label }}</a>
+{% if link(lang, item.key) %}<a href="{{ link(lang, item.key) }}"{% if item.highlight %} class="nav-hl"{% endif %}{% if key.startswith(item.key) %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endif %}
 {% endfor %}
 </nav>
 <a class="btn btn-accent" href="{{ link(lang, 'devis') or '#devis' }}">{{ t.cta_short }}</a>

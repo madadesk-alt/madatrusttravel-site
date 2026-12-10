@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+{% block content %}
+<style>
+.ch-hero{background:var(--forest);color:#F4EFE4;border-radius:10px;padding:40px 36px;display:grid;gap:14px}
+.ch-hero .kicker{color:#F2C9A8}
+.ch-hero h1{color:#fff;font-size:clamp(40px,7vw,88px);font-weight:800;line-height:.92}
+.ch-hero .lead{color:#F4EFE4;max-width:760px;margin:0}
+.ch-jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.ch-jump a{color:#fff;border:2px solid rgba(255,255,255,.55);border-radius:999px;padding:6px 14px;font-family:var(--cond);font-weight:700;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;font-size:16px}
+.ch-jump a:hover{background:#fff;color:var(--forest)}
+.ch-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.ch-card{background:#fff;border:2px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.ch-card.is-pick{border-color:var(--laterite);box-shadow:0 0 0 3px rgba(181,83,43,.18)}
+.ch-num{font-family:var(--cond);font-weight:800;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--laterite-dark);margin:0}
+.ch-card h3{font-family:var(--cond);font-size:30px;font-weight:800;text-transform:uppercase;color:var(--forest);margin:0;line-height:1}
+.ch-for{margin:0;font-style:italic;color:var(--muted)}
+.ch-card ul{margin:0;padding-left:20px}
+.ch-card li{margin:3px 0}
+.ch-label{font-family:var(--cond);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:15px;margin:6px 0 0;color:var(--forest)}
+.ch-meter{display:flex;gap:4px;align-items:center;font-size:14px;color:var(--muted)}
+.ch-meter span{display:inline-block;width:18px;height:8px;border-radius:2px;background:var(--line)}
+.ch-meter span.on{background:var(--laterite)}
+.ch-quiz{background:#fff;border:2px solid var(--forest);border-radius:10px;padding:24px;display:grid;gap:14px}
+.ch-q{display:grid;gap:8px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.ch-q p{margin:0;font-weight:700}
+.ch-q .opts{display:flex;gap:10px;flex-wrap:wrap}
+.ch-q label{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--line);border-radius:999px;padding:5px 14px;cursor:pointer}
+.ch-q input{accent-color:var(--laterite)}
+.ch-q label:has(input:checked){border-color:var(--laterite);background:#FBEEE5}
+.ch-result{background:var(--paper);border-left:6px solid var(--laterite);border-radius:6px;padding:16px 18px;margin:0}
+.ch-result strong{font-family:var(--cond);font-size:24px;text-transform:uppercase;color:var(--forest);display:block;line-height:1.1;margin-bottom:6px}
+.ch-official{background:#EEF2EC;border-radius:10px;padding:22px 24px}
+.ch-official h2{font-size:34px;margin-bottom:10px}
+.ch-honest{border:2px dashed var(--laterite);border-radius:10px;padding:22px 24px}
+.ch-honest h2{font-size:34px;margin-bottom:10px}
+.ch-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+[dir=rtl] .ch-result{border-left:0;border-right:6px solid var(--laterite)}
+@media (max-width:600px){.ch-hero{padding:28px 20px}}
+</style>
+
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} {{ '‹' if lang == 'ar' else '›' }} {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+<div class="ch-hero">
+<p class="kicker">{{ page.kicker }}</p>
+<h1>{{ page.headline or page.name }}</h1>
+<p class="lead">{{ page.intro }}</p>
+<div class="ch-jump">{% for o in page.options %}<a href="#{{ o.id }}">{{ o.name }}</a>{% endfor %}<a href="#test">{{ page.quiz.title }}</a></div>
+<p class="small" style="margin:0;color:#D9E2DA">{{ t.updated_text }}</p>
+</div>
+</section>
+
+<section class="wrap section">
+<div class="section-head"><h2>{{ page.options_title }}</h2></div>
+<div class="ch-options">
+{% for o in page.options %}
+<article class="ch-card" id="{{ o.id }}">
+<p class="ch-num">{{ loop.index }} / {{ page.options|length }}</p>
+<h3>{{ o.name }}</h3>
+<p class="ch-for">{{ o.for }}</p>
+<p class="ch-label">{{ page.labels.pros }}</p>
+<ul>{% for x in o.pros %}<li>{{ x }}</li>{% endfor %}</ul>
+<p class="ch-label">{{ page.labels.cons }}</p>
+<ul>{% for x in o.cons %}<li>{{ x }}</li>{% endfor %}</ul>
+<p class="ch-label">{{ page.labels.meters }}</p>
+{% for m in o.meters %}<div class="ch-meter">{% for i in range(3) %}<span class="{{ 'on' if i < m.level }}"></span>{% endfor %}&nbsp;{{ m.label }}</div>{% endfor %}
+</article>
+{% endfor %}
+</div>
+</section>
+
+<section class="wrap section" id="test">
+<div class="section-head"><h2>{{ page.quiz.title }}</h2><span>{{ page.quiz.subtitle }}</span></div>
+<form class="ch-quiz" id="ch-quiz" onsubmit="return false">
+{% for q in page.quiz.questions %}
+<fieldset class="ch-q" style="border:0;margin:0;padding:0 0 12px">
+<legend class="sr">{{ q.text }}</legend>
+<p aria-hidden="true">{{ loop.index }}. {{ q.text }}</p>
+<div class="opts">
+<label><input type="radio" name="q{{ loop.index0 }}" value="yes" data-w="{{ q.w_yes|join(',') }}"> {{ page.quiz.label_yes }}</label>
+<label><input type="radio" name="q{{ loop.index0 }}" value="no" data-w="{{ q.w_no|join(',') }}"> {{ page.quiz.label_no }}</label>
+</div>
+</fieldset>
+{% endfor %}
+<p class="ch-result" id="ch-result" aria-live="polite">{{ page.quiz.empty }}</p>
+</form>
+<script>
+(function(){var R={{ page.quiz.results|tojson }},ids={{ page.options|map(attribute='id')|list|tojson }},f=document.getElementById('ch-quiz'),out=document.getElementById('ch-result');
+function run(){var s=[0,0,0],n=0;f.querySelectorAll('input:checked').forEach(function(i){n++;i.dataset.w.split(',').forEach(function(v,k){s[k]+=+v||0})});
+document.querySelectorAll('.ch-card').forEach(function(c){c.classList.remove('is-pick')});
+if(n<{{ page.quiz.questions|length }}){out.textContent={{ page.quiz.partial|tojson }}.replace('%n',n).replace('%t',{{ page.quiz.questions|length }});return}
+var b=0;for(var k=1;k<3;k++)if(s[k]>s[b])b=k;out.innerHTML='';var st=document.createElement('strong');st.textContent=R[b].title;out.appendChild(st);out.appendChild(document.createTextNode(R[b].text));var c=document.getElementById(ids[b]);if(c)c.classList.add('is-pick');}
+f.addEventListener('change',run);})();
+</script>
+</section>
+
+{% if page.table %}{% endif %}
+
+<section class="wrap section">
+<div class="ch-official">
+<h2>{{ page.official.title }}</h2>
+{% for p in page.official.paragraphs %}<p class="body-text">{{ p }}</p>{% endfor %}
+</div>
+</section>
+
+<section class="wrap section">
+<div class="ch-honest">
+<h2>{{ page.honest.title }}</h2>
+{% for p in page.honest.paragraphs %}<p class="body-text">{{ p }}</p>{% endfor %}
+<div class="ch-cta">
+<a class="btn btn-accent" href="{{ link(lang, 'devis') }}">{{ page.honest.cta }}</a>
+{% for r in page.honest.links %}{% if link(lang, r.page) %}<a href="{{ link(lang, r.page) }}">{{ r.label }}</a>{% endif %}{% endfor %}
+</div>
+</div>
+</section>
+
+{% if page.faq %}
+<section class="wrap section">
+<div class="section-head"><h2>{{ t.faq }}</h2></div>
+<div class="faq">
+{% for f in page.faq %}
+<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+{% endfor %}
+</div>
+</section>
+{% endif %}
+
+{% if page.sources %}
+<section class="wrap section">
+<div class="section-head"><h2>{{ t.sources }}</h2></div>
+<p class="muted small">{{ t.sources_note }}</p>
+<ul class="bullets">{% for src in page.sources %}<li><a href="{{ src.url }}" rel="noopener">{{ src.name }}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}
