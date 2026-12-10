@@ -1,0 +1,101 @@
+template: itinerary
+name: "狂野西部与诺西贝，15天"
+title: "马达加斯加15天：安达西贝、钦吉、猴面包树和诺西贝"
+description: "一条按日安排的马达加斯加15天路线：安达西贝的大狐猴、猴面包树大道、基林迪、贝马拉哈钦吉，然后是诺西贝群岛。"
+kicker: "推荐路线 · 15天"
+photo: destinations/tsingy-de-bemaraha
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "推荐路线"
+    page: itineraires
+intro: "首次来访的完整旅程：安达西贝的雨林，猴面包树、基林迪和贝马拉哈钦吉所在的狂野西部，最后在诺西贝群岛的海边待几天。钦吉段乘四驱车，土路只在旱季开放。"
+quote_title: "以最优价格走这条路线"
+facts:
+  - label: "时长"
+    value: "在马达加斯加15天"
+  - label: "最佳季节"
+    value: "5月至10月（钦吉开放期）"
+  - label: "节奏"
+    value: "紧凑，有几天要在土路上走很久"
+  - label: "交通"
+    value: "包车带司机，西部乘四驱车，国内航班，诺西贝乘船"
+  - label: "预算"
+    value: "参考范围：两人同行每人约2300至3600美元，含国内航班，不含国际航班"
+days:
+  - days: "1"
+    title: "抵达塔那那利佛"
+    text: "机场接机并入住。视抵达时间休息或初步游览城市。"
+    night: "塔那那利佛"
+  - days: "2-3"
+    title: "安达西贝和大狐猴"
+    page: destinations/andasibe
+    text: "驱车向东前往安达西贝。在那里住两晚：夜间徒步，黎明大狐猴唱歌时去阿纳拉马佐特拉保护区，喜欢徒步的人还可以去曼塔迪亚公园。"
+    night: "安达西贝（2晚）"
+  - days: "4"
+    title: "返回塔那"
+    text: "驱车回首都。下午自由活动，可以逛市场或上城。"
+    night: "塔那那利佛"
+  - days: "5"
+    title: "飞往穆龙达瓦，在猴面包树下看日落"
+    page: destinations/morondava
+    text: "乘国内航班飞往穆龙达瓦（约1小时15分；每周3至4班，请按航空公司的时刻安排）。在猴面包树大道看日落。"
+    night: "穆龙达瓦"
+  - days: "6"
+    title: "基林迪森林"
+    page: destinations/morondava
+    text: "走土路向北，在恋爱中的猴面包树停留，然后到基林迪森林：白天看马岛獴和狐猴，夜间徒步看鼠狐猴。"
+    night: "基林迪"
+  - days: "7"
+    title: "乘四驱车前往贝科帕卡"
+    page: destinations/tsingy-de-bemaraha
+    text: "向北在土路上走漫长的一天，乘两次渡船，包括在贝洛渡过齐里比希纳河，到达钦吉脚下的贝科帕卡：约200公里，土路7至8小时。"
+    night: "贝科帕卡"
+  - days: "8"
+    title: "大钦吉"
+    page: destinations/tsingy-de-bemaraha
+    text: "系着安全带在大钦吉度过一天：栈道、梯子、吊桥和俯瞰石灰岩尖峰的景色。需要不恐高。"
+    night: "贝科帕卡"
+  - days: "9"
+    title: "小钦吉和马南博洛峡谷"
+    page: destinations/tsingy-de-bemaraha
+    text: "上午游较容易的小钦吉，然后乘独木舟穿过马南博洛峡谷，经过悬崖、洞穴和古墓。"
+    night: "贝科帕卡"
+  - days: "10"
+    title: "返回穆龙达瓦"
+    page: destinations/morondava
+    text: "沿原路返回。如果时间允许，在猴面包树大道再看一次日落。"
+    night: "穆龙达瓦"
+  - days: "11"
+    title: "飞往诺西贝"
+    page: destinations/nosy-be
+    text: "经塔那转机飞往诺西贝：所有国内航班都经过首都。在海边入住，当天剩下的时间放松。"
+    night: "诺西贝"
+  - days: "12"
+    title: "洛科贝保护区"
+    page: destinations/nosy-be
+    text: "乘独木舟前往岛上最后一片原始森林：黑狐猴、豹变色龙和叶尾壁虎，然后在渔村吃午饭。"
+    night: "诺西贝"
+  - days: "13"
+    title: "诺西孔巴和诺西塔尼凯利"
+    page: destinations/nosy-be
+    text: "乘船出游：诺西孔巴的狐猴和刺绣，然后在诺西塔尼凯利海洋保护区和海龟一起浮潜。"
+    night: "诺西贝"
+  - days: "14"
+    title: "伊兰贾岛或自由活动"
+    page: destinations/nosy-be
+    text: "乘船去伊兰贾岛和它的沙洲，或在安迪拉纳海滩悠闲度过一天。在帕索山看日落。"
+    night: "诺西贝"
+  - days: "15"
+    title: "离开"
+    text: "从诺西贝起飞，飞回塔那转国际航班，或直飞国外：诺西贝有飞往亚的斯亚贝巴（埃塞俄比亚航空）、留尼汪（Air Austral）的航班，旺季还有飞往意大利的航班（Neos）。"
+tips:
+  - kind: bonplan
+    text: "旱季初期，先去诺西贝，把西部留到旅程最后：通往钦吉的土路会有时间晾干。"
+  - kind: avoid
+    text: "在雨季预订这条路线：通往钦吉的土路中断，公园关闭。请务必向旅行社确认开放日期。"
+related:
+  - destinations/andasibe
+  - destinations/morondava
+  - destinations/tsingy-de-bemaraha
+  - destinations/nosy-be
