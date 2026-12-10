@@ -1,0 +1,64 @@
+template: destination
+name: Sainte-Luce
+title: 'Sainte-Luce: foresta litorale e baia selvaggia vicino a Fort-Dauphin'
+description: 'Guida pratica di Sainte-Luce (Manafiafy): riserva di foresta litorale, lemure dal collare, baia, balene in stagione, accesso su pista da Fort-Dauphin.'
+favourite: false
+photo_note: 'Foto reale da fornire: baia di Sainte-Luce'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Sainte-Luce al miglior prezzo
+verdict: Una baia isolata a nord-est di Fort-Dauphin, chiamata anche Manafiafy, bordata di spiagge, fiumi e da una delle ultime foreste litorali intatte del Madagascar. Questa foresta che cresce sulla sabbia è uno degli ambienti più minacciati dell'isola. Una piccola riserva privata vi protegge il lemure dal collare, che vive solo in questa regione. Tra giugno e novembre le megattere vengono a partorire nella baia. Ci si viene per qualche giorno di quiete, lontano da qualsiasi strada asfaltata, con alloggi molto limitati.
+likes:
+- La foresta litorale e i suoi lemuri
+- Una baia selvaggia, con le balene in stagione
+dislikes:
+- Una pista difficile, a volte interrotta dalle piogge
+- Pochissimi alloggi, chiusi a inizio anno
+sights:
+- name: La riserva di Sainte-Luce
+  must: true
+  text: Una foresta litorale sulla sabbia, con lemuri dal collare, microcebi e orchidee.
+- name: I fiumi e la mangrovia
+  text: Gite in piroga sui fiumi che costeggiano la foresta.
+- name: La baia e le balene
+  text: Spiagge, villaggi di pescatori e, da giugno a novembre, megattere.
+tips:
+- kind: bonplan
+  text: 'Venite tra giugno e novembre: unite la foresta e le balene nella baia.'
+- kind: avoid
+  text: 'Programmare il viaggio a inizio anno: la pista può essere allagata e l''alloggio chiuso.'
+getting_there:
+- how: Da Fort-Dauphin
+  text: lungo la pista verso nord-est, diverse ore in 4x4 secondo lo stato della strada.
+- how: Nella stagione delle piogge
+  text: la pista può essere interrotta; informatevi prima di partire.
+facts:
+- label: Quanti giorni
+  value: 2-3 notti
+- label: Periodo migliore
+  value: Da giugno a novembre
+- label: Accesso
+  value: Pista in 4x4 da Fort-Dauphin
+related:
+- destinations/fort-dauphin
+- destinations/andohahela
+faq:
+- q: Cos'è una foresta litorale?
+  a: Una foresta umida che cresce direttamente sulla sabbia, subito dietro la spiaggia. In Madagascar ne resta pochissima, perché è stata disboscata e, intorno a Fort-Dauphin, minacciata dall'estrazione di sabbie ricche di titanio. Eppure ospita una parte importante delle piante dell'isola su una superficie minuscola.
+- q: Quali lemuri si vedono a Sainte-Luce?
+  a: Il lemure dal collare, una specie che vive solo nel sud-est, e diversi lemuri notturni, tra cui un microcebo che porta il nome di Sainte-Luce. Un'uscita notturna con una guida permette di vederne di più.
+- q: Quando si vedono le balene?
+  a: Le megattere entrano nella baia da giugno a novembre per partorire e allevare i piccoli. Spesso si vedono dalla spiaggia.
+- q: Come si arriva a Sainte-Luce?
+  a: Con una pista da Fort-Dauphin, verso nord-est. Il viaggio richiede diverse ore in 4x4 e può diventare impossibile dopo forti piogge. Organizzatelo con il vostro alloggio o con un'agenzia di Fort-Dauphin.
+sources:
+- name: 'Wikipedia: riserva di Sainte-Luce'
+  url: https://en.wikipedia.org/wiki/Sainte_Luce_Reserve
+- name: 'SafariBookings: riserva di Sainte-Luce'
+  url: https://www.safaribookings.com/sainte-luce?_menu&_dir

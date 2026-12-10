@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Tanikely
+title: 'Nosy Tanikely: snorkeling con le tartarughe vicino a Nosy Be'
+description: 'Guida pratica di Nosy Tanikely: parco marino, tartarughe verdi e embricate, barriera poco profonda, faro, accesso in barca da Nosy Be.'
+favourite: false
+photo_note: 'Foto reale da fornire: tartaruga sulla barriera di Nosy Tanikely'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Nosy Tanikely al miglior prezzo
+verdict: 'Un piccolo isolotto disabitato a una decina di chilometri da Nosy Be, protetto come parco nazionale marino dal 2011. Si viene per nuotare sopra una barriera molto bassa, dove le tartarughe verdi ed embricate brucano a pochi metri dalla spiaggia. Il giro dell''isola si fa a piedi in meno di un''ora, con un faro in cima. Non si può dormire: la visita è in giornata, spesso con Nosy Komba. È uno dei migliori spot di snorkeling del Madagascar per i principianti.'
+likes:
+- Le tartarughe che brucano vicinissime alla spiaggia
+- Una barriera alla portata di tutti, anche senza saper fare immersioni
+dislikes:
+- Folla sulla spiaggia dalla tarda mattinata
+- Un biglietto d'ingresso che si aggiunge al prezzo della barca
+sights:
+- name: La barriera e le tartarughe
+  must: true
+  text: Un giardino di corallo a due o tre metri di profondità, con tartarughe e centinaia di pesci.
+- name: Il faro
+  text: Un sentiero sale al faro, da cui si vedono Nosy Be, Nosy Komba e la Grande Terra.
+- name: Il giro dell'isola
+  text: Una passeggiata sulla spiaggia e nel piccolo bosco, con pipistrelli della frutta e uccelli.
+tips:
+- kind: bonplan
+  text: 'Partite presto: sarete in acqua prima dell''arrivo delle barche dei gruppi, quando le tartarughe sono più tranquille.'
+- kind: avoid
+  text: Toccare le tartarughe o il corallo, o stare in piedi sulla barriera. Restate distesi in superficie.
+getting_there:
+- how: Da Nosy Be
+  text: in barca, di solito in un'escursione di un giorno che include Nosy Komba.
+- how: Sul posto
+  text: il biglietto del parco si paga sull'isolotto se il vostro operatore non l'ha incluso.
+facts:
+- label: Quanti giorni
+  value: Mezza giornata
+- label: Periodo migliore
+  value: Da aprile a dicembre, mare calmo
+- label: Accesso
+  value: In barca, nessun alloggio sull'isolotto
+related:
+- destinations/nosy-be
+- destinations/nosy-komba
+faq:
+- q: Si vedono davvero tartarughe a Nosy Tanikely?
+  a: Sì, è uno dei posti più affidabili del Madagascar per vederle. Tartarughe verdi ed embricate brucano le praterie e la barriera a pochi metri dalla spiaggia, in due o tre metri d'acqua.
+- q: Bisogna saper fare immersioni?
+  a: No. Bastano maschera, boccaglio e pinne, e l'acqua è bassa. L'attrezzatura si noleggia sull'isolotto se non avete la vostra. I subacquei trovano anche siti un po' più profondi intorno all'isola.
+- q: L'ingresso è compreso nell'escursione?
+  a: Non sempre. Il biglietto del parco marino è separato dal prezzo della barca, ed è per questo che alcune escursioni sembrano economiche. Chiedetelo chiaramente al momento della prenotazione.
+- q: Si può dormire a Nosy Tanikely?
+  a: No, l'isolotto è disabitato e non si può passare la notte. Si alloggia a Nosy Be o a Nosy Komba e si viene in giornata.
+sources:
+- name: 'Lonely Planet: parco nazionale marino di Nosy Tanikely'
+  url: https://www.lonelyplanet.com/madagascar/nosy-tanikely/attractions/nosy-tanikely-marine-reserve/a/poi-sig/1436017/1331371
+- name: 'International Parks: Nosy Tanikely'
+  url: https://www.internationalparks.org/madagascar/Nosy%20Tanikely

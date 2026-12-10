@@ -1,0 +1,64 @@
+template: destination
+name: Daraina e Loky-Manambato
+title: 'Daraina e Loky-Manambato: il sifaka dalla corona dorata'
+description: 'Guida pratica di Daraina: area protetta di Loky-Manambato, sifaka dalla corona dorata, foresta secca, accesso dalla RN5a tra Ambilobe e Vohémar.'
+favourite: false
+photo_note: 'Foto reale da fornire: sifaka dalla corona dorata'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Daraina al miglior prezzo
+verdict: Una piccola città del nord-est, sulla pista tra Ambilobe e Vohémar, nel cuore dell'area protetta di Loky-Manambato. È l'unico luogo al mondo dove vive il sifaka dalla corona dorata, un lemure bianco crema con una calotta arancione, in pericolo critico di estinzione. L'area protetta è gestita dalla ONG malgascia Fanamby, che organizza le visite con guide del villaggio. Ci si viene da appassionati, per uno o due giorni, tra Diego-Suarez e la costa della vaniglia. L'accesso resta lungo e l'alloggio semplice.
+likes:
+- Il sifaka dalla corona dorata, che non si vede altrove
+- Visite in piccoli gruppi, lontano dai circuiti
+dislikes:
+- Una pista lunga e difficile nella stagione delle piogge
+- Un alloggio molto semplice
+sights:
+- name: Le foreste del sifaka
+  must: true
+  text: Foreste secche e foreste a galleria dove vivono i gruppi di sifaka dalla corona dorata.
+- name: Gli altri lemuri
+  text: Il lepilemure di Daraina, il lemure coronato e diverse specie notturne.
+- name: I cercatori d'oro
+  text: Intorno a Daraina, gli abitanti cercano l'oro a mano nei fiumi.
+tips:
+- kind: bonplan
+  text: 'Dormite sul posto per partire all''alba: i sifaka sono attivi presto e riposano nelle ore calde.'
+- kind: avoid
+  text: Arrivare senza una guida prenotata. Le visite sono organizzate da Fanamby, con un numero limitato di persone.
+getting_there:
+- how: Da Diego-Suarez
+  text: con la RN6 fino ad Ambilobe, poi la pista della RN5a verso Vohémar. Contate una giornata in 4x4.
+- how: Da Sambava
+  text: in auto fino a Vohémar, poi la pista verso nord-ovest.
+facts:
+- label: Quanti giorni
+  value: 1-2 notti
+- label: Periodo migliore
+  value: Da maggio a novembre
+- label: Accesso
+  value: In 4x4 sulla RN5a
+related:
+- destinations/sambava
+- destinations/ankarana
+faq:
+- q: Cos'è il sifaka dalla corona dorata?
+  a: Un lemure dal pelo bianco crema, con una calotta arancione sulla testa. Vive solo nelle foreste intorno a Daraina, tra i fiumi Loky e Manambato. La specie è in pericolo critico, e si stima che ne restino circa un migliaio nella regione.
+- q: Chi gestisce l'area protetta?
+  a: La ONG malgascia Fanamby gestisce l'area protetta di Loky-Manambato dalla sua creazione nel 2005. Forma le guide locali e organizza le visite, permettendo ai villaggi di trarre un reddito dalla foresta.
+- q: Come organizzare la visita?
+  a: Prenotate in anticipo una guida ufficiale tramite Fanamby, il cui ufficio è a Diego-Suarez. I gruppi sono piccoli, poche persone al massimo. Partite presto al mattino, quando i lemuri sono attivi.
+- q: Si può abbinare Daraina ad altre tappe?
+  a: Sì. Daraina si colloca bene tra Diego-Suarez e l'Ankarana da un lato, Vohémar e Sambava dall'altro. È una tappa naturale se attraversate il nord verso la costa della vaniglia.
+sources:
+- name: 'Wikipedia: Loky-Manambato'
+  url: https://wikipedia.com/wiki/Loky_Manambato
+- name: 'Lonely Planet: area protetta di Loky-Manambato'
+  url: https://www.lonelyplanet.com/pois/1520742

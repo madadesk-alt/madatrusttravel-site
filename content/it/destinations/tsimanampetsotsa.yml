@@ -1,0 +1,64 @@
+template: destination
+name: Tsimanampetsotsa
+title: 'Parco nazionale di Tsimanampetsotsa: lago salato, fenicotteri e foresta spinosa'
+description: 'Guida pratica di Tsimanampetsotsa: lago salato con fenicotteri rosa, testuggini raggiate, baobab e foresta spinosa, accesso in 4x4 da Anakao via Efoetse.'
+favourite: false
+photo_note: 'Foto reale da fornire: lago di Tsimanampetsotsa'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Tsimanampetsotsa al miglior prezzo
+verdict: Un parco nazionale della costa sud-occidentale, ai piedi dell'altopiano calcareo mahafaly, a sud di Tuléar. Al centro c'è un grande lago salato di una quindicina di chilometri, dalle acque lattiginose, dove si radunano fenicotteri rosa e fenicotteri minori da aprile a ottobre. Intorno, la foresta spinosa ospita testuggini raggiate, lemuri catta, vecchi baobab e grotte dove vivono pesci ciechi. Ci si arriva in 4x4 da Anakao, su una pista lunga e difficile. È una giornata dura, per chi è curioso della natura.
+likes:
+- Il lago salato e i suoi fenicotteri
+- La foresta spinosa e i suoi baobab antichissimi
+dislikes:
+- Una pista lunga e accidentata
+- Poca ombra e un caldo intenso
+sights:
+- name: Il lago salato
+  must: true
+  text: Un lago lattiginoso di 15 km, osservato da diversi belvedere, con fenicotteri e uccelli acquatici.
+- name: La foresta spinosa e i suoi baobab
+  text: Euforbie, pachypodium e un baobab antichissimo soprannominato la nonna.
+- name: Le grotte
+  text: Grotte e voragini d'acqua dolce dove vivono pesci ciechi.
+tips:
+- kind: bonplan
+  text: 'Partite da Anakao all''alba: la pista è lunga e gli animali sono più attivi al mattino.'
+- kind: avoid
+  text: Andarci senza acqua né cappello. Fa molto caldo e l'ombra è rara.
+getting_there:
+- how: Da Anakao
+  text: circa due ore di pista in 4x4 fino all'ingresso di Efoetse.
+- how: Da Tuléar
+  text: via Anakao, in barca e poi in 4x4, oppure con la pista del sud.
+facts:
+- label: Quanti giorni
+  value: Una giornata da Anakao
+- label: Periodo migliore
+  value: Da aprile a ottobre
+- label: Accesso
+  value: Pista in 4x4
+related:
+- destinations/anakao
+- destinations/tulear-ifaty
+faq:
+- q: Quando si vedono i fenicotteri?
+  a: 'I fenicotteri rosa e minori sono sul lago da aprile a ottobre, durante la stagione secca. Spesso restano lontani dalle rive: un binocolo è utile.'
+- q: Come si arriva a Tsimanampetsotsa?
+  a: La soluzione più semplice è partire da Anakao, a circa due ore di pista in 4x4. L'ingresso e l'ufficio del parco si trovano nel villaggio di Efoetse, dove la guida è obbligatoria. Gli hotel di Anakao organizzano l'escursione.
+- q: Si può dormire nel parco?
+  a: Solo in campeggio, in un'area semplice. La maggior parte dei viaggiatori fa andata e ritorno in giornata da Anakao o dorme in un hotel della costa, ad Ambola.
+- q: Quali animali si vedono?
+  a: Testuggini raggiate, una specie in pericolo critico, lemuri catta, uccelli della foresta spinosa come i coua, e sul lago fenicotteri e altri uccelli acquatici. Nelle grotte vivono pesci ciechi.
+sources:
+- name: 'Wikipedia: parco nazionale di Tsimanampetsotsa'
+  url: https://en.Wikipedia.com/wiki/Tsimanampetsotse_National_Park
+- name: 'Lonely Planet: parco nazionale di Tsimanampetsotse'
+  url: https://www.lonelyplanet.com/points-of-interest/parc-national-tsimanampetsotse/1523839

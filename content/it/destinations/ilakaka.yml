@@ -1,0 +1,64 @@
+template: destination
+name: Ilakaka
+title: 'Ilakaka: la città dello zaffiro sulla RN7'
+description: 'Guida pratica di Ilakaka: città nata dalla corsa allo zaffiro del 1998, banchi di acquisto di pietre sulla RN7, consigli di prudenza, accanto all''Isalo.'
+favourite: false
+photo_note: 'Foto reale da fornire: strada principale di Ilakaka'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Ilakaka al miglior prezzo
+verdict: 'Un borgo di poche decine di abitanti diventato, dopo la scoperta di un enorme giacimento di zaffiri nel 1998, una città di decine di migliaia di persone. Ilakaka si allunga sulla RN7, appena a ovest del parco dell''Isalo, con i suoi banchi di acquisto di pietre, i negozi e le baracche di assi. Non ci si viene per fare turismo nel senso classico: ci si ferma per vedere una città della corsa mineraria e capire da dove vengono gli zaffiri. La sosta dura un''ora o due, con una guida o un autista che conosce il posto.'
+likes:
+- Una città che racconta la corsa allo zaffiro
+- Una sosta facile tra l'Isalo e Tuléar
+dislikes:
+- Un'atmosfera tesa e una sicurezza incerta
+- Pietre false o trattate vendute ai viaggiatori
+sights:
+- name: La strada principale e i suoi banchi
+  must: true
+  text: La RN7 fiancheggiata da uffici dove i minatori vendono le pietre ai commercianti.
+- name: Gli scavi intorno alla città
+  text: Pozzi e cantieri di lavaggio della ghiaia, da vedere con una guida.
+- name: L'Isalo vicino
+  text: Il parco nazionale comincia dall'altra parte del fiume Ilakaka.
+tips:
+- kind: bonplan
+  text: Se volete comprare uno zaffiro, fatelo in un negozio affermato che rilasci un certificato, mai per strada.
+- kind: avoid
+  text: Girare da soli con la macchina fotografica in vista, o di notte. Restate con l'autista o una guida.
+getting_there:
+- how: Dall'Isalo
+  text: con la RN7 verso ovest, a pochi chilometri da Ranohira.
+- how: Da Tuléar
+  text: con la RN7 verso nord-est, passando da Sakaraha.
+facts:
+- label: Quanti giorni
+  value: Una sosta di una o due ore
+- label: Periodo migliore
+  value: Da aprile a novembre
+- label: Accesso
+  value: Sulla RN7
+related:
+- destinations/isalo
+- destinations/zombitse
+faq:
+- q: Ilakaka è pericolosa?
+  a: La città ha la fama di città mineraria dove i soldi girano in fretta e le tensioni sono frequenti. Una sosta di giorno, con l'autista o una guida, si svolge in genere senza problemi. Evitate di girare da soli, di uscire la notte e di mostrare oggetti di valore.
+- q: Si può visitare una miniera di zaffiri?
+  a: Alcune guide propongono di vedere pozzi e cantieri di lavaggio intorno alla città. Le condizioni di lavoro sono durissime. Chiedete sempre prima di fotografare i minatori.
+- q: Conviene comprare uno zaffiro a Ilakaka?
+  a: Solo se sapete cosa state facendo. Molte pietre vendute ai viaggiatori sono vetro, sintetiche o zaffiri riscaldati venduti come naturali. Preferite un negozio affermato che rilasci fattura e certificato, e conservateli per la dogana.
+- q: Quando è nata Ilakaka?
+  a: Il giacimento è stato scoperto nel 1998 nella valle del fiume Ilakaka. Il borgo di una quarantina di abitanti ha visto arrivare migliaia di cercatori in pochi mesi, e la popolazione si è avvicinata a 60.000 persone a metà degli anni Duemila.
+sources:
+- name: 'Wikipedia: Ilakaka'
+  url: https://wikipedia.com/wiki/Ilakaka
+- name: 'GIA: l''estrazione dello zaffiro a Ilakaka-Sakaraha'
+  url: https://gia.edu/gia-news-research-sapphire-mining-ilakaka-madagascar

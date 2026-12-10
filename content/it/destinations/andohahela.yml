@@ -1,0 +1,64 @@
+template: destination
+name: Andohahela
+title: 'Parco nazionale di Andohahela: foresta pluviale e foresta spinosa fianco a fianco'
+description: 'Guida pratica di Andohahela: foresta pluviale di Malio, foresta spinosa di Ihazofotsy, palma triangolo di Tsimelahy, lemuri, accesso da Fort-Dauphin.'
+favourite: false
+photo_note: 'Foto reale da fornire: palme triangolo a Tsimelahy'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Andohahela al miglior prezzo
+verdict: Un grande parco nazionale a nord-ovest di Fort-Dauphin che riunisce due mondi opposti a poche decine di chilometri di distanza. A est, la foresta pluviale di Malio copre le montagne dell'Anosy. A ovest, la foresta spinosa di Ihazofotsy somiglia al Grande Sud. Tra le due, la valle di Tsimelahy ospita la palma triangolo, che non cresce allo stato selvatico da nessun'altra parte. La foresta pluviale è patrimonio mondiale dell'Unesco dal 2007. Si visitano uno o più settori da Fort-Dauphin, in uno o due giorni.
+likes:
+- Due foreste molto diverse in un solo parco
+- La palma triangolo, che si vede solo qui
+dislikes:
+- Settori lontani gli uni dagli altri
+- Strutture semplici, pochi visitatori
+sights:
+- name: Malio, la foresta pluviale
+  must: true
+  text: Felci arboree, orchidee, cascate e lemuri nelle montagne dell'Anosy.
+- name: Tsimelahy e la palma triangolo
+  text: Una foresta di transizione lungo un fiume, con le sue palme triangolo.
+- name: Ihazofotsy, la foresta spinosa
+  text: Didiereacee, pachypodium, sifaka di Verreaux e lemuri catta.
+tips:
+- kind: bonplan
+  text: 'Scegliete un settore al giorno: Malio per la foresta pluviale, Tsimelahy e Ihazofotsy per la foresta secca.'
+- kind: avoid
+  text: Venire senza una guida prenotata. Organizzate la visita con Madagascar National Parks o con un'agenzia di Fort-Dauphin.
+getting_there:
+- how: Da Fort-Dauphin
+  text: su strada e poi su piste, circa 40 km fino ai primi settori.
+- how: Verso Berenty
+  text: i settori occidentali sono sulla strada per Berenty e la foresta spinosa.
+facts:
+- label: Quanti giorni
+  value: 1-2 giorni da Fort-Dauphin
+- label: Periodo migliore
+  value: Da giugno a ottobre
+- label: Accesso
+  value: Strada e pista da Fort-Dauphin
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: Perché Andohahela è unico?
+  a: 'È l''unico parco del Madagascar che riunisce la foresta pluviale dell''est e la foresta spinosa del sud, con una zona di transizione tra le due. Le montagne dell''Anosy fermano le piogge: da un lato cade molta acqua, dall''altro pochissima.'
+- q: Cos'è la palma triangolo?
+  a: Una palma le cui foglie partono dal tronco su tre lati, il che le dà una forma triangolare vista dall'alto. Cresce allo stato selvatico solo nella zona di Andohahela, in particolare nel settore di Tsimelahy.
+- q: Quali lemuri si vedono?
+  a: Il parco conta una dozzina di specie. Nella foresta secca, lemuri catta e sifaka di Verreaux. Nella foresta pluviale, lemuri bruni e specie notturne.
+- q: Qual è il periodo migliore?
+  a: Da giugno a ottobre, nella stagione più secca. Le piste sono più facili e i sentieri meno scivolosi nella foresta pluviale.
+sources:
+- name: 'Wikipedia: parco nazionale di Andohahela'
+  url: https://en.wikipedia-on-ipfs.org/wiki/Andohahela_National_Park
+- name: 'Madagascar National Parks: Andohahela'
+  url: https://parcs-madagascar.com/en/parc/andohahela-2/

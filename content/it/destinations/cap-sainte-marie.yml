@@ -1,0 +1,64 @@
+template: destination
+name: Capo Sainte-Marie e Lavanono
+title: 'Capo Sainte-Marie: la punta sud del Madagascar e la spiaggia di Lavanono'
+description: 'Guida pratica di Capo Sainte-Marie: riserva speciale delle testuggini raggiate, scogliere della punta sud, spiaggia da surf di Lavanono, accesso in 4x4 da Tsihombe o Beloha.'
+favourite: false
+photo_note: 'Foto reale da fornire: scogliere di Capo Sainte-Marie'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Capo Sainte-Marie al miglior prezzo
+verdict: Il punto più a sud del Madagascar, dove l'oceano Indiano incontra il canale del Mozambico. Una riserva speciale protegge le testuggini raggiate e le testuggini ragno, presenti con densità tra le più alte al mondo. Le scogliere, il vento e le dune danno l'impressione di essere alla fine del mondo. A una ventina di chilometri, il villaggio di Lavanono attira i surfisti con le sue onde e qualche bungalow. Servono diversi giorni di 4x4 per arrivare fin qui.
+likes:
+- Le testuggini raggiate, facili da osservare
+- La fine del mondo, le sue scogliere e il suo vento
+dislikes:
+- Piste di sabbia lunghe e difficili
+- Pochissimi alloggi, e semplici
+sights:
+- name: La riserva e le sue testuggini
+  must: true
+  text: La boscaglia spinosa dove vivono migliaia di testuggini raggiate e testuggini ragno.
+- name: Le scogliere e il faro
+  text: La punta sud dell'isola, con le scogliere calcaree battute dalle onde.
+- name: Lavanono
+  text: Un villaggio di pescatori e una spiaggia da surf, a una ventina di chilometri dal capo.
+tips:
+- kind: bonplan
+  text: 'Dormite a Lavanono e andate al capo la mattina presto: la luce è bella e il vento più debole.'
+- kind: avoid
+  text: 'Programmare questo viaggio a febbraio o marzo: la stagione dei cicloni rende difficili le piste.'
+getting_there:
+- how: Da Lavanono
+  text: circa 45 minuti di pista verso est fino alla riserva.
+- how: Da Tsihombe
+  text: con la RN10 e poi la pista, circa 2 h 30 in 4x4.
+facts:
+- label: Quanti giorni
+  value: 1-2 notti sul posto, diversi giorni di strada
+- label: Periodo migliore
+  value: Da aprile a novembre
+- label: Accesso
+  value: Pista di sabbia in 4x4
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: Cosa si vede a Capo Sainte-Marie?
+  a: Soprattutto testuggini raggiate, dal carapace stellato, e testuggini ragno, due specie in pericolo critico. La riserva ne ospita migliaia. Si vedono anche le scogliere della punta sud, il faro e, in stagione, balene al largo.
+- q: Come si arriva a Capo Sainte-Marie?
+  a: 'In 4x4, su piste di sabbia. Da Tsihombe, sulla RN10, contate circa 2 h 30. Da Lavanono, circa 45 minuti. Il capo è lontano da tutto: va inserito in un circuito di più giorni nel Grande Sud, da Fort-Dauphin o Tuléar.'
+- q: Lavanono è una buona spiaggia da surf?
+  a: Sì, i surfisti la conoscono per le onde regolari. Il villaggio ha qualche bungalow semplice. Il bagno richiede prudenza, perché onde e correnti sono forti.
+- q: Serve una guida nella riserva?
+  a: Sì. Una guida del parco vi accompagna dal piccolo ufficio all'ingresso della riserva. Vi aiuta a individuare le testuggini senza disturbarle.
+sources:
+- name: 'Madagascar National Parks: Capo Sainte-Marie'
+  url: https://parcs-madagascar.com/en/parc/cap-sainte-marie-2/
+- name: 'FAPBM: riserva speciale di Capo Sainte-Marie'
+  url: https://www.fapbm.org/en/aire_protegee/cap-sainte-marie-2/

@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Mitsio
+title: 'L''arcipelago delle Mitsio: canne d''organo di basalto e immersioni a nord di Nosy Be'
+description: 'Guida pratica dell''arcipelago delle Mitsio: isole vulcaniche, canne d''organo di basalto della Grande Mitsio, immersioni e snorkeling, accesso in barca da Nosy Be.'
+favourite: false
+photo_note: 'Foto reale da fornire: canne d''organo di basalto della Grande Mitsio'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Nosy Mitsio al miglior prezzo
+verdict: Una dozzina di isole vulcaniche a nord-est di Nosy Be, a diverse ore di barca. La Grande Mitsio, la più grande e l'unica abitata, è nota per le sue canne d'organo, colonne di roccia esagonali che scendono nel mare. Intorno, le barriere sono tra le meglio conservate del nord del Madagascar. Ci si va soprattutto in crociera di più giorni in catamarano o barca a vela, oppure soggiornando nell'unico lodge dell'arcipelago, sull'isola di Tsarabanjina.
+likes:
+- Le canne d'organo di basalto che si tuffano nel mare
+- Barriere poco frequentate per le immersioni
+dislikes:
+- Troppo lontano per una semplice gita in giornata
+- Pochissimi alloggi, e cari
+sights:
+- name: Le canne d'organo della Grande Mitsio
+  must: true
+  text: Colonne di basalto di una ventina di metri, formate dalla lava milioni di anni fa.
+- name: Le immersioni intorno all'arcipelago
+  text: Barriere coralline ricche, alcune adatte ai principianti.
+- name: I Quattro Fratelli
+  text: Isolotti di basalto dove nidificano uccelli marini, da vedere all'alba o al tramonto.
+tips:
+- kind: bonplan
+  text: 'Prevedete almeno tre giorni di crociera da Nosy Be: abbinerete le Mitsio alle altre isole dell''arcipelago.'
+- kind: avoid
+  text: Partire quando il vento rinforza. Scegliete la stagione del mare calmo, da luglio a dicembre.
+getting_there:
+- how: Da Nosy Be
+  text: in barca, diverse ore di navigazione verso nord-est. La soluzione più semplice è una crociera in catamarano o barca a vela.
+- how: In soggiorno
+  text: il lodge di Tsarabanjina organizza il trasferimento in barca da Nosy Be.
+facts:
+- label: Quanti giorni
+  value: 3-5 giorni in crociera
+- label: Periodo migliore
+  value: Da luglio a dicembre
+- label: Accesso
+  value: In barca, da Nosy Be
+related:
+- destinations/nosy-be
+- destinations/nosy-iranja
+faq:
+- q: Si può andare alle Mitsio in giornata da Nosy Be?
+  a: È possibile in barca veloce, ma la distanza rende la giornata molto lunga e lascia poco tempo sul posto. Una crociera di più giorni o un soggiorno sul posto sono più adatti.
+- q: Cosa sono le canne d'organo della Grande Mitsio?
+  a: Colonne di basalto a facce esagonali, formate dal rapido raffreddamento di una colata di lava. Si alzano fino a una ventina di metri e scendono nel mare. Sono spesso paragonate al Selciato del Gigante in Irlanda.
+- q: Le immersioni sono belle?
+  a: Sì. Le barriere delle Mitsio sono tra le meglio conservate del nord del Madagascar, con coralli, tartarughe e molti pesci. Ci sono siti per principianti e altri per subacquei esperti.
+- q: Dove dormire nell'arcipelago?
+  a: Le possibilità sono molto limitate. L'isola di Tsarabanjina ospita l'unico lodge dell'arcipelago. Altrimenti si dorme a bordo durante una crociera.
+sources:
+- name: 'Madacamp: Nosy Mitsio'
+  url: https://madacamp.com/Nosy_Mitsio
+- name: 'Reef and Rainforest: l''arcipelago delle Mitsio'
+  url: https://reefandrainforest.co.uk/highlights/mitsio-archipelago

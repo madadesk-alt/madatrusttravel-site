@@ -1,0 +1,64 @@
+template: destination
+name: Andavadoaka
+title: 'Andavadoaka: villaggio vezo e barriere coralline del sud-ovest'
+description: 'Guida pratica di Andavadoaka: villaggio di pescatori vezo, barriere coralline e aree marine gestite dai villaggi, accesso su pista da Tuléar o Morombe.'
+favourite: false
+photo_note: 'Foto reale da fornire: piroghe vezo ad Andavadoaka'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Andavadoaka al miglior prezzo
+verdict: Un villaggio di pescatori vezo sulla costa sud-occidentale, 45 km a sud di Morombe, sul bordo di una laguna protetta dalla barriera. Le barriere di Andavadoaka sono tra le più ricche dell'oceano Indiano occidentale. Il villaggio è noto per le riserve di pesca gestite dagli abitanti, prima per il polpo, poi per le barriere e le mangrovie. Isolato e lungo da raggiungere, Andavadoaka è adatto ai viaggiatori che cercano tempo, mare e la vita di un villaggio vezo, lontano dalla RN7.
+likes:
+- Barriere ricche per snorkeling e immersioni
+- Una conservazione guidata dagli stessi villaggi
+dislikes:
+- Un accesso lungo su una pista di sabbia
+- Pochi alloggi e comfort semplice
+sights:
+- name: La laguna e le barriere
+  must: true
+  text: Una laguna poco profonda, barriere coralline e pesci in gran numero.
+- name: Il villaggio vezo
+  text: Le piroghe a vela che partono all'alba e tornano cariche di pesce.
+- name: I baobab e la costa
+  text: Baobab, mangrovie e spiagge lungo la costa verso nord e verso sud.
+tips:
+- kind: bonplan
+  text: 'Restate almeno tre notti: il viaggio è lungo e il ritmo del villaggio si scopre col tempo.'
+- kind: avoid
+  text: Comprare conchiglie, corallo o carapaci di tartaruga. È vietato e svuota le barriere.
+getting_there:
+- how: Da Tuléar
+  text: lungo la pista costiera verso nord, una lunga giornata in 4x4.
+- how: Da Morombe
+  text: lungo la pista verso sud, circa 45 km.
+facts:
+- label: Quanti giorni
+  value: 3-5 notti
+- label: Periodo migliore
+  value: Da aprile a novembre
+- label: Accesso
+  value: Pista in 4x4
+related:
+- destinations/tulear-ifaty
+- destinations/anakao
+faq:
+- q: Come si arriva ad Andavadoaka?
+  a: Con la pista costiera da Tuléar verso nord, passando per Ifaty. Il viaggio richiede una lunga giornata in 4x4, sulla sabbia. Si può anche raggiungere Morombe e poi scendere 45 km verso sud.
+- q: Chi sono i Vezo?
+  a: Un popolo di pescatori della costa sud-occidentale la cui vita ruota intorno al mare. Navigano su piroghe a bilanciere e a vela, e alcuni si spostano lungo la costa seguendo le stagioni di pesca.
+- q: Cosa sono le riserve gestite dai villaggi?
+  a: Dal 2004 il villaggio ha chiuso temporaneamente alcune zone alla pesca del polpo per lasciare che le popolazioni si ricostituissero. Il successo ha convinto i villaggi vicini, che oggi gestiscono insieme una rete di riserve di barriera e di mangrovie chiamata Velondriake.
+- q: Si possono vedere le balene?
+  a: Sì, le megattere passano al largo durante la migrazione, nell'inverno australe. Anche delfini e tartarughe frequentano le acque di Andavadoaka.
+sources:
+- name: 'Wikipedia: Andavadoaka'
+  url: https://en.wikipedia.org/wiki/Andavadoaka
+- name: 'Wikipedia: Velondriake'
+  url: https://en.wikipedia.com/wiki/Velondriake
