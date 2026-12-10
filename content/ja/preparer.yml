@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを31のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを57のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -102,3 +102,81 @@ items:
 - name: マダガスカルかモーリシャスか
   page: preparer/madagascar-ou-maurice
   text: まったく違う二つの旅。景色、野生動物、快適さ、予算、季節。
+- name: "イヴァト空港に着いたら"
+  page: preparer/aeroport-ivato
+  text: "ビザ、両替、SIMカード、タクシー。夜でも安心の空港での最初の1時間。"
+- name: "出発前の最後の夜"
+  page: preparer/derniere-nuit-tana
+  text: "イヴァト近くに泊まり、タナを楽しみ、遅い便に間に合うように出る。"
+- name: "ホテルで期待できること"
+  page: preparer/hotels
+  text: "お湯、停電、蚊帳。予算ごとに何があるか。"
+- name: "民泊に泊まる"
+  page: preparer/chez-l-habitant
+  text: "家庭に泊まる場所と方法、そして礼儀のルール。"
+- name: "本当の移動時間"
+  page: preparer/temps-de-trajet
+  text: "主要な区間の所要時間と、何でも時間がかかる理由。"
+- name: "ペスト、デング熱、はしか"
+  page: preparer/peste-dengue-rougeole
+  text: "旅行者にとっての実際のリスクと身の守り方。"
+- name: "安全に泳ぐ"
+  page: preparer/baignade
+  text: "安全なラグーン、東海岸のサメ、ウニ、住血吸虫症。"
+- name: "旅の小さな生き物"
+  page: preparer/petites-betes
+  text: "ヒル、サソリ、トコジラミ、蚊。正しい対処法。"
+- name: "シニア、妊娠中、移動に制約のある人"
+  page: preparer/seniors-mobilite-reduite
+  text: "ペース、健康、保険を自分の状況に合わせる。"
+- name: "旅行中のサイクロン"
+  page: preparer/cyclone
+  text: "季節、警報、サイクロンの前・最中・後にすること。"
+- name: "ストライキ、停電、品不足"
+  page: preparer/imprevus
+  text: "デモ、計画停電、燃料。予想外のことが起きたときの旅。"
+- name: "道中のトイレと衛生"
+  page: preparer/toilettes
+  text: "どこで止まるか、守るべきファディ、助かる携帯品。"
+- name: "ベジタリアンとアレルギー"
+  page: preparer/vegetarien-allergies
+  text: "頼むべき料理、気をつけたいピーナッツ、役立つ言葉。"
+- name: "ラム・アランジェ、THB、トアカ・ガシ"
+  page: preparer/rhum-arrange
+  text: "マダガスカルで飲まれているものと、ラベルのない瓶を避ける理由。"
+- name: "マダガスカルのカカオとコーヒー"
+  page: preparer/cacao-cafe
+  text: "サンビラノのカカオ、マダガスカルのチョコレート、カフェ・ガシ。"
+- name: "ガルゴットで食べる"
+  page: preparer/gargotes
+  text: "オテリの選び方、注文するもの、体調を崩さずに食べるには。"
+- name: "持ち帰れるもの"
+  page: preparer/rapporter-douane
+  text: "バニラ、石、木、現金。出国時の税関のルール。"
+- name: "バニラを買う"
+  page: preparer/vanille
+  text: "良いさやの見分け方、値段、保存、税関。"
+- name: "宝石を買う"
+  page: preparer/pierres-precieuses
+  text: "イラカカのサファイアと、ガラスや合成石のわな。"
+- name: "市場"
+  page: preparer/marches
+  text: "アナラケリ、アンドラヴアハンギ、ラ・ディーグ、地方の市場。"
+- name: "マダガスカルのお土産15選"
+  page: preparer/souvenirs
+  text: "現地で作られた役立つお土産と、買える場所。"
+- name: "服装のこと"
+  page: preparer/s-habiller
+  text: "町、村、教会、ビーチでの服装と、高原の寒さ。"
+- name: "子どもに何かあげる？"
+  page: preparer/donner-aux-enfants
+  text: "お菓子やペンを避ける理由と、別の助け方。"
+- name: "貧困と向き合う"
+  page: preparer/pauvrete
+  text: "旅の衝撃と向き合い、役に立つ行動を。"
+- name: "何語を話す？"
+  page: preparer/langues
+  text: "マダガスカル語、フランス語、英語、そして扉を開く言葉。"
+- name: "ボランティアの落とし穴"
+  page: preparer/volontariat
+  text: "孤児院と短期活動。避けたいことと助け方。"

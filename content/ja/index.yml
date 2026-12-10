@@ -193,6 +193,11 @@ discover:
         - { page: culture/tombeaux, size: 1 }
         - { page: culture/cuisine, size: 3 }
         - { page: culture/fetes, size: 2 }
+        - { page: culture/histoire, size: 2 }
+        - { page: culture/peuples, size: 2 }
+        - { page: culture/musique, size: 2 }
+        - { page: culture/messes-chorales, size: 2 }
+        - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
     - title: "動植物"
       text: "ほかでは見られない動物と植物、そしてその観察場所。"
