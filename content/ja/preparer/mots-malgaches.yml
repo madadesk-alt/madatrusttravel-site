@@ -1,0 +1,97 @@
+template: article
+name: "旅で使えるマダガスカル語"
+title: "旅で使えるマダガスカル語：あいさつ、お礼、値段の聞き方"
+description: "旅で役立つマダガスカル語の単語とフレーズを発音つきで紹介。こんにちは、ありがとう、すみません、いくら、数字、笑顔になる表現。"
+kicker: "旅の準備"
+breadcrumb:
+  - name: "マダガスカル"
+    page: index
+  - name: "準備"
+    page: preparer
+intro: "マダガスカル語は国全体で話されている言葉です。町やホテル、役所ではフランス語もまだ使われていますが、農村部ではマダガスカル語しか話さない人も多くいます。話せることを期待されてはいませんが、いくつかの言葉を知っているだけで迎えられ方が変わります。サラマやミサウチャは、いつでも喜ばれます。"
+
+facts_title: "要点"
+facts:
+  - label: "こんにちは"
+    value: "Salama（サラマ）または Manao ahoana（マナウ・アウン）"
+  - label: "ありがとう"
+    value: "Misaotra（ミサウチャ）"
+  - label: "すみません、お願いします"
+    value: "Azafady（アザファディ）"
+  - label: "さようなら"
+    value: "Veloma（ヴェルマ）"
+  - label: "いくら？"
+    value: "Ohatrinona?（オハチヌナ）"
+
+sections:
+  - heading: "発音の4つのルール"
+    paragraphs:
+      - "マダガスカル語はラテン文字で書かれ、発音はかなり規則的です。次の4つのルールで、十分に通じます。"
+    bullets:
+      - "o は「ウ」と発音します。Veloma は「ヴェルマ」のように聞こえます。"
+      - "最後の母音はほとんど聞こえません。Misaotra は「ミサウチャ」、Salama は「サラム」に近くなります。"
+      - "アクセントはたいてい最後から2番目の音節にあります。サ・ラ・マ、ヴェ・ル・マ。"
+      - "j は「ズ」に近い音で、語末の y は i と同じく「イ」と読みます。"
+
+  - heading: "毎日使う言葉"
+    photo: "culture/kabary"
+    caption: "カバリで話す弁士。マダガスカルでは話術がとても尊ばれています。"
+    table:
+      head: ["日本語", "マダガスカル語", "おおよその発音"]
+      rows:
+        - ["こんにちは", "Salama", "サラム"]
+        - ["こんにちは、お元気ですか", "Manao ahoana?", "マナウ・アウン"]
+        - ["元気です、ありがとう", "Tsara fa misaotra", "ツァラ・ファ・ミサウチャ"]
+        - ["どうもありがとう", "Misaotra betsaka", "ミサウチャ・ベツァク"]
+        - ["お願いします、すみません", "Azafady", "アザファディ"]
+        - ["ごめんなさい", "Miala tsiny", "ミアラ・ツィン"]
+        - ["はい／いいえ", "Eny / Tsia", "エン／ツィ"]
+        - ["ようこそ", "Tonga soa", "トンガ・スア"]
+        - ["さようなら", "Veloma", "ヴェルマ"]
+        - ["またね", "Mandra-pihaona", "マンドラピアウン"]
+
+  - heading: "市場や道で"
+    table:
+      head: ["日本語", "マダガスカル語"]
+      rows:
+        - ["これはいくらですか", "Ohatrinona?"]
+        - ["高すぎます", "Lafo loatra"]
+        - ["いいえ、けっこうです", "Tsia fa misaotra"]
+        - ["おいしい", "Matsiro"]
+        - ["トイレはどこですか", "Aiza ny toilety?"]
+        - ["わかりません", "Tsy azoko"]
+        - ["ここでのファディは何ですか", "Inona no fady eto?"]
+        - ["ゆっくり、急がずに", "Mora mora"]
+
+  - heading: "10まで数える"
+    paragraphs:
+      - "1：iray（イライ）、2：roa（ルア）、3：telo（テル）、4：efatra（エファチャ）、5：dimy（ディミ）、6：enina（エニン）、7：fito（フィトゥ）、8：valo（ヴァル）、9：sivy（シヴィ）、10：folo（フル）。"
+      - "値段はアリアリで言われますが、5分の1の価値しかないマダガスカル・フランで言われることもあります。迷ったら、数字を書いてもらいましょう。"
+
+  - heading: "笑顔になる言葉"
+    photo: "destinations/ambalavao"
+    caption: "アンバラバオ近くのアンジャ。村では、シンプルなサラマが会話のきっかけになることがよくあります。"
+    bullets:
+      - "モラ・モラ：ゆっくり、のんびり。ここでは急がないものだと思い出させてくれる言葉として、よく耳にします。"
+      - "ヴァザハ：外国人、たいていは白人のこと。通りかかると子どもたちが声をかけてきます。悪口ではありません。"
+      - "ツァラ・ベ：とても良い、最高。"
+      - "マズトア：召し上がれ。また広く、取り組んでいることへの「がんばって」の意味でも使います。"
+      - "チャチ・ニ・タウナ：あけましておめでとう。1月1日の前後やお祝いの席で聞かれます。"
+
+  - heading: "知っておきたいこと"
+    bullets:
+      - "マダガスカル語は地域によって違いがあります。北部ではあいさつに Mbola tsara（ンブラ・ツァラ）、歓迎に Karibo（カリブ）とよく言います。"
+      - "年配の人には、敬意を表す Tompoko（トンプク）を添えることがよくあります。あいさつのあとにつけてみましょう。"
+      - "最初の数日は、これらの言葉を書いた小さなメモ帳やスクリーンショットが役立ちます。"
+
+sources:
+  - name: "Evaneos：マダガスカル旅行のサバイバル語彙（フランス語）"
+    url: "https://www.evaneos.fr/madagascar/voyage/vocabulaire-de-survie/"
+  - name: "Omniglot：マダガスカル語の便利なフレーズ（英語）"
+    url: "https://omniglot.com/language/phrases/malagasy.htm"
+
+related:
+  - culture/fady
+  - culture/kabary
+  - preparer/pourboires-marchandage
+  - preparer/voyager-seul
