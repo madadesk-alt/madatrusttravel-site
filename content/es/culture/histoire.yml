@@ -1,0 +1,83 @@
+template: article
+kicker: Cultura
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Cultura
+name: La historia en 10 fechas
+title: La historia de Madagascar en 10 fechas, de los primeros navegantes a hoy
+description: 'De los navegantes austronesios al reino merina, de la colonización francesa a la independencia de 1960 y las crisis recientes: la historia de Madagascar resumida en diez fechas.'
+intro: 'Conocer un poco la historia de Madagascar cambia la forma de ver el país: el Rova que domina Tana, las tumbas, el lugar del francés, los días festivos del calendario.'
+facts_title: Lo esencial
+facts:
+- label: Primeros habitantes
+  value: Navegantes llegados del Sudeste Asiático en el primer milenio
+- label: Reino merina
+  value: Capital en Antananarivo a finales del siglo XVIII
+- label: Colonia francesa
+  value: De 1896 a 1960
+- label: Independencia
+  value: 26 de junio de 1960, día de la fiesta nacional
+sections:
+- heading: Diez fechas que recordar
+  photo: destinations/antananarivo
+  caption: El palacio de la Reina, en el Rova de Antananarivo.
+  table:
+    head:
+    - Fecha
+    - Lo que pasó
+    rows:
+    - - Primer milenio
+      - Llegada de navegantes del Sudeste Asiático, a los que se unen poblaciones de África oriental
+    - - '1500'
+      - El navegante portugués Diogo Dias avista la isla
+    - - Hacia 1794
+      - El rey Andrianampoinimerina convierte Antananarivo en capital de Imerina
+    - - '1817'
+      - 'Tratado con Gran Bretaña: Radama I es reconocido rey de Madagascar'
+    - - '1869'
+      - La reina Ranavalona II se convierte al protestantismo
+    - - '1896'
+      - Madagascar se convierte en colonia francesa; la monarquía se suprime al año siguiente
+    - - 29 de marzo de 1947
+      - Comienzo de la insurrección contra el poder colonial, duramente reprimida
+    - - 26 de junio de 1960
+      - Independencia de Madagascar
+    - - '1972'
+      - Levantamiento popular y caída de la Primera República
+    - - '2025'
+      - Manifestaciones en septiembre y cambio de régimen en octubre
+- heading: De los navegantes al reino merina
+  paragraphs:
+  - 'Madagascar se pobló tarde, durante el primer milenio, con navegantes llegados del Sudeste Asiático en piraguas con balancín. Se les unieron poblaciones de África oriental y comerciantes árabes y suajilis. Después se forman reinos en varias regiones: sakalava en el oeste, merina en las Tierras Altas.'
+  - A finales del siglo XVIII, el rey Andrianampoinimerina unifica Imerina e instala su capital en Antananarivo. Su hijo Radama I se alía con los británicos en 1817, abre el país a los misioneros y hace escribir el malgache en alfabeto latino. La reina Ranavalona I, que le sucede, persigue a los cristianos. En 1869, Ranavalona II se convierte al protestantismo, que pasa a ser religión de Estado.
+- heading: La colonización
+  paragraphs:
+  - Francia conquista Antananarivo en 1895 y convierte Madagascar en colonia en 1896. La reina Ranavalona III es exiliada y la monarquía se suprime en 1897. El trabajo forzado y los impuestos pesan mucho sobre la población.
+  - El 29 de marzo de 1947 estalla una insurrección en el este de la isla. La represión causa decenas de miles de muertos. El 29 de marzo es hoy un día de conmemoración nacional.
+- heading: Desde la independencia
+  paragraphs:
+  - Madagascar se independiza el 26 de junio de 1960, bajo la presidencia de Philibert Tsiranana. En 1972, un gran movimiento de protesta derriba su régimen. Didier Ratsiraka lleva después al país por una vía socialista, de 1975 a los años noventa.
+  - Desde entonces el país ha vivido varias crisis políticas, sobre todo en 2002 y 2009. A finales de septiembre de 2025, unas manifestaciones nacidas de la ira por los cortes de agua y electricidad desembocan en octubre en la destitución del presidente Andry Rajoelina y la toma del poder por el coronel Michael Randrianirina.
+tips:
+- kind: bonplan
+  text: 'Visite el Rova de Antananarivo y la colina real de Ambohimanga, Patrimonio Mundial de la Unesco: en una mañana se entiende la historia del reino merina.'
+- kind: avoid
+  text: Sacar de frente la política actual con desconocidos. Escuche mejor lo que sus interlocutores quieran contar.
+faq:
+- q: ¿Cuándo se independizó Madagascar?
+  a: El 26 de junio de 1960. Esa fecha es la fiesta nacional.
+- q: ¿Fue Madagascar una colonia francesa?
+  a: Sí, de 1896 a 1960. Francia suprimió la monarquía merina en 1897.
+- q: ¿Qué pasó el 29 de marzo de 1947?
+  a: Estalló una insurrección contra el poder colonial en el este de la isla. Su represión causó decenas de miles de muertos. El 29 de marzo es un día de conmemoración.
+sources:
+- name: 'Wikipedia: la historia de Madagascar (en francés)'
+  url: https://fr.wikipedia.org/wiki/Histoire_de_Madagascar
+- name: 'Unesco: la colina real de Ambohimanga'
+  url: https://whc.unesco.org/fr/list/950
+related:
+- culture/peuples
+- culture/messes-chorales
+- destinations/antananarivo
+- culture/fetes

@@ -1,0 +1,65 @@
+template: article
+kicker: Cultura
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Cultura
+name: Misas y coros
+title: 'Asistir a una misa o un culto en Madagascar: coros, costumbres y respeto'
+description: Los cultos dominicales en Madagascar, sus célebres coros, las iglesias que acogen a los visitantes y las normas de vestimenta y comportamiento que respetar.
+intro: El domingo por la mañana, Madagascar canta. En los templos protestantes y en las iglesias católicas, coros a varias voces llenan los edificios durante cultos que a menudo duran dos horas. Asistir a una misa o a un culto es una de las experiencias más fuertes de un viaje, y los visitantes suelen ser bien recibidos, siempre que respeten unas normas sencillas.
+facts_title: Lo esencial
+facts:
+- label: Cuándo
+  value: El domingo por la mañana, a menudo desde las 7 u 8
+- label: Duración
+  value: De hora y media a más de dos horas
+- label: Vestimenta
+  value: 'Correcta: hombros cubiertos, pantalón largo para los hombres'
+- label: Fotos
+  value: Solo con el permiso del pastor o del sacerdote
+sections:
+- heading: Una isla muy cristiana
+  photo: destinations/fianarantsoa
+  caption: La ciudad alta de Fianarantsoa, sus casas y sus iglesias en la colina.
+  paragraphs:
+  - La mayoría de los malgaches son cristianos, protestantes o católicos, a menudo sin abandonar el culto a los antepasados. Los misioneros británicos de la London Missionary Society llegaron a Antananarivo en 1818, y la reina Ranavalona II se convirtió al protestantismo en 1869. Los católicos también están muy presentes, sobre todo desde la época colonial.
+  - La mayor Iglesia protestante, la FJKM, Iglesia de Jesucristo en Madagascar, tiene templos en todo el país. También hay comunidades luteranas y anglicanas, y una minoría musulmana, sobre todo en el noroeste.
+- heading: Los coros
+  paragraphs:
+  - Los coros malgaches cantan a cuatro voces, a menudo sin instrumentos o con un simple armonio, himnos traducidos en el siglo XIX y cantos compuestos después. Los jóvenes ensayan durante la semana, y algunos coros son famosos en toda la ciudad.
+  - Durante el culto pueden sucederse varios coros. El momento del canto suele ser el de mayor emoción, aunque no se entienda una palabra.
+- heading: Cómo comportarse
+  paragraphs:
+  - 'Llegue antes del comienzo, porque las iglesias se llenan rápido, y siéntese al fondo o donde le indiquen. Vístase correctamente: los malgaches se ponen sus mejores ropas para el culto, a menudo blancas, con el lamba, el chal tradicional, en el caso de las mujeres de las Tierras Altas. Quédese hasta el final si puede: irse a mitad se nota.'
+  - No haga fotos durante el culto sin haber pedido permiso, y nunca con flash. En el momento de la colecta, una pequeña aportación es bienvenida.
+  bullets:
+  - Hombros y rodillas cubiertos, pantalón largo para los hombres.
+  - Teléfono en silencio, nada de fotos sin permiso.
+  - Una pequeña suma en ariary para la colecta.
+  - 'Paciencia: el culto dura mucho.'
+- heading: Dónde asistir a un culto
+  paragraphs:
+  - 'En cualquier ciudad, pregunte en su hotel la hora del culto en la iglesia más cercana. En Antananarivo, las iglesias de la Ciudad Alta, alrededor del Rova, tienen una larga historia. En los pueblos, su guía puede presentarle al pastor o al sacerdote: suele ser la mejor forma de ser bien recibido.'
+tips:
+- kind: bonplan
+  text: Si está en Tana un domingo, reserve la mañana para un culto antes de visitar la Ciudad Alta. Los cantos resuenan hasta en las calles.
+- kind: avoid
+  text: Entrar durante el culto para hacer unas fotos y marcharse.
+faq:
+- q: ¿Puede un turista asistir a una misa en Madagascar?
+  a: Sí, los visitantes suelen ser bien recibidos. Llegue a la hora, vístase correctamente, quédese hasta el final y no haga fotos sin permiso.
+- q: ¿Cuánto dura un culto?
+  a: A menudo de hora y media a dos horas, a veces más con varios coros.
+- q: ¿Qué religión practican los malgaches?
+  a: La mayoría es cristiana, protestante o católica, a menudo conservando el culto a los antepasados. Hay también una minoría musulmana, sobre todo en el noroeste.
+sources:
+- name: 'Wikipedia: la religión en Madagascar (en francés)'
+  url: https://fr.wikipedia.org/wiki/Religion_%C3%A0_Madagascar
+- name: 'Wikipedia: la Iglesia de Jesucristo en Madagascar (FJKM) (en francés)'
+  url: https://fr.wikipedia.org/wiki/%C3%89glise_de_J%C3%A9sus-Christ_%C3%A0_Madagascar
+related:
+- culture/famadihana
+- culture/histoire
+- preparer/s-habiller
+- destinations/antananarivo

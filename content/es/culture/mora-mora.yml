@@ -1,0 +1,62 @@
+template: article
+kicker: Cultura
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Cultura
+name: Mora mora
+title: 'Mora mora: la relación con el tiempo en Madagascar'
+description: '«Mora mora», despacio: lo que esta expresión dice de la relación con el tiempo en Madagascar, del fihavanana, del respeto a los mayores, y cómo viajar con este ritmo en lugar de contra él.'
+intro: 'Se oye desde los primeros días: «mora mora», despacio, con calma. Los viajeros con prisa a veces lo ven como una excusa para los retrasos. Es sobre todo una forma de vivir que pone las relaciones antes que el reloj y la paciencia antes que la eficacia. Entender este ritmo hace el viaje mucho más agradable.'
+facts_title: Lo esencial
+facts:
+- label: Mora mora
+  value: Despacio, con calma
+- label: Fihavanana
+  value: El vínculo de solidaridad entre parientes, vecinos y aldea
+- label: En la práctica
+  value: Horarios orientativos, conversaciones largas
+- label: La clave
+  value: Dejar margen y no perder nunca la calma
+sections:
+- heading: Una forma de vivir
+  photo: culture/zebu
+  caption: Unos boyeros llevan sus cebúes cerca de Ambalavao, al paso.
+  paragraphs:
+  - Mora mora no significa pereza. En un país donde las carreteras son largas, el tiempo imprevisible y los medios limitados, ir despacio suele ser la forma más segura de llegar. Un taxi-brousse sale cuando está lleno, una comida se prepara cuando el fuego está listo, una reunión empieza cuando todos han llegado.
+  - Este ritmo se nota también en el idioma. Una cita fijada «a las 9» puede querer decir por la mañana. Una respuesta que empieza por «mbola», todavía, suele significar que no será enseguida.
+- heading: El fihavanana y las relaciones
+  paragraphs:
+  - 'La cultura malgache se basa en el fihavanana, el vínculo que une a la familia, los vecinos y la aldea. Pasa por delante de muchas cosas, incluido el horario. Uno se toma tiempo para saludar, pedir noticias, escuchar. El conflicto abierto está mal visto: se prefiere desviar, suavizar, esperar.'
+  - El respeto a los mayores y a los antepasados también cuenta. Una decisión importante suele tomarse en familia, tras discursos, los kabary, en los que cada uno habla por turno. Eso lleva tiempo.
+- heading: Viajar con este ritmo
+  paragraphs:
+  - Prevea margen en cada jornada, y un día libre de vez en cuando. Si una salida se retrasa, aprovéchelo para charlar con el conductor u observar el mercado. Los viajeros que mantienen la calma casi siempre consiguen más, y más rápido, que los que se enfadan.
+  - Alzar la voz o mostrar impaciencia hace perder la cara, a usted y a su interlocutor. Una sonrisa, una pregunta hecha con suavidad y un poco de paciencia resuelven la mayoría de las situaciones.
+  bullets:
+  - Calcule los trayectos con horas holgadas, nunca al límite.
+  - Salude antes de pedir algo.
+  - Reformule una pregunta que no tuvo respuesta clara.
+  - Mantenga la calma, siempre.
+tips:
+- kind: bonplan
+  text: Cuando una salida se alarga, pida a su conductor que le enseñe tres palabras de malgache. El tiempo pasa más rápido y se va con un nuevo amigo.
+- kind: avoid
+  text: Prever una conexión ajustada, un vuelo o una cita importante justo después de un trayecto largo.
+faq:
+- q: ¿Qué significa «mora mora»?
+  a: Despacio, con calma. La expresión resume una relación con el tiempo en la que las relaciones y la prudencia pasan antes que el reloj.
+- q: ¿Qué es el fihavanana?
+  a: El vínculo de solidaridad y buen entendimiento que une a la familia, los vecinos y la aldea. Es uno de los valores centrales de la cultura malgache.
+- q: ¿Cómo gestionar los retrasos en Madagascar?
+  a: Dejando margen en el itinerario, manteniendo la calma y aprovechando la espera para charlar. Enfadarse casi siempre empeora las cosas.
+sources:
+- name: 'Wikipedia: el fihavanana (en francés)'
+  url: https://fr.wikipedia.org/wiki/Fihavanana
+- name: 'Wikipedia: la cultura de Madagascar (en francés)'
+  url: https://fr.wikipedia.org/wiki/Culture_de_Madagascar
+related:
+- culture/kabary
+- culture/fady
+- preparer/temps-de-trajet
+- preparer/taxi-brousse
