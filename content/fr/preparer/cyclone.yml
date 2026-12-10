@@ -1,0 +1,67 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+name: "Cyclone pendant le voyage"
+title: "Cyclone pendant un voyage à Madagascar : les bons réflexes avant, pendant et après"
+description: "Saison des cyclones, régions exposées, alertes, ce qu'il faut faire quand un cyclone approche, et comment réorganiser son voyage après son passage."
+intro: "Chaque année, entre novembre et avril, des cyclones se forment dans l'océan Indien, et certains touchent Madagascar. En 2026, deux d'entre eux, Fytia puis Gezani, ont frappé l'île à dix jours d'intervalle. Si vous voyagez pendant cette saison, il vaut mieux savoir comment réagir. Un cyclone se suit plusieurs jours à l'avance, ce qui laisse le temps de s'organiser."
+facts_title: "L'essentiel"
+facts:
+  - label: "Saison"
+    value: "De novembre à avril, surtout de janvier à mars"
+  - label: "Régions exposées"
+    value: "La côte Est et le Nord, mais aucune région n'est à l'abri"
+  - label: "Qui suivre"
+    value: "Météo Madagascar et Météo-France La Réunion"
+  - label: "Après le passage"
+    value: "Routes coupées et vols annulés pendant plusieurs jours"
+sections:
+  - heading: "Avant de partir"
+    photo: "destinations/maroantsetra"
+    caption: "Les montagnes de Maroantsetra, sur la côte Est, la plus exposée aux cyclones."
+    paragraphs:
+      - "Si vous partez entre janvier et mars, prenez des billets modifiables et une assurance qui couvre les annulations liées aux catastrophes naturelles. Gardez une ou deux journées libres dans l'itinéraire, surtout avant le vol retour."
+      - "Préférez l'Ouest et le Sud, moins exposés que la côte Est, et gardez en tête que les pistes de l'Ouest deviennent impraticables en saison des pluies. Votre agence peut prévoir un itinéraire de repli."
+  - heading: "Quand un cyclone approche"
+    paragraphs:
+      - "Les cyclones se suivent sur plusieurs jours. Météo Madagascar et le centre météorologique de Météo-France à La Réunion publient leur trajectoire probable, et les autorités malgaches diffusent des niveaux d'alerte à la radio. Votre hôtel et votre guide sont souvent les premiers à savoir."
+      - "Si votre étape est sur la trajectoire, déplacez-vous tant que les routes et les vols fonctionnent, ou restez dans un hôtel solide, loin de la mer et des rivières. Écoutez les consignes locales, même si le ciel paraît calme."
+    bullets:
+      - "Faites le plein d'eau en bouteille et de quelques provisions."
+      - "Retirez des espèces : les distributeurs peuvent cesser de fonctionner."
+      - "Chargez téléphone, batterie externe et lampe frontale."
+      - "Mettez passeport et documents dans un sac étanche."
+      - "Prévenez vos proches et votre agence de l'endroit où vous êtes."
+  - heading: "Pendant le passage"
+    paragraphs:
+      - "Restez à l'intérieur, loin des fenêtres, jusqu'à ce que les autorités ou l'hôtel annoncent la fin du danger. Le calme de l'œil du cyclone ne veut pas dire que c'est fini : le vent reprend souvent de l'autre côté. Ne sortez pas pour prendre des photos."
+  - heading: "Après le cyclone"
+    paragraphs:
+      - "Les routes peuvent rester coupées plusieurs jours par les inondations, les glissements de terrain ou des ponts emportés. Les vols reprennent en général plus vite. Ne tentez pas de franchir une route inondée : le courant emporte facilement une voiture."
+      - "L'eau du robinet devient encore moins sûre, et les moustiques se multiplient. Buvez de l'eau en bouteille et renforcez la protection contre les piqûres. Si vous le pouvez, soyez patient et généreux : les habitants autour de vous ont souvent beaucoup perdu."
+tips:
+  - kind: bonplan
+    text: "Abonnez-vous aux bulletins cycloniques de Météo-France La Réunion pendant votre séjour : ils sont précis, en français, et annoncent les trajectoires plusieurs jours à l'avance."
+  - kind: avoid
+    text: "Prendre la route ou le bateau le jour où le cyclone arrive. Partez avant, ou attendez qu'il soit passé."
+faq:
+  - q: "Quand est la saison des cyclones à Madagascar ?"
+    a: "De novembre à avril, avec un risque plus fort de janvier à mars. Le risque devient faible après la fin mars."
+  - q: "Quelles régions sont les plus touchées ?"
+    a: "La côte Est et le Nord, autour de Tamatave, Sainte-Marie, Maroantsetra et la Sava. Les cyclones touchent aussi parfois l'Ouest et le Sud."
+  - q: "Que faire si un cyclone est annoncé pendant mon séjour ?"
+    a: "Suivez les bulletins, écoutez votre hôtel et votre guide, quittez la zone tant que les transports fonctionnent ou restez dans un bâtiment solide, avec de l'eau, des espèces et des batteries chargées."
+sources:
+  - name: "OCHA via ReliefWeb : Madagascar, bilan humanitaire de janvier à mars 2026 (cyclones Fytia et Gezani)"
+    url: "https://reliefweb.int/report/madagascar/madagascar-humanitarian-snapshot-january-march-2026"
+  - name: "Météo-France La Réunion : saison cyclonique dans le sud-ouest de l'océan Indien"
+    url: "https://meteofrance.re/fr/cyclone"
+related:
+  - preparer/fevrier-mars
+  - preparer/decembre-janvier
+  - preparer/meilleure-saison
+  - preparer/imprevus

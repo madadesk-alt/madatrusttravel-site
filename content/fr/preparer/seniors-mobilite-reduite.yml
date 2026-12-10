@@ -1,0 +1,62 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+name: "Seniors, grossesse, mobilité réduite"
+title: "Madagascar pour les seniors, les femmes enceintes et les voyageurs à mobilité réduite"
+description: "Routes fatigantes, chaleur, soins limités, paludisme : comment adapter un voyage à Madagascar quand on est senior, enceinte ou à mobilité réduite."
+intro: "Madagascar n'est pas une destination réservée aux jeunes randonneurs. Beaucoup de voyageurs de plus de 70 ans y passent de très beaux séjours. Le pays demande pourtant de l'endurance : longues heures de route, chaleur, peu d'aménagements, soins limités hors de la capitale. Avec un itinéraire adapté, tout devient plus simple."
+warning: "Les autorités sanitaires internationales conseillent aux femmes enceintes d'éviter les zones de paludisme quand c'est possible. Parlez-en à votre médecin avant de réserver."
+facts_title: "L'essentiel"
+facts:
+  - label: "Assurance"
+    value: "Avec rapatriement, indispensable"
+  - label: "Rythme"
+    value: "Quatre à cinq heures de route par jour au maximum"
+  - label: "Accessibilité"
+    value: "Très peu d'hôtels et de sites aménagés"
+  - label: "Soins"
+    value: "Corrects à Tana, très limités ailleurs"
+sections:
+  - heading: "Pour les seniors"
+    photo: "destinations/canal-des-pangalanes"
+    caption: "Le canal des Pangalanes se découvre en bateau, sans effort."
+    paragraphs:
+      - "Le plus fatigant, ce sont les routes. Une voiture confortable avec chauffeur, des étapes plus courtes et deux nuits au même endroit tous les deux ou trois jours rendent le voyage bien plus reposant. Un ou deux vols intérieurs évitent les longues journées de piste."
+      - "Dans les parcs, choisissez les circuits courts : à Andasibe, à Ranomafana ou à la Montagne d'Ambre, les guides proposent des boucles d'une à deux heures. L'Isalo, les Tsingy ou l'Ankarana demandent davantage d'effort et de bonnes jambes. Dites votre niveau au guide avant de partir : il adapte."
+  - heading: "Pendant une grossesse"
+    paragraphs:
+      - "Le paludisme est plus grave pendant la grossesse, et tous les traitements préventifs ne conviennent pas aux femmes enceintes. La dengue, le chikungunya et les routes cahoteuses ajoutent des risques. Les autorités sanitaires conseillent d'éviter les zones de paludisme pendant la grossesse si le voyage peut attendre."
+      - "Si vous partez malgré tout, faites-le en accord avec votre médecin, choisissez un séjour simple près d'Antananarivo ou d'un hôpital, et vérifiez que votre assurance couvre la grossesse et le rapatriement."
+  - heading: "Avec une mobilité réduite"
+    paragraphs:
+      - "Les aménagements sont rares. Les trottoirs sont hauts ou absents, Tana est une ville de collines et d'escaliers, et peu d'hôtels ont des chambres adaptées. Les vols intérieurs se font souvent par passerelle à pied ou par escalier : demandez l'assistance à la réservation."
+      - "Le voyage reste possible avec une agence qui connaît vos besoins. Elle choisit des hôtels de plain-pied, un véhicule adapté et des sites faciles d'accès, comme les bords de mer de Nosy Be ou certains sentiers plats près des parcs. Demandez des photos des chambres et des salles de bains avant de valider."
+  - heading: "Santé et assurance"
+    paragraphs:
+      - "Hors d'Antananarivo, les hôpitaux manquent souvent de moyens, et une évacuation vers La Réunion ou l'Europe coûte très cher. Une assurance voyage avec assistance et rapatriement est indispensable. Emportez vos médicaments en quantité suffisante, avec l'ordonnance, dans le bagage cabine."
+tips:
+  - kind: bonplan
+    text: "Demandez à l'agence un siège avant ou un minibus avec marchepied : un détail qui soulage les genoux sur plusieurs centaines de kilomètres."
+  - kind: avoid
+    text: "Enchaîner plusieurs longues journées de route. Mieux vaut voir moins de régions et en profiter."
+faq:
+  - q: "Peut-on aller à Madagascar à 75 ans ?"
+    a: "Oui, beaucoup de voyageurs de cet âge le font. Prévoyez une voiture confortable, des étapes courtes, des vols intérieurs pour les longues distances et une bonne assurance avec rapatriement."
+  - q: "Peut-on voyager à Madagascar enceinte ?"
+    a: "Les autorités sanitaires conseillent d'éviter les zones de paludisme pendant la grossesse quand c'est possible. Si vous partez, faites-le avec l'accord de votre médecin et une assurance qui couvre la grossesse."
+  - q: "Madagascar est-il accessible en fauteuil roulant ?"
+    a: "C'est difficile mais possible avec une agence qui connaît vos besoins : hôtels de plain-pied, véhicule adapté, sites choisis. Les aménagements publics sont rares."
+sources:
+  - name: "CDC : Madagascar, informations santé pour les voyageurs (paludisme, grossesse)"
+    url: "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+  - name: "France Diplomatie : Madagascar, conseils aux voyageurs (santé, structures médicales)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+related:
+  - preparer/sante
+  - preparer/temps-de-trajet
+  - preparer/chauffeur-guide
+  - preparer/en-famille

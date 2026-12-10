@@ -1,0 +1,62 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+name: "Acheter de la vanille"
+title: "Acheter de la vanille à Madagascar : qualité, prix, conservation et douane"
+description: "Comment reconnaître une bonne gousse de vanille de Madagascar, où l'acheter, à quel prix depuis la chute des cours, comment la conserver et la rapporter."
+intro: "Madagascar produit l'essentiel de la vanille du monde, et on la trouve partout : sur les marchés, dans les boutiques d'hôtel, au bord de la route dans la région de la Sava. Toutes les gousses ne se valent pas pour autant. Quelques gestes simples permettent de repartir avec une vanille souple, parfumée, achetée au bon prix."
+facts_title: "L'essentiel"
+facts:
+  - label: "Où acheter"
+    value: "Dans la Sava, coopératives et préparateurs ; ailleurs, boutiques sérieuses"
+  - label: "Bonne gousse"
+    value: "Souple, brillante, brun foncé, très parfumée"
+  - label: "Prix"
+    value: "En forte baisse depuis 2024"
+  - label: "Douane"
+    value: "Usage personnel, limite indiquée de 2 kg"
+sections:
+  - heading: "Reconnaître une bonne vanille"
+    photo: "destinations/sambava"
+    caption: "Sambava, dans la Sava, la région de la vanille."
+    paragraphs:
+      - "Une bonne gousse de vanille noire, la qualité qu'on utilise en cuisine, est souple : elle se plie sans casser et s'enroule autour du doigt. Elle est brun foncé, presque noire, légèrement huileuse et brillante, longue de 14 à 20 centimètres. Son parfum se sent dès qu'on ouvre le paquet."
+      - "Méfiez-vous des gousses sèches et cassantes, rougeâtres, sans odeur : elles ont vieilli ou ont été trop séchées. À l'inverse, une vanille trop humide, collante, risque de moisir dans la valise. De fins cristaux blancs à la surface, le givre, sont de la vanilline : c'est bon signe, à ne pas confondre avec une moisissure duveteuse."
+  - heading: "Où l'acheter"
+    paragraphs:
+      - "Dans la région de la Sava, autour de Sambava, Antalaha et Andapa, vous achetez directement aux coopératives et aux préparateurs, souvent après avoir vu la vanille sécher au soleil. C'est là que la qualité est la meilleure et que l'argent revient le plus aux producteurs."
+      - "Ailleurs, achetez dans des boutiques sérieuses, des épiceries fines ou des coopératives, en paquet fermé, sous vide ou en tube de verre. Sur les marchés touristiques, ouvrez le paquet et touchez avant de payer."
+  - heading: "Le prix"
+    paragraphs:
+      - "Les cours de la vanille ont fortement chuté depuis 2024, après des années de prix très élevés. En juin 2026, l'État rachetait la vanille noire aux opérateurs autour de 140 000 ariary le kilo. Dans les boutiques touristiques, le prix au détail reste nettement plus élevé, et c'est normal : tri, emballage, intermédiaires."
+      - "Comparez deux ou trois vendeurs avant d'acheter. Un prix très bas cache souvent une gousse sèche ou de petite taille. Un prix très élevé ne garantit pas la qualité : jugez à la souplesse et à l'odeur."
+  - heading: "Conserver et rapporter"
+    paragraphs:
+      - "Gardez la vanille dans un bocal en verre ou un sachet sous vide, au frais et à l'abri de la lumière, jamais au réfrigérateur, où elle sèche et durcit. Bien conservée, elle garde son parfum plus d'un an."
+      - "Pour la douane, la vanille passe sans problème en quantité raisonnable. Un document officiel indique une limite de 2 kg par voyageur. Gardez la facture."
+tips:
+  - kind: bonplan
+    text: "Dans la Sava, demandez à voir les ateliers de préparation : on y comprend pourquoi la vanille demande des mois de travail, et on achète au producteur."
+  - kind: avoid
+    text: "Acheter des gousses en vrac, sans les toucher ni les sentir, sur un marché très touristique."
+faq:
+  - q: "Comment reconnaître une bonne gousse de vanille ?"
+    a: "Elle est souple, brun foncé, brillante, longue de 14 à 20 cm et très parfumée. Évitez les gousses sèches, rouges et cassantes."
+  - q: "Où acheter la meilleure vanille à Madagascar ?"
+    a: "Dans la région de la Sava, autour de Sambava, Antalaha et Andapa, auprès des coopératives et des préparateurs. Ailleurs, dans des boutiques sérieuses, en paquet fermé."
+  - q: "Comment conserver la vanille ?"
+    a: "Dans un bocal en verre ou un sachet sous vide, au frais et à l'abri de la lumière, pas au réfrigérateur."
+sources:
+  - name: "L'Express de Madagascar : l'État prévoit le rachat de six cents tonnes de vanille (juin 2026)"
+    url: "https://www.lexpress.mg/2026/06/produits-dexportation-letat-prevoit-le.html"
+  - name: "Aviation civile de Madagascar via l'OACI : limites pour les voyageurs (vanille, produits végétaux)"
+    url: "https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf"
+related:
+  - destinations/sambava
+  - preparer/rapporter-douane
+  - preparer/souvenirs
+  - nature/orchidees

@@ -1,0 +1,62 @@
+template: article
+name: "La dernière nuit avant le vol"
+title: "Dernière nuit avant un vol tardif : dormir près d'Ivato et profiter de Tana"
+description: "Hôtel près de l'aéroport, chambre en journée, dernière balade à Antananarivo, circulation, douane au départ : comment organiser la dernière journée avant un vol retour tardif."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+intro: "Beaucoup de vols vers l'Europe décollent tard le soir. La dernière journée se retrouve alors coincée entre une chambre à rendre à midi et une route vers l'aéroport qui peut prendre deux heures. Un peu d'organisation vous évite de passer l'après-midi assis sur votre valise dans un hall d'hôtel."
+facts_title: "L'essentiel"
+facts:
+  - label: "Partir pour l'aéroport"
+    value: "Au moins trois heures avant un vol international, plus aux heures de pointe"
+  - label: "Hôtels près d'Ivato"
+    value: "À cinq ou dix minutes de l'aérogare"
+  - label: "Espèces au départ"
+    value: "1 000 € au maximum sans attestation de change"
+  - label: "À garder"
+    value: "Bordereaux de change et factures d'achats"
+sections:
+  - heading: "Dormir à Ivato ou en ville"
+    photo: "preparer/argent"
+    caption: "Antananarivo vue d'en haut. La circulation y est dense en fin de journée."
+    paragraphs:
+      - "Si votre vol part en soirée et que vous revenez de province le jour même, dormir la veille près de l'aéroport est la solution la plus calme. Plusieurs hôtels se trouvent à Ivato, à quelques minutes de l'aérogare, et beaucoup proposent la navette."
+      - "Si vous voulez profiter de Tana, gardez votre hôtel en ville et demandez une chambre jusqu'au soir, ce qu'on appelle un day use. Beaucoup d'hôtels acceptent contre une demi-nuit, parfois moins en basse saison. Vous pouvez vous doucher avant le vol, et c'est un vrai confort après une journée de chaleur."
+  - heading: "Une dernière journée à Tana"
+    paragraphs:
+      - "Le matin est le meilleur moment pour la Haute-Ville et le Rova, le palais de la Reine, avant la chaleur et la circulation. L'après-midi, le marché artisanal de la Digue se trouve justement sur la route de l'aéroport : c'est l'endroit pratique pour les derniers souvenirs."
+      - "Si vous préférez la nature, Lemurs' Park, à une heure à l'ouest de la ville, se visite en une demi-journée. Gardez de la marge pour le retour."
+  - heading: "La route vers l'aéroport"
+    paragraphs:
+      - "La circulation à Tana est dense, surtout en fin d'après-midi. Un trajet de trente minutes le matin peut en prendre plus du double vers 17 heures. Partez au moins trois heures avant le décollage, et quatre si vous quittez le centre à l'heure de pointe."
+      - "Faites réserver le taxi ou le transfert par l'hôtel, avec une heure précise. Évitez de chercher un taxi dans la rue avec vos bagages."
+  - heading: "Douane et sécurité au départ"
+    paragraphs:
+      - "Au départ, la douane contrôle les espèces : un voyageur ne peut emporter que l'équivalent de 1 000 € en liquide, sauf s'il présente une attestation de change. Les contrôles ont été renforcés en 2026."
+      - "Gardez aussi les factures de vos achats, surtout pour la vanille, les pierres et les objets en bois. Les objets fragiles et les liquides vont en soute, bien emballés. Et comme à l'arrivée, gardez vos objets de valeur en cabine."
+tips:
+  - kind: bonplan
+    text: "Dépensez ou changez vos derniers ariary avant le contrôle de sécurité : de l'autre côté, il reste peu de boutiques et les prix sont plus élevés."
+  - kind: avoid
+    text: "Revenir de Morondava, d'Andasibe ou d'Antsirabe par la route le jour même d'un vol international. Un retard, une panne ou un embouteillage suffit à vous faire rater l'avion."
+faq:
+  - q: "À quelle heure partir pour l'aéroport d'Ivato ?"
+    a: "Au moins trois heures avant un vol international. Depuis le centre et en fin d'après-midi, prévoyez quatre heures, car la circulation peut doubler la durée du trajet."
+  - q: "Peut-on garder sa chambre jusqu'au soir ?"
+    a: "Souvent, oui. Demandez un day use à la réception : beaucoup d'hôtels l'acceptent contre un supplément, en général moins cher qu'une nuit."
+  - q: "Combien d'argent liquide peut-on emporter en quittant Madagascar ?"
+    a: "L'équivalent de 1 000 € au maximum, sauf si vous présentez une attestation de change délivrée par un établissement agréé."
+sources:
+  - name: "L'Express de Madagascar via AllAfrica : contrôles renforcés sur les devises au départ (février 2026)"
+    url: "https://fr.allafrica.com/stories/202602260532.html"
+  - name: "France Diplomatie : Madagascar, conseils aux voyageurs"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+related:
+  - preparer/aeroport-ivato
+  - preparer/rapporter-douane
+  - preparer/marches
+  - destinations/antananarivo

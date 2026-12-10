@@ -1,0 +1,61 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+name: "Grèves, coupures, pénuries"
+title: "Imprévus à Madagascar : manifestations, coupures de courant, pénuries de carburant"
+description: "Manifestations, délestages, coupures d'eau, pénuries de carburant, distributeurs vides : comment voyager à Madagascar quand l'imprévu arrive, et comment s'y préparer."
+intro: "À Madagascar, un programme bien huilé peut se dérégler pour des raisons qui n'ont rien à voir avec la météo : une coupure de courant qui dure la soirée, une station-service sans gasoil, une manifestation qui bloque le centre de Tana. Rien de tout cela n'empêche de voyager. Il suffit de garder de la marge et quelques réserves."
+facts_title: "L'essentiel"
+facts:
+  - label: "Électricité"
+    value: "Délestages réguliers dans les grandes villes"
+  - label: "Eau"
+    value: "Coupures fréquentes à Tana, l'hôtel a souvent une réserve"
+  - label: "Manifestations"
+    value: "S'en tenir à l'écart"
+  - label: "Toujours avoir"
+    value: "Des espèces, une batterie chargée, une journée de marge"
+sections:
+  - heading: "Manifestations et climat politique"
+    photo: "destinations/tamatave"
+    caption: "Tamatave, l'une des grandes villes touchées par les délestages."
+    paragraphs:
+      - "Fin septembre 2025, des manifestations parties de la colère contre les coupures d'eau et d'électricité ont conduit à un changement de régime. Le calme est revenu à Tana et en province, mais des rassemblements peuvent encore se produire, notamment autour des dates anniversaires."
+      - "Tenez-vous à l'écart de tout rassemblement, même pacifique, et suivez les conseils de votre hôtel ou de votre guide. Les manifestations se concentrent en général dans le centre d'Antananarivo, autour de la place du 13-Mai : un détour suffit souvent."
+  - heading: "Délestages et coupures d'eau"
+    paragraphs:
+      - "La Jirama, la compagnie nationale d'eau et d'électricité, organise régulièrement des délestages, des coupures tournantes de quelques heures, à Antananarivo, Tamatave ou Diego-Suarez. La situation s'est améliorée en 2026, mais les coupures continuent, surtout en saison sèche, quand les barrages manquent d'eau."
+      - "Les bons hôtels ont un groupe électrogène et une réserve d'eau, les petits pas toujours. Gardez une lampe frontale à portée de main, rechargez tout dès que possible, et ne vous étonnez pas si la douche est froide un soir."
+  - heading: "Carburant et transports"
+    paragraphs:
+      - "Il arrive que des stations-service manquent de carburant, en général pour quelques jours. Les taxis-brousse partent alors moins souvent et augmentent leurs prix. Avec un chauffeur, la question se règle en amont : il connaît les stations fiables et fait le plein quand il peut."
+      - "Les grèves touchent parfois les transports ou les administrations. Elles sont annoncées en général à l'avance dans la presse locale. Votre agence ou votre hôtel vous préviendra."
+  - heading: "Argent et distributeurs"
+    paragraphs:
+      - "En cas de coupure de courant ou de réseau, les distributeurs et les terminaux de carte s'arrêtent. Hors des grandes villes, ils sont déjà rares. Gardez toujours en espèces de quoi tenir deux ou trois jours, réparties entre plusieurs poches et sacs."
+tips:
+  - kind: bonplan
+    text: "Lisez chaque matin les titres de L'Express de Madagascar ou de Midi Madagasikara : en deux minutes, vous savez si une manifestation, une grève ou une coupure est annoncée."
+  - kind: avoid
+    text: "Prévoir une étape de route longue la veille d'un vol international. Un barrage, une panne de carburant ou un bouchon suffit à tout faire déraper."
+faq:
+  - q: "Est-il sûr de voyager à Madagascar après les manifestations de 2025 ?"
+    a: "Le calme est revenu à Tana et en province selon les autorités françaises, qui invitent à rester informé et à éviter les rassemblements. Les circuits touristiques fonctionnent normalement."
+  - q: "Les coupures d'électricité sont-elles fréquentes ?"
+    a: "Oui, dans les grandes villes, sous forme de délestages tournants de quelques heures. Les bons hôtels ont un groupe électrogène. Prévoyez une lampe frontale et une batterie externe."
+  - q: "Que faire en cas de pénurie de carburant ?"
+    a: "Avec un chauffeur, laissez-le s'organiser : il connaît les stations. En taxi-brousse, attendez-vous à des départs plus rares et plus chers, et gardez une journée de marge."
+sources:
+  - name: "L'Express de Madagascar via AllAfrica : la Jirama engage plusieurs chantiers (novembre 2026)"
+    url: "https://fr.allafrica.com/stories/202611070094.html"
+  - name: "France Diplomatie : Madagascar, conseils aux voyageurs (situation sécuritaire)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+related:
+  - preparer/securite
+  - preparer/argent
+  - preparer/hotels
+  - preparer/cyclone

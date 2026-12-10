@@ -1,0 +1,65 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+name: "Face à la pauvreté"
+title: "Face à la pauvreté à Madagascar : comprendre et agir avec justesse"
+description: "Madagascar compte parmi les pays les plus pauvres du monde. Comment vivre ce choc en voyage, quels gestes aident, et lesquels font plus de mal que de bien."
+intro: "Madagascar est l'un des pays les plus pauvres du monde. Selon la Banque mondiale, environ deux Malgaches sur trois vivaient sous le seuil international de pauvreté en 2025. En voyage, on le voit tout de suite : enfants pieds nus, maisons de terre, mendiants dans les rues de Tana. Beaucoup de voyageurs se sentent mal à l'aise, coupables ou impuissants. Ces réactions sont normales, et il existe des façons justes d'y répondre."
+facts_title: "L'essentiel"
+facts:
+  - label: "Pauvreté"
+    value: "66,5 % de la population en 2025, selon la Banque mondiale"
+  - label: "Le geste qui aide"
+    value: "Dépenser localement, au juste prix"
+  - label: "À éviter"
+    value: "L'argent donné au hasard, les photos volées"
+  - label: "À garder en tête"
+    value: "Pauvreté ne veut pas dire malheur ni manque de dignité"
+sections:
+  - heading: "Ce que vous allez voir"
+    photo: "img/rizieres-collines"
+    caption: "Rizières et collines des Hautes Terres."
+    paragraphs:
+      - "Dans les campagnes, la plupart des familles vivent de la culture du riz, de l'élevage et de la pêche, sans électricité ni eau courante. En ville, beaucoup survivent de petits métiers : tireurs de pousse-pousse, vendeurs ambulants, lavandières. Les mendiants sont plus nombreux à Antananarivo que partout ailleurs."
+      - "Vous verrez aussi des enfants qui jouent, des marchés animés, des familles endimanchées le jour du culte, une solidarité très forte. Les Malgaches parlent de fihavanana, ce lien qui unit les proches, les voisins et le village. Gardez cela en tête : ces familles ne se résument pas à leur pauvreté."
+  - heading: "Les gestes qui aident"
+    paragraphs:
+      - "Le tourisme fait vivre des dizaines de milliers de familles. Chaque dépense locale compte : un guide de parc, un chauffeur, une nuit dans un petit hôtel, un repas en hotely, un objet acheté à l'artisan. Payez le prix juste, laissez un pourboire correct, et marchandez sans écraser le prix."
+      - "Si vous voulez donner davantage, choisissez une association locale sérieuse, de préférence recommandée par quelqu'un qui la connaît, et donnez de l'argent plutôt que des objets achetés en Europe : elle sait ce qui manque, et l'achat sur place fait travailler les commerçants."
+    bullets:
+      - "Engager des guides et des chauffeurs locaux."
+      - "Dormir et manger dans des établissements tenus par des Malgaches."
+      - "Acheter l'artisanat directement aux producteurs."
+      - "Soutenir une association locale dont on connaît le travail."
+  - heading: "Ce qui fait plus de mal que de bien"
+    paragraphs:
+      - "Donner de l'argent ou des bonbons aux enfants encourage la mendicité et l'absentéisme scolaire. Photographier sans demander, surtout une personne en situation difficile, prive les gens de leur dignité. Les visites d'orphelinats, souvent proposées aux voyageurs, peuvent entretenir un système où des enfants sont séparés de leur famille pour attirer les dons."
+  - heading: "Vivre le choc"
+    paragraphs:
+      - "Les premiers jours, surtout à Tana, peuvent être éprouvants. Parlez-en avec votre guide : la plupart sont heureux d'expliquer leur pays, ses difficultés et ce qui change. Lire un peu d'histoire et d'actualité malgache avant de partir aide aussi à comprendre ce que l'on voit, au lieu de seulement le subir."
+tips:
+  - kind: bonplan
+    text: "Posez des questions à votre guide sur sa famille, son village, son métier. Vous comprendrez mieux le pays, et la relation change de nature."
+  - kind: avoid
+    text: "Visiter un orphelinat comme on visite un site. Si vous voulez aider des enfants, passez par une association reconnue qui travaille avec les familles."
+faq:
+  - q: "Madagascar est-il un pays pauvre ?"
+    a: "Oui, l'un des plus pauvres du monde. Selon la Banque mondiale, environ deux habitants sur trois vivaient sous le seuil international de pauvreté en 2025."
+  - q: "Comment aider quand on voyage à Madagascar ?"
+    a: "En dépensant localement, au juste prix : guides, chauffeurs, hôtels et restaurants tenus par des Malgaches, artisanat acheté aux producteurs. Pour aller plus loin, une association locale sérieuse."
+  - q: "Faut-il donner aux mendiants ?"
+    a: "C'est un choix personnel. Évitez de donner aux enfants, et préférez soutenir des associations qui travaillent dans la durée."
+sources:
+  - name: "Banque mondiale : Madagascar, vue d'ensemble"
+    url: "https://www.banquemondiale.org/fr/country/madagascar/overview"
+  - name: "Wikipédia : le fihavanana, valeur de solidarité malgache"
+    url: "https://fr.wikipedia.org/wiki/Fihavanana"
+related:
+  - preparer/donner-aux-enfants
+  - preparer/volontariat
+  - preparer/photographier
+  - preparer/pourboires-marchandage

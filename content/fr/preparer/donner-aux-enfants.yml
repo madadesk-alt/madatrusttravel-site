@@ -1,0 +1,63 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+name: "Donner aux enfants ?"
+title: "Bonbons, stylos, argent : faut-il donner aux enfants à Madagascar ?"
+description: "Pourquoi éviter de distribuer bonbons, stylos ou argent aux enfants à Madagascar, et comment aider autrement : école, centre de santé, achats locaux, associations sérieuses."
+intro: "« Vazaha ! Bonbon ! Stylo ! » Dans beaucoup de villages, les enfants accourent en voyant arriver une voiture de touristes. Le réflexe de leur donner quelque chose est généreux et naturel. Il fait pourtant plus de mal que de bien. Il existe d'autres façons d'aider, plus utiles, et qui respectent les familles."
+facts_title: "L'essentiel"
+facts:
+  - label: "À éviter"
+    value: "Bonbons, stylos, argent donnés directement aux enfants"
+  - label: "Pourquoi"
+    value: "Mendicité, absentéisme scolaire, caries sans dentiste"
+  - label: "Mieux"
+    value: "Passer par l'école, les parents ou une association sérieuse"
+  - label: "Le geste le plus simple"
+    value: "Acheter local et payer le juste prix"
+sections:
+  - heading: "Pourquoi éviter"
+    photo: "preparer/meilleure-saison"
+    caption: "Paysans dans les rizières : la plupart des familles vivent de la terre."
+    paragraphs:
+      - "Un enfant qui reçoit un bonbon ou une pièce chaque fois qu'une voiture passe apprend vite que tendre la main rapporte. Certains quittent l'école pour attendre les touristes au bord de la route. Les plus petits, qui ne peuvent pas courir assez vite, repartent les mains vides, et les plus grands se battent parfois pour ce qui a été lancé."
+      - "Les bonbons posent aussi un vrai problème de santé : dans les campagnes, il n'y a presque pas de dentistes, et une dent cariée se soigne mal. Quant aux stylos, ils sont souvent revendus. Les parents, eux, peuvent se sentir humiliés qu'un étranger donne à leurs enfants comme s'ils ne pouvaient pas s'en occuper."
+  - heading: "Ce qui aide"
+    paragraphs:
+      - "Si vous voulez donner du matériel scolaire, apportez-le au directeur de l'école ou à l'instituteur, avec votre guide. Il le distribuera aux enfants qui en ont besoin, sans créer de bousculade. Les centres de santé de base manquent souvent de petit matériel : demandez ce qui serait utile avant d'acheter."
+      - "Le geste le plus efficace est aussi le plus simple : dépenser votre argent dans le pays, auprès de ceux qui travaillent. Un repas en hotely, un guide local, un panier acheté à l'artisane, une nuit chez l'habitant au prix convenu font vivre des familles entières."
+    bullets:
+      - "Donner à l'école ou au centre de santé, par l'intermédiaire du guide."
+      - "Payer les services et les produits au juste prix."
+      - "Soutenir une association locale dont vous connaissez le travail."
+      - "Prendre le temps de jouer, de parler, d'échanger un sourire : cela ne coûte rien."
+  - heading: "Comment réagir sur place"
+    paragraphs:
+      - "Quand des enfants vous demandent quelque chose, un sourire, un « salama » et un « tsy misy », il n'y en a pas, suffisent. Ils n'insistent presque jamais. Vous pouvez leur montrer les photos que vous venez de prendre d'eux, après avoir demandé leur accord : c'est souvent un grand moment de rire."
+      - "Si un enfant vous propose de porter votre sac ou de vous guider, et que vous acceptez, payez un petit service comme vous le feriez pour un adulte, mais pendant les heures d'école, déclinez gentiment."
+tips:
+  - kind: bonplan
+    text: "Demandez à votre guide s'il connaît une école ou un centre de santé sur votre route. Il sait ce qui manque, et peut vous accompagner."
+  - kind: avoid
+    text: "Lancer des bonbons ou des pièces depuis la fenêtre de la voiture."
+faq:
+  - q: "Faut-il donner des bonbons aux enfants à Madagascar ?"
+    a: "Non. Cela encourage la mendicité, pousse certains enfants à quitter l'école et abîme les dents dans des régions sans dentiste. Mieux vaut passer par l'école ou les parents."
+  - q: "Comment aider les enfants à Madagascar ?"
+    a: "En donnant du matériel à l'école ou au centre de santé, par l'intermédiaire de votre guide, en achetant local au juste prix, ou en soutenant une association sérieuse."
+  - q: "Que répondre aux enfants qui demandent un cadeau ?"
+    a: "Un sourire, un « salama » et « tsy misy », il n'y en a pas. Ils n'insistent presque jamais."
+sources:
+  - name: "UNICEF Madagascar : l'éducation"
+    url: "https://www.unicef.org/madagascar/education"
+  - name: "Wikipédia : le tourisme responsable"
+    url: "https://fr.wikipedia.org/wiki/Tourisme_responsable"
+related:
+  - preparer/pauvrete
+  - preparer/volontariat
+  - preparer/photographier
+  - preparer/pourboires-marchandage
