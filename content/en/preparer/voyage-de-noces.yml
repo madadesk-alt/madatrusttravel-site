@@ -1,0 +1,72 @@
+template: article
+name: "Honeymoon in Madagascar"
+title: "Honeymoon in Madagascar: where to go, when, and how to organise it"
+description: "Planning a honeymoon in Madagascar: islands and beaches, nature-and-beach combinations, the best season, budget and the traps to avoid when you have few days."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "Madagascar suits a honeymoon if you want more than a week by a pool. You can spend a few days in the forest with the lemurs, then finish on an almost deserted island. Don't try to do everything: two or three stops are enough, linked by plane when the distances are long."
+
+facts_title: "Key points"
+facts:
+  - label: "Ideal length"
+    value: "12 to 15 days"
+  - label: "Season"
+    value: "May to November"
+  - label: "The islands"
+    value: "Nosy Be and its islets, Sainte-Marie, Nosy Iranja"
+  - label: "The extra touch"
+    value: "Whales at Sainte-Marie, July to September"
+  - label: "Avoid"
+    value: "A three-week circuit by car"
+
+sections:
+  - heading: "Nosy Be and its islets"
+    photo: "destinations/nosy-iranja"
+    caption: "The sandbar at Nosy Iranja, which links two islets at low tide."
+    paragraphs:
+      - "This is the simplest choice, with direct flights or short connections from Tana. Nosy Be has a wide range of hotels, from small beach lodges to upmarket places. The best moments often happen around it: a night on an islet such as Nosy Iranja or Tsarabanjina, a day of snorkelling at Nosy Tanikely, the climb up Mont Passot at sunset."
+      - "The island smells of ylang-ylang and vanilla, hence its nickname, the perfumed isle. Visit an ylang-ylang distillery and a cocoa plantation in the Ambanja area if you have a free day."
+
+  - heading: "Sainte-Marie, wilder"
+    photo: "destinations/sainte-marie"
+    caption: "Beach, pirogue and coconut palms on the east coast. Sainte-Marie is explored by scooter or bike."
+    paragraphs:
+      - "On the east coast, Sainte-Marie is quieter and less built-up than Nosy Be. You stay in bungalows by the water, ride round the island by scooter and take a pirogue to Île aux Nattes, in the south. From July to September, humpback whales pass through the channel, right in front of the beaches."
+      - "The east coast stays humid all year. Outside the whale season, expect a few showers, often short."
+
+  - heading: "Adding some nature before the beach"
+    paragraphs:
+      - "Many couples start with three or four days on the mainland, then finish by the sea to rest. A few ideas:"
+    bullets:
+      - "Andasibe, a few hours from Tana, for the indris and the night walks."
+      - "The Avenue of the Baobabs at sunset, then Tsingy de Bemaraha, if you like adventure. Allow at least four days."
+      - "A boat trip down the Pangalanes canal, between Tamatave and the coast, before heading to Sainte-Marie."
+      - "The RN7 down to Isalo, finishing in Ifaty or Anakao, for those who prefer the southwestern sun."
+
+  - heading: "When to go"
+    paragraphs:
+      - "From May to November, it's dry on most of the islands and in most parks. July and August are the most popular, with higher prices. September, October and early November are often a very good compromise: it's warm, the sea is lovely, and there are fewer people. January to March is cyclone season: best avoided for a trip whose dates you don't want to change."
+
+  - heading: "Budget and organisation"
+    paragraphs:
+      - "The budget varies enormously with the accommodation. Domestic flights weigh heavily: check schedules and prices before fixing the route, as some routes don't fly every day. To save time, have a local agency or your hotels arrange the transfers."
+    bullets:
+      - "Mention your honeymoon when booking: many hotels arrange a small surprise, a dinner on the beach or a better-placed room."
+      - "Keep a free day before your flight home, especially if you're coming back from an island."
+      - "Think about malaria protection: the islands and coasts are risk areas."
+
+sources:
+  - name: "Fairmoove: a honeymoon between Nosy Be and Sainte-Marie (in French)"
+    url: "https://www.fairmoove.fr/guide-voyage/madagascar/types-voyages/voyage-noces"
+  - name: "Evaneos: honeymoon in Madagascar (in French)"
+    url: "https://www.evaneos.fr/madagascar/circuits-voyage-de-noces/"
+
+related:
+  - destinations/nosy-be
+  - destinations/sainte-marie
+  - destinations/nosy-iranja
+  - preparer/meilleure-saison

@@ -1,0 +1,78 @@
+template: article
+name: "Madagascar in April and May"
+title: "Madagascar in April and May: the end of the rains and the Tsingy reopening"
+description: "Travelling to Madagascar in April or May: the end of the rainy season, the reopening of Tsingy de Bemaraha, the rice harvests, the northern festivals and our practical tips."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "April and May mark the switch from the rainy season to the dry season. The landscapes are still very green, the rain gets rarer week by week, and the sites that close during the southern summer gradually reopen. It's a very good time if you like colour and quiet parks, before the July and August crowds."
+
+facts_title: "Key points"
+facts:
+  - label: "Where to go"
+    value: "Almost the whole island, with care in the west in early April"
+  - label: "Temperatures"
+    value: "Around 28 to 30 °C on the coasts, cooler nights in Tana"
+  - label: "Good to know"
+    value: "Tsingy de Bemaraha reopens around mid-April"
+  - label: "Best timing"
+    value: "May, once the tracks have dried"
+  - label: "In season"
+    value: "The first rice harvest, called santabary"
+
+sections:
+  - heading: "Why go in April or May"
+    photo: "preparer/meilleure-saison"
+    caption: "Farmers in the rice fields below the mountains. April and May are the season of the first harvest."
+    paragraphs:
+      - "The last heavy rains usually fall in April. After that the sky clears and temperatures drop gently, especially in the Highlands. The rice fields turn from green to gold, and the first harvest of the year, the santabary, livens up the countryside and the markets in April and May."
+      - "The cyclone risk is low after the end of March. The parks still get few visitors, and lodges are easier to book than in July or August."
+
+  - heading: "Tsingy de Bemaraha and the west"
+    photo: "destinations/tsingy-de-bemaraha"
+    caption: "Tsingy de Bemaraha reopens to visitors around mid-April, after the rainy season."
+    paragraphs:
+      - "Tsingy de Bemaraha National Park normally opens from mid-April to mid-November. In April, opening depends on the state of the track and the level of the Manambolo river: some years, access stays difficult until early May. If the Tsingy are the main reason for your trip, aim for May."
+      - "The Avenue of the Baobabs, near Morondava, can be visited all year. In April, many baobabs still have their leaves, which they lose during the dry season."
+
+  - heading: "The north and its festivals"
+    paragraphs:
+      - "The north comes out of the rainy season a little earlier. Nosy Be, Montagne d'Ambre and Ankarana are good to visit from April. The sea is warm and calm again, which makes boat trips easier."
+      - "In May, Diego-Suarez hosts the Zegny'Zo festival, which brings together artists from all over Madagascar and the neighbouring islands. In late May or early June it's Nosy Be's turn with the Donia festival, often held over the Whitsun weekend. Hotels on the island are in high demand then."
+
+  - heading: "What to keep an eye on"
+    bullets:
+      - "The tracks of the west and northeast in early April. The Tsiribihina, the Belo track and the road to Maroantsetra can stay muddy for a few weeks after the last rains."
+      - "The east coast. It rains there all year, even if it's less intense than in February. Pack a poncho for Sainte-Marie or Andasibe."
+      - "Public holidays. Easter Monday, 1 May, Ascension Day and Whit Monday are public holidays. Malagasy families travel too: book domestic flights early around these dates."
+
+  - heading: "Pros and cons"
+    table:
+      head: ["Pros", "Cons"]
+      rows:
+        - ["Still-green landscapes, rice harvest under way", "Western tracks sometimes still muddy in April"]
+        - ["Few people in the parks", "Tsingy de Bemaraha not always accessible before May"]
+        - ["End of the cyclone risk", "Showers possible on the east coast"]
+        - ["Festivals in Diego-Suarez and Nosy Be", "Nosy Be hotels full during Donia"]
+
+  - heading: "Practical tips"
+    bullets:
+      - "In April, keep the west for the end of your trip, to give the track time to dry."
+      - "Bring a fleece for evenings in the Highlands, which turn cool from May."
+      - "Malaria is still present on the coasts: talk to your doctor before you leave."
+      - "For Donia in Nosy Be, book your accommodation several weeks ahead."
+
+sources:
+  - name: "Lonely Planet: festivals in Madagascar (in French)"
+    url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/fetes-festivals"
+  - name: "Où et quand: when to go to Madagascar (in French)"
+    url: "https://www.ou-et-quand.net/partir/quand/afrique/madagascar/"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/fevrier-mars
+  - destinations/tsingy-de-bemaraha
+  - destinations/nosy-be

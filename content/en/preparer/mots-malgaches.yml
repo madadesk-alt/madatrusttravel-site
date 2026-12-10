@@ -1,0 +1,97 @@
+template: article
+name: "A few words of Malagasy"
+title: "A few words of Malagasy for travellers: greeting, thanking, asking a price"
+description: "The most useful Malagasy words and phrases for a trip, with pronunciation: hello, thank you, please, how much, numbers and a few expressions that make people smile."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "Malagasy is the language of the whole country. French is still spoken in the towns, in hotels and in government offices, but in the countryside many people speak only Malagasy. English is much less common. Nobody expects you to speak Malagasy. Yet a few words are enough to change the welcome: a salama or a misaotra always goes down well."
+
+facts_title: "Key points"
+facts:
+  - label: "Hello"
+    value: "Salama, or Manao ahoana"
+  - label: "Thank you"
+    value: "Misaotra (mee-sowtch)"
+  - label: "Please, excuse me"
+    value: "Azafady"
+  - label: "Goodbye"
+    value: "Veloma"
+  - label: "How much?"
+    value: "Ohatrinona?"
+
+sections:
+  - heading: "Pronunciation in four rules"
+    paragraphs:
+      - "Malagasy is written in the Latin alphabet, and pronunciation is fairly regular. Four rules are enough to make yourself understood."
+    bullets:
+      - "The o is pronounced \"oo\". Veloma sounds like \"veh-loo-ma\"."
+      - "The final vowel is barely heard. Misaotra sounds almost like \"mee-sowtch\", and Salama like \"sa-lahm\"."
+      - "The stress usually falls on the second-to-last syllable: sa-LA-ma, ve-LOO-ma."
+      - "The j is pronounced \"dz\", and a final y like an \"ee\"."
+
+  - heading: "Everyday words"
+    photo: "culture/kabary"
+    caption: "A speaker during a kabary. In Madagascar, the art of speech is highly respected."
+    table:
+      head: ["English", "Malagasy", "Roughly pronounced"]
+      rows:
+        - ["Hello", "Salama", "sa-lahm"]
+        - ["Hello, how are you?", "Manao ahoana?", "ma-now own"]
+        - ["I'm fine, thank you", "Tsara fa misaotra", "tsar fa mee-sowtch"]
+        - ["Thank you very much", "Misaotra betsaka", "mee-sowtch bet-sak"]
+        - ["Please, excuse me", "Azafady", "a-za-fad"]
+        - ["Sorry", "Miala tsiny", "mee-al tseen"]
+        - ["Yes / No", "Eny / Tsia", "en / tsee"]
+        - ["Welcome", "Tonga soa", "toong soo-a"]
+        - ["Goodbye", "Veloma", "veh-loo-ma"]
+        - ["See you soon", "Mandra-pihaona", "man-dra-pee-own"]
+
+  - heading: "At the market and in the street"
+    table:
+      head: ["English", "Malagasy"]
+      rows:
+        - ["How much is it?", "Ohatrinona?"]
+        - ["It's too expensive", "Lafo loatra"]
+        - ["No thank you", "Tsia fa misaotra"]
+        - ["It's good, delicious", "Matsiro"]
+        - ["Where are the toilets?", "Aiza ny toilety?"]
+        - ["I don't understand", "Tsy azoko"]
+        - ["What is fady here?", "Inona no fady eto?"]
+        - ["Slowly, no rush", "Mora mora"]
+
+  - heading: "Counting to ten"
+    paragraphs:
+      - "One: iray. Two: roa. Three: telo. Four: efatra. Five: dimy. Six: enina. Seven: fito. Eight: valo. Nine: sivy. Ten: folo."
+      - "Prices are given in ariary, but sometimes also in Malagasy francs, which are worth five times less. If in doubt, ask for the figure to be written down."
+
+  - heading: "A few words that make people smile"
+    photo: "destinations/ambalavao"
+    caption: "The Anja site near Ambalavao. In villages, a simple salama often starts the conversation."
+    bullets:
+      - "Mora mora: slowly, easy does it. You'll hear it often, as a reminder that nobody rushes here."
+      - "Vazaha: foreigner, usually a white one. Children shout it as you pass. It isn't an insult."
+      - "Tsara be: very good, great."
+      - "Mazotoa: enjoy your meal, and more broadly, good luck with whatever you're doing."
+      - "Tratry ny taona: happy new year. You hear it around 1 January and at celebrations."
+
+  - heading: "Good to know"
+    bullets:
+      - "Malagasy changes from one region to another. In the north, people often say Mbola tsara for hello, and Karibo for welcome."
+      - "Malagasy people often address their elders with Tompoko, a mark of respect you can add after a greeting."
+      - "A small notebook with these words, or a screenshot, comes in handy during the first few days."
+
+sources:
+  - name: "Evaneos: survival vocabulary for Madagascar (in French)"
+    url: "https://www.evaneos.fr/madagascar/voyage/vocabulaire-de-survie/"
+  - name: "Omniglot: useful phrases in Malagasy"
+    url: "https://omniglot.com/language/phrases/malagasy.htm"
+
+related:
+  - culture/fady
+  - culture/kabary
+  - preparer/pourboires-marchandage
+  - preparer/voyager-seul

@@ -1,0 +1,82 @@
+template: article
+name: "Madagascar in February and March"
+title: "Madagascar in February and March: travelling in cyclone season"
+description: "Travelling to Madagascar in February or March: the regions that stay accessible, the cyclone risk, the closed sites and our tips for keeping your trip flexible."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "February and March are the trickiest months of the year in Madagascar. It's hot, it rains a lot over much of the island, and it's the heart of the cyclone season. You can still travel then, as long as you head for the southwest, keep spare days and accept that plans may change at the last minute."
+warning: "From January to March, a cyclone can close roads, airports and ports for several days. Buy changeable tickets and insurance that covers cancellations, and follow Météo Madagascar alerts throughout your stay."
+
+facts_title: "Key points"
+facts:
+  - label: "Where to go"
+    value: "The southwest (Toliara, Ifaty, Anakao), Isalo, the Highlands"
+  - label: "Temperatures"
+    value: "Around 30 °C on the coasts, 25 °C in Tana"
+  - label: "Skip"
+    value: "The east coast, the western tracks, Tsingy de Bemaraha (closed)"
+  - label: "Best timing"
+    value: "Late March, when the rains ease off in the Highlands"
+  - label: "Who it suits"
+    value: "Flexible travellers, repeat visitors, or anyone who wants empty parks"
+
+sections:
+  - heading: "Why it's the hardest season"
+    paragraphs:
+      - "The rainy season peaks in February. Storms hit the Highlands and the east coast almost every day, rivers in the west burst their banks and many tracks become impassable. It's also when Indian Ocean cyclones are most frequent. They mostly strike the east coast, sometimes the north, and more rarely the south and west."
+      - "In the countryside, this is the lean season: last year's rice stocks run out before the new harvest. Markets are less well stocked, and life is harder for many families. Keep that in mind if you travel at this time."
+
+  - heading: "The southwest, the safe bet"
+    photo: "destinations/tulear-ifaty"
+    caption: "A fishing pirogue in the Ifaty lagoon, on the driest coast of the island."
+    paragraphs:
+      - "As in December and January, the coast between Toliara, Ifaty and Anakao is the safest choice. It rains little there, even in February, and the days stay sunny. It's hot, often over 32 °C in the afternoon: swim in the morning, rest during the hottest hours, and go out again when the sun drops."
+      - "You reach the coast by plane to Toliara, or by the RN7 from Tana. The road usually stays open, but a bridge can be cut for a few hours after a heavy storm. Hire a driver-guide who knows what state the road is in that week."
+
+  - heading: "Isalo and the Highlands between showers"
+    photo: "destinations/ambalavao"
+    caption: "The Anja site near Ambalavao, on the RN7. The Highlands are easy to visit between showers."
+    paragraphs:
+      - "Isalo is a good visit in February and March. Storms tend to come late in the day, the natural pools are full and the waterfalls run strong. Set off at dawn, and skip the narrow canyons if a storm is brewing: the water rises very fast there."
+      - "In the Highlands, mornings are often clear and the rain comes in the afternoon. Antsirabe, Ambositra, Fianarantsoa and Ambalavao are easy to visit. By late March the rice starts to ripen, and the first harvests begin in some valleys."
+
+  - heading: "What's better kept for another season"
+    bullets:
+      - "The east coast and Sainte-Marie. This is the region most exposed to cyclones, and the wettest. Boat crossings to Sainte-Marie are often cancelled."
+      - "Tsingy de Bemaraha. The park is closed until April, and the track from Morondava is flooded in places."
+      - "The Tsiribihina river trip and the tracks of the northeast. They need time and dry weather, two things that are rare in February."
+      - "Long, tightly packed itineraries. One cancelled domestic flight or blocked road is enough to bring the rest down."
+
+  - heading: "Pros and cons"
+    table:
+      head: ["Pros", "Cons"]
+      rows:
+        - ["Parks and hotels almost empty", "Heavy rain over much of the island"]
+        - ["Very green landscapes, full waterfalls", "Cyclone risk, especially on the east coast"]
+        - ["Frogs, chameleons and lemurs very active in the forest", "Cut-off tracks, Tsingy closed"]
+        - ["The southwest stays sunny", "Strong, humid heat on the coasts"]
+
+  - heading: "Our tips for travelling in February or March"
+    bullets:
+      - "Plan a short, simple route: the Highlands, Isalo, then the beach in the southwest, with a flight back from Toliara."
+      - "Keep at least two free days before your international flight, in case a domestic flight is cancelled."
+      - "Don't book anything non-refundable on the east coast."
+      - "Follow the bulletins from Météo Madagascar and from Météo-France La Réunion, which tracks cyclones in the southwest Indian Ocean."
+      - "Pack a poncho, quick-drying shoes and a good repellent: mosquitoes are plentiful, and malaria is present on the coasts."
+      - "On 29 March the country commemorates the 1947 uprising. It's a public holiday: government offices and banks are closed."
+
+sources:
+  - name: "Lonely Planet: festivals and climate in Madagascar, month by month (in French)"
+    url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/fetes-festivals"
+  - name: "Belgian Foreign Affairs: travel advice for Madagascar (in French)"
+    url: "https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/securite-generale-madagascar"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/decembre-janvier
+  - preparer/avril-mai
+  - destinations/tulear-ifaty

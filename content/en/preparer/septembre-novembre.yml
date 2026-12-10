@@ -1,0 +1,82 @@
+template: article
+name: "Madagascar from September to November"
+title: "Madagascar from September to November: jacarandas, baby lemurs and the last whales"
+description: "Travelling to Madagascar in September, October or November: the weather, Tana's jacarandas, lemur births, the end of the whale season and the first rains."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "This is one of the best times to travel. It's dry and getting warmer, and the European holidays are over. The jacarandas bloom in Tana, the lemurs have their young and the last whales pass off Sainte-Marie. The rains return in late November, first in the north and west."
+
+facts_title: "Key points"
+facts:
+  - label: "Where to go"
+    value: "The whole island in September and October"
+  - label: "Temperatures"
+    value: "Warmer and warmer, over 30 °C in the west in November"
+  - label: "Good to know"
+    value: "Tsingy de Bemaraha closes around mid-November"
+  - label: "Best timing"
+    value: "October"
+  - label: "In season"
+    value: "Baby lemurs and jacarandas in bloom"
+
+sections:
+  - heading: "Why it's such a good time"
+    paragraphs:
+      - "September and October keep the advantages of the dry season: passable tracks, clear skies, few mosquitoes in the Highlands. The cool nights of July give way to milder evenings. And since the summer holidays are over in Europe, the parks and lodges are calm again."
+      - "November is more mixed. The start of the month stays fine almost everywhere. From the second half, the first storms reach the north and west, and the heat gets strong on the coasts."
+
+  - heading: "Baby lemurs"
+    photo: "nature/palmiers"
+    caption: "Ring-tailed lemurs in the shade of palms. Females carry their young on their backs in October and November."
+    paragraphs:
+      - "Many lemur species give birth between September and November, just before the rainy season and the food it brings. In the south, at Berenty, in Isalo or at Anja, female ring-tailed lemurs carry their babies clinging under their belly, then on their back. In the eastern forests, sifakas and brown lemurs have their young too."
+      - "Keep a good distance, and never feed lemurs, even if a site offers to let you."
+
+  - heading: "Tana's jacarandas"
+    photo: "destinations/antananarivo"
+    caption: "The Queen's Palace overlooks Antananarivo. From October to November, jacarandas turn the city purple."
+    paragraphs:
+      - "From mid-September to mid-November, jacarandas bloom in the Highlands. The peak usually comes in October. In Antananarivo, the finest trees surround Lake Anosy and line Avenue de l'Indépendance."
+      - "In October, Tana also hosts the Madajazzcar festival, with jazz concerts in several venues around the city."
+
+  - heading: "The end of the whale season"
+    paragraphs:
+      - "Humpback whales stay off Sainte-Marie until September, sometimes early October. Sightings get rarer at the end of the season, but there are fewer boats. If whales are your priority, aim for the first half of September."
+
+  - heading: "What changes in November"
+    bullets:
+      - "Tsingy de Bemaraha usually closes around 15 November. Some years, the rising Manambolo river brings the closure forward."
+      - "The first rains slow down the tracks of the west and northeast."
+      - "Lychees arrive in late November on the east coast, around Tamatave."
+      - "The south and southwest stay dry and get very hot."
+
+  - heading: "Pros and cons"
+    table:
+      head: ["Pros", "Cons"]
+      rows:
+        - ["Dry, mild weather almost everywhere", "Strong heat in the west and south from November"]
+        - ["Baby lemurs, jacarandas", "First rains in the north and west in late November"]
+        - ["Fewer people than in July and August", "Tsingy closed after mid-November"]
+        - ["The last whales in September", "Dry, dusty landscapes in the south"]
+
+  - heading: "Practical tips"
+    bullets:
+      - "For a big circuit with the west and the Tsingy, go before the end of October."
+      - "In the south, bring a hat, sunscreen and plenty of water: the spiny forests are scorching in the afternoon."
+      - "Still book early for October, which draws more and more travellers."
+
+sources:
+  - name: "Rove.me: jacaranda season in Madagascar"
+    url: "https://rove.me/to/madagascar/jacaranda-tree"
+  - name: "Le Routard: Madagascar events calendar (in French)"
+    url: "https://www.routard.com/guide_agenda/madagascar.htm"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/juillet-aout
+  - nature/lemuriens
+  - destinations/berenty

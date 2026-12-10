@@ -1,0 +1,73 @@
+template: article
+name: "Photographing people and sacred places"
+title: "Taking photos in Madagascar: people, tombs and ceremonies"
+description: "How to take photos respectfully in Madagascar: asking permission, tombs and sacred places, ceremonies, children, national parks and drones."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "Madagascar is very photogenic, and Malagasy people are often happy to be photographed when you ask them. The problem comes from photos taken without asking, and from places where a camera doesn't belong. A tomb, a standing stone or a tree can be sacred without any sign saying so. These simple rules help you avoid hurting anyone, or breaking a fady without knowing it."
+
+facts_title: "Key points"
+facts:
+  - label: "The basic rule"
+    value: "Always ask before photographing someone"
+  - label: "Tombs"
+    value: "Never without permission, and never point at them"
+  - label: "Ceremonies"
+    value: "Only if the family agrees"
+  - label: "National parks"
+    value: "Free for personal use, permit needed for professional shoots"
+  - label: "The right reflex"
+    value: "Ask your guide: \"Inona no fady eto?\""
+
+sections:
+  - heading: "Photographing people"
+    photo: "img/marche-parasols"
+    caption: "The umbrellas of a big town market. A wide view is fine; a portrait is something you ask for."
+    paragraphs:
+      - "A smile, a gesture towards the camera and an azafady (please) are usually enough. If the person says no, don't insist, and don't take the photo secretly. At markets, some vendors don't like being photographed at work: buy something first, then ask."
+      - "Show the photo on the screen after taking it. It's often the best moment of the exchange. If you promise to send the photo, keep your word: your guide can help you get it to them."
+      - "Sometimes people ask for a little money in exchange for a photo, especially in very touristy places. It's up to you. But avoid offering money spontaneously: it turns the encounter into a transaction."
+
+  - heading: "Children"
+    paragraphs:
+      - "Malagasy children often come up to travellers on their own, and love seeing themselves on the screen. Still ask a parent or a nearby adult before photographing them, especially for a portrait. Don't post photos of identifiable children online without that consent, and don't give sweets or money in exchange."
+
+  - heading: "Tombs and sacred places"
+    photo: "culture/tombeaux"
+    caption: "A painted Mahafaly tomb topped with carved aloalo, in the south. Photograph it only if your guide says you may."
+    paragraphs:
+      - "In Madagascar, tombs are often better kept than houses. Families honour their ancestors there. Never photograph a tomb without the agreement of your guide or the family, don't touch it, and don't point at it with your finger: bend your finger, or point with your whole hand."
+      - "Other places can be sacred: a tree, a rock, a spring, a lake. Taboos vary from village to village, and nothing marks them for visitors. Before taking out your camera, ask your guide: Inona no fady eto? (what is fady here?)."
+
+  - heading: "Ceremonies"
+    paragraphs:
+      - "Famadihana, circumcisions, funerals, possession ceremonies such as tromba: these are family and religious moments. If a family invites you, ask what is allowed before taking photos, and stay discreet. Some families welcome photos, others not at all, and some stages of a ceremony may be off limits. Avoid the flash, and never climb onto a tomb to get a better angle."
+
+  - heading: "Parks, drones and forbidden places"
+    bullets:
+      - "In the national parks, photos for personal use are free. A professional film or photo shoot requires written permission from Madagascar National Parks."
+      - "Don't photograph military installations, barracks or the police."
+      - "Drones require authorisation. Check with Madagascar's civil aviation authority before bringing one, and never fly it over a tomb, a village or a ceremony."
+      - "For lemurs, no flash at close range, especially at night: a red light and a fast lens are enough."
+
+  - heading: "Equipment"
+    bullets:
+      - "A 100 to 300 mm zoom helps a lot for lemurs and birds, which are often high in the trees."
+      - "Dust and humidity damage equipment: a waterproof bag and silica gel packs come in handy."
+      - "Bring several batteries and memory cards: you can't always recharge in the bush."
+
+sources:
+  - name: "Le Routard: traditions and customs in Madagascar (in French)"
+    url: "https://www.routard.com/guide/madagascar/946/traditions.htm"
+  - name: "ICAO: practical information on Madagascar"
+    url: "https://www.icao.int/Meetings/AirTransport-Madagascar/Pages/Practical-Information.aspx"
+
+related:
+  - culture/fady
+  - culture/tombeaux
+  - culture/famadihana
+  - preparer/mots-malgaches
