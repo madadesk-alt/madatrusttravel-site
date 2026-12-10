@@ -1,0 +1,86 @@
+template: article
+name: "Quando prenotare?"
+title: "Quando prenotare il viaggio in Madagascar: voli, lodge e autisti"
+description: "Con quanto anticipo prenotare il volo internazionale, i voli interni, gli hotel e l'autista per il Madagascar, secondo la stagione, e cosa si può rimandare."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+    page: preparer
+intro: "In Madagascar i buoni hotel sono pochi in alcune regioni, i voli interni hanno pochi posti e i migliori autisti vengono prenotati presto in alta stagione. Prenotare al momento giusto evita di pagare di più per avere di meno."
+warning: "Gli orari dei voli interni cambiano spesso, a volte poco prima della partenza. Prenotare presto non dispensa dal verificare gli orari il giorno prima e il giorno del volo, come consiglia France Diplomatie."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Alta stagione"
+    value: "Luglio-agosto, poi ottobre-novembre e le feste di fine anno"
+  - label: "In alta stagione"
+    value: "Prenotare con 4-6 mesi di anticipo"
+  - label: "Fuori stagione"
+    value: "Di solito bastano 2-3 mesi"
+  - label: "Da prenotare per primo"
+    value: "Il volo internazionale, poi i voli interni e i lodge"
+
+sections:
+  - heading: "I periodi più richiesti"
+    photo: "preparer/meilleure-saison"
+    caption: "Risaie degli Altopiani. La stagione secca, da aprile a novembre, è la più richiesta."
+    paragraphs:
+      - "Luglio e agosto concentrano più viaggiatori: è la stagione secca, il periodo delle vacanze estive in Europa e la stagione delle balene a Sainte-Marie. Anche le feste di fine anno sono molto richieste, soprattutto a Nosy Be. Ottobre e novembre attirano molti viaggiatori, con un clima ancora secco e i cuccioli di lemure."
+      - "In questi periodi, i lodge dei parchi più noti, come Andasibe, l'Isalo, gli Tsingy o Nosy Be, possono essere al completo con diversi mesi di anticipo. I voli interni per Morondava, Tuléar, Nosy Be o Sainte-Marie si riempiono in fretta."
+
+  - heading: "Il calendario consigliato"
+    table:
+      head: ["Cosa", "Alta stagione", "Resto dell'anno"]
+      rows:
+        - ["Volo internazionale", "4-6 mesi prima", "2-3 mesi prima"]
+        - ["Voli interni", "Insieme al tour", "1-2 mesi prima"]
+        - ["Lodge nei parchi e nelle piccole isole", "4-6 mesi prima", "1-2 mesi prima"]
+        - ["Autista e veicolo", "3-4 mesi prima", "1 mese prima"]
+        - ["Guide dei parchi", "Sul posto, tramite l'agenzia o l'hotel", "Sul posto"]
+        - ["Escursioni in barca, uscite per le balene", "Qualche settimana prima, o sul posto", "Sul posto"]
+    paragraphs:
+      - "Questi tempi sono punti di riferimento, non regole. Un viaggio semplice sulla RN7 a maggio si prepara più in fretta di un tour nell'ovest con diversi voli interni ad agosto."
+
+  - heading: "In che ordine prenotare"
+    bullets:
+      - "Fissate prima le date e la durata del viaggio, poi prenotate il volo internazionale. Tutto il resto dipende da questo."
+      - "Fate poi costruire il tour dall'agenzia, insieme ai voli interni, perché gli orari coincidano."
+      - "Prenotate i lodge dei parchi e delle piccole isole non appena il tour è confermato."
+      - "Lasciate per dopo ciò che si prenota facilmente sul posto: guide dei parchi, escursioni, ristoranti."
+      - "Stipulate un'assicurazione di viaggio al momento del primo pagamento, per essere coperti se doveste annullare."
+
+  - heading: "Si può prenotare tardi?"
+    paragraphs:
+      - "Sì, soprattutto fuori stagione, da aprile a giugno o a settembre. Le agenzie locali spesso riescono a organizzare un tour in poche settimane. Avrete meno scelta di hotel e autisti, e i voli interni possono essere pieni. In alta stagione, un viaggio prenotato un mese prima rischia di svolgersi in hotel di seconda scelta, o sostituendo un volo con lunghe giornate di strada."
+
+tips:
+  - kind: bonplan
+    text: "Partire a maggio-giugno o a settembre: il clima resta piacevole, c'è più disponibilità e i prezzi sono spesso più bassi che a luglio-agosto."
+  - kind: avoid
+    text: "Prenotare il volo internazionale prima di verificare in quali giorni operano i voli interni di cui avete bisogno. Alcune linee volano solo pochi giorni a settimana."
+
+faq:
+  - q: "Con quanto anticipo prenotare per luglio-agosto?"
+    a: "Da quattro a sei mesi prima, soprattutto se volete lodge nei parchi noti o voli interni verso l'ovest, il sud o le isole. Gli indirizzi migliori si riempiono in fretta."
+  - q: "Si può prenotare un mese prima?"
+    a: "Fuori stagione, spesso sì. In alta stagione è più rischioso: meno scelta di hotel, voli interni pieni, autisti già impegnati."
+  - q: "Bisogna prenotare le guide dei parchi in anticipo?"
+    a: "Di solito no. Le guide si prendono all'ingresso del parco, o tramite l'agenzia e l'hotel il giorno prima. Per una guida specializzata, in birdwatching per esempio, meglio avvisare l'agenzia."
+  - q: "Qual è il periodo meno caro?"
+    a: "La stagione delle piogge, da gennaio a marzo, è la meno richiesta, ma alcune regioni sono allora difficili da raggiungere. Il miglior compromesso tra prezzo e clima è a maggio-giugno e a settembre."
+  - q: "Bisogna prenotare da soli i voli interni?"
+    a: "Meglio prenotarli con l'agenzia che organizza il tour. Fa combaciare gli orari con le tappe e può riorganizzare il programma se un volo cambia."
+
+sources:
+  - name: "France Diplomatie: consigli ai viaggiatori per il Madagascar (voli interni; in francese)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "KAYAK: prezzi dei voli Parigi-Antananarivo secondo il periodo"
+    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/budget
+  - preparer/vols-interieurs
+  - preparer/payer-agence
