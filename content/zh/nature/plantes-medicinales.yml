@@ -1,0 +1,70 @@
+template: article
+name: "药用植物"
+title: "马达加斯加的药用植物：长春花、桉油樟、积雪草和tambavy"
+description: "马达加斯加长春花为世界贡献了两种重要的抗癌药，这座岛还向全世界出口桉油樟和积雪草。这些植物、它们的用途以及购买前需要了解的事。"
+kicker: "动物与植物"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "动物与植物"
+intro: "在马达加斯加的市场上，妇女们出售一捆捆叶子、树皮和根，用来泡传统草药茶tambavy。岛上的一种粉红色小花马达加斯加长春花，催生了两种治疗白血病和霍奇金病的药物。如今这座岛为化妆品和制药业出口精油和植物，但当地往往获益甚少。"
+facts_title: "要点"
+facts:
+  - label: "最有名的"
+    value: "马达加斯加长春花，长春碱和长春新碱的来源"
+  - label: "代表性精油"
+    value: "桉油樟（ravintsara）"
+  - label: "主要出口植物"
+    value: "积雪草，即talapetraka"
+  - label: "当地用法"
+    value: "tambavy，市场上出售的草药茶"
+  - label: "注意"
+    value: "不能代替医疗建议，尤其是在旅行中"
+
+sections:
+  - heading: "长春花，一朵对抗癌症的花"
+    paragraphs:
+      - "马达加斯加长春花（Catharanthus roseus）是一种开粉红或白花的小植物。治疗师曾用它治疗糖尿病等疾病。20世纪50年代，研究这一用法的研究人员分离出两种物质，长春碱和长春新碱，它们能阻止细胞分裂。"
+      - "60年代初，它们成为治疗儿童白血病和霍奇金病的两种重要药物。马达加斯加没有分到任何利润，这个故事常被当作生物剽窃的例子。"
+  - heading: "桉油樟和其他精油"
+    paragraphs:
+      - "桉油樟（ravintsara）意为「好叶子」，是一种引进并在东部种植的樟树。它的精油富含桉叶素，在全世界出售，用于缓解感冒和增强免疫力。岛上每家商店都有，价格往往不错。"
+      - "马达加斯加还出产丁香、绿花白千层、天竺葵和依兰精油，依兰主要种在诺西贝。请查看标签上的拉丁学名和产地：便宜的精油有时被稀释过。"
+  - heading: "积雪草与野外采集"
+    paragraphs:
+      - "积雪草，马达加斯加语叫talapetraka，生长在潮湿地带。当地用它的叶子处理伤口。化妆品实验室大量收购它，用于修复和抗衰老面霜，因为马达加斯加的积雪草活性成分特别丰富。"
+      - "其中很大一部分是野外采集的。2024年发表的一项TRAFFIC研究警告说，采集缺乏监管，存在非法活动，供应链中采集者所得甚少。"
+  - heading: "tambavy和市场"
+    paragraphs:
+      - "在塔那和其他大城市的市场上，摊位出售用来泡tambavy的干植物：退烧、止咳、治胃痛或缓解疲劳。卖家熟悉各种配方及其用途。"
+      - "不过要自己用来治病，请小心。有些植物大剂量有毒，tambavy不能代替医生，尤其是在疟疾流行地区发烧时。"
+
+tips:
+  - kind: bonplan
+    text: "要带精油回家，请从标明拉丁学名、蒸馏地点和日期的商店或合作社购买。100毫升以下的小瓶可以毫无问题地放进手提行李。"
+  - kind: avoid
+    text: "旅行中发烧时喝tambavy而不看医生。发烧可能是疟疾，需要及时治疗。"
+
+faq:
+  - q: "哪些药物来自马达加斯加长春花？"
+    a: "长春碱和长春新碱，自20世纪60年代起使用的两种抗癌药，尤其用于治疗儿童白血病和霍奇金病。"
+  - q: "桉油樟是什么？"
+    a: "一种在马达加斯加东部种植的樟树，能提炼富含桉叶素的精油，用于治感冒。它的名字意为「好叶子」。"
+  - q: "tambavy是什么？"
+    a: "马达加斯加传统草药茶，用叶子、树皮或根制成。在市场上买，常是针对某种用途的配方。"
+  - q: "可以把药用植物带回家吗？"
+    a: "商业出售的精油和干植物可以。活植物和受保护物种不行，除非有许可。"
+
+sources:
+  - name: "英国皇家化学学会：「非洲给世界的礼物」（英语）"
+    url: "https://edu.rsc.org/feature/africas-gift-to-the-world/2000064.article"
+  - name: "TRAFFIC：「全球对马达加斯加独特植物的需求助长不可持续的采集」，2024年12月（英语）"
+    url: "https://traffic.org/news/global-demand-for-madagascars-unique-plants-fuels-unsustainable-harvesting"
+
+related:
+  - nature/epices
+  - nature/foret-epineuse
+  - destinations/antananarivo
+  - destinations/nosy-be
+  - nature/orchidees
+  - nature/palmiers

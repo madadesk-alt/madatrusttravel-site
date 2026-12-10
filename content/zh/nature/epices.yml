@@ -1,0 +1,72 @@
+template: article
+name: "香料"
+title: "马达加斯加的香料：丁香、野胡椒、肉桂和粉红胡椒"
+description: "马达加斯加是世界最大的丁香出口国，还出产一种稀有的野胡椒voatsiperifery。各种香料、产区，以及如何购买和带回家。"
+kicker: "动物与植物"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "动物与植物"
+intro: "除了香草，马达加斯加还出产很多香料。沿着东海岸，丁香铺在房前的草席上晾晒，香味弥漫整个村庄。在森林里，采集者采摘一种带小尾巴的野胡椒voatsiperifery。市场上还能找到肉桂、黑胡椒、生姜和粉红胡椒。"
+facts_title: "要点"
+facts:
+  - label: "丁香"
+    value: "马达加斯加是世界最大的丁香出口国"
+  - label: "野胡椒"
+    value: "voatsiperifery，在森林里采集"
+  - label: "其他香料"
+    value: "香草、黑胡椒、肉桂、生姜、粉红胡椒、姜黄"
+  - label: "产区"
+    value: "丁香在东海岸，香草在东北部（SAVA）"
+  - label: "在哪里买"
+    value: "当地市场、合作社、塔那的商店"
+
+sections:
+  - heading: "丁香，东海岸的气味"
+    paragraphs:
+      - "丁香树在19世纪被引进，扎根于塔马塔夫和马鲁安采特拉之间的东海岸。这个地区甚至叫阿纳兰齐罗福（Analanjirofo），意为「丁香森林」。丁香是花蕾，在开放前摘下，然后在阳光下晒几天。"
+      - "2022年，马达加斯加是世界最大的丁香出口国，主要出口到印度尼西亚，那里把丁香和烟草混合制成丁香烟。这座岛也是最大的丁香精油出口国，精油由叶子蒸馏而成。9月至12月采收期间，东海岸公路两旁摆满了铺着丁香的草席。"
+  - heading: "voatsiperifery，野胡椒"
+    paragraphs:
+      - "voatsiperifery来自一种野生藤本植物Piper borbonense，它攀援在雨林的树上，可高达二十米。它的果实带一条小尾巴，味道有木香且清新，不如黑胡椒辣。名字来自voa（果实）和tsiperifery（这种植物的名字）。"
+      - "它靠人工采摘，常常要砍断藤蔓，这威胁着资源。研究人员警告说，自国际需求激增以来，采集缺乏管理。请选择标明可持续采集的卖家。"
+  - heading: "肉桂、胡椒、粉红胡椒和生姜"
+    paragraphs:
+      - "马达加斯加的肉桂与锡兰肉桂是同一种，生长在东海岸。北部和东部种植的黑胡椒以香气著称。粉红胡椒其实不是胡椒，而是一种灌木的果实，主要在东海岸采收，出口到欧洲。"
+      - "生姜和姜黄在每个市场都有，新鲜的或干的。马达加斯加的日常菜肴很少用到它们，但会放进腌菜和酱汁里。"
+  - heading: "购买和带回家"
+    photo: "destinations/sambava"
+    caption: "SAVA地区的桑巴瓦，香草之都。东北部还出产丁香、胡椒和可可。"
+    paragraphs:
+      - "当地市场价格最好，但质量参差不齐。闻一闻、看一看：晒干良好、带头的丁香，完整而芳香的胡椒粒。合作社和塔那的专卖店出售有标签的包装，价格更高但更可靠。"
+      - "香草方面，桑巴瓦和安塔拉哈一带的东北部仍是标杆。少量、自用的干香料很容易带回家。请保留收据，尤其是香草，有时会被检查。"
+
+tips:
+  - kind: bonplan
+    text: "如果您在9月至12月间沿东海岸开车，在正晒丁香的村子停一下。各家乐于讲解采收，您还能直接从种植者手里买。"
+  - kind: avoid
+    text: "在旅游路线边不闻一闻就买散装香料。有些卖家掺入陈旧或受潮的果实，在您的行李箱里会发霉。"
+
+faq:
+  - q: "马达加斯加出产很多丁香吗？"
+    a: "是的。2022年这座岛是世界最大的丁香出口国，也是最大的丁香精油出口国。产区集中在东海岸。"
+  - q: "voatsiperifery是什么？"
+    a: "马达加斯加的一种野胡椒，来自森林里的藤本植物。它的果实带小尾巴，味道有木香且清新。在森林里人工采摘。"
+  - q: "粉红胡椒是胡椒吗？"
+    a: "不是。它是一种灌木的果实，因口感温和、略带辛辣，常和胡椒一起卖。马达加斯加大量出口。"
+  - q: "可以从马达加斯加带香料回家吗？"
+    a: "可以，少量自用即可。请保留收据，尤其是香草，并查看您本国的进口规定。"
+
+sources:
+  - name: "OEC：马达加斯加的丁香（英语）"
+    url: "https://www.oec.world/en/profile/bilateral-product/cloves/reporter/mdg"
+  - name: "Razafimandimby等：「Tsiperifery，马达加斯加的野胡椒」，《Fruits》（CIRAD）（英语）"
+    url: "https://revues.cirad.fr/index.php/fruits/article/download/32055/31654/34919"
+
+related:
+  - nature/orchidees
+  - destinations/sambava
+  - destinations/tamatave
+  - destinations/foulpointe-mahambo
+  - nature/plantes-medicinales
+  - destinations/nosy-be
