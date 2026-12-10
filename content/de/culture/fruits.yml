@@ -1,0 +1,74 @@
+template: article
+name: "Obstkalender"
+title: "Obst in Madagaskar, Saison für Saison: Litschis, Mangos, Ananas und mehr"
+description: "Welches Obst Sie in Madagaskar je nach Reisemonat probieren können: Litschis, Mangos, Ananas, Zitrusfrüchte, Passionsfrüchte, Stachelannonen, und wo Sie sie finden."
+kicker: "Kultur"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Kultur"
+intro: "Auf madagassischen Märkten fehlt es nie an Obst. Bananen, Papayas und Kokosnüsse gibt es das ganze Jahr, viele andere Früchte aber nur für wenige Wochen. Die große Saison reicht vom Ende des Südwinters bis zu den ersten Regenfällen, von September bis Januar: Dann kommen erst die Mangos, danach die Litschis."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Das ganze Jahr"
+    value: "Bananen, Papayas, Kokosnüsse, Ananas an der Ostküste"
+  - label: "Die große Saison"
+    value: "September bis Januar"
+  - label: "Litschis"
+    value: "Ende November bis Januar"
+  - label: "Zitrusfrüchte"
+    value: "Im Südwinter, Mai bis August"
+  - label: "Wo kaufen"
+    value: "Märkte und Stände am Straßenrand"
+
+sections:
+  - heading: "Der Kalender, Monat für Monat"
+    paragraphs:
+      - "Die Zeiten schwanken von Region zu Region und von Jahr zu Jahr. An den heißen Küsten reift das Obst meist früher als im Hochland. Diese Tabelle gibt Anhaltspunkte für die häufigsten Früchte."
+    table:
+      head: ["Frucht", "Hauptsaison", "Wo"]
+      rows:
+        - ["Litschis", "Ende November bis Januar", "Ostküste rund um Tamatave, Itasy"]
+        - ["Mangos", "Oktober bis Januar", "Westen, Norden und Ostküste"]
+        - ["Ananas", "Fast das ganze Jahr, vor allem Oktober bis Januar", "Ostküste, Hochland"]
+        - ["Orangen, Mandarinen", "Mai bis August", "Hochland und Ostküste"]
+        - ["Passionsfrüchte", "Mehrere Ernten im Jahr", "Überall"]
+        - ["Bananen, Papayas, Kokosnüsse", "Das ganze Jahr", "Überall, Kokosnüsse an den Küsten"]
+
+  - heading: "Litschis, das Symbol des Jahresendes"
+    photo: "img/litchis"
+    caption: "Litschis an ihren Zweigen. In Madagaskar werden sie gebündelt oder in Kisten am Straßenrand verkauft."
+    paragraphs:
+      - "Madagaskar gehört zu den großen Litschi-Exporteuren der Welt. Die Ernte beginnt meist in der zweiten Novemberhälfte an der Ostküste, rund um Tamatave. 2026 kündigte das technische Gartenbauzentrum von Tamatave sie für den 19. bis 21. November an. Einige Wochen lang findet man sie überall, in Bündeln an den Ständen und in Kisten am Straßenrand."
+      - "Ein großer Teil wird für die Feiertage zum Jahresende per Schiff nach Europa gebracht. Vor Ort kosten sie viel weniger und werden viel reifer geerntet."
+
+  - heading: "Mangos und andere Früchte der heißen Zeit"
+    photo: "destinations/ambanja"
+    caption: "Frisch geerntete Kakaofrüchte in der Gegend von Ambanja."
+    paragraphs:
+      - "Mangos kommen vor den Litschis, ab Oktober im Westen und Norden. Es gibt sie in allen Größen, von kleinen, faserigen Mangos zum Aussaugen bis zu großen veredelten. Jackfrüchte, riesige Früchte, die direkt am Stamm wachsen, werden auf dem Markt in Scheiben verkauft."
+      - "Halten Sie auch Ausschau nach Stachelannonen und Zimtäpfeln mit süßem, weißem Fruchtfleisch, nach Guaven, oft zu Marmelade oder Saft verarbeitet, und an der Westküste nach der säuerlichen Baobabfrucht. Im Norden, rund um Ambanja, wird im Sambirano-Tal außerdem Kakao angebaut, und bei einem Plantagenbesuch kann man das weiße Fruchtfleisch probieren."
+
+  - heading: "Der Südwinter, Zeit der Zitrusfrüchte"
+    paragraphs:
+      - "Von Mai bis August, wenn es im Hochland kühl ist, füllen sich die Märkte mit Orangen und Mandarinen. Tropische Früchte gibt es weiterhin, aber in geringerer Vielfalt."
+
+  - heading: "Unbeschwert Obst essen"
+    bullets:
+      - "Wählen Sie Früchte zum Schälen: Bananen, Mangos, Litschis, Zitrusfrüchte. Schälen Sie sie selbst."
+      - "Meiden Sie bereits geschnittenes Obst vom Straßenrand, es sei denn, es wird vor Ihren Augen mit einem sauberen Messer zubereitet."
+      - "Vorsicht bei frischen Fruchtsäften: Sie werden oft mit Leitungswasser verdünnt."
+      - "Spülen Sie Obst mit Flaschenwasser ab, wenn Sie die Schale mitessen."
+
+sources:
+  - name: "AllAfrica: Beginn der Litschi-Ernte angekündigt (französisch)"
+    url: "https://fr.allafrica.com/stories/202611100711.html"
+  - name: "Rove.me: die Saison der exotischen Früchte in Madagaskar (englisch)"
+    url: "https://rove.me/to/madagascar/exotic-fruits-season"
+
+related:
+  - culture/cuisine
+  - nature/epices
+  - preparer/decembre-janvier
+  - destinations/tamatave
