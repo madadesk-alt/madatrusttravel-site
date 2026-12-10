@@ -1,0 +1,82 @@
+template: article
+name: "Festivals and calendar"
+title: "Festivals in Madagascar: public holidays, festivals and the big moments of the year"
+description: "The festival calendar in Madagascar: public holidays, the Malagasy New Year Alahamady Be, Independence Day on 26 June, music festivals, famadihana season and the year-end holidays."
+kicker: "Culture"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Culture"
+intro: "In Madagascar, the year follows several calendars at once. There are official public holidays, the big Christian festivals, the Malagasy New Year, music festivals and family ceremonies such as famadihana. During these festivals, transport and hotels fill up fast: worth knowing before you book."
+
+facts_title: "Key facts"
+facts:
+  - label: "The big national holiday"
+    value: "26 June, Independence Day"
+  - label: "Malagasy New Year"
+    value: "Alahamady Be, late March or early April"
+  - label: "Music festivals"
+    value: "Donia in Nosy Be, Zegny'Zo in Diego, Madajazzcar in Tana"
+  - label: "Famadihana season"
+    value: "June to October, in the Highlands"
+  - label: "Plan ahead"
+    value: "Book flights and hotels around the holidays"
+
+sections:
+  - heading: "Public holidays"
+    paragraphs:
+      - "On these days, government offices, banks and many shops close. Families travel, and both taxis-brousse and domestic flights are in high demand."
+    table:
+      head: ["Date", "Holiday"]
+      rows:
+        - ["1 January", "New Year's Day"]
+        - ["8 March", "International Women's Day"]
+        - ["29 March", "Commemoration of the 1947 uprising"]
+        - ["March or April", "Easter Monday"]
+        - ["1 May", "Labour Day"]
+        - ["May or June", "Ascension Day and Whit Monday"]
+        - ["26 June", "Independence Day"]
+        - ["15 August", "Assumption"]
+        - ["1 November", "All Saints' Day"]
+        - ["25 December", "Christmas Day"]
+
+  - heading: "Alahamady Be, the Malagasy New Year"
+    photo: "destinations/antananarivo"
+    caption: "The Queen's Palace in Antananarivo. The Malagasy New Year dates back to the time of the Merina rulers."
+    paragraphs:
+      - "Alahamady Be marks the start of the year in the Malagasy lunar calendar. Its date changes every year and usually falls in late March or early April. It's a celebration tied to the ancestors, with purification rituals, offerings and gatherings on the sacred hills around Tana, such as Ambohimanga."
+      - "Long celebrated mostly within families and by the keepers of tradition, it has regained an important place in recent years, with public celebrations in Antananarivo."
+
+  - heading: "26 June, Independence Day"
+    photo: "culture/hira-gasy"
+    caption: "A hira gasy troupe in costume. Festivals are often an occasion for song and dance performances."
+    paragraphs:
+      - "26 June commemorates independence in 1960. It's the biggest celebration of the year. In the days before, the streets fill with paper lanterns, flags and stalls. On the evening of the 25th, children parade with lanterns. On the 26th, military parades take place at Mahamasina stadium in Tana and in every town, followed by concerts and street dances."
+      - "Many Malagasy people dress in traditional clothes for the occasion. If you're there, it's a great time to feel the mood of the country, but the traffic jams in Tana are impressive."
+
+  - heading: "Music festivals"
+    bullets:
+      - "Zegny'Zo, in Diego-Suarez, in May. It brings together artists from all over Madagascar and the Indian Ocean islands."
+      - "Donia, in Nosy Be, in late May or early June, often over the Whitsun weekend. Several days of concerts, sport and events."
+      - "The whale festival at Sainte-Marie, in July, at the start of the humpback whale season."
+      - "Madajazzcar, in Antananarivo, in October. Jazz concerts in several venues around the capital."
+
+  - heading: "Family ceremonies"
+    paragraphs:
+      - "From June to October, during the dry season, families in the Highlands hold famadihana, the turning of the bones. In the west, among the Sakalava of Menabe, the fitampoha, the bathing of the royal relics, takes place roughly every ten years in Belo-sur-Tsiribihina. You can attend only by invitation, often through your guide."
+
+  - heading: "Christmas and New Year"
+    paragraphs:
+      - "Christmas is a big family celebration in a mostly Christian country. Churches are full for sung masses, and families share a festive meal, often with chicken or zebu. On the evening of 31 December, people wish each other \"Arahaba tratry ny taona\", happy new year. Between Christmas and 5 January, domestic flights and beach hotels fill up fast."
+
+sources:
+  - name: "Lonely Planet: festivals in Madagascar (in French)"
+    url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/fetes-festivals"
+  - name: "Le Routard: Madagascar events calendar (in French)"
+    url: "https://www.routard.com/guide_agenda/madagascar.htm"
+
+related:
+  - culture/famadihana
+  - culture/fitampoha
+  - culture/hira-gasy
+  - preparer/juillet-aout

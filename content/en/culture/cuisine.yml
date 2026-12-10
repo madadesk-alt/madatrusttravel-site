@@ -1,0 +1,73 @@
+template: article
+name: "Malagasy cuisine"
+title: "Malagasy cuisine: rice, romazava, ravitoto and what to try"
+description: "Discovering Malagasy food: rice at every meal, the national dishes romazava and ravitoto, coastal specialities, street food and our tips for eating without worry."
+kicker: "Culture"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Culture"
+intro: "In Malagasy, having a meal is mihinam-bary, literally \"eating rice\". Rice, vary, is at the centre of almost every meal, morning, noon and night. Around it comes a side dish, the laoka: a zebu broth with greens, fish in coconut, beans. The food is fragrant and not very spicy, and at the table you can add a small spoonful of sakay, the chilli paste, if you like."
+
+facts_title: "Key facts"
+facts:
+  - label: "The basics"
+    value: "Rice (vary) and its side dish (laoka)"
+  - label: "National dishes"
+    value: "Romazava and ravitoto"
+  - label: "For breakfast"
+    value: "Mofo gasy and rice soup"
+  - label: "Where to eat"
+    value: "In a hotely, the Malagasy eatery"
+  - label: "To drink"
+    value: "Ranovola, toasted-rice water"
+
+sections:
+  - heading: "Rice above all"
+    photo: "img/rizieres-collines"
+    caption: "Terraced rice fields in the Highlands. Rice makes up more than half of what Malagasy people eat."
+    paragraphs:
+      - "Rice makes up about 60% of the daily diet in Madagascar. It's eaten dry at lunchtime, in a big plateful, and often as soup in the morning and evening: that's vary sosoa. The toasted rice at the bottom of the pot is used to make ranovola, a lightly smoky rice water drunk at the table instead of water."
+      - "The side dish, the laoka, changes with the region and the budget. In the Highlands, people eat more zebu, pork and vegetables. On the coasts, fish, prawns and coconut milk dominate."
+
+  - heading: "Dishes to try"
+    bullets:
+      - "Romazava. The national dish: a zebu broth with several kinds of brèdes, the local leafy greens. Brède mafana, which makes the tongue tingle slightly, gives it its flavour."
+      - "Ravitoto. Pounded cassava leaves, cooked for a long time with pork, often fatty. A heavy, much-loved dish, served on special occasions as well as every day."
+      - "Vary amin'anana. Rice cooked with greens and a little meat, very common at breakfast in the Highlands."
+      - "Hen'omby ritra. Zebu simmered until the sauce has reduced."
+      - "Akoho sy voanio. Chicken in coconut milk, a coastal speciality."
+      - "Kitoza. Strips of dried or smoked zebu, grilled over a wood fire."
+      - "Achards, or lasary. Pickled vegetables, green mango or lemon, served alongside the rice."
+
+  - heading: "Street food"
+    photo: "img/marche-legumes"
+    caption: "Tomatoes, garlic, ginger and spices on a market stall."
+    paragraphs:
+      - "In the towns, people eat in the street at all hours. In the morning, vendors cook mofo gasy, small, slightly sweet rice-flour cakes, in cast-iron moulds over charcoal. They're eaten hot with a coffee. During the day you'll find masikita, grilled zebu skewers, sambos, stuffed triangular fritters, and koba, a paste of rice, banana and peanut cooked in a banana leaf."
+
+  - heading: "Where to eat"
+    paragraphs:
+      - "The hotely is the Malagasy eatery. Despite the name, you don't sleep there. It serves rice and a few laoka for a few thousand ariary, usually quickly and in large portions. It's the simplest way to eat like Malagasy people."
+      - "In Tana and the tourist towns, many restaurants serve more refined Malagasy food, alongside French, Creole or Chinese dishes. Chinese food is part of everyday life: mine sao, stir-fried noodles, and Chinese soup are everywhere."
+
+  - heading: "Eating without worry"
+    bullets:
+      - "Choose well-cooked dishes served hot."
+      - "Avoid raw vegetables, ice cubes and juices diluted with tap water."
+      - "Drink water from sealed bottles. Ranovola is boiled and generally safe."
+      - "Ravitoto and some sauces are fatty: go easy for the first few days."
+      - "If you have a peanut allergy, be careful with koba and some sauces."
+      - "No pork near some sites or in some villages: it's a common fady. Your guide will tell you."
+
+sources:
+  - name: "Le Routard: food and drink in Madagascar (in French)"
+    url: "https://www.routard.com/guide/madagascar/952/cuisine_et_boissons.htm"
+  - name: "Alimentarium: the delights of Madagascan cuisine"
+    url: "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+
+related:
+  - culture/fruits
+  - nature/epices
+  - culture/zebu
+  - culture/fady
