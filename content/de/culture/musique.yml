@@ -1,0 +1,61 @@
+template: article
+kicker: Kultur
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Kultur
+name: Madagassische Musik
+title: 'Salegy, Tsapiky, Valiha: madagassische Musik zum Reinhören vor der Reise'
+description: 'Salegy aus dem Norden, Tsapiky aus Tuléar, die Valiha des Hochlands, Hira Gasy und die großen madagassischen Stimmen: eine Einführung in die Musik Madagaskars und wo man sie vor Ort hört.'
+intro: 'In Madagaskar kommt Musik von überall: aus den Lautsprechern der Taxi-brousse, aus den Bars von Diego-Suarez, sonntags aus den Kirchen, von Dorffesten. Jede Region hat ihren Rhythmus. Wer vor der Reise ein paar Stücke hört, kommt mit offenen Ohren an und erkennt, was im Radio des Fahrers läuft.'
+facts_title: Das Wichtigste
+facts:
+- label: Salegy
+  value: Der Rhythmus des Nordens, schnell und tanzbar
+- label: Tsapiky
+  value: Die Musik von Tuléar, sehr schnelle Gitarren
+- label: Valiha
+  value: Die Bambusröhrenzither, das Nationalinstrument
+- label: Hira Gasy
+  value: Die Gesangs- und Redeschau des Hochlands
+sections:
+- heading: Salegy, der Rhythmus des Nordens
+  photo: culture/hira-gasy
+  caption: Eine Hira-Gasy-Truppe in Kostümen vor dem Publikum.
+  paragraphs:
+  - Salegy stammt aus dem Norden und Nordwesten, aus Diego-Suarez, Ambanja und Majunga. Sein schneller Dreierrhythmus bringt jede Feier und jeden Nachtclub an der Küste zum Tanzen. E-Gitarren, Bass, Schlagzeug und Chöre haben die ursprünglichen Akkordeons und Trommeln ersetzt.
+  - Eusèbe Jaojoby, der König des Salegy genannt, hat den Stil weit über die Insel hinaus bekannt gemacht. Wenn Sie an einem Samstagabend in Diego oder auf Nosy Be sind, kommt der Salegy zu Ihnen.
+- heading: Tsapiky, der Klang von Tuléar
+  paragraphs:
+  - 'Im Südwesten, rund um Tuléar, begleitet Tsapiky Hochzeiten, Beerdigungen und Beschneidungsfeste. Gitarren mit sehr schnellen Läufen, kräftiger Bass, hohe Stimmen: Die Musik dauert Stunden, gespielt von Bands, die von Dorf zu Dorf ziehen.'
+  - Damily ist einer der Musiker, die ihn außerhalb Madagaskars bekannt gemacht haben. Auf der Straße vom Isalo nach Tuléar ist Tsapiky der Soundtrack der Taxi-brousse.
+- heading: Die Valiha und das Hochland
+  paragraphs:
+  - Die Valiha ist eine Zither aus einer Bambusröhre, um die Saiten gespannt sind. Man spielt sie, indem man die Saiten mit beiden Händen zupft, und ihr leichter, kristallklarer Klang ist zu einem Symbol des Landes geworden. Musiker wie Rajery und Justin Vali haben sie auf Bühnen in aller Welt gebracht. Man begegnet auch der Kabosy, einer kleinen Gitarre mit vier oder sechs Saiten.
+  - Das Hochland hat auch das Hira Gasy hervorgebracht, Freiluftaufführungen mit Gesang, Musik und Reden, sowie Volksliedgruppen wie Mahaleo, gegründet in den 1970er-Jahren, deren Texte vom Alltag und vom Landleben erzählen.
+- heading: Wo man vor Ort zuhört
+  paragraphs:
+  - 'In Antananarivo bieten Kabaretts und Säle am Wochenende Konzerte an: Fragen Sie in Ihrem Hotel nach dem Programm. Sonntags finden Hira-Gasy-Aufführungen in den Vierteln und Dörfern des Hochlands statt. Im Norden spielen Bars und Viertelfeste Salegy bis spät in die Nacht.'
+  - 'Auf Märkten werden USB-Sticks und CDs mit lokaler Musik verkauft. Fragen Sie Ihren Fahrer nach seinen Lieblingsliedern: oft der beste Anfang einer Playlist.'
+tips:
+- kind: bonplan
+  text: Suchen Sie vor der Reise ein paar Stücke von Jaojoby, Damily, Rajery und Mahaleo heraus. Sie erkennen die Rhythmen schon auf der ersten Fahrt.
+- kind: avoid
+  text: Einen Straßenmusiker filmen, ohne ihm ein paar Ariary dazulassen.
+faq:
+- q: Was ist Salegy?
+  a: Der tanzbare Rhythmus Nordmadagaskars, schnell und im Dreiertakt, heute mit E-Gitarren gespielt. Eusèbe Jaojoby ist seine bekannteste Figur.
+- q: Was ist das Nationalinstrument Madagaskars?
+  a: Die Valiha, eine Bambusröhrenzither, rundum mit Saiten bespannt, mit leichtem, kristallklarem Klang.
+- q: Wo hört man in Madagaskar madagassische Musik?
+  a: In den Kabaretts von Antananarivo am Wochenende, bei Hira-Gasy-Aufführungen sonntags im Hochland und in Bars und auf Festen im Norden für Salegy.
+sources:
+- name: 'Wikipedia: Madagassische Musik (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Musique_malgache
+- name: 'Wikipedia: Valiha (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Valiha
+related:
+- culture/hira-gasy
+- culture/fetes
+- culture/morengy
+- destinations/diego-suarez

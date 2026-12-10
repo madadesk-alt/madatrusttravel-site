@@ -1,0 +1,83 @@
+template: article
+kicker: Kultur
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Kultur
+name: Geschichte in 10 Daten
+title: Die Geschichte Madagaskars in 10 Daten, von den ersten Seefahrern bis heute
+description: 'Von austronesischen Seefahrern zum Merina-Königreich, von der französischen Kolonialzeit zur Unabhängigkeit 1960 und den jüngsten Krisen: die Geschichte Madagaskars in zehn Daten.'
+intro: 'Ein wenig Geschichte verändert den Blick auf Madagaskar: der Rova über Tana, die Gräber, die Rolle des Französischen, die Feiertage im Kalender.'
+facts_title: Das Wichtigste
+facts:
+- label: Erste Bewohner
+  value: Seefahrer aus Südostasien im ersten Jahrtausend
+- label: Merina-Königreich
+  value: Hauptstadt Antananarivo Ende des 18. Jahrhunderts
+- label: Französische Kolonie
+  value: Von 1896 bis 1960
+- label: Unabhängigkeit
+  value: 26. Juni 1960, Nationalfeiertag
+sections:
+- heading: Zehn Daten zum Merken
+  photo: destinations/antananarivo
+  caption: Der Königinnenpalast im Rova von Antananarivo.
+  table:
+    head:
+    - Datum
+    - Was geschah
+    rows:
+    - - Erstes Jahrtausend
+      - Ankunft von Seefahrern aus Südostasien, zu denen Menschen aus Ostafrika stoßen
+    - - '1500'
+      - Der portugiesische Seefahrer Diogo Dias sichtet die Insel
+    - - Um 1794
+      - König Andrianampoinimerina macht Antananarivo zur Hauptstadt von Imerina
+    - - '1817'
+      - 'Vertrag mit Großbritannien: Radama I. wird als König von Madagaskar anerkannt'
+    - - '1869'
+      - Königin Ranavalona II. tritt zum Protestantismus über
+    - - '1896'
+      - Madagaskar wird französische Kolonie; die Monarchie wird im Jahr darauf abgeschafft
+    - - 29. März 1947
+      - Beginn des Aufstands gegen die Kolonialmacht, hart niedergeschlagen
+    - - 26. Juni 1960
+      - Unabhängigkeit Madagaskars
+    - - '1972'
+      - Volksaufstand und Sturz der Ersten Republik
+    - - '2025'
+      - Proteste im September und Machtwechsel im Oktober
+- heading: Von den Seefahrern zum Merina-Königreich
+  paragraphs:
+  - 'Madagaskar wurde spät besiedelt, im ersten Jahrtausend, von Seefahrern aus Südostasien in Auslegerbooten. Menschen aus Ostafrika sowie arabische und swahilische Händler kamen hinzu. Danach entstanden in mehreren Regionen Königreiche: die Sakalava im Westen, die Merina im Hochland.'
+  - Ende des 18. Jahrhunderts einte König Andrianampoinimerina Imerina und machte Antananarivo zur Hauptstadt. Sein Sohn Radama I. verbündete sich 1817 mit den Briten, öffnete das Land für Missionare und ließ Madagassisch in lateinischer Schrift schreiben. Seine Nachfolgerin Königin Ranavalona I. verfolgte die Christen. 1869 trat Ranavalona II. zum Protestantismus über, der Staatsreligion wurde.
+- heading: Die Kolonialzeit
+  paragraphs:
+  - Frankreich eroberte 1895 Antananarivo und machte Madagaskar 1896 zur Kolonie. Königin Ranavalona III. wurde ins Exil geschickt, die Monarchie 1897 abgeschafft. Zwangsarbeit und Steuern lasteten schwer auf der Bevölkerung.
+  - Am 29. März 1947 brach im Osten der Insel ein Aufstand aus. Die Niederschlagung forderte Zehntausende Tote. Der 29. März ist heute ein nationaler Gedenktag.
+- heading: Seit der Unabhängigkeit
+  paragraphs:
+  - Madagaskar wurde am 26. Juni 1960 unter Präsident Philibert Tsiranana unabhängig. 1972 stürzte eine große Protestbewegung sein Regime. Didier Ratsiraka führte das Land danach auf einen sozialistischen Kurs, von 1975 bis in die 1990er-Jahre.
+  - Seitdem erlebte das Land mehrere politische Krisen, vor allem 2002 und 2009. Ende September 2025 führten Proteste, ausgelöst durch Wut über Wasser- und Stromausfälle, im Oktober zur Absetzung von Präsident Andry Rajoelina und zur Machtübernahme durch Oberst Michael Randrianirina.
+tips:
+- kind: bonplan
+  text: 'Besuchen Sie den Rova von Antananarivo und den Königshügel von Ambohimanga, UNESCO-Welterbe: An einem Vormittag versteht man die Geschichte des Merina-Königreichs.'
+- kind: avoid
+  text: Aktuelle Politik mit Fremden direkt ansprechen. Hören Sie lieber zu, was Ihre Gesprächspartner von sich aus erzählen.
+faq:
+- q: Wann wurde Madagaskar unabhängig?
+  a: Am 26. Juni 1960. Dieses Datum ist der Nationalfeiertag.
+- q: War Madagaskar eine französische Kolonie?
+  a: Ja, von 1896 bis 1960. Frankreich schaffte die Merina-Monarchie 1897 ab.
+- q: Was geschah am 29. März 1947?
+  a: Im Osten der Insel brach ein Aufstand gegen die Kolonialmacht aus. Seine Niederschlagung forderte Zehntausende Tote. Der 29. März ist ein Gedenktag.
+sources:
+- name: 'Wikipedia: Geschichte Madagaskars (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Histoire_de_Madagascar
+- name: 'Unesco: Königshügel von Ambohimanga'
+  url: https://whc.unesco.org/fr/list/950
+related:
+- culture/peuples
+- culture/messes-chorales
+- destinations/antananarivo
+- culture/fetes

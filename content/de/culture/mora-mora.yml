@@ -1,0 +1,62 @@
+template: article
+kicker: Kultur
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Kultur
+name: Mora mora
+title: 'Mora mora: der Umgang mit der Zeit in Madagaskar'
+description: '„Mora mora“, langsam: was dieser Ausdruck über den Umgang mit der Zeit in Madagaskar, über Fihavanana und den Respekt vor Älteren sagt, und wie man mit diesem Rhythmus reist statt gegen ihn.'
+intro: 'Man hört es von den ersten Tagen an: „mora mora“, langsam, gemächlich. Eilige Reisende sehen darin manchmal eine Ausrede für Verspätungen. Vor allem ist es eine Lebensweise, die Beziehungen vor die Uhr und Geduld vor Effizienz stellt. Wer diesen Rhythmus versteht, reist viel angenehmer.'
+facts_title: Das Wichtigste
+facts:
+- label: Mora mora
+  value: Langsam, gemächlich
+- label: Fihavanana
+  value: Das Band der Solidarität zwischen Verwandten, Nachbarn und Dorf
+- label: In der Praxis
+  value: Ungefähre Zeitangaben, lange Gespräche
+- label: Der Schlüssel
+  value: Puffer einplanen und nie die Ruhe verlieren
+sections:
+- heading: Eine Lebensweise
+  photo: culture/zebu
+  caption: Hirten treiben ihre Zebus bei Ambalavao, Schritt für Schritt.
+  paragraphs:
+  - Mora mora heißt nicht Faulheit. In einem Land mit langen Straßen, unberechenbarem Wetter und knappen Mitteln ist Langsamkeit oft der sicherste Weg anzukommen. Ein Taxi-brousse fährt los, wenn es voll ist, ein Essen wird gekocht, wenn das Feuer bereit ist, eine Versammlung beginnt, wenn alle da sind.
+  - Dieser Rhythmus zeigt sich auch in der Sprache. Ein Termin „um 9 Uhr“ kann „irgendwann am Vormittag“ bedeuten. Eine Antwort, die mit „mbola“, noch, beginnt, heißt oft, dass es nicht sofort geschieht.
+- heading: Fihavanana und Beziehungen
+  paragraphs:
+  - 'Die madagassische Kultur beruht auf Fihavanana, dem Band zwischen Familie, Nachbarn und Dorf. Es geht vielem vor, auch dem Zeitplan. Man nimmt sich Zeit zu grüßen, nach Neuigkeiten zu fragen, zuzuhören. Offener Streit ist verpönt: Man weicht lieber aus, mildert ab, wartet.'
+  - Auch der Respekt vor Älteren und Ahnen zählt. Eine wichtige Entscheidung fällt oft in der Familie, nach Reden, den Kabary, in denen jeder der Reihe nach spricht. Das braucht Zeit.
+- heading: Mit diesem Rhythmus reisen
+  paragraphs:
+  - Planen Sie in jeden Tag Puffer ein und ab und zu einen freien Tag. Verzögert sich eine Abfahrt, plaudern Sie mit dem Fahrer oder beobachten Sie den Markt. Reisende, die ruhig bleiben, erreichen fast immer mehr, und schneller, als diejenigen, die sich aufregen.
+  - Wer laut wird oder Ungeduld zeigt, verliert das Gesicht, und das Gegenüber ebenso. Ein Lächeln, eine sanft gestellte Frage und etwas Geduld lösen die meisten Situationen.
+  bullets:
+  - Fahrzeiten großzügig schätzen, nie knapp.
+  - Erst grüßen, dann um etwas bitten.
+  - Eine Frage ohne klare Antwort anders formulieren.
+  - Ruhig bleiben, immer.
+tips:
+- kind: bonplan
+  text: Zieht sich eine Abfahrt hin, bitten Sie Ihren Fahrer, Ihnen drei Wörter Madagassisch beizubringen. Die Zeit vergeht schneller, und Sie fahren mit einem neuen Freund weiter.
+- kind: avoid
+  text: Einen knappen Anschluss, einen Flug oder einen wichtigen Termin direkt nach einer langen Fahrt einplanen.
+faq:
+- q: Was bedeutet „mora mora“?
+  a: Langsam, gemächlich. Der Ausdruck fasst einen Umgang mit der Zeit zusammen, bei dem Beziehungen und Vorsicht vor der Uhr kommen.
+- q: Was ist Fihavanana?
+  a: Das Band der Solidarität und des guten Einvernehmens zwischen Familie, Nachbarn und Dorf. Es ist einer der zentralen Werte der madagassischen Kultur.
+- q: Wie geht man in Madagaskar mit Verspätungen um?
+  a: Indem man Puffer in die Reiseroute einplant, ruhig bleibt und die Wartezeit für Gespräche nutzt. Ärger macht die Sache fast immer schlimmer.
+sources:
+- name: 'Wikipedia: Fihavanana (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Fihavanana
+- name: 'Wikipedia: Kultur Madagaskars (auf Französisch)'
+  url: https://fr.wikipedia.org/wiki/Culture_de_Madagascar
+related:
+- culture/kabary
+- culture/fady
+- preparer/temps-de-trajet
+- preparer/taxi-brousse
