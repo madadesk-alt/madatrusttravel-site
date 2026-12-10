@@ -1,0 +1,164 @@
+template: choice
+name: Viaggiare senza agenzia?
+headline: Viaggiare senza agenzia?
+title: Madagascar senza agenzia? Agenzia locale, agenzia in Europa o viaggio fai da te
+description: 'Agenzia in Europa, agenzia locale in Madagascar o viaggio fai da te: vantaggi, limiti, tutela, prezzo e un test rapido per capire quale formula fa per voi.'
+kicker: Scegliere bene
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: Si può organizzare tutto da soli, prenotare con un'agenzia locale o passare da un'agenzia in Europa. Funzionano tutte e tre, ma prezzo, tutela e comfort non sono gli stessi. Ecco l'essenziale in due minuti, e un test per capire cosa fa per voi.
+options_title: Tre modi di viaggiare
+labels:
+  pros: I vantaggi
+  cons: I limiti
+  meters: In sintesi
+options:
+- id: agence-europe
+  name: Agenzia in Europa
+  for: Per chi vuole un interlocutore vicino a casa e la tutela più forte.
+  pros:
+  - Un consulente vicino a casa.
+  - Se l'agenzia è stabilita nell'Unione europea e vende un pacchetto, il diritto europeo vi tutela, anche in caso di suo fallimento.
+  cons:
+  - 'Di solito la formula più cara: lavora a sua volta con un''agenzia locale.'
+  meters:
+  - level: 3
+    label: Tutela legale
+  - level: 3
+    label: Prezzo
+  - level: 1
+    label: Libertà sul posto
+- id: agence-locale
+  name: Agenzia locale
+  for: Per chi vuole un tour su misura, organizzato da persone che vivono sul posto.
+  pros:
+  - Spesso meno cara, senza intermediari.
+  - Persone che conoscono da vicino strade, autisti e hotel.
+  - Più flessibilità durante il viaggio.
+  cons:
+  - Meno tutela legale che in Europa. Verificate la licenza del Ministero del Turismo e le recensioni.
+  meters:
+  - level: 2
+    label: Tutela legale
+  - level: 2
+    label: Prezzo
+  - level: 2
+    label: Libertà sul posto
+- id: autonomie
+  name: Fai da te
+  for: Per chi ha tempo, parla un po' di francese e ama l'imprevisto.
+  pros:
+  - 'Il budget più basso: taxi-brousse, piccoli hotel, gargote.'
+  - Libertà totale.
+  cons:
+  - Tutto richiede più tempo.
+  - Le autorità francesi sconsigliano di andare da soli, senza agenzia, nelle regioni isolate.
+  meters:
+  - level: 1
+    label: Tutela legale
+  - level: 1
+    label: Prezzo
+  - level: 3
+    label: Libertà sul posto
+quiz:
+  title: Fate il test
+  subtitle: Sei domande, trenta secondi
+  label_yes: Sì
+  label_no: 'No'
+  empty: 'Rispondete alle sei domande: la formula più adatta a voi comparirà qui e sarà evidenziata più in alto.'
+  partial: 'Ancora uno sforzo: %n risposte su %t.'
+  questions:
+  - text: Avete meno di tre settimane sul posto?
+    w_yes:
+    - 1
+    - 2
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: Volete andare nell'ovest, nel sud o in parchi isolati?
+    w_yes:
+    - 1
+    - 1
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: Parlate un po' di francese e l'imprevisto non vi spaventa?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: Il vostro budget è più stretto del vostro tempo?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: Volete la tutela legale più forte, per un viaggio in famiglia o di nozze per esempio?
+    w_yes:
+    - 3
+    - 0
+    - 0
+    w_no:
+    - 0
+    - 1
+    - 1
+  - text: Vi piace parlare direttamente con chi organizza il viaggio sul posto?
+    w_yes:
+    - 0
+    - 2
+    - 1
+    w_no:
+    - 1
+    - 0
+    - 0
+  results:
+  - title: Fa per voi un'agenzia in Europa
+    text: 'Privilegiate la tranquillità e la tutela. Verificate che l''agenzia sia stabilita nell''Unione europea e che vi venda un pacchetto: è questo che vi dà le garanzie del diritto europeo.'
+  - title: Fa per voi un'agenzia locale
+    text: Volete un tour su misura, ben organizzato, al giusto prezzo. Scegliete un'agenzia con licenza del Ministero del Turismo, chiedete più preventivi e leggete la nostra guida per pagare senza rischi.
+  - title: Fa per voi il viaggio fai da te
+    text: Avete tempo e gusto per l'avventura. Restate sui grandi assi, non guidate mai di notte e affidatevi a un'agenzia o a una guida per le regioni isolate.
+official:
+  title: Cosa dicono le autorità francesi
+  paragraphs:
+  - France Diplomatie sconsiglia di avventurarsi da soli, senza una struttura di tipo agenzia, nelle regioni isolate, e raccomanda i veicoli con autista e di non viaggiare di notte. Sui grandi assi come la RN7, molti viaggiatori partono comunque da soli, in taxi-brousse o in autobus.
+honest:
+  title: La nostra posizione, in tutta trasparenza
+  paragraphs:
+  - 'MadaTrust Travel mette in contatto i viaggiatori con agenzie locali autorizzate: abbiamo quindi interesse a che scegliate un''agenzia, e preferiamo dirlo. Se è la vostra scelta, confrontiamo gratuitamente più preventivi per voi. Poi pagate direttamente l''agenzia: MadaTrust Travel non tocca mai il denaro del vostro viaggio.'
+  cta: Chiedere il mio preventivo gratuito
+  links:
+  - page: preparer/payer-agence
+    label: Pagare un'agenzia locale
+  - page: preparer/taxi-brousse
+    label: Viaggiare in taxi-brousse
+  - page: preparer/voyager-seul
+    label: Viaggiare da soli
+faq:
+- q: Si può viaggiare in Madagascar senza agenzia?
+  a: Sì, soprattutto sulla RN7 e sui grandi assi, in taxi-brousse o in autobus. Servono tempo e flessibilità. Per le regioni isolate, le autorità francesi sconsigliano di partire da soli senza una struttura di tipo agenzia.
+- q: Un'agenzia locale costa meno?
+  a: Spesso sì. Un'agenzia in Europa lavora a sua volta con un'agenzia locale, e ogni intermediario ha un costo. Prenotando direttamente sul posto pagate meno intermediari, ma avete anche meno tutela legale.
+- q: Quale formula tutela meglio?
+  a: 'Un pacchetto acquistato da un organizzatore stabilito nell''Unione europea: risponde di tutti i servizi e deve essere garantito contro il fallimento. Con un''agenzia locale i ricorsi sono più difficili. Nel fai da te gestite da soli ogni servizio.'
+- q: MadaTrust Travel è un'agenzia?
+  a: No. MadaTrust Travel è un servizio gratuito di messa in contatto. Chiediamo e confrontiamo preventivi di agenzie locali autorizzate. Firmate e pagate direttamente l'agenzia scelta, che è responsabile del viaggio.
+sources:
+- name: 'France Diplomatie: consigli ai viaggiatori per il Madagascar (agenzie, regioni isolate, veicoli con autista; in francese)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'La tua Europa: pacchetti turistici e servizi turistici collegati'
+  url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_it.htm
+- name: 'L''Express de Madagascar via AllAfrica: la licenza C richiesta agli operatori turistici (novembre 2026, in francese)'
+  url: https://fr.allafrica.com/stories/202611190437.html
