@@ -2,7 +2,7 @@
 {% block content %}
 <section class="wrap pt-s">
 <nav class="crumbs" aria-label="{{ t.breadcrumb }}">
-{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} {{ '‹' if lang == 'ar' else '›' }} {% endfor %}<span aria-current="page">{{ page.name }}</span>
 </nav>
 <div class="article-head">
 <h1 class="article-title">{{ page.name }}</h1>

@@ -1,4 +1,4 @@
-{% set _locales = {'fr':'fr_FR','en':'en_GB','it':'it_IT','es':'es_ES','de':'de_DE','ja':'ja_JP'} %}
+{% set _locales = {'fr':'fr_FR','en':'en_GB','it':'it_IT','es':'es_ES','de':'de_DE','ja':'ja_JP','zh':'zh_CN','ru':'ru_RU','ar':'ar_AR'} %}
 {% set _ph = photos.get(key) or (photos.get(page.photo) if page.photo else None) %}
 {% set _img = config.site_url ~ ('/static/img/og/' ~ _ph.file ~ '.jpg' if _ph else '/static/logo-512.png') %}
 <meta property="og:site_name" content="MadaTrust Travel">

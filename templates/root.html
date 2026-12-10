@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MadaTrust Travel: practical guide to Madagascar in six languages</title>
-<meta name="description" content="Practical guide to Madagascar written in Madagascar: visas, health, seasons, budget, 38 destinations and itineraries. Free negotiated quotes from licensed local agencies. In French, English, Italian, Spanish, German and Japanese.">
+<title>MadaTrust Travel: practical guide to Madagascar in nine languages</title>
+<meta name="description" content="Practical guide to Madagascar written in Madagascar: visas, health, seasons, budget, 38 destinations and itineraries. Free negotiated quotes from licensed local agencies. In French, English, Italian, Spanish, German, Japanese, Chinese, Russian and Arabic.">
 {% if config.noindex %}
 <meta name="robots" content="noindex, nofollow">
 {% endif %}
@@ -22,9 +22,9 @@
 <meta property="og:description" content="Visas, health, seasons, budget, destinations and itineraries, checked on the ground. Free negotiated quotes from licensed local agencies.">
 <meta property="og:url" content="{{ config.site_url }}/">
 <meta property="og:image" content="{{ config.site_url }}/static/logo-512.png">
-{% set _org = {"@type": "Organization", "@id": config.site_url ~ "/#org", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "logo": config.site_url ~ "/static/logo-512.png", "email": "contact@madatrusttravel.com", "telephone": "+261320570603", "description": "Practical travel guide to Madagascar and free quote service with licensed local agencies.", "areaServed": {"@type": "Country", "name": "Madagascar"}, "address": {"@type": "PostalAddress", "addressCountry": "MG"}, "founder": {"@type": "Person", "name": "T. Ramp"}, "knowsLanguage": ["fr", "en", "it", "es", "de", "ja"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+261320570603", "email": "contact@madatrusttravel.com", "availableLanguage": ["French", "English"]}} %}
+{% set _org = {"@type": "Organization", "@id": config.site_url ~ "/#org", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "logo": config.site_url ~ "/static/logo-512.png", "email": "contact@madatrusttravel.com", "telephone": "+261320570603", "description": "Practical travel guide to Madagascar and free quote service with licensed local agencies.", "areaServed": {"@type": "Country", "name": "Madagascar"}, "address": {"@type": "PostalAddress", "addressCountry": "MG"}, "founder": {"@type": "Person", "name": "T. Ramp"}, "knowsLanguage": ["fr", "en", "it", "es", "de", "ja", "zh", "ru", "ar"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+261320570603", "email": "contact@madatrusttravel.com", "availableLanguage": ["French", "English"]}} %}
 {% if config.same_as %}{% set _ = _org.update({"sameAs": config.same_as}) %}{% endif %}
-{% set _site = {"@type": "WebSite", "@id": config.site_url ~ "/#website", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "inLanguage": ["fr", "en", "it", "es", "de", "ja"], "publisher": {"@id": config.site_url ~ "/#org"}} %}
+{% set _site = {"@type": "WebSite", "@id": config.site_url ~ "/#website", "name": "MadaTrust Travel", "url": config.site_url ~ "/", "inLanguage": ["fr", "en", "it", "es", "de", "ja", "zh", "ru", "ar"], "publisher": {"@id": config.site_url ~ "/#org"}} %}
 {% set _parts = [] %}
 {% for l in langs %}{% set _ = _parts.append({"@type": "WebPage", "name": root_pages[l.code].title, "url": config.site_url ~ "/" ~ l.code ~ "/", "inLanguage": l.code}) %}{% endfor %}
 {% set _home = {"@type": "WebPage", "@id": config.site_url ~ "/#webpage", "url": config.site_url ~ "/", "name": "MadaTrust Travel", "isPartOf": {"@id": config.site_url ~ "/#website"}, "about": {"@id": config.site_url ~ "/#org"}, "hasPart": _parts} %}

@@ -4,7 +4,7 @@
 {% block content %}
 <section class="wrap pt-s">
 <nav class="crumbs" aria-label="{{ t.breadcrumb }}">
-{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} › {% endfor %}<span aria-current="page">{{ page.name }}</span>
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} {{ '‹' if lang == 'ar' else '›' }} {% endfor %}<span aria-current="page">{{ page.name }}</span>
 </nav>
 {% set ph = photos.get(page.photo) if page.photo else None %}
 <div class="dest-hero itin-hero{{ ' has-photo' if ph }}">
@@ -24,7 +24,7 @@
 <ol class="days">
 {% for d in page.days %}
 <li class="day">
-<span class="day-num">{{ t.itin.day }} {{ d.days }}</span>
+<span class="day-num">{% if "{n}" in t.itin.day %}{{ t.itin.day | replace("{n}", d.days | string) }}{% else %}{{ t.itin.day }} {{ d.days }}{% endif %}</span>
 <div class="day-body">
 <p class="day-title">{% if d.page and link(lang, d.page) %}<a href="{{ link(lang, d.page) }}">{{ d.title }}</a>{% else %}{{ d.title }}{% endif %}</p>
 <p class="body-text">{{ d.text }}</p>
