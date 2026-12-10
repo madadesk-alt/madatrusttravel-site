@@ -1,0 +1,128 @@
+template: envies
+name: "أفكار للرحلة"
+title: "أفكار رحلات إلى مدغشقر حسب الاهتمام | MadaTrust"
+description: "الليمور والشواطئ والمشي والمناظر والثقافة والمغامرة والحيتان: أفضل أماكن مدغشقر لما تحب."
+kicker: "أفكار"
+breadcrumb:
+- name: "مدغشقر"
+  page: index
+intro: "اختر اهتمامًا ونعرض لك الوجهات الأنسب له. يمكنك الجمع بين عدة اهتمامات في رحلة واحدة."
+items:
+- name: "الليمور والحياة البرية"
+  text: "تعيش في مدغشقر أكثر من مئة نوع من الليمور لا توجد في أي مكان آخر. تمنحك هذه الغابات أفضل فرص لرؤيتها، نهارًا وليلًا."
+  photo: destinations/andasibe
+  dest:
+  - name: "أنداسيبي"
+    page: destinations/andasibe
+  - name: "رانومافانا"
+    page: destinations/ranomafana
+  - name: "بيرينتي"
+    page: destinations/berenty
+  - name: "أنكارافانتسيكا"
+    page: destinations/ankarafantsika
+  - name: "ماروجيجي"
+    page: destinations/marojejy
+- name: "الشواطئ والجزر"
+  text: "تسبح في بحيرات فيروزية وتمشي على جزر صغيرة برمال بيضاء. الشمال الغربي هو الأكثر شمسًا؛ والشرق أفضل من سبتمبر إلى ديسمبر."
+  photo: destinations/nosy-iranja
+  dest:
+  - name: "نوسي بي"
+    page: destinations/nosy-be
+  - name: "سانت ماري"
+    page: destinations/sainte-marie
+  - name: "نوسي إيرانجا"
+    page: destinations/nosy-iranja
+  - name: "توليار وإيفاتي"
+    page: destinations/tulear-ifaty
+  - name: "أناكاو ونوسي في"
+    page: destinations/anakao
+  - name: "فولبوانت وماهامبو"
+    page: destinations/foulpointe-mahambo
+- name: "المشي والرحلات الطويلة"
+  text: "من نزهات لنصف يوم إلى رحلات لعدة أيام مع التخييم. تتنوع التضاريس من غرانيت أندرينغيترا وحجر إيسالو الرملي إلى الغابة الجبلية في الشمال الشرقي."
+  photo: destinations/andringitra
+  dest:
+  - name: "أندرينغيترا وتسارانورو"
+    page: destinations/andringitra
+  - name: "إيسالو"
+    page: destinations/isalo
+  - name: "الماكاي"
+    page: destinations/makay
+  - name: "ماروجيجي"
+    page: destinations/marojejy
+  - name: "ماسوالا"
+    page: destinations/masoala
+- name: "مناظر استثنائية"
+  text: "تشكّل التسينغي غابات من الحجر، وتصطف أشجار الباوباب العملاقة على طرق الغرب الترابية، ونحتت التعرية أودية ومدرّجات حمراء."
+  photo: destinations/tsingy-de-bemaraha
+  dest:
+  - name: "تسينغي دي بيمارها"
+    page: destinations/tsingy-de-bemaraha
+  - name: "أنكارانا"
+    page: destinations/ankarana
+  - name: "موروندافا"
+    page: destinations/morondava
+  - name: "إيسالو"
+    page: destinations/isalo
+  - name: "ماهاجانغا"
+    page: destinations/mahajanga
+- name: "الثقافة والحرف"
+  text: "في الهضاب تزور القصور الملكية والأسواق، وتشاهد صنع ورق أنتيمورو والتطعيم الخشبي، وصولًا إلى قرى الزافيمانيري."
+  photo: destinations/ambositra
+  dest:
+  - name: "أنتاناناريفو"
+    page: destinations/antananarivo
+  - name: "أمبوسيترا وبلاد الزافيمانيري"
+    page: destinations/ambositra
+  - name: "أمبالافاو"
+    page: destinations/ambalavao
+  - name: "أنتسيرابي"
+    page: destinations/antsirabe
+  - name: "فيانارانتسوا"
+    page: destinations/fianarantsoa
+- name: "بعيدًا عن الطرق المطروقة"
+  text: "تنزل في نهر بقارب خشبي، أو تقود أيامًا بسيارة دفع رباعي، أو تمشي دون أن تلقى أحدًا. الراحة بسيطة، وكثيرًا في خيمة."
+  photo: destinations/tsiribihina
+  dest:
+  - name: "رحلة نهر تسيريبيهينا"
+    page: destinations/tsiribihina
+  - name: "الماكاي"
+    page: destinations/makay
+  - name: "كيريندي ميتيا وبيلو سور مير"
+    page: destinations/kirindy-mitea
+  - name: "بحيرة ألاوترا"
+    page: destinations/lac-alaotra
+  - name: "ماناكارا وقطار FCE"
+    page: destinations/manakara
+- name: "الحيتان"
+  text: "من يوليو إلى سبتمبر، تأتي الحيتان الحدباء لتلد قبالة الساحل الشرقي. إليك أين تشاهدها."
+  photo: destinations/sainte-marie
+  dest:
+  - name: "سانت ماري"
+    page: destinations/sainte-marie
+  - name: "ماروانتسيترا ونوسي مانغابي"
+    page: destinations/maroantsetra
+  - name: "ماسوالا"
+    page: destinations/masoala
+  - name: "توليار وإيفاتي"
+    page: destinations/tulear-ifaty
+- name: "نكهات ومزارع"
+  text: "الكاكاو والفانيليا والتوابل والخمر والشاي: زر المزارع وتذوّق من المصدر."
+  photo: destinations/ambanja
+  dest:
+  - name: "أمبانجا وسامبيرانو"
+    page: destinations/ambanja
+  - name: "سامبافا وساحل الفانيليا"
+    page: destinations/sambava
+  - name: "فيانارانتسوا"
+    page: destinations/fianarantsoa
+- name: "نزهات قرب تانا"
+  text: "ساعة إلى ثلاث ساعات بالسيارة تخرجك من العاصمة: غابة أو بحيرة أو مدينة ينابيع، مثالية في بداية رحلتك أو نهايتها."
+  photo: destinations/ampefy
+  dest:
+  - name: "أمبيفي وبحيرة إيتاسي"
+    page: destinations/ampefy
+  - name: "أنداسيبي"
+    page: destinations/andasibe
+  - name: "أنتسيرابي"
+    page: destinations/antsirabe

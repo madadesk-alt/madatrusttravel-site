@@ -1,0 +1,236 @@
+template: home
+title: "MadaTrust: الدليل العملي إلى مدغشقر"
+description: "التأشيرات والصحة والمواسم والميزانية والوجهات والمسارات في مدغشقر، بمعلومات تم التحقق منها ميدانيًا. عروض أسعار متفاوض عليها من وكالات محلية مرخّصة."
+
+hero:
+  kicker: "الدليل العملي إلى الجزيرة الحمراء"
+  title: "مدغشقر"
+  search_placeholder: "منطقة، منتزه، فكرة… (مثل: الحيتان، إيسالو)"
+  photo_note: "صورة حقيقية قريبًا: جادة الباوباب"
+
+top:
+  title: "10 تجارب لا تفوّتها"
+  subtitle: "من اختيار فريق التحرير"
+  items:
+    - title: "جادة الباوباب"
+      page: destinations/morondava
+      text: "عند الغروب، قرب موروندافا."
+    - title: "تسينغي دي بيمارها"
+      page: destinations/tsingy-de-bemaraha
+      text: "جسور من الحبال وغابات من الحجر."
+    - title: "الحيتان قبالة سانت ماري"
+      page: destinations/sainte-marie
+      text: "في موسمها، على الساحل الشرقي."
+    - title: "نداء الإندري"
+      page: destinations/andasibe
+      text: "عند الفجر، في غابة أنداسيبي."
+    - title: "الجزر حول نوسي بي"
+      page: destinations/nosy-be
+      text: "كومبا وتانيكيلي وإيرانجا."
+    - title: "أودية إيسالو"
+      page: destinations/isalo
+      text: "مشي وبرك طبيعية."
+    - title: "الطريق الوطني 7"
+      text: "الرحلة الكلاسيكية الكبرى، من تانا إلى توليار."
+    - title: "البحر الزمردي"
+      page: destinations/diego-suarez
+      text: "بحيرة فيروزية قبالة دييغو."
+    - title: "رانومافانا"
+      text: "غابة مطيرة وليمور."
+    - title: "أسواق تانا"
+      text: "أول تذوق للحياة الملغاشية."
+
+regions:
+  title: "الوجهات حسب المنطقة"
+  all_label: "كل الوجهات"
+  items:
+  - name: "الشمال"
+    places:
+    - name: "نوسي بي"
+      page: "destinations/nosy-be"
+    - name: "دييغو سواريز"
+      page: "destinations/diego-suarez"
+    - name: "أنكارانا"
+      page: "destinations/ankarana"
+    - name: "نوسي إيرانجا"
+      page: "destinations/nosy-iranja"
+    - name: "جبل العنبر"
+      page: "destinations/montagne-d-ambre"
+    - name: "أمبانجا وسامبيرانو"
+      page: "destinations/ambanja"
+    - name: "سامبافا وساحل الفانيليا"
+      page: "destinations/sambava"
+    - name: "ماروجيجي"
+      page: "destinations/marojejy"
+  - name: "الشمال الغربي"
+    places:
+    - name: "ماهاجانغا"
+      page: "destinations/mahajanga"
+    - name: "أنكارافانتسيكا"
+      page: "destinations/ankarafantsika"
+  - name: "الشرق"
+    places:
+    - name: "أنداسيبي"
+      page: "destinations/andasibe"
+    - name: "قناة بانغالان"
+      page: "destinations/canal-des-pangalanes"
+    - name: "سانت ماري"
+      page: "destinations/sainte-marie"
+    - name: "ماسوالا"
+      page: "destinations/masoala"
+    - name: "ماناكارا وقطار FCE"
+      page: "destinations/manakara"
+    - name: "تاماتاف"
+      page: "destinations/tamatave"
+    - name: "فولبوانت وماهامبو"
+      page: "destinations/foulpointe-mahambo"
+    - name: "ماروانتسيترا ونوسي مانغابي"
+      page: "destinations/maroantsetra"
+    - name: "بحيرة ألاوترا"
+      page: "destinations/lac-alaotra"
+  - name: "الغرب"
+    places:
+    - name: "موروندافا"
+      page: "destinations/morondava"
+    - name: "تسينغي دي بيمارها"
+      page: "destinations/tsingy-de-bemaraha"
+    - name: "الماكاي"
+      page: "destinations/makay"
+    - name: "رحلة نهر تسيريبيهينا"
+      page: "destinations/tsiribihina"
+    - name: "كيريندي ميتيا وبيلو سور مير"
+      page: "destinations/kirindy-mitea"
+  - name: "الهضاب"
+    places:
+    - name: "أنتاناناريفو"
+      page: "destinations/antananarivo"
+    - name: "أنتسيرابي"
+      page: "destinations/antsirabe"
+    - name: "رانومافانا"
+      page: "destinations/ranomafana"
+    - name: "أمبالافاو"
+      page: "destinations/ambalavao"
+    - name: "أمبيفي وبحيرة إيتاسي"
+      page: "destinations/ampefy"
+    - name: "أندرينغيترا وتسارانورو"
+      page: "destinations/andringitra"
+    - name: "أمبوسيترا وبلاد الزافيمانيري"
+      page: "destinations/ambositra"
+    - name: "فيانارانتسوا"
+      page: "destinations/fianarantsoa"
+    - name: "الطريق الوطني 7"
+      page: "itineraires/10-jours"
+  - name: "الجنوب"
+    places:
+    - name: "إيسالو"
+      page: "destinations/isalo"
+    - name: "توليار وإيفاتي"
+      page: "destinations/tulear-ifaty"
+    - name: "فور دوفان"
+      page: "destinations/fort-dauphin"
+    - name: "أناكاو ونوسي في"
+      page: "destinations/anakao"
+    - name: "بيرينتي"
+      page: "destinations/berenty"
+    - name: "زومبيتسي فوهيباسيا"
+      page: "destinations/zombitse"
+
+prep:
+  title: "قبل السفر"
+  items:
+    - title: "التأشيرات والدخول"
+      page: preparer/visa
+      verified: "[DATE]"
+    - title: "الصحة والملاريا"
+      page: preparer/sante
+      verified: "[DATE]"
+    - title: "أفضل وقت للزيارة"
+      page: preparer/meilleure-saison
+    - title: "الميزانية"
+      page: preparer/budget
+      verified: "[DATE]"
+    - title: "الطيران والتنقل"
+      page: preparer/transports
+    - title: "الأمان"
+      page: preparer/securite
+      verified: "[DATE]"
+
+favourites:
+  title: "أماكننا المفضلة"
+  items:
+    - name: "نوسي بي"
+      page: destinations/nosy-be
+      text: "الجزر المحيطة والغوص والغروب من جبل باسو. في المقابل: أكثر أماكن البلاد سياحية، بأسعار تناسب ذلك."
+    - name: "إيسالو"
+      page: destinations/isalo
+      text: "أودية وبرك طبيعية وليمور ذو ذيل حلقي على المسارات. انطلق مبكرًا: الحر وقلة الظل على الهضبة سرعان ما يشتدان."
+    - name: "سانت ماري"
+      page: destinations/sainte-marie
+      text: "الحيتان من يوليو إلى سبتمبر وجزيرة نات الخالية من السيارات. الطقس يتغير بسرعة، والوصول يتطلب رحلة جوية أو عبورًا بحريًا."
+    - name: "تسينغي دي بيمارها"
+      page: destinations/tsingy-de-bemaraha
+      text: "جسور معلّقة فوق غابة من القمم الكلسية. الوصول يتطلب يومًا طويلًا على الطريق الترابي، وفي موسم الجفاف فقط."
+    - name: "أنداسيبي"
+      page: destinations/andasibe
+      text: "غناء الإندري عند الفجر، على بُعد ساعات من تانا. توقّع المطر، ومسارات مزدحمة في الموسم المرتفع."
+    - name: "موروندافا"
+      page: destinations/morondava
+      text: "جادة الباوباب عند الشروق والغروب، وغابة كيريندي. وهي أيضًا نقطة الانطلاق المغبرة نحو التسينغي."
+
+discover:
+  title: "الثقافة والطبيعة والحرف"
+  subtitle: "ما تراه وما تعيشه وما تحمله معك"
+  blocks:
+    - title: "الثقافة"
+      text: "العادات التي تشكّل الحياة العائلية، من الخطوبة إلى القبور."
+      items:
+        - { page: culture/famadihana, size: 3 }
+        - { page: culture/vodiondry, size: 2 }
+        - { page: culture/circoncision, size: 2 }
+        - { page: culture/fady, size: 3 }
+        - { page: culture/kabary, size: 1 }
+        - { page: culture/hira-gasy, size: 2 }
+        - { page: culture/savika, size: 2 }
+        - { page: culture/fitampoha, size: 2 }
+        - { page: culture/zebu, size: 2 }
+        - { page: culture/tombeaux, size: 1 }
+        - { page: culture/cuisine, size: 3 }
+        - { page: culture/fetes, size: 2 }
+        - { page: culture/fruits, size: 1 }
+    - title: "الحيوانات والنباتات"
+      text: "حيوانات ونباتات لن تراها في أي مكان آخر، وأين تجدها."
+      items:
+        - { page: nature/lemuriens, size: 3 }
+        - { page: nature/baobabs, size: 3 }
+        - { page: nature/cameleons, size: 2 }
+        - { page: nature/baleines, size: 2 }
+        - { page: nature/fossa, size: 1 }
+        - { page: nature/ravinala, size: 1 }
+        - { page: nature/orchidees, size: 2 }
+        - { page: nature/aye-aye, size: 2 }
+        - { page: nature/especes-disparues, size: 2 }
+        - { page: nature/tortues, size: 1 }
+        - { page: nature/oiseaux, size: 1 }
+        - { page: nature/geckos-serpents, size: 2 }
+        - { page: nature/foret-epineuse, size: 2 }
+        - { page: nature/palmiers, size: 1 }
+        - { page: nature/orchidees-saison, size: 1 }
+        - { page: nature/plantes-medicinales, size: 2 }
+        - { page: nature/epices, size: 2 }
+    - title: "الحرف"
+      text: "ورش تستحق الزيارة، وما تصنعه، وما يمكنك حمله دون مشاكل في الجمارك."
+      items:
+        - { page: artisanat/papier-antemoro, size: 3 }
+        - { page: artisanat/bois-zafimaniry, size: 2 }
+        - { page: artisanat/soie, size: 2 }
+        - { page: artisanat/raphia, size: 1 }
+        - { page: artisanat/corne-de-zebu, size: 2 }
+        - { page: artisanat/metal-recycle, size: 1 }
+
+tips:
+  - kind: bonplan
+    text: "سافر في مايو ويونيو أو سبتمبر وأكتوبر بدلًا من يوليو وأغسطس: ما زال موسم الجفاف، لكن المنتزهات أهدأ والإقامة أسهل حجزًا، وبأسعار أفضل غالبًا. إن ركبت رحلة داخلية، فاحتفظ بيوم احتياطي قبل رحلة العودة: المواعيد تتغير كثيرًا."
+  - kind: avoid
+    text: "الاستهانة بمدة التنقل: الطرق بطيئة وبعض المسارات الترابية تصبح غير سالكة في موسم الأمطار. اترك هامشًا واسعًا بين المحطات وتجنّب القيادة الطويلة في اليوم السابق لرحلة جوية أو يومها."
+  - kind: fady
+    text: "الفادي محظورات محلية تختلف من قرية إلى أخرى: طعام، أو حركة، أو مكان مقدس لا يجوز دخوله. قبل زيارة موقع أو الاقتراب من قبر أو السباحة في بحيرة، اسأل مرشدك، واحترم الجواب حتى لو لم يكن أحد يراك."
