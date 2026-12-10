@@ -329,3 +329,28 @@ html[lang="ja"] .logo { font-family: 'Barlow Condensed', 'Arial Narrow', sans-se
 .region-block { scroll-margin-top: 90px; }
 .region-text { max-width: 760px; margin: -6px 0 18px; }
 .regions-all { margin-top: 18px; }
+
+/* Chinois, russe, arabe : polices système sans réduction de taille (les polices du site ne couvrent que le latin) */
+html:lang(ru) { --cond: 'Roboto Condensed', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; --serif: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+html:lang(zh) { --cond: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', sans-serif; --serif: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', sans-serif; }
+html:lang(ar) { --cond: 'Segoe UI', 'Noto Sans Arabic', 'Geeza Pro', Tahoma, Arial, sans-serif; --serif: 'Segoe UI', 'Noto Sans Arabic', 'Geeza Pro', Tahoma, Arial, sans-serif; }
+html:lang(ar) * { letter-spacing: 0 !important; }
+html:lang(ar) body { line-height: 1.75; }
+html:lang(zh) h1, html:lang(zh) h2, html:lang(ar) h1, html:lang(ar) h2 { line-height: 1.25; }
+
+/* Arabe : lecture de droite à gauche */
+[dir=rtl] .tip ul, [dir=rtl] .bullets, [dir=rtl] .steps-list { padding-left: 0; padding-right: 20px; }
+[dir=rtl] .addr-text { padding-left: 0; padding-right: 48px; }
+@media (max-width: 600px) { [dir=rtl] .addr-text { padding-right: 0; } }
+[dir=rtl] .data th, [dir=rtl] .data td { text-align: right; }
+[dir=rtl] .photo-note-tr { right: auto; left: 16px; }
+[dir=rtl] .search-results { left: auto; right: 0; }
+[dir=rtl] .tip-owner { border-left: 0; border-right: 5px solid var(--forest, #1f3d2b); }
+[dir=rtl] .root-langs strong { margin-right: 0; margin-left: 8px; }
+[dir=rtl] .ph-credit { right: auto; left: 10px; }
+[dir=rtl] .gal-item[data-n]::after { left: auto; right: 8px; }
+[dir=rtl] .lb-prev { left: auto; right: 14px; }
+[dir=rtl] .lb-next { right: auto; left: 14px; }
+[dir=rtl] .flag, [dir=rtl] .ph-credit, [dir=rtl] .lb-close { direction: ltr; }
+[dir=rtl] .skip, [dir=rtl] .hp { left: auto; right: -9999px; }
+[dir=rtl] .skip:focus { right: 12px; }

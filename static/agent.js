@@ -3,7 +3,7 @@
 (function () {
   var mc = navigator.modelContext;
   if (!mc || typeof mc.registerTool !== "function") return;
-  var langs = ["fr", "en", "it", "es", "de", "ja"];
+  var langs = ["fr", "en", "it", "es", "de", "ja", "zh", "ru", "ar"];
   var current = (document.documentElement.lang || "en").slice(0, 2);
   if (langs.indexOf(current) === -1) current = "en";
   function norm(s) { return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
