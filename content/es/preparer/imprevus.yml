@@ -1,0 +1,61 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Huelgas, cortes, escasez
+title: 'Imprevistos en Madagascar: manifestaciones, cortes de luz, escasez de combustible'
+description: 'Manifestaciones, cortes rotativos, cortes de agua, escasez de combustible, cajeros vacíos: cómo viajar por Madagascar cuando llega lo imprevisto y cómo prepararse.'
+intro: 'En Madagascar, un programa bien engrasado puede descarrilar por motivos que nada tienen que ver con el clima: un corte de luz que dura toda la noche, una gasolinera sin gasóleo, una manifestación que bloquea el centro de Tana. Nada de esto impide viajar. Basta con tener margen y algunas reservas.'
+facts_title: Lo esencial
+facts:
+- label: Electricidad
+  value: Cortes rotativos frecuentes en las grandes ciudades
+- label: Agua
+  value: Cortes frecuentes en Tana, el hotel suele tener reserva
+- label: Manifestaciones
+  value: Mantenerse al margen
+- label: Tener siempre
+  value: Efectivo, una batería cargada, un día de margen
+sections:
+- heading: Manifestaciones y clima político
+  photo: destinations/tamatave
+  caption: Tamatave, una de las grandes ciudades afectadas por los cortes rotativos.
+  paragraphs:
+  - A finales de septiembre de 2025, unas manifestaciones nacidas del enfado por los cortes de agua y luz condujeron a un cambio de régimen. La calma ha vuelto a Tana y a las provincias, pero aún pueden producirse concentraciones, sobre todo en torno a los aniversarios.
+  - 'Manténgase alejado de cualquier concentración, aunque sea pacífica, y siga los consejos de su hotel o su guía. Las manifestaciones se concentran en general en el centro de Antananarivo, en torno a la plaza del 13 de Mayo: a menudo basta con un rodeo.'
+- heading: Cortes rotativos y cortes de agua
+  paragraphs:
+  - La Jirama, la compañía nacional de agua y electricidad, organiza con regularidad cortes rotativos de unas horas en Antananarivo, Tamatave o Diego-Suarez. La situación mejoró en 2026, pero los cortes continúan, sobre todo en la estación seca, cuando a los embalses les falta agua.
+  - Los buenos hoteles tienen generador y reserva de agua, los pequeños no siempre. Tenga una linterna frontal a mano, cárguelo todo en cuanto pueda y no se extrañe si una noche la ducha sale fría.
+- heading: Combustible y transporte
+  paragraphs:
+  - 'A veces las gasolineras se quedan sin combustible, en general durante unos días. Los taxis-brousse salen entonces con menos frecuencia y suben sus precios. Con conductor, la cuestión se resuelve antes: conoce las gasolineras fiables y llena el depósito cuando puede.'
+  - Las huelgas afectan a veces al transporte o a la administración. Suelen anunciarse con antelación en la prensa local. Su agencia o su hotel le avisarán.
+- heading: Dinero y cajeros
+  paragraphs:
+  - En un corte de luz o de red, cajeros y terminales de pago se detienen. Fuera de las grandes ciudades ya son escasos. Lleve siempre en efectivo lo necesario para dos o tres días, repartido en varios bolsillos y bolsas.
+tips:
+- kind: bonplan
+  text: 'Lea cada mañana los titulares de L''Express de Madagascar o Midi Madagasikara: en dos minutos sabrá si se anuncia una manifestación, una huelga o un corte.'
+- kind: avoid
+  text: Prever una etapa larga por carretera la víspera de un vuelo internacional. Un control, una falta de combustible o un atasco basta para desbaratarlo todo.
+faq:
+- q: ¿Es seguro viajar a Madagascar después de las manifestaciones de 2025?
+  a: Según las autoridades francesas, la calma ha vuelto a Tana y a las provincias; aconsejan mantenerse informado y evitar las concentraciones. Los circuitos turísticos funcionan con normalidad.
+- q: ¿Son frecuentes los cortes de luz?
+  a: Sí, en las grandes ciudades, en forma de cortes rotativos de unas horas. Los buenos hoteles tienen generador. Lleve linterna frontal y batería externa.
+- q: ¿Qué hacer si falta combustible?
+  a: 'Con conductor, deje que se organice: conoce las gasolineras. En taxi-brousse, espere salidas más escasas y caras, y guarde un día de margen.'
+sources:
+- name: 'L''Express de Madagascar vía AllAfrica: la Jirama emprende varias obras (noviembre de 2026)'
+  url: https://fr.allafrica.com/stories/202611070094.html
+- name: 'France Diplomatie: Madagascar, consejos a los viajeros (situación de seguridad)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/securite
+- preparer/argent
+- preparer/hotels
+- preparer/cyclone

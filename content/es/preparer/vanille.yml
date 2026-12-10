@@ -1,0 +1,62 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Comprar vainilla
+title: 'Comprar vainilla en Madagascar: calidad, precio, conservación y aduana'
+description: Cómo reconocer una buena vaina de vainilla de Madagascar, dónde comprarla, a qué precio desde la caída de las cotizaciones, cómo conservarla y traerla.
+intro: 'Madagascar produce lo esencial de la vainilla del mundo, y se encuentra en todas partes: en los mercados, en las tiendas de hotel, al borde de la carretera en la región de la Sava. No todas las vainas valen lo mismo. Unos gestos sencillos permiten irse con una vainilla flexible, perfumada y comprada a buen precio.'
+facts_title: Lo esencial
+facts:
+- label: Dónde comprar
+  value: En la Sava, cooperativas y preparadores; en otros lugares, tiendas serias
+- label: Una buena vaina
+  value: Flexible, brillante, marrón oscuro, muy perfumada
+- label: Precio
+  value: En fuerte bajada desde 2024
+- label: Aduana
+  value: Uso personal, límite indicado de 2 kg
+sections:
+- heading: Reconocer una buena vainilla
+  photo: destinations/sambava
+  caption: Sambava, en la Sava, la región de la vainilla.
+  paragraphs:
+  - 'Una buena vaina de vainilla negra, la calidad que se usa en cocina, es flexible: se dobla sin romperse y se enrolla en el dedo. Es marrón oscuro, casi negra, ligeramente aceitosa y brillante, de 14 a 20 centímetros. Su perfume se nota en cuanto se abre el paquete.'
+  - 'Desconfíe de las vainas secas y quebradizas, rojizas, sin olor: han envejecido o se han secado demasiado. Al contrario, una vainilla demasiado húmeda y pegajosa puede enmohecer en la maleta. Unos finos cristales blancos en la superficie, la escarcha, son vainillina: buena señal, que no hay que confundir con un moho algodonoso.'
+- heading: Dónde comprarla
+  paragraphs:
+  - En la región de la Sava, alrededor de Sambava, Antalaha y Andapa, se compra directamente a cooperativas y preparadores, a menudo tras ver la vainilla secarse al sol. Ahí la calidad es mejor y el dinero vuelve más a los productores.
+  - En otros lugares, compre en tiendas serias, tiendas gourmet o cooperativas, en paquete cerrado, al vacío o en tubo de cristal. En los mercados turísticos, abra el paquete y toque antes de pagar.
+- heading: El precio
+  paragraphs:
+  - 'Las cotizaciones de la vainilla han caído mucho desde 2024, tras años de precios muy altos. En junio de 2026, el Estado recompraba la vainilla negra a los operadores a unos 140.000 ariary el kilo. En las tiendas turísticas, el precio al por menor sigue siendo bastante más alto, y es normal: selección, embalaje, intermediarios.'
+  - 'Compare dos o tres vendedores antes de comprar. Un precio muy bajo suele esconder una vaina seca o pequeña. Un precio muy alto no garantiza la calidad: juzgue por la flexibilidad y el olor.'
+- heading: Conservar y traer
+  paragraphs:
+  - Guarde la vainilla en un tarro de cristal o una bolsa al vacío, en un lugar fresco y oscuro, nunca en la nevera, donde se seca y se endurece. Bien conservada, mantiene su perfume más de un año.
+  - En la aduana, la vainilla pasa sin problemas en cantidad razonable. Un documento oficial indica un límite de 2 kg por viajero. Guarde la factura.
+tips:
+- kind: bonplan
+  text: 'En la Sava, pida ver los talleres de preparación: se entiende por qué la vainilla exige meses de trabajo y se compra al productor.'
+- kind: avoid
+  text: Comprar vainas a granel sin tocarlas ni olerlas en un mercado muy turístico.
+faq:
+- q: ¿Cómo reconocer una buena vaina de vainilla?
+  a: Es flexible, marrón oscuro, brillante, de 14 a 20 cm y muy perfumada. Evite las vainas secas, rojizas y quebradizas.
+- q: ¿Dónde comprar la mejor vainilla de Madagascar?
+  a: En la región de la Sava, alrededor de Sambava, Antalaha y Andapa, a cooperativas y preparadores. En otros lugares, en tiendas serias, en paquete cerrado.
+- q: ¿Cómo conservar la vainilla?
+  a: En un tarro de cristal o una bolsa al vacío, en un lugar fresco y oscuro, no en la nevera.
+sources:
+- name: 'L''Express de Madagascar: el Estado prevé recomprar seiscientas toneladas de vainilla (junio de 2026, en francés)'
+  url: https://www.lexpress.mg/2026/06/produits-dexportation-letat-prevoit-le.html
+- name: 'Aviación civil de Madagascar vía la OACI: límites para viajeros (vainilla, productos vegetales)'
+  url: https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf
+related:
+- destinations/sambava
+- preparer/rapporter-douane
+- preparer/souvenirs
+- nature/orchidees

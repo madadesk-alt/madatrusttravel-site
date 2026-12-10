@@ -1,0 +1,64 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: ¿Qué idioma hablar?
+title: 'Qué idioma hablar en Madagascar: malgache, francés, inglés'
+description: 'El malgache se habla en todas partes, el francés en las ciudades y en el turismo, el inglés sobre todo en Nosy Be y con los guías: lo que hay que saber para hacerse entender en Madagascar.'
+intro: Todos los malgaches hablan la misma lengua, el malgache, de un extremo a otro de la isla, con acentos y palabras regionales. El francés sigue muy presente, herencia de la colonización y de la escuela, pero mucho menos en el campo que en la ciudad. El inglés avanza en el turismo.
+facts_title: Lo esencial
+facts:
+- label: Lengua nacional
+  value: El malgache, hablado por todos
+- label: Lenguas oficiales
+  value: El malgache y el francés
+- label: Francés
+  value: Corriente en la ciudad, en los hoteles y entre los guías
+- label: Inglés
+  value: Sobre todo en Nosy Be, en los grandes hoteles y con algunos guías
+sections:
+- heading: El malgache, la lengua de todos
+  photo: culture/kabary
+  caption: Un orador durante un espectáculo de kabary, el arte del discurso en malgache.
+  paragraphs:
+  - 'El malgache pertenece a la familia de las lenguas austronesias, como el indonesio o el tagalo: un recuerdo de los primeros habitantes llegados del Sudeste Asiático hace más de mil años. Se escribe con alfabeto latino desde principios del siglo XIX y se pronuncia más o menos como se escribe, salvo algunas vocales finales que se tragan.'
+  - La lengua estándar procede del habla merina de las Tierras Altas. En la costa los dialectos cambian mucho, pero todo el mundo se entiende.
+- heading: El francés, sobre todo en la ciudad
+  paragraphs:
+  - 'El francés es lengua oficial junto con el malgache. Se oye en la administración, los periódicos, los hoteles, los restaurantes y entre los guías. En Antananarivo mucha gente lo habla bien. En el campo, los adultos que fueron poco a la escuela apenas lo entienden: un gesto, una sonrisa y unas palabras de malgache bastan.'
+  - 'Hable despacio, con frases sencillas y sin alzar la voz. Los malgaches suelen ser demasiado educados para decir que no han entendido: compruébelo reformulando.'
+- heading: ¿Y el inglés?
+  paragraphs:
+  - El inglés fue lengua oficial de 2007 a 2010, pero sigue poco extendido. Se habla en los grandes hoteles, en Nosy Be y con muchos guías de parques, que trabajan con viajeros de todo el mundo. Si no habla francés, pida un guía anglófono al reservar.
+- heading: Las palabras que abren puertas
+  bullets:
+  - 'Salama: hola.'
+  - 'Manao ahoana: hola, ¿qué tal?'
+  - 'Misaotra: gracias. Misaotra betsaka: muchas gracias.'
+  - 'Azafady: por favor, perdón.'
+  - 'Tsara be: muy bien, muy bueno.'
+  - 'Veloma: adiós.'
+tips:
+- kind: bonplan
+  text: Aprenda a decir «misaotra» y «azafady» antes de llegar. Dichas con una sonrisa, transforman la acogida.
+- kind: avoid
+  text: Tomar un silencio por un sí. Si su interlocutor asiente sin responder, reformule la pregunta de otra manera.
+faq:
+- q: ¿Se habla francés en Madagascar?
+  a: Sí, en la ciudad, en los hoteles, los restaurantes y entre los guías. En el campo, mucho menos. El francés es lengua oficial junto con el malgache.
+- q: ¿Se puede viajar por Madagascar hablando inglés?
+  a: Sí, con un guía anglófono y en los hoteles turísticos. En la vida cotidiana, el inglés se habla poco.
+- q: ¿Cómo se dice gracias en malgache?
+  a: «Misaotra», pronunciado más o menos «misautr». «Misaotra betsaka» significa muchas gracias.
+sources:
+- name: 'Wikipedia: el malgache (en francés)'
+  url: https://fr.wikipedia.org/wiki/Malgache
+- name: 'Wikipedia: las lenguas de Madagascar (en francés)'
+  url: https://fr.wikipedia.org/wiki/Langues_%C3%A0_Madagascar
+related:
+- preparer/mots-malgaches
+- preparer/chauffeur-guide
+- culture/peuples

@@ -1,0 +1,109 @@
+template: article
+name: Los tiempos reales de trayecto
+title: 'Tiempos de trayecto en Madagascar: cuántas horas entre las grandes ciudades'
+description: 'Tana-Antsirabe, Fianarantsoa-Isalo, Morondava-Tsingy: los tiempos reales de carretera entre las grandes etapas de Madagascar, y por qué todo tarda más que en el mapa.'
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: 'En el mapa, Antananarivo y Antsirabe están a solo 170 kilómetros. En la carretera hacen falta cuatro horas. En Madagascar se cuenta en horas, nunca en kilómetros: carreteras estrechas, pueblos que atravesar, camiones, baches y puentes de un solo carril bajan la media por debajo de 50 km/h.'
+warning: Las autoridades francesas desaconsejan firmemente circular de noche. Organice cada etapa para llegar antes del anochecer, hacia las 18 h.
+facts_title: Lo esencial
+facts:
+- label: Media en carretera asfaltada
+  value: 40 a 50 km/h
+- label: En pista
+  value: 15 a 30 km/h, a veces menos
+- label: Por día
+  value: Seis horas de carretera como máximo, para tener tiempo en destino
+- label: Anochecer
+  value: Entre las 17.30 y las 18.30 según la estación
+sections:
+- heading: Por la RN7, de Tana a Tuléar
+  photo: preparer/securite
+  caption: 'Una carretera que cruza un pueblo: se pasa al paso.'
+  paragraphs:
+  - 'La RN7 es la carretera más recorrida por los viajeros y una de las mejor mantenidas. Une Antananarivo con Tuléar en casi 950 kilómetros. Poca gente la hace de un tirón: se para en Antsirabe, Ambositra, Fianarantsoa, Ranomafana y Ranohira, al pie del Isalo.'
+  table:
+    head:
+    - Trayecto
+    - Tiempo de carretera
+    - Observación
+    rows:
+    - - Tana - Antsirabe
+      - 4 horas
+      - Salir de Tana suele ser lento
+    - - Antsirabe - Ambositra
+      - 2 horas
+      - ''
+    - - Ambositra - Fianarantsoa
+      - 3 horas
+      - Carreteras de montaña
+    - - Fianarantsoa - Ranomafana
+      - 2 horas
+      - Desvío fuera de la RN7
+    - - Fianarantsoa - Ranohira (Isalo)
+      - 6 a 7 horas
+      - Conviene parar en Ambalavao
+    - - Ranohira - Tuléar
+      - 4 horas
+      - ''
+- heading: Hacia el Este y el Oeste
+  paragraphs:
+  - 'Hacia el Este, Tana-Andasibe lleva unas cuatro horas, y Tana-Tamatave una jornada entera, de nueve a diez horas, por una carretera muy cargada de camiones. Hacia el Oeste, Tana-Morondava son casi 700 kilómetros: cuente dos días, con una noche en Antsirabe o Miandrivazo, o tome el avión.'
+  - Para los Tsingy de Bemaraha, la pista de Morondava a Bekopaka lleva de ocho a diez horas, con dos transbordadores. Solo es practicable en estación seca, en general de mayo a noviembre.
+  table:
+    head:
+    - Trayecto
+    - Tiempo de carretera
+    - Observación
+    rows:
+    - - Tana - Andasibe
+      - 3 h 30 a 4 horas
+      - ''
+    - - Tana - Tamatave
+      - 9 a 10 horas
+      - Muchos camiones
+    - - Tana - Morondava
+      - 12 a 14 horas
+      - Mejor en dos días
+    - - Morondava - Bekopaka (Tsingy)
+      - 8 a 10 horas
+      - Pista, solo en estación seca
+    - - Tana - Majunga
+      - 10 a 12 horas
+      - ''
+    - - Diego-Suarez - Ankarana
+      - 2 horas
+      - ''
+- heading: Por qué todo tarda más
+  paragraphs:
+  - La carretera atraviesa pueblos sin parar, con sus mercados, sus niños, sus cebúes y sus carretas. Los camiones suben despacio las cuestas, y adelantar en una carretera de montaña exige paciencia. Un puente en obras, un control de la gendarmería o un pinchazo añaden enseguida una hora.
+  - En la estación de lluvias, de diciembre a marzo, las pistas se convierten en barro y algunas quedan impracticables. Un ciclón puede cortar una carretera nacional varios días. Deje siempre un día de margen antes de un vuelo internacional.
+- heading: Cuando el avión ahorra tiempo
+  paragraphs:
+  - Para Morondava, Fort-Dauphin, Diego-Suarez, Sainte-Marie o Nosy Be, el avión convierte dos días de carretera en una hora de vuelo. Los vuelos internos tienen sus retrasos, pero recorrer la RN7 por carretera y volver en avión desde Tuléar sigue siendo una fórmula que funciona bien.
+tips:
+- kind: bonplan
+  text: Salga temprano, hacia las 7 h. Evita los atascos de salida y llega con luz para instalarse.
+- kind: avoid
+  text: Prever más de seis horas de carretera al día varios días seguidos. Verá sobre todo el parabrisas.
+faq:
+- q: ¿Cuánto se tarda de Antananarivo a Antsirabe?
+  a: Unas cuatro horas para 170 kilómetros, a veces más si la salida de Tana está atascada.
+- q: ¿Cuántos días para recorrer la RN7 hasta Tuléar?
+  a: Al menos seis o siete días con las paradas habituales, Antsirabe, Ranomafana, el Isalo. En diez días el ritmo se vuelve agradable.
+- q: ¿Se puede ir a los Tsingy de Bemaraha todo el año?
+  a: No. La pista desde Morondava solo es practicable en estación seca, en general de mayo a noviembre, y el parque cierra en la estación de lluvias.
+sources:
+- name: 'France Diplomatie: Madagascar, consejos a los viajeros (carreteras, conducción nocturna)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'Wikipedia: la carretera nacional 7 de Madagascar (en francés)'
+  url: https://fr.wikipedia.org/wiki/Route_nationale_7_(Madagascar)
+related:
+- preparer/combien-de-jours
+- preparer/chauffeur-guide
+- preparer/vols-interieurs
+- preparer/transports

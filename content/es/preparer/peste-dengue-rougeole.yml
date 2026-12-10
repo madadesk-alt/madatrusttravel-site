@@ -1,0 +1,67 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Peste, dengue, sarampión
+title: 'Peste, dengue, sarampión y mpox en Madagascar: ¿qué riesgo hay para el viajero?'
+description: 'La peste sigue existiendo en Madagascar, el dengue y el chikunguña circulan en la costa y el sarampión causó una gran epidemia: lo que estas enfermedades suponen de verdad para un turista y cómo protegerse.'
+intro: Al preparar un viaje a Madagascar, enseguida aparece la palabra «peste». La enfermedad existe en la isla, cada año. Aun así, el riesgo para un viajero es muy bajo. El dengue y las demás enfermedades transmitidas por mosquitos piden más atención en el día a día.
+facts_title: Lo esencial
+facts:
+- label: Peste
+  value: Endémica, sobre todo en el campo de las Tierras Altas, de septiembre a abril
+- label: Dengue y chikunguña
+  value: Transmitidos de día por el mosquito tigre, sobre todo en ciudades y costa
+- label: Sarampión
+  value: Compruebe que su vacuna está al día
+- label: Teléfono sanitario
+  value: 115, para avisar de un caso sospechoso
+sections:
+- heading: 'La peste: real, pero lejos de los viajeros'
+  photo: img/rizieres-collines
+  caption: El campo de las Tierras Altas, donde la peste circula en la estación cálida.
+  paragraphs:
+  - Madagascar concentra cerca de tres cuartas partes de los casos de peste registrados en el mundo. La enfermedad vive en las ratas y pasa al ser humano a través de sus pulgas. Afecta sobre todo a las aldeas de las Tierras Altas durante la estación cálida y húmeda, en general de septiembre a abril. En 2026 se confirmaron de nuevo casos en las regiones de Analamanga, Haute Matsiatra y Amoron'i Mania.
+  - Los viajeros que duermen en hoteles y siguen un circuito clásico casi nunca se ven afectados. La gran excepción reciente fue 2017, cuando una epidemia de peste neumónica llegó a las ciudades y causó más de 200 muertos. No hay vacuna, pero la enfermedad se cura muy bien con antibióticos si se trata pronto, y el tratamiento es gratuito en todos los centros de salud del país.
+  bullets:
+  - 'Use repelente en piernas y tobillos: también protege de las pulgas.'
+  - No toque animales muertos, ratas u otros.
+  - Evite las aglomeraciones en una zona donde se anuncia una epidemia.
+  - Una fiebre alta en los días siguientes a una estancia en zona rural exige consultar rápido.
+- heading: Dengue, chikunguña y paludismo
+  paragraphs:
+  - 'El dengue y el chikunguña los transmite el mosquito tigre, que pica de día, sobre todo en las ciudades y en la costa. A principios de 2026 se confirmaron casos de chikunguña en Tamatave, Majunga y Antsirabe. No hay tratamiento específico: la única protección real es evitar las picaduras.'
+  - El paludismo lo transmite un mosquito que pica de noche. Sigue siendo la primera enfermedad que hay que tomar en serio en Madagascar, y su médico le dirá si necesita tratamiento preventivo para su itinerario.
+  bullets:
+  - Un repelente eficaz, renovado a menudo, de día y de noche.
+  - Ropa larga y clara al final del día.
+  - Mosquitera por la noche.
+  - 'Nada de aspirina ni ibuprofeno para la fiebre sin consejo médico: en caso de dengue aumentan el riesgo de hemorragia.'
+- heading: Sarampión y mpox
+  paragraphs:
+  - Madagascar sufrió una gran epidemia de sarampión a partir de 2018. Desde entonces se ha reforzado la vacunación, pero la enfermedad sigue circulando. Para un adulto, basta con comprobar que ha recibido dos dosis de vacuna.
+  - Desde finales de diciembre de 2025, el país afronta su primera epidemia de mpox. Se transmite por contacto estrecho, sobre todo piel con piel y relaciones sexuales, y afecta poco a los viajeros que evitan esos contactos. Infórmese de la situación antes de salir.
+tips:
+- kind: bonplan
+  text: 'Pida cita en una consulta de medicina del viajero de cuatro a seis semanas antes de salir: una sola visita resuelve vacunas, paludismo y botiquín.'
+- kind: avoid
+  text: Renunciar al viaje por la peste. Para un viajero el riesgo es muy bajo; las picaduras de mosquito merecen mucha más atención.
+faq:
+- q: ¿Es peligrosa la peste para un turista en Madagascar?
+  a: El riesgo es muy bajo. La enfermedad afecta sobre todo a aldeas de las Tierras Altas en la estación cálida, y se cura bien con antibióticos si se trata pronto. Un repelente y sentido común bastan.
+- q: ¿Hay vacuna contra la peste?
+  a: No, no hay vacuna disponible para los viajeros. La prevención pasa por protegerse de las pulgas y consultar rápido en caso de fiebre alta.
+- q: ¿Hay que vacunarse contra el sarampión antes de salir?
+  a: Compruebe simplemente que ha recibido dos dosis de vacuna contra el sarampión. Si no, póngase al día antes de salir.
+sources:
+- name: 'L''Express de Madagascar vía AllAfrica: la peste, el 75 % de los casos mundiales en el país (noviembre de 2026)'
+  url: https://fr.allafrica.com/stories/202611090643.html
+- name: 'Institut Pasteur: la peste en Madagascar y la estacionalidad de las epidemias (en francés)'
+  url: https://www.pasteur.fr/fr/en-ce-moment/nos-actualites/actualites/peste-madagascar-un-nouveau-modele-pour-comprendre-la-saisonnalite-des-epidemies
+related:
+- preparer/sante
+- preparer/petites-betes
+- preparer/valise

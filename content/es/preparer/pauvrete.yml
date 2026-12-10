@@ -1,0 +1,65 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Frente a la pobreza
+title: 'Frente a la pobreza en Madagascar: entender y actuar con acierto'
+description: Madagascar está entre los países más pobres del mundo. Cómo vivir ese choque en el viaje, qué gestos ayudan y cuáles hacen más mal que bien.
+intro: 'Madagascar es uno de los países más pobres del mundo. Según el Banco Mundial, unos dos de cada tres malgaches vivían por debajo del umbral internacional de pobreza en 2025. De viaje se ve enseguida: niños descalzos, casas de tierra, mendigos en las calles de Tana. Muchos viajeros se sienten incómodos, culpables o impotentes. Son reacciones normales, y hay formas acertadas de responder a ellas.'
+facts_title: Lo esencial
+facts:
+- label: Pobreza
+  value: 66,5 % de la población en 2025, según el Banco Mundial
+- label: El gesto que ayuda
+  value: Gastar localmente, al precio justo
+- label: Evitar
+  value: El dinero dado al azar, las fotos robadas
+- label: Tener presente
+  value: Pobreza no significa desdicha ni falta de dignidad
+sections:
+- heading: Lo que va a ver
+  photo: img/rizieres-collines
+  caption: Arrozales y colinas de las Tierras Altas.
+  paragraphs:
+  - 'En el campo, la mayoría de las familias vive del cultivo del arroz, la ganadería y la pesca, sin electricidad ni agua corriente. En la ciudad, muchos sobreviven con pequeños oficios: conductores de pousse-pousse, vendedores ambulantes, lavanderas. Hay más mendigos en Antananarivo que en ningún otro sitio.'
+  - 'También verá niños jugando, mercados animados, familias endomingadas el día de culto y una solidaridad muy fuerte. Los malgaches hablan de fihavanana, el vínculo que une a parientes, vecinos y aldea. Téngalo presente: estas familias no se reducen a su pobreza.'
+- heading: Los gestos que ayudan
+  paragraphs:
+  - 'El turismo da de vivir a decenas de miles de familias. Cada gasto local cuenta: un guía de parque, un conductor, una noche en un pequeño hotel, una comida en un hotely, un objeto comprado al artesano. Pague el precio justo, deje una propina correcta y regatee sin hundir el precio.'
+  - 'Si quiere dar más, elija una asociación local seria, preferiblemente recomendada por alguien que la conozca, y dé dinero en lugar de objetos comprados en Europa: ella sabe lo que falta, y comprar allí da trabajo a los comerciantes.'
+  bullets:
+  - Contratar guías y conductores locales.
+  - Dormir y comer en establecimientos regentados por malgaches.
+  - Comprar la artesanía directamente a los productores.
+  - Apoyar una asociación local cuyo trabajo se conozca.
+- heading: Lo que hace más mal que bien
+  paragraphs:
+  - Dar dinero o caramelos a los niños fomenta la mendicidad y el absentismo escolar. Fotografiar sin preguntar, sobre todo a una persona en situación difícil, la priva de su dignidad. Las visitas a orfanatos, a menudo propuestas a los viajeros, pueden mantener un sistema en el que se separa a niños de su familia para atraer donaciones.
+- heading: Vivir el choque
+  paragraphs:
+  - 'Los primeros días, sobre todo en Tana, pueden ser duros. Hable de ello con su guía: la mayoría estará encantada de explicar su país, sus dificultades y lo que cambia. Leer un poco de historia y actualidad malgache antes de salir también ayuda a entender lo que se ve, en lugar de solo padecerlo.'
+tips:
+- kind: bonplan
+  text: Pregunte a su guía por su familia, su pueblo, su oficio. Entenderá mejor el país, y la relación cambia de naturaleza.
+- kind: avoid
+  text: Visitar un orfanato como quien visita un monumento. Si quiere ayudar a niños, pase por una asociación reconocida que trabaje con las familias.
+faq:
+- q: ¿Es Madagascar un país pobre?
+  a: Sí, uno de los más pobres del mundo. Según el Banco Mundial, unos dos de cada tres habitantes vivían por debajo del umbral internacional de pobreza en 2025.
+- q: ¿Cómo ayudar cuando se viaja a Madagascar?
+  a: 'Gastando localmente, al precio justo: guías, conductores, hoteles y restaurantes regentados por malgaches, artesanía comprada a los productores. Para ir más lejos, una asociación local seria.'
+- q: ¿Hay que dar a los mendigos?
+  a: Es una elección personal. Evite dar a los niños y prefiera apoyar asociaciones que trabajen a largo plazo.
+sources:
+- name: 'Banco Mundial: Madagascar, panorama general'
+  url: https://www.banquemondiale.org/fr/country/madagascar/overview
+- name: 'Wikipedia: el fihavanana, valor de solidaridad malgache (en francés)'
+  url: https://fr.wikipedia.org/wiki/Fihavanana
+related:
+- preparer/donner-aux-enfants
+- preparer/volontariat
+- preparer/photographier
+- preparer/pourboires-marchandage

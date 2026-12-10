@@ -1,0 +1,63 @@
+template: article
+name: Dormir en casas locales
+title: 'Dormir en casa de una familia en Madagascar: estancias en aldeas y turismo solidario'
+description: Dónde y cómo alojarse con una familia en Madagascar, qué le espera en una casa de aldea, cuánto pagar y las normas de cortesía.
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: 'Dormir en casa de una familia, compartir el arroz de la cena y despertarse con el gallo en una aldea de las Tierras Altas: es posible en Madagascar, y esas noches suelen estar entre los recuerdos más fuertes del viaje. La comodidad es sencilla, la acogida generosa.'
+facts_title: Lo esencial
+facts:
+- label: Dónde
+  value: Sobre todo en las aldeas de las Tierras Altas y junto a los parques
+- label: Cómo
+  value: A través de un guía local, una agencia o una asociación de la aldea
+- label: Comodidad
+  value: 'Sencilla: ducha con cubo, retrete fuera, poca electricidad'
+- label: Respetar
+  value: Los fady, tabúes locales, y la hora de las comidas
+sections:
+- heading: Dónde alojarse con una familia
+  photo: preparer/budget
+  caption: Colinas y aldeas de las Tierras Altas alrededor de Fianarantsoa.
+  paragraphs:
+  - Las estancias con familias se encuentran sobre todo en las aldeas de las Tierras Altas, alrededor de Ambositra y de las aldeas zafimaniry, en la región de Ambalavao y cerca de algunos parques, donde las comunidades acogen a senderistas. En la costa, también reciben familias de pescadores, a menudo a través de un guía.
+  - 'No se llama a cualquier puerta. Pase por un guía local, una agencia o una asociación de la aldea: conocen a las familias que reciben, fijan un precio justo y avisan al jefe de la aldea, el fokontany, de su llegada. Así se asegura además de que el dinero llega a la familia.'
+- heading: Qué le espera
+  paragraphs:
+  - La casa suele ser de ladrillo o madera, de dos plantas en las Tierras Altas. Normalmente le dan la mejor habitación, con una cama o una esterilla. Se lava con un cubo, y el retrete es una caseta al fondo del patio. La electricidad, si la hay, se limita a una bombilla con panel solar.
+  - 'Se cena pronto, al anochecer: un gran plato de arroz con su acompañamiento, hojas verdes, alubias, a veces carne o pescado. Se come con cuchara, a menudo sentado en una esterilla. Pruebe de todo, aunque sea un poco: rechazar un plato puede ofender.'
+- heading: Las normas de cortesía
+  paragraphs:
+  - Cada región, a veces cada aldea, tiene sus fady, prohibiciones que pueden afectar a un alimento, un gesto, un lugar o un día. Pregunte a su guía qué evitar antes de llegar. No señale nunca una tumba con el dedo y pida siempre permiso antes de fotografiar a alguien.
+  - 'Llegue con un pequeño regalo útil para la familia: café, azúcar, cuadernos para los niños escolarizados. Pague el precio acordado al adulto que le recibe, nunca a los niños. Si se queda varios días, ofrezca su ayuda: majar el arroz o ir a por agua abre muchas conversaciones.'
+  bullets:
+  - Una linterna frontal y papel higiénico.
+  - Un saco de dormir ligero o un saco sábana de seda.
+  - Una mosquitera impregnada en la costa.
+  - 'Algunas palabras en malgache: misaotra, gracias, y veloma, adiós.'
+tips:
+- kind: bonplan
+  text: Aprenda a decir «Tsara be!», está muy bueno, en la primera comida. Su anfitriona lo recordará.
+- kind: avoid
+  text: Repartir caramelos o dinero a los niños de la aldea. Pase por los padres o la escuela, de acuerdo con su guía.
+faq:
+- q: ¿Se puede dormir en casa de una familia en Madagascar?
+  a: Sí, sobre todo en las aldeas de las Tierras Altas y cerca de algunos parques. Pase por un guía local, una agencia o una asociación de la aldea, que conocen a las familias y fijan un precio justo.
+- q: ¿Cuánto pagar por una noche en casa de una familia?
+  a: El precio se acuerda de antemano con el guía o la asociación, normalmente con comidas incluidas. Pague el importe acordado al adulto que le recibe y añada un pequeño regalo útil para la familia.
+- q: ¿Qué comodidad esperar?
+  a: 'Una comodidad sencilla: cama o esterilla, ducha con cubo, retrete fuera y poca o ninguna electricidad. La acogida lo compensa con creces.'
+sources:
+- name: 'Wikipedia: los zafimaniry y sus aldeas de las Tierras Altas (en francés)'
+  url: https://fr.wikipedia.org/wiki/Zafimaniry
+- name: 'France Diplomatie: Madagascar, consejos a los viajeros (regiones aisladas)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- culture/fady
+- preparer/mots-malgaches
+- preparer/hotels
+- artisanat/bois-zafimaniry

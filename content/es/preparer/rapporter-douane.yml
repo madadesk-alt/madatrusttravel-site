@@ -1,0 +1,66 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Lo que se puede traer
+title: Lo que se puede traer de Madagascar y lo que prohíbe la aduana
+description: 'Vainilla, especias, artesanía, piedras, madera, ron, efectivo: lo que la aduana malgache permite a la salida, los límites que conviene conocer y lo prohibido, como los animales, ciertas plantas y el palo de rosa.'
+intro: 'Vainilla, rafia, piedras pulidas, ron arreglado: las maletas se llenan rápido en Madagascar. La mayoría de las compras pasan la aduana sin problemas. Algunos productos tienen límite de cantidad, otros necesitan autorización y unos pocos están prohibidos. Aquí tiene las reglas reunidas.'
+warning: 'Está prohibido llevarse animales y plantas protegidos: lémures, tortugas, camaleones, orquídeas, pachypodiums, ni palo de rosa. Las incautaciones son frecuentes y las sanciones duras.'
+facts_title: Lo esencial
+facts:
+- label: Efectivo a la salida
+  value: 1.000 € como máximo sin certificado de cambio
+- label: Vainilla
+  value: Límite indicado de 2 kg por viajero
+- label: Piedras trabajadas
+  value: 250 g; por encima, autorización del Ministerio de Minas
+- label: Guardar
+  value: Todas las facturas y certificados
+sections:
+- heading: Lo que pasa sin problemas
+  photo: nature/epices
+  caption: 'Clavos de olor secos: las especias pasan la aduana sin dificultad.'
+  paragraphs:
+  - 'La artesanía corriente viaja sin dificultad: rafia, cestería, bordados, manteles, seda, papel antemoro, objetos de cuerno de cebú y de metal reciclado. También las especias, la pimienta salvaje, la pimienta rosa, el café y el chocolate, para uso personal.'
+  - Para los productos vegetales, un documento de la aviación civil malgache indica límites de 2 kg de vainilla y 1 kg de otros productos por viajero. Guarde las facturas, sobre todo de la vainilla, que a veces se controla.
+- heading: Lo que exige un papel
+  paragraphs:
+  - Los objetos de madera, incluso pequeños, pueden necesitar una autorización del servicio de Aguas y Bosques. Las tiendas serias la entregan con el objeto o saben obtenerla. Para una estatuilla o una bandeja, pídala al comprar.
+  - Las piedras preciosas y finas están reguladas por el Ministerio de Minas. Para un viajero, las cantidades permitidas sin trámites son pequeñas, del orden de 250 g de piedras trabajadas. Por encima, o para piedras brutas de valor, se necesita autorización y precinto. Pida siempre al vendedor una factura y un certificado de origen.
+- heading: Lo que está prohibido
+  bullets:
+  - 'Animales vivos o muertos y sus partes: lémures, tortugas y sus caparazones, camaleones, geckos, aves, conchas protegidas.'
+  - 'Plantas protegidas: orquídeas, pachypodiums, aloes, suculentas, semillas de baobab, salvo con permiso oficial.'
+  - El palo de rosa y el palisandro, cuya explotación está prohibida.
+  - Los objetos funerarios y sagrados, como los aloalo tomados de tumbas, y las antigüedades.
+  - El oro, salvo dentro de los límites fijados y con declaración.
+- heading: Efectivo y regreso a casa
+  paragraphs:
+  - Al salir de Madagascar solo puede llevar el equivalente de 1.000 € en efectivo, salvo que presente un certificado de cambio. La aduana reforzó los controles en 2026, en Ivato y en Nosy Be.
+  - 'Al llegar a la Unión Europea se aplican las normas de su país: 1 litro de alcohol fuerte por adulto, prohibición de plantas vivas y fruta fresca sin certificado y respeto del convenio CITES sobre especies protegidas. Un recuerdo prohibido puede ser incautado tanto a la salida como a la llegada.'
+tips:
+- kind: bonplan
+  text: Meta todas sus facturas en un mismo sobre, con los certificados de la madera y las piedras. En la aduana las saca en un segundo.
+- kind: avoid
+  text: Comprar un caparazón de tortuga, una concha rara o una orquídea «porque el vendedor dice que está permitido». No lo está.
+faq:
+- q: ¿Se puede traer vainilla de Madagascar?
+  a: Sí, para uso personal. Un documento oficial indica un límite de 2 kg por viajero. Guarde la factura.
+- q: ¿Hace falta un certificado para los objetos de madera?
+  a: 'A menudo, sí: los objetos de madera pueden requerir una autorización de Aguas y Bosques. Pídala a la tienda al comprar. El palo de rosa está prohibido.'
+- q: ¿Cuánto efectivo se puede sacar de Madagascar?
+  a: El equivalente de 1.000 € como máximo, salvo con un certificado de cambio expedido por un establecimiento autorizado.
+sources:
+- name: 'Aviación civil de Madagascar vía la OACI: normas de aduana, minas y control fitosanitario para viajeros'
+  url: https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf
+- name: 'L''Express de Madagascar vía AllAfrica: controles reforzados sobre divisas y oro (febrero de 2026)'
+  url: https://fr.allafrica.com/stories/202602260532.html
+related:
+- preparer/vanille
+- preparer/pierres-precieuses
+- preparer/souvenirs
+- preparer/derniere-nuit-tana

@@ -1,0 +1,64 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Baños e higiene en ruta
+title: 'Baños e higiene en la carretera en Madagascar: lo que nadie le cuenta'
+description: 'Baños turcos, paradas en plena naturaleza, fady, papel y gel hidroalcohólico: cómo apañarse con los baños y la higiene durante un circuito por Madagascar.'
+intro: 'Las guías hablan poco de ello, y sin embargo la pregunta surge desde el primer día de carretera: ¿dónde ir al baño entre dos ciudades? En Madagascar los baños públicos escasean, y los que hay suelen ser rudimentarios. Nada grave con un poco de organización y algunas costumbres que conviene conocer.'
+facts_title: Lo esencial
+facts:
+- label: En la carretera
+  value: En los hoteles, restaurantes y gasolineras donde se para
+- label: En plena naturaleza
+  value: Con discreción, lejos de tumbas y lugares sagrados
+- label: Tener siempre
+  value: Papel, gel hidroalcohólico, monedas
+- label: En los parques
+  value: Baños en la entrada, ninguno en los senderos
+sections:
+- heading: En la carretera
+  photo: preparer/transports
+  caption: En las pistas, las paradas suelen hacerse en plena naturaleza.
+  paragraphs:
+  - 'Los mejores baños son los de los hoteles y restaurantes donde para a comer. Su conductor conoce los sitios limpios de su ruta: dígale simplemente cuándo necesita parar, es una petición de lo más normal.'
+  - En las ciudades, algunos baños públicos cuestan unos cientos de ariary. Suelen ser turcos, sin papel, con un cubo de agua para la descarga. Lleve monedas y su propio papel.
+- heading: En plena naturaleza
+  paragraphs:
+  - Entre dos aldeas, la naturaleza suele ser la única solución, y todo el mundo lo sabe. Aléjese de la carretera, sea discreto y llévese el papel en una bolsita en lugar de dejarlo en el suelo.
+  - 'Cuidado con los fady, los tabúes locales. Algunos lugares son sagrados: tumbas, árboles o rocas donde se hacen ofrendas, orillas de ciertos ríos. Orinar cerca es una ofensa grave. Pregunte al conductor o al guía dónde ir: le indicará un sitio sin riesgo.'
+- heading: En los parques y las aldeas
+  paragraphs:
+  - Los parques nacionales tienen baños en la recepción y ninguno en los senderos. Pase antes de salir para una caminata de tres horas. En las aldeas, el baño es una caseta al fondo del patio, con un agujero. Una linterna frontal es útil de noche.
+- heading: El neceser que salva
+  bullets:
+  - Un rollo de papel higiénico en la mochila del día, protegido en una bolsa.
+  - Gel hidroalcohólico y unas toallitas.
+  - Bolsitas para llevarse los residuos.
+  - 'Productos de higiene femenina en cantidad suficiente: se encuentran en la ciudad, rara vez en el campo.'
+  - Para las mujeres, una falda larga o un pareo hace más discretas las paradas en plena naturaleza.
+tips:
+- kind: bonplan
+  text: Aproveche cada parada en un buen hotel o restaurante, aunque no tenga una necesidad urgente. La siguiente ocasión puede estar a tres horas de carretera.
+- kind: avoid
+  text: Apartarse cerca de una tumba, un árbol sagrado o un lugar de ofrendas. Pregunte siempre al guía.
+faq:
+- q: ¿Hay baños en la carretera en Madagascar?
+  a: Pocos. Se para en hoteles, restaurantes y algunas gasolineras. Entre dos ciudades, la naturaleza suele ser la única solución.
+- q: ¿Los baños públicos son de pago?
+  a: A menudo, por unos cientos de ariary. Son rudimentarios y rara vez tienen papel.
+- q: ¿Qué hay que evitar en plena naturaleza?
+  a: Los alrededores de tumbas, árboles sagrados y lugares de ofrendas, protegidos por fady. Pregunte al guía o al conductor dónde ir y llévese el papel.
+sources:
+- name: 'Wikipedia: los fady, tabúes de la cultura malgache (en francés)'
+  url: https://fr.wikipedia.org/wiki/Fady
+- name: 'France Diplomatie: Madagascar, consejos a los viajeros (higiene, salud)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- culture/fady
+- preparer/valise
+- preparer/temps-de-trajet
+- preparer/sante

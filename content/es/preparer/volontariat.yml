@@ -1,0 +1,62 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: 'Voluntariado: las trampas'
+title: 'Voluntariado y volunturismo en Madagascar: las trampas que evitar'
+description: 'Orfanatos, misiones cortas de pago, proyectos sin competencias: por qué el volunturismo puede perjudicar a Madagascar, y cómo implicarse de forma útil si se quiere ayudar.'
+intro: 'Ir dos semanas a Madagascar a construir una escuela u ocuparse de huérfanos: la idea atrae a muchos viajeros, y algunas agencias venden estas estancias muy caras. Este volunturismo, mezcla de viaje y voluntariado, parte de una buena intención. Mal planteado, sin embargo, hace más daño que bien.'
+facts_title: Lo esencial
+facts:
+- label: Huir de
+  value: Las estancias en orfanatos
+- label: Desconfiar de
+  value: Las misiones cortas de pago que no piden competencias
+- label: Útil
+  value: Competencias escasas, tiempo largo o una donación a una asociación local
+- label: La buena pregunta
+  value: ¿Podría un malgache hacer este trabajo, cobrando?
+sections:
+- heading: Por qué los orfanatos son un problema
+  photo: destinations/ambalavao
+  caption: Arrozales y macizos de granito cerca de Ambalavao.
+  paragraphs:
+  - En muchos países, varias investigaciones han mostrado que la mayoría de los niños que viven en orfanatos tienen al menos un progenitor. Cuando los voluntarios pagan por venir, un orfanato puede convertirse en una fuente de ingresos, y algunos centros mantienen a niños lejos de su familia para seguir atrayendo dinero.
+  - Los niños, por su parte, se encariñan con adultos que se marchan al cabo de quince días, una y otra vez. Los especialistas en protección de la infancia, entre ellos UNICEF, recomiendan no hacer voluntariado en orfanatos y apoyar en su lugar los programas que ayudan a las familias a quedarse con sus hijos.
+- heading: Las otras trampas
+  paragraphs:
+  - Construir un muro o repintar una escuela durante una semana a menudo quita el trabajo a un albañil o pintor local, al que se habría pagado por hacerlo, y mejor. Enseñar inglés quince días, sin formación ni seguimiento, deja poca huella en los alumnos.
+  - Desconfíe de los organismos que no piden ninguna competencia, cobran cuotas altas sin decir adónde va el dinero o proponen hacerse fotos con niños.
+  bullets:
+  - ¿Quién pidió este proyecto y quién lo dirige allí?
+  - ¿Qué parte de lo que pago va al proyecto?
+  - ¿Tengo una competencia que nadie tiene allí?
+  - ¿Qué pasa cuando me voy?
+- heading: Cómo ayudar de verdad
+  paragraphs:
+  - 'Si tiene una competencia escasa, médico, enfermero, ingeniero, docente formado, y tiempo, preferiblemente varios meses, asociaciones y ONG serias buscan perfiles como el suyo. Le pedirán títulos, formación y compromiso: es buena señal.'
+  - Si no, lo más útil suele ser un viaje bien hecho, con gastos locales y una donación regular a una asociación malgache cuyo trabajo conozca. Emplea a gente del país, que conoce el idioma y se queda cuando usted se va.
+tips:
+- kind: bonplan
+  text: Antes de comprometerse, pida hablar con antiguos voluntarios y con el equipo local, en malgache o en francés, no solo con la oficina en Europa.
+- kind: avoid
+  text: Pagar por pasar unos días en un orfanato o publicar fotos de niños conocidos en un proyecto.
+faq:
+- q: ¿Es buena idea hacer voluntariado en Madagascar?
+  a: Sí, si responde a una necesidad real, aporta una competencia escasa y dura mucho tiempo. Las misiones cortas de pago, sobre todo en orfanatos, a menudo hacen más daño que bien.
+- q: ¿Por qué evitar el voluntariado en orfanatos?
+  a: Porque la llegada de voluntarios que pagan puede empujar a los centros a mantener a niños lejos de su familia, y los niños sufren con las despedidas repetidas. Los especialistas en protección de la infancia lo desaconsejan.
+- q: ¿Cómo ayudar sin hacer voluntariado?
+  a: Viajando de forma responsable, gastando localmente y apoyando a una asociación malgache seria con una donación regular.
+sources:
+- name: 'Better Care Network: el voluntariado en orfanatos y la protección de la infancia'
+  url: https://bettercarenetwork.org/
+- name: 'Wikipedia: el volunturismo (en francés)'
+  url: https://fr.wikipedia.org/wiki/Volontourisme
+related:
+- preparer/pauvrete
+- preparer/donner-aux-enfants
+- preparer/chez-l-habitant

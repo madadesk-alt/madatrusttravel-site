@@ -1,0 +1,62 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Ron arreglado, THB, toaka gasy
+title: 'Ron arreglado, THB y toaka gasy: lo que hay que probar en Madagascar y lo que hay que evitar'
+description: 'El ron arreglado de Nosy Be, la cerveza THB, el vino de las Tierras Altas y el toaka gasy, el alcohol casero: lo que se bebe en Madagascar y por qué evitar las botellas sin etiqueta.'
+intro: 'No se sale de Madagascar sin probar un ron arreglado, ese ron en el que maceran vainilla, frutas o especias. La cerveza nacional, la THB, acompaña todas las comidas, y las Tierras Altas incluso producen vino. Una bebida exige prudencia: el toaka gasy, el aguardiente de caña destilado en casa, a veces peligroso.'
+warning: No beba nunca alcohol vendido sin etiqueta, en botella de plástico o por vasos al borde de la carretera. Una mala destilación puede contener metanol, un veneno que deja ciego y puede matar.
+facts_title: Lo esencial
+facts:
+- label: El clásico
+  value: El ron arreglado, en botella etiquetada
+- label: La cerveza
+  value: THB, la Three Horses Beer
+- label: Evitar
+  value: El toaka gasy sin etiqueta
+- label: De vuelta en la UE
+  value: 1 litro de alcohol fuerte por adulto sin aduana
+sections:
+- heading: El ron arreglado
+  photo: destinations/nosy-be
+  caption: Nosy Be, tierra de caña y de ron arreglado.
+  paragraphs:
+  - 'El ron arreglado es un ron blanco en el que se dejan macerar durante semanas frutas, especias o plantas: vainilla, jengibre, lichi, piña, combava, pimienta rosa. Cada hotel y cada bar de Nosy Be o Diego-Suarez tiene sus tarros alineados en la barra, y le darán a probar con gusto.'
+  - El ron procede sobre todo de destilerías del norte, en torno a Nosy Be y Ambanja, donde crece la caña. Compre sus botellas en tiendas, supermercados o a productores, con etiqueta y tapón precintado. Es un recuerdo estupendo, bien envuelto en la bodega.
+- heading: THB, vino y otras bebidas
+  paragraphs:
+  - 'La THB, por Three Horses Beer, es la cerveza que bebe todo el mundo, en botellas grandes de 65 cl para compartir. También hay otras cervezas locales e importadas. En las Tierras Altas, alrededor de Fianarantsoa y Ambalavao, unas fincas producen vino tinto, rosado o gris: una curiosidad que probar allí.'
+  - En la costa este, el betsabetsa es un zumo de caña fermentado que se sirve en las aldeas durante las fiestas. Se bebe con moderación, y solo si se lo ofrecen en un ambiente de confianza.
+- heading: El toaka gasy, mejor evitarlo
+  paragraphs:
+  - 'El toaka gasy, literalmente «alcohol malgache», es un ron de caña destilado de forma artesanal, a menudo sin autorización. Circula en botellas reutilizadas, muy fuerte y barato. El problema es la destilación: la primera parte que sale contiene mucho metanol. Si no se separa bien, el alcohol se vuelve tóxico.'
+  - 'En 1998, una intoxicación por metanol causó unos 200 muertos en el país, y los médicos malgaches siguen registrando hospitalizaciones ligadas a este alcohol. Si se lo ofrecen en una aldea, una negativa educada se acepta bien: diga que no bebe alcohol fuerte.'
+- heading: Llevarse alcohol
+  paragraphs:
+  - 'Para volver a la Unión Europea, cada viajero adulto puede llevar sin derechos 1 litro de alcohol de más de 22 grados, o 2 litros de menos de 22 grados. Los líquidos van en bodega: proteja las botellas entre la ropa o en una bolsa para botellas.'
+tips:
+- kind: bonplan
+  text: Pida probar varios rones arreglados antes de comprar. Los de vainilla y jengibre viajan bien y gustan a casi todo el mundo.
+- kind: avoid
+  text: Comprar alcohol en botella de plástico en el mercado o al borde de la carretera.
+faq:
+- q: ¿El ron arreglado es seguro?
+  a: Sí, si viene de una botella etiquetada, comprada en tienda, en el bar de un hotel o a un productor. El peligro está en los alcoholes caseros vendidos sin etiqueta.
+- q: ¿Qué es el toaka gasy?
+  a: Un aguardiente de caña destilado de forma artesanal, a menudo sin control. Mal destilado, puede contener metanol, que es tóxico. Mejor rechazarlo con educación.
+- q: ¿Cuánto ron se puede traer a España?
+  a: Un litro de alcohol de más de 22 grados por adulto, sin derechos de aduana, para la Unión Europea. Por encima hay que declararlo y pagar derechos.
+sources:
+- name: 'Newsmada: aumentan los problemas ligados al alcohol casero (junio de 2026, en francés)'
+  url: https://newsmada.com/2026/06/16/sante-publique-les-problemes-lies-a-lalcool-sont-en-hausse/
+- name: 'Wikipedia: intoxicaciones colectivas por metanol, entre ellas Madagascar en 1998 (en inglés)'
+  url: https://en.wikipedia.org/wiki/List_of_methanol_poisoning_incidents
+related:
+- culture/cuisine
+- preparer/rapporter-douane
+- preparer/souvenirs
+- destinations/nosy-be

@@ -1,0 +1,67 @@
+template: article
+name: 'Los hoteles: qué esperar'
+title: 'Los hoteles en Madagascar: agua caliente, electricidad, mosquitera, qué esperar según el presupuesto'
+description: 'Hoteles pequeños, hoteles confortables y lodges: lo que se encuentra en las habitaciones en Madagascar, agua caliente, cortes de luz, mosquitera, wifi, y cómo reservar.'
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: Una habitación de 20 € en Antsirabe y un lodge de 150 € junto a un parque tienen poco en común. Aun así, los dos pueden quedarse sin electricidad por la noche.
+facts_title: Lo esencial
+facts:
+- label: Habitación sencilla
+  value: 15 a 35 € la noche
+- label: Hotel confortable
+  value: 50 a 150 € la noche
+- label: Electricidad
+  value: Cortes frecuentes, incluso en la ciudad
+- label: Llevar
+  value: Linterna frontal, batería externa, una prenda de abrigo para las Tierras Altas
+sections:
+- heading: Los hoteles pequeños
+  photo: preparer/sante
+  caption: Una habitación sencilla con su mosquitera, lo habitual en la mayoría de los hoteles.
+  paragraphs:
+  - Entre 15 y 35 € la habitación, se aloja en un hotel casi siempre llevado por una familia. La habitación suele estar limpia, con mosquitera, ventilador en la costa y a veces ducha caliente gracias a un pequeño calentador eléctrico. Cuando se va la luz, se va también el agua caliente.
+  - 'A menudo hay wifi en recepción, lento fuera de las ciudades. El desayuno, café, pan, mantequilla y mermelada, rara vez está incluido: pregúntelo al reservar.'
+- heading: Los hoteles confortables y los lodges
+  paragraphs:
+  - 'Entre 50 y 150 € la noche, hay aire acondicionado en la costa, agua caliente de verdad, restaurante y a menudo piscina. Los lodges de los parques, como en Andasibe, Ranomafana o el Isalo, apuestan por el entorno: bungalós de madera o piedra, terraza sobre el bosque.'
+  - Cuanto más aislado está el lodge, más valiosa es la electricidad. Suele venir de un generador o de paneles solares, y solo a ciertas horas, en general por la noche. Cargue sus aparatos en cuanto vuelva la corriente.
+- heading: Cortes, frío y mosquitos
+  paragraphs:
+  - La compañía nacional Jirama hace con frecuencia deslastres, cortes rotativos, en las grandes ciudades, incluidas Antananarivo, Tamatave y Diego-Suarez. Los buenos hoteles tienen generador, los pequeños no siempre.
+  - 'En las Tierras Altas, en Antsirabe o Fianarantsoa, las noches de junio a agosto son frías y las habitaciones casi nunca tienen calefacción. Pida una manta más. En la costa, revise la mosquitera al llegar y avise si tiene agujeros: un trozo de cinta adhesiva basta.'
+  bullets:
+  - Una linterna frontal para los cortes de la noche.
+  - Una batería externa cargada en cada ocasión.
+  - Un forro polar y calcetines gruesos para las Tierras Altas.
+  - 'Tapones para los oídos: gallos, perros e iglesias madrugan.'
+- heading: Reservar y pagar
+  paragraphs:
+  - Los hoteles confortables se reservan en las grandes plataformas. Los pequeños responden más bien por teléfono, WhatsApp o correo. En temporada alta, de julio a septiembre y en Navidad, reserve con antelación las etapas clave, sobre todo cerca de los parques.
+  - En los hoteles pequeños se paga a menudo en ariary y en efectivo. Los más caros aceptan tarjeta, a veces con recargo. Pregúntelo antes de instalarse.
+tips:
+- kind: bonplan
+  text: Pida ver la habitación antes de pagar. Es normal en Madagascar, y dos habitaciones del mismo hotel pueden ser muy distintas.
+- kind: avoid
+  text: Contar con la tarjeta bancaria en los hoteles del interior. Lleve siempre efectivo para pagar una noche.
+faq:
+- q: ¿Hay agua caliente en los hoteles de Madagascar?
+  a: En la mayoría de los hoteles confortables, sí. En los pequeños viene de un calentador eléctrico y se corta durante los apagones. En algunos lodges aislados depende de las horas en que funciona el generador.
+- q: ¿Hay que llevar mosquitera?
+  a: 'No es imprescindible: la mayoría de los hoteles la tienen. Una mosquitera impregnada sigue siendo útil si duerme en casas locales o en acampada.'
+- q: ¿Tienen calefacción los hoteles de las Tierras Altas?
+  a: 'Casi nunca. De junio a agosto las noches son frías en Antsirabe o Fianarantsoa: pida una manta más y lleve ropa de abrigo.'
+sources:
+- name: 'L''Express de Madagascar vía AllAfrica: cortes rotativos en varias ciudades (julio de 2026)'
+  url: https://fr.allafrica.com/stories/202607020180.html
+- name: 'L''Express de Madagascar: la Jirama busca una salida (octubre de 2026)'
+  url: https://www.lexpress.mg/2026/10/energie-la-jirama-cherche-une-issue.html
+related:
+- preparer/chez-l-habitant
+- preparer/budget
+- preparer/valise
+- preparer/quand-reserver

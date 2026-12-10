@@ -1,0 +1,62 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Mayores, embarazo, movilidad reducida
+title: Madagascar para mayores, mujeres embarazadas y viajeros con movilidad reducida
+description: 'Carreteras agotadoras, calor, atención sanitaria limitada, paludismo: cómo adaptar un viaje a Madagascar si es mayor, está embarazada o tiene movilidad reducida.'
+intro: 'Madagascar no está reservado a jóvenes senderistas. Muchos viajeros de más de 70 años pasan allí estancias estupendas. Aun así, el país exige resistencia: muchas horas de carretera, calor, pocas instalaciones adaptadas, atención sanitaria limitada fuera de la capital. Con un itinerario adaptado, todo resulta más sencillo.'
+warning: Las autoridades sanitarias internacionales aconsejan a las embarazadas evitar las zonas de paludismo cuando sea posible. Hable con su médico antes de reservar.
+facts_title: Lo esencial
+facts:
+- label: Seguro
+  value: Con repatriación, imprescindible
+- label: Ritmo
+  value: Cuatro o cinco horas de carretera al día como máximo
+- label: Accesibilidad
+  value: Muy pocos hoteles y lugares adaptados
+- label: Atención sanitaria
+  value: Correcta en Tana, muy limitada en otros lugares
+sections:
+- heading: Para los mayores
+  photo: destinations/canal-des-pangalanes
+  caption: El canal de Pangalanes se descubre en barco, sin esfuerzo.
+  paragraphs:
+  - Lo más cansado son las carreteras. Un coche cómodo con conductor, etapas más cortas y dos noches en el mismo sitio cada dos o tres días hacen el viaje mucho más descansado. Uno o dos vuelos internos evitan largas jornadas de pista.
+  - 'En los parques, elija los circuitos cortos: en Andasibe, Ranomafana o la Montagne d''Ambre, los guías proponen recorridos de una a dos horas. El Isalo, los Tsingy o el Ankarana exigen más esfuerzo y buenas piernas. Diga su nivel al guía antes de salir: él se adapta.'
+- heading: Durante el embarazo
+  paragraphs:
+  - El paludismo es más grave durante el embarazo, y no todos los tratamientos preventivos son aptos para embarazadas. El dengue, el chikunguña y las carreteras con baches añaden riesgos. Las autoridades sanitarias aconsejan evitar las zonas de paludismo durante el embarazo si el viaje puede esperar.
+  - Si viaja de todos modos, hágalo con el acuerdo de su médico, elija una estancia sencilla cerca de Antananarivo o de un hospital y compruebe que su seguro cubre el embarazo y la repatriación.
+- heading: Con movilidad reducida
+  paragraphs:
+  - 'Las instalaciones adaptadas son escasas. Las aceras son altas o inexistentes, Tana es una ciudad de colinas y escaleras, y pocos hoteles tienen habitaciones adaptadas. En los vuelos internos se embarca a menudo a pie o por escalera: pida asistencia al reservar.'
+  - El viaje sigue siendo posible con una agencia que conozca sus necesidades. Elegirá hoteles a pie de calle, un vehículo adaptado y lugares de fácil acceso, como los paseos marítimos de Nosy Be o algunos senderos llanos cerca de los parques. Pida fotos de las habitaciones y los baños antes de confirmar.
+- heading: Salud y seguro
+  paragraphs:
+  - Fuera de Antananarivo, los hospitales suelen carecer de medios, y una evacuación a La Reunión o Europa cuesta muy cara. Un seguro de viaje con asistencia y repatriación es imprescindible. Lleve sus medicamentos en cantidad suficiente, con la receta, en el equipaje de cabina.
+tips:
+- kind: bonplan
+  text: 'Pida a la agencia un asiento delantero o un minibús con estribo: un detalle que alivia las rodillas durante cientos de kilómetros.'
+- kind: avoid
+  text: Encadenar varias jornadas largas de carretera. Más vale ver menos regiones y disfrutarlas.
+faq:
+- q: ¿Se puede ir a Madagascar a los 75 años?
+  a: Sí, muchos viajeros de esa edad lo hacen. Prevea un coche cómodo, etapas cortas, vuelos internos para las largas distancias y un buen seguro con repatriación.
+- q: ¿Se puede viajar a Madagascar embarazada?
+  a: Las autoridades sanitarias aconsejan evitar las zonas de paludismo durante el embarazo cuando sea posible. Si viaja, hágalo con el acuerdo de su médico y un seguro que cubra el embarazo.
+- q: ¿Es Madagascar accesible en silla de ruedas?
+  a: 'Es difícil pero posible con una agencia que conozca sus necesidades: hoteles a pie de calle, vehículo adaptado, lugares elegidos. Las instalaciones públicas adaptadas son escasas.'
+sources:
+- name: 'CDC: Madagascar, información sanitaria para viajeros (paludismo, embarazo)'
+  url: https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar
+- name: 'France Diplomatie: Madagascar, consejos a los viajeros (salud, centros médicos)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/sante
+- preparer/temps-de-trajet
+- preparer/chauffeur-guide
+- preparer/en-famille

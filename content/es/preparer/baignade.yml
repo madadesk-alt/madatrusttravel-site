@@ -1,0 +1,61 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Bañarse sin peligro
+title: 'Bañarse en Madagascar: playas seguras, tiburones, corrientes y erizos'
+description: Dónde bañarse sin riesgo en Madagascar, por qué evitar la costa este fuera de las lagunas y cómo protegerse de corrientes, erizos, peces piedra y bilharziosis.
+intro: Madagascar tiene más de 5.000 kilómetros de costa, pero no toda se presta al baño. En la costa este el océano es poderoso y los tiburones frecuentan sus aguas. En otros lugares, lagunas protegidas por el arrecife ofrecen un agua tranquila y cálida. Todo consiste en saber dónde pone los pies, y sobre qué.
+facts_title: Lo esencial
+facts:
+- label: Dónde bañarse
+  value: 'En lagunas protegidas por arrecife: Nosy Be, Ifaty, Anakao, Sainte-Marie, Foulpointe'
+- label: Evitar
+  value: El océano abierto de la costa este, incluida la playa de Tamatave
+- label: Agua dulce
+  value: 'Nada de baño en lagos y ríos: riesgo de bilharziosis'
+- label: Llevar
+  value: Escarpines
+sections:
+- heading: Lagunas sí, océano abierto no
+  photo: destinations/anakao
+  caption: 'La laguna de Anakao, protegida por el arrecife: agua tranquila para nadar.'
+  paragraphs:
+  - 'Los mejores baños están donde un arrecife de coral rompe el oleaje: alrededor de Nosy Be y sus islotes, en las lagunas de Ifaty y Anakao al suroeste, en Sainte-Marie por el lado de la laguna o en Foulpointe, al norte de Tamatave. El agua es tranquila, clara y cálida casi todo el año.'
+  - 'En la costa este, fuera de estas lagunas, el océano llega sin obstáculo. Las olas son fuertes, las corrientes arrastran mar adentro y hay tiburones. En Tamatave, la playa de la ciudad no es para nadar: cada año se registran ahogamientos. Si la gente del lugar no se baña, no se bañe.'
+- heading: Corrientes y mareas
+  paragraphs:
+  - En la costa oeste, en Morondava o Majunga, las mareas son fuertes y el mar puede retirarse varios cientos de metros. Infórmese de los horarios antes de salir a pie o en piragua.
+  - 'Si una corriente le arrastra, no nade contra ella. Nade en paralelo a la playa hasta salir de ella y luego vuelva a la orilla. Pocas playas están vigiladas: no nade nunca solo, ni después de beber.'
+- heading: Erizos, peces piedra y corales
+  paragraphs:
+  - Los fondos de las lagunas albergan erizos y, más raramente, peces piedra, posados en la arena y casi invisibles. Su picadura es muy dolorosa. Camine con escarpines y evite pisar rocas y corales, que además dañaría.
+  - Si le pica un pez piedra, meta el pie en agua lo más caliente posible sin quemarse y consulte. Con un erizo, retire las púas visibles y desinfecte.
+- heading: 'Lagos y ríos: prudencia'
+  paragraphs:
+  - La bilharziosis, una enfermedad causada por un pequeño gusano que atraviesa la piel, está presente en el agua dulce de Madagascar. Evite bañarse o caminar descalzo en lagos, ríos y arrozales. Las piscinas de hotel, el agua de mar y las cascadas de gran caudal de los parques, cuando el guía lo permite, no plantean este problema.
+tips:
+- kind: bonplan
+  text: 'Pregunte al gerente del hotel dónde y cuándo bañarse: conoce las corrientes, las mareas y los rincones donde se bañan las familias.'
+- kind: avoid
+  text: Bañarse en el océano en Tamatave o en las playas abiertas de la costa este.
+faq:
+- q: ¿Hay tiburones en Madagascar?
+  a: Sí, sobre todo en la costa este, donde el océano no está protegido por un arrecife. Las lagunas cerradas de Nosy Be, Ifaty, Anakao o Sainte-Marie siguen siendo los lugares donde bañarse sin miedo.
+- q: ¿Se puede uno bañar en Tamatave?
+  a: Mejor no. La playa de la ciudad está expuesta a corrientes, olas y tiburones. Vaya mejor a Foulpointe o Mahambo, al norte, donde un arrecife protege la laguna.
+- q: ¿Se puede uno bañar en los lagos?
+  a: No es aconsejable. La bilharziosis está presente en el agua dulce. Prefiera el mar, las piscinas y los lugares que conoce su guía.
+sources:
+- name: 'Organización Mundial de la Salud: la esquistosomiasis (bilharziosis)'
+  url: https://www.who.int/fr/news-room/fact-sheets/detail/schistosomiasis
+- name: 'Jean-Michel Dewailly, Géographie et cultures: una playa urbana sin baños, Toamasina (en francés)'
+  url: https://journals.openedition.org/gc/1062
+related:
+- destinations/nosy-be
+- destinations/tulear-ifaty
+- destinations/foulpointe-mahambo
+- preparer/sante

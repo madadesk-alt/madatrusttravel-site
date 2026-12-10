@@ -1,0 +1,63 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Vegetariano o con alergias
+title: Comer vegetariano, sin gluten o con alergias en Madagascar
+description: 'La cocina malgache gira en torno al arroz: una suerte para el sin gluten, un reto para los vegetarianos. Los platos que pedir, las trampas que evitar y las palabras útiles en malgache.'
+intro: En Madagascar se come arroz tres veces al día, con un laoka, el plato que lo acompaña. Ese laoka lleva a menudo carne, incluso cuando no se ve. Ser vegetariano sigue siendo posible, sin gluten es incluso bastante sencillo, y con una alergia hay que vigilar sobre todo el cacahuete.
+facts_title: Lo esencial
+facts:
+- label: Base de las comidas
+  value: El arroz, sin gluten por naturaleza
+- label: Platos vegetarianos
+  value: Hojas verdes, alubias, verduras, encurtidos, a pedir sin carne
+- label: Alergia a vigilar
+  value: El cacahuete, muy presente en las salsas
+- label: Decir
+  value: «Tsy misy hena», sin carne
+sections:
+- heading: 'Vegetariano: posible, con unas palabras'
+  photo: img/marche-legumes
+  caption: Verduras, ajo, jengibre y especias en un puesto de mercado.
+  paragraphs:
+  - El plato más famoso, el romazava, es un caldo de brèdes, hojas verdes, casi siempre cocinado con carne de cebú. Las alubias, tsaramaso, y los guisantes bambara, voanjobory, suelen guisarse con cerdo. La verdura está, y la carne también.
+  - Pida «tsy misy hena», sin carne, y precise si el pescado le va bien. Los puestos de comida y los restaurantes preparan con gusto hojas salteadas, verduras, encurtidos llamados lasary o una tortilla. En los hoteles turísticos, las cartas casi siempre tienen un plato vegetariano.
+  - 'Ser vegano es más complicado fuera de las grandes ciudades: mantequilla, huevos y leche condensada se esconden por todas partes, hasta en el café. Antananarivo, Nosy Be y Diego-Suarez tienen algunos sitios vegetarianos y veganos.'
+- heading: 'Sin gluten: el arroz al rescate'
+  paragraphs:
+  - La cocina malgache se basa en el arroz, y muchos dulces se hacen con él, como los mofo gasy, tortitas de harina de arroz que se venden de madrugada. Los platos de arroz con un acompañamiento sin salsa rara vez dan problemas.
+  - Cuidado con el pan y la bollería, muy extendidos desde la época colonial, con la salsa de soja de los platos de inspiración china como el mi sao y la sopa china, y con los buñuelos. En caso de celiaquía, una tarjeta en francés que explique su dieta ayuda mucho.
+- heading: 'Alergias: ante todo el cacahuete'
+  paragraphs:
+  - 'El cacahuete, voanjo en malgache, está en todas partes: en salsas, brochetas, parrilladas y dulces como el koba, una pasta de arroz, plátano y cacahuete. Para una alergia grave, dígalo en cada comida, lleve su tratamiento de urgencia encima y prefiera los restaurantes de hotel, donde se entiende mejor la petición.'
+  - 'En la costa, el marisco y el pescado son la base de muchos platos. Las cocinas son pequeñas y se usan los mismos utensilios para todo: el riesgo de contaminación cruzada siempre existe.'
+  bullets:
+  - 'Tsy misy hena: sin carne.'
+  - 'Tsy misy voanjo: sin cacahuete.'
+  - 'Tsy misy trondro: sin pescado.'
+  - 'Misaotra: gracias.'
+tips:
+- kind: bonplan
+  text: Imprima una pequeña tarjeta en francés y en malgache que describa su dieta o su alergia, y enséñela al pedir.
+- kind: avoid
+  text: Suponer que un plato de verduras es vegetariano. Pregunte siempre cómo se ha cocinado.
+faq:
+- q: ¿Se puede comer vegetariano en Madagascar?
+  a: Sí, con un poco de atención. Muchos platos de verduras se cocinan con carne, pero basta con pedir «tsy misy hena», sin carne. Los hoteles turísticos casi siempre tienen un plato vegetariano.
+- q: ¿La cocina malgache es sin gluten?
+  a: Se basa en el arroz, lo que ayuda mucho. Evite el pan, los buñuelos y los platos con salsa de soja.
+- q: ¿Cómo se dice «sin cacahuete» en malgache?
+  a: «Tsy misy voanjo». Para una alergia grave, repítalo en cada comida y lleve su tratamiento de urgencia encima.
+sources:
+- name: 'Wikipedia: la cocina malgache (en francés)'
+  url: https://fr.wikipedia.org/wiki/Cuisine_malgache
+- name: 'HappyCow: sitios vegetarianos y veganos en Madagascar'
+  url: https://www.happycow.net/africa/madagascar/
+related:
+- culture/cuisine
+- preparer/gargotes
+- preparer/mots-malgaches
