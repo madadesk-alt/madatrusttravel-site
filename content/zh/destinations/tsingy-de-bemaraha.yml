@@ -1,0 +1,69 @@
+template: destination
+name: "贝马拉哈钦吉"
+title: "贝马拉哈钦吉：交通、季节、大钦吉和小钦吉"
+description: "贝马拉哈钦吉国家公园实用指南：从穆龙达瓦出发的交通、开放季节、步道和马南博洛峡谷。"
+favourite: true
+photo_note: "实拍照片即将上线：大钦吉上方的吊桥"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "目的地"
+    page: destinations
+  - name: "西部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游钦吉"
+
+verdict: "一片列入联合国教科文组织世界遗产的石灰岩尖峰森林，沿着吊桥、梯子和钢索探索。到达这里需要付出努力：从穆龙达瓦出发要在土路上走漫长的一天。但这里的景色独一无二。请在贝科帕卡至少住两晚，一晚为大钦吉，一晚为小钦吉。公园只在旱季开放，视土路情况通常从4月或5月到11月。大钦吉环线需要安全带、好鞋和不恐高。"
+likes:
+  - "大钦吉的吊桥"
+  - "乘独木舟穿过马南博洛峡谷"
+  - "途中在基林迪森林停留"
+dislikes:
+  - "单程就要在土路上走一整天"
+  - "雨季无法进入"
+
+sights:
+  - name: "大钦吉"
+    must: true
+    text: "最完整的步道：石灰岩尖塔、吊桥和全景。需要良好体能。"
+  - name: "小钦吉"
+    must: true
+    text: "离贝科帕卡更近，也更容易，是很好的入门。"
+  - name: "马南博洛峡谷"
+    text: "在悬崖之间乘独木舟，沿途有洞穴和墓葬。"
+  - name: "基林迪森林"
+    text: "在从穆龙达瓦过来的路上，是看马岛獴的最佳地点之一。"
+
+tips:
+  - kind: bonplan
+    text: "在贝科帕卡至少住两晚，从容地游览大钦吉和小钦吉。"
+  - kind: avoid
+    text: "在季节太早或太晚时前往：雨水可能冲断土路。"
+
+calendar:
+  - label: "公园开放"
+    months: [0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0]
+calendar_note: "只在旱季开放，通常从5月到11月中旬：雨水使马南博洛河上涨时公园关闭。6月至9月最好。"
+
+getting_there:
+  - how: "从穆龙达瓦出发"
+    text: "约200公里四驱车土路到贝科帕卡：在路上漫长的一天，中途要乘渡船。视路况需要7至8小时。"
+  - how: "从塔那出发"
+    text: "先到穆龙达瓦，乘国内航班或分两天走公路。"
+
+facts:
+  - label: "停留时间"
+    value: "从穆龙达瓦往返4至5天"
+  - label: "季节"
+    value: "5月至10月"
+  - label: "难度"
+    value: "大钦吉需要良好体能"
+  - label: "向导"
+    value: "公园内必须有向导"
+  - label: "预算"
+    value: "参考范围：两人同行时每人每天当地花费约100至185美元，含四驱车和燃油"
+
+related:
+  - destinations/morondava
+  - preparer/meilleure-saison

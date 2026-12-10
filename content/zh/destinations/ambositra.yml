@@ -1,0 +1,56 @@
+template: "destination"
+name: "安布西特拉和扎菲马尼里地区"
+title: "安布西特拉和扎菲马尼里村庄：木雕 | MadaTrust"
+description: "安布西特拉实用指南：镶嵌工艺作坊、列入联合国教科文组织名录的扎菲马尼里木工、前往安托特拉和各村庄的徒步。"
+favourite: false
+photo_note: "实拍照片即将上线：一座雕花的扎菲马尼里房屋"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "高原"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游安布西特拉"
+verdict: "安布西特拉位于7号国道上，安齐拉贝以南约90公里，是马达加斯加的木工之都。镶嵌工艺作坊沿街排开。约四十公里外的扎菲马尼里村庄仍保留着不用一根钉子建造的房屋，这项技艺已获联合国教科文组织认可。大多数旅行者在安齐拉贝和拉努马法纳之间在这里停留一小时。如果您喜欢徒步和与村民交流，请为扎菲马尼里地区留出两三天。夜晚凉爽，住在当地人家里。"
+likes:
+- "可以看工匠干活的作坊"
+- "穿越扎菲马尼里村庄的徒步"
+dislikes:
+- "大多数人只停留一小时的小城"
+- "雨季通往安托特拉的土路难走"
+sights:
+- name: "镶嵌工艺作坊"
+  must: true
+  text: "盒子、画和珍贵木材制成的物件，在市中心的作坊里当面制作。"
+- name: "安托特拉和扎菲马尼里村庄"
+  must: true
+  text: "安托特拉是唯一能开车到达的扎菲马尼里村庄。从那里出发，一天到数天的徒步通往森林中的小村落。"
+- name: "上城"
+  text: "一座小山，可以俯瞰全城和周围的稻田。"
+tips:
+- kind: "bonplan"
+  text: "在扎菲马尼里村庄的人家住一晚：在那里才能真正理解这门手艺。"
+- kind: "avoid"
+  text: "购买红木或乌木：这些木材的交易和出口是被禁止的。"
+getting_there:
+- how: "从安齐拉贝出发"
+  text: "沿7号国道向南约90公里，车程2小时。"
+- how: "前往安托特拉"
+  text: "在安布西特拉东南约40公里，部分是土路。"
+facts:
+- label: "停留时间"
+  value: "短暂停留，加徒步则2至3天"
+- label: "最佳季节"
+  value: "4月至11月"
+- label: "海拔"
+  value: "约1300米"
+related:
+- "destinations/antsirabe"
+- "destinations/ranomafana"
+sources:
+- name: "维基百科：安托特拉（距安布西特拉42公里）（英语）"
+  url: "https://en.wikipedia.org/wiki/Antoetra"
+- name: "Routard：安托特拉和扎菲马尼里村庄（法语）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry/antoetra"

@@ -1,0 +1,55 @@
+template: "destination"
+name: "富尔普安特和马汉博"
+title: "富尔普安特和马汉博：东海岸的海滩和泻湖"
+description: "富尔普安特和马汉博实用指南：珊瑚礁保护的泻湖、游泳和一座梅里纳古堡，分别位于塔马塔夫以北60和90公里。"
+favourite: false
+photo_note: "实拍照片即将上线：富尔普安特泻湖"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "东部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游富尔普安特和马汉博"
+verdict: "塔马塔夫以北的两处海滩，属于东海岸少数可以放心游泳的地方。这一带的海常常很危险，但在这里，珊瑚礁围出了平静的泻湖。富尔普安特的珊瑚礁护着一片浅水泻湖，周末人多。更远的马汉博更安静、更绿。去圣玛丽岛前后在这里休息一下很合适，两地都在去圣玛丽岛的路上。"
+likes:
+- "在泻湖里安全游泳"
+- "工作日安静的马汉博"
+dislikes:
+- "富尔普安特周末人多"
+- "全年都可能下雨"
+sights:
+- name: "富尔普安特泻湖"
+  must: true
+  text: "受珊瑚礁保护的浅水湾，海水保持平静。"
+- name: "梅里纳古堡"
+  text: "富尔普安特以北一座19世纪厚墙堡垒的遗址。"
+- name: "马汉博海滩"
+  text: "绿树成荫的长海滩，泻湖更大，人更少。"
+tips:
+- kind: "bonplan"
+  text: "想要安静就选马汉博，想要餐馆和热闹就选富尔普安特。"
+- kind: "avoid"
+  text: "夜间在5号国道上开车：请白天出行。"
+getting_there:
+- how: "从塔马塔夫出发"
+  text: "沿5号国道向北：富尔普安特约60公里（1.5小时），马汉博再往前约30公里。"
+- how: "前往圣玛丽岛"
+  text: "公路继续通往索阿尼耶拉纳-伊翁戈，从那里有船去岛上。"
+facts:
+- label: "停留时间"
+  value: "1至3晚"
+- label: "最佳季节"
+  value: "9月至12月"
+- label: "游泳"
+  value: "在泻湖内"
+related:
+- "destinations/tamatave"
+- "destinations/sainte-marie"
+sources:
+- name: "Routard：富尔普安特，受保护的泻湖（法语）"
+  url: "https://www.routard.com/guide_voyage_lieu/9954-foulpointe.htm"
+- name: "Lonely Planet：塔马塔夫以北（梅里纳古堡）（英语）"
+  url: "https://www.lonelyplanet.com/madagascar/eastern-madagascar/north-of-toamasina/attractions"

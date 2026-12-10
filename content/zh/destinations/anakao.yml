@@ -1,0 +1,55 @@
+template: "destination"
+name: "阿纳考和诺西韦"
+title: "阿纳考和诺西韦：海滩、维佐渔民和海鸟"
+description: "阿纳考实用指南：维佐渔村、海滩、诺西韦小岛和那里的海鸟，从图莱亚尔乘船前往。"
+favourite: false
+photo_note: "实拍照片即将上线：阿纳考的维佐独木舟"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "南部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游阿纳考"
+verdict: "图莱亚尔以南约50公里的维佐渔村，乘船到达。海滩长而平静，对面的诺西韦小岛上有海鸟栖息地。阿纳考比伊法蒂更偏僻，适合想远离公路、安静结束7号国道之旅的人。村子靠捕鱼为生，节奏跟着维佐人的帆船独木舟走。酒店沿海滩分布，大多并不奢华。"
+likes:
+- "维佐渔民的边架独木舟"
+- "诺西韦和那里的鸟，包括热带鸟"
+dislikes:
+- "能否到达取决于海况"
+- "除了酒店之外选择不多"
+sights:
+- name: "诺西韦"
+  must: true
+  text: "村子对面一座平坦的小岛，有热带鸟栖息地和适合浮潜的珊瑚礁。"
+- name: "维佐村"
+  text: "渔民黎明时驾帆船独木舟出海，中午前后归来。"
+- name: "诺西萨特拉纳"
+  text: "南边的一个半岛，有珊瑚礁，浮潜很好。"
+tips:
+- kind: "bonplan"
+  text: "上午从图莱亚尔出发：海面更平静，渡海更舒服。"
+- kind: "avoid"
+  text: "从图莱亚尔走土路过来：路又长又烂，坐船更快。"
+getting_there:
+- how: "从图莱亚尔出发"
+  text: "乘船，视海况约1小时。酒店会安排接送。"
+- how: "从伊萨卢出发"
+  text: "沿7号国道到图莱亚尔，再乘船。"
+facts:
+- label: "停留时间"
+  value: "2至3晚"
+- label: "最佳季节"
+  value: "4月至11月"
+- label: "交通"
+  value: "实际上只能乘船"
+related:
+- "destinations/tulear-ifaty"
+- "destinations/isalo"
+sources:
+- name: "Audley Travel：阿纳考（英语）"
+  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
+- name: "Road Trip Africa：图莱亚尔、伊法蒂（距离）（英语）"
+  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"

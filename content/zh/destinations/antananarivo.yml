@@ -1,0 +1,58 @@
+template: "destination"
+name: "塔那那利佛"
+title: "塔那那利佛（塔那）：首都看点 | MadaTrust"
+description: "塔那那利佛实用指南：女王宫、安布希曼加王家山丘、阿纳拉克利市场、狐猴公园，以及市内交通建议。"
+favourite: false
+photo_note: "实拍照片即将上线：从上城俯瞰塔那"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "高原"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游塔那那利佛"
+verdict: "首都建在海拔1250至1400米的山丘之间。大多数旅程在这里开始和结束。一天就能看完上城、一个市场和安布希曼加。其余时间都在前往各地区。街区从一座山到另一座山变化很快：砖房、台阶、城中心的稻田。交通拥堵，尤其是高峰时段，所以去伊瓦托机场要预留充足时间。抵达时住一晚、离开前住一晚，适合大多数旅行者。"
+likes:
+- "从女王宫看出去的风景"
+- "安布希曼加王家山丘"
+dislikes:
+- "早晚的堵车"
+- "市场和人群中的扒手"
+sights:
+- name: "女王宫（曼扎卡米亚达纳宫）"
+  must: true
+  text: "它从最高的山丘上俯瞰全城。1995年曾遭大火焚毁。须随向导参观。"
+- name: "安布希曼加王家山丘"
+  must: true
+  text: "位于东北24公里，这座昔日的设防王城自2001年起列入联合国教科文组织世界遗产。马达加斯加人至今仍来此朝圣。"
+- name: "阿纳拉克利市场"
+  text: "在下城中心：香料、水果、衣服、街头小吃。请看好随身物品。"
+- name: "狐猴公园"
+  text: "一座5公顷的私人植物园，位于西南方向1号国道上22公里处。几种狐猴在园中自由生活。抵达日或离开日去很方便。"
+tips:
+- kind: "bonplan"
+  text: "把安布希曼加留到最后一天：车程短，还能避开市中心。"
+- kind: "avoid"
+  text: "在高峰时段穿城去赶飞机。"
+getting_there:
+- how: "乘飞机"
+  text: "伊瓦托国际机场距市中心约十公里。请为这段车程预留充足时间。"
+facts:
+- label: "停留时间"
+  value: "1至2晚"
+- label: "最佳季节"
+  value: "全年皆宜；6月至8月夜晚凉"
+- label: "海拔"
+  value: "1250至1400米"
+related:
+- "destinations/andasibe"
+- "destinations/antsirabe"
+sources:
+- name: "联合国教科文组织：安布希曼加王家山丘（英语）"
+  url: "https://whc.unesco.org/en/list/950"
+- name: "维基百科：狐猴公园（22公里，5公顷）（英语）"
+  url: "https://en.wikipedia.org/wiki/Lemurs%27_Park"
+- name: "Lonely Planet：女王宫（须有向导）（法语）"
+  url: "https://www.lonelyplanet.fr/poi/rova"

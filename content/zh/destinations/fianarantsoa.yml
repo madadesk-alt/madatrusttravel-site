@@ -1,0 +1,56 @@
+template: "destination"
+name: "菲亚纳兰楚阿"
+title: "菲亚纳兰楚阿：上城、葡萄园和茶 | MadaTrust"
+description: "菲亚纳兰楚阿实用指南：历史悠久的上城、贝齐寮葡萄园、萨汉巴维茶园和FCE火车。"
+favourite: false
+photo_note: "实拍照片即将上线：菲亚纳兰楚阿的上城"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "高原"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游菲亚纳兰楚阿"
+verdict: "贝齐寮地区的首府，1831年建在一座小山上。上城保留着教堂和砖房。周边有岛上仅有的葡萄园和一座大茶园。住一晚就够看上城和一座葡萄园，通常安排在拉努马法纳和安巴拉瓦之间。下城热闹拥堵，如果可以，请住在历史中心附近。这里也是开往马纳卡拉的火车的始发站，前提是火车在运行。"
+likes:
+- "上城的小巷和教堂"
+- "葡萄园里的品酒"
+dislikes:
+- "嘈杂拥堵的下城"
+- "6月至8月夜晚凉"
+sights:
+- name: "上城"
+  must: true
+  text: "受保护的历史中心，有砖房、教堂和俯瞰下城的景色。"
+- name: "葡萄园"
+  text: "贝齐寮地区菲亚纳兰楚阿和安巴拉瓦周边的酒庄，可以品尝马达加斯加葡萄酒。"
+- name: "萨汉巴维茶园"
+  text: "在东边约二十公里：茶树覆盖的山丘和工厂参观。"
+tips:
+- kind: "bonplan"
+  text: "清晨游上城，那时光线柔和，街道安静。"
+- kind: "avoid"
+  text: "毫无余地地依赖FCE火车：它的时刻非常不确定。"
+getting_there:
+- how: "从安齐拉贝出发"
+  text: "沿7号国道向南约240公里，5至6小时，途中在安布西特拉停留。"
+- how: "从拉努马法纳出发"
+  text: "约65公里，2小时。"
+facts:
+- label: "停留时间"
+  value: "1晚"
+- label: "最佳季节"
+  value: "4月至11月"
+- label: "海拔"
+  value: "约1200米"
+related:
+- "destinations/ranomafana"
+- "destinations/ambalavao"
+- "destinations/manakara"
+sources:
+- name: "Lonely Planet：塔纳纳安博尼，上城（法语）"
+  url: "https://www.lonelyplanet.fr/poi/tanana-ambony"
+- name: "Routard：萨汉巴维茶园（法语）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"

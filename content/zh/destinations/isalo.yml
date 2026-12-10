@@ -1,0 +1,62 @@
+template: destination
+name: "伊萨卢"
+title: "伊萨卢国家公园：徒步、天然水池、狐猴 | MadaTrust"
+description: "伊萨卢实用指南：峡谷、天然水池、狐猴、徒步、何时去以及如何沿7号国道前往。"
+favourite: true
+photo_note: "实拍照片即将上线：天然水池或伊萨卢之窗"
+breadcrumb:
+  - name: "马达加斯加"
+    page: index
+  - name: "目的地"
+    page: destinations
+  - name: "南部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游伊萨卢"
+
+verdict: "南下途中一座被切割成峡谷、悬崖和绿洲的砂岩山体。您在天然水池和有环尾狐猴栖息的河岸林之间行走。这是7号国道上最美的一站之一。两晚的时间可以去天然水池、狐猴峡谷，并在伊萨卢之窗看日落。中午非常热，所以请早点出发徒步。公园入口处的拉努伊拉有酒店和向导办公室。"
+likes:
+  - "在天然水池里游泳"
+  - "峡谷里的环尾狐猴"
+  - "伊萨卢之窗的日落"
+dislikes:
+  - "12月至2月的炎热"
+  - "峡谷之间的高原上树荫很少"
+
+sights:
+  - name: "天然水池"
+    must: true
+    text: "瀑布下一汪清澈的水池，位于一段美丽徒步的终点。"
+  - name: "狐猴峡谷"
+    must: true
+    text: "一条阴凉的峡谷，常能遇到环尾狐猴。"
+  - name: "蓝池和黑池"
+    text: "一前一后两个水池，四周是悬崖。"
+  - name: "伊萨卢之窗"
+    text: "以日落闻名的岩石拱门。"
+
+tips:
+  - kind: bonplan
+    text: "清晨开始徒步：更凉爽，动物也更活跃。"
+  - kind: avoid
+    text: "低估饮水和日晒：徒步时每人至少带两升水。"
+
+getting_there:
+  - how: "沿7号国道"
+    text: "伊萨卢是7号国道上菲亚纳兰楚阿和图莱亚尔之间的一站。拉努伊拉村是公园的门户。拉努伊拉距菲亚纳兰楚阿约285公里，公路5至6小时。"
+  - how: "从图莱亚尔出发"
+    text: "最近的机场在图莱亚尔，有国内航班连接塔那。之后到拉努伊拉约240公里，公路5至6小时；图莱亚尔附近的路段路况差。"
+
+facts:
+  - label: "停留时间"
+    value: "2至3天"
+  - label: "最佳季节"
+    value: "4月至6月，9月至10月"
+  - label: "向导"
+    value: "公园内必须有向导"
+  - label: "预算"
+    value: "参考范围：两人同行时每人每天当地花费约65至130美元，不含机票"
+
+related:
+  - preparer/meilleure-saison
+  - destinations/andasibe

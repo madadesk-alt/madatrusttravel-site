@@ -1,0 +1,59 @@
+template: "destination"
+name: "安齐拉贝"
+title: "安齐拉贝：人力车、火山湖和手工艺人 | MadaTrust"
+description: "安齐拉贝实用指南：高原温泉小城、人力车、特里特里瓦湖和安德赖基巴湖、手工作坊，距塔那170公里，位于7号国道上。"
+favourite: false
+photo_note: "实拍照片即将上线：安齐拉贝的彩色人力车"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "高原"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游安齐拉贝"
+verdict: "7号国道上一座海拔1500米的高原温泉小城。彩色人力车代替了出租车。南下途中，这里是第一站，有火山口湖和手工作坊。住一晚就够，如果想环绕特里特里瓦湖步行并在作坊里慢慢看，就住两晚。全年晚上都凉，6月至8月尤其冷。小城也是向西前往齐里比希纳河之旅的出发点。"
+likes:
+- "乘人力车游城"
+- "位于火山口内的特里特里瓦湖"
+- "瘤牛角和微缩模型作坊"
+dislikes:
+- "6月至8月夜晚寒冷"
+- "市中心纠缠的小贩"
+sights:
+- name: "特里特里瓦湖"
+  must: true
+  text: "距城15公里、湖水深暗的火山口湖。一条小路沿火山口边缘环湖一周。"
+- name: "安德赖基巴湖"
+  text: "更大也更近，距城7公里。适合散步和野餐。"
+- name: "乘人力车游城"
+  must: true
+  text: "安齐拉贝有数千辆人力车。一圈游览会带您去火车站、市场、温泉浴场和作坊。"
+- name: "手工作坊"
+  text: "瘤牛角制品、回收金属制成的微缩模型、刺绣：您可以看着制作并在现场购买。"
+tips:
+- kind: "bonplan"
+  text: "上车前先谈好人力车的价格。"
+- kind: "avoid"
+  text: "忘带保暖外套：高原的晚上很冷。"
+getting_there:
+- how: "从塔那出发"
+  text: "沿7号国道向南，约170公里，4小时。"
+- how: "继续南下"
+  text: "7号国道继续通往安布西特拉、拉努马法纳和菲亚纳兰楚阿。"
+facts:
+- label: "停留时间"
+  value: "1晚"
+- label: "最佳季节"
+  value: "4月至11月"
+- label: "海拔"
+  value: "约1500米"
+related:
+- "destinations/ranomafana"
+- "itineraires/10-jours"
+sources:
+- name: "维基百科：安齐拉贝（湖泊、7号国道、人力车）（英语）"
+  url: "https://en.wikipedia.org/wiki/Antsirabe"
+- name: "Fairmoove：安齐拉贝（170公里，1500米）（法语）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau"

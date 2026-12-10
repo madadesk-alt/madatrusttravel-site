@@ -1,0 +1,55 @@
+template: "destination"
+name: "琥珀山"
+title: "琥珀山国家公园：森林和瀑布 | MadaTrust"
+description: "琥珀山实用指南：山地雨林、瀑布、火山口湖和变色龙，经若弗勒维尔距迪耶戈-苏亚雷斯一小时。"
+favourite: false
+photo_note: "实拍照片即将上线：琥珀山的瀑布"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "北部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游琥珀山"
+verdict: "马达加斯加第一座国家公园，1958年建在迪耶戈以南的一座火山山体上。雨林与干燥的海岸形成鲜明对比。您步行前往瀑布和火山口湖，很有机会看到狐猴和极小的变色龙。公园全年凉爽潮湿，下雨的可能性很大。步道不难走，但常常泥泞。入口处的若弗勒维尔村保留着几座殖民时期的房屋和安静的旅舍。"
+likes:
+- "迪耶戈的炎热之后凉爽的森林"
+- "瀑布和变色龙"
+dislikes:
+- "若弗勒维尔到入口之间的土路已损坏"
+- "经常下雨，满地泥泞"
+sights:
+- name: "瀑布"
+  must: true
+  text: "神圣瀑布和安通博卡瀑布，位于森林步道的尽头。"
+- name: "火山口湖"
+  text: "古老火山口里的湖泊，四周是森林。"
+- name: "野生动物"
+  text: "冠狐猴、枯叶变色龙、叶尾壁虎和许多鸟类。"
+tips:
+- kind: "bonplan"
+  text: "住在若弗勒维尔：可以趁动物活跃时早早入园。"
+- kind: "avoid"
+  text: "不带雨衣或包脚鞋就来。"
+getting_there:
+- how: "从迪耶戈-苏亚雷斯出发"
+  text: "沿6号国道向南约30至35公里，再走一段地方公路到若弗勒维尔，约1小时。"
+- how: "从若弗勒维尔出发"
+  text: "入口在3公里外，这段土路最好乘四驱车。"
+facts:
+- label: "停留时间"
+  value: "一天，或在若弗勒维尔住1晚"
+- label: "最佳季节"
+  value: "9月至11月"
+- label: "向导"
+  value: "公园内必须有向导"
+related:
+- "destinations/diego-suarez"
+- "destinations/ankarana"
+sources:
+- name: "Routard：琥珀山国家公园（法语）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre"
+- name: "WildMadagascar：琥珀山（若弗勒维尔、距离）（英语）"
+  url: "https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html"

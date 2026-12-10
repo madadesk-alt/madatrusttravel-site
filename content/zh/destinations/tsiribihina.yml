@@ -1,0 +1,55 @@
+template: "destination"
+name: "齐里比希纳河之旅"
+title: "齐里比希纳河之旅：独木舟、驳船和野外营地 | MadaTrust"
+description: "从米安德里瓦祖到贝洛-齐里比希纳的齐里比希纳河之旅实用指南：独木舟或驳船、野外营地、季节，以及之后前往钦吉的路线。"
+favourite: false
+photo_note: "实拍照片即将上线：齐里比希纳河上的独木舟"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "西部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游齐里比希纳河"
+verdict: "米安德里瓦祖和贝洛-齐里比希纳之间约145公里的河道，乘驳船三天，乘独木舟稍长一些。您在沙洲上过夜，经过村庄，在瀑布下游泳。这也是前往贝马拉哈钦吉的好方式。行程主要在5月至10月进行，那时河流水位和土路都允许通行。睡帐篷，没有自来水和电。大多数旅行者之后会继续前往贝马拉哈钦吉和猴面包树大道。"
+likes:
+- "河上的慢节奏和星空下的夜晚"
+- "阿诺西南佩拉瀑布和它的天然水池"
+dislikes:
+- "独木舟上没有遮阴，日晒强烈"
+- "机动驳船的噪音"
+sights:
+- name: "齐里比希纳峡谷"
+  must: true
+  text: "第一天河流穿过林木茂盛的峡谷，那里有狐猴和鸟类栖息。"
+- name: "阿诺西南佩拉瀑布"
+  text: "河程中段的经典停靠点，可以在瀑布下游泳。"
+- name: "贝洛-齐里比希纳"
+  text: "抵达的小城，有一个市场。通往贝科帕卡和钦吉的土路从这里出发。"
+tips:
+- kind: "bonplan"
+  text: "想要安静就选独木舟，想要遮阴和宽敞就选驳船。"
+- kind: "avoid"
+  text: "出发前不确认三天的瓶装水是否包含在价格里。"
+getting_there:
+- how: "从安齐拉贝出发"
+  text: "向西约220公里公路到出发点米安德里瓦祖。"
+- how: "河程结束后"
+  text: "从贝洛-齐里比希纳，一条土路向北通往贝科帕卡（钦吉），向南通往穆龙达瓦。"
+facts:
+- label: "停留时间"
+  value: "驳船3天，独木舟3至5天"
+- label: "最佳季节"
+  value: "4月至10月"
+- label: "住宿"
+  value: "沙洲上的野外营地"
+related:
+- "destinations/tsingy-de-bemaraha"
+- "destinations/morondava"
+sources:
+- name: "Lonely Planet：沿齐里比希纳河而下（145公里、时长）（法语）"
+  url: "https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina"
+- name: "Routard：出发点米安德里瓦祖（法语）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo"

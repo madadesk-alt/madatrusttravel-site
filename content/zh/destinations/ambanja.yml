@@ -1,0 +1,55 @@
+template: "destination"
+name: "安班贾和桑比拉诺"
+title: "安班贾和桑比拉诺河谷：可可与香料 | MadaTrust"
+description: "安班贾实用指南：桑比拉诺河谷的可可、依兰和香料种植园，距安基菲港18公里。"
+favourite: false
+photo_note: "实拍照片即将上线：桑比拉诺的可可果"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "北部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游安班贾"
+verdict: "西北部的一座小城，位于桑比拉诺河谷中心，这里出产世界上最受推崇的可可之一。种植园对外开放，展示采收、发酵和晾晒。安班贾距安基菲18公里，从那里有船前往诺西贝。小城本身主要是迪耶戈和诺西贝之间路上的一站，主要看点在周边河谷的种植园里。请留出半天参加带品尝的导览。"
+likes:
+- "参观种植园，从可可树到可可豆"
+- "依兰和胡椒的香气"
+dislikes:
+- "只是途经的小城，没有海滩"
+- "全年湿热"
+sights:
+- name: "米洛种植园"
+  must: true
+  text: "创建于1904年的历史种植园，位于安班贾和安基菲之间：有机可可、香料和精油。"
+- name: "可可之路"
+  text: "安班贾的巧克力匠人展示从树到巧克力板的完整链条。"
+- name: "安班贾市场"
+  text: "热闹小城里的水果、香料和可可。"
+tips:
+- kind: "bonplan"
+  text: "在从迪耶戈到安基菲的路上，过海去诺西贝之前，在种植园停一下。"
+- kind: "avoid"
+  text: "傍晚才到安基菲：海面常常起浪，渡海会颠簸。"
+getting_there:
+- how: "从迪耶戈-苏亚雷斯出发"
+  text: "沿6号国道向南约240公里，5至6小时，途经安卡拉纳。"
+- how: "从诺西贝出发"
+  text: "乘船到安基菲（30至45分钟），再走18公里公路。"
+facts:
+- label: "停留时间"
+  value: "短暂停留或1晚"
+- label: "最佳季节"
+  value: "5月至11月"
+- label: "特产"
+  value: "桑比拉诺优质可可"
+related:
+- "destinations/nosy-be"
+- "destinations/diego-suarez"
+sources:
+- name: "Routard：安班贾，桑比拉诺河谷（法语）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ambanja"
+- name: "Lonely Planet：米洛种植园（英语）"
+  url: "https://www.lonelyplanet.com/madagascar/ambanja/attractions/millot-plantations/a/poi-sig/1436013/1331376"

@@ -1,0 +1,57 @@
+template: "destination"
+name: "安卡拉凡齐卡"
+title: "安卡拉凡齐卡国家公园：冕狐猴和拉韦洛贝湖"
+description: "安卡拉凡齐卡实用指南：干燥森林、科氏冕狐猴、拉韦洛贝湖和湖中的鳄鱼，位于4号国道上，距马哈赞加两小时。"
+favourite: false
+photo_note: "实拍照片即将上线：科氏冕狐猴"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "西北部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游安卡拉凡齐卡"
+verdict: "4号国道穿过的一片干燥森林，距马哈赞加两小时。科氏冕狐猴生活在安皮约罗阿站附近，步道就从那里出发。拉韦洛贝湖吸引水鸟和鳄鱼。这是西北公路上一个轻松的停靠点。在当地住一晚就够安排一次傍晚散步和一次黎明出行，这是观赏野生动物的最佳时间。公园还保护着西部的珍稀鸟类，观鸟者常常停留两天。"
+likes:
+- "步道旁的冕狐猴"
+- "拉韦洛贝湖乘船游"
+- "好路，交通方便"
+dislikes:
+- "4月至10月的炎热"
+- "湖边的蚊子"
+sights:
+- name: "安皮约罗阿步道"
+  must: true
+  text: "从森林站出发的轻松步道上有干燥森林、猴面包树、狐猴和变色龙。"
+- name: "拉韦洛贝湖"
+  must: true
+  text: "乘船靠近水鸟，观看尼罗鳄。"
+- name: "夜间徒步"
+  text: "在公园边缘随向导看鼠狐猴、变色龙和壁虎。"
+tips:
+- kind: "bonplan"
+  text: "清晨徒步，那时动物活跃，空气也更凉爽。"
+- kind: "avoid"
+  text: "不戴帽子、不涂防晒霜就去：旱季非常炎热。"
+getting_there:
+- how: "从马哈赞加出发"
+  text: "沿4号国道约115公里，铺装路面2小时。"
+- how: "从塔那那利佛出发"
+  text: "沿4号国道约450公里，需开车一整天。"
+facts:
+- label: "停留时间"
+  value: "1晚"
+- label: "最佳季节"
+  value: "5月至11月（旱季）"
+- label: "向导"
+  value: "公园内必须有向导"
+related:
+- "destinations/mahajanga"
+- "destinations/andasibe"
+sources:
+- name: "WildMadagascar：安卡拉凡齐卡（距离、炎热）（英语）"
+  url: "https://wildmadagascar.org/conservation/parks/Ankarafantsika.html"
+- name: "Rough Guides：安卡拉凡齐卡国家公园（英语）"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/western-madagascar/parc-national-dankaranfantsika"

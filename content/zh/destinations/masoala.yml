@@ -1,0 +1,57 @@
+template: "destination"
+name: "马苏阿拉"
+title: "马苏阿拉国家公园：雨林和安通吉尔湾 | MadaTrust"
+description: "马苏阿拉实用指南：原始雨林、红领狐猴、安通吉尔湾的鲸鱼，先飞到马鲁安采特拉再乘船前往。"
+favourite: false
+photo_note: "实拍照片即将上线：海边的马苏阿拉森林"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "东部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游马苏阿拉"
+verdict: "马达加斯加最大的国家公园，覆盖东北部一座半岛的大部分。原始森林一直延伸到海边。没有公路通进来：您先飞到马鲁安采特拉，再乘船。去马苏阿拉需要时间和金钱，对热爱森林的人来说物有所值。旅舍和营地都很简朴，几乎全年下雨。请在半岛上至少住四晚，用于森林、海和乘船往返。7月至9月渡海时常能看到鲸鱼。"
+likes:
+- "与海相接的森林"
+- "只生活在这里的红领狐猴"
+- "7月至9月渡海时的鲸鱼"
+dislikes:
+- "岛上最潮湿的地区之一"
+- "交通漫长昂贵，而且取决于海况"
+sights:
+- name: "原始森林"
+  must: true
+  text: "陡峭的步道、要涉水的小溪、棕榈、兰花和蕨类。在这里寻找半岛特有的红领狐猴。"
+- name: "诺西曼加贝"
+  text: "安通吉尔湾里一座森林覆盖的岛，属于公园的一部分，从马鲁安采特拉乘船不远。"
+- name: "安通吉尔湾的鲸鱼"
+  must: true
+  text: "7月至9月，座头鲸来到海湾产仔。在岸上和乘船往返时都能看到。"
+tips:
+- kind: "bonplan"
+  text: "清晨从马鲁安采特拉出发，那时海面更平静。"
+- kind: "avoid"
+  text: "在1月至3月的气旋季前来。"
+getting_there:
+- how: "乘飞机"
+  text: "乘国内航班到马鲁安采特拉，这是公园的门户。"
+- how: "乘船"
+  text: "从马鲁安采特拉横渡安通吉尔湾，视海况2至3小时。旅舍会安排接送：请提前预订。"
+facts:
+- label: "停留时间"
+  value: "3至4晚，另加马鲁安采特拉"
+- label: "最佳季节"
+  value: "9月至12月，雨最少的时期"
+- label: "向导"
+  value: "公园内必须有向导"
+related:
+- "destinations/sainte-marie"
+- "preparer/meilleure-saison"
+sources:
+- name: "维基百科：马苏阿拉国家公园（季节、乘船前往）（英语）"
+  url: "https://en.wikipedia.org/wiki/Masoala_National_Park"
+- name: "Lonely Planet：马苏阿拉国家公园（鲸鱼、季节）（英语）"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/parc-national-de-masoala/a/poi-sig/1521721/355367"

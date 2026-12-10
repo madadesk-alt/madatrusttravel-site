@@ -1,0 +1,61 @@
+template: "destination"
+name: "图莱亚尔和伊法蒂"
+title: "图莱亚尔和伊法蒂：多刺森林、泻湖和阿纳考 | MadaTrust"
+description: "图莱亚尔和伊法蒂实用指南：雷尼亚拉多刺森林、泻湖、潜水、前往阿纳考和诺西韦，位于7号国道的终点。"
+favourite: false
+photo_note: "实拍照片即将上线：雷尼亚拉多刺森林中的猴面包树"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "南部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游图莱亚尔和伊法蒂"
+verdict: "7号国道在莫桑比克海峡边的图莱亚尔到达终点。大多数旅行者会继续前往北边半小时车程的伊法蒂，去看海滩、泻湖和多刺森林。7号国道之旅就在这里、在阳光下结束。在伊法蒂住两三晚就够游泻湖和雷尼亚拉森林。想要更安静，就乘船继续前往阿纳考。图莱亚尔本身主要是个中转站，有机场和飞往塔那的航班。"
+likes:
+- "雷尼亚拉的猴面包树和多刺植物"
+- "在泻湖里浮潜"
+- "干燥的气候"
+dislikes:
+- "图莱亚尔城本身不太适合游览"
+- "受威胁的多刺森林，只剩下几小片"
+sights:
+- name: "雷尼亚拉保护区"
+  must: true
+  text: "伊法蒂附近受保护的多刺森林，有非常古老的猴面包树。两条步道，分别约一小时和近两小时。清晨可以看到珍稀鸟类。"
+- name: "伊法蒂泻湖"
+  text: "离海滩很近的珊瑚礁，可以浮潜、潜水，或和维佐渔民一起乘独木舟。"
+- name: "阿纳考和诺西韦"
+  must: true
+  text: "图莱亚尔以南约50公里的维佐渔村，乘船到达。对面的诺西韦小岛上有海鸟栖息地。"
+tips:
+- kind: "bonplan"
+  text: "日出时去雷尼亚拉，那时凉爽，鸟类活跃。"
+- kind: "avoid"
+  text: "计划走公路去阿纳考：土路很差，坐船更快。"
+getting_there:
+- how: "从伊萨卢出发"
+  text: "沿7号国道向南，到图莱亚尔约240公里，5至6小时。"
+- how: "从图莱亚尔到伊法蒂"
+  text: "向北27公里铺装公路，半小时。"
+- how: "乘飞机"
+  text: "从塔那那利佛有航班飞往图莱亚尔。"
+facts:
+- label: "停留时间"
+  value: "2至3晚"
+- label: "最佳季节"
+  value: "4月至11月；全年气候干燥"
+- label: "适合谁"
+  value: "7号国道之旅的终点，海滩和自然"
+related:
+- "destinations/isalo"
+- "itineraires/10-jours"
+sources:
+- name: "Lonely Planet：雷尼亚拉自然保护区（步道）（英语）"
+  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404"
+- name: "Audley Travel：阿纳考（英语）"
+  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
+- name: "Road Trip Africa：图莱亚尔、伊法蒂（距离）（英语）"
+  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"

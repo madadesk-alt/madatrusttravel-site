@@ -1,0 +1,55 @@
+template: "destination"
+name: "马罗杰吉"
+title: "马罗杰吉国家公园：山地森林和徒步 | MadaTrust"
+description: "马罗杰吉实用指南：原始山地森林、营地、登顶徒步、丝绸冕狐猴，从桑巴瓦经马南特尼纳前往。"
+favourite: false
+photo_note: "实拍照片即将上线：马罗杰吉的森林和山峰"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "北部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游马罗杰吉"
+verdict: "东北部一座原始森林覆盖的山体，列入联合国教科文组织名录，位于桑巴瓦和安达帕之间。三个营地沿一条陡峭的步道分布，步道一直通到海拔2132米的山顶。在这里可以寻找丝绸冕狐猴，它是世界上最稀有的狐猴之一。公园游客很少，森林因此非常安静。步道陡峭湿滑，营地没有电。来这里是为了原始森林和丝绸冕狐猴，而不是舒适。"
+likes:
+- "未经破坏、少有人至的森林"
+- "有机会看到丝绸冕狐猴"
+dislikes:
+- "陡峭、湿滑、潮湿的步道"
+- "营地没有电"
+sights:
+- name: "曼特拉营地"
+  must: true
+  text: "第一个营地，从马南特尼纳步行4至5小时，有小木屋和床。"
+- name: "马罗杰吉亚营地"
+  text: "位置更高，可以看到山峰和森林。是寻找丝绸冕狐猴的最佳区域。"
+- name: "山顶"
+  text: "往返海拔2132米的山顶至少需要四天。"
+tips:
+- kind: "bonplan"
+  text: "在公园里至少住两晚，给自己足够时间寻找丝绸冕狐猴。"
+- kind: "avoid"
+  text: "没在桑巴瓦给电池充好电就上山：营地没有电。"
+getting_there:
+- how: "从桑巴瓦出发"
+  text: "约65公里铺装公路到马南特尼纳的公园办公室，1至1.5小时。"
+- how: "前往营地"
+  text: "从马南特尼纳步行。门票、向导和挑夫在公园办公室安排，用现金支付。"
+facts:
+- label: "停留时间"
+  value: "2至4晚"
+- label: "最佳季节"
+  value: "8月至11月中旬"
+- label: "向导"
+  value: "公园内必须有向导"
+related:
+- "destinations/sambava"
+- "destinations/masoala"
+sources:
+- name: "Marojejy.com：参观公园（马南特尼纳、营地）（英语）"
+  url: "https://marojejy.com/visiting"
+- name: "Marojejy.com：后勤安排（登顶需4天）（英语）"
+  url: "https://marojejy.com/logistics/"

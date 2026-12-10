@@ -1,0 +1,55 @@
+template: "destination"
+name: "马鲁安采特拉和诺西曼加贝"
+title: "马鲁安采特拉和诺西曼加贝：指猴和鲸鱼 | MadaTrust"
+description: "马鲁安采特拉和诺西曼加贝实用指南：雨林岛屿、指猴、壁虎、7月至9月的鲸鱼，前往马苏阿拉的门户。"
+favourite: false
+photo_note: "实拍照片即将上线：诺西曼加贝的海滩"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "东部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游马鲁安采特拉"
+verdict: "安通吉尔湾顶端的一座小城，乘飞机到达。它通往马苏阿拉和诺西曼加贝，后者是一座雨林岛屿，乘船30至45分钟。夜里寻找指猴，7月至9月鲸鱼在近海经过。城市跟着雨水、船只以及香草和丁香贸易的节奏生活。这里没有可靠的公路通往全国其他地方，所以乘飞机是实际可行的方式。和马苏阿拉结合，可以安排五到七天。"
+likes:
+- "诺西曼加贝，一座有森林和海滩的岛"
+- "真的有机会看到指猴"
+dislikes:
+- "几乎全年大雨"
+- "城市本身没什么看头"
+sights:
+- name: "诺西曼加贝"
+  must: true
+  text: "受保护的森林岛屿，有叶尾壁虎、狐猴和一处很棒的海滩营地。"
+- name: "安通吉尔湾的鲸鱼"
+  text: "7月至9月，座头鲸进入海湾产仔。"
+- name: "法兰卡赖纳保护区"
+  text: "城市附近的一片森林，以夜间徒步和指猴闻名。"
+tips:
+- kind: "bonplan"
+  text: "在诺西曼加贝住一晚：夜间徒步是看野生动物的最佳时间。"
+- kind: "avoid"
+  text: "不带雨具或防水袋就来。"
+getting_there:
+- how: "乘飞机"
+  text: "从塔那有国内航班飞往马鲁安采特拉。从塔马塔夫过来的公路很长，也不可靠。"
+- how: "前往诺西曼加贝"
+  text: "从马鲁安采特拉乘船30至45分钟。许可在城里的马达加斯加国家公园管理局办公室办理。"
+facts:
+- label: "停留时间"
+  value: "2至3晚，去马苏阿拉则更长"
+- label: "最佳季节"
+  value: "9月至12月；鲸鱼季为7月至9月"
+- label: "向导"
+  value: "公园内必须有向导"
+related:
+- "destinations/masoala"
+- "destinations/sainte-marie"
+sources:
+- name: "Lonely Planet：诺西曼加贝（指猴、鲸鱼、乘船）（英语）"
+  url: "https://www.lonelyplanet.com/points-of-interest/nosy-mangabe/1524724"
+- name: "Routard：马鲁安采特拉（法语）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/maroantsetra"

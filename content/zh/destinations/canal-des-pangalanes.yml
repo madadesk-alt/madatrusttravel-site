@@ -1,0 +1,56 @@
+template: "destination"
+name: "潘加拉内斯运河"
+title: "潘加拉内斯运河：湖泊、独木舟和帕尔马里姆 | MadaTrust"
+description: "潘加拉内斯运河实用指南：塔马塔夫以南的乘船游、帕尔马里姆保护区、渔村，经马南巴托前往。"
+favourite: false
+photo_note: "实拍照片即将上线：潘加拉内斯运河上的独木舟"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "东部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游潘加拉内斯"
+verdict: "塔马塔夫以南沿东海岸由运河连接的一串湖泊、泻湖和河流。您乘船往来于渔村和湖滩之间。这里适合安静地休息几天，很容易接在安达西贝之后。请在只能乘船到达的湖畔旅舍住一两晚。来这里是为了安静，而不是热闹：在湖里游泳、划独木舟、读书。不要下海，这一带的海常常很危险。"
+likes:
+- "水边帕尔马里姆的狐猴"
+- "从船上看渔民的日常生活"
+dislikes:
+- "东海岸经常下雨"
+- "一晚不够：请安排两晚"
+sights:
+- name: "帕尔马里姆（安卡宁尼诺菲）"
+  must: true
+  text: "安皮塔贝湖畔的私人保护区。习惯了游客的狐猴在棕榈、兰花和食虫植物间自由活动。"
+- name: "运河乘船游"
+  must: true
+  text: "乘船本身就是游览的一部分：岸边有独木舟、渔网、村庄和森林。"
+- name: "拉苏阿贝湖和安皮塔贝湖"
+  text: "海洋与森林之间的大湖，有沙滩，可以游泳和休息。"
+tips:
+- kind: "bonplan"
+  text: "把安达西贝和潘加拉内斯连在一起：2号国道连接两地。"
+- kind: "avoid"
+  text: "很晚才到马南巴托：开往酒店的最后一班船常在天黑前出发。"
+getting_there:
+- how: "从安达西贝或塔马塔夫出发"
+  text: "走公路到马南巴托村，再乘约一小时船到安皮塔贝湖畔的酒店。"
+- how: "从塔马塔夫出发"
+  text: "也有船从城里的河港出发。帕尔马里姆在以南约60公里。"
+facts:
+- label: "停留时间"
+  value: "2晚"
+- label: "最佳季节"
+  value: "4月至11月，避开大雨期"
+- label: "交通"
+  value: "最后一段只能乘船"
+related:
+- "destinations/andasibe"
+- "destinations/sainte-marie"
+sources:
+- name: "Routard：帕尔马里姆（安卡宁尼诺菲）（法语）"
+  url: "https://www.routard.com/guide_voyage_lieu/8951-le_palmarium_(ankanin_ny_nofy).htm"
+- name: "Fairmoove：潘加拉内斯运河（法语）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/est-mada/canal-pangalanes"

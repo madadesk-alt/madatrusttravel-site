@@ -1,0 +1,56 @@
+template: "destination"
+name: "基林迪-米特亚和贝洛滨海"
+title: "基林迪-米特亚和贝洛滨海：猴面包树、泻湖和三角帆船"
+description: "基林迪-米特亚和贝洛滨海实用指南：滨海国家公园、火烈鸟湖、猴面包树、三角帆船造船匠，从穆龙达瓦走土路或乘船前往。"
+favourite: false
+photo_note: "实拍照片即将上线：贝洛滨海正在建造的一艘三角帆船"
+breadcrumb:
+- name: "马达加斯加"
+  page: "index"
+- name: "目的地"
+  page: "destinations"
+- name: "西部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "以最优价格游贝洛滨海"
+verdict: "在穆龙达瓦以南，基林迪-米特亚国家公园融合了干燥森林、猴面包树、红树林、盐湖和小岛。维佐渔村贝洛滨海是落脚点。来这里是为了安静、鸟类，以及仍在手工建造三角帆船的木匠。这一带游客很少，泻湖边只有几家简朴的酒店。从穆龙达瓦过来的路程本身就是一场冒险，走土路或走海路。住三四晚，才能不慌不忙地享受。"
+likes:
+- "海滩上的三角帆船造船匠"
+- "公园湖泊上的火烈鸟"
+dislikes:
+- "路途漫长，走土路或走海路"
+- "12月至2月酷热"
+sights:
+- name: "三角帆船造船匠"
+  must: true
+  text: "在贝洛滨海，木匠不用图纸建造木制帆船，手艺父子相传。"
+- name: "基林迪-米特亚国家公园"
+  must: true
+  text: "干燥森林、猴面包树和有火烈鸟的湖泊。公园里有约六十种鸟类和几种狐猴。"
+- name: "近海小岛"
+  text: "适合浮潜的沙洲，乘独木舟前往。"
+tips:
+- kind: "bonplan"
+  text: "至少住三四晚：路途漫长，而公园在清晨最美。"
+- kind: "avoid"
+  text: "大雨后走土路：路可能无法通行。"
+getting_there:
+- how: "从穆龙达瓦走土路"
+  text: "约70至80公里沙土路，四驱车4小时，5月至11月可行。"
+- how: "从穆龙达瓦走海路"
+  text: "乘快艇2.5至3小时，视海况而定。"
+facts:
+- label: "停留时间"
+  value: "3至4晚"
+- label: "最佳季节"
+  value: "5月至11月"
+- label: "向导"
+  value: "公园内必须有向导"
+related:
+- "destinations/morondava"
+- "destinations/tsingy-de-bemaraha"
+sources:
+- name: "维基百科：基林迪-米特亚国家公园（乘船或走土路前往）（英语）"
+  url: "https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park"
+- name: "Routard：贝洛滨海，造船厂和盐田（法语）"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer"
