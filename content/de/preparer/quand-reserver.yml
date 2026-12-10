@@ -1,0 +1,86 @@
+template: article
+name: "Wann buchen?"
+title: "Wann man eine Madagaskar-Reise buchen sollte: Flüge, Lodges und Fahrer"
+description: "Wie lange im Voraus man den internationalen Flug, Inlandsflüge, Hotels und den Fahrer für Madagaskar je nach Saison buchen sollte, und was warten kann."
+kicker: "Reise vorbereiten"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Vorbereiten"
+    page: preparer
+intro: "In Madagaskar sind gute Hotels in manchen Regionen rar, Inlandsflüge haben wenige Plätze, und die besten Fahrer sind in der Hochsaison früh ausgebucht. Wer zum richtigen Zeitpunkt bucht, zahlt nicht mehr für weniger."
+warning: "Die Zeiten der Inlandsflüge ändern sich oft, manchmal kurz vor dem Abflug. Frühes Buchen ersetzt nicht die Kontrolle der Zeiten am Vortag und am Flugtag, wie France Diplomatie rät."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Hochsaison"
+    value: "Juli-August, dann Oktober-November und die Feiertage zum Jahresende"
+  - label: "In der Hochsaison"
+    value: "4 bis 6 Monate im Voraus buchen"
+  - label: "Nebensaison"
+    value: "2 bis 3 Monate genügen meist"
+  - label: "Zuerst buchen"
+    value: "Den internationalen Flug, dann Inlandsflüge und Lodges"
+
+sections:
+  - heading: "Die gefragtesten Zeiten"
+    photo: "preparer/meilleure-saison"
+    caption: "Reisfelder im Hochland. Die Trockenzeit von April bis November ist am gefragtesten."
+    paragraphs:
+      - "Im Juli und August kommen die meisten Reisenden: Es ist Trockenzeit, Sommerferien in Europa und Walsaison in Sainte-Marie. Auch die Feiertage zum Jahresende sind sehr gefragt, besonders auf Nosy Be. Im Oktober und November kommen viele Reisende, bei noch trockenem Wetter und mit Lemurenjungen."
+      - "In diesen Zeiten können die Lodges der bekanntesten Parks wie Andasibe, Isalo, Tsingy oder Nosy Be mehrere Monate im Voraus ausgebucht sein. Inlandsflüge nach Morondava, Tuléar, Nosy Be oder Sainte-Marie füllen sich schnell."
+
+  - heading: "Der empfohlene Zeitplan"
+    table:
+      head: ["Was", "Hochsaison", "Übriges Jahr"]
+      rows:
+        - ["Internationaler Flug", "4 bis 6 Monate vorher", "2 bis 3 Monate vorher"]
+        - ["Inlandsflüge", "Zusammen mit der Rundreise", "1 bis 2 Monate vorher"]
+        - ["Lodges in Parks und auf kleinen Inseln", "4 bis 6 Monate vorher", "1 bis 2 Monate vorher"]
+        - ["Fahrer und Fahrzeug", "3 bis 4 Monate vorher", "1 Monat vorher"]
+        - ["Parkguides", "Vor Ort, über Agentur oder Hotel", "Vor Ort"]
+        - ["Bootsausflüge, Walbeobachtung", "Einige Wochen vorher oder vor Ort", "Vor Ort"]
+    paragraphs:
+      - "Diese Fristen sind Richtwerte, keine Regeln. Eine einfache Reise auf der RN7 im Mai ist schneller organisiert als eine Rundreise im Westen mit mehreren Inlandsflügen im August."
+
+  - heading: "In welcher Reihenfolge buchen"
+    bullets:
+      - "Legen Sie zuerst Daten und Dauer der Reise fest und buchen Sie dann den internationalen Flug. Alles andere hängt davon ab."
+      - "Lassen Sie danach die Agentur die Rundreise zusammen mit den Inlandsflügen planen, damit die Zeiten passen."
+      - "Buchen Sie die Lodges in den Parks und auf kleinen Inseln, sobald die Rundreise feststeht."
+      - "Lassen Sie für später, was sich vor Ort leicht buchen lässt: Parkguides, Ausflüge, Restaurants."
+      - "Schließen Sie bei der ersten Zahlung eine Reiseversicherung ab, damit Sie bei einer Absage abgesichert sind."
+
+  - heading: "Kann man spät buchen?"
+    paragraphs:
+      - "Ja, vor allem in der Nebensaison, von April bis Juni oder im September. Lokale Agenturen können eine Rundreise oft in wenigen Wochen zusammenstellen. Sie haben dann weniger Auswahl bei Hotels und Fahrern, und Inlandsflüge können ausgebucht sein. In der Hochsaison riskiert eine einen Monat vorher gebuchte Reise Hotels zweiter Wahl oder lange Fahrtage statt eines Flugs."
+
+tips:
+  - kind: bonplan
+    text: "Reisen Sie im Mai-Juni oder im September: Das Wetter bleibt angenehm, es gibt mehr Verfügbarkeit, und die Preise sind oft niedriger als im Juli-August."
+  - kind: avoid
+    text: "Den internationalen Flug buchen, bevor Sie geprüft haben, an welchen Tagen die benötigten Inlandsflüge verkehren. Manche Strecken werden nur an wenigen Tagen pro Woche geflogen."
+
+faq:
+  - q: "Wie früh sollte man für Juli-August buchen?"
+    a: "Vier bis sechs Monate im Voraus, besonders wenn Sie Lodges in bekannten Parks oder Inlandsflüge in den Westen, den Süden oder auf die Inseln möchten. Die besten Adressen sind schnell voll."
+  - q: "Kann man einen Monat vorher buchen?"
+    a: "In der Nebensaison oft ja. In der Hochsaison ist es riskanter: weniger Hotelauswahl, volle Inlandsflüge, schon vergebene Fahrer."
+  - q: "Muss man Parkguides im Voraus buchen?"
+    a: "Meist nicht. Guides nimmt man am Parkeingang oder am Vortag über Agentur und Hotel. Für einen spezialisierten Guide, etwa für Vogelbeobachtung, sollten Sie die Agentur vorher informieren."
+  - q: "Welche Zeit ist am günstigsten?"
+    a: "Die Regenzeit von Januar bis März ist am wenigsten gefragt, aber manche Regionen sind dann schwer erreichbar. Den besten Kompromiss zwischen Preis und Wetter bieten Mai-Juni und September."
+  - q: "Sollte man Inlandsflüge selbst buchen?"
+    a: "Besser über die Agentur, die Ihre Rundreise organisiert. Sie stimmt die Zeiten mit den Etappen ab und kann das Programm umstellen, wenn sich ein Flug ändert."
+
+sources:
+  - name: "France Diplomatie: Reisehinweise Madagaskar (Inlandsflüge; auf Französisch)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "KAYAK: Flugpreise Paris-Antananarivo nach Reisezeit"
+    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/budget
+  - preparer/vols-interieurs
+  - preparer/payer-agence
