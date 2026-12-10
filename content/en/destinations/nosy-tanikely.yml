@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Tanikely
+title: 'Nosy Tanikely: snorkelling with turtles near Nosy Be'
+description: 'Practical guide to Nosy Tanikely: marine park, green and hawksbill turtles, shallow reef, lighthouse, boat access from Nosy Be.'
+favourite: false
+photo_note: 'Real photo to come: turtle on the Nosy Tanikely reef'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Nosy Tanikely at the best price
+verdict: 'A small uninhabited islet about ten kilometres from Nosy Be, protected as a marine national park since 2011. People come to swim over a very shallow reef where green and hawksbill turtles graze a few metres from the beach. You can walk around the island in under an hour, with a lighthouse at the top. Overnight stays are not allowed: visits are day trips, often combined with Nosy Komba. It is one of the best snorkelling spots in Madagascar for beginners.'
+likes:
+- Turtles grazing very close to the beach
+- A reef anyone can enjoy, even without diving
+dislikes:
+- Crowds on the beach from late morning
+- An entry fee on top of the boat price
+sights:
+- name: The reef and the turtles
+  must: true
+  text: A coral garden two or three metres deep, with turtles and hundreds of fish.
+- name: The lighthouse
+  text: A path climbs to the lighthouse, with views of Nosy Be, Nosy Komba and the mainland.
+- name: The walk around the island
+  text: A stroll along the beach and through the small forest, with fruit bats and birds.
+tips:
+- kind: bonplan
+  text: 'Leave early: you will be in the water before the group boats arrive, when the turtles are calmer.'
+- kind: avoid
+  text: Touching the turtles or the coral, or standing on the reef. Stay flat on the surface.
+getting_there:
+- how: From Nosy Be
+  text: by boat, usually on a day trip that includes Nosy Komba.
+- how: On site
+  text: the park entry fee is paid on the islet if your operator has not included it.
+facts:
+- label: How many days
+  value: Half a day
+- label: Best time
+  value: April to December, calm sea
+- label: Access
+  value: By boat, no accommodation on the islet
+related:
+- destinations/nosy-be
+- destinations/nosy-komba
+faq:
+- q: Do you really see turtles at Nosy Tanikely?
+  a: Yes, it is one of the most reliable places in Madagascar to see them. Green and hawksbill turtles graze the seagrass and reef a few metres from the beach, in two or three metres of water.
+- q: Do you need to know how to dive?
+  a: No. A mask, snorkel and fins are enough, and the water is shallow. Gear can be rented on the islet if you do not have your own. Divers also find slightly deeper sites around the island.
+- q: Is the entry fee included in the excursion?
+  a: Not always. The marine park fee is separate from the boat price, which is why some trips look cheap. Ask clearly when you book.
+- q: Can you stay overnight at Nosy Tanikely?
+  a: No, the islet is uninhabited and overnight stays are not allowed. You stay on Nosy Be or Nosy Komba and come for the day.
+sources:
+- name: 'Lonely Planet: Nosy Tanikely Marine National Park'
+  url: https://www.lonelyplanet.com/madagascar/nosy-tanikely/attractions/nosy-tanikely-marine-reserve/a/poi-sig/1436017/1331371
+- name: 'International Parks: Nosy Tanikely'
+  url: https://www.internationalparks.org/madagascar/Nosy%20Tanikely

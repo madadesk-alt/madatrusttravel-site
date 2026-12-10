@@ -1,0 +1,64 @@
+template: destination
+name: Cape Sainte-Marie and Lavanono
+title: 'Cape Sainte-Marie: the southern tip of Madagascar and Lavanono beach'
+description: 'Practical guide to Cape Sainte-Marie: special reserve for radiated tortoises, cliffs at the southern tip, Lavanono surf beach, 4x4 access via Tsihombe or Beloha.'
+favourite: false
+photo_note: 'Real photo to come: cliffs of Cape Sainte-Marie'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Cape Sainte-Marie at the best price
+verdict: The southernmost point of Madagascar, where the Indian Ocean meets the Mozambique Channel. A special reserve protects radiated tortoises and spider tortoises there, at some of the highest densities in the world. The cliffs, the wind and the dunes make you feel you are at the end of the world. About twenty kilometres away, the village of Lavanono draws surfers with its waves and a few bungalows. It takes several days by 4x4 to get here.
+likes:
+- Radiated tortoises, easy to see
+- The end of the world, its cliffs and its wind
+dislikes:
+- Long and difficult sand tracks
+- Very few places to stay, all basic
+sights:
+- name: The reserve and its tortoises
+  must: true
+  text: The spiny bush where thousands of radiated and spider tortoises live.
+- name: The cliffs and the lighthouse
+  text: The southern tip of the island, with limestone cliffs pounded by the swell.
+- name: Lavanono
+  text: A fishing village and a surf beach, about twenty kilometres from the cape.
+tips:
+- kind: bonplan
+  text: 'Sleep in Lavanono and go to the cape early in the morning: the light is beautiful and the wind is weaker.'
+- kind: avoid
+  text: 'Planning this trip in February or March: the cyclone season makes the tracks difficult.'
+getting_there:
+- how: From Lavanono
+  text: about 45 minutes east on a track to the reserve.
+- how: From Tsihombe
+  text: by the RN10 then the track, about 2 h 30 by 4x4.
+facts:
+- label: How many days
+  value: 1-2 nights on site, several days of driving
+- label: Best time
+  value: April to November
+- label: Access
+  value: Sand track by 4x4
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: What can you see at Cape Sainte-Marie?
+  a: Mainly radiated tortoises, with their star-patterned shells, and spider tortoises, two critically endangered species. The reserve shelters thousands of them. You also see the cliffs of the southern tip, the lighthouse and, in season, whales offshore.
+- q: How do you get to Cape Sainte-Marie?
+  a: 'By 4x4, on sand tracks. From Tsihombe, on the RN10, allow about 2 h 30. From Lavanono, about 45 minutes. The cape is far from everything: it has to be part of a trip of several days in the Deep South, from Fort-Dauphin or Tuléar.'
+- q: Is Lavanono a good surf beach?
+  a: Yes, surfers know it for its regular waves. The village has a few simple bungalows. Swimming calls for caution, as the swell and currents are strong.
+- q: Do you need a guide in the reserve?
+  a: Yes. A park guide accompanies you from the small office at the reserve entrance. They help you spot the tortoises without disturbing them.
+sources:
+- name: 'Madagascar National Parks: Cape Sainte-Marie'
+  url: https://parcs-madagascar.com/en/parc/cap-sainte-marie-2/
+- name: 'FAPBM: Cape Sainte-Marie special reserve'
+  url: https://www.fapbm.org/en/aire_protegee/cap-sainte-marie-2/

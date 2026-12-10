@@ -1,0 +1,64 @@
+template: destination
+name: Andohahela
+title: 'Andohahela National Park: rainforest and spiny forest side by side'
+description: 'Practical guide to Andohahela: Malio rainforest, Ihazofotsy spiny forest, Tsimelahy triangle palm, lemurs, access from Fort-Dauphin.'
+favourite: false
+photo_note: 'Real photo to come: triangle palms at Tsimelahy'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Andohahela at the best price
+verdict: A large national park north-west of Fort-Dauphin that brings together two opposite worlds a few dozen kilometres apart. To the east, the Malio rainforest covers the Anosy mountains. To the west, the Ihazofotsy spiny forest looks like the Deep South. Between the two, the Tsimelahy valley shelters the triangle palm, which grows wild nowhere else. The rainforest has been a Unesco World Heritage site since 2007. You visit one or more sectors from Fort-Dauphin, in one or two days.
+likes:
+- Two very different forests in one park
+- The triangle palm, seen only here
+dislikes:
+- Sectors far from one another
+- Basic facilities, few visitors
+sights:
+- name: Malio, the rainforest
+  must: true
+  text: Tree ferns, orchids, waterfalls and lemurs in the Anosy mountains.
+- name: Tsimelahy and the triangle palm
+  text: A transition forest along a river, with its triangle palms.
+- name: Ihazofotsy, the spiny forest
+  text: Didiereaceae, pachypodiums, Verreaux's sifakas and ring-tailed lemurs.
+tips:
+- kind: bonplan
+  text: 'Choose one sector per day: Malio for the rainforest, Tsimelahy and Ihazofotsy for the dry forest.'
+- kind: avoid
+  text: Coming without a booked guide. Arrange the visit with Madagascar National Parks or an agency in Fort-Dauphin.
+getting_there:
+- how: From Fort-Dauphin
+  text: by road then tracks, about 40 km to the first sectors.
+- how: Towards Berenty
+  text: the western sectors are on the way to Berenty and the spiny forest.
+facts:
+- label: How many days
+  value: 1-2 days from Fort-Dauphin
+- label: Best time
+  value: June to October
+- label: Access
+  value: Road and track from Fort-Dauphin
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: Why is Andohahela unique?
+  a: 'It is the only park in Madagascar that combines the eastern rainforest and the southern spiny forest, with a transition zone between them. The Anosy mountains stop the rain: one side gets a lot of water, the other very little.'
+- q: What is the triangle palm?
+  a: A palm whose leaves grow from the trunk on three sides, giving it a triangular shape seen from above. It grows wild only in the Andohahela area, especially in the Tsimelahy sector.
+- q: Which lemurs can you see?
+  a: The park has about a dozen species. In the dry forest, ring-tailed lemurs and Verreaux's sifakas. In the rainforest, brown lemurs and nocturnal species.
+- q: What is the best time?
+  a: From June to October, during the driest season. Tracks are easier and rainforest trails less slippery.
+sources:
+- name: 'Wikipedia: Andohahela National Park'
+  url: https://en.wikipedia-on-ipfs.org/wiki/Andohahela_National_Park
+- name: 'Madagascar National Parks: Andohahela'
+  url: https://parcs-madagascar.com/en/parc/andohahela-2/

@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Mitsio
+title: 'The Mitsio archipelago: basalt organ pipes and diving north of Nosy Be'
+description: 'Practical guide to the Mitsio archipelago: volcanic islands, the basalt organ pipes of Grande Mitsio, diving and snorkelling, boat access from Nosy Be.'
+favourite: false
+photo_note: 'Real photo to come: basalt organ pipes on Grande Mitsio'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Nosy Mitsio at the best price
+verdict: About a dozen volcanic islands north-east of Nosy Be, several hours away by boat. Grande Mitsio, the largest and the only inhabited one, is known for its organ pipes, hexagonal rock columns that drop into the sea. Around them, the reefs are among the best preserved in northern Madagascar. Most people come on a multi-day catamaran or sailing cruise, or stay at the archipelago's only lodge, on the island of Tsarabanjina.
+likes:
+- Basalt organ pipes plunging into the sea
+- Little-visited reefs for diving
+dislikes:
+- Too far for a simple day trip
+- Very few places to stay, and expensive
+sights:
+- name: The organ pipes of Grande Mitsio
+  must: true
+  text: Basalt columns about twenty metres high, formed by lava millions of years ago.
+- name: Diving around the archipelago
+  text: Rich coral reefs, some suitable for beginners.
+- name: The Four Brothers
+  text: Basalt islets where seabirds nest, best seen at sunrise or sunset.
+tips:
+- kind: bonplan
+  text: 'Allow at least three days of cruising from Nosy Be: you will combine the Mitsio with the other islands of the archipelago.'
+- kind: avoid
+  text: Setting off when the wind picks up. Choose the calm-sea season, from July to December.
+getting_there:
+- how: From Nosy Be
+  text: by boat, several hours of sailing north-east. The easiest option is a catamaran or sailing cruise.
+- how: On a stay
+  text: the Tsarabanjina lodge arranges the boat transfer from Nosy Be.
+facts:
+- label: How many days
+  value: 3 to 5 days on a cruise
+- label: Best time
+  value: July to December
+- label: Access
+  value: By boat, from Nosy Be
+related:
+- destinations/nosy-be
+- destinations/nosy-iranja
+faq:
+- q: Can you visit the Mitsio as a day trip from Nosy Be?
+  a: It is possible by fast boat, but the distance makes for a very long day with little time there. A multi-day cruise or a stay on site suits better.
+- q: What are the organ pipes of Grande Mitsio?
+  a: Basalt columns with hexagonal faces, formed when a lava flow cooled quickly. They rise up to about twenty metres and run down into the sea. They are often compared to the Giant's Causeway in Ireland.
+- q: Is the diving good?
+  a: Yes. The Mitsio reefs are among the best preserved in northern Madagascar, with corals, turtles and plenty of fish. There are sites for beginners and others for experienced divers.
+- q: Where can you stay in the archipelago?
+  a: Options are very limited. The island of Tsarabanjina has the archipelago's only lodge. Otherwise you sleep on board during a cruise.
+sources:
+- name: 'Madacamp: Nosy Mitsio'
+  url: https://madacamp.com/Nosy_Mitsio
+- name: 'Reef and Rainforest: the Mitsio archipelago'
+  url: https://reefandrainforest.co.uk/highlights/mitsio-archipelago

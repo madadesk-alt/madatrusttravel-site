@@ -1,0 +1,64 @@
+template: destination
+name: Ilakaka
+title: 'Ilakaka: the sapphire town on the RN7'
+description: 'Practical guide to Ilakaka: a boomtown born from the 1998 sapphire rush, stone buying offices on the RN7, safety advice, right next to Isalo.'
+favourite: false
+photo_note: 'Real photo to come: main street of Ilakaka'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Ilakaka at the best price
+verdict: 'A hamlet of a few dozen people that became, after the discovery of a huge sapphire deposit in 1998, a town of tens of thousands. Ilakaka stretches along the RN7, just west of Isalo National Park, with its gem buying offices, shops and plank shacks. You do not come here for tourism in the usual sense: you stop to see a mining rush town and understand where sapphires come from. The stop lasts an hour or two, with a guide or a driver who knows the place.'
+likes:
+- A town that tells the story of the sapphire rush
+- An easy stop between Isalo and Tuléar
+dislikes:
+- A tense atmosphere and uncertain safety
+- Fake or treated stones sold to travellers
+sights:
+- name: The main street and its buying offices
+  must: true
+  text: The RN7 lined with offices where miners sell their stones to dealers.
+- name: The workings around town
+  text: Pits and gravel-washing sites, to see with a guide.
+- name: Neighbouring Isalo
+  text: The national park starts on the other side of the Ilakaka river.
+tips:
+- kind: bonplan
+  text: If you want to buy a sapphire, do so in an established shop that issues a certificate, never in the street.
+- kind: avoid
+  text: Walking alone with a camera on show, or at night. Stay with your driver or a guide.
+getting_there:
+- how: From Isalo
+  text: on the RN7 west, a few kilometres from Ranohira.
+- how: From Tuléar
+  text: on the RN7 north-east, via Sakaraha.
+facts:
+- label: How many days
+  value: A stop of one or two hours
+- label: Best time
+  value: April to November
+- label: Access
+  value: On the RN7
+related:
+- destinations/isalo
+- destinations/zombitse
+faq:
+- q: Is Ilakaka dangerous?
+  a: The town has the reputation of a mining town where money moves fast and tensions are frequent. A daytime stop with your driver or a guide usually goes without problems. Avoid walking alone, going out at night and showing valuables.
+- q: Can you visit a sapphire mine?
+  a: Some guides offer to show pits and gravel-washing sites around town. Working conditions there are very hard. Always ask before photographing the miners.
+- q: Should you buy a sapphire in Ilakaka?
+  a: Only if you know what you are doing. Many stones sold to travellers are glass, synthetics or heated sapphires sold as natural. Prefer an established shop that issues an invoice and a certificate, and keep them for customs.
+- q: When was Ilakaka born?
+  a: The deposit was discovered in 1998 in the valley of the Ilakaka river. The hamlet of about forty inhabitants saw thousands of prospectors arrive within a few months, and the population approached 60,000 by the mid-2000s.
+sources:
+- name: 'Wikipedia: Ilakaka'
+  url: https://wikipedia.com/wiki/Ilakaka
+- name: 'GIA: sapphire mining in Ilakaka-Sakaraha'
+  url: https://gia.edu/gia-news-research-sapphire-mining-ilakaka-madagascar
