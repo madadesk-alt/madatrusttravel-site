@@ -1,0 +1,164 @@
+template: choice
+name: Ohne Agentur reisen?
+headline: Ohne Agentur reisen?
+title: Madagaskar ohne Agentur? Lokale Agentur, Agentur in Europa oder Individualreise
+description: 'Agentur in Europa, lokale Agentur in Madagaskar oder Individualreise: Vorteile, Grenzen, Absicherung, Preis und ein kurzer Test, welche Variante zu Ihnen passt.'
+kicker: Gut wählen
+breadcrumb:
+- name: Madagaskar
+  page: index
+intro: Man kann alles selbst organisieren, bei einer lokalen Agentur buchen oder über eine Agentur in Europa reisen. Alle drei Wege funktionieren, aber Preis, Absicherung und Komfort sind nicht dieselben. Hier das Wichtigste in zwei Minuten und ein Test, was zu Ihnen passt.
+options_title: Drei Arten zu reisen
+labels:
+  pros: Vorteile
+  cons: Grenzen
+  meters: Auf einen Blick
+options:
+- id: agence-europe
+  name: Agentur in Europa
+  for: Für alle, die einen Ansprechpartner in der Nähe und den stärksten Schutz möchten.
+  pros:
+  - Ein Berater in Ihrer Nähe.
+  - Hat die Agentur ihren Sitz in der Europäischen Union und verkauft eine Pauschalreise, schützt Sie das EU-Recht, auch bei ihrer Insolvenz.
+  cons:
+  - 'Meist die teuerste Variante: Sie arbeitet selbst mit einer lokalen Agentur zusammen.'
+  meters:
+  - level: 3
+    label: Rechtlicher Schutz
+  - level: 3
+    label: Preis
+  - level: 1
+    label: Freiheit vor Ort
+- id: agence-locale
+  name: Lokale Agentur
+  for: Für alle, die eine maßgeschneiderte Rundreise von Leuten möchten, die vor Ort leben.
+  pros:
+  - Oft günstiger, ohne Zwischenhändler.
+  - Menschen, die Straßen, Fahrer und Hotels aus nächster Nähe kennen.
+  - Mehr Flexibilität unterwegs.
+  cons:
+  - Weniger rechtlicher Schutz als in Europa. Prüfen Sie die Lizenz des Tourismusministeriums und die Bewertungen.
+  meters:
+  - level: 2
+    label: Rechtlicher Schutz
+  - level: 2
+    label: Preis
+  - level: 2
+    label: Freiheit vor Ort
+- id: autonomie
+  name: Auf eigene Faust
+  for: Für Reisende mit Zeit, etwas Französisch und Lust auf Unvorhergesehenes.
+  pros:
+  - 'Das kleinste Budget: Buschtaxi, kleine Hotels, Garküchen.'
+  - Völlige Freiheit.
+  cons:
+  - Alles dauert länger.
+  - Die französischen Behörden raten davon ab, ohne Agentur allein in abgelegene Regionen zu reisen.
+  meters:
+  - level: 1
+    label: Rechtlicher Schutz
+  - level: 1
+    label: Preis
+  - level: 3
+    label: Freiheit vor Ort
+quiz:
+  title: Machen Sie den Test
+  subtitle: Sechs Fragen, dreißig Sekunden
+  label_yes: Ja
+  label_no: Nein
+  empty: 'Beantworten Sie die sechs Fragen: Die passende Variante erscheint hier und wird weiter oben hervorgehoben.'
+  partial: 'Fast geschafft: %n von %t Antworten.'
+  questions:
+  - text: Haben Sie vor Ort weniger als drei Wochen?
+    w_yes:
+    - 1
+    - 2
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: Möchten Sie in den Westen, den Süden oder in abgelegene Parks?
+    w_yes:
+    - 1
+    - 1
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: Sprechen Sie etwas Französisch und schreckt Sie Unvorhergesehenes nicht?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: Ist Ihr Budget knapper als Ihre Zeit?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: Möchten Sie den stärksten rechtlichen Schutz, etwa für eine Familienreise oder Flitterwochen?
+    w_yes:
+    - 3
+    - 0
+    - 0
+    w_no:
+    - 0
+    - 1
+    - 1
+  - text: Sprechen Sie gern direkt mit den Leuten, die Ihre Reise vor Ort organisieren?
+    w_yes:
+    - 0
+    - 2
+    - 1
+    w_no:
+    - 1
+    - 0
+    - 0
+  results:
+  - title: Eine Agentur in Europa passt zu Ihnen
+    text: 'Ihnen sind Ruhe und Absicherung wichtig. Prüfen Sie, ob die Agentur ihren Sitz in der Europäischen Union hat und Ihnen eine Pauschalreise verkauft: Das gibt Ihnen die Garantien des EU-Rechts.'
+  - title: Eine lokale Agentur passt zu Ihnen
+    text: Sie möchten eine maßgeschneiderte, gut organisierte Rundreise zum fairen Preis. Wählen Sie eine Agentur mit Lizenz des Tourismusministeriums, holen Sie mehrere Angebote ein und lesen Sie unseren Ratgeber zum sicheren Bezahlen.
+  - title: Die Individualreise passt zu Ihnen
+    text: Sie haben Zeit und Abenteuerlust. Bleiben Sie auf den großen Straßen, fahren Sie nie nachts und nehmen Sie für abgelegene Regionen eine Agentur oder einen Guide.
+official:
+  title: Was die französischen Behörden sagen
+  paragraphs:
+  - France Diplomatie rät davon ab, sich ohne eine Struktur wie eine Agentur allein in abgelegene Regionen zu begeben, und empfiehlt Fahrzeuge mit Fahrer und keine Nachtfahrten. Auf großen Achsen wie der RN7 reisen trotzdem viele auf eigene Faust, mit Buschtaxi oder Bus.
+honest:
+  title: Unsere Position, ganz offen
+  paragraphs:
+  - 'MadaTrust Travel bringt Reisende mit zugelassenen lokalen Agenturen zusammen. Wir haben also ein Interesse daran, dass Sie eine Agentur wählen, und sagen das lieber offen. Wenn Sie sich dafür entscheiden, vergleichen wir kostenlos mehrere Angebote für Sie. Sie bezahlen dann direkt die Agentur: MadaTrust Travel nimmt nie Geld für Ihre Reise entgegen.'
+  cta: Kostenloses Angebot anfragen
+  links:
+  - page: preparer/payer-agence
+    label: Eine lokale Agentur bezahlen
+  - page: preparer/taxi-brousse
+    label: Mit dem Buschtaxi reisen
+  - page: preparer/voyager-seul
+    label: Allein reisen
+faq:
+- q: Kann man ohne Agentur durch Madagaskar reisen?
+  a: Ja, vor allem auf der RN7 und den großen Straßen, mit Buschtaxi oder Bus. Das braucht Zeit und Flexibilität. Für abgelegene Regionen raten die französischen Behörden davon ab, ohne eine Struktur wie eine Agentur allein zu reisen.
+- q: Ist eine lokale Agentur günstiger?
+  a: Oft ja. Eine Agentur in Europa arbeitet selbst mit einer lokalen Agentur zusammen, und jeder Zwischenhändler kostet. Wer direkt vor Ort bucht, zahlt weniger Zwischenhändler, hat aber auch weniger rechtlichen Schutz.
+- q: Welche Variante schützt am besten?
+  a: 'Eine Pauschalreise bei einem Veranstalter mit Sitz in der Europäischen Union: Er haftet für alle Leistungen und muss gegen Insolvenz abgesichert sein. Bei einer lokalen Agentur ist der Rechtsweg schwieriger. Auf eigene Faust kümmern Sie sich um jede Leistung selbst.'
+- q: Ist MadaTrust Travel eine Agentur?
+  a: Nein. MadaTrust Travel ist ein kostenloser Vermittlungsdienst. Wir holen Angebote zugelassener lokaler Agenturen ein und vergleichen sie. Sie unterschreiben bei der gewählten Agentur und bezahlen sie direkt, und sie ist für die Reise verantwortlich.
+sources:
+- name: 'France Diplomatie: Reisehinweise Madagaskar (Agenturen, abgelegene Regionen, Fahrzeuge mit Fahrer; auf Französisch)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'Ihr Europa: Pauschalreisen und verbundene Reiseleistungen'
+  url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_de.htm
+- name: 'L''Express de Madagascar über AllAfrica: Lizenz C für Tourismusanbieter vorgeschrieben (November 2026, auf Französisch)'
+  url: https://fr.allafrica.com/stories/202611190437.html
