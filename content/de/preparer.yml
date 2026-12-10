@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Zehn Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Zweiundzwanzig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -21,6 +21,18 @@ items:
 - name: Dezember und Januar
   page: preparer/decembre-janvier
   text: 'Über die Feiertage reisen: wo gutes Wetter ist, was man unternehmen kann und was man besser auslässt.'
+- name: "Februar und März"
+  page: preparer/fevrier-mars
+  text: "Regenzeit und Zyklone: wohin trotzdem reisen und worauf achten."
+- name: "April und Mai"
+  page: preparer/avril-mai
+  text: "Das Ende des Regens, grüne Landschaften und noch wenige Reisende."
+- name: "Juli und August"
+  page: preparer/juillet-aout
+  text: "Hochsaison, Wale und kühle Nächte im Hochland: rechtzeitig buchen."
+- name: "September bis November"
+  page: preparer/septembre-novembre
+  text: "Trocken, warm, Jacarandas und junge Lemuren: eine der besten Zeiten."
 - name: Budget
   page: preparer/budget
   text: 'Flüge, Fahrer, Unterkunft, Essen und Parks: Preisspannen für Ihr Budget.'
@@ -39,3 +51,27 @@ items:
 - name: Packliste
   page: preparer/valise
   text: 'Kleidung, Reiseapotheke, Ausrüstung und Dokumente: die Liste, damit nichts fehlt.'
+- name: "Mit Kindern reisen"
+  page: preparer/en-famille
+  text: "Gesundheit, Rhythmus, Strecken und Parks, die zu Kindern passen."
+- name: "Hochzeitsreise"
+  page: preparer/voyage-de-noces
+  text: "Strände, Inseln und ruhige Unterkünfte für eine Hochzeitsreise."
+- name: "Allein reisen"
+  page: preparer/voyager-seul
+  text: "Sicherheit, Verkehrsmittel und Begegnungen für Alleinreisende."
+- name: "Telefon und Internet"
+  page: preparer/telephone-internet
+  text: "SIM-Karte, eSIM, Netzabdeckung und WLAN vor Ort."
+- name: "Trinkgeld und Handeln"
+  page: preparer/pourboires-marchandage
+  text: "Wie viel geben und wann auf dem Markt verhandeln."
+- name: "Das Taxi-brousse"
+  page: preparer/taxi-brousse
+  text: "Busbahnhöfe, Reservierung, Preise und Sicherheitsregeln."
+- name: "Ein paar Wörter Madagassisch"
+  page: preparer/mots-malgaches
+  text: "Grüßen, danken, nach dem Preis fragen: mit Aussprache."
+- name: "Menschen und heilige Orte fotografieren"
+  page: preparer/photographier
+  text: "Erlaubnis fragen, Gräber, Zeremonien und Drohnen."
