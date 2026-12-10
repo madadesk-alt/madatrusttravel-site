@@ -1,0 +1,83 @@
+template: article
+name: "Combining with another island"
+title: "Combining Madagascar with Reunion, Mauritius, Mayotte or the Comoros"
+description: "Flights between Madagascar and the neighbouring islands of the Indian Ocean, combinations that work, how much time to allow and the pitfalls to avoid."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "Madagascar is surrounded by very different islands: Reunion and its volcanoes, Mauritius and its lagoons, Mayotte and the Comoros, cultural cousins of Madagascar's northwest coast. Many flights from Europe already stop at one of them. Adding a few days on another island is often easy, as long as you choose the connections well."
+warning: "Regional routes change often: opened, suspended or relaunched from one season to the next. Check flight days and times before you build your combination."
+
+facts_title: "Key points"
+facts:
+  - label: "Easiest"
+    value: "Reunion or Mauritius, on the way from Europe"
+  - label: "Flight time"
+    value: "About 1 h 30 to 2 h between Tana and Reunion"
+  - label: "New"
+    value: "Reunion, Sainte-Marie and Tana, two flights a week from 16 December 2026"
+  - label: "Recommended time"
+    value: "At least 4 to 5 days on the second island"
+
+sections:
+  - heading: "Reunion"
+    photo: "destinations/sainte-marie"
+    caption: "Sainte-Marie island, linked to Reunion by direct flights from December 2026."
+    paragraphs:
+      - "This is the easiest combination. Air Austral flies direct between Reunion and Antananarivo in just under two hours, and also serves several other Malagasy towns. Air Madagascar and Air Austral have a partnership that lets you book combined journeys across both networks. Corsair also stops in Reunion on some flights from Paris."
+      - "Air Madagascar has also announced the return of a Reunion, Sainte-Marie and Antananarivo route, twice a week by ATR 72, from 16 December 2026. It takes you straight from Reunion's volcanoes to the beaches and whales of Sainte-Marie."
+      - "Reunion suits four or five days of hiking, with the Piton de la Fournaise, the cirques and the beaches of the west. The currency is the euro, and prices are much closer to those of France than to those of Madagascar."
+
+  - heading: "Mauritius"
+    paragraphs:
+      - "Air Mauritius links Mauritius with Antananarivo, and also sells flights to Europe via Mauritius. So you can stop for a few days in Mauritius on the way out or back. It is the classic combination for ending an active tour of Madagascar with a few days' rest in a lagoon-side hotel."
+      - "According to France Diplomatie, French nationals do not need a visa for a tourist stay of under three months in Mauritius, and the length of stay is set on arrival by the immigration service. Check the rules for your own nationality."
+
+  - heading: "Mayotte and the Comoros"
+    paragraphs:
+      - "Ewa Air, an airline based in Mayotte, links Dzaoudzi with Mahajanga, Diego-Suarez, Nosy Be and Antananarivo. Since April 2026, a codeshare agreement also lets you book these flights with Air Madagascar, with connections to Moroni, in the Comoros, via Mayotte."
+      - "After four years without flights, the direct link between Madagascar and the Comoros resumed on 30 July 2026: Air Madagascar flies from Antananarivo to Moroni with a stop in Mahajanga, twice a week. The Comorian airline Royal Air also links Moroni with Mahajanga."
+      - "This combination appeals most to travellers curious about Indian Ocean cultures. In Mayotte you find the beauty mask, called msindzano there, and part of the population speaks a Malagasy dialect, Kibushi."
+
+  - heading: "How to organise a combination well"
+    bullets:
+      - "Put Madagascar first and the other island at the end: if a Malagasy domestic flight is delayed, you do not lose your flight home."
+      - "Allow at least four or five days on the second island. With less, flight days eat up the stay."
+      - "Check flight days: several regional routes only operate two or three times a week."
+      - "See whether a single ticket is possible, flying into one island and home from the other. It protects you better if you miss a connection."
+      - "Think about baggage: regional and domestic flights often allow less weight than long-haul flights."
+
+tips:
+  - kind: bonplan
+    text: "If your flight from Europe stops in Reunion or Mauritius, ask the price of a stopover of a few days and compare it with a simple connection."
+  - kind: avoid
+    text: "Planning two days on another island just to tick it off the list. Between flights and transfers, you would have almost nothing left."
+
+faq:
+  - q: "Which combination is easiest?"
+    a: "Reunion or Mauritius, because many flights from Europe already stop there. The flight between Reunion and Tana takes under two hours."
+  - q: "Can I fly straight from Reunion to Sainte-Marie?"
+    a: "Yes, from 16 December 2026, according to Air Madagascar's announcement: two flights a week link Reunion, Sainte-Marie and Antananarivo."
+  - q: "Are there flights between Madagascar and the Comoros?"
+    a: "Yes. Since 30 July 2026, Air Madagascar has flown from Antananarivo to Moroni via Mahajanga, twice a week. You can also go via Mayotte with Ewa Air."
+  - q: "Do I need a visa for Mauritius?"
+    a: "French nationals do not, for a tourist stay of under three months, according to France Diplomatie. Check the rules for your nationality before you travel."
+  - q: "How many days should I plan on the second island?"
+    a: "At least four or five days. With less, flights and transfers take up most of the time."
+
+sources:
+  - name: "Air Journal: Madagascar Airlines to link Reunion with Sainte-Marie and Antananarivo (October 2026, in French)"
+    url: "https://www.air-journal.fr/2026-10-01-madagascar-airlines-reliera-la-reunion-a-sainte-marie-et-antananarivo-en-atr-72-5277831.html"
+  - name: "L'Express de Madagascar: the Madagascar-Comoros air link restored (August 2026, in French)"
+    url: "https://www.lexpress.mg/2026/08/transport-le-corridor-aerien-madagascar.html"
+  - name: "Air Madagascar: codeshare agreement with Ewa Air (April 2026)"
+    url: "https://madagascarairlines.com/en/informations/about-madagascar-airlines/our-latest-news/news/accord-de-partage-de-code-entre-madagascar-airlines-et-ewa-air"
+
+related:
+  - destinations/sainte-marie
+  - preparer/vols-interieurs
+  - preparer/madagascar-ou-maurice
+  - culture/masonjoany

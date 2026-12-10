@@ -1,0 +1,88 @@
+template: article
+name: "Domestic flights"
+title: "Domestic flights in Madagascar: delays, cancellations, baggage and plan B"
+description: "Air Madagascar, network, baggage allowance, delays and cancellations, charter flights: how to use domestic flights in Madagascar without putting your trip at risk."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "A domestic flight replaces one or two days on the road. To reach Morondava, Tulear, Nosy Be, Sainte-Marie or Fort-Dauphin, it is often the only sensible way to fit a two-week itinerary. But the network has few aircraft, and schedule changes are part of the trip."
+warning: "France Diplomatie reports that domestic flights are regularly delayed, postponed or cancelled, and that help with a hotel is practically non-existent when this happens. Check your times the day before and on the day itself."
+
+facts_title: "Key points"
+facts:
+  - label: "Airline"
+    value: "Air Madagascar (name restored on 31 October 2026, formerly Madagascar Airlines)"
+  - label: "Fleet"
+    value: "ATR 72 turboprops with roughly 60 to 70 seats"
+  - label: "Checked baggage"
+    value: "20 kg in economy"
+  - label: "Cabin baggage"
+    value: "5 kg in economy"
+  - label: "Golden rule"
+    value: "A night in Tana before the international flight"
+
+sections:
+  - heading: "Who flies, and where"
+    photo: "preparer/transports"
+    caption: "The Avenue of the Baobabs, near Morondava. Most travellers reach the west by flying from Tana."
+    paragraphs:
+      - "The national airline runs most scheduled flights from Antananarivo. Created in 2021 as Madagascar Airlines to take over the business of Air Madagascar and its subsidiary Tsaradia, it went back to the name Air Madagascar on 31 October 2026. It mostly flies ATR 72s to the main provincial towns: Nosy Be, Diego-Suarez, Sainte-Marie, Tamatave, Morondava, Tulear, Fort-Dauphin, Mahajanga, Sambava and others."
+      - "In January 2026, Madagascar's civil aviation authority published the list of airlines authorised for public air transport. Madagascar Airlines was the only one authorised for scheduled flights. Four other companies were authorised for on-demand flights only: Madagascar Trans Air, GS Aviation, HFF Travel Airways and Madagascar Fly Alliance."
+
+  - heading: "Delays and cancellations: what to expect"
+    paragraphs:
+      - "With few aircraft, one breakdown or delay affects the whole day, sometimes several days. As recently as September 2026, an ATR was grounded for lack of a spare engine, and flights were postponed. The airline has announced a recovery plan and a larger fleet, but caution is still wise."
+      - "A departure time can also be brought forward or changed the day before. That is why your agency, driver or hotel must be able to reach you at any time."
+    bullets:
+      - "Confirm the time the day before and on the morning of the flight, with the airline or your agency."
+      - "Get to the airport early, especially if the time has been brought forward."
+      - "Never plan a domestic flight and the international flight on the same day."
+      - "Keep a spare day in the programme, ideally just before returning to Tana."
+      - "Have enough money for an unplanned hotel night: help is rare when a flight is cancelled."
+
+  - heading: "Baggage"
+    paragraphs:
+      - "On domestic flights, Air Madagascar's economy fares include 20 kg of checked baggage and 5 kg in the cabin. The Privilège fare allows 30 kg in the hold and 10 kg in the cabin. That is less than on long-haul flights: if you arrive with 23 kg, you will pay a supplement on your first domestic flight."
+      - "Overhead bins on ATRs are small. Keep a small bag in the cabin with your papers, medicines, camera and a change of clothes. Keep valuables on you: France Diplomatie reports thefts from checked baggage at Ivato."
+
+  - heading: "Plan B"
+    paragraphs:
+      - "If a flight is cancelled, there are several options depending on where you are: wait for the next flight, reach another town by road with your driver or, for bigger budgets, charter a small plane from an airline authorised for on-demand flights. A local agency that knows the ground knows which solutions exist and reorganises the programme for you."
+      - "For short legs, compare with the road. Tana-Andasibe or Tana-Antsirabe are easy by car. For Tana-Morondava or Tana-Tulear, flying saves one or two days."
+
+tips:
+  - kind: bonplan
+    text: "Book your domestic flights with the agency that organises your tour. It matches the times with the stops and handles everything if a flight changes."
+  - kind: avoid
+    text: "Turning up at the airport with 23 kg of checked baggage. Pack 20 kg at most, or budget for the supplement."
+
+faq:
+  - q: "Are domestic flights reliable?"
+    a: "They are useful, but delays, postponements and cancellations are frequent, according to France Diplomatie. Keep a spare day and confirm each flight the day before and on the day."
+  - q: "What baggage is allowed?"
+    a: "In economy, 20 kg of checked baggage and 5 kg in the cabin. The Privilège fare allows 30 kg in the hold and 10 kg in the cabin."
+  - q: "Are Madagascar Airlines and Air Madagascar the same airline?"
+    a: "Yes. The national airline, created in 2021 as Madagascar Airlines, went back to the historic name Air Madagascar on 31 October 2026."
+  - q: "What if my flight is cancelled?"
+    a: "Tell your agency straight away. Depending on the case, you wait for the next flight, continue by road or charter a small plane. Have enough for a hotel night: help from the airline is rare."
+  - q: "Can I take a domestic flight on the day I fly home?"
+    a: "It is strongly discouraged. Sleep in Tana the night before the international flight: one delay is enough to make you miss it."
+
+sources:
+  - name: "France Diplomatie: Madagascar travel advice (air travel, in French)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Air Madagascar: baggage allowance"
+    url: "https://airmadagascar.com/en/informations/all-about-luggage-on-board/allowed-baggage-weight-size-number-of-bags"
+  - name: "Midi Madagasikara via AllAfrica: five airlines authorised (January 2026, in French)"
+    url: "https://fr.allafrica.com/stories/202601280329.html"
+  - name: "Newsmada: an ATR grounded for lack of spare engines (September 2026, in French)"
+    url: "https://newsmada.com/2026/09/02/madagascar-airlines-un-atr-cloue-au-sol-faute-de-moteurs-de-reserve/"
+
+related:
+  - preparer/transports
+  - preparer/combien-de-jours
+  - preparer/valise
+  - preparer/quand-reserver

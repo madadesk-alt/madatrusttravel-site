@@ -1,0 +1,86 @@
+template: article
+name: "When to book?"
+title: "When to book your trip to Madagascar: flights, lodges and drivers"
+description: "How far in advance to book the international flight, domestic flights, hotels and driver for Madagascar, depending on the season, and what can wait."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "In Madagascar, good hotels are scarce in some regions, domestic flights have few seats and the best drivers are booked early in high season. Booking at the right time keeps you from paying more for less."
+warning: "Domestic flight schedules often change, sometimes shortly before departure. Booking early does not replace checking the times the day before and on the day of the flight, as France Diplomatie advises."
+
+facts_title: "Key points"
+facts:
+  - label: "High season"
+    value: "July-August, then October-November and the end-of-year holidays"
+  - label: "In high season"
+    value: "Book 4 to 6 months ahead"
+  - label: "Off season"
+    value: "2 to 3 months is usually enough"
+  - label: "Book first"
+    value: "The international flight, then domestic flights and lodges"
+
+sections:
+  - heading: "The busiest periods"
+    photo: "preparer/meilleure-saison"
+    caption: "Rice fields in the Highlands. The dry season, from April to November, is the most popular."
+    paragraphs:
+      - "July and August bring the most travellers: it is the dry season, the European summer holidays and the whale season at Sainte-Marie. The end-of-year holidays are also very busy, especially on Nosy Be. October and November attract many travellers, with weather that is still dry and baby lemurs."
+      - "During these periods, lodges in the best-known parks, such as Andasibe, Isalo, the Tsingy or Nosy Be, can be full several months ahead. Domestic flights to Morondava, Tulear, Nosy Be or Sainte-Marie fill up quickly."
+
+  - heading: "A suggested timeline"
+    table:
+      head: ["What", "High season", "Rest of the year"]
+      rows:
+        - ["International flight", "4 to 6 months ahead", "2 to 3 months ahead"]
+        - ["Domestic flights", "At the same time as the tour", "1 to 2 months ahead"]
+        - ["Lodges in parks and small islands", "4 to 6 months ahead", "1 to 2 months ahead"]
+        - ["Driver and vehicle", "3 to 4 months ahead", "1 month ahead"]
+        - ["Park guides", "On the spot, through the agency or hotel", "On the spot"]
+        - ["Boat trips, whale watching", "A few weeks ahead, or on the spot", "On the spot"]
+    paragraphs:
+      - "These timings are guidelines, not rules. A simple RN7 trip in May is quicker to arrange than a tour of the west with several domestic flights in August."
+
+  - heading: "What order to book in"
+    bullets:
+      - "First fix your dates and the length of the trip, then book the international flight. Everything else depends on it."
+      - "Then have the agency build the tour, together with the domestic flights, so that the times match."
+      - "Book lodges in the parks and on small islands as soon as the tour is confirmed."
+      - "Leave for later what is easy to book on the spot: park guides, excursions, restaurants."
+      - "Take out travel insurance when you make the first payment, so you are covered if you have to cancel."
+
+  - heading: "Can you book late?"
+    paragraphs:
+      - "Yes, especially off season, from April to June or in September. Local agencies can often put a tour together in a few weeks. You will have less choice of hotels and drivers, and domestic flights may be short of seats. In high season, a trip booked a month ahead risks second-choice hotels, or long days on the road to replace a flight."
+
+tips:
+  - kind: bonplan
+    text: "Travel in May-June or September: the weather is still pleasant, there is more availability and prices are often lower than in July-August."
+  - kind: avoid
+    text: "Booking the international flight before checking which days the domestic flights you need operate. Some routes only fly a few days a week."
+
+faq:
+  - q: "How far ahead should I book for July-August?"
+    a: "Four to six months ahead, especially if you want lodges in the well-known parks or domestic flights to the west, the south or the islands. The best places fill up fast."
+  - q: "Can I book a month ahead?"
+    a: "Off season, often yes. In high season it is riskier: less choice of hotels, full domestic flights, drivers already taken."
+  - q: "Should I book park guides in advance?"
+    a: "Usually not. Guides are hired at the park entrance, or through the agency or hotel the day before. For a specialist guide, in birdwatching for example, let the agency know in advance."
+  - q: "What is the cheapest period?"
+    a: "The rainy season, from January to March, is the least busy, but some regions are hard to reach then. The best compromise between price and weather is May-June and September."
+  - q: "Should I book domestic flights myself?"
+    a: "It is better to book them with the agency that organises your tour. It matches the times with the stops and can reorganise the programme if a flight changes."
+
+sources:
+  - name: "France Diplomatie: Madagascar travel advice (domestic flights, in French)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "KAYAK: Paris-Antananarivo flight prices by period"
+    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/budget
+  - preparer/vols-interieurs
+  - preparer/payer-agence

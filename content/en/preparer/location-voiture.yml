@@ -1,0 +1,82 @@
+template: article
+name: "Renting a car without a driver"
+title: "Renting a car without a driver in Madagascar: licence, roads, risks"
+description: "Can you drive yourself in Madagascar? Licence, rental companies, road conditions, night driving and insurance: what to know before renting a car without a driver."
+kicker: "Plan your trip"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Plan"
+    page: preparer
+intro: "Renting a car and heading off on your own is the usual way to travel in many countries. In Madagascar it is possible, but rare, and the French authorities advise against it. Most travellers choose a car with a driver. This guide explains why, and what you need to know if you still want to drive yourself."
+warning: "France Diplomatie strongly recommends flying and hiring vehicles with a driver, not travelling alone in a vehicle and staying on the main roads. It urges travellers not to use national roads at night."
+
+facts_title: "Key points"
+facts:
+  - label: "Licence"
+    value: "France Diplomatie accepts a French licence for short stays; check the rules for yours"
+  - label: "Rental companies"
+    value: "Few, mostly in Tana, and often with a driver only"
+  - label: "Outside towns"
+    value: "A 4x4 is essential"
+  - label: "Rainy season"
+    value: "Some roads become impassable from January to April"
+  - label: "Avoid"
+    value: "Driving at night"
+
+sections:
+  - heading: "Is it possible?"
+    photo: "preparer/securite"
+    caption: "A road through a village. Pedestrians, zebus, carts and bush taxis share the tarmac."
+    paragraphs:
+      - "Yes, but the choice is limited. A few companies, mostly in Antananarivo, rent cars without a driver. Many agencies, including some international brands present in Tana, only rent with a driver. Outside the capital, finding a car to drive yourself becomes difficult."
+      - "As for paperwork, France Diplomatie says a French driving licence can be used during a short stay, and that a long stay requires an International Driving Permit as well. Rules may differ for other licences, and some rental companies ask every customer for an International Driving Permit: check before you book."
+
+  - heading: "Why most travellers take a driver"
+    paragraphs:
+      - "France Diplomatie describes the state of the roads as very unpredictable. Potholes, narrow bridges, zebus, carts and pedestrians are everywhere, national roads included. Road signs are rare, and finding the right road out of a town is not always easy."
+      - "Then there is safety. The French authorities report attacks on roads outside towns, especially in the south, and recommend not using them after dark. A driver knows which roads to avoid, when to set off and where to stop."
+      - "As for price, a car without a driver is not necessarily much cheaper: the deposit is often high, the insurance limited, and you pay for fuel. A driver knows the tracks, can change a wheel in the middle of nowhere and keeps you from getting lost."
+
+  - heading: "If you still want to drive"
+    bullets:
+      - "Stick to the main paved roads, such as the RN7 between Tana and Antsirabe or the road to Andasibe."
+      - "Take a 4x4 as soon as you leave the towns. France Diplomatie considers it essential outside urban areas."
+      - "Never drive at night, and plan short legs: 200 km can take half a day."
+      - "Always carry cash, water, an offline map on your phone and the rental company's number."
+      - "Read the insurance contract: France Diplomatie points out that insurance is compulsory, but that settling claims remains very unpredictable."
+      - "Avoid the rainy season, from January to April, when some roads become impassable."
+
+  - heading: "A middle way"
+    paragraphs:
+      - "If you like independence, you can mix both. Take a driver for the long legs and the tracks, then rent a scooter or a quad for a few hours where distances are short, on Nosy Be or Sainte-Marie for example. Check the vehicle and wear a helmet: France Diplomatie reports that two-wheeler accidents are serious and frequent."
+
+tips:
+  - kind: bonplan
+    text: "Ask for one quote with a driver and one without for the same route. Once fuel, deposit and insurance are counted, the gap is often smaller than you think."
+  - kind: avoid
+    text: "Driving alone on the roads of the south or the west, far from towns, let alone after dark."
+
+faq:
+  - q: "Can I drive in Madagascar with my licence?"
+    a: "According to France Diplomatie, a French licence is valid for a short stay, and a long stay requires an International Driving Permit as well. Other licences may follow different rules, and some rental companies always ask for an International Driving Permit: check with them."
+  - q: "Where can I rent a car without a driver?"
+    a: "Mostly in Antananarivo, from a few companies. Many agencies, including international brands, only rent with a driver. In the provinces the choice is very limited."
+  - q: "Is renting without a driver cheaper?"
+    a: "Not always. You have to count the deposit, often high, the insurance, the fuel and the risk of breaking down far from anywhere. Compare two quotes for the same route before deciding."
+  - q: "Can I drive at night?"
+    a: "No. France Diplomatie urges travellers not to use national roads at night, because of accidents and attacks. Plan your legs so that you arrive before dark."
+  - q: "Do I need a 4x4?"
+    a: "On the main paved roads, an ordinary car can be enough. As soon as you leave the towns, and for the west or the Tsingy, a 4x4 is essential."
+
+sources:
+  - name: "France Diplomatie: Madagascar travel advice (licence, roads, vehicles with driver, in French)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Le Routard: transport in Madagascar (in French)"
+    url: "https://www.routard.com/guide/madagascar/945/transport.htm"
+
+related:
+  - preparer/chauffeur-guide
+  - preparer/securite
+  - preparer/transports
+  - preparer/taxi-brousse
