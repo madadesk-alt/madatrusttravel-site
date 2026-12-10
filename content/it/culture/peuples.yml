@@ -1,0 +1,60 @@
+template: article
+kicker: Cultura
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Cultura
+name: I popoli del Madagascar
+title: 'I popoli del Madagascar: merina, betsileo, sakalava e gli altri'
+description: I diciotto gruppi riconosciuti in Madagascar, da dove vengono, dove vivono e cosa li distingue, dai risicoltori degli Altopiani ai pastori del Sud e ai pescatori vezo.
+intro: 'Si dice spesso che in Madagascar ci siano diciotto etnie. La cifra viene da una suddivisione stabilita all''epoca della colonizzazione, e gli stessi malgasci la discutono. Aiuta comunque a capire la diversità dell''isola: i risicoltori degli Altopiani, i pastori di zebù del Sud, i pescatori della costa ovest. Tutti parlano la stessa lingua, con i loro accenti, e condividono il culto degli antenati.'
+facts_title: L'essenziale
+facts:
+- label: Origini
+  value: Austronesiane, dal Sud-est asiatico, e africane
+- label: Numero
+  value: Diciotto gruppi spesso citati
+- label: I più numerosi
+  value: Merina e betsimisaraka
+- label: Ciò che li unisce
+  value: La lingua malgascia, il culto degli antenati, il fihavanana
+sections:
+- heading: Origini da due oceani
+  photo: culture/tombeaux
+  caption: Una tomba mahafaly ornata di aloalo scolpiti, nel Sud.
+  paragraphs:
+  - I primi abitanti arrivarono via mare nel corso del primo millennio, dal Sud-est asiatico, probabilmente dalla regione del Borneo. Portarono la lingua, la coltivazione del riso e la piroga a bilanciere. A loro si unirono popolazioni dell'Africa orientale, poi mercanti arabi e, più tardi, europei, indiani e cinesi.
+  - Gli studi genetici mostrano che tutti i malgasci hanno antenati sia asiatici sia africani, in proporzioni che variano da regione a regione.
+- heading: Gli Altopiani
+  paragraphs:
+  - I merina, intorno ad Antananarivo, sono i più numerosi. Il loro regno unificò gran parte dell'isola nell'Ottocento. Sono risicoltori, e il loro dialetto è alla base del malgascio ufficiale.
+  - Più a sud, i betsileo, intorno a Fianarantsoa e Ambositra, sono famosi per le risaie a terrazze scolpite sui fianchi delle colline. Nelle loro foreste vivono anche gli zafimaniry, celebri per l'arte del legno.
+- heading: Le coste e il Sud
+  paragraphs:
+  - Sulla costa est, i betsimisaraka vivono di pesca, chiodi di garofano, caffè e vaniglia. A ovest, i sakalava fondarono potenti regni, il Menabe e il Boina. I vezo, spesso associati ai sakalava, sono pescatori nomadi del mare, sulle loro piroghe a vela del canale del Mozambico.
+  - Nel Sud arido vivono gli antandroy, il popolo delle spine, i mahafaly, noti per le tombe ornate di aloalo scolpiti, e i bara, allevatori di zebù intorno all'Isalo. Al nord, i tsimihety e gli antakarana. A sud-est, gli antaimoro, custodi delle scritture arabo-malgasce, i sorabe, e della carta che porta il loro nome.
+- heading: L'elenco dei diciotto
+  paragraphs:
+  - I diciotto gruppi citati più spesso sono antaifasy, antaimoro, antaisaka, antakarana, antambahoaka, antandroy, antanosy, bara, betsileo, betsimisaraka, bezanozano, mahafaly, makoa, merina, sakalava, sihanaka, tanala e tsimihety. Molti malgasci oggi insistono su ciò che li unisce più che su queste suddivisioni.
+tips:
+- kind: bonplan
+  text: Chiedete alla vostra guida a quale popolo appartiene e quali fady rispetta il suo villaggio. La conversazione dura spesso chilometri.
+- kind: avoid
+  text: Classificare le persone in base all'aspetto. Le origini si mescolano da secoli, e l'argomento può essere delicato.
+faq:
+- q: Quante etnie ci sono in Madagascar?
+  a: Se ne citano spesso diciotto, una suddivisione ereditata dal periodo coloniale. Tutti parlano malgascio, con varianti regionali.
+- q: Da dove vengono i malgasci?
+  a: Dal Sud-est asiatico, probabilmente dalla regione del Borneo, e dall'Africa orientale. Tutti i malgasci hanno antenati venuti da entrambe le regioni.
+- q: Qual è il popolo più numeroso?
+  a: I merina, sugli Altopiani intorno ad Antananarivo, seguiti dai betsimisaraka della costa est.
+sources:
+- name: 'Wikipedia: i gruppi etnici del Madagascar (in francese)'
+  url: https://fr.wikipedia.org/wiki/Groupes_ethniques_de_Madagascar
+- name: 'Wikipedia: il popolamento del Madagascar (in francese)'
+  url: https://fr.wikipedia.org/wiki/Peuplement_de_Madagascar
+related:
+- culture/histoire
+- culture/tombeaux
+- preparer/langues
+- artisanat/bois-zafimaniry
