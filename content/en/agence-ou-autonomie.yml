@@ -1,0 +1,164 @@
+template: choice
+name: Travel without an agency?
+headline: Travel without an agency?
+title: Madagascar without an agency? Local agency, agency in Europe or independent travel
+description: 'Agency in Europe, local agency in Madagascar or independent travel: pros, limits, protection, price and a quick test to find out which suits you.'
+kicker: Choose well
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: You can organise everything yourself, book with a local agency or go through an agency in Europe. All three work, but the price, the protection and the comfort are not the same. Here are the essentials in two minutes, plus a test to see which suits you.
+options_title: Three ways to travel
+labels:
+  pros: Pros
+  cons: Limits
+  meters: At a glance
+options:
+- id: agence-europe
+  name: Agency in Europe
+  for: For those who want someone close to home to talk to and the strongest protection.
+  pros:
+  - An adviser close to home.
+  - If the agency is established in the European Union and sells you a package, EU law protects you, including against its bankruptcy.
+  cons:
+  - 'Usually the most expensive option: it works with a local agency itself.'
+  meters:
+  - level: 3
+    label: Legal protection
+  - level: 3
+    label: Price
+  - level: 1
+    label: Freedom on the ground
+- id: agence-locale
+  name: Local agency
+  for: For those who want a tailor-made tour, organised by people who live there.
+  pros:
+  - Often cheaper, with no middleman.
+  - People who know the roads, the drivers and the hotels first-hand.
+  - More flexibility along the way.
+  cons:
+  - Less legal protection than in Europe. Check the Ministry of Tourism licence and the reviews.
+  meters:
+  - level: 2
+    label: Legal protection
+  - level: 2
+    label: Price
+  - level: 2
+    label: Freedom on the ground
+- id: autonomie
+  name: Independent
+  for: For travellers who have time, speak some French and like the unexpected.
+  pros:
+  - 'The lowest budget: bush taxis, small hotels, gargotes.'
+  - Complete freedom.
+  cons:
+  - Everything takes longer.
+  - The French authorities advise against going alone, without an agency, into remote regions.
+  meters:
+  - level: 1
+    label: Legal protection
+  - level: 1
+    label: Price
+  - level: 3
+    label: Freedom on the ground
+quiz:
+  title: Take the test
+  subtitle: Six questions, thirty seconds
+  label_yes: 'Yes'
+  label_no: 'No'
+  empty: 'Answer the six questions: the option that suits you best will appear here and be highlighted above.'
+  partial: 'Almost there: %n of %t answers.'
+  questions:
+  - text: Do you have less than three weeks on the ground?
+    w_yes:
+    - 1
+    - 2
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: Do you want to go to the west, the south or remote parks?
+    w_yes:
+    - 1
+    - 1
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: Do you speak some French, and does the unexpected not scare you?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: Is your budget tighter than your time?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: Do you want the strongest legal protection, for a family trip or a honeymoon for example?
+    w_yes:
+    - 3
+    - 0
+    - 0
+    w_no:
+    - 0
+    - 1
+    - 1
+  - text: Do you like talking directly to the people who organise your trip on the ground?
+    w_yes:
+    - 0
+    - 2
+    - 1
+    w_no:
+    - 1
+    - 0
+    - 0
+  results:
+  - title: An agency in Europe will suit you
+    text: 'You value peace of mind and protection. Check that the agency is established in the European Union and sells you a package: that is what gives you the guarantees of EU law.'
+  - title: A local agency will suit you
+    text: You want a tailor-made, well-organised tour at a fair price. Choose an agency with a Ministry of Tourism licence, ask for several quotes and read our guide to paying safely.
+  - title: Independent travel will suit you
+    text: You have time and a taste for adventure. Stay on the main roads, never drive at night and use an agency or a guide for remote regions.
+official:
+  title: What the French authorities say
+  paragraphs:
+  - France Diplomatie advises against venturing alone, without an agency-type structure, into remote regions, and recommends vehicles with a driver and no night journeys. On main roads such as the RN7, many travellers still go independently, by bush taxi or bus.
+honest:
+  title: Our position, openly
+  paragraphs:
+  - 'MadaTrust Travel puts travellers in touch with licensed local agencies, so we have an interest in you choosing an agency, and we would rather say so. If that is your choice, we compare several quotes for you, free of charge. You then pay the agency directly: MadaTrust Travel never handles the money for your trip.'
+  cta: Get my free quote
+  links:
+  - page: preparer/payer-agence
+    label: Paying a local agency
+  - page: preparer/taxi-brousse
+    label: Travelling by bush taxi
+  - page: preparer/voyager-seul
+    label: Travelling alone
+faq:
+- q: Can you travel in Madagascar without an agency?
+  a: Yes, especially on the RN7 and the main roads, by bush taxi or bus. It takes time and flexibility. For remote regions, the French authorities advise against going alone without an agency-type structure.
+- q: Is a local agency cheaper?
+  a: Often, yes. An agency in Europe works with a local agency itself, and every middleman has a cost. Booking directly on the ground means fewer middlemen, but also less legal protection.
+- q: Which option protects you best?
+  a: 'A package bought from an organiser established in the European Union: it is responsible for every service and must be insured against bankruptcy. With a local agency, recourse is harder. Travelling independently, you handle each service yourself.'
+- q: Is MadaTrust Travel an agency?
+  a: No. MadaTrust Travel is a free matching service. We request and compare quotes from licensed local agencies. You sign with and pay the chosen agency directly, and it is responsible for the trip.
+sources:
+- name: 'France Diplomatie: Madagascar travel advice (agencies, remote regions, vehicles with driver, in French)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'Your Europe: package travel and linked travel arrangements'
+  url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm
+- name: 'L''Express de Madagascar via AllAfrica: licence C required for tourism operators (November 2026, in French)'
+  url: https://fr.allafrica.com/stories/202611190437.html
