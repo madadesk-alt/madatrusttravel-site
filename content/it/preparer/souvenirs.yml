@@ -1,0 +1,71 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: 15 souvenir malgasci
+title: 15 souvenir del Madagascar utili, locali e che fanno vivere gli artigiani
+description: 'Rafia, lambahoany, seta, carta antemoro, pepe selvatico, vaniglia, cioccolato: quindici souvenir prodotti in Madagascar, dove comprarli e come riportarli.'
+intro: 'I migliori souvenir del Madagascar si usano una volta a casa: un cesto di rafia per il mercato, un pareo per la spiaggia, il pepe selvatico per la cucina. Sono fatti sul posto, spesso da donne riunite in cooperative, e i soldi spesi restano nel paese.'
+facts_title: L'essenziale
+facts:
+- label: Dove comprare
+  value: Dall'artigiano, in cooperativa, o al mercato della Digue a Tana
+- label: I più leggeri
+  value: Rafia, lambahoany, carta antemoro, spezie
+- label: Da conservare
+  value: Le fatture, soprattutto per legno e vaniglia
+- label: Da evitare
+  value: Animali, piante protette, palissandro
+sections:
+- heading: Da indossare e usare
+  photo: artisanat/papier-antemoro
+  caption: Carta antemoro con fiori secchi, fatta a mano ad Ambalavao.
+  bullets:
+  - Un cesto o una borsa di rafia intrecciati a mano, robusti e leggeri.
+  - Un cappello di paglia, indispensabile sul posto e utile al ritorno.
+  - 'Un lambahoany, il pareo stampato, con un proverbio malgascio scritto in basso: fatevelo tradurre.'
+  - Una sciarpa di seta selvatica, tessuta sugli Altopiani intorno ad Ambalavao e Soatanana.
+  - Una tovaglia o tovaglioli ricamati, specialità di Tana e Antsirabe.
+- heading: Da appendere e da esporre
+  bullets:
+  - Carta antemoro, fatta a mano ad Ambalavao con fiori secchi inclusi nella pasta.
+  - Un oggetto di intarsio zafimaniry, come una scatola o un vassoio, comprato ad Ambositra.
+  - 'Un oggetto in corno di zebù: cucchiaio, pettine, braccialetto.'
+  - Un giocattolo in metallo riciclato, auto o taxi-brousse fatto con le lattine, ad Antsirabe.
+  - Una pietra decorativa levigata, labradorite o quarzo, con la sua fattura.
+- heading: Da mangiare e da bere
+  bullets:
+  - Vaniglia della Sava, morbida e profumata.
+  - Pepe selvatico, il voatsiperifery, raccolto nella foresta, dal profumo legnoso e agrumato.
+  - Pepe rosa e chiodi di garofano, per la cucina di tutti i giorni.
+  - Cioccolato prodotto in Madagascar con il cacao del Sambirano.
+  - Un rhum arrangé in bottiglia etichettata, ben imballato in stiva.
+- heading: Comprare in modo giusto
+  paragraphs:
+  - 'Comprate il più possibile dall''artigiano, nel suo laboratorio o nella sua cooperativa: ad Ambalavao per seta e carta, ad Ambositra per il legno, ad Antsirabe per ricami e giocattoli, nella Sava per la vaniglia. Pagate il giusto prezzo, e spesso vedete il lavoro.'
+  - 'Il mercato della Digue, a Tana, sulla strada dell''aeroporto, riunisce quasi tutto per gli ultimi acquisti. Contrattate col sorriso, ma senza schiacciare il prezzo: qualche migliaio di ariary cambia poco per voi, molto per l''artigiano.'
+tips:
+- kind: bonplan
+  text: 'Lasciate spazio in valigia fin dalla partenza, o portate una borsa pieghevole: rafia e tessuti occupano spazio, non peso.'
+- kind: avoid
+  text: Riportare un carapace di tartaruga, conchiglie rare, un'orchidea o un oggetto in palissandro. È vietato, e questi acquisti alimentano il saccheggio.
+faq:
+- q: Quale souvenir riportare dal Madagascar?
+  a: Un oggetto in rafia, un lambahoany, una sciarpa di seta, carta antemoro, pepe selvatico o vaniglia. Sono leggeri, utili e fatti sul posto.
+- q: Dove comprare artigianato in Madagascar?
+  a: Dagli artigiani degli Altopiani, ad Ambalavao, Ambositra e Antsirabe, o al mercato della Digue ad Antananarivo, sulla strada dell'aeroporto.
+- q: Quali souvenir sono vietati?
+  a: Gli animali e le loro parti, le piante protette come le orchidee, il palissandro e gli oggetti funerari. Vengono sequestrati in dogana.
+sources:
+- name: 'Wikipedia: il lambahoany, pareo malgascio (in francese)'
+  url: https://fr.wikipedia.org/wiki/Lambahoany
+- name: 'Wikipedia: il voatsiperifery, pepe selvatico del Madagascar (in francese)'
+  url: https://fr.wikipedia.org/wiki/Voatsiperifery
+related:
+- artisanat/soie
+- artisanat/papier-antemoro
+- preparer/rapporter-douane
+- preparer/marches

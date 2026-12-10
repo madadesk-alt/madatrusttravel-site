@@ -1,0 +1,66 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Comprare pietre preziose
+title: 'Zaffiri di Ilakaka e pietre del Madagascar: comprare senza farsi imbrogliare'
+description: Ilakaka, la città dello zaffiro, le pietre fini e decorative del Madagascar, le trappole del vetro e dei sintetici, e i documenti da chiedere per la dogana.
+intro: 'Sulla RN7, tra l''Isalo e Tuléar, la piccola città di Ilakaka è nata da una corsa allo zaffiro nel 1998. In tutto il Madagascar vi proporranno pietre: zaffiri, tormaline, quarzi, labradorite. Le più belle convivono con vetro colorato e pietre sintetiche. Si possono fare acquisti bellissimi, a patto di sapere cosa si compra.'
+facts_title: L'essenziale
+facts:
+- label: Ilakaka
+  value: Città dello zaffiro sulla RN7, tra Ranohira e Sakaraha
+- label: Acquisti senza rischi
+  value: Pietre decorative in negozi seri
+- label: Pietre di valore
+  value: Solo con certificato di laboratorio
+- label: Dogana
+  value: Fattura, certificato d'origine e autorizzazione oltre piccole quantità
+sections:
+- heading: Ilakaka, la città dello zaffiro
+  photo: destinations/isalo
+  caption: L'Isalo, a mezz'ora di strada da Ilakaka.
+  paragraphs:
+  - Un giacimento di zaffiri scoperto alla fine del 1998 ha trasformato un borgo di qualche decina di abitanti in una città cresciuta dal nulla. Sono arrivate decine di migliaia di minatori, seguiti da compratori dello Sri Lanka e della Thailandia. Da allora la febbre si è calmata, ma Ilakaka vive ancora dello zaffiro, dei suoi banchi d'acquisto e dei suoi pozzi scavati a mano.
+  - 'Si possono visitare le zone minerarie con una guida: si vede il lavaggio della ghiaia lungo il fiume e la cernita delle pietre. È una tappa memorabile sulla RN7, da fare di giorno e accompagnati.'
+- heading: Le trappole più comuni
+  paragraphs:
+  - Il vetro colorato e le pietre sintetiche, fabbricate in laboratorio, somigliano moltissimo a quelle vere. Le apatiti verdi vengono a volte vendute come smeraldi. Un grande zaffiro offerto per pochi euro per strada non è quasi mai uno zaffiro.
+  - Sappiate anche che la maggior parte degli zaffiri del mondo viene riscaldata per migliorarne il colore. Questo trattamento è comune e accettato, ma deve essere dichiarato, e cambia il prezzo.
+  bullets:
+  - Non comprate una pietra costosa per strada o da un venditore che vi segue.
+  - Diffidate degli affari eccezionali e dei venditori frettolosi.
+  - Per una pietra di valore, pretendete un certificato di un laboratorio gemmologico riconosciuto.
+  - 'Chiedete sempre una fattura dettagliata: tipo di pietra, peso, trattamento.'
+- heading: Gli acquisti senza rischi
+  paragraphs:
+  - 'Il Madagascar è anche un paradiso delle pietre decorative, economiche e facili da riportare: quarzo rosa, ametista, labradorite dai riflessi blu, celestina, tormalina, legno fossile levigato, ammoniti. Comprate in negozio, sono bei souvenir senza rischi economici.'
+  - Ad Antananarivo e lungo la RN7, in particolare ad Antsirabe e Ilakaka, negozi seri vendono con fattura e certificato d'origine. È anche ciò che vi chiederà la dogana.
+- heading: La dogana
+  paragraphs:
+  - L'esportazione di pietre è regolata dal ministero delle Miniere. Per un viaggiatore la quantità ammessa senza pratiche è bassa, dell'ordine di 250 g di pietre lavorate. Oltre, o per pietre grezze di valore, servono un'autorizzazione e un sigillo. Tenete fatture e certificati insieme al passaporto.
+tips:
+- kind: bonplan
+  text: Se volete una vera pietra preziosa, fissate prima il budget e comprate da un banco che fornisce un certificato di laboratorio. Altrimenti concedetevi pietre decorative.
+- kind: avoid
+  text: Comprare per strada una pietra «a prezzo d'amico» presentata come zaffiro o smeraldo.
+faq:
+- q: Gli zaffiri di Ilakaka sono una truffa?
+  a: No, gli zaffiri di Ilakaka sono veri e rinomati. Il rischio viene dai venditori di strada che propongono vetro o sintetici. Per una pietra di valore, pretendete un certificato di laboratorio.
+- q: Si possono riportare pietre dal Madagascar?
+  a: Sì, in piccola quantità e con fattura e certificato d'origine. Oltre circa 250 g di pietre lavorate serve l'autorizzazione del ministero delle Miniere.
+- q: Quali pietre si comprano senza rischi?
+  a: 'Le pietre decorative vendute in negozio: quarzo rosa, ametista, labradorite, celestina, legno fossile. Costano poco e sono facili da riportare.'
+sources:
+- name: 'GIA: l''estrazione dello zaffiro a Ilakaka e Sakaraha (in inglese)'
+  url: https://www.gia.edu/gia-news-research-sapphire-mining-ilakaka-madagascar
+- name: 'Aviazione civile del Madagascar tramite l''ICAO: limiti per pietre e oro'
+  url: https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf
+related:
+- destinations/isalo
+- preparer/rapporter-douane
+- preparer/souvenirs
+- destinations/antsirabe

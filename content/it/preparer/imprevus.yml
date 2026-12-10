@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Scioperi, blackout, carenze
+title: 'Imprevisti in Madagascar: manifestazioni, interruzioni di corrente, carenze di carburante'
+description: 'Manifestazioni, distacchi di corrente, interruzioni d''acqua, carenze di carburante, bancomat vuoti: come viaggiare in Madagascar quando arriva l''imprevisto, e come prepararsi.'
+intro: 'In Madagascar un programma ben oliato può incepparsi per motivi che non hanno niente a che vedere col meteo: un blackout che dura tutta la sera, un distributore senza gasolio, una manifestazione che blocca il centro di Tana. Niente di tutto ciò impedisce di viaggiare. Basta tenere un margine e qualche riserva.'
+facts_title: L'essenziale
+facts:
+- label: Elettricità
+  value: Distacchi regolari nelle grandi città
+- label: Acqua
+  value: Interruzioni frequenti a Tana, l'hotel ha spesso una riserva
+- label: Manifestazioni
+  value: Starne alla larga
+- label: Avere sempre
+  value: Contanti, una batteria carica, un giorno di margine
+sections:
+- heading: Manifestazioni e clima politico
+  photo: destinations/tamatave
+  caption: Tamatave, una delle grandi città toccate dai distacchi di corrente.
+  paragraphs:
+  - Alla fine di settembre 2025, manifestazioni nate dalla rabbia per le interruzioni di acqua e luce hanno portato a un cambio di regime. La calma è tornata a Tana e in provincia, ma possono ancora esserci raduni, soprattutto intorno agli anniversari.
+  - 'State lontani da ogni raduno, anche pacifico, e seguite i consigli dell''hotel o della guida. Le manifestazioni si concentrano di solito nel centro di Antananarivo, intorno alla piazza del 13 Maggio: spesso basta una deviazione.'
+- heading: Distacchi e interruzioni d'acqua
+  paragraphs:
+  - La Jirama, la compagnia nazionale di acqua ed elettricità, organizza regolarmente distacchi, interruzioni a rotazione di qualche ora, ad Antananarivo, Tamatave o Diego-Suarez. La situazione è migliorata nel 2026, ma le interruzioni continuano, soprattutto nella stagione secca, quando le dighe hanno poca acqua.
+  - I buoni hotel hanno un generatore e una riserva d'acqua, i piccoli non sempre. Tenete una lampada frontale a portata di mano, ricaricate tutto appena possibile e non stupitevi se una sera la doccia è fredda.
+- heading: Carburante e trasporti
+  paragraphs:
+  - 'Capita che i distributori restino senza carburante, di solito per qualche giorno. I taxi-brousse partono allora più di rado e alzano i prezzi. Con un autista il problema si risolve a monte: conosce i distributori affidabili e fa il pieno quando può.'
+  - Gli scioperi a volte toccano i trasporti o gli uffici pubblici. Di solito sono annunciati in anticipo sulla stampa locale. L'agenzia o l'hotel vi avviseranno.
+- heading: Soldi e bancomat
+  paragraphs:
+  - Con un blackout o un'interruzione di rete, bancomat e terminali di pagamento si fermano. Fuori dalle grandi città sono già rari. Tenete sempre contanti per due o tre giorni, divisi tra più tasche e borse.
+tips:
+- kind: bonplan
+  text: 'Leggete ogni mattina i titoli de L''Express de Madagascar o di Midi Madagasikara: in due minuti sapete se sono annunciati una manifestazione, uno sciopero o un''interruzione.'
+- kind: avoid
+  text: Prevedere una lunga tappa su strada il giorno prima di un volo internazionale. Basta un posto di blocco, una carenza di carburante o un ingorgo per far saltare tutto.
+faq:
+- q: È sicuro viaggiare in Madagascar dopo le manifestazioni del 2025?
+  a: Secondo le autorità francesi la calma è tornata a Tana e in provincia; consigliano di restare informati ed evitare i raduni. I circuiti turistici funzionano normalmente.
+- q: Le interruzioni di corrente sono frequenti?
+  a: Sì, nelle grandi città, sotto forma di distacchi a rotazione di qualche ora. I buoni hotel hanno un generatore. Portate una lampada frontale e un powerbank.
+- q: Cosa fare in caso di carenza di carburante?
+  a: 'Con un autista, lasciate che si organizzi lui: conosce i distributori. In taxi-brousse aspettatevi partenze più rare e più care, e tenete un giorno di margine.'
+sources:
+- name: 'L''Express de Madagascar via AllAfrica: la Jirama avvia diversi cantieri (novembre 2026)'
+  url: https://fr.allafrica.com/stories/202611070094.html
+- name: 'France Diplomatie: Madagascar, consigli ai viaggiatori (situazione di sicurezza)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/securite
+- preparer/argent
+- preparer/hotels
+- preparer/cyclone

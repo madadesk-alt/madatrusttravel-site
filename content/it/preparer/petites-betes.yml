@@ -1,0 +1,65 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Le piccole bestie del viaggio
+title: 'Sanguisughe, scorpioni, cimici dei letti, zanzare: le piccole bestie del Madagascar'
+description: 'Sanguisughe nelle foreste umide, scorpioni al sud, cimici dei letti, pulci penetranti e zanzare: come proteggersi dalle piccole bestie in Madagascar senza rovinarsi il viaggio.'
+intro: 'Prima la buona notizia: il Madagascar non ha serpenti mortali per l''uomo, né grandi predatori. I fastidi vengono dalle piccole bestie, e restano quasi sempre lievi. Con qualche accorgimento le tenete a distanza e vi godete le foreste in tranquillità.'
+facts_title: L'essenziale
+facts:
+- label: Serpenti
+  value: Nessuna specie pericolosa per l'uomo
+- label: Sanguisughe
+  value: Foreste umide dell'Est, soprattutto nella stagione delle piogge
+- label: Scorpioni
+  value: Regioni secche del Sud e dell'Ovest
+- label: Il vero rischio
+  value: Le zanzare, che trasmettono malaria e dengue
+sections:
+- heading: Le sanguisughe delle foreste umide
+  photo: destinations/ranomafana
+  caption: La foresta umida di Ranomafana, regno delle sanguisughe dopo la pioggia.
+  paragraphs:
+  - A Ranomafana, Andasibe, Masoala o Marojejy, i sentieri umidi ospitano sanguisughe terrestri, soprattutto dopo la pioggia. Salgono dalle scarpe e si infilano sotto i vestiti. Il morso non fa male e non trasmette malattie, ma sanguina per un po'.
+  - Infilate i pantaloni in calze alte e controllate le gambe a ogni sosta. Per toglierne una, fate scivolare un'unghia sotto la ventosa invece di tirare, oppure aspettate che cada da sola. Un po' di sale o di repellente la fa staccare.
+- heading: Scorpioni e ragni
+  paragraphs:
+  - Al Sud e all'Ovest, intorno all'Isalo, a Tuléar o agli Tsingy, gli scorpioni escono di notte. La puntura è dolorosa ma raramente grave per un adulto in buona salute. Scuotete le scarpe la mattina, non camminate scalzi la sera e non girate le pietre a mani nude.
+  - I grandi ragni che si incontrano in foresta, come la nefila con la sua tela dorata, sono impressionanti e innocui. La guida ve li mostrerà volentieri.
+- heading: Cimici dei letti e pulci penetranti
+  paragraphs:
+  - 'Le cimici dei letti esistono qui come ovunque, soprattutto negli alloggi molto economici. All''arrivo guardate le cuciture del materasso con la lampada: piccole macchie nere sono un cattivo segno. Tenete la borsa chiusa su una sedia, non sul letto né per terra.'
+  - Le pulci penetranti vivono nella sabbia e nella polvere dei villaggi. La femmina si installa sotto la pelle di un dito del piede e forma una pallina che prude. Portate scarpe chiuse o sandali lontano dalla spiaggia, e se succede fatela togliere bene da un operatore sanitario.
+- heading: Le zanzare
+  paragraphs:
+  - Le zanzare trasmettono la malaria di notte, e dengue o chikungunya di giorno. Sono loro a meritare più attenzione. Un repellente efficace, abiti lunghi la sera e una zanzariera la notte bastano nella stragrande maggioranza dei casi.
+  bullets:
+  - Un repellente al DEET o all'icaridina.
+  - Calze alte e pantaloni leggeri per la foresta.
+  - Una lampada frontale per ispezionare la camera.
+  - Una pinzetta nel kit.
+tips:
+- kind: bonplan
+  text: Per le foreste umide, ghette leggere o calze anti-sanguisughe cambiano la giornata. A volte si trovano all'ingresso dei parchi.
+- kind: avoid
+  text: Camminare scalzi nei villaggi o la sera intorno ai bungalow. È così che si prendono le pulci penetranti e le punture di scorpione.
+faq:
+- q: Ci sono serpenti pericolosi in Madagascar?
+  a: No. I serpenti del Madagascar non sono pericolosi per l'uomo. I veri rischi vengono dalle zanzare.
+- q: Le sanguisughe sono pericolose?
+  a: 'No. Il morso non fa male e non trasmette malattie. Sanguina un po'': disinfettate e mettete un cerotto.'
+- q: Come evitare le cimici dei letti?
+  a: Controllate il materasso all'arrivo, tenete la borsa chiusa e sollevata, e cambiate camera al minimo dubbio. A casa lavate i vestiti a 60 gradi.
+sources:
+- name: 'CDC: Madagascar, informazioni sanitarie per i viaggiatori'
+  url: https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar
+- name: Istituto Pasteur del Madagascar
+  url: https://www.pasteur.mg/
+related:
+- preparer/sante
+- preparer/peste-dengue-rougeole
+- preparer/valise

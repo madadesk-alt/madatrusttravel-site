@@ -1,0 +1,63 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Vegetariani o allergici
+title: Mangiare vegetariano, senza glutine o con allergie in Madagascar
+description: 'La cucina malgascia ruota intorno al riso: una fortuna per chi è senza glutine, una sfida per i vegetariani. I piatti da chiedere, le trappole da evitare e le parole utili in malgascio.'
+intro: In Madagascar si mangia riso tre volte al giorno, con un laoka, il piatto che lo accompagna. Quel laoka contiene spesso carne, anche quando non si vede. Essere vegetariani resta possibile, senza glutine è anzi abbastanza semplice, e con un'allergia bisogna diffidare soprattutto dell'arachide.
+facts_title: L'essenziale
+facts:
+- label: Base dei pasti
+  value: Il riso, naturalmente senza glutine
+- label: Piatti vegetariani
+  value: Verdure a foglia, fagioli, ortaggi, sottaceti, da chiedere senza carne
+- label: Allergia da tenere d'occhio
+  value: L'arachide, molto presente nelle salse
+- label: Da dire
+  value: «Tsy misy hena», senza carne
+sections:
+- heading: 'Vegetariani: si può, con qualche parola'
+  photo: img/marche-legumes
+  caption: Ortaggi, aglio, zenzero e spezie su un banco del mercato.
+  paragraphs:
+  - Il piatto più famoso, il romazava, è un brodo di brèdes, verdure a foglia, quasi sempre cotto con carne di zebù. I fagioli, tsaramaso, e le arachidi bambara, voanjobory, sono spesso stufati con il maiale. La verdura c'è, la carne pure.
+  - Chiedete «tsy misy hena», senza carne, precisando se il pesce vi va bene. Le trattorie e i ristoranti preparano volentieri verdure saltate, ortaggi, sottaceti chiamati lasary o una frittata. Negli hotel turistici il menù propone quasi sempre un piatto vegetariano.
+  - 'Essere vegani è più complicato fuori dalle grandi città: burro, uova e latte condensato si nascondono ovunque, persino nel caffè. Antananarivo, Nosy Be e Diego-Suarez hanno qualche indirizzo vegetariano e vegano.'
+- heading: 'Senza glutine: il riso vi salva'
+  paragraphs:
+  - La cucina malgascia si basa sul riso, e molti dolcetti ne sono fatti, come i mofo gasy, frittelle di farina di riso vendute all'alba. I piatti di riso con un contorno senza salsa raramente creano problemi.
+  - Attenzione al pane e alle viennoiserie, molto diffusi dall'epoca coloniale, alla salsa di soia dei piatti di ispirazione cinese come il mi sao e la zuppa cinese, e alle frittelle. In caso di celiachia, un biglietto in francese che spieghi la vostra dieta aiuta molto.
+- heading: 'Allergie: prima di tutto l''arachide'
+  paragraphs:
+  - 'L''arachide, voanjo in malgascio, è ovunque: nelle salse, negli spiedini, nelle grigliate, nei dolci come il koba, una pasta di riso, banana e arachidi. Per un''allergia grave ditelo a ogni pasto, tenete con voi la terapia d''emergenza e preferite i ristoranti degli hotel, dove la richiesta viene capita meglio.'
+  - 'Sulla costa frutti di mare e pesce sono la base di molti piatti. Le cucine sono piccole e gli stessi utensili servono per tutto: il rischio di contaminazione esiste sempre.'
+  bullets:
+  - 'Tsy misy hena: senza carne.'
+  - 'Tsy misy voanjo: senza arachidi.'
+  - 'Tsy misy trondro: senza pesce.'
+  - 'Misaotra: grazie.'
+tips:
+- kind: bonplan
+  text: Stampate un bigliettino in francese e in malgascio che descriva la vostra dieta o allergia, e mostratelo quando ordinate.
+- kind: avoid
+  text: Dare per scontato che un piatto di verdure sia vegetariano. Chiedete sempre come è stato cucinato.
+faq:
+- q: Si può mangiare vegetariano in Madagascar?
+  a: Sì, con un po' di attenzione. Molti piatti di verdure sono cucinati con la carne, ma basta chiedere «tsy misy hena», senza carne. Gli hotel turistici hanno quasi sempre un piatto vegetariano.
+- q: La cucina malgascia è senza glutine?
+  a: Si basa sul riso, il che aiuta molto. Evitate il pane, le frittelle e i piatti con salsa di soia.
+- q: Come si dice «senza arachidi» in malgascio?
+  a: «Tsy misy voanjo». Per un'allergia grave ripetetelo a ogni pasto e tenete con voi la terapia d'emergenza.
+sources:
+- name: 'Wikipedia: la cucina malgascia (in francese)'
+  url: https://fr.wikipedia.org/wiki/Cuisine_malgache
+- name: 'HappyCow: indirizzi vegetariani e vegani in Madagascar'
+  url: https://www.happycow.net/africa/madagascar/
+related:
+- culture/cuisine
+- preparer/gargotes
+- preparer/mots-malgaches

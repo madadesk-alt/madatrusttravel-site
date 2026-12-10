@@ -1,0 +1,66 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Cosa si può riportare
+title: Cosa si può riportare dal Madagascar e cosa vieta la dogana
+description: 'Vaniglia, spezie, artigianato, pietre, legno, rum, contanti: cosa permette la dogana malgascia in partenza, i limiti da conoscere e cosa è vietato, come gli animali, alcune piante e il palissandro.'
+intro: 'Vaniglia, rafia, pietre levigate, rhum arrangé: in Madagascar le valigie si riempiono in fretta. La maggior parte degli acquisti passa la dogana senza problemi. Alcuni prodotti sono limitati in quantità, altri richiedono un''autorizzazione e alcuni sono vietati. Ecco le regole riunite in un solo posto.'
+warning: 'È vietato portare via animali e piante protetti: lemuri, tartarughe, camaleonti, orchidee, pachypodium, né il palissandro. I sequestri sono frequenti e le sanzioni pesanti.'
+facts_title: L'essenziale
+facts:
+- label: Contanti in partenza
+  value: Al massimo 1.000 € senza attestato di cambio
+- label: Vaniglia
+  value: Limite indicato di 2 kg per viaggiatore
+- label: Pietre lavorate
+  value: 250 g, oltre serve l'autorizzazione del ministero delle Miniere
+- label: Da conservare
+  value: Tutte le fatture e i certificati
+sections:
+- heading: Cosa passa senza problemi
+  photo: nature/epices
+  caption: 'Chiodi di garofano essiccati: le spezie passano la dogana senza difficoltà.'
+  paragraphs:
+  - 'L''artigianato comune viaggia senza difficoltà: rafia, cesteria, ricami, tovaglie, seta, carta antemoro, oggetti in corno di zebù e in metallo riciclato. Anche le spezie, il pepe selvatico, il pepe rosa, il caffè e il cioccolato, per uso personale.'
+  - Per i prodotti vegetali, un documento dell'aviazione civile malgascia indica limiti di 2 kg di vaniglia e 1 kg per gli altri prodotti per viaggiatore. Conservate le fatture, soprattutto per la vaniglia, che a volte viene controllata.
+- heading: Cosa richiede un documento
+  paragraphs:
+  - Gli oggetti in legno, anche piccoli, possono richiedere un'autorizzazione del servizio Acque e Foreste. I negozi seri la forniscono con l'oggetto o sanno ottenerla. Per una statuetta o un vassoio, chiedetela al momento dell'acquisto.
+  - Le pietre preziose e fini sono regolate dal ministero delle Miniere. Per un viaggiatore le quantità ammesse senza pratiche sono basse, dell'ordine di 250 g di pietre lavorate. Oltre, o per pietre grezze di valore, servono un'autorizzazione e un sigillo. Chiedete sempre al venditore una fattura e un certificato d'origine.
+- heading: Cosa è vietato
+  bullets:
+  - 'Animali vivi o morti e loro parti: lemuri, tartarughe e loro carapaci, camaleonti, gechi, uccelli, conchiglie protette.'
+  - 'Piante protette: orchidee, pachypodium, aloe, piante grasse, semi di baobab, salvo con permesso ufficiale.'
+  - Il palissandro e il legno di rosa, il cui taglio è vietato.
+  - Gli oggetti funerari e sacri, come gli aloalo presi dalle tombe, e le antichità.
+  - L'oro, salvo nei limiti fissati e con dichiarazione.
+- heading: Contanti e rientro a casa
+  paragraphs:
+  - Lasciando il Madagascar potete portare solo l'equivalente di 1.000 € in contanti, salvo presentare un attestato di cambio. La dogana ha rafforzato i controlli nel 2026, a Ivato come a Nosy Be.
+  - 'All''arrivo nell''Unione europea si applicano le regole del vostro paese: 1 litro di superalcolici per adulto, divieto di piante vive e frutta fresca senza certificato, rispetto della convenzione CITES sulle specie protette. Un souvenir vietato può essere sequestrato sia in partenza sia all''arrivo.'
+tips:
+- kind: bonplan
+  text: Mettete tutte le fatture in una sola busta, con i certificati del legno e delle pietre. In dogana le tirate fuori in un secondo.
+- kind: avoid
+  text: Comprare un carapace di tartaruga, una conchiglia rara o un'orchidea «perché il venditore dice che è permesso». Non lo è.
+faq:
+- q: Si può riportare vaniglia dal Madagascar?
+  a: Sì, per uso personale. Un documento ufficiale indica un limite di 2 kg per viaggiatore. Conservate la fattura.
+- q: Serve un certificato per gli oggetti in legno?
+  a: 'Spesso sì: gli oggetti in legno possono richiedere un''autorizzazione di Acque e Foreste. Chiedetela al negozio quando comprate. Il palissandro è vietato.'
+- q: Quanti contanti si possono portare fuori dal Madagascar?
+  a: Al massimo l'equivalente di 1.000 €, salvo un attestato di cambio rilasciato da un istituto autorizzato.
+sources:
+- name: 'Aviazione civile del Madagascar tramite l''ICAO: regole doganali, minerarie e fitosanitarie per i viaggiatori'
+  url: https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf
+- name: 'L''Express de Madagascar via AllAfrica: controlli rafforzati su valuta e oro (febbraio 2026)'
+  url: https://fr.allafrica.com/stories/202602260532.html
+related:
+- preparer/vanille
+- preparer/pierres-precieuses
+- preparer/souvenirs
+- preparer/derniere-nuit-tana

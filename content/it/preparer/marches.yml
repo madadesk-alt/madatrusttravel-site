@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: I mercati del Madagascar
+title: 'I mercati del Madagascar: Analakely, Andravoahangy, la Digue e i mercati di provincia'
+description: 'I grandi mercati di Antananarivo e della provincia: cosa vi si trova, quando andarci, come contrattare e come tenere al sicuro le proprie cose.'
+intro: 'Un mercato malgascio è una città nella città: banchi di verdura, riso e pesce essiccato, montagne di vestiti, fabbri, venditori di medicine tradizionali, e ovunque ombrelloni. È uno dei posti migliori per sentire il paese, e per fare acquisti.'
+facts_title: L'essenziale
+facts:
+- label: Per l'artigianato a Tana
+  value: Il mercato della Digue, sulla strada dell'aeroporto
+- label: Per l'atmosfera
+  value: Analakely, nel centro di Tana
+- label: Il più grande
+  value: Andravoahangy, a nord del centro
+- label: Attenzione a
+  value: I borseggiatori tra la folla
+sections:
+- heading: Ad Antananarivo
+  photo: img/marche-parasols
+  caption: Una strada di mercato sotto ombrelloni colorati, vista dall'alto.
+  paragraphs:
+  - Analakely, nel cuore della città bassa, è il mercato più vivace di Tana. I suoi padiglioni con i tetti di tegole e le strade vicine vendono frutta, verdura, spezie, vestiti e oggetti di uso quotidiano. Occupa una parte dello spazio dell'antico Zoma, il grande mercato del venerdì che fece la fama della città.
+  - 'Andravoahangy, a nord del centro, è immenso e meno turistico: tessuti, cesteria, ferramenta, ricambi, e una parte dedicata all''artigianato. Il mercato della Digue, sulla strada dell''aeroporto, riunisce decine di bancarelle di artigianato: rafia, ricami, legno scolpito, pietre, spezie. È il posto comodo per i souvenir, soprattutto l''ultimo giorno.'
+- heading: In provincia
+  paragraphs:
+  - Ogni città ha il suo grande mercato, e i giorni di mercato richiamano i villaggi dei dintorni. Ad Antsirabe il mercato del sabato, Asabotsy, è uno dei più animati degli Altopiani. Ad Ambalavao il mercato degli zebù, il più grande del paese, riunisce ogni settimana i mandriani arrivati dal sud con le loro mandrie.
+  - Sulla costa i mercati del pesce si tengono presto al mattino, al ritorno delle piroghe. Ad Ambositra e Fianarantsoa i mercati mescolano prodotti agricoli e artigianato degli Altopiani.
+- heading: Contrattare e pagare
+  paragraphs:
+  - Nei mercati d'artigianato si contratta, con il sorriso. Chiedete il prezzo, proponete una cifra più bassa e trovate un accordo. Nei mercati alimentari i prezzi sono in genere fissi, e spesso uguali per tutti.
+  - Pagate in ariary, con piccoli tagli, e tenete il denaro diviso in più tasche. Un venditore senza resto per una banconota grande andrà a cercarlo dal vicino.
+- heading: Tenere al sicuro le proprie cose
+  paragraphs:
+  - 'I mercati sono luoghi affollati, e i borseggiatori ci lavorano. Lasciate passaporto e oggetti di valore in hotel, portate la borsa davanti e tirate fuori solo la somma che vi serve. Le macchine fotografiche attirano l''attenzione: chiedete prima di fotografare un venditore.'
+tips:
+- kind: bonplan
+  text: 'Andate al mercato presto, verso le 7 o le 8: fa fresco, i prodotti sono freschi e i venditori hanno tempo di chiacchierare.'
+- kind: avoid
+  text: Andare al mercato con la borsa aperta, il telefono nella tasca posteriore e tutte le banconote nello stesso portafoglio.
+faq:
+- q: Qual è il miglior mercato d'artigianato di Antananarivo?
+  a: Il mercato della Digue, sulla strada dell'aeroporto, che riunisce decine di bancarelle di artigianato. Anche Andravoahangy ha una parte dedicata all'artigianato, meno turistica.
+- q: Lo Zoma esiste ancora?
+  a: Il grande mercato del venerdì di Analakely si è molto ridotto. Il quartiere resta un mercato vivacissimo tutti i giorni.
+- q: Bisogna contrattare nei mercati?
+  a: Nei mercati d'artigianato sì, con il sorriso. Nei mercati alimentari i prezzi sono in genere fissi.
+sources:
+- name: 'Wikipedia: Analakely, quartiere e mercato di Antananarivo (in francese)'
+  url: https://fr.wikipedia.org/wiki/Analakely
+- name: 'France Diplomatie: Madagascar, consigli ai viaggiatori (borseggi nei luoghi affollati)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- destinations/antananarivo
+- preparer/pourboires-marchandage
+- preparer/souvenirs
+- culture/zebu

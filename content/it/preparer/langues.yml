@@ -1,0 +1,64 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Che lingua parlare?
+title: 'Che lingua parlare in Madagascar: malgascio, francese, inglese'
+description: 'Il malgascio si parla ovunque, il francese in città e nel turismo, l''inglese soprattutto a Nosy Be e con le guide: cosa sapere per farsi capire in Madagascar.'
+intro: Tutti i malgasci parlano la stessa lingua, il malgascio, da un capo all'altro dell'isola, con accenti e parole regionali. Il francese è ancora molto presente, eredità della colonizzazione e della scuola, ma molto meno in campagna che in città. L'inglese avanza nel turismo.
+facts_title: L'essenziale
+facts:
+- label: Lingua nazionale
+  value: Il malgascio, parlato da tutti
+- label: Lingue ufficiali
+  value: Il malgascio e il francese
+- label: Francese
+  value: Diffuso in città, negli hotel e tra le guide
+- label: Inglese
+  value: Soprattutto a Nosy Be, nei grandi hotel e con alcune guide
+sections:
+- heading: Il malgascio, la lingua di tutti
+  photo: culture/kabary
+  caption: Un oratore durante uno spettacolo di kabary, l'arte del discorso in malgascio.
+  paragraphs:
+  - 'Il malgascio appartiene alla famiglia delle lingue austronesiane, come l''indonesiano o il tagalog: un ricordo dei primi abitanti arrivati dal Sud-est asiatico più di mille anni fa. Si scrive in alfabeto latino dall''inizio dell''Ottocento e si pronuncia più o meno come si scrive, a parte alcune vocali finali che si mangiano.'
+  - La lingua standard deriva dalla parlata merina degli Altopiani. Sulla costa i dialetti cambiano molto, ma tutti si capiscono.
+- heading: Il francese, soprattutto in città
+  paragraphs:
+  - 'Il francese è lingua ufficiale insieme al malgascio. Lo si sente negli uffici pubblici, sui giornali, negli hotel, nei ristoranti e tra le guide. Ad Antananarivo molte persone lo parlano bene. In campagna, gli adulti che sono andati poco a scuola lo capiscono a fatica: un gesto, un sorriso e qualche parola di malgascio bastano.'
+  - 'Parlate lentamente, con frasi semplici, senza alzare la voce. I malgasci sono spesso troppo educati per dire che non hanno capito: verificate riformulando.'
+- heading: E l'inglese?
+  paragraphs:
+  - L'inglese è stato lingua ufficiale dal 2007 al 2010, ma resta poco diffuso. Si parla nei grandi hotel, a Nosy Be e con molte guide dei parchi, che lavorano con viaggiatori di tutto il mondo. Se non parlate francese, chiedete una guida anglofona al momento della prenotazione.
+- heading: Le parole che aprono le porte
+  bullets:
+  - 'Salama: buongiorno.'
+  - 'Manao ahoana: buongiorno, come va.'
+  - 'Misaotra: grazie. Misaotra betsaka: grazie mille.'
+  - 'Azafady: per favore, scusi.'
+  - 'Tsara be: molto bene, molto buono.'
+  - 'Veloma: arrivederci.'
+tips:
+- kind: bonplan
+  text: Imparate a dire «misaotra» e «azafady» prima di arrivare. Dette con un sorriso, cambiano l'accoglienza.
+- kind: avoid
+  text: Prendere un silenzio per un sì. Se il vostro interlocutore annuisce senza rispondere, riformulate la domanda in un altro modo.
+faq:
+- q: Si parla francese in Madagascar?
+  a: Sì, in città, negli hotel, nei ristoranti e tra le guide. In campagna, molto meno. Il francese è lingua ufficiale insieme al malgascio.
+- q: Si può viaggiare in Madagascar parlando inglese?
+  a: Sì, con una guida anglofona e negli hotel turistici. Nella vita di tutti i giorni l'inglese è poco parlato.
+- q: Come si dice grazie in malgascio?
+  a: «Misaotra», pronunciato più o meno «misautr». «Misaotra betsaka» vuol dire grazie mille.
+sources:
+- name: 'Wikipedia: il malgascio (in francese)'
+  url: https://fr.wikipedia.org/wiki/Malgache
+- name: 'Wikipedia: le lingue del Madagascar (in francese)'
+  url: https://fr.wikipedia.org/wiki/Langues_%C3%A0_Madagascar
+related:
+- preparer/mots-malgaches
+- preparer/chauffeur-guide
+- culture/peuples

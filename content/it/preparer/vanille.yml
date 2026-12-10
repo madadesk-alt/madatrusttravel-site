@@ -1,0 +1,62 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Comprare la vaniglia
+title: 'Comprare la vaniglia in Madagascar: qualità, prezzo, conservazione e dogana'
+description: Come riconoscere un buon baccello di vaniglia del Madagascar, dove comprarlo, a che prezzo dopo il crollo dei corsi, come conservarlo e riportarlo.
+intro: 'Il Madagascar produce la maggior parte della vaniglia del mondo, e la si trova ovunque: nei mercati, nei negozi degli hotel, lungo la strada nella regione della Sava. Non tutti i baccelli si equivalgono, però. Pochi gesti semplici permettono di ripartire con una vaniglia morbida, profumata, comprata al giusto prezzo.'
+facts_title: L'essenziale
+facts:
+- label: Dove comprare
+  value: Nella Sava, cooperative e preparatori; altrove, negozi seri
+- label: Un buon baccello
+  value: Morbido, lucido, bruno scuro, molto profumato
+- label: Prezzo
+  value: In forte calo dal 2024
+- label: Dogana
+  value: Uso personale, limite indicato di 2 kg
+sections:
+- heading: Riconoscere una buona vaniglia
+  photo: destinations/sambava
+  caption: Sambava, nella Sava, la regione della vaniglia.
+  paragraphs:
+  - 'Un buon baccello di vaniglia nera, la qualità usata in cucina, è morbido: si piega senza spezzarsi e si arrotola intorno al dito. È bruno scuro, quasi nero, leggermente oleoso e lucido, lungo da 14 a 20 centimetri. Il profumo si sente appena si apre la confezione.'
+  - 'Diffidate dei baccelli secchi e fragili, rossicci, senza odore: sono invecchiati o troppo essiccati. Al contrario, una vaniglia troppo umida e appiccicosa rischia di ammuffire in valigia. Sottili cristalli bianchi in superficie, la brina, sono vanillina: un buon segno, da non confondere con una muffa lanuginosa.'
+- heading: Dove comprarla
+  paragraphs:
+  - Nella regione della Sava, intorno a Sambava, Antalaha e Andapa, si compra direttamente dalle cooperative e dai preparatori, spesso dopo aver visto la vaniglia essiccare al sole. È lì che la qualità è migliore e che più denaro torna ai produttori.
+  - Altrove comprate in negozi seri, gastronomie o cooperative, in confezione chiusa, sottovuoto o in tubo di vetro. Nei mercati turistici aprite la confezione e toccate prima di pagare.
+- heading: Il prezzo
+  paragraphs:
+  - 'I prezzi della vaniglia sono crollati dal 2024, dopo anni di quotazioni altissime. A giugno 2026 lo Stato riacquistava la vaniglia nera dagli operatori a circa 140.000 ariary al chilo. Nei negozi turistici il prezzo al dettaglio resta ben più alto, ed è normale: selezione, confezione, intermediari.'
+  - 'Confrontate due o tre venditori prima di comprare. Un prezzo molto basso nasconde spesso un baccello secco o corto. Un prezzo molto alto non garantisce la qualità: giudicate da morbidezza e profumo.'
+- heading: Conservare e riportare
+  paragraphs:
+  - Conservate la vaniglia in un barattolo di vetro o in una busta sottovuoto, al fresco e al buio, mai in frigorifero, dove si secca e si indurisce. Ben conservata, mantiene il profumo per più di un anno.
+  - In dogana la vaniglia passa senza problemi in quantità ragionevole. Un documento ufficiale indica un limite di 2 kg per viaggiatore. Conservate la fattura.
+tips:
+- kind: bonplan
+  text: 'Nella Sava chiedete di vedere i laboratori di preparazione: si capisce perché la vaniglia richiede mesi di lavoro, e si compra dal produttore.'
+- kind: avoid
+  text: Comprare baccelli sfusi senza toccarli né annusarli in un mercato molto turistico.
+faq:
+- q: Come riconoscere un buon baccello di vaniglia?
+  a: È morbido, bruno scuro, lucido, lungo da 14 a 20 cm e molto profumato. Evitate i baccelli secchi, rossi e fragili.
+- q: Dove comprare la vaniglia migliore in Madagascar?
+  a: Nella regione della Sava, intorno a Sambava, Antalaha e Andapa, da cooperative e preparatori. Altrove, in negozi seri, in confezione chiusa.
+- q: Come conservare la vaniglia?
+  a: In un barattolo di vetro o in una busta sottovuoto, al fresco e al buio, non in frigorifero.
+sources:
+- name: 'L''Express de Madagascar: lo Stato prevede di riacquistare seicento tonnellate di vaniglia (giugno 2026, in francese)'
+  url: https://www.lexpress.mg/2026/06/produits-dexportation-letat-prevoit-le.html
+- name: 'Aviazione civile del Madagascar tramite l''ICAO: limiti per i viaggiatori (vaniglia, prodotti vegetali)'
+  url: https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf
+related:
+- destinations/sambava
+- preparer/rapporter-douane
+- preparer/souvenirs
+- nature/orchidees

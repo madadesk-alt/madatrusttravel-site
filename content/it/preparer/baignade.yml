@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Fare il bagno senza pericoli
+title: 'Fare il bagno in Madagascar: spiagge sicure, squali, correnti e ricci di mare'
+description: Dove fare il bagno senza rischi in Madagascar, perché evitare la costa est fuori dalle lagune, e come proteggersi da correnti, ricci, pesci pietra e bilharziosi.
+intro: Il Madagascar ha più di 5.000 chilometri di coste, ma non tutte sono adatte al bagno. Sulla costa est l'oceano è potente e gli squali frequentano le acque. Altrove, lagune protette dalla barriera offrono acqua calma e calda. Tutto sta nel sapere dove si mettono i piedi, e su cosa.
+facts_title: L'essenziale
+facts:
+- label: Dove fare il bagno
+  value: 'Nelle lagune protette da una barriera: Nosy Be, Ifaty, Anakao, Sainte-Marie, Foulpointe'
+- label: Da evitare
+  value: L'oceano aperto della costa est, compresa la spiaggia di Tamatave
+- label: Acqua dolce
+  value: 'Niente bagni in laghi e fiumi: rischio di bilharziosi'
+- label: Da portare
+  value: Scarpette da scoglio
+sections:
+- heading: Lagune sì, oceano aperto no
+  photo: destinations/anakao
+  caption: 'La laguna di Anakao, protetta dalla barriera: acqua calma per nuotare.'
+  paragraphs:
+  - 'I bagni più belli si fanno dove una barriera corallina rompe le onde: intorno a Nosy Be e ai suoi isolotti, nelle lagune di Ifaty e Anakao a sud-ovest, a Sainte-Marie sul lato laguna, o a Foulpointe, a nord di Tamatave. L''acqua è calma, limpida e calda quasi tutto l''anno.'
+  - 'Sulla costa est, fuori da queste lagune, l''oceano arriva senza ostacoli. Le onde sono forti, le correnti trascinano al largo e gli squali sono presenti. A Tamatave la spiaggia della città non è fatta per nuotare: ogni anno vi si segnalano annegamenti. Se la gente del posto non fa il bagno, non fatelo nemmeno voi.'
+- heading: Correnti e maree
+  paragraphs:
+  - Sulla costa ovest, a Morondava o Majunga, le maree sono forti e il mare può ritirarsi di parecchie centinaia di metri. Informatevi sugli orari prima di un'uscita a piedi o in piroga.
+  - 'Se una corrente vi trascina, non nuotate contro. Nuotate parallelamente alla spiaggia finché non ne uscite, poi tornate a riva. Poche spiagge sono sorvegliate: non nuotate mai da soli, e mai dopo aver bevuto.'
+- heading: Ricci, pesci pietra e coralli
+  paragraphs:
+  - I fondali delle lagune ospitano ricci di mare e, più raramente, pesci pietra, posati sulla sabbia e quasi invisibili. La loro puntura è molto dolorosa. Camminate con le scarpette e non poggiate i piedi su rocce e coralli, che danneggereste anche voi.
+  - In caso di puntura di pesce pietra, immergete il piede in acqua più calda possibile senza scottarvi e consultate un medico. Per un riccio, togliete le spine visibili e disinfettate.
+- heading: 'Laghi e fiumi: prudenza'
+  paragraphs:
+  - La bilharziosi, una malattia dovuta a un piccolo verme che attraversa la pelle, è presente nell'acqua dolce in Madagascar. Evitate di fare il bagno o di camminare a piedi nudi in laghi, fiumi e risaie. Le piscine d'hotel, l'acqua di mare e le cascate a forte portata dei parchi, quando la guida lo permette, non pongono questo problema.
+tips:
+- kind: bonplan
+  text: 'Chiedete al gestore dell''hotel dove e quando fare il bagno: conosce correnti, maree e i punti dove nuotano le famiglie.'
+- kind: avoid
+  text: Fare il bagno nell'oceano a Tamatave o sulle spiagge aperte della costa est.
+faq:
+- q: Ci sono squali in Madagascar?
+  a: Sì, soprattutto sulla costa est, dove l'oceano non è protetto da una barriera. Le lagune chiuse di Nosy Be, Ifaty, Anakao o Sainte-Marie restano i posti dove nuotare senza timori.
+- q: Si può fare il bagno a Tamatave?
+  a: Meglio di no. La spiaggia della città è esposta a correnti, onde e squali. Andate piuttosto a Foulpointe o Mahambo, a nord, dove una barriera protegge la laguna.
+- q: Si può fare il bagno nei laghi?
+  a: È sconsigliato. La bilharziosi è presente nell'acqua dolce. Preferite il mare, le piscine e i posti che conosce la vostra guida.
+sources:
+- name: 'Organizzazione mondiale della sanità: la schistosomiasi (bilharziosi)'
+  url: https://www.who.int/fr/news-room/fact-sheets/detail/schistosomiasis
+- name: 'Jean-Michel Dewailly, Géographie et cultures: una spiaggia urbana senza bagni, Toamasina (in francese)'
+  url: https://journals.openedition.org/gc/1062
+related:
+- destinations/nosy-be
+- destinations/tulear-ifaty
+- destinations/foulpointe-mahambo
+- preparer/sante

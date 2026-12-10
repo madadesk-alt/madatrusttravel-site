@@ -1,0 +1,67 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Mangiare in una gargote
+title: 'Le gargotes (hotely) in Madagascar: istruzioni per mangiare bene senza ammalarsi'
+description: Come scegliere una hotely, cosa ordinare, quanto pagare e le regole semplici per mangiare nelle trattorie malgasce senza stare male.
+intro: 'La hotely è la trattoria malgascia: qualche tavolo, una cucina a vista, una lavagna e pentole che fumano dal mattino. Si mangia un piatto abbondante di riso per pochi euro, tra autisti, impiegati e famiglie. È il modo migliore per assaggiare la vera cucina del paese, a patto di scegliere quella giusta.'
+facts_title: L'essenziale
+facts:
+- label: Prezzo di un pasto
+  value: Circa 3-8 €
+- label: Il buon segno
+  value: Una sala piena di malgasci
+- label: Da bere
+  value: Acqua in bottiglia sigillata, o ranovola ben calda
+- label: Pagamento
+  value: In ariary, in piccoli tagli
+sections:
+- heading: Scegliere la hotely
+  photo: destinations/ambositra
+  caption: Il mercato di Ambositra. Le hotely si trovano spesso proprio accanto ai mercati.
+  paragraphs:
+  - 'L''indizio migliore è la folla. Una sala piena a mezzogiorno significa una cucina che gira veloce, piatti freschi e prezzi onesti. Guardate anche la cucina: le pentole devono essere sul fuoco, coperte, e le stoviglie pulite.'
+  - Arrivate all'ora dei pasti, verso mezzogiorno o a inizio serata. A metà pomeriggio i piatti aspettano da ore.
+- heading: Cosa ordinare
+  paragraphs:
+  - 'Si mangia riso, vary, con un laoka, il contorno. I classici: il romazava, brodo di verdure a foglia e zebù, l''henakisoa, maiale con verdure, l''akoho, pollo in salsa, o il ravitoto, foglie di manioca pestate con maiale. I piatti di ispirazione cinese, mi sao, spaghetti saltati, e la zuppa cinese, sono ovunque.'
+  - La mattina si beve il kafe gasy con i mofo gasy, piccole frittelle di riso, o le frittelle dolci. La sera gli spiedini di zebù, masikita, grigliano agli angoli delle strade.
+- heading: Mangiare senza ammalarsi
+  paragraphs:
+  - Le regole sono quelle di qualsiasi paese caldo. Mangiate caldo e ben cotto, ciò che esce dalla pentola o dalla griglia. Evitate verdure crude, insalate, succhi mescolati con acqua e il ghiaccio. La frutta che sbucciate da soli non dà problemi.
+  - 'Spesso vi serviranno il ranovola, l''acqua di riso: acqua bollita con il riso tostato del fondo della pentola. Servita molto calda è bollita, quindi sicura. Altrimenti chiedete acqua in bottiglia sigillata.'
+  bullets:
+  - Piatti caldi, cotti davanti a voi o appena tolti dal fuoco.
+  - Niente verdure crude né ghiaccio.
+  - Acqua sigillata o ranovola ben calda.
+  - Gel igienizzante prima di mangiare.
+- heading: Pagare e comportarsi
+  paragraphs:
+  - 'Si paga alla fine, in ariary, spesso al bancone. Tenete piccoli tagli: il resto manca spesso. Il prezzo è uguale per tutti e non si lascia mancia, salvo per ringraziare di un servizio particolare.'
+  - Dividere il tavolo con sconosciuti è normale. Un «salama», buongiorno, entrando e un «misaotra», grazie, uscendo spesso aprono la conversazione.
+tips:
+- kind: bonplan
+  text: 'Chiedete all''autista dove mangia: è quasi sempre una buona hotely, e sarà felice di portarvici.'
+- kind: avoid
+  text: Ordinare un'insalata mista o una spremuta con ghiaccio in una trattoria lungo la strada.
+faq:
+- q: Si può mangiare nelle gargotes in Madagascar?
+  a: Sì. Scegliete una hotely frequentata, mangiate caldo e ben cotto, evitate verdure crude e ghiaccio, e bevete acqua sigillata o ranovola ben calda.
+- q: Quanto costa un pasto in una hotely?
+  a: Circa 3-8 € per un piatto di riso con contorno, una bibita e un caffè. I prezzi variano secondo la città e il piatto.
+- q: Cos'è il ranovola?
+  a: 'L''acqua di riso: acqua bollita con il riso tostato del fondo della pentola. Servita molto calda, si può bere senza rischi.'
+sources:
+- name: 'Wikipedia: la cucina malgascia (in francese)'
+  url: https://fr.wikipedia.org/wiki/Cuisine_malgache
+- name: 'CDC: mangiare e bere in sicurezza in viaggio (in inglese)'
+  url: https://wwwnc.cdc.gov/travel/page/food-water-safety
+related:
+- culture/cuisine
+- preparer/vegetarien-allergies
+- preparer/budget
+- preparer/sante

@@ -1,0 +1,67 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Un ciclone durante il viaggio
+title: 'Un ciclone durante un viaggio in Madagascar: cosa fare prima, durante e dopo'
+description: Stagione dei cicloni, regioni esposte, allerte, cosa fare quando un ciclone si avvicina e come riorganizzare il viaggio dopo il suo passaggio.
+intro: Ogni anno, tra novembre e aprile, nell'oceano Indiano si formano cicloni, e alcuni colpiscono il Madagascar. Nel 2026 due di loro, Fytia e poi Gezani, hanno colpito l'isola a dieci giorni di distanza. Se viaggiate in questa stagione, conviene sapere come reagire. Un ciclone si segue con diversi giorni di anticipo, il che lascia il tempo di organizzarsi.
+facts_title: L'essenziale
+facts:
+- label: Stagione
+  value: Da novembre ad aprile, soprattutto da gennaio a marzo
+- label: Regioni esposte
+  value: La costa est e il nord, ma nessuna regione è al riparo
+- label: Chi seguire
+  value: Météo Madagascar e Météo-France La Réunion
+- label: Dopo il passaggio
+  value: Strade interrotte e voli cancellati per diversi giorni
+sections:
+- heading: Prima di partire
+  photo: destinations/maroantsetra
+  caption: Le montagne di Maroantsetra, sulla costa est, la più esposta ai cicloni.
+  paragraphs:
+  - Se partite tra gennaio e marzo, prendete biglietti modificabili e un'assicurazione che copra le cancellazioni per catastrofi naturali. Tenete uno o due giorni liberi nell'itinerario, soprattutto prima del volo di ritorno.
+  - Preferite l'ovest e il sud, meno esposti della costa est, e ricordate che le piste dell'ovest diventano impraticabili nella stagione delle piogge. La vostra agenzia può prevedere un itinerario di riserva.
+- heading: Quando un ciclone si avvicina
+  paragraphs:
+  - I cicloni si seguono per diversi giorni. Météo Madagascar e il centro meteorologico di Météo-France alla Riunione pubblicano la traiettoria probabile, e le autorità malgasce diffondono livelli di allerta alla radio. Il vostro hotel e la guida sono spesso i primi a saperlo.
+  - Se la vostra tappa è sulla traiettoria, spostatevi finché strade e voli funzionano, oppure restate in un hotel solido, lontano dal mare e dai fiumi. Seguite le indicazioni locali, anche se il cielo sembra tranquillo.
+  bullets:
+  - Fate scorta di acqua in bottiglia e di qualche provvista.
+  - 'Prelevate contanti: i bancomat possono smettere di funzionare.'
+  - Caricate telefono, powerbank e lampada frontale.
+  - Mettete passaporto e documenti in una sacca stagna.
+  - Avvisate i vostri cari e l'agenzia del luogo in cui vi trovate.
+- heading: Durante il passaggio
+  paragraphs:
+  - 'Restate al chiuso, lontano dalle finestre, finché le autorità o l''hotel non annunciano la fine del pericolo. La calma dell''occhio del ciclone non significa che sia finita: il vento riprende spesso dall''altro lato. Non uscite a fare foto.'
+- heading: Dopo il ciclone
+  paragraphs:
+  - 'Le strade possono restare interrotte per diversi giorni da alluvioni, frane o ponti portati via. I voli di solito riprendono prima. Non cercate di attraversare una strada allagata: la corrente trascina facilmente un''auto.'
+  - 'L''acqua del rubinetto diventa ancora meno sicura e le zanzare si moltiplicano. Bevete acqua in bottiglia e rafforzate la protezione contro le punture. Se potete, siate pazienti e generosi: le persone intorno a voi hanno spesso perso molto.'
+tips:
+- kind: bonplan
+  text: 'Iscrivetevi ai bollettini sui cicloni di Météo-France La Réunion durante il soggiorno: sono precisi e annunciano le traiettorie con diversi giorni di anticipo.'
+- kind: avoid
+  text: Mettersi in strada o in barca il giorno in cui arriva il ciclone. Partite prima, o aspettate che sia passato.
+faq:
+- q: Quando è la stagione dei cicloni in Madagascar?
+  a: Da novembre ad aprile, con un rischio maggiore da gennaio a marzo. Dopo la fine di marzo il rischio diventa basso.
+- q: Quali regioni sono le più colpite?
+  a: La costa est e il nord, intorno a Tamatave, Sainte-Marie, Maroantsetra e la Sava. A volte i cicloni toccano anche l'ovest e il sud.
+- q: Cosa fare se è annunciato un ciclone durante il soggiorno?
+  a: Seguite i bollettini, ascoltate l'hotel e la guida, lasciate la zona finché i trasporti funzionano o restate in un edificio solido, con acqua, contanti e batterie cariche.
+sources:
+- name: 'OCHA via ReliefWeb: Madagascar, quadro umanitario da gennaio a marzo 2026 (cicloni Fytia e Gezani)'
+  url: https://reliefweb.int/report/madagascar/madagascar-humanitarian-snapshot-january-march-2026
+- name: 'Météo-France La Réunion: la stagione dei cicloni nell''oceano Indiano sud-occidentale (in francese)'
+  url: https://meteofrance.re/fr/cyclone
+related:
+- preparer/fevrier-mars
+- preparer/decembre-janvier
+- preparer/meilleure-saison
+- preparer/imprevus

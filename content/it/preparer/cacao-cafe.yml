@@ -1,0 +1,58 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Cacao e caffè malgasci
+title: 'Cacao del Sambirano e caffè malgascio: dove assaggiarli, cosa riportare'
+description: 'Il cacao fine della valle del Sambirano, il cioccolato prodotto in Madagascar, il caffè degli Altopiani e il kafe gasy delle trattorie: dove assaggiarli e quali riportare a casa.'
+intro: Il Madagascar produce uno dei cacao più ricercati dai cioccolatieri di tutto il mondo. Cresce nella valle del Sambirano, a nord-ovest, all'ombra di grandi alberi, vicino ad Ambanja. Il caffè si beve ovunque, dal piccolo nero zuccherato delle trattorie agli arabica degli Altopiani. Due buoni motivi per fare spazio in valigia.
+facts_title: L'essenziale
+facts:
+- label: Cacao
+  value: Valle del Sambirano, intorno ad Ambanja
+- label: Reputazione
+  value: Cacao fine dalle note acidule e fruttate
+- label: Caffè
+  value: Robusta sulla costa est, arabica sugli Altopiani
+- label: Da riportare
+  value: Tavolette di cioccolato prodotte in Madagascar, caffè in grani
+sections:
+- heading: Il cacao del Sambirano
+  photo: destinations/ambanja
+  caption: Cabosse di cacao appena raccolte nella zona di Ambanja.
+  paragraphs:
+  - Nella valle del Sambirano gli alberi di cacao crescono sotto alberi d'ombra, tra fiumi e risaie. Le fave sono classificate tra i cacao fini, una categoria che riunisce una piccola parte della produzione mondiale. Gli assaggiatori vi trovano note di frutti rossi e agrumi, un'acidità vivace, molto diversa dal cioccolato amaro che conosciamo.
+  - Diverse piantagioni intorno ad Ambanja aprono le porte ai visitatori. Si segue la cabossa fino alla fava fermentata ed essiccata al sole, spesso insieme a vaniglia, ylang-ylang e pepe che crescono accanto. È una mezza giornata facile da inserire in un viaggio verso Nosy Be.
+- heading: Il cioccolato prodotto in Madagascar
+  paragraphs:
+  - 'Una parte del cacao viene lavorata sul posto, dalla fava alla tavoletta. Cioccolatieri malgasci vendono le loro tavolette nei supermercati, nelle gastronomie e nei negozi dell''aeroporto: guardate l''etichetta e cercate la dicitura «prodotto in Madagascar». È il souvenir che fa più felici al ritorno.'
+  - Il cioccolato sopporta male il caldo. Compratelo alla fine del viaggio, tenetelo all'ombra e mettetelo al centro della valigia, tra i vestiti.
+- heading: Il caffè, dal kafe gasy agli Altopiani
+  paragraphs:
+  - Nelle trattorie si beve il kafe gasy, un caffè filtrato in una calza di stoffa, spesso molto zuccherato o con latte condensato. Accompagna i mofo gasy del mattino. La costa est produce soprattutto robusta, più forte. Gli Altopiani coltivano un po' di arabica, più morbido, venduto in grani o macinato nei mercati e in qualche torrefazione.
+  - Per riportare caffè, preferite una confezione chiusa e tostata di recente al caffè sfuso dei mercati, che perde presto l'aroma.
+tips:
+- kind: bonplan
+  text: 'Se andate a Nosy Be, tenete mezza giornata per una piantagione di cacao vicino ad Ambanja: ripartirete con fave e tavolette introvabili altrove.'
+- kind: avoid
+  text: Lasciare il cioccolato al sole in auto. Dopo una giornata di strada resta solo una pozza.
+faq:
+- q: Dove assaggiare il cacao in Madagascar?
+  a: Nella valle del Sambirano, intorno ad Ambanja, dove si visitano le piantagioni. Il cioccolato prodotto in Madagascar si trova nei supermercati e nelle gastronomie di Tana e Nosy Be.
+- q: Il caffè malgascio è buono?
+  a: Il kafe gasy delle trattorie è soprattutto un'esperienza. Da riportare, cercate un arabica degli Altopiani in confezione chiusa e tostato di recente.
+- q: Si possono riportare fave di cacao?
+  a: Sì, fave essiccate e confezionate, in piccola quantità per uso personale. Conservate la fattura.
+sources:
+- name: 'Organizzazione internazionale del cacao (ICCO): il cacao fine o aromatico'
+  url: https://www.icco.org/fine-or-flavor-cocoa/
+- name: 'Wikipedia: la cucina malgascia (in francese)'
+  url: https://fr.wikipedia.org/wiki/Cuisine_malgache
+related:
+- destinations/ambanja
+- destinations/nosy-be
+- preparer/souvenirs
+- preparer/vanille

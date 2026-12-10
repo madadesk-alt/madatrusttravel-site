@@ -1,0 +1,66 @@
+template: article
+name: Arrivare a Ivato
+title: 'Arrivare all''aeroporto di Ivato: formalità, cambio, transfer e arrivo di notte'
+description: 'Visto, dogana, cambio, SIM e taxi: cosa vi aspetta all''aeroporto di Ivato e come raggiungere Antananarivo con calma, anche a tarda sera.'
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: Quasi tutti i viaggi in Madagascar cominciano a Ivato, l'aeroporto internazionale di Antananarivo, una quindicina di chilometri a nord-ovest del centro. Tra il portellone dell'aereo e l'uscita serve un'ora, a volte di più. Se sapete in anticipo in che ordine si svolge tutto, quella prima ora si vive molto meglio, soprattutto quando l'aereo atterra col buio.
+warning: Le autorità francesi sconsigliano di circolare di notte. Se atterrate tardi, fatevi aspettare dall'hotel o dall'agenzia, oppure dormite vicino all'aeroporto.
+facts_title: L'essenziale
+facts:
+- label: Distanza dal centro
+  value: Una quindicina di chilometri, da 30 minuti a più di un'ora secondo il traffico
+- label: Visto
+  value: E-visa prima della partenza, o sportello all'arrivo
+- label: Nella hall
+  value: Uffici di cambio, bancomat, banchi degli operatori telefonici
+- label: Taxi per il centro
+  value: Circa 50.000 Ar nel 2026, di più di notte
+sections:
+- heading: Dall'aereo all'uscita
+  photo: preparer/visa
+  caption: 'Passaporto e biglietti: teneteli a portata di mano appena scesi dall''aereo.'
+  paragraphs:
+  - 'Prima c''è il controllo passaporti. Se avete l''e-visa, mostratela stampata insieme al passaporto. Altrimenti passate allo sportello dei visti prima della polizia di frontiera: preparate la somma in contanti e una penna per il modulo. Poi i bagagli, poi la dogana.'
+  - 'I nastri bagagli a volte sono lenti, e la fila dei visti si allunga quando arrivano insieme due voli intercontinentali. Tenete gli oggetti di valore nel bagaglio a mano: France Diplomatie segnala furti nei bagagli in stiva a Ivato.'
+- heading: Cambio, bancomat e SIM
+  paragraphs:
+  - 'Nella sala arrivi trovate uffici di cambio, bancomat e i banchi dei tre operatori, Yas, Orange e Airtel. Cambiate quanto basta per due o tre giorni: il tasso non è sempre il migliore, ma avrete ariary per il taxi, la mancia del facchino e la prima cena.'
+  - Conservate le ricevute di cambio. La dogana può chiederle alla partenza, e vi serviranno per riconvertire gli ariary.
+  bullets:
+  - 'Chiedete banconote di piccolo taglio: autisti e trattorie raramente hanno il resto.'
+  - Per la SIM serve il passaporto. Il telefono deve essere sbloccato.
+- heading: Raggiungere Antananarivo
+  paragraphs:
+  - 'I taxi dell''aeroporto aspettano all''uscita. Il prezzo si fissa prima di salire: nel 2026 contate circa 50.000 ariary per il centro, e di più la sera. I taxi non ufficiali chiedono meno, ma in caso di problemi non avete alcun ricorso.'
+  - 'La soluzione più semplice è il transfer organizzato dall''hotel o dall''agenzia: qualcuno vi aspetta con un cartello col vostro nome. Quasi tutti gli hotel di Tana lo propongono, spesso a un prezzo vicino a quello di un taxi.'
+- heading: Se arrivate di notte
+  paragraphs:
+  - 'Diversi voli dall''Europa atterrano di sera o in piena notte. Le strade di Tana sono poco illuminate, e le autorità francesi consigliano di non circolare dopo il tramonto. Due soluzioni funzionano bene: un transfer prenotato in anticipo, oppure una prima notte in uno degli hotel vicini all''aeroporto, a cinque o dieci minuti.'
+  - 'Dormire a Ivato ha un altro vantaggio: la mattina dopo partite per Andasibe, Antsirabe o un volo interno senza attraversare la città all''ora di punta.'
+tips:
+- kind: bonplan
+  text: Mandate il numero del volo all'hotel il giorno prima di partire. In caso di ritardo, sanno a che ora aspettarvi.
+- kind: avoid
+  text: Seguire il primo facchino o procacciatore che vi prende il carrello. Dite di no con gentilezza, o fissate prima il prezzo del servizio.
+faq:
+- q: Quanto tempo serve per uscire dall'aeroporto di Ivato?
+  a: Circa un'ora, a volte di più se arrivano più voli insieme o se fate il visto allo sportello. Un'e-visa ottenuta prima della partenza fa risparmiare tempo.
+- q: Quanto costa un taxi da Ivato al centro di Tana?
+  a: Circa 50.000 ariary nel 2026, un po' di più di notte. Il prezzo si contratta prima di salire. Un transfer prenotato tramite l'hotel costa spesso più o meno lo stesso.
+- q: Si possono prelevare contanti in aeroporto?
+  a: Sì, nella sala arrivi ci sono bancomat e uffici di cambio. Prelevate o cambiate quanto basta per i primi giorni, in piccoli tagli.
+sources:
+- name: 'France Diplomatie: Madagascar, consigli ai viaggiatori (furti nei bagagli, circolazione notturna)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: Ravinala Airports, gestore dell'aeroporto di Ivato
+  url: https://www.ravinala-airports.aero/
+related:
+- preparer/visa
+- preparer/argent
+- preparer/derniere-nuit-tana
+- preparer/telephone-internet

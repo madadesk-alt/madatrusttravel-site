@@ -1,0 +1,67 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Come vestirsi
+title: Come vestirsi in Madagascar, in città, in spiaggia e nei villaggi
+description: 'Abbigliamento in città, nei villaggi, in chiesa e in spiaggia, consigli per le donne, notti fredde degli Altopiani: come vestirsi in Madagascar per stare comodi e rispettare le usanze.'
+intro: I malgasci curano il proprio aspetto. In città come nei villaggi si esce puliti e in ordine, anche con pochi mezzi, e la domenica ci si veste bene per la chiesa. Nessuno vi chiederà di fare lo stesso, ma un abbigliamento semplice e coprente apre molte porte. Protegge anche dal sole, dalle zanzare e dal freddo degli Altopiani.
+facts_title: L'essenziale
+facts:
+- label: In città e nei villaggi
+  value: Spalle coperte e abiti fino al ginocchio, possibilmente
+- label: In spiaggia
+  value: Costume sì, topless no
+- label: Altopiani
+  value: Pile e giacca calda da giugno a settembre
+- label: In chiesa
+  value: Abbigliamento decoroso, pantaloni lunghi per gli uomini
+sections:
+- heading: In città e nei villaggi
+  photo: preparer/valise
+  caption: Abiti leggeri e coprenti, e uno strato caldo per gli Altopiani.
+  paragraphs:
+  - 'Ad Antananarivo, Antsirabe o Fianarantsoa la gente si veste in modo piuttosto classico: pantaloni o gonna, camicia o maglietta pulita. Shorts corti o canottiera non scandalizzano nelle strade turistiche, ma attirano sguardi nei quartieri popolari e in campagna.'
+  - Nei villaggi preferite spalle coperte e abiti che arrivino al ginocchio, per donne e uomini. Se vi invitano in una casa o dal capo villaggio, un abbigliamento curato è un segno di rispetto che verrà notato.
+- heading: Per le donne
+  paragraphs:
+  - 'Una donna può viaggiare senza problemi in pantaloni leggeri, gonna lunga o vestito al ginocchio. Il pareo, o lambahoany, è l''alleato perfetto: copre le gambe nei villaggi, ripara dal sole e fa da asciugamano. Nel nord-ovest, soprattutto a Majunga, una parte della popolazione è musulmana: lì un abbigliamento più coprente è apprezzato.'
+  - Le osservazioni fuori luogo sono rare, ma un abbigliamento discreto le rende ancora più rare, soprattutto viaggiando da sola.
+- heading: In spiaggia
+  paragraphs:
+  - Il costume si porta in spiaggia e in piscina, poi ci si riveste per attraversare il villaggio o andare al ristorante. Topless e nudismo non si praticano, nemmeno nelle località balneari di Nosy Be.
+  - 'Una maglietta anti-UV e un cappello proteggono durante le uscite in piroga e lo snorkeling: il sole picchia forte, anche sotto le nuvole.'
+- heading: Il freddo degli Altopiani e la pioggia
+  paragraphs:
+  - 'Lo si dimentica spesso: tra giugno e settembre le notti sono fredde sugli Altopiani, ad Antsirabe, Fianarantsoa o nell''Andringitra. Le camere non sono riscaldate. Portate un pile, una giacca calda, un berretto leggero e calze spesse.'
+  - Per le foreste umide e la stagione delle piogge bastano una giacca impermeabile leggera e scarpe da trekking che asciughino in fretta.
+  bullets:
+  - Pantaloni leggeri e una gonna lunga o un pareo.
+  - Camicie o magliette a maniche lunghe contro sole e zanzare.
+  - Un pile e una giacca calda.
+  - Un abito un po' elegante per la domenica o un invito.
+tips:
+- kind: bonplan
+  text: 'Comprate un lambahoany al mercato il primo giorno: pareo, gonna, scialle, asciugamano o lenzuolo, serve a tutto e costa poco.'
+- kind: avoid
+  text: Attraversare un villaggio o entrare in una gargote in costume da bagno.
+faq:
+- q: Come deve vestirsi una donna in Madagascar?
+  a: Pantaloni leggeri, gonna lunga o vestito al ginocchio, spalle coperte nei villaggi. Il costume si tiene per la spiaggia, e il topless non si pratica.
+- q: Fa freddo in Madagascar?
+  a: 'Sì, di notte sugli Altopiani tra giugno e settembre. Portate un pile e una giacca calda: le camere non sono riscaldate.'
+- q: Si possono portare i pantaloncini?
+  a: Nelle città turistiche e in spiaggia, nessun problema. Nei villaggi e in chiesa meglio un capo che copra le ginocchia.
+sources:
+- name: 'Wikipedia: la cultura del Madagascar (in francese)'
+  url: https://fr.wikipedia.org/wiki/Culture_de_Madagascar
+- name: 'France Diplomatie: Madagascar, consigli ai viaggiatori (usanze)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/valise
+- preparer/meilleure-saison
+- culture/messes-chorales
+- preparer/voyager-seul

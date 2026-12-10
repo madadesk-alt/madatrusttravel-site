@@ -1,0 +1,64 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Bagni e igiene in viaggio
+title: 'Bagni e igiene sulla strada in Madagascar: quello che nessuno vi dice'
+description: 'Bagni alla turca, soste in natura, fady, carta e gel igienizzante: come cavarsela con bagni e igiene durante un tour in Madagascar.'
+intro: 'Le guide ne parlano poco, eppure la domanda si pone dal primo giorno di strada: dove andare in bagno tra due città? In Madagascar i bagni pubblici sono rari, e quelli che si trovano sono spesso spartani. Niente di grave con un po'' di organizzazione e qualche usanza da conoscere.'
+facts_title: L'essenziale
+facts:
+- label: Sulla strada
+  value: Negli hotel, ristoranti e distributori dove ci si ferma
+- label: In natura
+  value: Con discrezione, lontano da tombe e luoghi sacri
+- label: Avere sempre
+  value: Carta, gel igienizzante, spiccioli
+- label: Nei parchi
+  value: Bagni all'ingresso, niente sui sentieri
+sections:
+- heading: Sulla strada
+  photo: preparer/transports
+  caption: Sulle piste le soste avvengono spesso in piena natura.
+  paragraphs:
+  - 'I bagni migliori sono quelli degli hotel e dei ristoranti dove vi fermate a pranzo. L''autista conosce i posti puliti lungo il suo itinerario: ditegli semplicemente quando avete bisogno di fermarvi, è una richiesta normalissima.'
+  - In città alcuni bagni pubblici sono a pagamento, qualche centinaio di ariary. Sono spesso alla turca, senza carta, con un secchio d'acqua per lo scarico. Tenete spiccioli e carta vostra.
+- heading: In natura
+  paragraphs:
+  - Tra due villaggi la natura è spesso l'unica soluzione, e tutti lo sanno. Allontanatevi dalla strada, siate discreti e portate via la carta in un sacchetto invece di lasciarla per terra.
+  - 'Attenzione ai fady, i divieti locali. Alcuni luoghi sono sacri: tombe, alberi o rocce dove si fanno offerte, rive di certi fiumi. Urinare lì vicino è un''offesa grave. Chiedete all''autista o alla guida dove andare: vi indicherà un posto senza rischi.'
+- heading: Nei parchi e nei villaggi
+  paragraphs:
+  - I parchi nazionali hanno bagni all'accoglienza, e niente sui sentieri. Passateci prima di partire per una camminata di tre ore. Nei villaggi il bagno è una casetta in fondo al cortile, con un buco. Di notte una lampada frontale è utile.
+- heading: Il kit d'igiene che salva
+  bullets:
+  - Un rotolo di carta igienica nello zaino del giorno, protetto in un sacchetto.
+  - Gel igienizzante e qualche salvietta.
+  - Sacchetti per portare via i rifiuti.
+  - 'Assorbenti in quantità sufficiente: si trovano in città, raramente in campagna.'
+  - Per le donne, una gonna lunga o un pareo rende più discrete le soste in natura.
+tips:
+- kind: bonplan
+  text: Approfittate di ogni sosta in un buon hotel o ristorante, anche senza urgenza. La prossima occasione può essere a tre ore di strada.
+- kind: avoid
+  text: Appartarsi vicino a una tomba, a un albero sacro o a un luogo di offerte. Chiedete sempre alla guida.
+faq:
+- q: Ci sono bagni sulla strada in Madagascar?
+  a: Pochi. Ci si ferma negli hotel, nei ristoranti e in alcuni distributori. Tra due città la natura è spesso l'unica soluzione.
+- q: I bagni pubblici sono a pagamento?
+  a: Spesso, qualche centinaio di ariary. Sono spartani e raramente hanno la carta.
+- q: Cosa evitare quando si va in natura?
+  a: I dintorni di tombe, alberi sacri e luoghi di offerte, protetti dai fady. Chiedete alla guida o all'autista dove andare, e portate via la carta.
+sources:
+- name: 'Wikipedia: i fady, divieti della cultura malgascia (in francese)'
+  url: https://fr.wikipedia.org/wiki/Fady
+- name: 'France Diplomatie: Madagascar, consigli ai viaggiatori (igiene, salute)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- culture/fady
+- preparer/valise
+- preparer/temps-de-trajet
+- preparer/sante

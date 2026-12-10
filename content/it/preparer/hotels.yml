@@ -1,0 +1,67 @@
+template: article
+name: 'Gli hotel: cosa aspettarsi'
+title: 'Gli hotel in Madagascar: acqua calda, elettricità, zanzariera, cosa aspettarsi secondo il budget'
+description: 'Piccoli hotel, hotel confortevoli e lodge: cosa si trova davvero nelle camere in Madagascar, acqua calda, interruzioni di corrente, zanzariera, wifi, e come prenotare.'
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: Una camera da 20 € ad Antsirabe e un lodge da 150 € ai margini di un parco hanno poco in comune. Eppure tutti e due possono restare senza corrente la sera.
+facts_title: L'essenziale
+facts:
+- label: Camera semplice
+  value: 15-35 € a notte
+- label: Hotel confortevole
+  value: 50-150 € a notte
+- label: Elettricità
+  value: Interruzioni frequenti, anche in città
+- label: Da portare
+  value: Lampada frontale, powerbank, un capo caldo per gli Altopiani
+sections:
+- heading: I piccoli hotel
+  photo: preparer/sante
+  caption: Una camera semplice con la sua zanzariera, la norma nella maggior parte degli hotel.
+  paragraphs:
+  - Tra 15 e 35 € a camera dormite in un hotel quasi sempre gestito da una famiglia. La camera è pulita nella maggior parte dei casi, con zanzariera, ventilatore sulla costa e a volte doccia calda grazie a un piccolo scaldabagno elettrico. Quando salta la corrente, salta anche l'acqua calda.
+  - 'Il wifi c''è spesso alla reception, lento fuori dalle città. La colazione, caffè, pane, burro e marmellata, è raramente inclusa: chiedetelo alla prenotazione.'
+- heading: Gli hotel confortevoli e i lodge
+  paragraphs:
+  - 'Tra 50 e 150 € a notte trovate l''aria condizionata sulla costa, acqua calda vera, un ristorante e spesso la piscina. I lodge dei parchi, come ad Andasibe, Ranomafana o all''Isalo, puntano sulla cornice: bungalow in legno o pietra, terrazza sulla foresta.'
+  - Più il lodge è isolato, più l'elettricità è preziosa. Spesso arriva da un generatore o da pannelli solari, e solo in certe ore, di solito la sera. Ricaricate i dispositivi appena torna la corrente.
+- heading: Interruzioni, freddo e zanzare
+  paragraphs:
+  - L'azienda nazionale Jirama effettua spesso distacchi programmati, interruzioni a rotazione, nelle grandi città, comprese Antananarivo, Tamatave e Diego-Suarez. I buoni hotel hanno un generatore, i piccoli non sempre.
+  - 'Sugli Altopiani, ad Antsirabe o Fianarantsoa, le notti da giugno ad agosto sono fredde e le camere non sono quasi mai riscaldate. Chiedete una coperta in più. Sulla costa controllate la zanzariera all''arrivo e segnalate i buchi: basta un pezzo di nastro adesivo.'
+  bullets:
+  - Una lampada frontale per i blackout serali.
+  - Un powerbank caricato a ogni occasione.
+  - Un pile e calze pesanti per gli Altopiani.
+  - 'Tappi per le orecchie: galli, cani e chiese si svegliano presto.'
+- heading: Prenotare e pagare
+  paragraphs:
+  - Gli hotel confortevoli si prenotano sulle grandi piattaforme. I piccoli rispondono piuttosto per telefono, WhatsApp o email. In alta stagione, da luglio a settembre e intorno a Natale, prenotate in anticipo le tappe chiave, soprattutto vicino ai parchi.
+  - Nei piccoli hotel si paga spesso in ariary e in contanti. Gli hotel più cari accettano la carta, a volte con una commissione. Chiedete prima di sistemarvi.
+tips:
+- kind: bonplan
+  text: Chiedete di vedere la camera prima di pagare. In Madagascar è normale, e due camere dello stesso hotel possono essere molto diverse.
+- kind: avoid
+  text: Contare sulla carta di credito negli hotel di campagna. Tenete sempre i contanti per una notte.
+faq:
+- q: C'è acqua calda negli hotel in Madagascar?
+  a: Nella maggior parte degli hotel confortevoli sì. Nei piccoli hotel arriva da uno scaldabagno elettrico e si ferma durante i blackout. In alcuni lodge isolati dipende dalle ore in cui funziona il generatore.
+- q: Bisogna portare una zanzariera?
+  a: 'Non è indispensabile: quasi tutti gli hotel ne hanno una. Una zanzariera impregnata resta utile se dormite presso famiglie o in tenda.'
+- q: Gli hotel degli Altopiani sono riscaldati?
+  a: 'Quasi mai. Da giugno ad agosto le notti sono fredde ad Antsirabe o Fianarantsoa: chiedete una coperta in più e portate un capo caldo.'
+sources:
+- name: 'L''Express de Madagascar via AllAfrica: interruzioni a rotazione in diverse città (luglio 2026)'
+  url: https://fr.allafrica.com/stories/202607020180.html
+- name: 'L''Express de Madagascar: la Jirama cerca una via d''uscita (ottobre 2026)'
+  url: https://www.lexpress.mg/2026/10/energie-la-jirama-cherche-une-issue.html
+related:
+- preparer/chez-l-habitant
+- preparer/budget
+- preparer/valise
+- preparer/quand-reserver
