@@ -16,6 +16,9 @@ nav:
   label: "モデルコース"
 - key: "sur-place"
   label: "現地で"
+- key: "agence-ou-autonomie"
+  label: "旅行会社なしで"
+  highlight: true
 - key: "bons-plans"
   label: "耳よりな話"
 cta_short: "無料見積もり"

@@ -16,6 +16,9 @@ nav:
   label: "مسارات مقترحة"
 - key: "sur-place"
   label: "في المكان"
+- key: "agence-ou-autonomie"
+  label: "بدون وكالة"
+  highlight: true
 - key: "bons-plans"
   label: "نصائح للتوفير"
 cta_short: "عرض سعر مجاني"

@@ -16,6 +16,9 @@ nav:
   label: "Маршруты"
 - key: "sur-place"
   label: "На месте"
+- key: "agence-ou-autonomie"
+  label: "Без агентства"
+  highlight: true
 - key: "bons-plans"
   label: "Как сэкономить"
 cta_short: "Бесплатный расчёт"

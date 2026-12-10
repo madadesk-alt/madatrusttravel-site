@@ -16,6 +16,9 @@ nav:
   label: "Routen"
 - key: "sur-place"
   label: "Vor Ort"
+- key: "agence-ou-autonomie"
+  label: "Ohne Agentur"
+  highlight: true
 - key: "bons-plans"
   label: Spartipps
 cta_short: "Kostenloses Angebot"

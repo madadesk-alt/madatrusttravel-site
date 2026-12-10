@@ -16,6 +16,9 @@ nav:
   label: "推荐路线"
 - key: "sur-place"
   label: "当地实用"
+- key: "agence-ou-autonomie"
+  label: "不跟旅行社"
+  highlight: true
 - key: "bons-plans"
   label: "省钱窍门"
 cta_short: "免费报价"
