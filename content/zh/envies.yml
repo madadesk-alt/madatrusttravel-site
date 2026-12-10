@@ -1,0 +1,128 @@
+template: envies
+name: "旅行灵感"
+title: "按兴趣挑选马达加斯加旅行灵感 | MadaTrust"
+description: "狐猴、海滩、徒步、风景、文化、探险、鲸鱼：为您喜爱的事物挑选马达加斯加最好的地方。"
+kicker: "灵感"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+intro: "选择一个兴趣，我们就为您展示最适合的目的地。一次旅行可以组合好几个。"
+items:
+- name: "狐猴与野生动物"
+  text: "马达加斯加生活着一百多种别处没有的狐猴。在这些森林里，无论白天还是夜晚，看到它们的机会都最大。"
+  photo: destinations/andasibe
+  dest:
+  - name: "安达西贝"
+    page: destinations/andasibe
+  - name: "拉努马法纳"
+    page: destinations/ranomafana
+  - name: "贝伦蒂"
+    page: destinations/berenty
+  - name: "安卡拉凡齐卡"
+    page: destinations/ankarafantsika
+  - name: "马罗杰吉"
+    page: destinations/marojejy
+- name: "海滩与海岛"
+  text: "在碧绿的泻湖中游泳，在白沙小岛上漫步。西北部阳光最充足；东部以9月至12月为佳。"
+  photo: destinations/nosy-iranja
+  dest:
+  - name: "诺西贝"
+    page: destinations/nosy-be
+  - name: "圣玛丽岛"
+    page: destinations/sainte-marie
+  - name: "伊兰贾岛"
+    page: destinations/nosy-iranja
+  - name: "图莱亚尔和伊法蒂"
+    page: destinations/tulear-ifaty
+  - name: "阿纳考和诺西韦"
+    page: destinations/anakao
+  - name: "富尔普安特和马汉博"
+    page: destinations/foulpointe-mahambo
+- name: "徒步与长途健行"
+  text: "从半日步行到需要露营的多日徒步。地形从安德林吉特拉的花岗岩、伊萨卢的砂岩，一直到东北部的山地森林。"
+  photo: destinations/andringitra
+  dest:
+  - name: "安德林吉特拉和察拉诺罗"
+    page: destinations/andringitra
+  - name: "伊萨卢"
+    page: destinations/isalo
+  - name: "马凯"
+    page: destinations/makay
+  - name: "马罗杰吉"
+    page: destinations/marojejy
+  - name: "马苏阿拉"
+    page: destinations/masoala
+- name: "非凡风景"
+  text: "钦吉构成石头森林，巨大的猴面包树排列在西部的土路两旁，侵蚀雕出了峡谷和红色的圆形剧场。"
+  photo: destinations/tsingy-de-bemaraha
+  dest:
+  - name: "贝马拉哈钦吉"
+    page: destinations/tsingy-de-bemaraha
+  - name: "安卡拉纳"
+    page: destinations/ankarana
+  - name: "穆龙达瓦"
+    page: destinations/morondava
+  - name: "伊萨卢"
+    page: destinations/isalo
+  - name: "马哈赞加"
+    page: destinations/mahajanga
+- name: "文化与手工艺"
+  text: "在高原上参观王宫和市场，观看安特莫罗纸和镶嵌工艺的制作，一直到扎菲马尼里的村庄。"
+  photo: destinations/ambositra
+  dest:
+  - name: "塔那那利佛"
+    page: destinations/antananarivo
+  - name: "安布西特拉和扎菲马尼里地区"
+    page: destinations/ambositra
+  - name: "安巴拉瓦"
+    page: destinations/ambalavao
+  - name: "安齐拉贝"
+    page: destinations/antsirabe
+  - name: "菲亚纳兰楚阿"
+    page: destinations/fianarantsoa
+- name: "远离人潮"
+  text: "乘独木舟顺流而下，开四驱车行驶好几天，或者走上一整天也遇不到人。条件简朴，常常住帐篷。"
+  photo: destinations/tsiribihina
+  dest:
+  - name: "齐里比希纳河之旅"
+    page: destinations/tsiribihina
+  - name: "马凯"
+    page: destinations/makay
+  - name: "基林迪-米特亚和贝洛滨海"
+    page: destinations/kirindy-mitea
+  - name: "阿劳特拉湖"
+    page: destinations/lac-alaotra
+  - name: "马纳卡拉和FCE火车"
+    page: destinations/manakara
+- name: "鲸鱼"
+  text: "7月至9月，座头鲸来到东海岸外产仔。以下是观鲸的地方。"
+  photo: destinations/sainte-marie
+  dest:
+  - name: "圣玛丽岛"
+    page: destinations/sainte-marie
+  - name: "马鲁安采特拉和诺西曼加贝"
+    page: destinations/maroantsetra
+  - name: "马苏阿拉"
+    page: destinations/masoala
+  - name: "图莱亚尔和伊法蒂"
+    page: destinations/tulear-ifaty
+- name: "风味与种植园"
+  text: "可可、香草、香料、葡萄酒和茶：参观种植园，在源头品尝。"
+  photo: destinations/ambanja
+  dest:
+  - name: "安班贾和桑比拉诺"
+    page: destinations/ambanja
+  - name: "桑巴瓦和香草海岸"
+    page: destinations/sambava
+  - name: "菲亚纳兰楚阿"
+    page: destinations/fianarantsoa
+- name: "塔那周边短途游"
+  text: "开车一到三小时就能离开首都：森林、湖泊或温泉小城，最适合在旅程开始或结束时前往。"
+  photo: destinations/ampefy
+  dest:
+  - name: "安佩菲和伊塔西湖"
+    page: destinations/ampefy
+  - name: "安达西贝"
+    page: destinations/andasibe
+  - name: "安齐拉贝"
+    page: destinations/antsirabe

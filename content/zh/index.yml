@@ -1,0 +1,236 @@
+template: home
+title: "MadaTrust：马达加斯加实用指南"
+description: "马达加斯加的签证、健康、季节、预算、目的地和路线，信息经过实地核实。持证当地旅行社的议价报价。"
+
+hero:
+  kicker: "红岛实用指南"
+  title: "马达加斯加"
+  search_placeholder: "一个地区、一座公园、一个想法……（如：鲸鱼、伊萨卢）"
+  photo_note: "实拍照片即将上传：猴面包树大道"
+
+top:
+  title: "10个不可错过的体验"
+  subtitle: "编辑精选"
+  items:
+    - title: "猴面包树大道"
+      page: destinations/morondava
+      text: "日落时分，穆龙达瓦附近。"
+    - title: "贝马拉哈钦吉"
+      page: destinations/tsingy-de-bemaraha
+      text: "绳索吊桥和石头森林。"
+    - title: "圣玛丽岛外的鲸鱼"
+      page: destinations/sainte-marie
+      text: "当季，在东海岸。"
+    - title: "大狐猴的鸣叫"
+      page: destinations/andasibe
+      text: "黎明时分，在安达西贝森林。"
+    - title: "诺西贝周边的岛屿"
+      page: destinations/nosy-be
+      text: "孔巴、塔尼凯利、伊兰贾。"
+    - title: "伊萨卢的峡谷"
+      page: destinations/isalo
+      text: "徒步和天然水池。"
+    - title: "7号国道"
+      text: "经典路线，从塔那到图莱亚尔。"
+    - title: "翡翠海"
+      page: destinations/diego-suarez
+      text: "迪耶戈外海的碧绿泻湖。"
+    - title: "拉努马法纳"
+      text: "雨林和狐猴。"
+    - title: "塔那的市场"
+      text: "初尝马达加斯加生活。"
+
+regions:
+  title: "按地区浏览目的地"
+  all_label: "全部目的地"
+  items:
+  - name: "北部"
+    places:
+    - name: "诺西贝"
+      page: "destinations/nosy-be"
+    - name: "迪耶戈-苏亚雷斯"
+      page: "destinations/diego-suarez"
+    - name: "安卡拉纳"
+      page: "destinations/ankarana"
+    - name: "伊兰贾岛"
+      page: "destinations/nosy-iranja"
+    - name: "琥珀山"
+      page: "destinations/montagne-d-ambre"
+    - name: "安班贾和桑比拉诺"
+      page: "destinations/ambanja"
+    - name: "桑巴瓦和香草海岸"
+      page: "destinations/sambava"
+    - name: "马罗杰吉"
+      page: "destinations/marojejy"
+  - name: "西北部"
+    places:
+    - name: "马哈赞加"
+      page: "destinations/mahajanga"
+    - name: "安卡拉凡齐卡"
+      page: "destinations/ankarafantsika"
+  - name: "东部"
+    places:
+    - name: "安达西贝"
+      page: "destinations/andasibe"
+    - name: "潘加拉内斯运河"
+      page: "destinations/canal-des-pangalanes"
+    - name: "圣玛丽岛"
+      page: "destinations/sainte-marie"
+    - name: "马苏阿拉"
+      page: "destinations/masoala"
+    - name: "马纳卡拉和FCE火车"
+      page: "destinations/manakara"
+    - name: "塔马塔夫"
+      page: "destinations/tamatave"
+    - name: "富尔普安特和马汉博"
+      page: "destinations/foulpointe-mahambo"
+    - name: "马鲁安采特拉和诺西曼加贝"
+      page: "destinations/maroantsetra"
+    - name: "阿劳特拉湖"
+      page: "destinations/lac-alaotra"
+  - name: "西部"
+    places:
+    - name: "穆龙达瓦"
+      page: "destinations/morondava"
+    - name: "贝马拉哈钦吉"
+      page: "destinations/tsingy-de-bemaraha"
+    - name: "马凯"
+      page: "destinations/makay"
+    - name: "齐里比希纳河之旅"
+      page: "destinations/tsiribihina"
+    - name: "基林迪-米特亚和贝洛滨海"
+      page: "destinations/kirindy-mitea"
+  - name: "高原"
+    places:
+    - name: "塔那那利佛"
+      page: "destinations/antananarivo"
+    - name: "安齐拉贝"
+      page: "destinations/antsirabe"
+    - name: "拉努马法纳"
+      page: "destinations/ranomafana"
+    - name: "安巴拉瓦"
+      page: "destinations/ambalavao"
+    - name: "安佩菲和伊塔西湖"
+      page: "destinations/ampefy"
+    - name: "安德林吉特拉和察拉诺罗"
+      page: "destinations/andringitra"
+    - name: "安布西特拉和扎菲马尼里地区"
+      page: "destinations/ambositra"
+    - name: "菲亚纳兰楚阿"
+      page: "destinations/fianarantsoa"
+    - name: "7号国道"
+      page: "itineraires/10-jours"
+  - name: "南部"
+    places:
+    - name: "伊萨卢"
+      page: "destinations/isalo"
+    - name: "图莱亚尔和伊法蒂"
+      page: "destinations/tulear-ifaty"
+    - name: "多凡堡"
+      page: "destinations/fort-dauphin"
+    - name: "阿纳考和诺西韦"
+      page: "destinations/anakao"
+    - name: "贝伦蒂"
+      page: "destinations/berenty"
+    - name: "宗比采-沃希巴西亚"
+      page: "destinations/zombitse"
+
+prep:
+  title: "出发之前"
+  items:
+    - title: "签证与入境"
+      page: preparer/visa
+      verified: "[DATE]"
+    - title: "健康与疟疾"
+      page: preparer/sante
+      verified: "[DATE]"
+    - title: "最佳旅行时间"
+      page: preparer/meilleure-saison
+    - title: "预算"
+      page: preparer/budget
+      verified: "[DATE]"
+    - title: "机票与交通"
+      page: preparer/transports
+    - title: "安全"
+      page: preparer/securite
+      verified: "[DATE]"
+
+favourites:
+  title: "我们的最爱"
+  items:
+    - name: "诺西贝"
+      page: destinations/nosy-be
+      text: "周边岛屿、潜水和帕索山的日落。另一面：全国最商业化的地方，价格也随之而高。"
+    - name: "伊萨卢"
+      page: destinations/isalo
+      text: "峡谷、天然水池和步道上的环尾狐猴。早点出发：高原上炎热又缺少遮荫，很快就会感受到。"
+    - name: "圣玛丽岛"
+      page: destinations/sainte-marie
+      text: "7月至9月的鲸鱼，还有没有汽车的纳特岛。天气变化快，前往需要乘飞机或渡海。"
+    - name: "贝马拉哈钦吉"
+      page: destinations/tsingy-de-bemaraha
+      text: "石灰岩尖峰森林上方的吊桥。前往要在土路上走很长的一天，而且只能在旱季。"
+    - name: "安达西贝"
+      page: destinations/andasibe
+      text: "黎明时大狐猴的歌声，离塔那只有几小时。预计会下雨，旺季步道人多。"
+    - name: "穆龙达瓦"
+      page: destinations/morondava
+      text: "日出和日落时的猴面包树大道，还有基林迪森林。它也是前往钦吉的尘土飞扬的出发点。"
+
+discover:
+  title: "文化、自然与手工艺"
+  subtitle: "您看到的、体验的和带回家的"
+  blocks:
+    - title: "文化"
+      text: "塑造家庭生活的习俗，从订婚到墓葬。"
+      items:
+        - { page: culture/famadihana, size: 3 }
+        - { page: culture/vodiondry, size: 2 }
+        - { page: culture/circoncision, size: 2 }
+        - { page: culture/fady, size: 3 }
+        - { page: culture/kabary, size: 1 }
+        - { page: culture/hira-gasy, size: 2 }
+        - { page: culture/savika, size: 2 }
+        - { page: culture/fitampoha, size: 2 }
+        - { page: culture/zebu, size: 2 }
+        - { page: culture/tombeaux, size: 1 }
+        - { page: culture/cuisine, size: 3 }
+        - { page: culture/fetes, size: 2 }
+        - { page: culture/fruits, size: 1 }
+    - title: "动物与植物"
+      text: "在别处见不到的动植物，以及在哪里找到它们。"
+      items:
+        - { page: nature/lemuriens, size: 3 }
+        - { page: nature/baobabs, size: 3 }
+        - { page: nature/cameleons, size: 2 }
+        - { page: nature/baleines, size: 2 }
+        - { page: nature/fossa, size: 1 }
+        - { page: nature/ravinala, size: 1 }
+        - { page: nature/orchidees, size: 2 }
+        - { page: nature/aye-aye, size: 2 }
+        - { page: nature/especes-disparues, size: 2 }
+        - { page: nature/tortues, size: 1 }
+        - { page: nature/oiseaux, size: 1 }
+        - { page: nature/geckos-serpents, size: 2 }
+        - { page: nature/foret-epineuse, size: 2 }
+        - { page: nature/palmiers, size: 1 }
+        - { page: nature/orchidees-saison, size: 1 }
+        - { page: nature/plantes-medicinales, size: 2 }
+        - { page: nature/epices, size: 2 }
+    - title: "手工艺"
+      text: "值得参观的作坊、他们做什么，以及哪些可以顺利通过海关带回家。"
+      items:
+        - { page: artisanat/papier-antemoro, size: 3 }
+        - { page: artisanat/bois-zafimaniry, size: 2 }
+        - { page: artisanat/soie, size: 2 }
+        - { page: artisanat/raphia, size: 1 }
+        - { page: artisanat/corne-de-zebu, size: 2 }
+        - { page: artisanat/metal-recycle, size: 1 }
+
+tips:
+  - kind: bonplan
+    text: "选择5至6月或9至10月出行，而不是7至8月：仍是旱季，但公园更安静，住宿更好订，价格也常常更优惠。如果乘国内航班，回程航班前留一天备用：航班时刻常常变动。"
+  - kind: avoid
+    text: "低估行车时间：道路很慢，雨季有些土路无法通行。各站之间留足余量，避免在航班前一天或当天长途行车。"
+  - kind: fady
+    text: "法迪是当地的禁忌，每个村庄都不同：一种食物、一个动作、一个不能进入的圣地。参观景点、接近墓地或在湖里游泳之前，请先问向导，即使没人看着也要尊重回答。"

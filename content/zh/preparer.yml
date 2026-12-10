@@ -1,0 +1,77 @@
+template: prep
+name: "行前准备"
+title: "马达加斯加行前准备：签证、健康、预算、季节"
+description: "规划马达加斯加之旅的实用指南：签证、健康与疟疾、最佳旅行时间、预算、货币、交通、安全和行李。"
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+intro: "二十二篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+more: "阅读指南"
+items:
+- name: "签证与入境"
+  page: preparer/visa
+  text: "落地签或电子签、价格、需出示的文件和护照要求。"
+- name: "健康与疟疾"
+  page: preparer/sante
+  text: "疫苗、疟疾、饮水、医疗和保险：需要准备什么。"
+- name: "最佳旅行时间"
+  page: preparer/meilleure-saison
+  text: "旱季、雨季、气旋和鲸鱼：每个地区的合适时间。"
+- name: "12月和1月"
+  page: preparer/decembre-janvier
+  text: "假期出行：哪里天气好、做什么、避开什么。"
+- name: "2月和3月"
+  page: preparer/fevrier-mars
+  text: "气旋季节：仍可前往的地区，以及如何让行程保持灵活。"
+- name: "4月和5月"
+  page: preparer/avril-mai
+  text: "雨季结束、钦吉重新开放、稻米收获和北部的音乐节。"
+- name: "7月和8月"
+  page: preparer/juillet-aout
+  text: "旺季：圣玛丽岛的鲸鱼、凉爽的高原之夜、需要提早的预订。"
+- name: "9月至11月"
+  page: preparer/septembre-novembre
+  text: "塔那的蓝花楹、狐猴幼崽、最后的鲸鱼和第一场雨。"
+- name: "预算"
+  page: preparer/budget
+  text: "机票、司机、住宿、餐饮和公园：编制预算的价格区间。"
+- name: "货币与兑换"
+  page: preparer/argent
+  text: "阿里亚里、在哪里换钱、取款机、银行卡以及带多少现金。"
+- name: "阿里亚里还是马达加斯加法郎？"
+  page: preparer/ariary-franc-malgache
+  text: "为什么价格仍用法郎报价，以及如何避免多付五倍。"
+- name: "机票与交通"
+  page: preparer/transports
+  text: "国内航班、带司机的车、出租丛林车和船：怎么出行。"
+- name: "安全"
+  page: preparer/securite
+  text: "在城市、公路和敏感地区需要采取的预防措施。"
+- name: "行李清单"
+  page: preparer/valise
+  text: "衣物、药品、装备和证件：一份不遗漏的清单。"
+- name: "带孩子旅行"
+  page: preparer/en-famille
+  text: "和孩子一起旅行：路线、健康、证件和孩子喜欢的活动。"
+- name: "蜜月旅行"
+  page: preparer/voyage-de-noces
+  text: "海岛、自然加海滩的组合、合适的季节和要避开的陷阱。"
+- name: "独自旅行"
+  page: preparer/voyager-seul
+  text: "独自旅行时如何出行、分摊费用、保证安全和结识他人。"
+- name: "电话与网络"
+  page: preparer/telephone-internet
+  text: "运营商、SIM卡、eSIM、移动支付和网络覆盖。"
+- name: "小费与讲价"
+  page: preparer/pourboires-marchandage
+  text: "给向导或餐馆多少小费，以及如何在市场讲价而不冒犯人。"
+- name: "出租丛林车"
+  page: preparer/taxi-brousse
+  text: "车站、预订、更舒适的公司、价格和安全规则。"
+- name: "几句马达加斯加语"
+  page: preparer/mots-malgaches
+  text: "打招呼、道谢、问价：实用词汇和读法。"
+- name: "尊重地拍照"
+  page: preparer/photographier
+  text: "人物、墓葬、仪式、公园和无人机：您需要知道的事。"

@@ -1,0 +1,81 @@
+template: article
+name: "当地实用"
+title: "在马达加斯加当地：电话、电力、紧急情况"
+description: "SIM卡和网络、电源插座、紧急电话、法迪和习俗、讲价以及几句马达加斯加语：到达马达加斯加后的实用建议。"
+kicker: "当地实用"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+intro: "到达后需要知道的事：如何保持联系、给设备充电、出了问题如何应对，以及如何尊重当地习俗。关于货币和小费，请看专门的指南。"
+facts_title: "要点"
+facts:
+- label: "国家代码"
+  value: "+261"
+- label: "时间"
+  value: "全年UTC+3，无夏令时"
+- label: "电力"
+  value: "220伏，50赫兹，C型和E型插座"
+- label: "紧急电话"
+  value: "117"
+- label: "移动运营商"
+  value: "Yas（原Telma）、Orange、Airtel"
+sections:
+- heading: "电话与网络"
+  paragraphs:
+  - "三家运营商分享市场：Yas（原Telma）、Orange和Airtel。到达时可以在伊瓦托机场的柜台或城里的门店购买预付费SIM卡。请带上护照：购买时需要出示。"
+  - "塔那和较大城市的4G信号很好。在乡下和一些公园，信号会变弱或消失。很多酒店有Wi-Fi，但城外通常很慢。"
+  bullets:
+  - "使用当地SIM卡需要解锁的手机。"
+  - "如果手机支持，出发前购买eSIM可以省去去门店的麻烦。"
+  - "移动支付（MVola、Orange Money、Airtel Money）在马达加斯加人中非常普遍。"
+- heading: "电力"
+  paragraphs:
+  - "电压为220伏、50赫兹。插座主要是C型和E型，与法国和比利时相同。来自中国的旅行者需要转换插头。"
+  - "停电很常见，即使在城里也是如此。在偏远的旅舍，电常来自发电机或太阳能板，而且只在某些时段供电。"
+  bullets:
+  - "带上充电宝和头灯。"
+  - "一有电就给设备充电。"
+- heading: "紧急情况"
+  paragraphs:
+  - "拨打117联系警察和急救。118可以联系消防，但这个总机常常无人接听。每个消防站都有自己的号码：请向酒店或向导询问您所在城市的号码并记下来。在城外，救援到达很慢，医疗设施有限。"
+  - "随身带好旅行保险的救援电话和您国家大使馆的电话。"
+  bullets:
+  - "把这些号码写在纸上，以防手机丢失或没电。"
+  - "关于疫苗、医疗和保险，请看「健康」指南。"
+- heading: "法迪与习俗"
+  paragraphs:
+  - "法迪是因地区、村庄或家庭而异的禁忌：一处没人游泳的地方、一种不能带的食物、在墓地附近要避免的动作。您的向导了解这些：进入圣地前请先询问。"
+  - "给别人拍照前一定要先问，尤其是孩子和仪式期间。墓地是圣地：不要触摸，也不要坐在上面。"
+  bullets:
+  - "在村庄和宗教场所，穿着遮盖身体的衣服会受到欢迎。"
+  - "不要给孩子发糖或钱：请改为支持一所学校或当地组织。"
+- heading: "讲价"
+  paragraphs:
+  - "在市场和手工艺品摊位，价格可以商量，始终带着微笑。在明码标价的商店、酒店和餐馆，价格是固定的。"
+  - "在安齐拉贝、安布西特拉或安巴拉瓦的作坊里，您直接向制作者购买：讲价空间较小，但钱会交到制作物品的人手中。"
+- heading: "语言"
+  paragraphs:
+  - "马达加斯加语是所有人的语言。城市里、旅游业和部分受过教育的人说法语。在酒店和旅行社之外，英语仍很少见。"
+  - "三个每天都会用到的词：salama（你好）、misaotra（谢谢）、veloma（再见）。"
+- heading: "时间与日常节奏"
+  paragraphs:
+  - "马达加斯加全年使用UTC+3，没有夏令时。天黑得早，约在晚上6点，一天也开始得早：市场和野生动物从黎明起就很活跃。"
+  - "绝不要夜间行车：道路没有照明，有行人、牛车，还有抢劫风险，夜间驾驶很危险。"
+tips:
+- kind: bonplan
+  text: "到达时在机场买SIM卡：从第一天起司机就能联系到您。"
+- kind: avoid
+  text: "未经询问就拍摄人物、墓地或仪式。"
+related:
+- preparer/argent
+- preparer/securite
+- preparer/sante
+sources:
+- name: "Selectra：马达加斯加的移动运营商和在机场购买SIM卡（法语）"
+  url: https://selectra.info/telecom/international/voyage-madagascar
+- name: "CIA《世界概况》：马达加斯加的电力和插头（英语）"
+  url: https://www.cia.gov/the-world-factbook/static/b4a48e99af7207f2a3232cdc89c4c260/MA-travel-facts.pdf
+- name: "加拿大旅行网站Travel.gc.ca：马达加斯加的紧急服务（法语）"
+  url: https://voyage.gc.ca/assistance/ambassades-consulats/madagascar
+- name: "法国外交部：马达加斯加旅行建议（法语）"
+  url: https://diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
