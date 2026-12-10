@@ -1,0 +1,64 @@
+template: destination
+name: 诺西孔巴岛
+title: 诺西孔巴岛：诺西贝对面的狐猴岛
+description: 诺西孔巴岛实用指南：安潘戈里纳纳村的黑狐猴、刺绣、无车小岛徒步，从诺西贝乘船前往。
+favourite: false
+photo_note: 实拍照片待补：安潘戈里纳纳的黑狐猴
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 诺西孔巴岛优惠价格
+verdict: 一座被森林覆盖的小火山岛，从诺西贝乘船二三十分钟。人们来这里首先是为了黑狐猴：安潘戈里纳纳的村民不猎杀它们，一条fady（禁忌）长久以来保护着它们。岛上没有公路也没有汽车，只有小路和海滩。村子靠捕鱼、刺绣和木雕为生。大多数游客在岛上待半天，常和诺西塔尼凯利岛一起游览，也有几家小屋可以安静地住下。
+likes:
+- 黑狐猴非常容易观察
+- 没有汽车的小岛，步行就能走遍
+dislikes:
+- 村子非常热衷于向游客兜售
+- 狐猴已经习惯被喂食
+sights:
+- name: 安潘戈里纳纳狐猴园
+  must: true
+  text: 村口的一小片林地围园，黑狐猴在里面自由生活。
+- name: 村庄和刺绣女
+  text: 刺绣桌布、篮子和木雕摆满了小巷。
+- name: 登顶
+  text: 穿过森林走到岛上最高点，可俯瞰整个群岛。
+tips:
+- kind: bonplan
+  text: 同一天游览诺西孔巴和诺西塔尼凯利：两座岛相距很近，大多数船都走这条环线。
+- kind: avoid
+  text: 为了拍照给狐猴喂食。付门票，但让它们自己觅食。
+getting_there:
+- how: 从诺西贝出发
+  text: 从埃尔维尔或西海岸海滩乘快艇，二三十分钟。
+- how: 从安基菲出发
+  text: 从本岛乘船，可与前往诺西贝的渡海结合。
+facts:
+- label: 需要几天
+  value: 半天，或住1到2晚
+- label: 最佳时间
+  value: 4月至11月
+- label: 交通
+  value: 只能乘船
+related:
+- destinations/nosy-be
+- destinations/nosy-tanikely
+faq:
+- q: 在诺西孔巴能看到狐猴吗？
+  a: 能，而且非常容易。黑狐猴在安潘戈里纳纳村口的一个小园子里自由生活。fady禁止猎杀它们，所以它们不怕人。需付一小笔门票，收入归村里。
+- q: 要给狐猴喂食吗？
+  a: 不要。很多游客为了拍照这么做，但这会让动物依赖人类，还可能让它们生病。看着它们，不要触碰，它们常常会自己靠近。
+- q: 怎样去诺西孔巴？
+  a: 从诺西贝乘船二三十分钟。酒店或海滩上的服务商会安排渡船，常和诺西塔尼凯利一起成环线。岛上没有公路，船直接在海滩靠岸。
+- q: 可以在岛上过夜吗？
+  a: 可以，海滩上有几家小屋。傍晚船都走了以后，岛上有一种在诺西贝已经找不到的宁静。
+sources:
+- name: Audley Travel：诺西孔巴
+  url: https://www.audleytravel.com/ca/madagascar/places-to-go/the-islands-and-beaches-of-madagascar/nosy-komba
+- name: Wikivoyage：诺西孔巴
+  url: https://guides.travel.sygic.com/production/en/Nosy_Komba

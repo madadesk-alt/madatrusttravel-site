@@ -1,0 +1,64 @@
+template: destination
+name: 圣玛丽角和拉瓦诺诺
+title: 圣玛丽角：马达加斯加最南端和拉瓦诺诺海滩
+description: 圣玛丽角实用指南：辐射陆龟特别保护区、最南端的悬崖、拉瓦诺诺冲浪海滩，经齐洪贝或贝洛哈乘四驱车前往。
+favourite: false
+photo_note: 实拍照片待补：圣玛丽角的悬崖
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 南部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 圣玛丽角优惠价格
+verdict: 马达加斯加最南端，印度洋与莫桑比克海峡在此交汇。这里有一个特别保护区，保护着辐射陆龟和蛛网陆龟，其密度在世界上名列前茅。悬崖、大风和沙丘让人仿佛身处天涯海角。约二十公里外的拉瓦诺诺村，以海浪和几间小屋吸引冲浪者。乘四驱车要好几天才能到这里。
+likes:
+- 容易观察的辐射陆龟
+- 天涯海角的悬崖和大风
+dislikes:
+- 漫长难走的沙土路
+- 住处极少，十分简陋
+sights:
+- name: 保护区和陆龟
+  must: true
+  text: 多刺灌丛中生活着成千上万只辐射陆龟和蛛网陆龟。
+- name: 悬崖和灯塔
+  text: 岛屿最南端，石灰岩悬崖被海浪拍打。
+- name: 拉瓦诺诺
+  text: 渔村和冲浪海滩，离海角约二十公里。
+tips:
+- kind: bonplan
+  text: 住在拉瓦诺诺，清晨去海角：光线好，风也小一些。
+- kind: avoid
+  text: 把这趟行程安排在2月或3月。气旋季节让土路很难走。
+getting_there:
+- how: 从拉瓦诺诺出发
+  text: 沿土路向东约45分钟到保护区。
+- how: 从齐洪贝出发
+  text: 走10号国道再转土路，四驱车约2小时30分。
+facts:
+- label: 需要几天
+  value: 当地住1到2晚，路上要好几天
+- label: 最佳时间
+  value: 4月至11月
+- label: 交通
+  value: 四驱车走沙土路
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: 在圣玛丽角能看到什么？
+  a: 主要是背甲有星形花纹的辐射陆龟和蛛网陆龟，两者都是极度濒危物种。保护区里有成千上万只。还能看到最南端的悬崖、灯塔，季节合适时还有近海的鲸鱼。
+- q: 怎样去圣玛丽角？
+  a: 乘四驱车走沙土路。从10号国道上的齐洪贝出发约2小时30分，从拉瓦诺诺出发约45分钟。海角远离一切，需要把它安排进从多凡堡或图利亚拉出发、在南部深处游览数天的行程中。
+- q: 拉瓦诺诺适合冲浪吗？
+  a: 适合，冲浪者知道这里海浪规律。村里有几间简单的小屋。海浪和水流很强，游泳时要小心。
+- q: 保护区里需要向导吗？
+  a: 需要。公园向导会从保护区入口的小办公室开始陪同你，帮你在不打扰陆龟的情况下找到它们。
+sources:
+- name: Madagascar National Parks：圣玛丽角
+  url: https://parcs-madagascar.com/en/parc/cap-sainte-marie-2/
+- name: FAPBM：圣玛丽角特别保护区
+  url: https://www.fapbm.org/en/aire_protegee/cap-sainte-marie-2/

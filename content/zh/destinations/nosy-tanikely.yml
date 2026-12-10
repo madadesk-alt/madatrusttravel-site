@@ -1,0 +1,64 @@
+template: destination
+name: 诺西塔尼凯利岛
+title: 诺西塔尼凯利岛：诺西贝附近与海龟一起浮潜
+description: 诺西塔尼凯利岛实用指南：海洋公园、绿海龟和玳瑁、浅礁、灯塔，从诺西贝乘船前往。
+favourite: false
+photo_note: 实拍照片待补：诺西塔尼凯利珊瑚礁上的海龟
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 诺西塔尼凯利岛优惠价格
+verdict: 一座无人居住的小岛，距诺西贝约十公里，2011年起作为海洋国家公园受到保护。人们来这里是为了在很浅的珊瑚礁上游泳，绿海龟和玳瑁就在离海滩几米的地方吃海草。步行不到一小时就能绕岛一圈，岛顶有一座灯塔。岛上不能过夜，只能一日游，常与诺西孔巴一起。这里是马达加斯加最适合初学者的浮潜点之一。
+likes:
+- 海龟就在海滩边吃草
+- 人人都能享受的珊瑚礁，不会潜水也行
+dislikes:
+- 上午晚些时候海滩开始拥挤
+- 门票要另外付，不含在船费里
+sights:
+- name: 珊瑚礁和海龟
+  must: true
+  text: 两三米深的珊瑚花园，有海龟和数百种鱼。
+- name: 灯塔
+  text: 一条小路通往灯塔，可远眺诺西贝、诺西孔巴和本岛。
+- name: 绕岛一周
+  text: 沿海滩和小树林散步，可见果蝠和鸟类。
+tips:
+- kind: bonplan
+  text: 早点出发：在团队游船到达之前下水，那时海龟更安静。
+- kind: avoid
+  text: 触摸海龟或珊瑚，或站在珊瑚礁上。保持平趴在水面。
+getting_there:
+- how: 从诺西贝出发
+  text: 乘船，通常是包含诺西孔巴的一日游。
+- how: 在岛上
+  text: 如果服务商没有包含，公园门票在岛上支付。
+facts:
+- label: 需要几天
+  value: 半天
+- label: 最佳时间
+  value: 4月至12月，海面平静时
+- label: 交通
+  value: 乘船，岛上没有住宿
+related:
+- destinations/nosy-be
+- destinations/nosy-komba
+faq:
+- q: 在诺西塔尼凯利真的能看到海龟吗？
+  a: 能，这是马达加斯加最有把握看到海龟的地方之一。绿海龟和玳瑁在离海滩几米、两三米深的海草床和珊瑚礁上觅食。
+- q: 需要会潜水吗？
+  a: 不需要。面镜、呼吸管和脚蹼就够了，水也很浅。没有装备可以在岛上租。潜水者在岛周围还能找到稍深一些的潜点。
+- q: 门票包含在行程里吗？
+  a: 不一定。海洋公园门票和船费是分开的，所以有些行程看起来很便宜。预订时要问清楚。
+- q: 可以在诺西塔尼凯利过夜吗？
+  a: 不可以，小岛无人居住，不允许过夜。住在诺西贝或诺西孔巴，白天过来。
+sources:
+- name: Lonely Planet：诺西塔尼凯利海洋国家公园
+  url: https://www.lonelyplanet.com/madagascar/nosy-tanikely/attractions/nosy-tanikely-marine-reserve/a/poi-sig/1436017/1331371
+- name: International Parks：诺西塔尼凯利
+  url: https://www.internationalparks.org/madagascar/Nosy%20Tanikely

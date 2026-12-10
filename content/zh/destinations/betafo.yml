@@ -1,0 +1,64 @@
+template: destination
+name: 贝塔福
+title: 贝塔福：梯田、火山口湖和温泉
+description: 贝塔福实用指南：梯田、塔塔马里纳湖、安塔福福瀑布和温泉，位于安齐拉贝以西22公里。
+favourite: false
+photo_note: 实拍照片待补：贝塔福的稻田
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 高原
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 贝塔福优惠价格
+verdict: 高原上的一座小城，位于安齐拉贝以西22公里、通往穆龙达瓦的路上。四周是死火山和全国最美的梯田之一。城边的塔塔马里纳湖填满了一个古老的火山口，温泉供给一个小小的浴场。贝塔福曾是瓦基南卡拉特拉的首府，至今保留着王陵和马达加斯加第一座路德宗教堂。人们从安齐拉贝来这里玩一天，常和特里特里瓦湖一起。
+likes:
+- 城市周围的梯田
+- 在湖、瀑布和村庄之间步行一天
+dislikes:
+- 住处很少，需住在安齐拉贝
+- 雨季道路泥泞
+sights:
+- name: 梯田
+  must: true
+  text: 覆盖城市周围山谷和山坡的灌溉梯田。
+- name: 塔塔马里纳湖
+  text: 城边的小火山口湖，有一条环湖小路。
+- name: 安塔福福瀑布
+  text: 几公里外的瀑布，穿过稻田步行可达。
+tips:
+- kind: bonplan
+  text: 跟着村里的向导，从贝塔福步行环游到安塔福福瀑布。
+- kind: avoid
+  text: 雨季开车开到土路尽头：路很快就无法通行。
+getting_there:
+- how: 从安齐拉贝出发
+  text: 沿RN34向西22公里，约半小时。
+- how: 乘丛林出租车
+  text: 从安齐拉贝汽车站出发，坐往贝塔福或米安德里瓦祖方向的车。
+facts:
+- label: 需要几天
+  value: 从安齐拉贝出发一日游
+- label: 最佳时间
+  value: 4月至11月
+- label: 交通
+  value: 走RN34
+related:
+- destinations/antsirabe
+- destinations/ambatolampy
+faq:
+- q: 怎样去贝塔福？
+  a: 走从安齐拉贝向西的RN34。小城距离22公里，开车或坐丛林出租车半小时。大多数旅行者从安齐拉贝过来玩一天。
+- q: 能泡温泉吗？
+  a: 贝塔福有一个由温泉供水的小浴场。设施简陋，主要是当地居民使用。开放时间请到当地询问。
+- q: 贝塔福和特里特里瓦可以一起游览吗？
+  a: 可以。特里特里瓦火山口湖就在安齐拉贝和贝塔福之间的同一地区。一天内很容易把两地连起来，途中还能经过安德赖基巴湖。
+- q: 最佳时间是什么时候？
+  a: 4月至11月的旱季，走路没有泥。稻田在年初雨后最绿，收割时一片金黄。
+sources:
+- name: 维基百科：贝塔福
+  url: https://www.wikiwand.com/en/articles/Betafo
+- name: Routard：贝塔福
+  url: https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/betafo

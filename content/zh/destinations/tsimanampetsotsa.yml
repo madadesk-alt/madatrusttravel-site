@@ -1,0 +1,64 @@
+template: destination
+name: 齐马南佩索察
+title: 齐马南佩索察国家公园：盐湖、火烈鸟和多刺森林
+description: 齐马南佩索察实用指南：有火烈鸟的盐湖、辐射陆龟、猴面包树和多刺森林，从阿纳卡奥经埃富埃采乘四驱车前往。
+favourite: false
+photo_note: 实拍照片待补：齐马南佩索察湖
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 南部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 齐马南佩索察优惠价格
+verdict: 位于图利亚拉以南、马哈法利石灰岩高原脚下的西南海岸国家公园。中心是一个长约十五公里的大盐湖，湖水呈乳白色，4月至10月有大红鹳和小红鹳聚集。周围的多刺森林里有辐射陆龟、环尾狐猴、古老的猴面包树，以及住着盲鱼的洞穴。从阿纳卡奥乘四驱车前往，土路漫长难走。这是辛苦的一天，适合热爱自然的人。
+likes:
+- 盐湖和火烈鸟
+- 多刺森林和非常古老的猴面包树
+dislikes:
+- 漫长颠簸的土路
+- 树荫少，非常炎热
+sights:
+- name: 盐湖
+  must: true
+  text: 长15公里的乳白色湖泊，可从多个观景点观赏，有火烈鸟和水鸟。
+- name: 多刺森林和猴面包树
+  text: 大戟、棒槌树和一棵被称为“老奶奶”的古老猴面包树。
+- name: 洞穴
+  text: 住着盲鱼的淡水洞穴和天坑。
+tips:
+- kind: bonplan
+  text: 黎明从阿纳卡奥出发：路途漫长，动物早上更活跃。
+- kind: avoid
+  text: 不带水和帽子就去。天气很热，几乎没有树荫。
+getting_there:
+- how: 从阿纳卡奥出发
+  text: 四驱车走土路约两小时到埃富埃采入口。
+- how: 从图利亚拉出发
+  text: 经阿纳卡奥，先乘船再乘四驱车，或走南部土路。
+facts:
+- label: 需要几天
+  value: 从阿纳卡奥一日游
+- label: 最佳时间
+  value: 4月至10月
+- label: 交通
+  value: 四驱车走土路
+related:
+- destinations/anakao
+- destinations/tulear-ifaty
+faq:
+- q: 什么时候能看到火烈鸟？
+  a: 大红鹳和小红鹳在旱季的4月至10月待在湖上。它们常常离岸较远，带上双筒望远镜会有帮助。
+- q: 怎样去齐马南佩索察？
+  a: 最简单的是从阿纳卡奥出发，四驱车走土路约两小时。入口和公园办公室在埃富埃采村，必须请向导。阿纳卡奥的酒店会组织这趟游览。
+- q: 可以在公园里过夜吗？
+  a: 只能在简易营地露营。大多数旅行者从阿纳卡奥当天往返，或住在海岸边安博拉的酒店。
+- q: 能看到哪些动物？
+  a: 极度濒危的辐射陆龟、环尾狐猴、库阿鸟等多刺森林鸟类，以及湖上的火烈鸟和其他水鸟。洞穴里住着盲鱼。
+sources:
+- name: 维基百科：齐马南佩索察国家公园
+  url: https://en.Wikipedia.com/wiki/Tsimanampetsotse_National_Park
+- name: Lonely Planet：齐马南佩索察国家公园
+  url: https://www.lonelyplanet.com/points-of-interest/parc-national-tsimanampetsotse/1523839

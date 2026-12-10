@@ -1,0 +1,64 @@
+template: destination
+name: 圣卢斯
+title: 圣卢斯：多凡堡附近的海岸森林和原始海湾
+description: 圣卢斯（马纳菲亚菲）实用指南：海岸森林保护区、领狐猴、海湾、季节性鲸鱼，从多凡堡走土路前往。
+favourite: false
+photo_note: 实拍照片待补：圣卢斯海湾
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 南部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 圣卢斯优惠价格
+verdict: 多凡堡东北面一处偏僻的海湾，又名马纳菲亚菲，周围是海滩、河流和马达加斯加最后几片完整的海岸森林之一。这种长在沙地上的森林是岛上受威胁最严重的生境之一。一个小型私人保护区在这里保护着仅分布于该地区的领狐猴。6月至11月，座头鲸来到海湾产仔。人们来这里安静地住上几天，远离任何柏油路，住处非常有限。
+likes:
+- 海岸森林和狐猴
+- 原始海湾，季节合适时有鲸鱼
+dislikes:
+- 难走的土路，有时会被雨水冲断
+- 住处极少，年初关闭
+sights:
+- name: 圣卢斯保护区
+  must: true
+  text: 长在沙地上的海岸森林，有领狐猴、鼠狐猴和兰花。
+- name: 河流和红树林
+  text: 乘独木舟游览沿森林流淌的河流。
+- name: 海湾和鲸鱼
+  text: 海滩、渔村，6月至11月还有座头鲸。
+tips:
+- kind: bonplan
+  text: 6月至11月来：可以同时看森林和海湾里的鲸鱼。
+- kind: avoid
+  text: 把行程安排在年初。土路可能被淹，住处可能关闭。
+getting_there:
+- how: 从多凡堡出发
+  text: 沿土路向东北，视路况四驱车需数小时。
+- how: 雨季
+  text: 土路可能中断；出发前先打听清楚。
+facts:
+- label: 需要几天
+  value: 2到3晚
+- label: 最佳时间
+  value: 6月至11月
+- label: 交通
+  value: 从多凡堡乘四驱车走土路
+related:
+- destinations/fort-dauphin
+- destinations/andohahela
+faq:
+- q: 什么是海岸森林？
+  a: 一种直接长在沙地上、就在海滩后面的湿润森林。由于被砍伐，以及在多凡堡周边受到富钛矿砂开采的威胁，马达加斯加所剩无几。但它在极小的面积里容纳了岛上相当一部分植物。
+- q: 在圣卢斯能看到哪些狐猴？
+  a: 仅分布于东南部的领狐猴，以及几种夜行狐猴，其中包括一种以圣卢斯命名的鼠狐猴。跟向导夜游能看到更多。
+- q: 什么时候能看到鲸鱼？
+  a: 座头鲸6月至11月来到海湾产仔和哺育幼鲸。常常从海滩上就能看到。
+- q: 怎样去圣卢斯？
+  a: 从多凡堡走土路向东北。四驱车需数小时，大雨后可能无法通行。请让住处或多凡堡的旅行社安排。
+sources:
+- name: 维基百科：圣卢斯保护区
+  url: https://en.wikipedia.org/wiki/Sainte_Luce_Reserve
+- name: SafariBookings：圣卢斯保护区
+  url: https://www.safaribookings.com/sainte-luce?_menu&_dir

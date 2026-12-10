@@ -1,0 +1,64 @@
+template: destination
+name: 伊拉卡卡
+title: 伊拉卡卡：7号国道上的蓝宝石小镇
+description: 伊拉卡卡实用指南：因1998年蓝宝石热而兴起的小镇、7号国道旁的宝石收购点、安全建议，紧邻伊萨鲁。
+favourite: false
+photo_note: 实拍照片待补：伊拉卡卡的主街
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 南部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 伊拉卡卡优惠价格
+verdict: 一个只有几十人的小村落，在1998年发现巨大的蓝宝石矿床后，变成了一座数万人的城镇。伊拉卡卡沿7号国道延伸，就在伊萨鲁国家公园西边，满是宝石收购点、商店和木板棚屋。这里不是传统意义上的旅游地：停下来是为了看看一座淘宝热中的城镇，了解蓝宝石从哪里来。停留一两个小时，由熟悉当地的向导或司机陪同。
+likes:
+- 一座讲述蓝宝石热的小镇
+- 伊萨鲁和图利亚拉之间方便的停靠点
+dislikes:
+- 气氛紧张，治安不稳
+- 卖给游客的假石或处理石
+sights:
+- name: 主街和收购点
+  must: true
+  text: 7号国道两旁是收购点，矿工把宝石卖给商人。
+- name: 小镇周围的矿场
+  text: 矿井和洗砾场，需向导陪同参观。
+- name: 相邻的伊萨鲁
+  text: 国家公园就从伊拉卡卡河对岸开始。
+tips:
+- kind: bonplan
+  text: 想买蓝宝石，就去能出具证书的正规店铺，绝不要在街上买。
+- kind: avoid
+  text: 独自带着显眼的相机闲逛，或夜里外出。跟着司机或向导。
+getting_there:
+- how: 从伊萨鲁出发
+  text: 沿7号国道向西，离拉诺希拉几公里。
+- how: 从图利亚拉出发
+  text: 沿7号国道向东北，经过萨卡拉哈。
+facts:
+- label: 需要几天
+  value: 停留一两个小时
+- label: 最佳时间
+  value: 4月至11月
+- label: 交通
+  value: 位于7号国道上
+related:
+- destinations/isalo
+- destinations/zombitse
+faq:
+- q: 伊拉卡卡危险吗？
+  a: 这座矿业小镇以钱来得快、冲突频繁闻名。白天由司机或向导陪同停留，通常没有问题。避免独自走动、夜间外出和露出贵重物品。
+- q: 可以参观蓝宝石矿吗？
+  a: 有些向导会带你看小镇周围的矿井和洗砾场。那里的工作条件非常艰苦。给矿工拍照前一定要先问。
+- q: 要在伊拉卡卡买蓝宝石吗？
+  a: 除非你很懂行。卖给游客的很多宝石是玻璃、合成石，或冒充天然的加热蓝宝石。最好去能开发票和证书的正规店铺，并保留好以备海关检查。
+- q: 伊拉卡卡是什么时候兴起的？
+  a: 1998年在伊拉卡卡河谷发现了矿床。原本只有四十来人的小村落在几个月内涌入了成千上万的淘宝者，到2000年代中期人口接近6万。
+sources:
+- name: 维基百科：伊拉卡卡
+  url: https://wikipedia.com/wiki/Ilakaka
+- name: GIA：伊拉卡卡-萨卡拉哈的蓝宝石开采
+  url: https://gia.edu/gia-news-research-sapphire-mining-ilakaka-madagascar

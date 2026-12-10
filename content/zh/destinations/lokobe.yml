@@ -1,0 +1,64 @@
+template: destination
+name: 洛科贝
+title: 洛科贝国家公园：诺西贝最后的原始森林
+description: 洛科贝实用指南：黑狐猴、诺西贝豹变色龙、从安巴托扎瓦维乘独木舟前往、向导带领的森林徒步。
+favourite: false
+photo_note: 实拍照片待补：驶向洛科贝的独木舟
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 洛科贝优惠价格
+verdict: 诺西贝东南部最后一大片原始森林。洛科贝1927年起成为保护区，2011年成为国家公园，这里生活着黑狐猴、诺西贝鼬狐猴和色彩鲜艳的豹变色龙。从安巴托扎瓦维村乘独木舟抵达，再跟向导走几个小时。从诺西贝的酒店出发很方便，换一换海滩的节奏。通常是半天行程，含在村里吃午饭。
+likes:
+- 沿海岸乘独木舟抵达
+- 豹变色龙常常很容易找到
+dislikes:
+- 森林不大，几个小时就能走完
+- 炎热潮湿，尤其是上午晚些时候
+sights:
+- name: 森林和狐猴
+  must: true
+  text: 在原始森林里跟着向导走步道，寻找黑狐猴和鼬狐猴。
+- name: 独木舟航程
+  text: 从安巴托扎瓦维划到安帕西普伊村，沿着红树林前进。
+- name: 安帕西普伊村
+  text: 徒步的起点，常在村民家里吃午饭。
+tips:
+- kind: bonplan
+  text: 早上出发：动物更活跃，林中也没那么热。
+- kind: avoid
+  text: 穿凉鞋来。步道潮湿，到处是树根：请穿包脚的鞋。
+getting_there:
+- how: 从埃尔维尔出发
+  text: 开车到安巴托扎瓦维村，再乘独木舟到安帕西普伊。
+- how: 从西海岸海滩出发
+  text: 打车到安巴托扎瓦维，或乘船绕海岸过去。
+facts:
+- label: 需要几天
+  value: 半天
+- label: 最佳时间
+  value: 4月至11月
+- label: 交通
+  value: 先坐车再坐独木舟
+related:
+- destinations/nosy-be
+- destinations/nosy-komba
+faq:
+- q: 在洛科贝能看到什么？
+  a: 主要是黑狐猴（只有雄性是黑色，雌性是红棕色），以及白天在树洞里睡觉的诺西贝鼬狐猴。爬行动物的明星是绿松石色和红色相间的诺西贝豹变色龙。还能看到蟒蛇和很多鸟。
+- q: 怎样去洛科贝？
+  a: 开车到安巴托扎瓦维村，然后乘划桨的独木舟沿海岸和红树林到安帕西普伊村，徒步从那里开始。航程最长约一小时。诺西贝大多数酒店都能安排。
+- q: 需要向导吗？
+  a: 需要。游览公园要由当地向导陪同，他们熟悉步道，也会帮你找动物。这也是周边村庄的收入来源之一。
+- q: 看狐猴去洛科贝还是诺西孔巴？
+  a: 诺西孔巴的黑狐猴已经习惯人，会靠得很近。洛科贝的狐猴是野生的，需要在森林里寻找。想真正走一走森林，选洛科贝；想确保看到，选诺西孔巴。
+sources:
+- name: 维基百科：洛科贝国家公园
+  url: https://en.wikipedia.org/wiki/Lokobe_National_Park
+- name: Lonely Planet：洛科贝国家公园
+  url: https://www.lonelyplanet.com/pois/1526261

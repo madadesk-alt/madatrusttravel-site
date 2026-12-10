@@ -1,0 +1,64 @@
+template: destination
+name: 诺西米齐奥
+title: 米齐奥群岛：诺西贝以北的玄武岩管风琴与潜水
+description: 米齐奥群岛实用指南：火山岛、大米齐奥岛的玄武岩管风琴、潜水和浮潜，从诺西贝乘船前往。
+favourite: false
+photo_note: 实拍照片待补：大米齐奥岛的玄武岩柱
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 诺西米齐奥优惠价格
+verdict: 诺西贝东北方向约十几座火山岛，乘船需数小时。最大、也是唯一有人居住的大米齐奥岛，以“管风琴”闻名，这是一排排落入海中的六边形岩柱。周围的珊瑚礁是马达加斯加北部保存最好的之一。大多数人乘双体船或帆船进行多日航行前来，或者住在群岛唯一的小屋里，位于察拉班吉纳岛上。
+likes:
+- 插入海中的玄武岩管风琴
+- 游客稀少的潜水珊瑚礁
+dislikes:
+- 一日游太远
+- 住宿极少，而且昂贵
+sights:
+- name: 大米齐奥岛的管风琴
+  must: true
+  text: 约二十米高的玄武岩柱，由数百万年前的熔岩形成。
+- name: 群岛周边潜水
+  text: 丰富的珊瑚礁，有些适合初学者。
+- name: 四兄弟岛
+  text: 海鸟筑巢的玄武岩小岛，日出或日落时最美。
+tips:
+- kind: bonplan
+  text: 从诺西贝出发至少安排三天航行：可以把米齐奥和群岛其他岛屿一起游览。
+- kind: avoid
+  text: 起风时出发。请选择海面平静的季节，7月至12月。
+getting_there:
+- how: 从诺西贝出发
+  text: 乘船向东北航行数小时。最简单的是参加双体船或帆船航行。
+- how: 住宿游
+  text: 察拉班吉纳的小屋会安排从诺西贝出发的船只接送。
+facts:
+- label: 需要几天
+  value: 航行3到5天
+- label: 最佳时间
+  value: 7月至12月
+- label: 交通
+  value: 从诺西贝乘船
+related:
+- destinations/nosy-be
+- destinations/nosy-iranja
+faq:
+- q: 可以从诺西贝一日游去米齐奥吗？
+  a: 乘快艇可以，但距离远，一天会很长，在当地的时间很少。多日航行或在当地住下更合适。
+- q: 大米齐奥的管风琴是什么？
+  a: 一种六边形截面的玄武岩柱，由熔岩流迅速冷却形成。最高约二十米，一直延伸到海里。人们常把它和爱尔兰的巨人堤道相比。
+- q: 潜水好吗？
+  a: 好。米齐奥的珊瑚礁是马达加斯加北部保存最好的之一，有珊瑚、海龟和大量鱼类。既有适合初学者的潜点，也有适合资深潜水员的。
+- q: 在群岛哪里住？
+  a: 选择非常有限。察拉班吉纳岛有群岛唯一的小屋。除此之外，航行期间就睡在船上。
+sources:
+- name: Madacamp：诺西米齐奥
+  url: https://madacamp.com/Nosy_Mitsio
+- name: Reef and Rainforest：米齐奥群岛
+  url: https://reefandrainforest.co.uk/highlights/mitsio-archipelago

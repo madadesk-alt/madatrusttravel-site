@@ -1,0 +1,64 @@
+template: destination
+name: 安多哈赫拉
+title: 安多哈赫拉国家公园：雨林与多刺森林比邻而居
+description: 安多哈赫拉实用指南：马利奥雨林、伊哈佐福齐多刺森林、齐梅拉希的三角椰子、狐猴，从多凡堡前往。
+favourite: false
+photo_note: 实拍照片待补：齐梅拉希的三角椰子
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 南部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 安多哈赫拉优惠价格
+verdict: 多凡堡西北面的一座大型国家公园，相隔几十公里汇集了两个截然相反的世界。东边，马利奥雨林覆盖着阿诺西山脉。西边，伊哈佐福齐多刺森林看起来像南部深处。两者之间的齐梅拉希山谷生长着三角椰子，它在别处都没有野生分布。雨林自2007年起被列为联合国教科文组织世界遗产。从多凡堡出发，用一两天游览一个或几个区域。
+likes:
+- 一个公园里两种截然不同的森林
+- 只能在这里看到的三角椰子
+dislikes:
+- 各区域彼此相距较远
+- 设施简单，游客很少
+sights:
+- name: 马利奥雨林
+  must: true
+  text: 阿诺西山脉中的树蕨、兰花、瀑布和狐猴。
+- name: 齐梅拉希和三角椰子
+  text: 沿河的过渡森林，生长着三角椰子。
+- name: 伊哈佐福齐多刺森林
+  text: 龙树科植物、棒槌树、维氏冕狐猴和环尾狐猴。
+tips:
+- kind: bonplan
+  text: 每天选一个区域：雨林去马利奥，干林去齐梅拉希和伊哈佐福齐。
+- kind: avoid
+  text: 不预约向导就去。请通过马达加斯加国家公园管理局或多凡堡的旅行社安排。
+getting_there:
+- how: 从多凡堡出发
+  text: 先走公路再走土路，到第一个区域约40公里。
+- how: 前往贝伦蒂方向
+  text: 西部区域就在去贝伦蒂和多刺森林的路上。
+facts:
+- label: 需要几天
+  value: 从多凡堡出发1到2天
+- label: 最佳时间
+  value: 6月至10月
+- label: 交通
+  value: 从多凡堡走公路和土路
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: 安多哈赫拉为何独一无二？
+  a: 它是马达加斯加唯一一个同时拥有东部雨林和南部多刺森林、两者之间还有过渡带的公园。阿诺西山脉挡住了雨水：一侧雨量充沛，另一侧雨水极少。
+- q: 什么是三角椰子？
+  a: 一种叶子从树干三个方向长出的棕榈，从上往下看呈三角形。它只在安多哈赫拉一带野生，尤其是在齐梅拉希区域。
+- q: 能看到哪些狐猴？
+  a: 公园里有十几种。干林里有环尾狐猴和维氏冕狐猴，雨林里有褐美狐猴和夜行物种。
+- q: 最佳时间是什么时候？
+  a: 6月至10月，最干燥的季节。土路更好走，雨林小径也不那么滑。
+sources:
+- name: 维基百科：安多哈赫拉国家公园
+  url: https://en.wikipedia-on-ipfs.org/wiki/Andohahela_National_Park
+- name: Madagascar National Parks：安多哈赫拉
+  url: https://parcs-madagascar.com/en/parc/andohahela-2/
