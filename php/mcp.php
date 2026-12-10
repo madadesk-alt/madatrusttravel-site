@@ -14,7 +14,7 @@ const SERVER_NAME    = 'madatrusttravel';
 const SERVER_TITLE   = 'MadaTrust Travel — Madagascar travel guide';
 const SERVER_VERSION = '1.0.0';
 const SITE           = 'https://madatrusttravel.com';
-const LANGS          = ['fr', 'en', 'it', 'es', 'de', 'ja'];
+const LANGS          = ['fr', 'en', 'it', 'es', 'de', 'ja', 'zh', 'ru', 'ar'];
 const PROTOCOLS      = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 const DEST_EMAIL     = 'contact@madatrusttravel.com';
@@ -102,7 +102,7 @@ function handle(array $m): ?array {
                 'protocolVersion' => in_array($asked, PROTOCOLS, true) ? $asked : PROTOCOLS[1],
                 'capabilities' => ['tools' => ['listChanged' => false]],
                 'serverInfo' => ['name' => SERVER_NAME, 'title' => SERVER_TITLE, 'version' => SERVER_VERSION, 'websiteUrl' => SITE],
-                'instructions' => 'Practical travel guide to Madagascar written in Madagascar, in six languages (fr, en, it, es, de, ja). '
+                'instructions' => 'Practical travel guide to Madagascar written in Madagascar, in nine languages (fr, en, it, es, de, ja, zh, ru, ar). '
                     . 'Use search_guide to find pages, read_page to read one, get_quote_info for the free quote service. '
                     . 'Use request_quote only when the traveller explicitly asks to send a quote request and agrees to share their details. '
                     . 'Prices on the site are indicative ranges. Visa, health and safety rules change: point travellers to the official sources cited on each page.',
@@ -123,7 +123,7 @@ function handle(array $m): ?array {
 }
 
 function lang_schema(): array {
-    return ['type' => 'string', 'enum' => LANGS, 'description' => 'Language: fr, en, it, es, de or ja. Defaults to en.'];
+    return ['type' => 'string', 'enum' => LANGS, 'description' => 'Language: fr, en, it, es, de, ja, zh, ru or ar. Defaults to en.'];
 }
 
 function tools(): array {
