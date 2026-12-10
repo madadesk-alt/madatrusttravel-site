@@ -1,0 +1,78 @@
+template: article
+name: "Trinkgeld und Handeln"
+title: "Trinkgeld und Handeln in Madagaskar: wie viel geben, wann verhandeln"
+description: "Wie viel Trinkgeld für Fahrer-Guide, Parkguide oder Restaurant in Madagaskar, und wie man auf dem Markt handelt, ohne jemanden zu verärgern."
+kicker: "Reise vorbereiten"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Vorbereiten"
+    page: preparer
+intro: "Trinkgeld ist in Madagaskar keine Pflicht, im Tourismus aber zur Gewohnheit geworden. Für einen Guide oder Fahrer ist es ein echter Teil des Einkommens. Handeln gehört auf dem Markt zum Alltag, solange Sie freundlich bleiben und wissen, wann Schluss ist."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Restaurant"
+    value: "Aufrunden oder etwa 5 bis 10 % der Rechnung"
+  - label: "Gepäckträger, Träger"
+    value: "Der Gegenwert von 1 bis 2 € in Ariary"
+  - label: "Fahrer-Guide"
+    value: "Am Ende der Reise, je nach Dauer und Leistung"
+  - label: "Wo handeln"
+    value: "Märkte, Kunsthandwerk, Taxis ohne Taxameter"
+  - label: "Wo nicht handeln"
+    value: "Läden mit Preisschildern, Garküchen, Parkeintritt"
+
+sections:
+  - heading: "Trinkgeld, von Fall zu Fall"
+    paragraphs:
+      - "Die folgenden Beträge empfehlen Agenturen häufig, als Richtwerte. Geben Sie je nach Leistung und am besten in Ariary: Ein kleiner Euroschein ist für jemanden auf dem Land schwer zu wechseln."
+    table:
+      head: ["Für wen", "Üblicher Richtwert", "Wann"]
+      rows:
+        - ["Kellner im Restaurant", "Aufrunden oder 5 bis 10 % der Rechnung", "Beim Bezahlen"]
+        - ["Gepäckträger, Träger", "1 bis 2 € in Ariary", "Bei der Leistung"]
+        - ["Lokaler Parkguide", "Ein paar Euro pro Person und Besuch", "Am Ende des Besuchs"]
+        - ["Fahrer-Guide", "Ein Betrag pro Tag, auf einmal gegeben", "Am letzten Tag"]
+        - ["Pirogenfahrer, Fischer, kleine Dienste", "Ein paar tausend Ariary", "Am Ende des Ausflugs"]
+    bullets:
+      - "Beim Fahrer-Guide gehen die Empfehlungen je nach Agentur und Reisenden stark auseinander. Fragen Sie Ihre Agentur, was üblich ist, und achten Sie darauf, ob er angestellt oder selbstständig ist: Ein Angestellter ist stärker auf Trinkgeld angewiesen."
+      - "Stecken Sie den Betrag in einen Umschlag mit einem Dankeschön. Das ist diskreter und wird geschätzt."
+      - "Ein ehrliches Dankeschön und eine gute Online-Bewertung bedeuten einem Guide ebenfalls viel."
+
+  - heading: "Handeln auf dem Markt"
+    photo: "preparer/ariary-franc-malgache"
+    caption: "Eine Händlerin an ihrem Stoffstand. Auf dem Markt ist der erste Preis nur ein Ausgangspunkt."
+    paragraphs:
+      - "Auf Kunsthandwerksmärkten wie La Digue in Tana oder an Ständen mit Lambas, Flechtwaren und Holzschnitzereien ist der erste Preis für Ausländer oft überhöht. Einen niedrigeren Preis vorzuschlagen gehört dazu, solange das Gespräch entspannt bleibt."
+    bullets:
+      - "Grüßen Sie zuerst. Ein lächelndes salama verändert den Ton des Gesprächs."
+      - "Fragen Sie mit ohatrinona? (wie viel?) nach dem Preis und lassen Sie ihn in Ariary wiederholen."
+      - "Vorsicht bei Preisen in madagassischen Francs: Ein Franc ist ein Fünftel Ariary wert, und die Verwechslung kann teuer werden."
+      - "Bieten Sie einen vernünftigen Preis und nähern Sie sich langsam an. Wenn Sie einen Preis nennen und er angenommen wird, kaufen Sie."
+      - "Feilschen Sie nicht um ein paar hundert Ariary: Für Sie sind es ein paar Cent, für den Verkäufer manchmal eine Mahlzeit."
+      - "Sie können höflich gehen, wenn Ihnen der Preis nicht passt. Manchmal werden Sie zurückgerufen."
+
+  - heading: "Wo man nicht handelt"
+    photo: "artisanat/papier-antemoro"
+    caption: "Antemoro-Papier mit getrockneten Blumen, in Ambalavao. In Werkstätten sind die Preise oft ausgeschildert."
+    paragraphs:
+      - "Nicht verhandelt wird in Geschäften mit Festpreisen, in Supermärkten und in den Garküchen, wo man mittags seinen Reis isst. Die Eintrittspreise der Nationalparks und die Tarife der offiziellen Guides legen die Parks fest. Bei Taxis in der Stadt, die keinen Taxameter haben, vereinbart man den Preis vor dem Einsteigen."
+
+  - heading: "Was Sie besser vermeiden"
+    bullets:
+      - "Kindern, die danach fragen, Geld oder Süßigkeiten geben. Das verleitet sie dazu, die Schule zu schwänzen, um Touristen anzusprechen."
+      - "Zum Bezahlen ein dickes Bündel Scheine zücken. Halten Sie Kleingeld für Trinkgelder getrennt bereit."
+      - "Ein riesiges Trinkgeld geben, um sich gut zu fühlen. Es treibt die Erwartungen an die nächsten Reisenden hoch und sorgt manchmal für Spannungen unter Guides."
+
+sources:
+  - name: "Voyageurs du Monde: was man vor einer Madagaskar-Reise wissen sollte (französisch)"
+    url: "https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/"
+  - name: "Evaneos: Trinkgeld in Madagaskar (englisch)"
+    url: "https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/"
+
+related:
+  - preparer/argent
+  - preparer/ariary-franc-malgache
+  - preparer/budget
+  - preparer/mots-malgaches

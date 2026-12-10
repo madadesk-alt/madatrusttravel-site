@@ -1,0 +1,97 @@
+template: article
+name: "Ein paar Wörter Madagassisch"
+title: "Ein paar Wörter Madagassisch für die Reise: grüßen, danken, nach dem Preis fragen"
+description: "Die nützlichsten madagassischen Wörter und Sätze für die Reise, mit Aussprache: Hallo, Danke, Bitte, wie viel, die Zahlen und ein paar Ausdrücke, die ein Lächeln hervorrufen."
+kicker: "Reise vorbereiten"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Vorbereiten"
+    page: preparer
+intro: "Madagassisch ist die Sprache des ganzen Landes. Französisch wird in den Städten, in Hotels und Behörden noch gesprochen, aber auf dem Land sprechen viele Menschen nur Madagassisch. Niemand erwartet, dass Sie es sprechen. Doch schon ein paar Wörter verändern den Empfang: Ein salama oder misaotra kommt immer gut an."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Hallo"
+    value: "Salama oder Manao ahoana"
+  - label: "Danke"
+    value: "Misaotra (missautsch)"
+  - label: "Bitte, Entschuldigung"
+    value: "Azafady"
+  - label: "Auf Wiedersehen"
+    value: "Veloma"
+  - label: "Wie viel?"
+    value: "Ohatrinona?"
+
+sections:
+  - heading: "Die Aussprache in vier Regeln"
+    paragraphs:
+      - "Madagassisch wird mit dem lateinischen Alphabet geschrieben, und die Aussprache ist recht regelmäßig. Vier Regeln reichen, um sich verständlich zu machen."
+    bullets:
+      - "Das o spricht man wie »u«. Veloma klingt wie »welúma«."
+      - "Der letzte Vokal ist kaum zu hören. Misaotra klingt fast wie »missautsch«, Salama wie »salám«."
+      - "Die Betonung liegt meist auf der vorletzten Silbe: sa-LA-ma, ve-LU-ma."
+      - "Das j spricht man wie »ds«, ein y am Wortende wie i."
+
+  - heading: "Alltagswörter"
+    photo: "culture/kabary"
+    caption: "Ein Redner bei einem Kabary. In Madagaskar wird die Redekunst sehr geachtet."
+    table:
+      head: ["Deutsch", "Madagassisch", "Ungefähre Aussprache"]
+      rows:
+        - ["Hallo", "Salama", "salám"]
+        - ["Hallo, wie geht es Ihnen?", "Manao ahoana?", "manáu aún"]
+        - ["Gut, danke", "Tsara fa misaotra", "tsar fa missautsch"]
+        - ["Vielen Dank", "Misaotra betsaka", "missautsch bétsak"]
+        - ["Bitte, entschuldigen Sie", "Azafady", "asafád"]
+        - ["Verzeihung, tut mir leid", "Miala tsiny", "miál tsin"]
+        - ["Ja / Nein", "Eny / Tsia", "én / tsi"]
+        - ["Willkommen", "Tonga soa", "tung súa"]
+        - ["Auf Wiedersehen", "Veloma", "welúma"]
+        - ["Bis bald", "Mandra-pihaona", "mandrapiáun"]
+
+  - heading: "Auf dem Markt und auf der Straße"
+    table:
+      head: ["Deutsch", "Madagassisch"]
+      rows:
+        - ["Wie viel kostet das?", "Ohatrinona?"]
+        - ["Das ist zu teuer", "Lafo loatra"]
+        - ["Nein, danke", "Tsia fa misaotra"]
+        - ["Das ist gut, lecker", "Matsiro"]
+        - ["Wo ist die Toilette?", "Aiza ny toilety?"]
+        - ["Ich verstehe nicht", "Tsy azoko"]
+        - ["Was ist hier fady?", "Inona no fady eto?"]
+        - ["Langsam, keine Eile", "Mora mora"]
+
+  - heading: "Bis zehn zählen"
+    paragraphs:
+      - "Eins: iray. Zwei: roa. Drei: telo. Vier: efatra. Fünf: dimy. Sechs: enina. Sieben: fito. Acht: valo. Neun: sivy. Zehn: folo."
+      - "Preise werden in Ariary genannt, manchmal aber auch in madagassischen Francs, die fünfmal weniger wert sind. Im Zweifel lassen Sie sich die Zahl aufschreiben."
+
+  - heading: "Ein paar Wörter, die ein Lächeln hervorrufen"
+    photo: "destinations/ambalavao"
+    caption: "Das Anja-Reservat bei Ambalavao. In den Dörfern öffnet ein einfaches salama oft das Gespräch."
+    bullets:
+      - "Mora mora: langsam, gemächlich. Sie hören es oft, als Erinnerung daran, dass man sich hier nicht beeilt."
+      - "Vazaha: Fremder, meist ein weißer. Kinder rufen es, wenn Sie vorbeigehen. Es ist keine Beleidigung."
+      - "Tsara be: sehr gut, super."
+      - "Mazotoa: guten Appetit, und allgemein viel Erfolg bei dem, was man gerade tut."
+      - "Tratry ny taona: frohes neues Jahr. Man hört es rund um den 1. Januar und bei Festen."
+
+  - heading: "Gut zu wissen"
+    bullets:
+      - "Madagassisch unterscheidet sich von Region zu Region. Im Norden sagt man zur Begrüßung oft Mbola tsara und zum Willkommen Karibo."
+      - "Ältere Menschen werden oft mit Tompoko angesprochen, einem Zeichen des Respekts, das man nach einem Gruß anfügen kann."
+      - "Ein kleines Notizbuch mit diesen Wörtern oder ein Screenshot hilft in den ersten Tagen."
+
+sources:
+  - name: "Evaneos: Überlebenswortschatz für Madagaskar (französisch)"
+    url: "https://www.evaneos.fr/madagascar/voyage/vocabulaire-de-survie/"
+  - name: "Omniglot: nützliche Sätze auf Madagassisch (englisch)"
+    url: "https://omniglot.com/language/phrases/malagasy.htm"
+
+related:
+  - culture/fady
+  - culture/kabary
+  - preparer/pourboires-marchandage
+  - preparer/voyager-seul

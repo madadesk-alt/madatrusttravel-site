@@ -1,0 +1,72 @@
+template: article
+name: "Hochzeitsreise nach Madagaskar"
+title: "Hochzeitsreise nach Madagaskar: wohin, wann und wie organisieren"
+description: "Flitterwochen in Madagaskar planen: Inseln und Strände, Kombinationen aus Natur und Meer, die beste Reisezeit, das Budget und die Fehler, die man bei wenigen Tagen vermeiden sollte."
+kicker: "Reise vorbereiten"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Vorbereiten"
+    page: preparer
+intro: "Madagaskar eignet sich gut für eine Hochzeitsreise, wenn Sie mehr wollen als eine Woche am Pool. Sie können ein paar Tage mit den Lemuren im Wald verbringen und dann auf einer fast menschenleeren Insel ausklingen lassen. Versuchen Sie nicht, alles zu machen: Zwei oder drei Stationen reichen, bei langen Strecken per Flug verbunden."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Ideale Dauer"
+    value: "12 bis 15 Tage"
+  - label: "Reisezeit"
+    value: "Mai bis November"
+  - label: "Die Inseln"
+    value: "Nosy Be und seine Inselchen, Sainte-Marie, Nosy Iranja"
+  - label: "Das gewisse Extra"
+    value: "Die Wale vor Sainte-Marie, Juli bis September"
+  - label: "Lieber meiden"
+    value: "Eine dreiwöchige Rundreise mit dem Auto"
+
+sections:
+  - heading: "Nosy Be und seine Inselchen"
+    photo: "destinations/nosy-iranja"
+    caption: "Die Sandbank von Nosy Iranja, die bei Ebbe zwei Inselchen verbindet."
+    paragraphs:
+      - "Das ist die einfachste Wahl, mit Direktflügen oder kurzen Verbindungen ab Tana. Nosy Be bietet eine große Auswahl an Hotels, von kleinen Strandlodges bis zu gehobenen Adressen. Die schönsten Momente erlebt man oft rundherum: eine Nacht auf einem Inselchen wie Nosy Iranja oder Tsarabanjina, ein Schnorcheltag auf Nosy Tanikely, der Aufstieg auf den Mont Passot zum Sonnenuntergang."
+      - "Die Insel duftet nach Ylang-Ylang und Vanille, daher ihr Beiname Parfuminsel. Besuchen Sie eine Ylang-Ylang-Destillerie und eine Kakaoplantage in der Gegend von Ambanja, wenn Sie einen freien Tag haben."
+
+  - heading: "Sainte-Marie, ursprünglicher"
+    photo: "destinations/sainte-marie"
+    caption: "Strand, Piroge und Kokospalmen an der Ostküste. Sainte-Marie erkundet man mit dem Roller oder Fahrrad."
+    paragraphs:
+      - "An der Ostküste ist Sainte-Marie ruhiger und weniger bebaut als Nosy Be. Man wohnt in Bungalows am Wasser, umrundet die Insel mit dem Roller und fährt mit der Piroge zur Île aux Nattes im Süden. Von Juli bis September ziehen Buckelwale durch den Kanal, direkt vor den Stränden."
+      - "Die Ostküste bleibt das ganze Jahr feucht. Außerhalb der Walsaison müssen Sie mit einigen Schauern rechnen, meist kurzen."
+
+  - heading: "Vor dem Strand etwas Natur einbauen"
+    paragraphs:
+      - "Viele Paare beginnen mit drei oder vier Tagen auf dem Festland und erholen sich zum Schluss am Meer. Ein paar Ideen:"
+    bullets:
+      - "Andasibe, wenige Stunden von Tana, für die Indris und die Nachtwanderungen."
+      - "Die Baobab-Allee bei Sonnenuntergang, dann die Tsingy de Bemaraha, wenn Sie Abenteuer mögen. Rechnen Sie mindestens vier Tage."
+      - "Eine Bootsfahrt auf dem Pangalanes-Kanal zwischen Tamatave und der Küste, bevor es nach Sainte-Marie geht."
+      - "Die RN7 bis zum Isalo, mit Abschluss in Ifaty oder Anakao, für alle, die die Sonne des Südwestens bevorzugen."
+
+  - heading: "Wann reisen"
+    paragraphs:
+      - "Von Mai bis November ist es auf den meisten Inseln und in den meisten Parks trocken. Juli und August sind am gefragtesten, mit höheren Preisen. September, Oktober und Anfang November sind oft ein sehr guter Kompromiss: Es ist warm, das Meer ist schön, und es ist weniger los. Januar bis März ist Zyklonsaison: besser meiden für eine Reise, deren Daten Sie nicht ändern möchten."
+
+  - heading: "Budget und Organisation"
+    paragraphs:
+      - "Das Budget hängt stark von der Unterkunft ab. Inlandsflüge schlagen kräftig zu Buche: Prüfen Sie Flugzeiten und Preise, bevor Sie die Route festlegen, denn manche Strecken werden nicht täglich bedient. Um Zeit zu sparen, lassen Sie die Transfers von einer lokalen Agentur oder Ihren Hotels organisieren."
+    bullets:
+      - "Erwähnen Sie die Hochzeitsreise bei der Buchung: Viele Hotels sorgen für eine kleine Aufmerksamkeit, ein Abendessen am Strand oder ein besser gelegenes Zimmer."
+      - "Halten Sie einen freien Tag vor dem Rückflug ein, vor allem, wenn Sie von einer Insel zurückkommen."
+      - "Denken Sie an den Malariaschutz: Inseln und Küsten sind Risikogebiete."
+
+sources:
+  - name: "Fairmoove: Hochzeitsreise zwischen Nosy Be und Sainte-Marie (französisch)"
+    url: "https://www.fairmoove.fr/guide-voyage/madagascar/types-voyages/voyage-noces"
+  - name: "Evaneos: Hochzeitsreise nach Madagaskar (französisch)"
+    url: "https://www.evaneos.fr/madagascar/circuits-voyage-de-noces/"
+
+related:
+  - destinations/nosy-be
+  - destinations/sainte-marie
+  - destinations/nosy-iranja
+  - preparer/meilleure-saison

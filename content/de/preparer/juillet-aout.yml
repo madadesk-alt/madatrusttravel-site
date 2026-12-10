@@ -1,0 +1,89 @@
+template: article
+name: "Madagaskar im Juli und August"
+title: "Madagaskar im Juli und August: Hochsaison, Wale und kühle Nächte"
+description: "Im Juli oder August nach Madagaskar: das Klima nach Regionen, die Wale von Sainte-Marie, die Famadihana, der Andrang und unsere Tipps zum Buchen."
+kicker: "Reise vorbereiten"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Vorbereiten"
+    page: preparer
+intro: "Juli und August sind die gefragtesten Monate. Es ist Südwinter: Fast auf der ganzen Insel ist es trocken, die Pisten sind befahrbar, und vor Sainte-Marie ziehen Buckelwale vorbei. Dafür sind die Nächte im Hochland kalt, die Parks voller, und gute Unterkünfte werden Monate im Voraus gebucht."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Wohin"
+    value: "Die ganze Insel, vom Westen bis in den Süden und Norden"
+  - label: "Temperaturen"
+    value: "20 bis 25 °C tagsüber in Tana, nachts teils unter 10 °C"
+  - label: "Einpacken"
+    value: "Eine richtige Fleecejacke und eine Jacke für die Abende"
+  - label: "Beste Zeit"
+    value: "Anfang Juli, vor dem Höhepunkt der europäischen Ferien"
+  - label: "Saisonhighlight"
+    value: "Die Buckelwale vor Sainte-Marie"
+
+sections:
+  - heading: "Warum Hochsaison ist"
+    paragraphs:
+      - "Im Westen, im Süden und im Hochland regnet es sehr wenig. Die langen Pisten, etwa von Morondava nach Belo-sur-Tsiribihina oder zu den Tsingy, sind in bestem Zustand. Die richtige Zeit also für eine große Rundreise, die den Westen, die RN7 und zum Abschluss ein paar Strandtage verbindet."
+      - "Es sind auch Schulferien in Europa. Internationale Flüge kosten mehr, und die Lodges der bekanntesten Parks wie Andasibe, Isalo oder Bemaraha sind schnell ausgebucht. Wenn Sie im August reisen, buchen Sie zu Jahresbeginn."
+
+  - heading: "Die Wale von Sainte-Marie"
+    photo: "nature/baleines"
+    caption: "Ein Buckelwal vor Sainte-Marie. Die Saison dauert von Juli bis September."
+    paragraphs:
+      - "Von Juli bis September kommen Buckelwale in die warmen Gewässer des Kanals von Sainte-Marie, um zu kalben und sich zu paaren. Juli und August sind der Höhepunkt der Saison: Man sieht oft Sprünge, Mütter mit Kalb und Gruppen von Männchen. Die Ausfahrten finden mit Anbietern statt, die einen Mindestabstand einhalten."
+      - "Anfang Juli feiert Sainte-Marie sein Walfestival. Bedenken Sie, dass die Ostküste auch im Winter feucht bleibt: Schauer sind häufig, aber meist kurz."
+
+  - heading: "Das Klima nach Regionen"
+    table:
+      head: ["Region", "Tagsüber", "Nachts", "Unsere Einschätzung"]
+      rows:
+        - ["Hochland (Tana, Antsirabe, Fianarantsoa)", "20 bis 24 °C", "Kühl, teils unter 10 °C", "Sehr gut, warme Kleidung mitnehmen"]
+        - ["Westen (Morondava, Bemaraha)", "28 bis 30 °C", "Mild", "Ideal"]
+        - ["Süden und Südwesten (Isalo, Tuléar, Fort-Dauphin)", "25 bis 28 °C", "Kühl im Isalo", "Sehr gut"]
+        - ["Norden (Nosy Be, Diego-Suarez)", "28 bis 30 °C", "Mild", "Sehr gut, starker Wind in Diego"]
+        - ["Ostküste (Sainte-Marie, Tamatave)", "24 bis 26 °C", "Mild", "Gut, häufige Schauer"]
+
+  - heading: "Die Famadihana im Hochland"
+    photo: "destinations/antsirabe"
+    caption: "Der Tritriva-See bei Antsirabe. Der Südwinter ist im Hochland die Zeit der Famadihana."
+    paragraphs:
+      - "Von Juni bis Oktober feiern Familien im Hochland Famadihana, die Totenumbettung. Das Familiengrab wird geöffnet, die Verstorbenen werden in neue Tücher gehüllt, und der Tag vergeht mit Musik, Tanz und gemeinsamen Mahlzeiten. Es ist ein Familienfest: Sie können teilnehmen, wenn eine Familie Sie einlädt, oft über Ihren Guide."
+      - "Am 26. Juni, kurz vor der Hochsaison, feiert die ganze Insel die Unabhängigkeit mit Paraden, Lampions und Konzerten. In Tana sind die Avenue de l'Indépendance und das Mahamasina-Stadion voller Menschen."
+
+  - heading: "Was Sie vor der Abreise wissen sollten"
+    bullets:
+      - "Die Kälte überrascht. Viele Hotels im Hochland haben keine Heizung. Nehmen Sie eine Fleecejacke, eine winddichte Jacke und warme Kleidung zum Schlafen mit."
+      - "Lemuren halten sich an kalten Morgen eher zurück. In den Regenwäldern zeigen sie sich mehr, sobald die Sonne wärmt."
+      - "Die Parks sind voller. In Andasibe oder Ranomafana brechen Sie früh auf, zur Öffnungszeit, um mit weniger Gruppen zu wandern."
+      - "In der Region SAVA, um Sambava und Antalaha, ist Saison für die Aufbereitung der Vanille."
+
+  - heading: "Vor- und Nachteile"
+    table:
+      head: ["Vorteile", "Nachteile"]
+      rows:
+        - ["Trockenes Wetter auf fast der ganzen Insel", "Andrang in den bekannten Parks"]
+        - ["Alle Pisten befahrbar", "Teurere Flüge und Lodges, früh buchen"]
+        - ["Buckelwale vor Sainte-Marie", "Kalte Nächte im Hochland"]
+        - ["Zeit der Famadihana", "Regelmäßige Schauer an der Ostküste"]
+
+  - heading: "Praktische Tipps"
+    bullets:
+      - "Für August buchen Sie Flüge, Fahrer-Guide und Unterkünfte vier bis sechs Monate im Voraus."
+      - "Wenn möglich, weichen Sie auf Juni oder September aus: Das Klima ist fast gleich, mit weniger Betrieb."
+      - "Wählen Sie für die Wale einen Anbieter, der die Zahl der Boote um eine Gruppe begrenzt."
+      - "Sprechen Sie auch in der Trockenzeit mit Ihrem Arzt über Malaria: An den Küsten besteht das Risiko das ganze Jahr."
+
+sources:
+  - name: "Lonely Planet: Feste und Festivals in Madagaskar (französisch)"
+    url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/fetes-festivals"
+  - name: "Le Routard: Veranstaltungskalender Madagaskar (französisch)"
+    url: "https://www.routard.com/guide_agenda/madagascar.htm"
+
+related:
+  - nature/baleines
+  - culture/famadihana
+  - destinations/sainte-marie
+  - preparer/septembre-novembre

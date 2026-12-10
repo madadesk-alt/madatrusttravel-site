@@ -1,0 +1,75 @@
+template: article
+name: "Telefon, SIM-Karte und Internet"
+title: "SIM-Karte, eSIM und Internet in Madagaskar: so bleiben Sie erreichbar"
+description: "Online in Madagaskar: die drei Anbieter, wo man eine SIM-Karte kauft, welche Dokumente nötig sind, eSIM, WLAN in Hotels und Netzabdeckung außerhalb der Städte."
+kicker: "Reise vorbereiten"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Vorbereiten"
+    page: preparer
+intro: "Am einfachsten und mit Abstand am günstigsten ist eine lokale SIM-Karte, die Sie bei der Ankunft kaufen. In wenigen Minuten haben Sie mit Ihrem Reisepass mobile Daten für die ganze Reise. Das Netz ist in den Städten und entlang der Hauptstraßen gut, in den Parks und auf den Pisten deutlich lückenhafter."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Anbieter"
+    value: "Yas (früher Telma), Orange, Airtel"
+  - label: "Wo kaufen"
+    value: "Am Flughafen Ivato oder in Läden in der Stadt"
+  - label: "Dokument"
+    value: "Der Reisepass, Pflicht für die Registrierung"
+  - label: "Alternative"
+    value: "Eine Reise-eSIM, vor der Abreise installiert"
+  - label: "Gut zu wissen"
+    value: "Kein Netz in vielen Parks und auf den Pisten"
+
+sections:
+  - heading: "Die drei Anbieter"
+    photo: "preparer/argent"
+    caption: "Antananarivo. In der Stadt funktioniert 4G bei allen drei Anbietern gut."
+    paragraphs:
+      - "Madagaskar hat drei große Mobilfunkanbieter. Yas, früher Telma, ist der größte, mit etwa der Hälfte der Kunden und der breitesten Abdeckung außerhalb der Städte. Danach folgt Orange, mit gutem Netz in den großen Städten und Touristengebieten. Airtel ist der kleinste der drei, oft etwas günstiger."
+      - "Wenn Sie weit weg von den Städten unterwegs sind, ist Yas meist die sicherste Wahl. Manche Reisende nehmen zwei SIM-Karten von zwei verschiedenen Anbietern, um die Chancen auf Empfang zu erhöhen."
+
+  - heading: "Eine SIM-Karte kaufen"
+    paragraphs:
+      - "Alle drei Anbieter haben Schalter in der Ankunftshalle des Flughafens Ivato. Sie finden sie auch in jeder Stadt, in offiziellen Läden und bei autorisierten Händlern. Die Karte selbst kostet sehr wenig. Danach kaufen Sie ein Datenpaket für eine Woche oder einen Monat."
+      - "Der Reisepass ist Pflicht: Der Verkäufer registriert ihn und macht manchmal ein Foto von Ihnen und Ihrem Einreisestempel. Bitten Sie ihn, die Karte zu aktivieren und zu prüfen, ob das Internet funktioniert, bevor Sie gehen."
+    bullets:
+      - "Laden Sie nur in Läden, bei autorisierten Händlern oder über die App des Anbieters auf."
+      - "Bewahren Sie die kleine Karte auf, an der die SIM befestigt war: Darauf steht der PUK-Code, falls das Handy sperrt."
+      - "Ihr Handy muss entsperrt sein, damit es die Karte eines anderen Anbieters akzeptiert."
+
+  - heading: "Die eSIM, praktisch, aber teurer"
+    paragraphs:
+      - "Eine Reise-eSIM kauft man online und installiert sie vor der Abreise. Sie sind direkt nach der Landung online, ohne Schalter. Sie kostet meist mehr als eine lokale Karte, bietet oft nur Daten ohne madagassische Nummer und erlaubt kein Mobile Money. Prüfen Sie außerdem, ob Ihr Handy kompatibel ist."
+
+  - heading: "Mobile Money"
+    paragraphs:
+      - "In Madagaskar wird viel per Handy bezahlt: MVola bei Yas, Orange Money und Airtel Money. Manche Guides, Fahrer oder kleine Hotels bevorzugen diese Zahlungsart. Dafür brauchen Sie eine lokale SIM-Karte und ein Konto, das der Laden des Anbieters mit Ihrem Reisepass eröffnen kann."
+
+  - heading: "WLAN und Netzabdeckung unterwegs"
+    photo: "preparer/budget"
+    caption: "Das Hochland um Fianarantsoa. Zwischen den Städten kommt und geht das Netz."
+    paragraphs:
+      - "Die meisten Hotels bieten WLAN an, aber es ist oft langsam und fällt mit dem Strom aus. Für Videoanrufe funktionieren mobile Daten oft besser."
+      - "Auf der RN7 gibt es in den Städten und den meisten Dörfern Netz. Es verschwindet auf langen Pistenabschnitten, in vielen Nationalparks und auf manchen Inseln. Geben Sie Ihren Angehörigen vor diesen Etappen Bescheid und laden Sie Ihre Karten offline herunter."
+
+  - heading: "Praktische Tipps"
+    bullets:
+      - "Kaufen Sie die Karte schon am Flughafen, damit Sie beim Hinausgehen Ihren Fahrer oder Ihr Hotel anrufen können."
+      - "Notieren Sie die Nummern Ihres Fahrer-Guides und Ihrer Hotels auf Papier, falls das Handy ausfällt."
+      - "Nehmen Sie eine Powerbank mit: Stromausfälle sind häufig, auch in der Stadt."
+      - "Schalten Sie vor der Abreise das Daten-Roaming Ihrer üblichen SIM aus, um eine böse Überraschung auf der Rechnung zu vermeiden."
+
+sources:
+  - name: "Fairmoove: Internet und SIM-Karte in Madagaskar (französisch)"
+    url: "https://www.fairmoove.fr/guide-voyage/madagascar/guide-pratique/preparer-voyage/internet-carte-sim"
+  - name: "Selectra: die Mobilfunkanbieter in Madagaskar (französisch)"
+    url: "https://selectra.info/telecom/international/voyage-madagascar"
+
+related:
+  - preparer/argent
+  - preparer/valise
+  - preparer/voyager-seul
+  - preparer/securite

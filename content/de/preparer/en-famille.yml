@@ -1,0 +1,81 @@
+template: article
+name: "Madagaskar mit Kindern"
+title: "Madagaskar mit Kindern: Familienreise, unsere Tipps"
+description: "Mit Kindern nach Madagaskar: welche Route, Gesundheit und Malaria, Entfernungen, Dokumente und Aktivitäten, die Kleinen wie Großen gefallen."
+kicker: "Reise vorbereiten"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Vorbereiten"
+    page: preparer
+intro: "Kinder lieben Madagaskar: Lemuren aus wenigen Metern Entfernung, Chamäleons, die die Farbe wechseln, ruhige Strände. Aber die Fahrten sind lang, und die medizinische Versorgung ist außerhalb der großen Städte begrenzt. Planen Sie also wenig Strecke und gute Gesundheitsvorsorge ein."
+warning: "Malaria kommt im ganzen Land vor, an den Küsten ist das Risiko höher. Gehen Sie mehrere Wochen vor der Abreise zu einem Arzt oder einer reisemedizinischen Beratung: Die Vorbeugung hängt vom Alter und Gewicht jedes Kindes ab."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Empfohlenes Alter"
+    value: "Ab 6 oder 7 Jahren für eine Rundreise, jünger für einen Strandurlaub"
+  - label: "Ideale Dauer"
+    value: "Zwei Wochen, mit wenigen Hotelwechseln"
+  - label: "Reisezeit"
+    value: "April bis November, außerhalb der großen Regenfälle"
+  - label: "Dokumente"
+    value: "Ein Reisepass für jedes Kind, auch für Babys"
+  - label: "Lieber meiden"
+    value: "Lange Pistentage und Nachtfahrten"
+
+sections:
+  - heading: "Die passende Route wählen"
+    paragraphs:
+      - "Versuchen Sie nicht, alles zu sehen. Ein Fahrtag in Madagaskar dauert oft sechs oder sieben Stunden, auf kurvigen Straßen. Mit Kindern sind zwei oder drei längere Aufenthalte besser als eine große Rundreise. Inlandsflüge kosten mehr, sparen aber ganze Tage im Auto."
+      - "Eine Kombination, die gut funktioniert: ein paar Tage in Andasibe für die Lemuren, dann Badeurlaub auf Nosy Be oder im Südwesten, per Flug. Familien, die gern unterwegs sind, können die RN7 in kurzen Etappen bis zum Isalo fahren, mit Stopps in Antsirabe und Ranomafana."
+
+  - heading: "Was Kindern gefällt"
+    photo: "destinations/andasibe"
+    caption: "Ein Indri mit Jungtier in Andasibe. Ihr Gesang ist über einen Kilometer weit zu hören."
+    bullets:
+      - "Die Lemuren. In Andasibe, drei bis vier Autostunden von Tana, singen morgens die Indris und die Sifakas springen von Baum zu Baum. Die Parkguides passen das Tempo gern an kleine Beine an."
+      - "Nachtwanderungen. Mit einer Stirnlampe entdecken Kinder selbst Chamäleons, Frösche und Mausmakis, die kleinsten Lemuren der Welt."
+      - "Lagunenstrände. In Ifaty, Anakao oder Foulpointe hält das Korallenriff die Wellen ab, und das Wasser bleibt flach."
+      - "Schildkröten und Wale. Das Schildkrötendorf in Ifaty kommt sehr gut an, und von Juli bis September lieben Kinder eine Walbeobachtungstour vor Sainte-Marie."
+      - "Werkstätten. In Antsirabe oder Ambalavao sehen Kinder, wie Antemoro-Papier, Spielzeug aus Altmetall oder Gegenstände aus Zebuhorn entstehen."
+
+  - heading: "Gesundheit: was Sie einplanen sollten"
+    paragraphs:
+      - "Sprechen Sie mindestens einen Monat vor der Abreise mit Ihrem Kinderarzt oder einer reisemedizinischen Beratung über die Reise. Dort wird geprüft, ob die Impfungen aktuell sind, und Sie erfahren, welche Malariavorbeugung für jedes Kind passt."
+      - "Vor Ort sind die Krankenhäuser außerhalb von Tana einfach ausgestattet, und die Notfallversorgung ist begrenzt. Eine Versicherung mit Rücktransport ist unverzichtbar. Haben Sie eine kleine Reiseapotheke dabei: Elektrolytlösung, ein altersgerechtes fiebersenkendes Mittel, Pflaster, Desinfektionsmittel, Sonnencreme und ein kindgerechtes Mückenschutzmittel."
+    bullets:
+      - "Schlafen Sie unter einem Moskitonetz und bedecken Sie bei Einbruch der Dunkelheit Arme und Beine."
+      - "Trinken Sie nur abgefülltes oder gefiltertes Wasser, auch zum Zähneputzen."
+      - "Meiden Sie Rohkost und Eis von der Straße."
+      - "Kein Baden in Süßwasser: Seen, Flüsse und Reisfelder können Bilharziose übertragen."
+
+  - heading: "Dokumente und Formalitäten"
+    paragraphs:
+      - "Jedes Kind, auch ein Säugling, braucht einen eigenen Reisepass, der noch mindestens sechs Monate nach dem Rückreisedatum gültig ist. Das Touristenvisum gilt auch für Minderjährige. Reist ein Kind nur mit einem Elternteil oder einem anderen Erwachsenen, informieren Sie sich, welche Einverständniserklärung Ihr Land verlangt."
+
+  - heading: "Vor Ort, mit den Madagassen"
+    photo: "destinations/foulpointe-mahambo"
+    caption: "Die Lagune von Foulpointe, durch das Riff geschützt: ruhiges Wasser für Kinder."
+    paragraphs:
+      - "Madagassen lieben Kinder, und Ihre werden Lächeln und Neugier auf sich ziehen. Oft entstehen Begegnungen über sie. Bringen Sie ihnen ein paar Wörter bei, etwa salama für Hallo und misaotra für Danke: Das freut die Menschen sehr."
+      - "Verteilen Sie dagegen keine Süßigkeiten, Stifte oder Geld an Kinder, denen Sie begegnen. Wenn Sie helfen möchten, kann Ihnen Ihr Fahrer-Guide eine Schule oder einen örtlichen Verein nennen."
+
+  - heading: "Praktische Tipps"
+    bullets:
+      - "Bringen Sie Kindersitze mit, wenn Ihre Kinder klein sind: Die meisten Fahrer haben keine."
+      - "Wählen Sie Hotels mit Pool oder Garten für ruhige Nachmittage."
+      - "Packen Sie Spiele und Bücher für die Fahrten und Abende ein, oft ohne Bildschirm oder zuverlässiges WLAN."
+      - "Planen Sie alle zwei bis drei Tage einen freien halben Tag ein: Kinder werden bei Hitze und langen Fahrten schnell müde."
+
+sources:
+  - name: "Institut Pasteur: Gesundheitsinformationen für Madagaskar-Reisende (französisch)"
+    url: "https://www.pasteur.fr/fr/centre-medical/fiches-pays/madagascar"
+  - name: "Belgisches Außenministerium: Gesundheit und Hygiene in Madagaskar (französisch)"
+    url: "https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/sante-et-hygiene-madagascar"
+
+related:
+  - preparer/sante
+  - destinations/andasibe
+  - destinations/tulear-ifaty
+  - nature/lemuriens

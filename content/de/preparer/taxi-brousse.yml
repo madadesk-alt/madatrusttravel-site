@@ -1,0 +1,75 @@
+template: article
+name: "Das Taxi-brousse in der Praxis"
+title: "Das Taxi-brousse in Madagaskar: so funktioniert es, Preise und Vorsichtsmaßnahmen"
+description: "Mit dem Taxi-brousse durch Madagaskar: Busbahnhöfe, Reservierung, die komfortableren Gesellschaften, Gepäck, Preise und die wichtigsten Sicherheitsregeln."
+kicker: "Reise vorbereiten"
+breadcrumb:
+  - name: "Madagaskar"
+    page: index
+  - name: "Vorbereiten"
+    page: preparer
+intro: "Das Taxi-brousse ist das Verkehrsmittel der Madagassen. Es sind Minibusse oder umgebaute Kleinlaster, die Städte und Dörfer verbinden und von oft lauten, lebhaften Busbahnhöfen abfahren. Es ist die günstigste Art, die Insel zu durchqueren, und eine gute Gelegenheit, den Alltag madagassischer Reisender zu teilen. Es ist aber auch die langsamste und unsicherste."
+warning: "Fahren Sie nachts nie auf den Nationalstraßen, auch nicht mit einer seriösen Gesellschaft. Die Außenministerien raten wegen Unfällen und Überfällen dringend davon ab."
+
+facts_title: "Das Wichtigste"
+facts:
+  - label: "Wo einsteigen"
+    value: "Am Busbahnhof, oft in Marktnähe"
+  - label: "Reservieren"
+    value: "Am Vortag für lange Strecken"
+  - label: "Komfortabler"
+    value: "Die Gesellschaften Cotisse oder Soatrans, auf den Hauptstrecken"
+  - label: "Abfahrt"
+    value: "Wenn das Fahrzeug voll ist, nicht zu festen Zeiten"
+  - label: "Lieber meiden"
+    value: "Nachtfahrten"
+
+sections:
+  - heading: "So funktioniert es"
+    photo: "preparer/securite"
+    caption: "Eine nasse Straße führt durch ein Dorf. Auf den Nationalstraßen halten Taxis-brousse oft, um Fahrgäste ein- oder aussteigen zu lassen."
+    paragraphs:
+      - "Jede Stadt hat ihren Busbahnhof, manchmal mehrere je nach Richtung. In Tana fahren die Busse nach Norden in Ambodivona ab, die nach Osten in Ampasampito und die nach Süden, über die RN7, von einem Busbahnhof im Süden der Stadt. Die Taxis-brousse werden von Genossenschaften betrieben: Jede hat ihren eigenen Schalter, ihre Fahrzeuge und ihre Ziele."
+      - "Bei der Ankunft umringen Sie Schlepper, die wissen wollen, wohin Sie fahren. Bleiben Sie ruhig, nennen Sie Ihr Ziel und kaufen Sie das Ticket am Schalter der Genossenschaft, nie bei jemandem auf der Straße. Der Preis sollte auf dem Ticket stehen."
+      - "Das Fahrzeug fährt los, wenn es voll ist. Das kann eine Stunde dauern, manchmal länger. Unterwegs hält es oft, um einen Sack Reis aufzuladen, einen Fahrgast aussteigen zu lassen oder in einer Garküche zu essen."
+
+  - heading: "Reservieren und Platz wählen"
+    paragraphs:
+      - "Für eine Fahrt von mehreren Stunden reservieren Sie am Vortag am Busbahnhof. Fragen Sie nach einem Platz vorne neben dem Fahrer: Er kostet manchmal etwas mehr, aber man hat mehr Beinfreiheit und einen besseren Blick auf die Straße."
+      - "Auf den Hauptstrecken wie Tana-Tamatave, Tana-Fianarantsoa, Tana-Majunga oder Tana-Diego bieten Gesellschaften wie Cotisse und Soatrans neuere Busse mit festen Fahrplänen und manchmal einer komfortableren Klasse. Sie kosten mehr, bleiben aber viel günstiger als ein Auto mit Fahrer. Die Tickets reserviert man im Voraus, am Busbahnhof oder telefonisch."
+
+  - heading: "Die Preise"
+    paragraphs:
+      - "Die Tarife legen die Genossenschaften fest, und sie steigen mit dem Treibstoffpreis. 2024 kostete die Strecke Tuléar-Tana in einem normalen Taxi-brousse rund 75.000 Ar. Kurze Strecken kosten ein paar tausend Ariary. Fragen Sie den Preis am Schalter und prüfen Sie, ob er dem entspricht, was madagassische Fahrgäste zahlen."
+
+  - heading: "Gepäck und Komfort"
+    photo: "preparer/transports"
+    caption: "Die Piste an der Baobab-Allee. Auf Pisten können Fahrten mit dem Taxi-brousse viel länger dauern als geplant."
+    bullets:
+      - "Große Taschen reisen auf dem Dach unter einer Plane. Packen Sie Ihre Sachen in eine robuste, verschlossene Tasche und behalten Sie Pass, Geld, Handy und Medikamente bei sich."
+      - "Die Sitze sind eng, und das Fahrzeug ist oft voll. Tragen Sie bequeme Kleidung, nehmen Sie einen Pullover für die höher gelegenen Gebiete und ein Tuch gegen den Staub mit."
+      - "Nehmen Sie Wasser, etwas zu essen, Toilettenpapier und Kleingeld für die Pausen mit."
+      - "Wenn Ihnen leicht übel wird, treffen Sie Vorkehrungen: Die Straßen im Hochland sind sehr kurvig."
+
+  - heading: "Sicherheit"
+    paragraphs:
+      - "Das Taxi-brousse ist praktisch und gesellig, aber der Zustand der Fahrzeuge und die Fahrweise lassen manchmal zu wünschen übrig. Steigen Sie nicht ein, wenn der Fahrer betrunken oder erschöpft wirkt oder das Fahrzeug offensichtlich überladen ist. Auf langen Strecken lohnt sich der Aufpreis für eine seriöse Gesellschaft."
+      - "Planen Sie Ihre Etappen so, dass Sie vor Einbruch der Dunkelheit ankommen. Manche Nachtabfahrten werden angeboten, um Zeit zu sparen: Lehnen Sie sie ab. Eine Fahrt, die spät endet, zwingt Sie außerdem, im Dunkeln ein Hotel oder Taxi zu suchen."
+
+  - heading: "Wann eine andere Lösung besser ist"
+    bullets:
+      - "Wenn Sie nur ein oder zwei Wochen haben: Auto mit Fahrer oder Flugzeug sparen Tage."
+      - "Für die Pisten im Westen und Nordosten: Sie brauchen einen 4x4, und Taxis-brousse sind dort selten und sehr langsam."
+      - "Mitten in der Regenzeit, wenn Straßen stundenlang gesperrt sein können."
+
+sources:
+  - name: "Le Routard: Verkehrsmittel in Madagaskar (französisch)"
+    url: "https://www.routard.com/guide/madagascar/945/transport.htm"
+  - name: "L'Express de Madagascar über AllAfrica: Preiserhöhung Toliara-Antananarivo (französisch)"
+    url: "https://fr.allafrica.com/stories/202408270134.html"
+
+related:
+  - preparer/transports
+  - preparer/securite
+  - preparer/voyager-seul
+  - preparer/budget
