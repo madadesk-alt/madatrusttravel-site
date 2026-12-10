@@ -1,0 +1,64 @@
+template: destination
+name: Ilakaka
+title: 'Ilakaka: la ciudad del zafiro en la RN7'
+description: 'Guía práctica de Ilakaka: ciudad surgida de la fiebre del zafiro en 1998, compradores de piedras en la RN7, consejos de prudencia, junto al Isalo.'
+favourite: false
+photo_note: 'Foto real pendiente: calle principal de Ilakaka'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Sur
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Ilakaka al mejor precio
+verdict: 'Una aldea de unas decenas de habitantes que, tras el descubrimiento de un enorme yacimiento de zafiros en 1998, se convirtió en una ciudad de decenas de miles de personas. Ilakaka se extiende a lo largo de la RN7, justo al oeste del parque del Isalo, con sus compradores de piedras, sus tiendas y sus barracas de tablas. No se viene a hacer turismo en el sentido clásico: se para para ver una ciudad de fiebre minera y entender de dónde vienen los zafiros. La parada dura una o dos horas, con un guía o un conductor que conozca el lugar.'
+likes:
+- Una ciudad que cuenta la fiebre del zafiro
+- Una parada fácil entre el Isalo y Tuléar
+dislikes:
+- Un ambiente tenso y una seguridad incierta
+- Piedras falsas o tratadas vendidas a los viajeros
+sights:
+- name: La calle principal y sus compradores
+  must: true
+  text: La RN7 bordeada de oficinas donde los mineros venden sus piedras a los comerciantes.
+- name: Las explotaciones alrededor de la ciudad
+  text: Pozos y lavaderos de grava, para ver con un guía.
+- name: El Isalo vecino
+  text: El parque nacional empieza al otro lado del río Ilakaka.
+tips:
+- kind: bonplan
+  text: Si quiere comprar un zafiro, hágalo en una tienda establecida que entregue certificado, nunca en la calle.
+- kind: avoid
+  text: Pasear solo con la cámara a la vista, o de noche. Quédese con su conductor o un guía.
+getting_there:
+- how: Desde el Isalo
+  text: por la RN7 hacia el oeste, a pocos kilómetros de Ranohira.
+- how: Desde Tuléar
+  text: por la RN7 hacia el noreste, pasando por Sakaraha.
+facts:
+- label: Cuántos días
+  value: Una parada de una o dos horas
+- label: Mejor época
+  value: De abril a noviembre
+- label: Acceso
+  value: En la RN7
+related:
+- destinations/isalo
+- destinations/zombitse
+faq:
+- q: ¿Es peligrosa Ilakaka?
+  a: La ciudad tiene fama de ciudad minera donde el dinero circula rápido y las tensiones son frecuentes. Una parada de día, con su conductor o un guía, suele transcurrir sin problemas. Evite pasear solo, salir de noche y mostrar objetos de valor.
+- q: ¿Se puede visitar una mina de zafiros?
+  a: Algunos guías proponen ver pozos y lavaderos alrededor de la ciudad. Las condiciones de trabajo allí son muy duras. Pregunte siempre antes de fotografiar a los mineros.
+- q: ¿Hay que comprar un zafiro en Ilakaka?
+  a: Solo si sabe lo que hace. Muchas piedras vendidas a los viajeros son vidrio, sintéticas o zafiros calentados vendidos como naturales. Prefiera una tienda establecida que entregue factura y certificado, y guárdelos para la aduana.
+- q: ¿Cuándo nació Ilakaka?
+  a: El yacimiento se descubrió en 1998 en el valle del río Ilakaka. La aldea de unos cuarenta habitantes vio llegar a miles de buscadores en pocos meses, y la población se acercó a 60.000 personas a mediados de los años 2000.
+sources:
+- name: 'Wikipedia: Ilakaka'
+  url: https://wikipedia.com/wiki/Ilakaka
+- name: 'GIA: la explotación del zafiro en Ilakaka-Sakaraha'
+  url: https://gia.edu/gia-news-research-sapphire-mining-ilakaka-madagascar

@@ -1,0 +1,64 @@
+template: destination
+name: Lokobe
+title: 'Parque nacional de Lokobe: el último bosque primario de Nosy Be'
+description: 'Guía práctica de Lokobe: lémures negros, camaleón pantera de Nosy Be, acceso en piragua desde Ambatozavavy, visita guiada del bosque.'
+favourite: false
+photo_note: 'Foto real pendiente: piragua hacia Lokobe'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Lokobe al mejor precio
+verdict: El último gran trozo de bosque primario de Nosy Be, en el sureste de la isla. Reserva desde 1927 y parque nacional desde 2011, Lokobe alberga el lémur negro, el lepilémur de Nosy Be y el camaleón pantera de vivos colores. Se llega en piragua desde el pueblo de Ambatozavavy y luego se camina unas horas con un guía. Es una salida fácil desde los hoteles de Nosy Be, que cambia de las playas. La visita suele durar media jornada, con almuerzo en el pueblo.
+likes:
+- La llegada en piragua a lo largo de la costa
+- El camaleón pantera, a menudo fácil de localizar
+dislikes:
+- Un bosque pequeño, que se recorre en pocas horas
+- Calor y humedad, sobre todo al final de la mañana
+sights:
+- name: El bosque y sus lémures
+  must: true
+  text: Senderos guiados por el bosque primario, en busca de lémures negros y lepilémures.
+- name: La travesía en piragua
+  text: De Ambatozavavy al pueblo de Ampasipohy, a remo junto al manglar.
+- name: El pueblo de Ampasipohy
+  text: El punto de partida de las caminatas, donde a menudo se almuerza en casa de una familia.
+tips:
+- kind: bonplan
+  text: 'Salga por la mañana: los animales están más activos y el calor es menos fuerte en el bosque.'
+- kind: avoid
+  text: 'Ir en sandalias. Los senderos son húmedos y llenos de raíces: lleve calzado cerrado.'
+getting_there:
+- how: Desde Hell-Ville
+  text: en coche hasta el pueblo de Ambatozavavy y luego en piragua hasta Ampasipohy.
+- how: Desde las playas del oeste
+  text: en taxi hasta Ambatozavavy, o en barco rodeando la costa.
+facts:
+- label: Cuántos días
+  value: Media jornada
+- label: Mejor época
+  value: De abril a noviembre
+- label: Acceso
+  value: Coche y luego piragua
+related:
+- destinations/nosy-be
+- destinations/nosy-komba
+faq:
+- q: ¿Qué se ve en Lokobe?
+  a: Sobre todo el lémur negro, del que solo los machos son negros y las hembras castaño rojizas, y el lepilémur de Nosy Be, que duerme de día en árboles huecos. El camaleón pantera de Nosy Be, turquesa y rojo, es la estrella de los reptiles. También se ven boas y muchas aves.
+- q: ¿Cómo llegar a Lokobe?
+  a: Se va en coche hasta el pueblo de Ambatozavavy y luego una piragua a remo sigue la costa y el manglar hasta el pueblo de Ampasipohy, donde empiezan las caminatas. La travesía puede durar hasta una hora. La mayoría de los hoteles de Nosy Be organizan la salida.
+- q: ¿Hace falta un guía?
+  a: Sí. La visita del parque se hace con un guía local, que conoce los senderos y localiza a los animales. Es también una de las fuentes de ingresos de los pueblos vecinos.
+- q: ¿Lokobe o Nosy Komba para ver lémures?
+  a: En Nosy Komba los lémures negros están habituados y se acercan mucho. En Lokobe son salvajes y hay que buscarlos en el bosque. Lokobe gustará a quien quiera un verdadero paseo por el bosque, Nosy Komba a quien quiera verlos con seguridad.
+sources:
+- name: 'Wikipedia: parque nacional de Lokobe'
+  url: https://en.wikipedia.org/wiki/Lokobe_National_Park
+- name: 'Lonely Planet: parque nacional de Lokobe'
+  url: https://www.lonelyplanet.com/pois/1526261

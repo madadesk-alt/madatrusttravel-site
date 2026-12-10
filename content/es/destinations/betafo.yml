@@ -1,0 +1,64 @@
+template: destination
+name: Betafo
+title: 'Betafo: arrozales en terrazas, lago de cráter y aguas termales'
+description: 'Guía práctica de Betafo: arrozales en terrazas, lago Tatamarina, cascadas de Antafofo y fuentes termales, a 22 km al oeste de Antsirabe.'
+favourite: false
+photo_note: 'Foto real pendiente: arrozales de Betafo'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: Las Tierras Altas
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Betafo al mejor precio
+verdict: Una pequeña ciudad de las Tierras Altas a 22 km al oeste de Antsirabe, en la carretera de Morondava. Está rodeada de volcanes apagados y de algunos de los arrozales en terrazas más bonitos del país. A las afueras, el lago Tatamarina ocupa un antiguo cráter, y unas fuentes calientes alimentan un pequeño balneario. Antigua capital del Vakinankaratra, Betafo conserva tumbas reales y la primera iglesia luterana de Madagascar. Se pasa un día allí desde Antsirabe, a menudo junto con el lago Tritriva.
+likes:
+- Los arrozales en terrazas alrededor de la ciudad
+- Un día a pie entre lago, cascadas y pueblos
+dislikes:
+- Pocos alojamientos; se duerme en Antsirabe
+- Caminos embarrados en la temporada de lluvias
+sights:
+- name: Los arrozales en terrazas
+  must: true
+  text: Terrazas irrigadas que cubren los valles y laderas alrededor de la ciudad.
+- name: El lago Tatamarina
+  text: Un pequeño lago de cráter a las afueras, con un sendero alrededor.
+- name: Las cascadas de Antafofo
+  text: Cascadas a pocos kilómetros, a las que se llega a pie entre arrozales.
+tips:
+- kind: bonplan
+  text: Haga el circuito a pie desde Betafo hasta las cascadas de Antafofo con un guía del pueblo.
+- kind: avoid
+  text: 'Llegar en coche al final de las pistas en temporada de lluvias: se vuelven intransitables enseguida.'
+getting_there:
+- how: Desde Antsirabe
+  text: por la RN34 hacia el oeste, 22 km, unos treinta minutos.
+- how: En taxi-brousse
+  text: desde la estación de Antsirabe, dirección Betafo o Miandrivazo.
+facts:
+- label: Cuántos días
+  value: Un día desde Antsirabe
+- label: Mejor época
+  value: De abril a noviembre
+- label: Acceso
+  value: Por la RN34
+related:
+- destinations/antsirabe
+- destinations/ambatolampy
+faq:
+- q: ¿Cómo llegar a Betafo?
+  a: Por la RN34, que sale de Antsirabe hacia el oeste. La ciudad está a 22 km, media hora en coche o en taxi-brousse. La mayoría de los viajeros va a pasar el día desde Antsirabe.
+- q: ¿Se puede bañar en las aguas termales?
+  a: Betafo tiene un pequeño balneario alimentado por fuentes calientes. Las instalaciones son sencillas y las frecuentan los habitantes. Infórmese allí sobre los horarios.
+- q: ¿Se visitan juntos Betafo y Tritriva?
+  a: Sí. El lago de cráter de Tritriva está en la misma zona, entre Antsirabe y Betafo. Se combinan fácilmente en un día, con el lago Andraikiba en el camino.
+- q: ¿Cuál es la mejor época?
+  a: La estación seca, de abril a noviembre, para caminar sin barro. Los arrozales están más verdes a principios de año, después de las lluvias, y dorados en la cosecha.
+sources:
+- name: 'Wikipedia: Betafo'
+  url: https://www.wikiwand.com/en/articles/Betafo
+- name: 'Routard: Betafo'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/betafo

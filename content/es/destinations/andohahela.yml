@@ -1,0 +1,64 @@
+template: destination
+name: Andohahela
+title: 'Parque nacional de Andohahela: selva húmeda y bosque espinoso lado a lado'
+description: 'Guía práctica de Andohahela: selva húmeda de Malio, bosque espinoso de Ihazofotsy, palmera triángulo de Tsimelahy, lémures, acceso desde Fort-Dauphin.'
+favourite: false
+photo_note: 'Foto real pendiente: palmeras triángulo en Tsimelahy'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Sur
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Andohahela al mejor precio
+verdict: Un gran parque nacional al noroeste de Fort-Dauphin que reúne dos mundos opuestos a pocas decenas de kilómetros. Al este, la selva húmeda de Malio cubre las montañas del Anosy. Al oeste, el bosque espinoso de Ihazofotsy se parece al Gran Sur. Entre ambos, el valle de Tsimelahy alberga la palmera triángulo, que no crece en estado silvestre en ningún otro lugar. La selva húmeda es patrimonio mundial de la Unesco desde 2007. Se visitan uno o varios sectores desde Fort-Dauphin, en uno o dos días.
+likes:
+- Dos bosques muy distintos en un solo parque
+- La palmera triángulo, que solo se ve aquí
+dislikes:
+- Sectores alejados unos de otros
+- Infraestructuras sencillas, pocos visitantes
+sights:
+- name: Malio, la selva húmeda
+  must: true
+  text: Helechos arborescentes, orquídeas, cascadas y lémures en las montañas del Anosy.
+- name: Tsimelahy y la palmera triángulo
+  text: Un bosque de transición a lo largo de un río, con sus palmeras triángulo.
+- name: Ihazofotsy, el bosque espinoso
+  text: Didiereáceas, pachypodiums, sifakas de Verreaux y lémures de cola anillada.
+tips:
+- kind: bonplan
+  text: 'Elija un sector por día: Malio para la selva húmeda, Tsimelahy e Ihazofotsy para el bosque seco.'
+- kind: avoid
+  text: Ir sin guía reservado. Organice la visita con Madagascar National Parks o una agencia de Fort-Dauphin.
+getting_there:
+- how: Desde Fort-Dauphin
+  text: por carretera y luego pistas, unos 40 km hasta los primeros sectores.
+- how: Hacia Berenty
+  text: los sectores del oeste están en el camino de Berenty y del bosque espinoso.
+facts:
+- label: Cuántos días
+  value: 1-2 días desde Fort-Dauphin
+- label: Mejor época
+  value: De junio a octubre
+- label: Acceso
+  value: Carretera y pista desde Fort-Dauphin
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: ¿Por qué Andohahela es único?
+  a: 'Es el único parque de Madagascar que reúne la selva húmeda del este y el bosque espinoso del sur, con una zona de transición entre ambos. Las montañas del Anosy frenan las lluvias: de un lado cae mucha agua, del otro muy poca.'
+- q: ¿Qué es la palmera triángulo?
+  a: Una palmera cuyas hojas salen del tronco por tres lados, lo que le da forma de triángulo vista desde arriba. Solo crece en estado silvestre en la región de Andohahela, sobre todo en el sector de Tsimelahy.
+- q: ¿Qué lémures se ven?
+  a: El parque cuenta con una docena de especies. En el bosque seco, lémures de cola anillada y sifakas de Verreaux. En la selva húmeda, lémures pardos y especies nocturnas.
+- q: ¿Cuál es la mejor época?
+  a: De junio a octubre, en la estación más seca. Las pistas son más fáciles y los senderos menos resbaladizos en la selva húmeda.
+sources:
+- name: 'Wikipedia: parque nacional de Andohahela'
+  url: https://en.wikipedia-on-ipfs.org/wiki/Andohahela_National_Park
+- name: 'Madagascar National Parks: Andohahela'
+  url: https://parcs-madagascar.com/en/parc/andohahela-2/

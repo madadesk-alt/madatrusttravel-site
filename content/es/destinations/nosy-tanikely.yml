@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Tanikely
+title: 'Nosy Tanikely: snorkel con tortugas cerca de Nosy Be'
+description: 'Guía práctica de Nosy Tanikely: parque marino, tortugas verdes y carey, arrecife poco profundo, faro, acceso en barco desde Nosy Be.'
+favourite: false
+photo_note: 'Foto real pendiente: tortuga en el arrecife de Nosy Tanikely'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Nosy Tanikely al mejor precio
+verdict: 'Un pequeño islote deshabitado a unos diez kilómetros de Nosy Be, protegido como parque nacional marino desde 2011. Se viene a nadar sobre un arrecife muy poco profundo, donde las tortugas verdes y carey pastan a pocos metros de la playa. La vuelta a la isla se hace a pie en menos de una hora, con un faro en lo alto. No se puede dormir allí: la visita es de un día, a menudo con Nosy Komba. Es uno de los mejores lugares de snorkel de Madagascar para principiantes.'
+likes:
+- Las tortugas que pastan muy cerca de la playa
+- Un arrecife accesible para todos, incluso sin saber bucear
+dislikes:
+- Gente en la playa a partir del final de la mañana
+- Una entrada que se suma al precio del barco
+sights:
+- name: El arrecife y las tortugas
+  must: true
+  text: Un jardín de coral a dos o tres metros de profundidad, con tortugas y cientos de peces.
+- name: El faro
+  text: Un sendero sube al faro, desde donde se ven Nosy Be, Nosy Komba y la Gran Tierra.
+- name: La vuelta a la isla
+  text: Un paseo por la playa y el pequeño bosque, con murciélagos frugívoros y aves.
+tips:
+- kind: bonplan
+  text: 'Salga temprano: estará en el agua antes de que lleguen los barcos de grupos, cuando las tortugas están más tranquilas.'
+- kind: avoid
+  text: Tocar las tortugas o el coral, o ponerse de pie sobre el arrecife. Quédese tumbado en la superficie.
+getting_there:
+- how: Desde Nosy Be
+  text: en barco, normalmente en una excursión de un día que incluye Nosy Komba.
+- how: Allí
+  text: la entrada al parque se paga en el islote si su proveedor no la ha incluido.
+facts:
+- label: Cuántos días
+  value: Media jornada
+- label: Mejor época
+  value: De abril a diciembre, mar en calma
+- label: Acceso
+  value: En barco, sin alojamiento en el islote
+related:
+- destinations/nosy-be
+- destinations/nosy-komba
+faq:
+- q: ¿De verdad se ven tortugas en Nosy Tanikely?
+  a: Sí, es uno de los lugares más fiables de Madagascar para verlas. Tortugas verdes y carey pastan en la pradera marina y el arrecife a pocos metros de la playa, en dos o tres metros de agua.
+- q: ¿Hay que saber bucear?
+  a: No. Bastan unas gafas, un tubo y aletas, y el agua es poco profunda. Se puede alquilar material en el islote si no tiene el suyo. Los buceadores encuentran también sitios algo más profundos alrededor de la isla.
+- q: ¿La entrada está incluida en la excursión?
+  a: No siempre. La entrada al parque marino es aparte del precio del barco, por eso algunas excursiones parecen baratas. Pregúntelo con claridad al reservar.
+- q: ¿Se puede dormir en Nosy Tanikely?
+  a: No, el islote está deshabitado y no se permite pernoctar. Se aloja en Nosy Be o en Nosy Komba y se viene a pasar el día.
+sources:
+- name: 'Lonely Planet: parque nacional marino de Nosy Tanikely'
+  url: https://www.lonelyplanet.com/madagascar/nosy-tanikely/attractions/nosy-tanikely-marine-reserve/a/poi-sig/1436017/1331371
+- name: 'International Parks: Nosy Tanikely'
+  url: https://www.internationalparks.org/madagascar/Nosy%20Tanikely

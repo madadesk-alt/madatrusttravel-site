@@ -1,0 +1,64 @@
+template: destination
+name: Cabo Santa María y Lavanono
+title: 'Cabo Santa María: el extremo sur de Madagascar y la playa de Lavanono'
+description: 'Guía práctica del cabo Santa María: reserva especial de tortugas radiadas, acantilados del extremo sur, playa de surf de Lavanono, acceso en 4x4 por Tsihombe o Beloha.'
+favourite: false
+photo_note: 'Foto real pendiente: acantilados del cabo Santa María'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Sur
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Cabo Santa María al mejor precio
+verdict: El punto más al sur de Madagascar, donde el océano Índico se encuentra con el canal de Mozambique. Una reserva especial protege allí a las tortugas radiadas y las tortugas araña, presentes en densidades de las más altas del mundo. Los acantilados, el viento y las dunas dan la sensación de estar en el fin del mundo. A unos veinte kilómetros, el pueblo de Lavanono atrae a los surfistas con sus olas y algunos bungalós. Hacen falta varios días de 4x4 para llegar hasta aquí.
+likes:
+- Las tortugas radiadas, fáciles de observar
+- El fin del mundo, sus acantilados y su viento
+dislikes:
+- Pistas de arena largas y difíciles
+- Muy pocos alojamientos, y sencillos
+sights:
+- name: La reserva y sus tortugas
+  must: true
+  text: El matorral espinoso donde viven miles de tortugas radiadas y tortugas araña.
+- name: Los acantilados y el faro
+  text: El extremo sur de la isla, con sus acantilados calizos golpeados por el oleaje.
+- name: Lavanono
+  text: Un pueblo de pescadores y una playa de surf, a unos veinte kilómetros del cabo.
+tips:
+- kind: bonplan
+  text: 'Duerma en Lavanono y vaya al cabo temprano por la mañana: la luz es bonita y el viento más suave.'
+- kind: avoid
+  text: 'Planear este viaje en febrero o marzo: la temporada de ciclones complica las pistas.'
+getting_there:
+- how: Desde Lavanono
+  text: unos 45 minutos de pista hacia el este hasta la reserva.
+- how: Desde Tsihombe
+  text: por la RN10 y luego la pista, unas 2 h 30 en 4x4.
+facts:
+- label: Cuántos días
+  value: 1-2 noches allí, varios días de carretera
+- label: Mejor época
+  value: De abril a noviembre
+- label: Acceso
+  value: Pista de arena en 4x4
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: ¿Qué se ve en el cabo Santa María?
+  a: Sobre todo tortugas radiadas, con el caparazón estrellado, y tortugas araña, dos especies en peligro crítico. La reserva alberga miles. También se ven los acantilados del extremo sur, el faro y, en temporada, ballenas mar adentro.
+- q: ¿Cómo llegar al cabo Santa María?
+  a: 'En 4x4, por pistas de arena. Desde Tsihombe, en la RN10, cuente unas 2 h 30. Desde Lavanono, unos 45 minutos. El cabo está lejos de todo: hay que incluirlo en un circuito de varios días por el Gran Sur, desde Fort-Dauphin o Tuléar.'
+- q: ¿Es Lavanono una buena playa de surf?
+  a: Sí, los surfistas la conocen por sus olas regulares. El pueblo tiene algunos bungalós sencillos. El baño exige prudencia, porque el oleaje y las corrientes son fuertes.
+- q: ¿Hace falta guía en la reserva?
+  a: Sí. Un guía del parque le acompaña desde la pequeña oficina de la entrada. Le ayuda a localizar las tortugas sin molestarlas.
+sources:
+- name: 'Madagascar National Parks: cabo Santa María'
+  url: https://parcs-madagascar.com/en/parc/cap-sainte-marie-2/
+- name: 'FAPBM: reserva especial del cabo Santa María'
+  url: https://www.fapbm.org/en/aire_protegee/cap-sainte-marie-2/

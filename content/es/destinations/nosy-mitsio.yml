@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Mitsio
+title: 'El archipiélago de las Mitsio: órganos basálticos y buceo al norte de Nosy Be'
+description: 'Guía práctica del archipiélago de las Mitsio: islas volcánicas, órganos basálticos de la Gran Mitsio, buceo y snorkel, acceso en barco desde Nosy Be.'
+favourite: false
+photo_note: 'Foto real pendiente: órganos basálticos de la Gran Mitsio'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Nosy Mitsio al mejor precio
+verdict: Una docena de islas volcánicas al noreste de Nosy Be, a varias horas de barco. La Gran Mitsio, la mayor y la única habitada, es conocida por sus órganos basálticos, columnas de roca hexagonales que caen al mar. Alrededor, los arrecifes están entre los mejor conservados del norte de Madagascar. Se viene sobre todo en un crucero de varios días en catamarán o velero, o alojándose en el único lodge del archipiélago, en la isla de Tsarabanjina.
+likes:
+- Los órganos basálticos que se hunden en el mar
+- Arrecifes poco frecuentados para bucear
+dislikes:
+- Demasiado lejos para una simple excursión de un día
+- Muy pocos alojamientos, y caros
+sights:
+- name: Los órganos de la Gran Mitsio
+  must: true
+  text: Columnas de basalto de unos veinte metros, formadas por la lava hace millones de años.
+- name: El buceo alrededor del archipiélago
+  text: Arrecifes de coral ricos, algunos accesibles para principiantes.
+- name: Los Cuatro Hermanos
+  text: Islotes de basalto donde anidan aves marinas, para ver al amanecer o al atardecer.
+tips:
+- kind: bonplan
+  text: 'Prevea al menos tres días de crucero desde Nosy Be: combinará las Mitsio con las otras islas del archipiélago.'
+- kind: avoid
+  text: Salir cuando arrecia el viento. Elija la temporada de mar en calma, de julio a diciembre.
+getting_there:
+- how: Desde Nosy Be
+  text: en barco, varias horas de navegación hacia el noreste. Lo más sencillo es un crucero en catamarán o velero.
+- how: En estancia
+  text: el lodge de Tsarabanjina organiza el traslado en barco desde Nosy Be.
+facts:
+- label: Cuántos días
+  value: 3 a 5 días en crucero
+- label: Mejor época
+  value: De julio a diciembre
+- label: Acceso
+  value: En barco, desde Nosy Be
+related:
+- destinations/nosy-be
+- destinations/nosy-iranja
+faq:
+- q: ¿Se puede ir a las Mitsio en un día desde Nosy Be?
+  a: Es posible en lancha rápida, pero la distancia hace la jornada muy larga y deja poco tiempo allí. Un crucero de varios días o una estancia en el lugar son más adecuados.
+- q: ¿Qué son los órganos de la Gran Mitsio?
+  a: Columnas de basalto de caras hexagonales, formadas por el enfriamiento rápido de una colada de lava. Se elevan hasta unos veinte metros y bajan hasta el mar. A menudo se comparan con la Calzada del Gigante en Irlanda.
+- q: ¿Es bueno el buceo?
+  a: Sí. Los arrecifes de las Mitsio están entre los mejor conservados del norte de Madagascar, con corales, tortugas y muchos peces. Hay sitios para principiantes y otros para buceadores experimentados.
+- q: ¿Dónde alojarse en el archipiélago?
+  a: Las opciones son muy limitadas. La isla de Tsarabanjina tiene el único lodge del archipiélago. Si no, se duerme a bordo durante un crucero.
+sources:
+- name: 'Madacamp: Nosy Mitsio'
+  url: https://madacamp.com/Nosy_Mitsio
+- name: 'Reef and Rainforest: el archipiélago de las Mitsio'
+  url: https://reefandrainforest.co.uk/highlights/mitsio-archipelago

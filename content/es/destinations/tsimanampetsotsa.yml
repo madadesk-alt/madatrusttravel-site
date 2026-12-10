@@ -1,0 +1,64 @@
+template: destination
+name: Tsimanampetsotsa
+title: 'Parque nacional de Tsimanampetsotsa: lago salado, flamencos y bosque espinoso'
+description: 'Guía práctica de Tsimanampetsotsa: lago salado con flamencos rosados, tortugas radiadas, baobabs y bosque espinoso, acceso en 4x4 desde Anakao por Efoetse.'
+favourite: false
+photo_note: 'Foto real pendiente: lago de Tsimanampetsotsa'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Sur
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Tsimanampetsotsa al mejor precio
+verdict: Un parque nacional de la costa suroeste, al pie de la meseta caliza mahafaly, al sur de Tuléar. Su centro es un gran lago salado de unos quince kilómetros, de aguas lechosas, donde se reúnen flamencos comunes y flamencos enanos de abril a octubre. Alrededor, el bosque espinoso alberga tortugas radiadas, lémures de cola anillada, viejos baobabs y cuevas donde viven peces ciegos. Se llega en 4x4 desde Anakao, por una pista larga y difícil. Es una jornada dura, para curiosos de la naturaleza.
+likes:
+- El lago salado y sus flamencos
+- El bosque espinoso y sus baobabs muy antiguos
+dislikes:
+- Una pista larga y llena de baches
+- Poca sombra y mucho calor
+sights:
+- name: El lago salado
+  must: true
+  text: Un lago lechoso de 15 km, observado desde varios miradores, con flamencos y aves acuáticas.
+- name: El bosque espinoso y sus baobabs
+  text: Euforbias, pachypodiums y un baobab muy antiguo apodado la abuela.
+- name: Las cuevas
+  text: Cuevas y simas de agua dulce donde viven peces ciegos.
+tips:
+- kind: bonplan
+  text: 'Salga de Anakao al alba: la pista es larga y los animales están más activos por la mañana.'
+- kind: avoid
+  text: Ir sin agua ni sombrero. Hace mucho calor y la sombra escasea.
+getting_there:
+- how: Desde Anakao
+  text: unas dos horas de pista en 4x4 hasta la entrada de Efoetse.
+- how: Desde Tuléar
+  text: por Anakao, en barco y luego en 4x4, o por la pista del sur.
+facts:
+- label: Cuántos días
+  value: Una jornada desde Anakao
+- label: Mejor época
+  value: De abril a octubre
+- label: Acceso
+  value: Pista en 4x4
+related:
+- destinations/anakao
+- destinations/tulear-ifaty
+faq:
+- q: ¿Cuándo ver los flamencos?
+  a: 'Los flamencos comunes y enanos están en el lago de abril a octubre, durante la estación seca. Suelen quedarse lejos de la orilla: los prismáticos son útiles.'
+- q: ¿Cómo llegar a Tsimanampetsotsa?
+  a: Lo más sencillo es salir de Anakao, a unas dos horas de pista en 4x4. La entrada y la oficina del parque están en el pueblo de Efoetse, donde el guía es obligatorio. Los hoteles de Anakao organizan la excursión.
+- q: ¿Se puede dormir en el parque?
+  a: Solo acampando, en un área sencilla. La mayoría de los viajeros va y vuelve en el día desde Anakao o duerme en un hotel de la costa, en Ambola.
+- q: ¿Qué animales se ven?
+  a: Tortugas radiadas, una especie en peligro crítico, lémures de cola anillada, aves del bosque espinoso como los couas, y en el lago flamencos y otras aves acuáticas. En las cuevas viven peces ciegos.
+sources:
+- name: 'Wikipedia: parque nacional de Tsimanampetsotsa'
+  url: https://en.Wikipedia.com/wiki/Tsimanampetsotse_National_Park
+- name: 'Lonely Planet: parque nacional de Tsimanampetsotse'
+  url: https://www.lonelyplanet.com/points-of-interest/parc-national-tsimanampetsotse/1523839

@@ -1,0 +1,64 @@
+template: destination
+name: Ambatolampy
+title: 'Ambatolampy: las fundiciones de aluminio de la RN7'
+description: 'Guía práctica de Ambatolampy: talleres de ollas de aluminio reciclado, bosque de Manjakatompo y macizo del Ankaratra, parada en la RN7 entre Tana y Antsirabe.'
+favourite: false
+photo_note: 'Foto real pendiente: fundición de ollas en Ambatolampy'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: Las Tierras Altas
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Ambatolampy al mejor precio
+verdict: Una pequeña ciudad de las Tierras Altas a unos 70 km al sur de Antananarivo, en la RN7. Casi todas las ollas de aluminio de Madagascar salen de sus fundiciones, donde se funden metales de recuperación para colarlos en moldes de arena. La visita a un taller es la parada clásica entre Tana y Antsirabe. Alrededor, el macizo del Ankaratra y el bosque de Manjakatompo ofrecen bonitos paseos con aire fresco. A más de 1.600 m de altitud, Ambatolampy es una de las ciudades más frescas del país.
+likes:
+- Ver colar una olla en pocos minutos
+- Una parada útil en la larga ruta de la RN7
+dislikes:
+- Talleres calurosos, sin protección para los obreros
+- Noches frías en el invierno austral
+sights:
+- name: Las fundiciones de aluminio
+  must: true
+  text: Talleres familiares donde se cuelan ollas, cucharas y pequeñas figuras.
+- name: El bosque de Manjakatompo
+  text: Un bosque de montaña al pie del Ankaratra, con senderos y cascadas.
+- name: El mercado y el campo
+  text: Arrozales, casas de ladrillo y mercado, en el corazón del Vakinankaratra.
+tips:
+- kind: bonplan
+  text: 'Compre una pequeña olla o cubiertos directamente en el taller: es un recuerdo útil, sólido y barato.'
+- kind: avoid
+  text: Fotografiar a los obreros sin preguntar. Deje una propina en el taller después de la demostración.
+getting_there:
+- how: Desde Antananarivo
+  text: por la RN7 hacia el sur, unos 70 km y dos horas de carretera.
+- how: Desde Antsirabe
+  text: por la RN7 hacia el norte, alrededor de una hora y media.
+facts:
+- label: Cuántos días
+  value: Una parada, o una noche
+- label: Mejor época
+  value: De abril a noviembre
+- label: Acceso
+  value: En la RN7
+related:
+- destinations/antsirabe
+- destinations/antananarivo
+faq:
+- q: ¿Cómo se fabrican las ollas de Ambatolampy?
+  a: Los obreros recogen restos de aluminio, los funden en un horno y vierten el metal en un molde de arena apisonada alrededor de un modelo. En menos de un minuto el metal se solidifica. Se desmolda, se rebarba, se pule y la olla está lista.
+- q: ¿Se puede visitar una fundición?
+  a: Sí. Varios talleres familiares a lo largo de la RN7 reciben a los visitantes para una demostración. La visita es corta y gratuita en la mayoría de los casos, pero se agradece una propina o una compra.
+- q: ¿Hay que dormir en Ambatolampy?
+  a: 'No es necesario: la mayoría de los viajeros para una o dos horas entre Tana y Antsirabe. Una noche permite caminar por el bosque de Manjakatompo o por las laderas del Ankaratra.'
+- q: ¿Hace frío en Ambatolampy?
+  a: Sí, sobre todo de junio a agosto. La ciudad está a más de 1.600 m de altitud y las noches son frescas. Lleve un forro polar y una chaqueta de abrigo.
+sources:
+- name: 'Wikipedia: Ambatolampy'
+  url: https://en.wikipedia.org/wiki/Ambatolampy
+- name: 'Madamagazine: las fundiciones de aluminio de Ambatolampy'
+  url: https://www.madamagazine.com/en/?p=1281

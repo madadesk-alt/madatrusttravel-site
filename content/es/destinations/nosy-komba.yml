@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Komba
+title: 'Nosy Komba: la isla de los lémures, frente a Nosy Be'
+description: 'Guía práctica de Nosy Komba: lémures negros del pueblo de Ampangorinana, bordados, senderismo en una isla sin coches, acceso en barco desde Nosy Be.'
+favourite: false
+photo_note: 'Foto real pendiente: lémur negro en Ampangorinana'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Nosy Komba al mejor precio
+verdict: 'Una pequeña isla volcánica cubierta de bosque, a veinte o treinta minutos en barco de Nosy Be. Se viene sobre todo por los lémures negros, que los habitantes de Ampangorinana no cazan: un fady los protege desde hace mucho. No hay carreteras ni coches, solo senderos y playas. El pueblo vive de la pesca, el bordado y la talla de madera. La mayoría de los visitantes pasa media jornada en la isla, a menudo junto con Nosy Tanikely, pero algunos lodges permiten dormir allí con calma.'
+likes:
+- Los lémures negros, muy fáciles de observar
+- La isla sin coches, que se recorre a pie
+dislikes:
+- Un pueblo muy volcado en vender a los visitantes
+- Lémures acostumbrados a que les den de comer
+sights:
+- name: El parque de lémures de Ampangorinana
+  must: true
+  text: Un pequeño recinto de bosque a la salida del pueblo, donde viven lémures negros en libertad.
+- name: El pueblo y sus bordadoras
+  text: Manteles bordados, cestas y tallas se exponen a lo largo de las callejuelas.
+- name: La subida a la cumbre
+  text: Una caminata por el bosque hasta el punto más alto de la isla, con vistas al archipiélago.
+tips:
+- kind: bonplan
+  text: 'Combine Nosy Komba y Nosy Tanikely en el mismo día: las dos islas están cerca y la mayoría de los barcos hacen el circuito.'
+- kind: avoid
+  text: Dar de comer a los lémures para la foto. Pague la entrada al parque, pero déjelos alimentarse solos.
+getting_there:
+- how: Desde Nosy Be
+  text: en lancha desde Hell-Ville o las playas del oeste, en veinte a treinta minutos.
+- how: Desde Ankify
+  text: en barco desde la Gran Tierra, como complemento de una travesía hacia Nosy Be.
+facts:
+- label: Cuántos días
+  value: Media jornada, o 1 a 2 noches
+- label: Mejor época
+  value: De abril a noviembre
+- label: Acceso
+  value: Solo en barco
+related:
+- destinations/nosy-be
+- destinations/nosy-tanikely
+faq:
+- q: ¿Se pueden ver lémures en Nosy Komba?
+  a: Sí, y muy fácilmente. Los lémures negros viven en libertad en un pequeño parque a la salida del pueblo de Ampangorinana. Un fady prohíbe cazarlos, por eso son poco miedosos. Se cobra una pequeña entrada que va al pueblo.
+- q: ¿Hay que dar de comer a los lémures?
+  a: 'No. Muchos visitantes lo hacen para la foto, pero así los animales se acostumbran a depender del ser humano y pueden enfermar. Mírelos sin tocarlos: a menudo se acercan por sí solos.'
+- q: ¿Cómo llegar a Nosy Komba?
+  a: 'En barco desde Nosy Be, en veinte a treinta minutos. Su hotel o un proveedor de la playa organiza la travesía, a menudo en circuito con Nosy Tanikely. No hay carreteras en la isla: se desembarca directamente en la playa.'
+- q: ¿Se puede dormir en la isla?
+  a: Sí, hay algunos lodges en las playas. Por la noche, cuando los barcos se han ido, la isla recupera una calma que ya no se encuentra en Nosy Be.
+sources:
+- name: 'Audley Travel: Nosy Komba'
+  url: https://www.audleytravel.com/ca/madagascar/places-to-go/the-islands-and-beaches-of-madagascar/nosy-komba
+- name: 'Wikivoyage: Nosy Komba'
+  url: https://guides.travel.sygic.com/production/en/Nosy_Komba

@@ -1,0 +1,64 @@
+template: destination
+name: Andavadoaka
+title: 'Andavadoaka: pueblo vezo y arrecifes del suroeste'
+description: 'Guía práctica de Andavadoaka: pueblo de pescadores vezo, arrecifes de coral y áreas marinas gestionadas por los pueblos, acceso por pista desde Tuléar o Morombe.'
+favourite: false
+photo_note: 'Foto real pendiente: piraguas vezo en Andavadoaka'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Sur
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Andavadoaka al mejor precio
+verdict: Un pueblo de pescadores vezo en la costa suroeste, a 45 km al sur de Morombe, junto a una laguna protegida por el arrecife. Los arrecifes de Andavadoaka están entre los más ricos del océano Índico occidental. El pueblo es conocido por sus reservas de pesca gestionadas por los habitantes, primero para el pulpo y luego para los arrecifes y los manglares. Aislado y largo de alcanzar, Andavadoaka conviene a los viajeros que buscan tiempo, mar y la vida de un pueblo vezo, lejos de la RN7.
+likes:
+- Arrecifes ricos para snorkel y buceo
+- Una conservación dirigida por los propios pueblos
+dislikes:
+- Un acceso largo por una pista de arena
+- Pocos alojamientos y comodidad sencilla
+sights:
+- name: La laguna y los arrecifes
+  must: true
+  text: Una laguna poco profunda, arrecifes de coral y peces en abundancia.
+- name: El pueblo vezo
+  text: Las piraguas de vela que salen al alba y vuelven cargadas de pescado.
+- name: Los baobabs y la costa
+  text: Baobabs, manglares y playas a lo largo de la costa hacia el norte y el sur.
+tips:
+- kind: bonplan
+  text: 'Quédese al menos tres noches: el viaje es largo y el ritmo del pueblo se descubre con el tiempo.'
+- kind: avoid
+  text: Comprar conchas, coral o caparazones de tortuga. Está prohibido y vacía los arrecifes.
+getting_there:
+- how: Desde Tuléar
+  text: por la pista costera hacia el norte, una larga jornada en 4x4.
+- how: Desde Morombe
+  text: por la pista hacia el sur, unos 45 km.
+facts:
+- label: Cuántos días
+  value: 3 a 5 noches
+- label: Mejor época
+  value: De abril a noviembre
+- label: Acceso
+  value: Pista en 4x4
+related:
+- destinations/tulear-ifaty
+- destinations/anakao
+faq:
+- q: ¿Cómo llegar a Andavadoaka?
+  a: Por la pista costera desde Tuléar hacia el norte, pasando por Ifaty. El trayecto lleva una larga jornada en 4x4, sobre arena. También se puede llegar a Morombe y bajar 45 km hacia el sur.
+- q: ¿Quiénes son los vezo?
+  a: Un pueblo de pescadores de la costa suroeste cuya vida gira en torno al mar. Navegan en piraguas con balancín y vela, y algunos se desplazan a lo largo de la costa según las temporadas de pesca.
+- q: ¿Qué son las reservas gestionadas por los pueblos?
+  a: A partir de 2004, el pueblo cerró temporalmente algunas zonas a la pesca del pulpo para que las poblaciones se recuperaran. El éxito convenció a los pueblos vecinos, que hoy gestionan juntos una red de reservas de arrecifes y manglares llamada Velondriake.
+- q: ¿Se pueden ver ballenas?
+  a: Sí, las ballenas jorobadas pasan mar adentro durante su migración, en el invierno austral. Delfines y tortugas frecuentan también las aguas de Andavadoaka.
+sources:
+- name: 'Wikipedia: Andavadoaka'
+  url: https://en.wikipedia.org/wiki/Andavadoaka
+- name: 'Wikipedia: Velondriake'
+  url: https://en.wikipedia.com/wiki/Velondriake

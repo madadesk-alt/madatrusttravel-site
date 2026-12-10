@@ -1,0 +1,64 @@
+template: destination
+name: Sainte-Luce
+title: 'Sainte-Luce: bosque litoral y bahía salvaje cerca de Fort-Dauphin'
+description: 'Guía práctica de Sainte-Luce (Manafiafy): reserva de bosque litoral, lémur de collar, bahía, ballenas en temporada, acceso por pista desde Fort-Dauphin.'
+favourite: false
+photo_note: 'Foto real pendiente: bahía de Sainte-Luce'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Sur
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Sainte-Luce al mejor precio
+verdict: Una bahía aislada al noreste de Fort-Dauphin, también llamada Manafiafy, bordeada de playas, ríos y uno de los últimos bosques litorales intactos de Madagascar. Este bosque que crece sobre la arena es uno de los medios más amenazados de la isla. Una pequeña reserva privada protege allí al lémur de collar, que solo vive en esta región. Entre junio y noviembre, las ballenas jorobadas vienen a parir a la bahía. Se viene a pasar unos días tranquilos, lejos de cualquier carretera asfaltada, con un alojamiento muy limitado.
+likes:
+- El bosque litoral y sus lémures
+- Una bahía salvaje, con ballenas en temporada
+dislikes:
+- Una pista difícil, a veces cortada por las lluvias
+- Muy pocos alojamientos, cerrados a principios de año
+sights:
+- name: La reserva de Sainte-Luce
+  must: true
+  text: Un bosque litoral sobre arena, con lémures de collar, microcebos y orquídeas.
+- name: Los ríos y el manglar
+  text: Paseos en piragua por los ríos que bordean el bosque.
+- name: La bahía y las ballenas
+  text: Playas, pueblos de pescadores y, de junio a noviembre, ballenas jorobadas.
+tips:
+- kind: bonplan
+  text: 'Venga entre junio y noviembre: combina el bosque y las ballenas en la bahía.'
+- kind: avoid
+  text: 'Planear el viaje a principios de año: la pista puede estar inundada y el alojamiento cerrado.'
+getting_there:
+- how: Desde Fort-Dauphin
+  text: por la pista hacia el noreste, varias horas en 4x4 según el estado del camino.
+- how: En temporada de lluvias
+  text: la pista puede cortarse; infórmese antes de salir.
+facts:
+- label: Cuántos días
+  value: 2 a 3 noches
+- label: Mejor época
+  value: De junio a noviembre
+- label: Acceso
+  value: Pista en 4x4 desde Fort-Dauphin
+related:
+- destinations/fort-dauphin
+- destinations/andohahela
+faq:
+- q: ¿Qué es un bosque litoral?
+  a: Un bosque húmedo que crece directamente sobre la arena, justo detrás de la playa. Queda muy poco en Madagascar, porque fue talado y, alrededor de Fort-Dauphin, amenazado por la extracción de arenas ricas en titanio. Aun así alberga una parte importante de las plantas de la isla en una superficie diminuta.
+- q: ¿Qué lémures se ven en Sainte-Luce?
+  a: El lémur de collar, una especie que solo vive en el sureste, y varios lémures nocturnos, entre ellos un microcebo que lleva el nombre de Sainte-Luce. Una salida nocturna con guía permite ver más.
+- q: ¿Cuándo ver las ballenas?
+  a: Las ballenas jorobadas vienen a la bahía de junio a noviembre para parir y criar a sus crías. A menudo se ven desde la playa.
+- q: ¿Cómo llegar a Sainte-Luce?
+  a: Por una pista desde Fort-Dauphin, hacia el noreste. El trayecto lleva varias horas en 4x4 y puede volverse imposible tras lluvias fuertes. Organícelo con su alojamiento o una agencia de Fort-Dauphin.
+sources:
+- name: 'Wikipedia: reserva de Sainte-Luce'
+  url: https://en.wikipedia.org/wiki/Sainte_Luce_Reserve
+- name: 'SafariBookings: reserva de Sainte-Luce'
+  url: https://www.safaribookings.com/sainte-luce?_menu&_dir
