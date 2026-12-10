@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "二十二篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "三十一篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -75,3 +75,30 @@ items:
 - name: "尊重地拍照"
   page: preparer/photographier
   text: "人物、墓葬、仪式、公园和无人机：您需要知道的事。"
+- name: 需要几天？
+  page: preparer/combien-de-jours
+  text: 7天、10天、15天或21天能看什么，以及白白浪费时间的错误。
+- name: 选哪个地区？
+  page: preparer/quelle-region
+  text: 高原、西部、东部、北部和海岛：各地区有什么，适合谁。
+- name: 什么时候预订？
+  page: preparer/quand-reserver
+  text: 机票、小屋、国内航班、司机：按季节要提前多久。
+- name: 如何选择司机兼导游
+  page: preparer/chauffeur-guide
+  text: 关于司机、车辆、执照和报价内容要问的问题。
+- name: 向当地旅行社付款
+  page: preparer/payer-agence
+  text: 定金、汇款或银行卡、合同与保障：付款不冒不必要的风险。
+- name: 国内航班
+  page: preparer/vols-interieurs
+  text: 马达加斯加航空、行李额度、延误和取消，以及备用方案。
+- name: 不带司机租车
+  page: preparer/location-voiture
+  text: 驾照、租车公司、道路和安全：自驾前要知道的事。
+- name: 与另一座岛组合
+  page: preparer/combiner-iles
+  text: 留尼汪、毛里求斯、马约特和科摩罗：航班和行得通的组合。
+- name: 马达加斯加还是毛里求斯？
+  page: preparer/madagascar-ou-maurice
+  text: 两种截然不同的旅行：风景、野生动物、舒适度、预算和季节。
