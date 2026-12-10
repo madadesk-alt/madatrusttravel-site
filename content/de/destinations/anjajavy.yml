@@ -1,0 +1,64 @@
+template: destination
+name: Anjajavy
+title: 'Anjajavy: Privatreservat, Tsingy und Baobabs an der Nordwestküste'
+description: 'Praktischer Reiseführer für Anjajavy: Privatreservat im Trockenwald, Coquerel-Sifakas, Tsingy, Moramba-Bucht mit ihren Baobabs, Anreise per Privatflugzeug ab Antananarivo.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Moramba-Bucht mit ihren Baobabs'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Nordwesten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Anjajavy zum besten Preis
+verdict: Eine abgelegene Halbinsel an der Nordwestküste zwischen den Buchten von Narinda und Majajamba, nur per Flugzeug erreichbar. Der Trockenwald wächst auf Tsingy, zerklüfteten Kalkfelsen, mit Baobabs, Mangroven und einsamen Stränden. Coquerel-Sifakas und andere Lemuren leben rund um die einzige Unterkunft des Reservats, eine gehobene Lodge. Anjajavy ist etwas für Reisende, die eine Reise mit Tieren und Strand abschließen möchten, mit entsprechendem Budget.
+likes:
+- Tiere und Strand am selben Ort
+- Die Moramba-Bucht mit ihren Tsingy-Inselchen und Baobabs
+dislikes:
+- Anreise nur per Privatflugzeug
+- Eine einzige Unterkunft, zu hohem Preis
+sights:
+- name: Der Wald des Reservats
+  must: true
+  text: Markierte Pfade durch Trockenwald, Tsingy und Höhlen, mit Guide.
+- name: Die Moramba-Bucht
+  text: Kalkinselchen mit Baobabs, die man mit dem Boot besucht.
+- name: Die Fischerdörfer
+  text: Benachbarte Sakalava-Dörfer, durch lokale Projekte mit dem Reservat verbunden.
+tips:
+- kind: bonplan
+  text: 'Buchen Sie den Flug zusammen mit dem Aufenthalt: Die Plätze auf den Privatflügen sind begrenzt.'
+- kind: avoid
+  text: Nur eine Nacht einplanen. Der Flug kostet einen halben Tag; rechnen Sie mit mindestens drei Nächten.
+getting_there:
+- how: Von Antananarivo
+  text: per Privatflugzeug zur Piste des Reservats, etwa 1 Stunde 30, dann 30 Minuten mit dem Auto.
+- how: Von Nosy Be oder Majunga
+  text: per Privatflug, etwa 1 Stunde ab Nosy Be und 40 Minuten ab Majunga.
+facts:
+- label: Wie viele Tage
+  value: 3 bis 5 Nächte
+- label: Beste Reisezeit
+  value: April bis November
+- label: Anreise
+  value: Nur per Privatflugzeug
+related:
+- destinations/mahajanga
+- destinations/ankarafantsika
+faq:
+- q: Wie kommt man nach Anjajavy?
+  a: Nur per Flugzeug. Privatflüge starten mehrmals pro Woche in Antananarivo und landen nach etwa 1 Stunde 30 auf der Piste des Reservats. Es gibt auch Flüge ab Nosy Be und Majunga. Die Lodge organisiert den Transfer zur Piste.
+- q: Welche Lemuren sieht man in Anjajavy?
+  a: 'Der Coquerel-Sifaka, weiß mit braunen Flecken, ist am auffälligsten: Er lebt oft rund um die Lodge. Man kann auch den Braunen Maki sehen und bei Nachtwanderungen Mausmakis und Wieselmakis.'
+- q: Wo übernachtet man in Anjajavy?
+  a: Das Reservat hat nur eine Unterkunft, eine gehobene Lodge am Strand. Der Aufenthalt wird meist zusammen mit dem Flug gebucht.
+- q: Wann ist die beste Reisezeit?
+  a: Die Westküste ist fast das ganze Jahr sonnig. Die Trockenzeit von April bis November bleibt am angenehmsten für Wald- und Bootsausflüge.
+sources:
+- name: 'Wikipedia: Wald von Anjajavy'
+  url: https://Www.Wikipedia.org/wiki/Anjajavy_Forest
+- name: 'Audley Travel: Privates Naturreservat Anjajavy'
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/the-remote-west-of-madagascar/anjajavy-private-nature-reserve

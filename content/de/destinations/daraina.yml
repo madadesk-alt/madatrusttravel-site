@@ -1,0 +1,64 @@
+template: destination
+name: Daraina und Loky-Manambato
+title: 'Daraina und Loky-Manambato: der Goldkronensifaka'
+description: 'Praktischer Reiseführer für Daraina: Schutzgebiet Loky-Manambato, Goldkronensifaka, Trockenwald, Anreise über die RN5a zwischen Ambilobe und Vohémar.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Goldkronensifaka'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Daraina zum besten Preis
+verdict: Eine kleine Stadt im Nordosten, an der Piste zwischen Ambilobe und Vohémar, mitten im Schutzgebiet Loky-Manambato. Es ist der einzige Ort der Welt, an dem der Goldkronensifaka lebt, ein cremeweißer Lemur mit orangefarbener Kappe, vom Aussterben bedroht. Das Schutzgebiet wird von der madagassischen NGO Fanamby verwaltet, die Besuche mit Guides aus dem Dorf organisiert. Man kommt als Kenner, für ein oder zwei Tage, zwischen Diego-Suarez und der Vanilleküste. Die Anreise bleibt lang, die Unterkunft einfach.
+likes:
+- Der Goldkronensifaka, den es nirgendwo sonst gibt
+- Besuche in kleinen Gruppen, abseits der üblichen Routen
+dislikes:
+- Eine lange Piste, schwierig in der Regenzeit
+- Eine sehr einfache Unterkunft
+sights:
+- name: Die Wälder des Sifakas
+  must: true
+  text: Trocken- und Galeriewälder, in denen Gruppen von Goldkronensifakas leben.
+- name: Die anderen Lemuren
+  text: Der Daraina-Wieselmaki, der Kronenmaki und mehrere nachtaktive Arten.
+- name: Die Goldwäscher
+  text: Rund um Daraina waschen Dorfbewohner in den Flüssen von Hand Gold.
+tips:
+- kind: bonplan
+  text: 'Übernachten Sie vor Ort, um im Morgengrauen loszugehen: Die Sifakas sind früh aktiv und ruhen in den heißen Stunden.'
+- kind: avoid
+  text: Ohne gebuchten Guide anreisen. Die Besuche organisiert Fanamby, mit begrenzter Personenzahl.
+getting_there:
+- how: Von Diego-Suarez
+  text: über die RN6 bis Ambilobe, dann die Piste der RN5a Richtung Vohémar. Rechnen Sie mit einem Tag im 4x4.
+- how: Von Sambava
+  text: auf der Straße bis Vohémar, dann die Piste Richtung Nordwesten.
+facts:
+- label: Wie viele Tage
+  value: 1 bis 2 Nächte
+- label: Beste Reisezeit
+  value: Mai bis November
+- label: Anreise
+  value: Im 4x4 über die RN5a
+related:
+- destinations/sambava
+- destinations/ankarana
+faq:
+- q: Was ist der Goldkronensifaka?
+  a: Ein Lemur mit cremeweißem Fell und einer orangefarbenen Kappe auf dem Kopf. Er lebt nur in den Wäldern um Daraina, zwischen den Flüssen Loky und Manambato. Die Art ist vom Aussterben bedroht; schätzungsweise rund tausend Tiere leben noch in der Region.
+- q: Wer verwaltet das Schutzgebiet?
+  a: Die madagassische NGO Fanamby verwaltet das Schutzgebiet Loky-Manambato seit seiner Gründung 2005. Sie bildet lokale Guides aus und organisiert die Besuche, damit die Dörfer ein Einkommen aus dem Wald ziehen.
+- q: Wie organisiert man den Besuch?
+  a: Buchen Sie im Voraus einen offiziellen Guide über Fanamby, dessen Büro in Diego-Suarez liegt. Die Gruppen sind klein, höchstens einige Personen. Gehen Sie früh am Morgen los, wenn die Lemuren aktiv sind.
+- q: Lässt sich Daraina mit anderen Etappen verbinden?
+  a: Ja. Daraina liegt gut zwischen Diego-Suarez und dem Ankarana auf der einen, Vohémar und Sambava auf der anderen Seite. Ein natürlicher Halt, wenn Sie den Norden Richtung Vanilleküste durchqueren.
+sources:
+- name: 'Wikipedia: Loky-Manambato'
+  url: https://wikipedia.com/wiki/Loky_Manambato
+- name: 'Lonely Planet: Schutzgebiet Loky-Manambato'
+  url: https://www.lonelyplanet.com/pois/1520742

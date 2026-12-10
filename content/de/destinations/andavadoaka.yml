@@ -1,0 +1,64 @@
+template: destination
+name: Andavadoaka
+title: 'Andavadoaka: Vezo-Dorf und Riffe im Südwesten'
+description: 'Praktischer Reiseführer für Andavadoaka: Vezo-Fischerdorf, Korallenriffe und von den Dörfern verwaltete Meeresgebiete, Anreise über Piste von Tuléar oder Morombe.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Vezo-Pirogen in Andavadoaka'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Süden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Andavadoaka zum besten Preis
+verdict: Ein Fischerdorf der Vezo an der Südwestküste, 45 km südlich von Morombe, an einer vom Riff geschützten Lagune. Die Riffe von Andavadoaka gehören zu den reichsten im westlichen Indischen Ozean. Das Dorf ist bekannt für Fischereireservate, die die Bewohner selbst verwalten, zuerst für Oktopus, dann für Riffe und Mangroven. Abgelegen und mühsam zu erreichen, eignet sich Andavadoaka für Reisende, die Zeit, Meer und das Leben eines Vezo-Dorfes suchen, fern der RN7.
+likes:
+- Reiche Riffe zum Schnorcheln und Tauchen
+- Naturschutz, den die Dörfer selbst tragen
+dislikes:
+- Eine lange Anfahrt über eine Sandpiste
+- Wenige Unterkünfte und einfacher Komfort
+sights:
+- name: Die Lagune und die Riffe
+  must: true
+  text: Eine flache Lagune, Korallenriffe und Fische in großer Zahl.
+- name: Das Vezo-Dorf
+  text: Segelpirogen, die im Morgengrauen auslaufen und voll mit Fisch zurückkehren.
+- name: Die Baobabs und die Küste
+  text: Baobabs, Mangroven und Strände entlang der Küste nach Norden und Süden.
+tips:
+- kind: bonplan
+  text: 'Bleiben Sie mindestens drei Nächte: Die Anreise ist lang, und der Rhythmus des Dorfes erschließt sich mit der Zeit.'
+- kind: avoid
+  text: Muscheln, Korallen oder Schildkrötenpanzer kaufen. Das ist verboten und plündert die Riffe.
+getting_there:
+- how: Von Tuléar
+  text: über die Küstenpiste nach Norden, ein langer Tag im 4x4.
+- how: Von Morombe
+  text: über die Piste nach Süden, etwa 45 km.
+facts:
+- label: Wie viele Tage
+  value: 3 bis 5 Nächte
+- label: Beste Reisezeit
+  value: April bis November
+- label: Anreise
+  value: Piste im 4x4
+related:
+- destinations/tulear-ifaty
+- destinations/anakao
+faq:
+- q: Wie kommt man nach Andavadoaka?
+  a: Über die Küstenpiste von Tuléar nach Norden, via Ifaty. Die Fahrt dauert einen langen Tag im 4x4 auf Sand. Man kann auch nach Morombe fahren und dann 45 km nach Süden.
+- q: Wer sind die Vezo?
+  a: Ein Fischervolk der Südwestküste, dessen Leben sich um das Meer dreht. Sie segeln in Auslegerpirogen, und manche ziehen mit den Fangzeiten an der Küste entlang.
+- q: Was sind die von den Dörfern verwalteten Reservate?
+  a: Ab 2004 schloss das Dorf zeitweise einige Zonen für den Oktopusfang, damit sich die Bestände erholen konnten. Der Erfolg überzeugte die Nachbardörfer, die heute gemeinsam ein Netz von Riff- und Mangrovenreservaten namens Velondriake verwalten.
+- q: Kann man dort Wale sehen?
+  a: Ja, Buckelwale ziehen im Südwinter auf ihrer Wanderung vor der Küste vorbei. Auch Delfine und Schildkröten sind in den Gewässern von Andavadoaka unterwegs.
+sources:
+- name: 'Wikipedia: Andavadoaka'
+  url: https://en.wikipedia.org/wiki/Andavadoaka
+- name: 'Wikipedia: Velondriake'
+  url: https://en.wikipedia.com/wiki/Velondriake

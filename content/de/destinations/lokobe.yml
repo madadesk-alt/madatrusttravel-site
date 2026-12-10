@@ -1,0 +1,64 @@
+template: destination
+name: Lokobe
+title: 'Lokobe-Nationalpark: der letzte Primärwald auf Nosy Be'
+description: 'Praktischer Reiseführer für Lokobe: Mohrenmakis, Pantherchamäleon von Nosy Be, Anreise per Piroge ab Ambatozavavy, geführte Waldwanderung.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Piroge auf dem Weg nach Lokobe'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Lokobe zum besten Preis
+verdict: Das letzte große Stück Primärwald auf Nosy Be, im Südosten der Insel. Seit 1927 Reservat und seit 2011 Nationalpark, beherbergt Lokobe den Mohrenmaki, den Wieselmaki von Nosy Be und das farbenprächtige Pantherchamäleon. Man kommt per Piroge vom Dorf Ambatozavavy und wandert dann einige Stunden mit einem Guide. Ein einfacher Ausflug von den Hotels auf Nosy Be und eine Abwechslung zu den Stränden. Der Besuch dauert meist einen halben Tag, mit Mittagessen im Dorf.
+likes:
+- Die Ankunft per Piroge entlang der Küste
+- Das Pantherchamäleon, oft leicht zu entdecken
+dislikes:
+- Ein kleiner Wald, den man in wenigen Stunden durchwandert
+- Hitze und Feuchtigkeit, besonders am späten Vormittag
+sights:
+- name: Der Wald und seine Lemuren
+  must: true
+  text: Geführte Pfade durch den Primärwald, auf der Suche nach Mohrenmakis und Wieselmakis.
+- name: Die Pirogenfahrt
+  text: Von Ambatozavavy zum Dorf Ampasipohy, gepaddelt entlang der Mangroven.
+- name: Das Dorf Ampasipohy
+  text: Ausgangspunkt der Wanderungen, wo man oft bei einer Familie zu Mittag isst.
+tips:
+- kind: bonplan
+  text: 'Fahren Sie morgens: Die Tiere sind aktiver und die Hitze im Wald ist geringer.'
+- kind: avoid
+  text: 'In Sandalen kommen. Die Pfade sind feucht und voller Wurzeln: Tragen Sie geschlossene Schuhe.'
+getting_there:
+- how: Von Hell-Ville
+  text: mit dem Auto zum Dorf Ambatozavavy, dann per Piroge nach Ampasipohy.
+- how: Von den Stränden im Westen
+  text: mit dem Taxi nach Ambatozavavy oder mit dem Boot um die Küste.
+facts:
+- label: Wie viele Tage
+  value: Ein halber Tag
+- label: Beste Reisezeit
+  value: April bis November
+- label: Anreise
+  value: Auto, dann Piroge
+related:
+- destinations/nosy-be
+- destinations/nosy-komba
+faq:
+- q: Was sieht man in Lokobe?
+  a: Vor allem den Mohrenmaki, bei dem nur die Männchen schwarz und die Weibchen rotbraun sind, und den Wieselmaki von Nosy Be, der tagsüber in hohlen Bäumen schläft. Das türkis-rote Pantherchamäleon von Nosy Be ist der Star unter den Reptilien. Auch Boas und viele Vögel sind zu sehen.
+- q: Wie kommt man nach Lokobe?
+  a: Man fährt mit dem Auto zum Dorf Ambatozavavy, dann folgt eine gepaddelte Piroge der Küste und den Mangroven bis zum Dorf Ampasipohy, wo die Wanderungen beginnen. Die Überfahrt kann bis zu einer Stunde dauern. Die meisten Hotels auf Nosy Be organisieren den Ausflug.
+- q: Braucht man einen Guide?
+  a: Ja. Der Parkbesuch erfolgt mit einem lokalen Guide, der die Pfade kennt und die Tiere aufspürt. Er ist auch eine Einnahmequelle für die Nachbardörfer.
+- q: Lokobe oder Nosy Komba für Lemuren?
+  a: Auf Nosy Komba sind die Mohrenmakis an Menschen gewöhnt und kommen ganz nah. In Lokobe sind sie wild, man muss sie im Wald suchen. Lokobe gefällt allen, die eine echte Waldwanderung möchten, Nosy Komba denen, die sie sicher sehen wollen.
+sources:
+- name: 'Wikipedia: Lokobe-Nationalpark'
+  url: https://en.wikipedia.org/wiki/Lokobe_National_Park
+- name: 'Lonely Planet: Lokobe-Nationalpark'
+  url: https://www.lonelyplanet.com/pois/1526261

@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Komba
+title: 'Nosy Komba: die Lemureninsel gegenüber Nosy Be'
+description: 'Praktischer Reiseführer für Nosy Komba: schwarze Lemuren im Dorf Ampangorinana, Stickereien, Wandern auf einer autofreien Insel, Anreise per Boot von Nosy Be.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Mohrenmaki in Ampangorinana'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Nosy Komba zum besten Preis
+verdict: 'Eine kleine Vulkaninsel voller Wald, zwanzig bis dreißig Minuten mit dem Boot von Nosy Be. Man kommt vor allem wegen der Mohrenmakis, die die Bewohner von Ampangorinana nicht jagen: Ein Fady schützt sie seit Langem. Es gibt weder Straßen noch Autos, nur Pfade und Strände. Das Dorf lebt vom Fischfang, von Stickerei und Holzschnitzerei. Die meisten Besucher verbringen einen halben Tag auf der Insel, oft zusammen mit Nosy Tanikely, doch einige Lodges ermöglichen eine ruhige Übernachtung.'
+likes:
+- Mohrenmakis, die sehr leicht zu beobachten sind
+- Die autofreie Insel, die man zu Fuß durchquert
+dislikes:
+- Ein Dorf, das stark auf den Verkauf an Besucher ausgerichtet ist
+- Lemuren, die ans Füttern gewöhnt sind
+sights:
+- name: Der Lemurenpark von Ampangorinana
+  must: true
+  text: Ein kleines Waldgehege am Dorfrand, in dem Mohrenmakis frei leben.
+- name: Das Dorf und seine Stickerinnen
+  text: Bestickte Tischdecken, Körbe und Schnitzereien liegen entlang der Gassen aus.
+- name: Der Aufstieg zum Gipfel
+  text: Eine Wanderung durch den Wald zum höchsten Punkt der Insel, mit Blick über den Archipel.
+tips:
+- kind: bonplan
+  text: 'Kombinieren Sie Nosy Komba und Nosy Tanikely am selben Tag: Die beiden Inseln liegen nah beieinander und die meisten Boote fahren beide an.'
+- kind: avoid
+  text: Die Lemuren für ein Foto füttern. Zahlen Sie den Parkeintritt, aber lassen Sie sie selbst fressen.
+getting_there:
+- how: Von Nosy Be
+  text: mit dem Motorboot von Hell-Ville oder den Stränden im Westen, in zwanzig bis dreißig Minuten.
+- how: Von Ankify
+  text: mit dem Boot vom Festland, ergänzend zu einer Überfahrt nach Nosy Be.
+facts:
+- label: Wie viele Tage
+  value: Ein halber Tag oder 1 bis 2 Nächte
+- label: Beste Reisezeit
+  value: April bis November
+- label: Anreise
+  value: Nur per Boot
+related:
+- destinations/nosy-be
+- destinations/nosy-tanikely
+faq:
+- q: Kann man auf Nosy Komba Lemuren sehen?
+  a: Ja, und sehr leicht. Mohrenmakis leben frei in einem kleinen Park am Rand des Dorfes Ampangorinana. Ein Fady verbietet ihre Jagd, deshalb sind sie wenig scheu. Ein kleiner Eintritt wird erhoben und kommt dem Dorf zugute.
+- q: Soll man die Lemuren füttern?
+  a: Nein. Viele Besucher tun es für ein Foto, doch so werden die Tiere abhängig vom Menschen und können krank werden. Beobachten Sie sie, ohne sie anzufassen; oft kommen sie von selbst näher.
+- q: Wie kommt man nach Nosy Komba?
+  a: 'Mit dem Boot von Nosy Be, in zwanzig bis dreißig Minuten. Ihr Hotel oder ein Anbieter am Strand organisiert die Überfahrt, oft als Rundfahrt mit Nosy Tanikely. Auf der Insel gibt es keine Straßen: Man landet direkt am Strand.'
+- q: Kann man auf der Insel übernachten?
+  a: Ja, einige Lodges liegen an den Stränden. Abends, wenn die Boote weg sind, kehrt eine Ruhe ein, die man auf Nosy Be nicht mehr findet.
+sources:
+- name: 'Audley Travel: Nosy Komba'
+  url: https://www.audleytravel.com/ca/madagascar/places-to-go/the-islands-and-beaches-of-madagascar/nosy-komba
+- name: 'Wikivoyage: Nosy Komba'
+  url: https://guides.travel.sygic.com/production/en/Nosy_Komba

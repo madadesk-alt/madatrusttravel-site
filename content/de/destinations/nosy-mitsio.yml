@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Mitsio
+title: 'Der Mitsio-Archipel: Basaltorgeln und Tauchen nördlich von Nosy Be'
+description: 'Praktischer Reiseführer für den Mitsio-Archipel: Vulkaninseln, Basaltorgeln auf Grande Mitsio, Tauchen und Schnorcheln, Anreise per Boot von Nosy Be.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Basaltorgeln auf Grande Mitsio'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Nosy Mitsio zum besten Preis
+verdict: Rund ein Dutzend Vulkaninseln nordöstlich von Nosy Be, mehrere Bootsstunden entfernt. Grande Mitsio, die größte und einzige bewohnte Insel, ist für ihre Orgelpfeifen bekannt, sechseckige Felssäulen, die ins Meer abfallen. Ringsum gehören die Riffe zu den besterhaltenen im Norden Madagaskars. Man kommt meist auf einer mehrtägigen Katamaran- oder Segeltour oder wohnt in der einzigen Lodge des Archipels auf der Insel Tsarabanjina.
+likes:
+- Basaltorgeln, die ins Meer stürzen
+- Wenig besuchte Riffe zum Tauchen
+dislikes:
+- Zu weit für einen einfachen Tagesausflug
+- Sehr wenige Unterkünfte, und teuer
+sights:
+- name: Die Orgelpfeifen von Grande Mitsio
+  must: true
+  text: Basaltsäulen von etwa zwanzig Metern, vor Millionen Jahren aus Lava entstanden.
+- name: Tauchen rund um den Archipel
+  text: Reiche Korallenriffe, manche auch für Anfänger.
+- name: Die Vier Brüder
+  text: Basaltinselchen, auf denen Seevögel nisten, am schönsten bei Sonnenauf- oder -untergang.
+tips:
+- kind: bonplan
+  text: 'Planen Sie mindestens drei Tage Törn ab Nosy Be: So verbinden Sie die Mitsio mit den anderen Inseln des Archipels.'
+- kind: avoid
+  text: Aufbrechen, wenn der Wind auffrischt. Wählen Sie die Zeit ruhiger See, von Juli bis Dezember.
+getting_there:
+- how: Von Nosy Be
+  text: mit dem Boot, mehrere Stunden Fahrt Richtung Nordosten. Am einfachsten ist ein Katamaran- oder Segeltörn.
+- how: Bei einem Aufenthalt
+  text: die Lodge auf Tsarabanjina organisiert den Bootstransfer ab Nosy Be.
+facts:
+- label: Wie viele Tage
+  value: 3 bis 5 Tage Törn
+- label: Beste Reisezeit
+  value: Juli bis Dezember
+- label: Anreise
+  value: Per Boot ab Nosy Be
+related:
+- destinations/nosy-be
+- destinations/nosy-iranja
+faq:
+- q: Kann man die Mitsio als Tagesausflug von Nosy Be besuchen?
+  a: Mit dem Schnellboot ist es möglich, doch die Entfernung macht den Tag sehr lang und lässt wenig Zeit vor Ort. Ein mehrtägiger Törn oder ein Aufenthalt vor Ort passt besser.
+- q: Was sind die Orgelpfeifen von Grande Mitsio?
+  a: Basaltsäulen mit sechseckigen Flächen, entstanden, als ein Lavastrom sehr schnell abkühlte. Sie ragen bis zu etwa zwanzig Meter auf und reichen bis ins Meer. Man vergleicht sie oft mit dem Giant's Causeway in Irland.
+- q: Ist das Tauchen gut?
+  a: Ja. Die Riffe der Mitsio gehören zu den besterhaltenen im Norden Madagaskars, mit Korallen, Schildkröten und vielen Fischen. Es gibt Plätze für Anfänger und andere für erfahrene Taucher.
+- q: Wo übernachtet man im Archipel?
+  a: Die Möglichkeiten sind sehr begrenzt. Auf der Insel Tsarabanjina liegt die einzige Lodge des Archipels. Sonst schläft man während eines Törns an Bord.
+sources:
+- name: 'Madacamp: Nosy Mitsio'
+  url: https://madacamp.com/Nosy_Mitsio
+- name: 'Reef and Rainforest: der Mitsio-Archipel'
+  url: https://reefandrainforest.co.uk/highlights/mitsio-archipelago

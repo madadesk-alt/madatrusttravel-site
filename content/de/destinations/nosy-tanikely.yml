@@ -1,0 +1,64 @@
+template: destination
+name: Nosy Tanikely
+title: 'Nosy Tanikely: Schnorcheln mit Schildkröten bei Nosy Be'
+description: 'Praktischer Reiseführer für Nosy Tanikely: Meeresnationalpark, Grüne und Echte Karettschildkröten, flaches Riff, Leuchtturm, Anreise per Boot von Nosy Be.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Schildkröte am Riff von Nosy Tanikely'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Nosy Tanikely zum besten Preis
+verdict: 'Ein kleines unbewohntes Inselchen etwa zehn Kilometer von Nosy Be, seit 2011 als Meeresnationalpark geschützt. Man kommt, um über einem sehr flachen Riff zu schwimmen, wo Grüne Meeresschildkröten und Echte Karettschildkröten wenige Meter vom Strand grasen. Die Insel umrundet man zu Fuß in weniger als einer Stunde, oben steht ein Leuchtturm. Übernachten ist nicht erlaubt: Der Besuch ist ein Tagesausflug, oft zusammen mit Nosy Komba. Einer der besten Schnorchelplätze Madagaskars für Anfänger.'
+likes:
+- Schildkröten, die ganz nah am Strand grasen
+- Ein Riff für alle, auch ohne Tauchkenntnisse
+dislikes:
+- Viel Betrieb am Strand ab dem späten Vormittag
+- Eine Eintrittsgebühr zusätzlich zum Bootspreis
+sights:
+- name: Das Riff und die Schildkröten
+  must: true
+  text: Ein Korallengarten in zwei bis drei Metern Tiefe, mit Schildkröten und Hunderten Fischen.
+- name: Der Leuchtturm
+  text: Ein Pfad führt zum Leuchtturm, mit Blick auf Nosy Be, Nosy Komba und das Festland.
+- name: Die Inselrunde
+  text: Ein Spaziergang am Strand und durch den kleinen Wald, mit Flughunden und Vögeln.
+tips:
+- kind: bonplan
+  text: 'Fahren Sie früh los: Dann sind Sie im Wasser, bevor die Gruppenboote ankommen und solange die Schildkröten ruhiger sind.'
+- kind: avoid
+  text: Schildkröten oder Korallen berühren oder auf dem Riff stehen. Bleiben Sie flach an der Oberfläche.
+getting_there:
+- how: Von Nosy Be
+  text: mit dem Boot, meist bei einem Tagesausflug, der Nosy Komba einschließt.
+- how: Vor Ort
+  text: die Parkgebühr zahlt man auf der Insel, falls Ihr Anbieter sie nicht eingeschlossen hat.
+facts:
+- label: Wie viele Tage
+  value: Ein halber Tag
+- label: Beste Reisezeit
+  value: April bis Dezember, ruhige See
+- label: Anreise
+  value: Per Boot, keine Unterkunft auf der Insel
+related:
+- destinations/nosy-be
+- destinations/nosy-komba
+faq:
+- q: Sieht man auf Nosy Tanikely wirklich Schildkröten?
+  a: Ja, es ist einer der zuverlässigsten Orte in Madagaskar dafür. Grüne Meeresschildkröten und Echte Karettschildkröten grasen Seegras und Riff wenige Meter vom Strand, in zwei bis drei Metern Wassertiefe.
+- q: Muss man tauchen können?
+  a: Nein. Maske, Schnorchel und Flossen genügen, und das Wasser ist flach. Ausrüstung kann man auf der Insel leihen. Taucher finden rund um die Insel auch etwas tiefere Plätze.
+- q: Ist der Eintritt im Ausflug enthalten?
+  a: Nicht immer. Die Gebühr für den Meerespark ist vom Bootspreis getrennt, deshalb wirken manche Ausflüge günstig. Fragen Sie bei der Buchung ausdrücklich nach.
+- q: Kann man auf Nosy Tanikely übernachten?
+  a: Nein, die Insel ist unbewohnt und Übernachtungen sind nicht erlaubt. Man wohnt auf Nosy Be oder Nosy Komba und kommt für den Tag.
+sources:
+- name: 'Lonely Planet: Meeresnationalpark Nosy Tanikely'
+  url: https://www.lonelyplanet.com/madagascar/nosy-tanikely/attractions/nosy-tanikely-marine-reserve/a/poi-sig/1436017/1331371
+- name: 'International Parks: Nosy Tanikely'
+  url: https://www.internationalparks.org/madagascar/Nosy%20Tanikely

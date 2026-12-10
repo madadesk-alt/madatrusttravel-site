@@ -1,0 +1,64 @@
+template: destination
+name: Andohahela
+title: 'Nationalpark Andohahela: Regenwald und Dornwald Seite an Seite'
+description: 'Praktischer Reiseführer für Andohahela: Regenwald von Malio, Dornwald von Ihazofotsy, Dreieckspalme von Tsimelahy, Lemuren, Anreise von Fort-Dauphin.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Dreieckspalmen in Tsimelahy'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Süden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Andohahela zum besten Preis
+verdict: Ein großer Nationalpark nordwestlich von Fort-Dauphin, der zwei gegensätzliche Welten wenige Dutzend Kilometer voneinander vereint. Im Osten bedeckt der Regenwald von Malio die Anosy-Berge. Im Westen ähnelt der Dornwald von Ihazofotsy dem tiefen Süden. Dazwischen beherbergt das Tal von Tsimelahy die Dreieckspalme, die nirgendwo sonst wild wächst. Der Regenwald ist seit 2007 Unesco-Welterbe. Man besucht einen oder mehrere Sektoren ab Fort-Dauphin, an ein oder zwei Tagen.
+likes:
+- Zwei sehr unterschiedliche Wälder in einem Park
+- Die Dreieckspalme, die es nur hier gibt
+dislikes:
+- Weit voneinander entfernte Sektoren
+- Einfache Infrastruktur, wenige Besucher
+sights:
+- name: Malio, der Regenwald
+  must: true
+  text: Baumfarne, Orchideen, Wasserfälle und Lemuren in den Anosy-Bergen.
+- name: Tsimelahy und die Dreieckspalme
+  text: Ein Übergangswald an einem Fluss, mit seinen Dreieckspalmen.
+- name: Ihazofotsy, der Dornwald
+  text: Didiereaceen, Pachypodien, Larvensifakas und Kattas.
+tips:
+- kind: bonplan
+  text: 'Wählen Sie einen Sektor pro Tag: Malio für den Regenwald, Tsimelahy und Ihazofotsy für den Trockenwald.'
+- kind: avoid
+  text: Ohne gebuchten Guide anreisen. Organisieren Sie den Besuch mit Madagascar National Parks oder einer Agentur in Fort-Dauphin.
+getting_there:
+- how: Von Fort-Dauphin
+  text: über Straße und dann Pisten, etwa 40 km bis zu den ersten Sektoren.
+- how: Richtung Berenty
+  text: die westlichen Sektoren liegen auf dem Weg nach Berenty und in den Dornwald.
+facts:
+- label: Wie viele Tage
+  value: 1-2 Tage ab Fort-Dauphin
+- label: Beste Reisezeit
+  value: Juni bis Oktober
+- label: Anreise
+  value: Straße und Piste ab Fort-Dauphin
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: Warum ist Andohahela einzigartig?
+  a: 'Es ist der einzige Park Madagaskars, der den Regenwald des Ostens und den Dornwald des Südens vereint, mit einer Übergangszone dazwischen. Die Anosy-Berge halten den Regen auf: Auf der einen Seite fällt viel Wasser, auf der anderen sehr wenig.'
+- q: Was ist die Dreieckspalme?
+  a: Eine Palme, deren Blätter an drei Seiten aus dem Stamm wachsen, was ihr von oben gesehen eine Dreiecksform gibt. Sie wächst wild nur in der Gegend von Andohahela, vor allem im Sektor Tsimelahy.
+- q: Welche Lemuren sieht man?
+  a: Der Park zählt etwa ein Dutzend Arten. Im Trockenwald Kattas und Larvensifakas, im Regenwald Braune Makis und nachtaktive Arten.
+- q: Wann ist die beste Reisezeit?
+  a: Von Juni bis Oktober, in der trockensten Jahreszeit. Die Pisten sind leichter und die Wege im Regenwald weniger rutschig.
+sources:
+- name: 'Wikipedia: Nationalpark Andohahela'
+  url: https://en.wikipedia-on-ipfs.org/wiki/Andohahela_National_Park
+- name: 'Madagascar National Parks: Andohahela'
+  url: https://parcs-madagascar.com/en/parc/andohahela-2/

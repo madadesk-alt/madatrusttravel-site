@@ -1,0 +1,64 @@
+template: destination
+name: Kap Sainte-Marie und Lavanono
+title: 'Kap Sainte-Marie: die Südspitze Madagaskars und der Strand von Lavanono'
+description: 'Praktischer Reiseführer für das Kap Sainte-Marie: Sonderreservat für Strahlenschildkröten, Klippen an der Südspitze, Surfstrand von Lavanono, Anfahrt im 4x4 über Tsihombe oder Beloha.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Klippen am Kap Sainte-Marie'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Süden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Kap Sainte-Marie zum besten Preis
+verdict: Der südlichste Punkt Madagaskars, wo der Indische Ozean auf den Kanal von Mosambik trifft. Ein Sonderreservat schützt dort Strahlenschildkröten und Spinnenschildkröten, die in einigen der höchsten Dichten der Welt vorkommen. Klippen, Wind und Dünen geben das Gefühl, am Ende der Welt zu sein. Etwa zwanzig Kilometer entfernt lockt das Dorf Lavanono Surfer mit seinen Wellen und ein paar Bungalows. Man braucht mehrere Tage im 4x4, um hierher zu kommen.
+likes:
+- Strahlenschildkröten, leicht zu beobachten
+- Das Ende der Welt, seine Klippen und sein Wind
+dislikes:
+- Lange und schwierige Sandpisten
+- Sehr wenige und einfache Unterkünfte
+sights:
+- name: Das Reservat und seine Schildkröten
+  must: true
+  text: Der Dornbusch, in dem Tausende Strahlen- und Spinnenschildkröten leben.
+- name: Die Klippen und der Leuchtturm
+  text: Die Südspitze der Insel, mit Kalkklippen, gegen die die Brandung schlägt.
+- name: Lavanono
+  text: Ein Fischerdorf und ein Surfstrand, etwa zwanzig Kilometer vom Kap.
+tips:
+- kind: bonplan
+  text: 'Übernachten Sie in Lavanono und fahren Sie früh morgens zum Kap: Das Licht ist schön und der Wind schwächer.'
+- kind: avoid
+  text: 'Diese Reise für Februar oder März planen: Die Zyklonsaison macht die Pisten schwierig.'
+getting_there:
+- how: Von Lavanono
+  text: etwa 45 Minuten Piste nach Osten bis zum Reservat.
+- how: Von Tsihombe
+  text: über die RN10 und dann die Piste, etwa 2 h 30 im 4x4.
+facts:
+- label: Wie viele Tage
+  value: 1-2 Nächte vor Ort, mehrere Tage Fahrt
+- label: Beste Reisezeit
+  value: April bis November
+- label: Anreise
+  value: Sandpiste im 4x4
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+faq:
+- q: Was sieht man am Kap Sainte-Marie?
+  a: Vor allem Strahlenschildkröten mit sternförmig gemustertem Panzer und Spinnenschildkröten, zwei vom Aussterben bedrohte Arten. Das Reservat beherbergt Tausende davon. Man sieht auch die Klippen der Südspitze, den Leuchtturm und in der Saison Wale vor der Küste.
+- q: Wie kommt man zum Kap Sainte-Marie?
+  a: 'Im 4x4 über Sandpisten. Von Tsihombe an der RN10 rechnen Sie mit etwa 2 h 30, von Lavanono mit etwa 45 Minuten. Das Kap liegt fernab von allem: Man muss es in eine mehrtägige Rundreise durch den tiefen Süden ab Fort-Dauphin oder Tuléar einbauen.'
+- q: Ist Lavanono ein guter Surfstrand?
+  a: Ja, Surfer kennen ihn für seine gleichmäßigen Wellen. Das Dorf hat ein paar einfache Bungalows. Beim Baden ist Vorsicht geboten, da Brandung und Strömungen stark sind.
+- q: Braucht man im Reservat einen Guide?
+  a: Ja. Ein Parkguide begleitet Sie ab dem kleinen Büro am Eingang des Reservats. Er hilft Ihnen, die Schildkröten zu entdecken, ohne sie zu stören.
+sources:
+- name: 'Madagascar National Parks: Kap Sainte-Marie'
+  url: https://parcs-madagascar.com/en/parc/cap-sainte-marie-2/
+- name: 'FAPBM: Sonderreservat Kap Sainte-Marie'
+  url: https://www.fapbm.org/en/aire_protegee/cap-sainte-marie-2/

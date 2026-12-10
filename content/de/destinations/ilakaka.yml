@@ -1,0 +1,64 @@
+template: destination
+name: Ilakaka
+title: 'Ilakaka: die Saphirstadt an der RN7'
+description: 'Praktischer Reiseführer für Ilakaka: eine Boomtown aus dem Saphirrausch von 1998, Steinankaufsbüros an der RN7, Sicherheitstipps, gleich neben dem Isalo.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Hauptstraße von Ilakaka'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Süden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Ilakaka zum besten Preis
+verdict: 'Ein Weiler mit einigen Dutzend Bewohnern, der nach der Entdeckung einer riesigen Saphirlagerstätte 1998 zu einer Stadt mit Zehntausenden Menschen wurde. Ilakaka zieht sich entlang der RN7, gleich westlich des Isalo-Nationalparks, mit Steinankaufsbüros, Läden und Bretterbuden. Man kommt nicht für klassischen Tourismus: Man hält an, um eine Goldgräberstadt des Saphirs zu sehen und zu verstehen, woher die Saphire kommen. Der Halt dauert ein oder zwei Stunden, mit einem Guide oder Fahrer, der sich auskennt.'
+likes:
+- Eine Stadt, die vom Saphirrausch erzählt
+- Ein einfacher Halt zwischen Isalo und Tuléar
+dislikes:
+- Eine angespannte Stimmung und unsichere Lage
+- Gefälschte oder behandelte Steine, die an Reisende verkauft werden
+sights:
+- name: Die Hauptstraße und ihre Ankaufsbüros
+  must: true
+  text: Die RN7, gesäumt von Büros, in denen Schürfer ihre Steine an Händler verkaufen.
+- name: Die Abbaustellen rund um die Stadt
+  text: Schächte und Kieswaschplätze, mit einem Guide zu besuchen.
+- name: Der benachbarte Isalo
+  text: Der Nationalpark beginnt auf der anderen Seite des Ilakaka-Flusses.
+tips:
+- kind: bonplan
+  text: Wenn Sie einen Saphir kaufen wollen, dann in einem etablierten Geschäft mit Zertifikat, nie auf der Straße.
+- kind: avoid
+  text: Allein mit sichtbarer Kamera oder nachts herumlaufen. Bleiben Sie bei Ihrem Fahrer oder einem Guide.
+getting_there:
+- how: Vom Isalo
+  text: über die RN7 nach Westen, wenige Kilometer von Ranohira.
+- how: Von Tuléar
+  text: über die RN7 nach Nordosten, über Sakaraha.
+facts:
+- label: Wie viele Tage
+  value: Ein Halt von ein oder zwei Stunden
+- label: Beste Reisezeit
+  value: April bis November
+- label: Anreise
+  value: An der RN7
+related:
+- destinations/isalo
+- destinations/zombitse
+faq:
+- q: Ist Ilakaka gefährlich?
+  a: Die Stadt hat den Ruf einer Bergbaustadt, in der Geld schnell den Besitzer wechselt und Spannungen häufig sind. Ein Halt bei Tag mit Ihrem Fahrer oder einem Guide verläuft meist problemlos. Gehen Sie nicht allein umher, nicht nachts aus und zeigen Sie keine Wertsachen.
+- q: Kann man eine Saphirmine besichtigen?
+  a: Manche Guides zeigen Schächte und Kieswaschplätze rund um die Stadt. Die Arbeitsbedingungen dort sind sehr hart. Fragen Sie immer, bevor Sie die Schürfer fotografieren.
+- q: Sollte man in Ilakaka einen Saphir kaufen?
+  a: Nur wenn Sie sich auskennen. Viele an Reisende verkaufte Steine sind Glas, synthetisch oder erhitzte Saphire, die als natürlich ausgegeben werden. Kaufen Sie lieber in einem etablierten Geschäft mit Rechnung und Zertifikat und heben Sie beides für den Zoll auf.
+- q: Wann entstand Ilakaka?
+  a: Die Lagerstätte wurde 1998 im Tal des Ilakaka-Flusses entdeckt. Der Weiler mit rund vierzig Einwohnern erlebte binnen Monaten die Ankunft Tausender Schürfer, und Mitte der 2000er-Jahre näherte sich die Bevölkerung 60.000 Menschen.
+sources:
+- name: 'Wikipedia: Ilakaka'
+  url: https://wikipedia.com/wiki/Ilakaka
+- name: 'GIA: Saphirabbau in Ilakaka-Sakaraha'
+  url: https://gia.edu/gia-news-research-sapphire-mining-ilakaka-madagascar

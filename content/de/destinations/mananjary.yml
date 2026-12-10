@@ -1,0 +1,64 @@
+template: destination
+name: Mananjary
+title: 'Mananjary: der Pangalanes-Kanal und die Südostküste'
+description: 'Praktischer Reiseführer für Mananjary: Stadt am Pangalanes-Kanal, Land der Antambahoaka und Sambatra-Fest, Anreise auf der Straße von Ranomafana und Fianarantsoa.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Pirogen auf dem Kanal in Mananjary'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Osten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Mananjary zum besten Preis
+verdict: Eine kleine Stadt an der Südostküste, an der Mündung des Mananjary, vom Pangalanes-Kanal in zwei Teile geteilt. Es ist das Land der Antambahoaka, der kleinsten Volksgruppe Madagaskars, bekannt für ihr großes Sambatra-Fest, das etwa alle sieben Jahre stattfindet. Man erreicht die Stadt auf der Straße von Ranomafana hinunter zur Küste. Mananjary dient vor allem als Start- oder Endpunkt einer Fahrt auf dem Kanal per Piroge oder Boot. Die Stadt erholt sich noch vom Zyklon Batsirai, der sie 2022 traf.
+likes:
+- Der Pangalanes-Kanal und das Leben am Wasser
+- Eine wenig touristische Stadt, ohne Inszenierung
+dislikes:
+- Ein raues Meer, kaum zum Baden geeignet
+- Einfache und wenige Unterkünfte
+sights:
+- name: Der Pangalanes-Kanal
+  must: true
+  text: Per Piroge oder Boot, zwischen Lagunen, Fischerdörfern und Ravenala-Wäldern.
+- name: Die Stadt und ihr Markt
+  text: Das Zentrum, der Hafen und der Markt, wo Fisch, Gewürze und Obst aus der Region ankommen.
+- name: Das Sambatra
+  text: Das große Beschneidungsfest der Antambahoaka, etwa alle sieben Jahre.
+tips:
+- kind: bonplan
+  text: 'Verbinden Sie Mananjary mit Ranomafana: Die Straße führt in wenigen Stunden vom Park zur Küste.'
+- kind: avoid
+  text: 'Im Ozean baden. Die Strömungen an dieser Küste sind stark: Genießen Sie lieber die Lagunen.'
+getting_there:
+- how: Von Ranomafana
+  text: über die Nationalstraße 25 zur Küste, dann nach Süden.
+- how: Von Manakara
+  text: über die Küstenstraße nach Norden oder auf dem Pangalanes-Kanal.
+facts:
+- label: Wie viele Tage
+  value: 1 bis 2 Nächte
+- label: Beste Reisezeit
+  value: September bis Dezember
+- label: Anreise
+  value: Auf der Straße von Ranomafana
+related:
+- destinations/canal-des-pangalanes
+- destinations/ranomafana
+faq:
+- q: Was ist das Sambatra?
+  a: Die große kollektive Beschneidungszeremonie der Antambahoaka, die etwa alle sieben Jahre in Mananjary stattfindet. Familien aus der ganzen Region kommen für mehrere Festwochen zusammen. Das Wort sambatra bedeutet Glück. Fällt Ihre Reise in ein Sambatra-Jahr, erkundigen Sie sich vorher nach den Daten.
+- q: Kann man von Mananjary aus den Pangalanes-Kanal befahren?
+  a: Ja. Mananjary ist einer der Start- oder Endpunkte für Kanalfahrten. Man kann einen kurzen Pirogenausflug rund um die Stadt machen oder eine mehrtägige Bootsfahrt nach Norden.
+- q: Wie kommt man nach Mananjary?
+  a: Über die Nationalstraße 25, die von Fianarantsoa und Ranomafana zur Ostküste hinunterführt. Die Stadt ist auch über die Küstenstraße mit Manakara verbunden. Es gibt einen kleinen Flughafen, aber Flüge sind selten und unregelmäßig.
+- q: Hat sich die Stadt vom Zyklon erholt?
+  a: Zyklon Batsirai traf Mananjary 2022 und zerstörte einen großen Teil der Stadt. Der Wiederaufbau schreitet voran, doch manche Gebäude und Einrichtungen sind noch beschädigt. Prüfen Sie vor der Buchung den Zustand Ihrer Unterkunft.
+sources:
+- name: 'Wikipedia: Mananjary'
+  url: https://en.wikipedia.org/wiki/Mananjary
+- name: 'Wikipedia: Antambahoaka'
+  url: https://www.wikipedia.com/wiki/Antambahoaka

@@ -1,0 +1,64 @@
+template: destination
+name: Ambohimanga
+title: 'Ambohimanga: der Königshügel, UNESCO-Welterbe'
+description: 'Praktischer Reiseführer für Ambohimanga: heiliger Hügel und frühere Königsstadt der Merina, Palast von Andrianampoinimerina, UNESCO-Welterbe, rund zwanzig Kilometer von Antananarivo.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Tor und Palast von Ambohimanga'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Das Hochland
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Ambohimanga zum besten Preis
+verdict: Ein bewaldeter Hügel etwa 24 km nordöstlich von Antananarivo, Wiege des Merina-Königreichs und heiliger Ort für die Madagassen. König Andrianampoinimerina machte ihn Ende des 18. Jahrhunderts zu seiner Hauptstadt, bevor er nach Tana zog. Man besichtigt die königliche Anlage, ihre Steintore, den Holzpalast des Königs und die Pavillons der Königinnen. Seit 2001 UNESCO-Welterbe, lässt sich Ambohimanga in einem halben Tag von der Hauptstadt aus besuchen. Eine gute Einführung in die Geschichte des Landes.
+likes:
+- Ein Eintauchen in die Geschichte des Merina-Königreichs
+- Ein einfacher Ausflug, eine Stunde von Tana
+dislikes:
+- Ohne Guide kaum Erklärungen
+- Staus beim Verlassen von Tana
+sights:
+- name: Die königliche Anlage
+  must: true
+  text: Der Holzpalast von Andrianampoinimerina, die Pavillons der Königinnen und der Zeremonienhof.
+- name: Die Steintore
+  text: Die Tore der alten Stadt, darunter eines, das mit einer großen Steinscheibe verschlossen wurde.
+- name: Der heilige Wald
+  text: Die Wälder des Hügels mit Kultstätten, die Madagassen noch heute aufsuchen.
+tips:
+- kind: bonplan
+  text: 'Nehmen Sie vor Ort einen Guide: Ohne ihn bleiben die Holzbauten und heiligen Stätten stumm.'
+- kind: avoid
+  text: Am späten Vormittag in Tana losfahren. Fahren Sie früh, um den Staus zu entgehen.
+getting_there:
+- how: Von Antananarivo
+  text: mit dem Auto, etwa 24 km nordöstlich, je nach Verkehr in einer Stunde.
+- how: Mit dem Taxi-brousse
+  text: vom nördlichen Busbahnhof in Tana, dann ein kurzer Aufstieg zu Fuß.
+facts:
+- label: Wie viele Tage
+  value: Ein halber Tag
+- label: Beste Reisezeit
+  value: Das ganze Jahr
+- label: Anreise
+  value: Mit dem Auto ab Tana
+related:
+- destinations/antananarivo
+- destinations/ampefy
+faq:
+- q: Warum ist Ambohimanga heilig?
+  a: Es ist die Wiege der Merina-Dynastie und Ruhestätte mehrerer Herrscher und Ahnen. König Andrianampoinimerina machte es zu seiner Hauptstadt und erklärte es zur spirituellen Hauptstadt des Reiches, als er nach Antananarivo zog. Madagassen kommen noch heute zum Beten und Opfern.
+- q: Wie lange dauert der Besuch?
+  a: Rechnen Sie ab Tana mit einem halben Tag einschließlich Fahrt. Die Führung durch die königliche Anlage dauert etwa eine Stunde. Ein Spaziergang im heiligen Wald braucht zwei weitere Stunden.
+- q: Gibt es Regeln zu beachten?
+  a: 'Ja. Es ist ein heiliger Ort: Sprechen Sie leise, folgen Sie den Anweisungen des Guides und berühren Sie weder Altäre noch Opfergaben. In der Anlage gelten einige Tabus; der Guide nennt sie Ihnen.'
+- q: Ambohimanga oder der Rova von Tana?
+  a: 'Beide ergänzen sich. Der Rova von Antananarivo brannte 1995 und wurde teilweise wieder aufgebaut. Ambohimanga hat seinen Holzpalast und seine bewaldete Umgebung bewahrt: Es ist die besterhaltene Stätte des Merina-Königreichs.'
+sources:
+- name: 'UNESCO: Königshügel von Ambohimanga'
+  url: https://whc.unesco.org/fr/list/950
+- name: 'Wikipedia: Ambohimanga'
+  url: https://en.wikipedia.org/wiki/Ambohimanga

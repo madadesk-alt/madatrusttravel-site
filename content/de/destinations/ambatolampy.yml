@@ -1,0 +1,64 @@
+template: destination
+name: Ambatolampy
+title: 'Ambatolampy: die Aluminiumgießereien an der RN7'
+description: 'Praktischer Reiseführer für Ambatolampy: Werkstätten für Töpfe aus recyceltem Aluminium, Manjakatompo-Wald und Ankaratra-Massiv, Halt an der RN7 zwischen Tana und Antsirabe.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Topfgießerei in Ambatolampy'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Das Hochland
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Ambatolampy zum besten Preis
+verdict: Eine kleine Hochlandstadt etwa 70 km südlich von Antananarivo an der RN7. Fast jeder Aluminiumtopf Madagaskars stammt aus ihren Gießereien, wo Altmetall geschmolzen und in Sandformen gegossen wird. Der Besuch einer Werkstatt ist der klassische Halt zwischen Tana und Antsirabe. Rundherum bieten das Ankaratra-Massiv und der Manjakatompo-Wald schöne Wanderungen in kühler Luft. Auf über 1.600 m Höhe ist Ambatolampy eine der kühlsten Städte des Landes.
+likes:
+- Zusehen, wie ein Topf in wenigen Minuten gegossen wird
+- Ein nützlicher Halt auf der langen RN7
+dislikes:
+- Heiße Werkstätten ohne Schutz für die Arbeiter
+- Kalte Nächte im Südwinter
+sights:
+- name: Die Aluminiumgießereien
+  must: true
+  text: Familienwerkstätten, die Töpfe, Löffel und kleine Figuren gießen.
+- name: Der Manjakatompo-Wald
+  text: Ein Bergwald am Fuß des Ankaratra, mit Pfaden und Wasserfällen.
+- name: Der Markt und das Land
+  text: Reisfelder, Backsteinhäuser und Markt im Herzen des Vakinankaratra.
+tips:
+- kind: bonplan
+  text: 'Kaufen Sie einen kleinen Topf oder Besteck direkt in der Werkstatt: ein nützliches, robustes und günstiges Souvenir.'
+- kind: avoid
+  text: Die Arbeiter fotografieren, ohne zu fragen. Geben Sie nach der Vorführung ein Trinkgeld.
+getting_there:
+- how: Von Antananarivo
+  text: über die RN7 nach Süden, etwa 70 km und zwei Stunden Fahrt.
+- how: Von Antsirabe
+  text: über die RN7 nach Norden, etwa anderthalb Stunden.
+facts:
+- label: Wie viele Tage
+  value: Ein Halt oder eine Nacht
+- label: Beste Reisezeit
+  value: April bis November
+- label: Anreise
+  value: An der RN7
+related:
+- destinations/antsirabe
+- destinations/antananarivo
+faq:
+- q: Wie werden die Töpfe von Ambatolampy hergestellt?
+  a: Die Arbeiter sammeln Aluminiumreste, schmelzen sie im Ofen und gießen das Metall in eine Form aus Sand, der um ein Modell gestampft wurde. In weniger als einer Minute erstarrt das Metall. Man nimmt das Stück aus der Form, entgratet und poliert es, und der Topf ist fertig.
+- q: Kann man eine Gießerei besichtigen?
+  a: Ja. Mehrere Familienwerkstätten an der RN7 empfangen Besucher für eine Vorführung. Der Besuch ist kurz und meist kostenlos, ein Trinkgeld oder ein Kauf wird aber geschätzt.
+- q: Sollte man in Ambatolampy übernachten?
+  a: 'Das ist nicht nötig: Die meisten Reisenden halten eine oder zwei Stunden zwischen Tana und Antsirabe. Eine Nacht erlaubt Wanderungen im Manjakatompo-Wald oder an den Hängen des Ankaratra.'
+- q: Ist es in Ambatolampy kalt?
+  a: Ja, vor allem von Juni bis August. Die Stadt liegt über 1.600 m hoch und die Nächte sind kühl. Nehmen Sie Fleece und warme Jacke mit.
+sources:
+- name: 'Wikipedia: Ambatolampy'
+  url: https://en.wikipedia.org/wiki/Ambatolampy
+- name: 'Madamagazine: die Aluminiumgießereien von Ambatolampy'
+  url: https://www.madamagazine.com/en/?p=1281

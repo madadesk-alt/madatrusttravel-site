@@ -1,0 +1,64 @@
+template: destination
+name: Sainte-Luce
+title: 'Sainte-Luce: Küstenwald und wilde Bucht bei Fort-Dauphin'
+description: 'Praktischer Reiseführer für Sainte-Luce (Manafiafy): Küstenwaldreservat, Halsbandmaki, Bucht, Wale in der Saison, Anfahrt über Piste von Fort-Dauphin.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Bucht von Sainte-Luce'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Süden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Sainte-Luce zum besten Preis
+verdict: Eine abgelegene Bucht nordöstlich von Fort-Dauphin, auch Manafiafy genannt, gesäumt von Stränden, Flüssen und einem der letzten intakten Küstenwälder Madagaskars. Dieser auf Sand wachsende Wald gehört zu den am stärksten bedrohten Lebensräumen der Insel. Ein kleines privates Reservat schützt dort den Halsbandmaki, der nur in dieser Region vorkommt. Zwischen Juni und November kommen Buckelwale zum Kalben in die Bucht. Man kommt für ein paar ruhige Tage, fern jeder asphaltierten Straße, bei sehr begrenzten Unterkünften.
+likes:
+- Der Küstenwald und seine Lemuren
+- Eine wilde Bucht, mit Walen in der Saison
+dislikes:
+- Eine schwierige Piste, manchmal durch Regen unterbrochen
+- Sehr wenige Unterkünfte, zu Jahresbeginn geschlossen
+sights:
+- name: Das Reservat Sainte-Luce
+  must: true
+  text: Ein Küstenwald auf Sand, mit Halsbandmakis, Mausmakis und Orchideen.
+- name: Die Flüsse und die Mangroven
+  text: Pirogenfahrten auf den Flüssen am Waldrand.
+- name: Die Bucht und die Wale
+  text: Strände, Fischerdörfer und von Juni bis November Buckelwale.
+tips:
+- kind: bonplan
+  text: 'Kommen Sie zwischen Juni und November: Dann verbinden Sie den Wald mit den Walen in der Bucht.'
+- kind: avoid
+  text: 'Die Reise für den Jahresbeginn planen: Die Piste kann überflutet und die Unterkunft geschlossen sein.'
+getting_there:
+- how: Von Fort-Dauphin
+  text: über die Piste nach Nordosten, je nach Straßenzustand mehrere Stunden im 4x4.
+- how: In der Regenzeit
+  text: kann die Piste unterbrochen sein; erkundigen Sie sich vor der Abfahrt.
+facts:
+- label: Wie viele Tage
+  value: 2 bis 3 Nächte
+- label: Beste Reisezeit
+  value: Juni bis November
+- label: Anreise
+  value: Piste im 4x4 von Fort-Dauphin
+related:
+- destinations/fort-dauphin
+- destinations/andohahela
+faq:
+- q: Was ist ein Küstenwald?
+  a: Ein Feuchtwald, der direkt auf Sand wächst, gleich hinter dem Strand. In Madagaskar ist nur sehr wenig davon übrig, weil er gerodet und rund um Fort-Dauphin durch den Abbau titanreicher Sande bedroht wurde. Dabei beherbergt er auf winziger Fläche einen großen Teil der Pflanzen der Insel.
+- q: Welche Lemuren sieht man in Sainte-Luce?
+  a: Den Halsbandmaki, eine Art, die nur im Südosten vorkommt, und mehrere nachtaktive Lemuren, darunter einen nach Sainte-Luce benannten Mausmaki. Bei einer Nachtwanderung mit Guide sieht man mehr.
+- q: Wann sieht man die Wale?
+  a: Buckelwale kommen von Juni bis November in die Bucht, um zu kalben und ihre Jungen aufzuziehen. Oft sieht man sie vom Strand aus.
+- q: Wie kommt man nach Sainte-Luce?
+  a: Über eine Piste von Fort-Dauphin nach Nordosten. Die Fahrt dauert mehrere Stunden im 4x4 und kann nach starkem Regen unmöglich werden. Organisieren Sie sie mit Ihrer Unterkunft oder einer Agentur in Fort-Dauphin.
+sources:
+- name: 'Wikipedia: Reservat Sainte-Luce'
+  url: https://en.wikipedia.org/wiki/Sainte_Luce_Reserve
+- name: 'SafariBookings: Reservat Sainte-Luce'
+  url: https://www.safaribookings.com/sainte-luce?_menu&_dir
