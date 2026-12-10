@@ -1,0 +1,180 @@
+# Interface text: zh (简体中文)
+skip: "跳到正文"
+language: "语言"
+menu: "主菜单"
+breadcrumb: "导航路径"
+edition: "版本"
+verified_tagline: "实地核实的信息"
+nav:
+- key: "preparer"
+  label: "行前准备"
+- key: "destinations"
+  label: "目的地"
+- key: "envies"
+  label: "旅行灵感"
+- key: "itineraires"
+  label: "推荐路线"
+- key: "sur-place"
+  label: "当地实用"
+- key: "bons-plans"
+  label: "省钱窍门"
+cta_short: "免费报价"
+cta_long: "申请报价"
+cta_band_title: "您的旅行，谈出最优价格"
+cta_band_text: "花2分钟告诉我们您的旅行计划，由我们替您联系旅行社。"
+search_label: "搜索指南"
+search_button: "搜索"
+verified_on: "核实于"
+verified_on_by: "实地核实日期"
+favourite: "推荐"
+favourite_editors: "编辑推荐"
+photo_todo: "照片准备中"
+our_view: "我们的看法："
+our_view_title: "我们的看法。"
+we_like: "喜欢之处"
+we_like_less: "不足之处"
+must_see: "必看"
+see_do: "看点与体验"
+when_to_go: "何时去"
+calendar_warning: "海洋动物的季节每年不同，各来源说法也不一，请向旅行社确认。"
+months:
+- "1"
+- "2"
+- "3"
+- "4"
+- "5"
+- "6"
+- "7"
+- "8"
+- "9"
+- "10"
+- "11"
+- "12"
+months_full:
+- "1月"
+- "2月"
+- "3月"
+- "4月"
+- "5月"
+- "6月"
+- "7月"
+- "8月"
+- "9月"
+- "10月"
+- "11月"
+- "12月"
+cal_levels:
+  0: "不推荐"
+  1: "可以"
+  2: "最佳"
+cal_legend: "深色：最佳 · 浅色：可以 · 空白：不推荐"
+addresses: "住宿与餐饮"
+price_legend: "$ 经济 · $$ 中档 · $$$ 高档。均为我们或合作旅行社实际体验过的地方，从不收取刊登费。"
+getting_there: "交通方式"
+practical_info: "实用信息"
+faq: "常见问题"
+tips:
+  bonplan: "省钱窍门"
+  avoid: "注意"
+  fady: "法迪（当地禁忌）"
+service_kicker: "我们的服务"
+service_title: "我们比较、我们议价，您只管出行"
+service_steps:
+- title: "告诉我们您的需求"
+  text: "日期、人数、想法、预算。免费，无任何义务。"
+- title: "我们询价"
+  text: "我们向多家持证的当地旅行社索取报价。"
+- title: "我们议价"
+  text: "我们比较价格和内容，替您议价。"
+- title: "您来选择"
+  text: "您收到最优方案，直接向旅行社预订和付款。"
+legal_long: "MadaTrust Travel 是一项对旅行者免费的推荐服务。我们不是旅行的组织者。旅行由您选择的持证旅行社销售、开票和执行，并由其承担责任。"
+legal_short: "MadaTrust Travel 为您推荐持证的当地旅行社。旅行由您选择的旅行社销售、开票和组织。"
+reviews_placeholder: "经过核实的旅行者评价将在首批行程结束后在此发布。"
+quote_text: "我们向多家持证旅行社询价、议价，并把最优方案发给您。完全免费。"
+form:
+  response_time: "48小时内回复。"
+  required_note: "只有姓名和邮箱是必填项。其他信息能帮助旅行社给出更准确的报价。"
+  dates: "出行日期"
+  dates_ph: "例如：8月10日至20日"
+  travellers: "人数"
+  budget: "人均预算"
+  budget_ph: "例如：1,650美元"
+  wishes: "想做的事"
+  wishes_ph: "海滩、潜水、岛屿……"
+  email: "电子邮箱"
+  email_ph: "you@example.com"
+  submit: "获取最优方案"
+  soon: "报价表单即将上线。"
+  name: "姓名"
+  phone: "电话或WhatsApp（选填）"
+  country: "居住国家（选填）"
+  destination: "想去的地方"
+  destination_ph: "例如：诺西贝、7号国道、钦吉……"
+  length: "行程天数"
+  length_ph: "例如：15天"
+  privacy_link: "我们如何使用您的信息"
+  consent: "我同意我的信息被用于准备报价，并提供给受询的持证当地旅行社。"
+  noscript: "请启用JavaScript以提交表单，或直接给我们发邮件。"
+  error_title: "您的请求未能发送"
+  error_1: "请检查邮箱地址并勾选同意框，然后重试。"
+  error_2: "您的网络在短时间内提交次数过多，请一小时后重试。"
+  error_3: "技术问题导致发送失败，请几分钟后重试。"
+  privacy_title: "个人信息"
+  privacy_text: "您填写的信息仅用于准备报价，只提供给为您的行程而询价的旅行社，绝不出售。"
+footer_about: "马达加斯加实用指南，以及与持证当地旅行社议价的报价服务。"
+footer_cols:
+  - title: 行前准备
+    items:
+    - label: 签证
+      page: preparer/visa
+    - label: 健康
+      page: preparer/sante
+    - label: 季节
+      page: preparer/meilleure-saison
+    - label: 预算
+      page: preparer/budget
+    - label: 货币
+      page: preparer/argent
+    - label: 交通
+      page: preparer/transports
+    - label: 安全
+      page: preparer/securite
+    - label: 行李
+      page: preparer/valise
+  - title: 实用信息
+    items:
+    - label: 当地实用
+      page: sur-place
+    - label: 省钱窍门
+      page: bons-plans
+    - label: 旅行灵感
+      page: envies
+  - title: 关于我们
+    items:
+    - label: 关于我们
+      page: a-propos
+    - label: 联系我们
+      page: contact
+    - label: 法律声明
+      page: mentions-legales
+    - label: 隐私
+      page: confidentialite
+colon: "："
+important: "重要"
+sources: "资料来源"
+sources_note: "信息核实于所示日期。规定可能变化，出发前请务必查阅官方来源。"
+key_points: "要点"
+read_also: "延伸阅读"
+itin:
+  day: "第{n}天"
+  night: "住宿："
+  day_by_day: "每日行程"
+  see: "查看路线"
+  quote_text: "针对这条路线，我们按您的日期和预算向多家持证旅行社询价、议价，并把最优方案发给您。完全免费。"
+  disclaimer: "此路线仅供参考。行车时间、国内航班和土路状况随季节变化。您选择的旅行社会进行调整，并在预订前确认每一段行程。"
+price_note: "价格为参考区间，并非确切报价，会因旅行社和季节而异。"
+hero_service: "免费报价：我们比较持证的当地旅行社，替您议价。"
+cta_dest: "获取{name}的报价"
+updated_text: "更新于2026年12月"
+owner_tip_title: "团队小贴士"
