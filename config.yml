@@ -21,6 +21,12 @@ languages:
     name: Deutsch
   - code: ja
     name: 日本語
+  - code: zh
+    name: 中文
+  - code: ru
+    name: Русский
+  - code: ar
+    name: العربية
 
 # Section avis voyageurs sur l'accueil : passer à true après les premiers avis vérifiés.
 show_reviews: false
@@ -51,6 +57,9 @@ promo:
     es: "Destacado"
     de: "Im Fokus"
     ja: "注目の記事"
+    zh: "精选"
+    ru: "Рекомендуем"
+    ar: "مختارات"
   text:
     fr: "Partir pour les fêtes ? Où aller à Madagascar en décembre et janvier"
     en: "Travelling over the holidays? Where to go in Madagascar in December and January"
@@ -58,6 +67,9 @@ promo:
     es: "¿Viaja en las fiestas? Adónde ir en Madagascar en diciembre y enero"
     de: "Über die Feiertage unterwegs? Wohin auf Madagaskar im Dezember und Januar"
     ja: "年末年始の旅行に：12月・1月のマダガスカル、おすすめの行き先"
+    zh: "假期出游？12月和1月去马达加斯加哪里玩"
+    ru: "Едете на праздники? Куда отправиться на Мадагаскаре в декабре и январе"
+    ar: "مسافر في العطلات؟ إلى أين تذهب في مدغشقر في ديسمبر ويناير"
   cta:
     fr: "Lire l'article"
     en: "Read the guide"
@@ -65,3 +77,6 @@ promo:
     es: "Leer la guía"
     de: "Zum Ratgeber"
     ja: "記事を読む"
+    zh: "阅读指南"
+    ru: "Читать"
+    ar: "اقرأ الدليل"

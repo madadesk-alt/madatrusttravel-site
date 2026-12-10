@@ -153,7 +153,7 @@ def main() -> None:
     root_t = {c: load_yaml(ROOT / "i18n" / f"{c}.yml") for c in codes}
     root_html = env.get_template("root.html").render(root_pages=root_pages, root_t=root_t, link=link)
     (OUT / "index.html").write_text(root_html, encoding="utf-8")
-    (OUT / "index.md").write_text(html2md.convert(root_html, config["site_url"].rstrip("/"), "/", "MadaTrust Travel", "Practical travel guide to Madagascar in six languages"), encoding="utf-8")
+    (OUT / "index.md").write_text(html2md.convert(root_html, config["site_url"].rstrip("/"), "/", "MadaTrust Travel", "Practical travel guide to Madagascar in nine languages"), encoding="utf-8")
 
     # Index de recherche par langue (champ de recherche de l'accueil)
     import json as _json
