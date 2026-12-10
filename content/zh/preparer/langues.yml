@@ -1,0 +1,64 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 说什么语言？
+title: 在马达加斯加说什么语言：马达加斯加语、法语、英语
+description: 马达加斯加语处处通行，法语在城市和旅游业中使用，英语主要在诺西贝和导游中通用：在马达加斯加让别人听懂您需要知道的事。
+intro: 从岛的这头到那头，所有马达加斯加人都说同一种语言，马达加斯加语，只是有地方口音和方言词。法语仍然很常见，这是殖民时期和学校教育留下的，但在乡下远不如城里普遍。英语在旅游业中越来越多。
+facts_title: 要点
+facts:
+- label: 国语
+  value: 马达加斯加语，人人都说
+- label: 官方语言
+  value: 马达加斯加语和法语
+- label: 法语
+  value: 在城市、酒店和导游中通用
+- label: 英语
+  value: 主要在诺西贝、大酒店和部分导游中使用
+sections:
+- heading: 马达加斯加语，所有人的语言
+  photo: culture/kabary
+  caption: 卡巴里（kabary）表演中的演讲者，卡巴里是马达加斯加语的演说艺术。
+  paragraphs:
+  - 马达加斯加语属于南岛语系，和印尼语、他加禄语同属一族：这是一千多年前从东南亚来到这里的最早居民留下的印记。从十九世纪初起用拉丁字母书写，除了几个被吞掉的词尾元音，基本上怎么写就怎么读。
+  - 标准语来自高原梅里纳人的口语。海岸地区方言差别很大，但大家都能互相听懂。
+- heading: 法语，主要在城里
+  paragraphs:
+  - 法语与马达加斯加语同为官方语言。在政府部门、报纸、酒店、餐馆和导游中都能听到。在塔那那利佛，很多人法语说得很好。在乡下，没怎么上过学的成年人几乎听不懂：这时一个手势、一个微笑和几句马达加斯加语就够了。
+  - 说话慢一点，用简单的句子，不要提高嗓门。马达加斯加人常常太有礼貌，不好意思说没听懂：换个说法确认一下。
+- heading: 英语呢？
+  paragraphs:
+  - 英语在2007年至2010年间曾是官方语言，但至今仍不普及。在大酒店、诺西贝以及许多公园导游中能说英语，他们接待来自世界各地的旅行者。如果您不会法语，预订时请要求英语导游。
+- heading: 打开门的几个词
+  bullets:
+  - Salama：你好。
+  - Manao ahoana：你好，最近怎么样。
+  - Misaotra：谢谢。Misaotra betsaka：非常感谢。
+  - Azafady：请，对不起。
+  - Tsara be：很好，很好吃。
+  - Veloma：再见。
+tips:
+- kind: bonplan
+  text: 到达前学会说“misaotra”和“azafady”。带着微笑说出来，迎接您的态度会完全不同。
+- kind: avoid
+  text: 把沉默当成同意。如果对方点头却不回答，请换个方式再问一次。
+faq:
+- q: 马达加斯加说法语吗？
+  a: 说，在城市、酒店、餐馆和导游中通用。在乡下少得多。法语与马达加斯加语同为官方语言。
+- q: 在马达加斯加说英语能旅行吗？
+  a: 可以，跟着英语导游、住旅游酒店都没问题。日常生活中说英语的人仍然很少。
+- q: 马达加斯加语“谢谢”怎么说？
+  a: “Misaotra”，读音大致是“米扫特”。“Misaotra betsaka”意思是非常感谢。
+sources:
+- name: 维基百科：马达加斯加语（法语）
+  url: https://fr.wikipedia.org/wiki/Malgache
+- name: 维基百科：马达加斯加的语言（法语）
+  url: https://fr.wikipedia.org/wiki/Langues_%C3%A0_Madagascar
+related:
+- preparer/mots-malgaches
+- preparer/chauffeur-guide
+- culture/peuples

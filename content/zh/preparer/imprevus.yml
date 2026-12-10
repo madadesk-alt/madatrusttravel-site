@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 罢工、停电、短缺
+title: 马达加斯加的意外情况：示威、停电、燃油短缺
+description: 示威、轮流停电、停水、燃油短缺、取款机没钱：在马达加斯加遇到意外时如何继续旅行，以及如何提前准备。
+intro: 在马达加斯加，安排得井井有条的行程，也可能因为与天气无关的原因被打乱：持续一整晚的停电、没有柴油的加油站、堵住塔那市中心的示威。这些都不会让旅行停下来。只需留出余地，做些储备。
+facts_title: 要点
+facts:
+- label: 电力
+  value: 大城市经常轮流停电
+- label: 水
+  value: 塔那经常停水，酒店通常有储水
+- label: 示威
+  value: 远离
+- label: 随身必备
+  value: 现金、充满电的电池、一天的余地
+sections:
+- heading: 示威与政治局势
+  photo: destinations/tamatave
+  caption: 塔马塔夫，受轮流停电影响的大城市之一。
+  paragraphs:
+  - 2025年9月底，因停水停电引发的不满而起的示威导致了政权更迭。塔那和各省已恢复平静，但仍可能出现集会，尤其在周年纪念日前后。
+  - 远离任何集会，即使是和平的，并听从酒店或导游的建议。示威通常集中在塔那那利佛市中心的五月十三日广场一带：绕一下路往往就够了。
+- heading: 轮流停电和停水
+  paragraphs:
+  - 国家水电公司Jirama经常在塔那那利佛、塔马塔夫或迪耶戈-苏亚雷斯实行几个小时的轮流停电。2026年情况有所改善，但停电仍在继续，尤其在水库缺水的旱季。
+  - 好酒店有发电机和储水，小旅馆不一定有。把头灯放在手边，一有电就给所有设备充电，某天晚上洗到冷水澡也别惊讶。
+- heading: 燃油与交通
+  paragraphs:
+  - 加油站有时会没油，通常持续几天。这时丛林出租车班次变少，票价上涨。有司机的话，问题会提前解决：他熟悉可靠的加油站，能加油时就加满。
+  - 罢工有时会影响交通或政府部门。通常会在当地报纸上提前公布。旅行社或酒店会通知您。
+- heading: 钱和取款机
+  paragraphs:
+  - 停电或网络中断时，取款机和刷卡机都会停用。出了大城市本来就少。身上始终带够两三天用的现金，分放在几个口袋和包里。
+tips:
+- kind: bonplan
+  text: 每天早上看看《马达加斯加快报》（L'Express de Madagascar）或《马达加斯加午报》（Midi Madagasikara）的标题：两分钟就知道有没有示威、罢工或停电通知。
+- kind: avoid
+  text: 在国际航班前一天安排长途车程。一个路障、一次缺油或一场堵车就足以打乱一切。
+faq:
+- q: 2025年示威之后去马达加斯加旅行安全吗？
+  a: 据法国政府称，塔那和各省已恢复平静；建议随时关注信息并避开集会。旅游线路运行正常。
+- q: 停电频繁吗？
+  a: 是的，大城市会轮流停电几个小时。好酒店有发电机。请带上头灯和充电宝。
+- q: 遇到燃油短缺怎么办？
+  a: 有司机的话交给他安排：他熟悉加油站。坐丛林出租车的话，要做好班次更少、票价更贵的准备，并预留一天。
+sources:
+- name: L'Express de Madagascar（经AllAfrica）：Jirama启动多项工程（2026年11月）
+  url: https://fr.allafrica.com/stories/202611070094.html
+- name: 法国外交部：马达加斯加旅行建议（安全形势）
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/securite
+- preparer/argent
+- preparer/hotels
+- preparer/cyclone

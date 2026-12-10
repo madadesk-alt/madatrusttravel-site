@@ -1,0 +1,62 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 购买香草
+title: 在马达加斯加买香草：品质、价格、保存和海关
+description: 如何辨别优质的马达加斯加香草荚，在哪里买，价格暴跌后要花多少钱，如何保存和带回家。
+intro: 马达加斯加出产全世界大部分香草，随处可见：市场里、酒店商店里、萨瓦地区的路边。但香草荚品质参差不齐。掌握几个简单的方法，就能以合适的价格带回柔软、芳香的香草。
+facts_title: 要点
+facts:
+- label: 在哪里买
+  value: 在萨瓦地区找合作社和加工商；其他地方去正规商店
+- label: 好的香草荚
+  value: 柔软、有光泽、深褐色、香气浓郁
+- label: 价格
+  value: 2024年以来大幅下跌
+- label: 海关
+  value: 个人自用，标明限额2公斤
+sections:
+- heading: 辨别好香草
+  photo: destinations/sambava
+  caption: 萨瓦地区的桑巴瓦，香草之乡。
+  paragraphs:
+  - 好的黑香草荚（烹饪用的等级）很柔软：能弯曲不断，可以绕在手指上。颜色深褐近黑，略带油润光泽，长14到20厘米。一打开包装就能闻到香味。
+  - 要当心干燥易断、发红、没有香味的香草荚：它们已经陈了，或晒得太干。反过来，太湿太黏的香草在行李箱里可能发霉。表面细小的白色结晶叫“霜”，是香兰素：这是好兆头，别和毛茸茸的霉混淆。
+- heading: 在哪里买
+  paragraphs:
+  - 在桑巴瓦、安塔拉哈和安达帕一带的萨瓦地区，可以直接从合作社和加工商那里买，常常还能看到香草在阳光下晾晒。那里的品质最好，也有最多的钱回到种植者手中。
+  - 在其他地方，到正规商店、精品食品店或合作社购买密封、真空包装或玻璃管装的香草。在旅游市场上，付钱前先打开包装摸一摸。
+- heading: 价格
+  paragraphs:
+  - 经过多年的高价，香草价格自2024年起大幅下跌。2026年6月，政府以每公斤约14万阿里亚里的价格从经营者手中回购黑香草。旅游商店的零售价仍然高得多，这很正常：分拣、包装、中间环节都要成本。
+  - 买之前比较两三家。价格很低往往意味着香草荚干或短。价格很高也不保证品质：看柔软度和香气来判断。
+- heading: 保存与带回家
+  paragraphs:
+  - 把香草放在玻璃瓶或真空袋里，置于阴凉避光处，千万别放冰箱，那样会变干变硬。保存得当，香气可以保持一年以上。
+  - 在海关，合理数量的香草可以顺利通过。一份官方文件规定每人限2公斤。保留好发票。
+tips:
+- kind: bonplan
+  text: 在萨瓦地区，请求参观加工作坊：您会明白香草为什么要花几个月的功夫，还能直接从生产者手里买。
+- kind: avoid
+  text: 在游客很多的市场上，不摸不闻就买散装香草荚。
+faq:
+- q: 怎样辨别好的香草荚？
+  a: 柔软、深褐色、有光泽、长14到20厘米、香气浓郁。避开干燥、发红、易断的香草荚。
+- q: 在马达加斯加哪里能买到最好的香草？
+  a: 在桑巴瓦、安塔拉哈和安达帕一带的萨瓦地区，从合作社和加工商处买。在其他地方，去正规商店买密封包装的。
+- q: 香草怎样保存？
+  a: 放在玻璃瓶或真空袋里，置于阴凉避光处，不要放冰箱。
+sources:
+- name: L'Express de Madagascar：政府计划回购六百吨香草（2026年6月，法语）
+  url: https://www.lexpress.mg/2026/06/produits-dexportation-letat-prevoit-le.html
+- name: 马达加斯加民航（经国际民航组织）：旅客携带限额（香草、植物产品）
+  url: https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf
+related:
+- destinations/sambava
+- preparer/rapporter-douane
+- preparer/souvenirs
+- nature/orchidees

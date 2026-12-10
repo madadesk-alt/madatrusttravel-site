@@ -1,0 +1,63 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 给孩子东西吗？
+title: 糖果、笔、钱：在马达加斯加该给孩子东西吗？
+description: 为什么在马达加斯加应避免给孩子发糖果、笔或钱，以及换种方式帮助：学校、卫生站、在当地消费、可靠的公益组织。
+intro: “瓦扎哈！糖！笔！”在很多村庄，孩子们一看到游客的车就跑过来。想给他们点东西，是慷慨而自然的冲动。但这样做弊大于利。还有其他更有用、也尊重家庭的帮助方式。
+facts_title: 要点
+facts:
+- label: 避免
+  value: 直接给孩子糖果、笔、钱
+- label: 原因
+  value: 乞讨、逃学、没有牙医的蛀牙
+- label: 更好的做法
+  value: 通过学校、家长或可靠的公益组织
+- label: 最简单的做法
+  value: 在当地购买，付公道的价钱
+sections:
+- heading: 为什么要避免
+  photo: preparer/meilleure-saison
+  caption: 稻田里的农民：大多数家庭靠土地为生。
+  paragraphs:
+  - 每次有车经过就能拿到糖或硬币的孩子，很快就学会伸手有好处。有些孩子不去上学，守在路边等游客。跑得不够快的小孩子两手空空，大孩子有时为抛出来的东西打架。
+  - 糖果还是真正的健康问题：乡下几乎没有牙医，蛀牙很难治。笔常常被转卖。至于家长，看到陌生人给自己孩子东西，好像他们照顾不了孩子，可能会感到屈辱。
+- heading: 真正有帮助的
+  paragraphs:
+  - 如果想捐学习用品，请和导游一起送到校长或老师那里。他们会分给需要的孩子，不会引起哄抢。基层卫生站常缺小器材：买之前先问问什么有用。
+  - 最有效的做法也是最简单的：把钱花在这个国家，花在劳动的人身上。在hotely吃一顿饭、请一位本地导游、从手艺人手里买一只篮子、按约定价格在民宿住一晚，都能养活整个家庭。
+  bullets:
+  - 通过导游向学校或卫生站捐赠。
+  - 按公道价格支付服务和商品。
+  - 支持您了解其工作的本地公益组织。
+  - 花时间一起玩、聊天、相视一笑：这不花钱。
+- heading: 在当地怎样应对
+  paragraphs:
+  - 孩子向您要东西时，一个微笑、一句“salama”（你好）和一句“tsy misy”（没有了）就够了。他们几乎从不纠缠。征得同意后，可以把刚给他们拍的照片给他们看：这常常会引来一阵大笑。
+  - 如果有孩子提出帮您拿包或带路，而您接受了，就像对待成年人一样为这个小服务付钱；但如果是上课时间，请委婉谢绝。
+tips:
+- kind: bonplan
+  text: 问问导游沿途有没有学校或卫生站。他知道缺什么，也可以陪您去。
+- kind: avoid
+  text: 从车窗往外扔糖果或硬币。
+faq:
+- q: 在马达加斯加应该给孩子糖果吗？
+  a: 不应该。这会助长乞讨，让一些孩子离开学校，还会在没有牙医的地区损害牙齿。最好通过学校或家长。
+- q: 怎样帮助马达加斯加的孩子？
+  a: 通过导游向学校或卫生站捐赠物品，在当地按公道价格购买，或支持可靠的公益组织。
+- q: 孩子要礼物时该怎么回答？
+  a: 一个微笑，一句“salama”，再说“tsy misy”，没有了。他们几乎从不纠缠。
+sources:
+- name: 联合国儿童基金会马达加斯加：教育
+  url: https://www.unicef.org/madagascar/education
+- name: 维基百科：负责任旅游（法语）
+  url: https://fr.wikipedia.org/wiki/Tourisme_responsable
+related:
+- preparer/pauvrete
+- preparer/volontariat
+- preparer/photographier
+- preparer/pourboires-marchandage

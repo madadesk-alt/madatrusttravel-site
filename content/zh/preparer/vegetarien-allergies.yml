@@ -1,0 +1,63 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 素食或过敏者
+title: 在马达加斯加吃素、无麸质饮食或有过敏怎么办
+description: 马达加斯加的饮食以米饭为中心：对无麸质饮食是好消息，对素食者是挑战。该点哪些菜、要避开哪些坑，以及有用的马达加斯加语。
+intro: 在马达加斯加，人们一天吃三顿米饭，配一道叫laoka的菜。这道菜里常常有肉，即使看不见。吃素仍然可行，无麸质甚至相当容易，有过敏的话主要要提防花生。
+facts_title: 要点
+facts:
+- label: 每餐的基础
+  value: 米饭，天然不含麸质
+- label: 素食菜肴
+  value: 绿叶菜、豆子、蔬菜、腌菜，点菜时说不要肉
+- label: 要注意的过敏原
+  value: 花生，酱汁里很常见
+- label: 要说
+  value: “Tsy misy hena”，不要肉
+sections:
+- heading: 吃素：可以，说几句话就行
+  photo: img/marche-legumes
+  caption: 市场摊位上的蔬菜、大蒜、生姜和香料。
+  paragraphs:
+  - 最有名的菜罗马扎瓦（romazava）是用绿叶菜煮的汤，几乎总是加瘤牛肉一起炖。四季豆（tsaramaso）和班巴拉豆（voanjobory）也常和猪肉同煮。有菜，也有肉。
+  - 点菜时说“tsy misy hena”，不要肉，并说明能不能吃鱼。小饭馆和餐厅很乐意做清炒绿叶菜、蔬菜、叫lasary的腌菜或煎蛋。在面向游客的酒店，菜单上几乎总有素菜。
+  - 在大城市以外吃纯素就难了：黄油、鸡蛋和炼乳无处不在，连咖啡里都有。塔那那利佛、诺西贝和迪耶戈-苏亚雷斯有几家素食和纯素餐厅。
+- heading: 无麸质：米饭来帮忙
+  paragraphs:
+  - 马达加斯加饮食以米饭为基础，很多小点心也是米做的，比如清晨售卖的米粉小饼mofo gasy。米饭配不带酱汁的菜，很少出问题。
+  - 要当心面包和糕点（殖民时期起就很普遍）、中式菜肴如炒面（mi sao）和中式汤面里的酱油，以及油炸面食。如果有乳糜泻，准备一张用法语说明饮食要求的卡片会很有帮助。
+- heading: 过敏：首先是花生
+  paragraphs:
+  - 花生在马达加斯加语里叫voanjo，到处都有：酱汁、烤串、烧烤，还有koba这样用米、香蕉和花生做的糕点。如果严重过敏，每顿饭都要说明，随身带急救药，尽量在酒店餐厅吃饭，那里更能理解您的要求。
+  - 在海边，海鲜和鱼是很多菜的基础。厨房很小，所有东西都用同一套厨具：交叉接触的风险始终存在。
+  bullets:
+  - Tsy misy hena：不要肉。
+  - Tsy misy voanjo：不要花生。
+  - Tsy misy trondro：不要鱼。
+  - Misaotra：谢谢。
+tips:
+- kind: bonplan
+  text: 打印一张用法语和马达加斯加语写明饮食要求或过敏的小卡片，点菜时出示。
+- kind: avoid
+  text: 以为蔬菜菜肴就是素的。一定要问清楚是怎么做的。
+faq:
+- q: 在马达加斯加能吃素吗？
+  a: 可以，稍加注意即可。很多蔬菜菜肴是和肉一起做的，但只要说“tsy misy hena”，不要肉就行。旅游酒店几乎总有素菜。
+- q: 马达加斯加饮食是无麸质的吗？
+  a: 以米饭为基础，这很有帮助。避开面包、油炸面食和加酱油的菜。
+- q: 马达加斯加语怎么说“不要花生”？
+  a: “Tsy misy voanjo”。如果严重过敏，每顿饭都重复说明，并随身带急救药。
+sources:
+- name: 维基百科：马达加斯加饮食（法语）
+  url: https://fr.wikipedia.org/wiki/Cuisine_malgache
+- name: HappyCow：马达加斯加的素食和纯素餐厅
+  url: https://www.happycow.net/africa/madagascar/
+related:
+- culture/cuisine
+- preparer/gargotes
+- preparer/mots-malgaches

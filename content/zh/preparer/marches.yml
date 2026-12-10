@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 马达加斯加的市场
+title: 马达加斯加的市场：阿纳拉凯利、安德拉武阿汉吉、拉迪格和外省市场
+description: 塔那那利佛和外省的大市场：能买到什么，什么时候去，怎样讲价，以及怎样看好自己的东西。
+intro: 马达加斯加的市场就是城中之城：卖蔬菜、大米和鱼干的摊位，堆成山的衣服，铁匠，卖传统草药的小贩，到处都是遮阳伞。这里是感受这个国家、顺便购物的最好地方之一。
+facts_title: 要点
+facts:
+- label: 在塔那买手工艺品
+  value: 去机场路上的拉迪格市场
+- label: 感受气氛
+  value: 塔那市中心的阿纳拉凯利
+- label: 最大的市场
+  value: 市中心以北的安德拉武阿汉吉
+- label: 要提防
+  value: 人群中的扒手
+sections:
+- heading: 在塔那那利佛
+  photo: img/marche-parasols
+  caption: 俯瞰撑满彩色遮阳伞的市场街道。
+  paragraphs:
+  - 阿纳拉凯利位于下城中心，是塔那最热闹的市场。瓦顶的市场亭和周边街道卖水果、蔬菜、香料、衣服和日用品。它占据了昔日佐马（Zoma）的部分地盘，那个让这座城市出名的星期五大集市。
+  - 市中心以北的安德拉武阿汉吉面积巨大，游客较少：布料、编织品、五金、零配件，还有一片手工艺品区。去机场路上的拉迪格市场聚集了几十个手工艺品摊：拉菲草、刺绣、木雕、石头、香料。这里是买纪念品的方便去处，尤其是最后一天。
+- heading: 外省的市场
+  paragraphs:
+  - 每个城镇都有自己的大市场，赶集日会吸引周边村民。安齐拉贝的星期六集市Asabotsy是高原最热闹的集市之一。在安巴拉瓦，全国最大的瘤牛市场每周都聚集从南方赶着牛群前来的牧人。
+  - 在海边，鱼市在清晨独木舟归来时开张。安布西特拉和菲亚纳兰楚阿的市场里，农产品和高原手工艺品混在一起。
+- heading: 讲价与付款
+  paragraphs:
+  - 在手工艺品市场要讲价，笑着讲。问价，还一个低一点的价，找到双方都能接受的数字。在食品市场，价格一般是固定的，常常对谁都一样。
+  - 用阿里亚里小面额钞票付款，把钱分放在几个口袋里。卖家找不开大钞时，会去邻摊换零钱。
+- heading: 看好自己的东西
+  paragraphs:
+  - 市场人多，扒手也在那里活动。把护照和贵重物品留在酒店，包背在身前，只拿出需要的钱。相机很显眼：给摊主拍照前先征得同意。
+tips:
+- kind: bonplan
+  text: 早上七八点去市场：天气凉快，东西新鲜，摊主也有空聊天。
+- kind: avoid
+  text: 背着敞开的包、把手机放在后裤兜、所有钞票放在一个钱包里去逛市场。
+faq:
+- q: 塔那那利佛最好的手工艺品市场是哪个？
+  a: 去机场路上的拉迪格市场，聚集了几十个手工艺品摊。安德拉武阿汉吉也有一片游客较少的手工艺品区。
+- q: 佐马还存在吗？
+  a: 阿纳拉凯利的星期五大集市已经大大缩小。但这个街区每天依然是非常热闹的市场。
+- q: 在市场要讲价吗？
+  a: 手工艺品市场要，笑着讲。食品市场的价格一般是固定的。
+sources:
+- name: 维基百科：塔那那利佛的街区和市场阿纳拉凯利（法语）
+  url: https://fr.wikipedia.org/wiki/Analakely
+- name: 法国外交部：马达加斯加旅行建议（人多场所的扒窃）
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- destinations/antananarivo
+- preparer/pourboires-marchandage
+- preparer/souvenirs
+- culture/zebu

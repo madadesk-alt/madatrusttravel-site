@@ -1,0 +1,63 @@
+template: article
+name: 住在当地人家
+title: 在马达加斯加住民宿：村庄寄宿和社区旅游
+description: 在马达加斯加去哪里、怎样住进当地人家，乡村房屋里是什么样子，该付多少钱，以及需要知道的礼节。
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+intro: 住进一户人家，分享晚饭的米饭，在高原村庄里被鸡鸣叫醒：在马达加斯加可以做到，这样的夜晚常常是旅途中最难忘的记忆。条件简朴，待客热情。
+facts_title: 要点
+facts:
+- label: 在哪里
+  value: 主要在高原村庄和国家公园周边
+- label: 怎样安排
+  value: 通过当地导游、旅行社或村里的协会
+- label: 条件
+  value: 简朴：用桶冲澡、屋外厕所、几乎没有电
+- label: 要尊重
+  value: fady（当地禁忌）和吃饭时间
+sections:
+- heading: 在哪里住民宿
+  photo: preparer/budget
+  caption: 菲亚纳兰楚阿周边的高原丘陵和村庄。
+  paragraphs:
+  - 民宿主要在高原村庄，安布西特拉和扎菲马尼里村落周边、安巴拉瓦地区，以及部分接待徒步者的公园附近。在海边，渔民家庭也接待客人，通常通过导游联系。
+  - 不要随便敲一家人的门。请通过当地导游、旅行社或村里的协会：他们认识接待的家庭，定下公道的价格，并通知村长（fokontany）您要来。这样也能确保钱真正交到这户人家手里。
+- heading: 会遇到什么
+  paragraphs:
+  - 房子多为砖房或木屋，在高原上常是两层。主人通常会把最好的房间让给您，配一张床或一张席子。洗澡用桶，厕所是院子尽头的小棚。即使有电，也只是一盏接太阳能板的灯泡。
+  - 晚饭很早，天一黑就吃：一大盘米饭配一道菜，绿叶菜、豆子，有时有肉或鱼。用勺子吃，常常坐在席子上。每样都尝一点：拒绝一道菜可能会让主人不快。
+- heading: 礼节
+  paragraphs:
+  - 每个地区，有时每个村子，都有自己的fady，即禁忌，可能涉及某种食物、动作、地点或日子。到达前问导游有哪些要避免。不要用手指指坟墓，给人拍照前一定先征得同意。
+  - 带一份对这家人有用的小礼物：咖啡、糖、给上学孩子的作业本。把谈好的钱交给接待您的大人，不要给孩子。如果住几天，可以主动帮忙：舂米或打水能引出很多交谈。
+  bullets:
+  - 头灯和卫生纸。
+  - 轻便睡袋或丝质睡袋内胆。
+  - 在海边带一顶驱蚊处理过的蚊帐。
+  - 几句马达加斯加语：misaotra（谢谢）、veloma（再见）。
+tips:
+- kind: bonplan
+  text: 第一顿饭时学说“Tsara be！”（很好吃）。女主人会一直记得。
+- kind: avoid
+  text: 给村里的孩子发糖或钱。请在导游同意下，通过父母或学校帮忙。
+faq:
+- q: 在马达加斯加可以住当地人家吗？
+  a: 可以，主要在高原村庄和部分公园附近。请通过熟悉这些家庭、会定公道价格的当地导游、旅行社或村协会安排。
+- q: 住一晚民宿该付多少钱？
+  a: 价格事先与导游或协会商定，通常包餐。把谈好的金额交给接待您的大人，再带一份对这家人有用的小礼物。
+- q: 条件怎么样？
+  a: 很简朴：一张床或席子、用桶洗澡、屋外厕所，电很少或没有。热情的款待足以弥补。
+sources:
+- name: 维基百科：扎菲马尼里人及其高原村落（法语）
+  url: https://fr.wikipedia.org/wiki/Zafimaniry
+- name: 法国外交部：马达加斯加旅行建议（偏远地区）
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- culture/fady
+- preparer/mots-malgaches
+- preparer/hotels
+- artisanat/bois-zafimaniry

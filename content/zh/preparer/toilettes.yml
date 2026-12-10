@@ -1,0 +1,64 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 路上的厕所与卫生
+title: 马达加斯加路上的厕所和卫生：没人告诉您的事
+description: 蹲厕、野外方便、fady禁忌、纸巾和免洗洗手液：在马达加斯加环线旅行时如何应对厕所和卫生问题。
+intro: 旅游指南很少提到，但上路第一天就会遇到这个问题：两个城镇之间去哪里上厕所？在马达加斯加，公共厕所很少，有的也很简陋。稍作准备就没什么大问题，另外还有几条习俗要知道。
+facts_title: 要点
+facts:
+- label: 路上
+  value: 在停靠的酒店、餐厅和加油站解决
+- label: 野外
+  value: 低调行事，远离坟墓和圣地
+- label: 随身必备
+  value: 纸巾、免洗洗手液、零钱
+- label: 国家公园
+  value: 入口有厕所，步道上没有
+sections:
+- heading: 路上
+  photo: preparer/transports
+  caption: 走土路时，常常只能在野外停车方便。
+  paragraphs:
+  - 最好的厕所在您停下吃午饭的酒店和餐厅里。司机熟悉沿途干净的地方：需要停车时直接告诉他，这是再平常不过的请求。
+  - 城里有些公共厕所收费，几百阿里亚里。大多是蹲厕，没有纸，用一桶水冲。带好零钱和自己的纸巾。
+- heading: 在野外
+  paragraphs:
+  - 两个村子之间，野外常常是唯一的办法，大家都明白。离开公路，低调一些，把用过的纸装进小袋带走，不要丢在地上。
+  - 注意fady，即当地的禁忌。有些地方是神圣的：坟墓、摆放供品的树或岩石、某些河岸。在附近小便是严重的冒犯。问司机或导游该去哪里：他们会指给您一个没问题的地方。
+- heading: 国家公园和村庄里
+  paragraphs:
+  - 国家公园在游客中心有厕所，步道上没有。出发走三小时之前先去一趟。在村里，厕所是院子尽头带个坑的小棚子。晚上带头灯很有用。
+- heading: 救急卫生包
+  bullets:
+  - 日用包里放一卷卫生纸，装在袋子里防潮。
+  - 免洗洗手液和几片湿巾。
+  - 带走垃圾用的小袋子。
+  - 带足卫生巾等女性用品：城里买得到，乡下很少有。
+  - 女性穿长裙或围一条纱笼，野外方便时更隐蔽。
+tips:
+- kind: bonplan
+  text: 每次停在好酒店或餐厅都去一趟，即使并不急。下一次机会可能在三小时车程之后。
+- kind: avoid
+  text: 在坟墓、圣树或供奉的地方附近方便。一定要先问导游。
+faq:
+- q: 马达加斯加路边有厕所吗？
+  a: 很少。通常在酒店、餐厅和部分加油站解决。两个城镇之间，野外常常是唯一选择。
+- q: 公共厕所收费吗？
+  a: 通常收几百阿里亚里。很简陋，很少有纸。
+- q: 在野外方便要避开什么？
+  a: 受fady保护的坟墓、圣树和供奉场所周边。问导游或司机该去哪里，并把纸带走。
+sources:
+- name: 维基百科：fady，马达加斯加文化中的禁忌（法语）
+  url: https://fr.wikipedia.org/wiki/Fady
+- name: 法国外交部：马达加斯加旅行建议（卫生、健康）
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- culture/fady
+- preparer/valise
+- preparer/temps-de-trajet
+- preparer/sante
