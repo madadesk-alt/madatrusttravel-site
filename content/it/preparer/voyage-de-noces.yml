@@ -1,0 +1,72 @@
+template: article
+name: "Viaggio di nozze in Madagascar"
+title: "Viaggio di nozze in Madagascar: dove andare, quando partire, come organizzarlo"
+description: "Preparare una luna di miele in Madagascar: le isole e le spiagge, le combinazioni natura e mare, la stagione migliore, il budget e gli errori da evitare quando si hanno pochi giorni."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+    page: preparer
+intro: "Il Madagascar è adatto a un viaggio di nozze se cercate qualcosa di più di una settimana a bordo piscina. Si possono passare alcuni giorni nella foresta con i lemuri e poi finire su un'isola quasi deserta. Non cercate di fare tutto: bastano due o tre tappe, collegate in aereo quando le distanze sono lunghe."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Durata ideale"
+    value: "Da 12 a 15 giorni"
+  - label: "Stagione"
+    value: "Da maggio a novembre"
+  - label: "Le isole"
+    value: "Nosy Be e i suoi isolotti, Sainte-Marie, Nosy Iranja"
+  - label: "Il tocco in più"
+    value: "Le balene a Sainte-Marie, da luglio a settembre"
+  - label: "Da evitare"
+    value: "Un circuito di tre settimane in auto"
+
+sections:
+  - heading: "Nosy Be e i suoi isolotti"
+    photo: "destinations/nosy-iranja"
+    caption: "La lingua di sabbia di Nosy Iranja, che unisce due isolotti con la bassa marea."
+    paragraphs:
+      - "È la scelta più semplice, con voli diretti o coincidenze brevi da Tana. Nosy Be offre un'ampia scelta di hotel, dai piccoli lodge sulla spiaggia agli indirizzi di fascia alta. I momenti più belli si vivono spesso nei dintorni: una notte su un isolotto come Nosy Iranja o Tsarabanjina, una giornata di snorkeling a Nosy Tanikely, la salita al monte Passot al tramonto."
+      - "L'isola profuma di ylang-ylang e vaniglia, da cui il soprannome di isola dei profumi. Visitate una distilleria di ylang-ylang e una piantagione di cacao nella zona di Ambanja se avete un giorno libero."
+
+  - heading: "Sainte-Marie, più selvaggia"
+    photo: "destinations/sainte-marie"
+    caption: "Spiaggia, piroga e palme da cocco sulla costa est. Sainte-Marie si gira in scooter o in bicicletta."
+    paragraphs:
+      - "Sulla costa est, Sainte-Marie è più tranquilla e meno costruita di Nosy Be. Si dorme in bungalow sull'acqua, si fa il giro dell'isola in scooter e si raggiunge in piroga l'Île aux Nattes, a sud. Da luglio a settembre le megattere passano nel canale, proprio davanti alle spiagge."
+      - "La costa est resta umida tutto l'anno. Fuori dalla stagione delle balene, mettete in conto qualche acquazzone, di solito breve."
+
+  - heading: "Aggiungere un po' di natura prima del mare"
+    paragraphs:
+      - "Molte coppie iniziano con tre o quattro giorni sulla terraferma e finiscono al mare per riposarsi. Qualche idea:"
+    bullets:
+      - "Andasibe, a poche ore da Tana, per gli indri e le passeggiate notturne."
+      - "Il viale dei Baobab al tramonto, poi gli Tsingy de Bemaraha, se amate l'avventura. Calcolate almeno quattro giorni."
+      - "Una navigazione sul canale dei Pangalanes, tra Tamatave e la costa, prima di raggiungere Sainte-Marie."
+      - "La RN7 fino all'Isalo, con fine soggiorno a Ifaty o Anakao, per chi preferisce il sole del sud-ovest."
+
+  - heading: "Quando partire"
+    paragraphs:
+      - "Da maggio a novembre fa secco sulla maggior parte delle isole e dei parchi. Luglio e agosto sono i mesi più richiesti, con prezzi più alti. Settembre, ottobre e inizio novembre sono spesso un ottimo compromesso: fa caldo, il mare è bello e c'è meno gente. Da gennaio a marzo è la stagione dei cicloni: da evitare per un viaggio di cui non volete cambiare le date."
+
+  - heading: "Budget e organizzazione"
+    paragraphs:
+      - "Il budget varia moltissimo in base all'alloggio. I voli interni pesano molto: controllate orari e prezzi prima di fissare l'itinerario, perché alcune tratte non volano tutti i giorni. Per guadagnare tempo, fate organizzare i trasferimenti da un'agenzia locale o dai vostri hotel."
+    bullets:
+      - "Segnalate il viaggio di nozze al momento della prenotazione: molti hotel preparano un pensiero, una cena sulla spiaggia o una camera in posizione migliore."
+      - "Tenete un giorno libero prima del volo di ritorno, soprattutto se rientrate da un'isola."
+      - "Pensate alla protezione contro la malaria: le isole e le coste sono zone a rischio."
+
+sources:
+  - name: "Fairmoove: viaggio di nozze tra Nosy Be e Sainte-Marie (in francese)"
+    url: "https://www.fairmoove.fr/guide-voyage/madagascar/types-voyages/voyage-noces"
+  - name: "Evaneos: viaggio di nozze in Madagascar (in francese)"
+    url: "https://www.evaneos.fr/madagascar/circuits-voyage-de-noces/"
+
+related:
+  - destinations/nosy-be
+  - destinations/sainte-marie
+  - destinations/nosy-iranja
+  - preparer/meilleure-saison

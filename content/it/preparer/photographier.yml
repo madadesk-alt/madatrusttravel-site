@@ -1,0 +1,73 @@
+template: article
+name: "Fotografare le persone e i luoghi sacri"
+title: "Fotografare in Madagascar: le persone, le tombe e le cerimonie"
+description: "Come fotografare con rispetto in Madagascar: chiedere il permesso, le tombe e i luoghi sacri, le cerimonie, i bambini, i parchi nazionali e i droni."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+    page: preparer
+intro: "Il Madagascar è molto fotogenico, e i malgasci accettano spesso volentieri di essere fotografati quando glielo si chiede. Il problema sono le foto scattate senza chiedere e i luoghi dove la macchina fotografica non ha posto. Una tomba, una pietra eretta o un albero possono essere sacri senza che nulla lo segnali. Queste semplici regole evitano di ferire qualcuno o di infrangere un fady senza saperlo."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "La regola di base"
+    value: "Chiedere sempre prima di fotografare qualcuno"
+  - label: "Tombe"
+    value: "Mai senza permesso, e senza indicarle con il dito"
+  - label: "Cerimonie"
+    value: "Solo se la famiglia è d'accordo"
+  - label: "Parchi nazionali"
+    value: "Libero per uso personale, autorizzazione per riprese professionali"
+  - label: "Il riflesso giusto"
+    value: "Chiedere alla guida: «Inona no fady eto?»"
+
+sections:
+  - heading: "Fotografare le persone"
+    photo: "img/marche-parasols"
+    caption: "Gli ombrelloni di un grande mercato cittadino. Una veduta d'insieme non è un problema, un ritratto si chiede."
+    paragraphs:
+      - "Un sorriso, un gesto verso la macchina fotografica e un azafady (per favore) di solito bastano. Se la persona rifiuta, non insistete e non scattate di nascosto. Ai mercati alcuni venditori non amano essere fotografati mentre lavorano: comprate prima qualcosa, poi chiedete."
+      - "Mostrate la foto sullo schermo dopo averla scattata. È spesso il momento più bello dell'incontro. Se promettete di mandare la foto, mantenete la parola: la vostra guida può aiutarvi a farla arrivare."
+      - "Capita che vi chiedano qualche soldo in cambio di una foto, soprattutto nei luoghi molto turistici. Sta a voi decidere. Evitate invece di offrire soldi di vostra iniziativa: trasforma l'incontro in una transazione."
+
+  - heading: "I bambini"
+    paragraphs:
+      - "I bambini malgasci si avvicinano spesso da soli ai viaggiatori e adorano vedersi sullo schermo. Chiedete comunque il permesso a un genitore o a un adulto vicino prima di fotografarli, soprattutto per un ritratto. Non pubblicate online foto di bambini riconoscibili senza questo consenso e non date caramelle né soldi in cambio."
+
+  - heading: "Le tombe e i luoghi sacri"
+    photo: "culture/tombeaux"
+    caption: "Una tomba mahafaly dipinta, sormontata da aloalo scolpiti, nel sud. Fotografatela solo se la vostra guida lo permette."
+    paragraphs:
+      - "In Madagascar le tombe sono spesso più curate delle case. Le famiglie vi onorano gli antenati. Non fotografate mai una tomba senza il consenso della guida o della famiglia, non toccatela e non indicatela con il dito teso: piegate il dito, oppure indicatela con tutta la mano."
+      - "Anche altri luoghi possono essere sacri: un albero, una roccia, una sorgente, un lago. I divieti cambiano da un villaggio all'altro e nulla li segnala ai visitatori. Prima di tirare fuori la macchina fotografica, chiedete alla guida: Inona no fady eto? (che cosa è fady qui?)."
+
+  - heading: "Le cerimonie"
+    paragraphs:
+      - "Famadihana, circoncisioni, funerali, cerimonie di possessione come il tromba: sono momenti familiari e religiosi. Se una famiglia vi invita, chiedete cosa è permesso prima di fotografare e restate discreti. Alcune famiglie accettano volentieri le foto, altre per niente, e alcune fasi di una cerimonia possono essere vietate. Evitate il flash e non salite mai su una tomba per avere un'inquadratura migliore."
+
+  - heading: "Parchi, droni e luoghi vietati"
+    bullets:
+      - "Nei parchi nazionali le foto per uso personale sono libere. Riprese o servizi fotografici professionali richiedono un'autorizzazione scritta di Madagascar National Parks."
+      - "Non fotografate installazioni militari, caserme né le forze dell'ordine."
+      - "I droni sono soggetti ad autorizzazione. Informatevi presso l'Aviazione civile del Madagascar prima di portarne uno, e non fatelo mai volare sopra una tomba, un villaggio o una cerimonia."
+      - "Con i lemuri, niente flash a distanza ravvicinata, soprattutto di notte: bastano la luce rossa e un obiettivo luminoso."
+
+  - heading: "L'attrezzatura"
+    bullets:
+      - "Uno zoom da 100 a 300 mm aiuta molto per lemuri e uccelli, spesso in alto sugli alberi."
+      - "Polvere e umidità rovinano l'attrezzatura: una borsa stagna e qualche bustina antiumidità sono utili."
+      - "Portate diverse batterie e schede di memoria: non sempre si può ricaricare nella natura."
+
+sources:
+  - name: "Le Routard: tradizioni e usanze in Madagascar (in francese)"
+    url: "https://www.routard.com/guide/madagascar/946/traditions.htm"
+  - name: "ICAO: informazioni pratiche sul Madagascar (in inglese)"
+    url: "https://www.icao.int/Meetings/AirTransport-Madagascar/Pages/Practical-Information.aspx"
+
+related:
+  - culture/fady
+  - culture/tombeaux
+  - culture/famadihana
+  - preparer/mots-malgaches

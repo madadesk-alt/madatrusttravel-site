@@ -1,0 +1,82 @@
+template: article
+name: "Il Madagascar da settembre a novembre"
+title: "Il Madagascar da settembre a novembre: jacarande, cuccioli di lemure e ultime balene"
+description: "Partire per il Madagascar a settembre, ottobre o novembre: il clima, le jacarande di Tana, le nascite dei lemuri, la fine della stagione delle balene e le prime piogge."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+    page: preparer
+intro: "È uno dei periodi migliori per viaggiare. Fa secco e sempre più caldo, e le vacanze europee sono finite. Le jacarande fioriscono a Tana, i lemuri hanno i loro piccoli e le ultime balene passano al largo di Sainte-Marie. Le piogge tornano a fine novembre, prima a nord e a ovest."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Dove andare"
+    value: "Tutta l'isola a settembre e ottobre"
+  - label: "Temperature"
+    value: "Sempre più caldo, oltre 30 °C a ovest a novembre"
+  - label: "Da sapere"
+    value: "Gli Tsingy de Bemaraha chiudono verso metà novembre"
+  - label: "Il momento migliore"
+    value: "Ottobre"
+  - label: "Di stagione"
+    value: "I cuccioli di lemure e le jacarande in fiore"
+
+sections:
+  - heading: "Perché è un periodo così buono"
+    paragraphs:
+      - "Settembre e ottobre conservano i vantaggi della stagione secca: piste praticabili, cielo sereno, poche zanzare sugli Altopiani. Le notti fresche di luglio lasciano il posto a serate più miti. E dato che le vacanze estive in Europa sono finite, parchi e lodge ritrovano la calma."
+      - "Novembre è più variabile. L'inizio del mese resta bellissimo quasi ovunque. Dalla seconda metà arrivano i primi temporali a nord e a ovest, e il caldo si fa forte sulle coste."
+
+  - heading: "I cuccioli di lemure"
+    photo: "nature/palmiers"
+    caption: "Lemuri catta all'ombra delle palme. A ottobre e novembre le femmine portano i piccoli sul dorso."
+    paragraphs:
+      - "Molte specie di lemuri partoriscono tra settembre e novembre, poco prima della stagione delle piogge e dell'abbondanza di cibo che porta. Nel sud, a Berenty, nell'Isalo o ad Anja, le femmine di lemure catta portano i piccoli aggrappati sotto la pancia, poi sul dorso. Nelle foreste dell'est, anche i sifaka e i lemuri bruni hanno i loro piccoli."
+      - "Mantenete una buona distanza e non date mai da mangiare ai lemuri, anche se un sito lo propone."
+
+  - heading: "Le jacarande di Tana"
+    photo: "destinations/antananarivo"
+    caption: "Il palazzo della Regina domina Antananarivo. Da ottobre a novembre, le jacarande colorano la città di viola."
+    paragraphs:
+      - "Da metà settembre a metà novembre le jacarande fioriscono sugli Altopiani. Il picco arriva di solito a ottobre. Ad Antananarivo gli alberi più belli circondano il lago Anosy e fiancheggiano l'avenue de l'Indépendance."
+      - "A ottobre Tana ospita anche il festival Madajazzcar, con concerti jazz in diverse sale della città."
+
+  - heading: "La fine della stagione delle balene"
+    paragraphs:
+      - "Le megattere restano al largo di Sainte-Marie fino a settembre, a volte inizio ottobre. Gli avvistamenti diventano più rari a fine stagione, ma le barche sono meno numerose. Se le balene sono la vostra priorità, puntate sulla prima metà di settembre."
+
+  - heading: "Cosa cambia a novembre"
+    bullets:
+      - "Gli Tsingy de Bemaraha chiudono di solito verso il 15 novembre. In certi anni la piena del Manambolo anticipa la chiusura."
+      - "Le prime piogge rallentano le piste dell'ovest e del nord-est."
+      - "I litchi arrivano a fine novembre sulla costa est, intorno a Tamatave."
+      - "Il sud e il sud-ovest restano secchi e diventano molto caldi."
+
+  - heading: "Pro e contro"
+    table:
+      head: ["Pro", "Contro"]
+      rows:
+        - ["Tempo secco e mite quasi ovunque", "Caldo forte a ovest e a sud da novembre"]
+        - ["Cuccioli di lemure, jacarande", "Prime piogge a nord e a ovest a fine novembre"]
+        - ["Meno gente che a luglio e agosto", "Tsingy chiusi dopo metà novembre"]
+        - ["Ultime balene a settembre", "Paesaggi secchi e polverosi al sud"]
+
+  - heading: "Consigli pratici"
+    bullets:
+      - "Per un grande circuito con l'ovest e gli Tsingy, partite prima della fine di ottobre."
+      - "Al sud portate cappello, crema solare e molta acqua: le foreste spinose sono roventi nel pomeriggio."
+      - "Prenotate comunque presto per ottobre, che attira sempre più viaggiatori."
+
+sources:
+  - name: "Rove.me: la fioritura delle jacarande in Madagascar (in inglese)"
+    url: "https://rove.me/to/madagascar/jacaranda-tree"
+  - name: "Le Routard: agenda culturale del Madagascar (in francese)"
+    url: "https://www.routard.com/guide_agenda/madagascar.htm"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/juillet-aout
+  - nature/lemuriens
+  - destinations/berenty

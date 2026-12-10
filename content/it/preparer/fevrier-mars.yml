@@ -1,0 +1,82 @@
+template: article
+name: "Il Madagascar a febbraio e marzo"
+title: "Il Madagascar a febbraio e marzo: partire nella stagione dei cicloni"
+description: "Viaggiare in Madagascar a febbraio o marzo: le regioni che restano accessibili, il rischio di cicloni, i siti chiusi e i nostri consigli per un viaggio flessibile."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+    page: preparer
+intro: "Febbraio e marzo sono i mesi più delicati dell'anno in Madagascar. Fa caldo, piove molto su buona parte dell'isola ed è il cuore della stagione dei cicloni. Si può comunque viaggiare, a patto di puntare sul sud-ovest, tenere giorni di margine e accettare di cambiare programma all'ultimo momento."
+warning: "Da gennaio a marzo, un ciclone può chiudere strade, aeroporti e porti per diversi giorni. Prendete biglietti modificabili e un'assicurazione che copra gli annullamenti, e seguite le allerte di Météo Madagascar per tutto il soggiorno."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Dove andare"
+    value: "Sud-ovest (Tuléar, Ifaty, Anakao), Isalo, Altopiani"
+  - label: "Temperature"
+    value: "Circa 30 °C sulle coste, 25 °C a Tana"
+  - label: "Da evitare"
+    value: "Costa est, piste dell'ovest, Tsingy de Bemaraha (chiusi)"
+  - label: "Il momento migliore"
+    value: "Fine marzo, quando le piogge calano sugli Altopiani"
+  - label: "Per chi"
+    value: "Viaggiatori flessibili, già stati qui o in cerca di parchi vuoti"
+
+sections:
+  - heading: "Perché è la stagione più difficile"
+    paragraphs:
+      - "La stagione delle piogge raggiunge il picco a febbraio. I temporali arrivano quasi ogni giorno sugli Altopiani e sulla costa est, i fiumi dell'ovest straripano e molte piste diventano impraticabili. È anche il periodo in cui i cicloni dell'Oceano Indiano sono più frequenti. Colpiscono soprattutto la costa est, a volte il nord, più raramente il sud e l'ovest."
+      - "Nelle campagne è il periodo della penuria: le scorte di riso dell'anno precedente si esauriscono prima del nuovo raccolto. I mercati sono meno forniti e la vita è più dura per molte famiglie. Tenetelo presente se viaggiate in questo periodo."
+
+  - heading: "Il sud-ovest, la scelta sicura"
+    photo: "destinations/tulear-ifaty"
+    caption: "Una piroga di pescatori nella laguna di Ifaty, la costa più asciutta dell'isola."
+    paragraphs:
+      - "Come a dicembre e gennaio, la costa tra Tuléar, Ifaty e Anakao è la scelta più sicura. Piove poco, anche a febbraio, e le giornate restano soleggiate. Fa caldo, spesso oltre 32 °C nel pomeriggio: fate il bagno al mattino, riposate nelle ore più calde e uscite di nuovo quando il sole cala."
+      - "Si raggiunge la costa in aereo fino a Tuléar, oppure con la RN7 da Tana. La strada di solito resta aperta, ma un ponte può essere interrotto per qualche ora dopo un forte temporale. Prendete un autista-guida che sappia in che stato è la strada quella settimana."
+
+  - heading: "L'Isalo e gli Altopiani tra un acquazzone e l'altro"
+    photo: "destinations/ambalavao"
+    caption: "Il sito di Anja, vicino ad Ambalavao, sulla RN7. Gli Altopiani si visitano bene tra un acquazzone e l'altro."
+    paragraphs:
+      - "L'Isalo si visita bene a febbraio e marzo. I temporali arrivano piuttosto a fine giornata, le piscine naturali sono piene e le cascate scorrono forte. Partite all'alba e rinunciate ai canyon stretti se minaccia un temporale: l'acqua sale molto in fretta."
+      - "Sugli Altopiani le mattine sono spesso limpide e la pioggia arriva nel pomeriggio. Antsirabe, Ambositra, Fianarantsoa e Ambalavao si visitano senza problemi. A fine marzo le risaie cominciano a maturare e in alcune valli arrivano i primi raccolti."
+
+  - heading: "Cosa conviene lasciare per un'altra stagione"
+    bullets:
+      - "La costa est e Sainte-Marie. È la regione più esposta ai cicloni e la più piovosa. I collegamenti in barca per Sainte-Marie vengono spesso annullati."
+      - "Gli Tsingy de Bemaraha. Il parco è chiuso fino ad aprile e la pista da Morondava è allagata in alcuni tratti."
+      - "La discesa dello Tsiribihina e le piste del nord-est. Richiedono tempo e bel tempo, due cose rare a febbraio."
+      - "I grandi circuiti molto serrati. Basta un volo interno annullato o una strada interrotta per far saltare tutto il resto."
+
+  - heading: "Pro e contro"
+    table:
+      head: ["Pro", "Contro"]
+      rows:
+        - ["Parchi e hotel quasi vuoti", "Piogge forti su gran parte dell'isola"]
+        - ["Paesaggi verdissimi, cascate piene", "Rischio di cicloni, soprattutto sulla costa est"]
+        - ["Rane, camaleonti e lemuri molto attivi nella foresta", "Piste interrotte, Tsingy chiusi"]
+        - ["Il sud-ovest resta soleggiato", "Caldo forte e umido sulle coste"]
+
+  - heading: "I nostri consigli per viaggiare a febbraio o marzo"
+    bullets:
+      - "Costruite un itinerario breve e semplice: Altopiani, Isalo, poi mare nel sud-ovest, con rientro in aereo da Tuléar."
+      - "Tenete almeno due giorni liberi prima del volo internazionale, nel caso salti un volo interno."
+      - "Non prenotate nulla di non rimborsabile sulla costa est."
+      - "Seguite i bollettini di Météo Madagascar e di Météo-France La Réunion, che monitora i cicloni dell'Oceano Indiano sud-occidentale."
+      - "Portate un poncho, scarpe che si asciugano in fretta e un buon repellente: le zanzare sono numerose e la malaria è presente sulle coste."
+      - "Il 29 marzo il paese commemora l'insurrezione del 1947. È festivo: uffici pubblici e banche sono chiusi."
+
+sources:
+  - name: "Lonely Planet: feste e clima in Madagascar, mese per mese (in francese)"
+    url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/fetes-festivals"
+  - name: "Diplomazia belga: consigli per chi viaggia in Madagascar (in francese)"
+    url: "https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/securite-generale-madagascar"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/decembre-janvier
+  - preparer/avril-mai
+  - destinations/tulear-ifaty

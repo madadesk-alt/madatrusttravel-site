@@ -1,0 +1,97 @@
+template: article
+name: "Qualche parola di malgascio"
+title: "Qualche parola di malgascio per viaggiare: salutare, ringraziare, chiedere un prezzo"
+description: "Le parole e le frasi di malgascio più utili in viaggio, con la pronuncia: ciao, grazie, per favore, quanto costa, i numeri e qualche espressione che fa sorridere."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+    page: preparer
+intro: "Il malgascio è la lingua di tutto il paese. Il francese si parla ancora nelle città, negli hotel e negli uffici pubblici, ma in campagna molte persone parlano solo malgascio. Nessuno si aspetta che lo parliate. Eppure bastano poche parole per cambiare l'accoglienza: un salama o un misaotra è sempre apprezzato."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Ciao, buongiorno"
+    value: "Salama, oppure Manao ahoana"
+  - label: "Grazie"
+    value: "Misaotra (missàuc)"
+  - label: "Per favore, scusi"
+    value: "Azafady"
+  - label: "Arrivederci"
+    value: "Veloma"
+  - label: "Quanto?"
+    value: "Ohatrinona?"
+
+sections:
+  - heading: "La pronuncia in quattro regole"
+    paragraphs:
+      - "Il malgascio si scrive con l'alfabeto latino e la pronuncia è abbastanza regolare. Bastano quattro regole per farsi capire."
+    bullets:
+      - "La o si pronuncia «u». Veloma si dice «velùma»."
+      - "L'ultima vocale si sente appena. Misaotra si dice quasi «missàuc», e Salama «salàm»."
+      - "L'accento cade di solito sulla penultima sillaba: sa-LA-ma, ve-LU-ma."
+      - "La j si pronuncia «dz», e la y finale come una i."
+
+  - heading: "Le parole di tutti i giorni"
+    photo: "culture/kabary"
+    caption: "Un oratore durante un kabary. In Madagascar l'arte della parola è molto rispettata."
+    table:
+      head: ["Italiano", "Malgascio", "Si pronuncia più o meno"]
+      rows:
+        - ["Ciao, buongiorno", "Salama", "salàm"]
+        - ["Buongiorno, come sta?", "Manao ahoana?", "manàu aòn"]
+        - ["Bene, grazie", "Tsara fa misaotra", "tsar fa missàuc"]
+        - ["Grazie mille", "Misaotra betsaka", "missàuc bètsak"]
+        - ["Per favore, scusi", "Azafady", "azafàd"]
+        - ["Mi scusi, mi dispiace", "Miala tsiny", "miàl tsin"]
+        - ["Sì / No", "Eny / Tsia", "èn / tsi"]
+        - ["Benvenuto", "Tonga soa", "tùng sùa"]
+        - ["Arrivederci", "Veloma", "velùma"]
+        - ["A presto", "Mandra-pihaona", "mandrapiàun"]
+
+  - heading: "Al mercato e per strada"
+    table:
+      head: ["Italiano", "Malgascio"]
+      rows:
+        - ["Quanto costa?", "Ohatrinona?"]
+        - ["È troppo caro", "Lafo loatra"]
+        - ["No, grazie", "Tsia fa misaotra"]
+        - ["È buono, delizioso", "Matsiro"]
+        - ["Dov'è il bagno?", "Aiza ny toilety?"]
+        - ["Non capisco", "Tsy azoko"]
+        - ["Che cosa è fady qui?", "Inona no fady eto?"]
+        - ["Piano piano, senza fretta", "Mora mora"]
+
+  - heading: "Contare fino a dieci"
+    paragraphs:
+      - "Uno: iray. Due: roa. Tre: telo. Quattro: efatra. Cinque: dimy. Sei: enina. Sette: fito. Otto: valo. Nove: sivy. Dieci: folo."
+      - "I prezzi si dicono in ariary, ma a volte anche in franchi malgasci, che valgono cinque volte meno. Nel dubbio, fatevi scrivere la cifra."
+
+  - heading: "Qualche parola che fa sorridere"
+    photo: "destinations/ambalavao"
+    caption: "Il sito di Anja, vicino ad Ambalavao. Nei villaggi, un semplice salama apre spesso la conversazione."
+    bullets:
+      - "Mora mora: piano piano, con calma. La sentirete spesso, per ricordarvi che qui non ci si affretta."
+      - "Vazaha: lo straniero, di solito bianco. I bambini lo gridano al vostro passaggio. Non è un insulto."
+      - "Tsara be: benissimo, fantastico."
+      - "Mazotoa: buon appetito, e più in generale buon lavoro in quello che fate."
+      - "Tratry ny taona: buon anno. Si sente intorno al 1° gennaio e durante le feste."
+
+  - heading: "Da sapere"
+    bullets:
+      - "Il malgascio cambia da una regione all'altra. Al nord si dice spesso Mbola tsara per salutare e Karibo per dare il benvenuto."
+      - "I malgasci si rivolgono spesso agli anziani con Tompoko, un segno di rispetto che si può aggiungere dopo un saluto."
+      - "Un taccuino con queste parole, o uno screenshot, è utile nei primi giorni."
+
+sources:
+  - name: "Evaneos: il vocabolario di sopravvivenza in Madagascar (in francese)"
+    url: "https://www.evaneos.fr/madagascar/voyage/vocabulaire-de-survie/"
+  - name: "Omniglot: frasi utili in malgascio (in inglese)"
+    url: "https://omniglot.com/language/phrases/malagasy.htm"
+
+related:
+  - culture/fady
+  - culture/kabary
+  - preparer/pourboires-marchandage
+  - preparer/voyager-seul

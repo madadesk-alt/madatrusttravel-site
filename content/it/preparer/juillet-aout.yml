@@ -1,0 +1,89 @@
+template: article
+name: "Il Madagascar a luglio e agosto"
+title: "Il Madagascar a luglio e agosto: alta stagione, balene e notti fresche"
+description: "Viaggiare in Madagascar a luglio o agosto: il clima regione per regione, le balene di Sainte-Marie, i famadihana, l'affluenza e i nostri consigli per prenotare."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+    page: preparer
+intro: "Luglio e agosto sono i mesi più richiesti. È l'inverno australe: fa secco su quasi tutta l'isola, le piste sono praticabili e le megattere passano al largo di Sainte-Marie. In cambio, le notti sono fredde sugli Altopiani, i parchi sono più frequentati e le buone sistemazioni si prenotano con mesi di anticipo."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Dove andare"
+    value: "Tutta l'isola, dall'ovest al sud e al nord"
+  - label: "Temperature"
+    value: "Da 20 a 25 °C di giorno a Tana, notti a volte sotto i 10 °C"
+  - label: "Da mettere in valigia"
+    value: "Un vero pile e una giacca per le serate"
+  - label: "Il momento migliore"
+    value: "Inizio luglio, prima del picco delle vacanze europee"
+  - label: "Di stagione"
+    value: "Le megattere a Sainte-Marie"
+
+sections:
+  - heading: "Perché è l'alta stagione"
+    paragraphs:
+      - "Piove pochissimo a ovest, a sud e sugli Altopiani. Le lunghe piste, come quella da Morondava a Belo-sur-Tsiribihina o la strada degli Tsingy, sono nelle condizioni migliori. È quindi il momento giusto per un grande circuito che unisca l'ovest, la RN7 e qualche giorno di mare per finire."
+      - "Sono anche le vacanze scolastiche in Europa. I voli internazionali costano di più e i lodge dei parchi più noti, come Andasibe, l'Isalo o Bemaraha, si riempiono in fretta. Se partite ad agosto, prenotate a inizio anno."
+
+  - heading: "Le balene di Sainte-Marie"
+    photo: "nature/baleines"
+    caption: "Una megattera al largo di Sainte-Marie. La stagione va da luglio a settembre."
+    paragraphs:
+      - "Da luglio a settembre le megattere arrivano a partorire e accoppiarsi nelle acque calde del canale di Sainte-Marie. Luglio e agosto sono il picco della stagione: si vedono spesso salti, madri con il piccolo e gruppi di maschi. Le uscite si fanno con operatori che rispettano una distanza di avvicinamento."
+      - "All'inizio di luglio Sainte-Marie organizza il suo festival delle balene. Tenete presente che la costa est resta umida anche d'inverno: gli acquazzoni sono frequenti, ma spesso brevi."
+
+  - heading: "Il clima regione per regione"
+    table:
+      head: ["Regione", "Di giorno", "Di notte", "Il nostro parere"]
+      rows:
+        - ["Altopiani (Tana, Antsirabe, Fianarantsoa)", "20-24 °C", "Fresca, a volte sotto i 10 °C", "Ottimo, portate strati caldi"]
+        - ["Ovest (Morondava, Bemaraha)", "28-30 °C", "Mite", "Ideale"]
+        - ["Sud e sud-ovest (Isalo, Tuléar, Fort-Dauphin)", "25-28 °C", "Fresca nell'Isalo", "Ottimo"]
+        - ["Nord (Nosy Be, Diego-Suarez)", "28-30 °C", "Mite", "Ottimo, vento forte a Diego"]
+        - ["Costa est (Sainte-Marie, Tamatave)", "24-26 °C", "Mite", "Buono, acquazzoni frequenti"]
+
+  - heading: "I famadihana sugli Altopiani"
+    photo: "destinations/antsirabe"
+    caption: "Il lago Tritriva, vicino ad Antsirabe. L'inverno australe è la stagione dei famadihana sugli Altopiani."
+    paragraphs:
+      - "Da giugno a ottobre le famiglie degli Altopiani organizzano i famadihana, il rivolgimento dei morti. Si apre la tomba di famiglia, si avvolgono i defunti in sudari nuovi e la giornata trascorre tra musica, danze e pasti condivisi. È una festa di famiglia: potete assistervi se una famiglia vi invita, spesso tramite la vostra guida."
+      - "Il 26 giugno, poco prima dell'alta stagione, tutta l'isola festeggia l'indipendenza con sfilate, lanterne e concerti. A Tana, l'avenue de l'Indépendance e lo stadio di Mahamasina sono pieni di gente."
+
+  - heading: "Cosa sapere prima di partire"
+    bullets:
+      - "Il freddo sorprende. Molti hotel degli Altopiani non hanno il riscaldamento. Portate un pile, una giacca antivento e qualcosa di caldo per dormire."
+      - "I lemuri sono più schivi nelle mattine fredde. Nelle foreste pluviali si mostrano di più quando il sole scalda."
+      - "I parchi sono più frequentati. Ad Andasibe o Ranomafana, partite presto, all'apertura, per camminare con meno gruppi."
+      - "È la stagione della preparazione della vaniglia nella regione SAVA, intorno a Sambava e Antalaha."
+
+  - heading: "Pro e contro"
+    table:
+      head: ["Pro", "Contro"]
+      rows:
+        - ["Tempo secco su quasi tutta l'isola", "Affluenza nei parchi più noti"]
+        - ["Tutte le piste praticabili", "Voli e lodge più cari, da prenotare presto"]
+        - ["Megattere a Sainte-Marie", "Notti fredde sugli Altopiani"]
+        - ["Stagione dei famadihana", "Acquazzoni regolari sulla costa est"]
+
+  - heading: "Consigli pratici"
+    bullets:
+      - "Per agosto, prenotate voli, autista-guida e alloggi con quattro-sei mesi di anticipo."
+      - "Se potete, spostatevi a giugno o settembre: il clima è quasi lo stesso, con meno gente."
+      - "Per le balene, scegliete un operatore che limiti il numero di barche intorno allo stesso gruppo."
+      - "Anche nella stagione secca, parlate della malaria con il medico: il rischio esiste tutto l'anno sulle coste."
+
+sources:
+  - name: "Lonely Planet: feste e festival in Madagascar (in francese)"
+    url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/fetes-festivals"
+  - name: "Le Routard: agenda culturale del Madagascar (in francese)"
+    url: "https://www.routard.com/guide_agenda/madagascar.htm"
+
+related:
+  - nature/baleines
+  - culture/famadihana
+  - destinations/sainte-marie
+  - preparer/septembre-novembre

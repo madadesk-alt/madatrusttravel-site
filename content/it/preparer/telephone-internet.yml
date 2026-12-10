@@ -1,0 +1,75 @@
+template: article
+name: "Telefono, SIM e internet"
+title: "SIM, eSIM e internet in Madagascar: come restare connessi"
+description: "Restare connessi in Madagascar: i tre operatori, dove comprare una SIM, i documenti richiesti, la eSIM, il wifi degli hotel e la copertura fuori dalle città."
+kicker: "Preparare il viaggio"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparare"
+    page: preparer
+intro: "La soluzione più semplice, e di gran lunga la più economica, è comprare una SIM locale all'arrivo. In pochi minuti, con il passaporto, avete dati mobili per tutto il viaggio. La rete è buona in città e lungo le strade principali, molto più irregolare nei parchi e sulle piste."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "Operatori"
+    value: "Yas (ex Telma), Orange, Airtel"
+  - label: "Dove comprarla"
+    value: "All'aeroporto di Ivato o nei negozi in città"
+  - label: "Documento"
+    value: "Il passaporto, obbligatorio per la registrazione"
+  - label: "Alternativa"
+    value: "Una eSIM da viaggio, installata prima di partire"
+  - label: "Da sapere"
+    value: "Niente rete in molti parchi e sulle piste"
+
+sections:
+  - heading: "I tre operatori"
+    photo: "preparer/argent"
+    caption: "Antananarivo. In città il 4G funziona bene con tutti e tre gli operatori."
+    paragraphs:
+      - "Il Madagascar ha tre operatori principali. Yas, l'ex Telma, è il più grande, con circa metà degli abbonati e la copertura più ampia fuori dalle città. Segue Orange, con una buona rete nelle grandi città e nelle zone turistiche. Airtel è il più piccolo dei tre, spesso un po' più economico."
+      - "Se andate lontano dalle città, Yas è in genere la scelta più sicura. Alcuni viaggiatori prendono due SIM, di due operatori diversi, per avere più possibilità di trovare campo."
+
+  - heading: "Comprare una SIM"
+    paragraphs:
+      - "Tutti e tre gli operatori hanno banchi nella sala arrivi dell'aeroporto di Ivato. Li troverete anche in tutte le città, nei negozi ufficiali e presso i rivenditori autorizzati. La SIM in sé costa pochissimo. Poi si acquista un pacchetto dati, di una settimana o di un mese."
+      - "Il passaporto è obbligatorio: il venditore lo registra e a volte scatta una foto a voi e al timbro d'ingresso. Chiedetegli di attivare la SIM e di verificare che internet funzioni prima di andarvene."
+    bullets:
+      - "Ricaricate solo nei negozi, presso i rivenditori autorizzati o tramite l'app dell'operatore."
+      - "Conservate la tessera di cartone della SIM: riporta il codice PUK se il telefono si blocca."
+      - "Il vostro telefono deve essere sbloccato per accettare la SIM di un altro operatore."
+
+  - heading: "La eSIM, pratica ma più cara"
+    paragraphs:
+      - "Una eSIM da viaggio si compra online e si installa prima di partire. Siete connessi appena atterrati, senza passare al banco. Di solito costa più di una SIM locale, spesso offre solo dati, senza numero malgascio, e non permette di usare il mobile money. Verificate anche che il vostro telefono sia compatibile."
+
+  - heading: "Il mobile money"
+    paragraphs:
+      - "In Madagascar si paga molto con il telefono: MVola con Yas, Orange Money e Airtel Money. Alcune guide, autisti o piccoli hotel preferiscono questo metodo di pagamento. Per usarlo servono una SIM locale e un conto, che il negozio dell'operatore può aprire con il vostro passaporto."
+
+  - heading: "Wifi e copertura in viaggio"
+    photo: "preparer/budget"
+    caption: "Gli Altopiani intorno a Fianarantsoa. Tra una città e l'altra il segnale va e viene."
+    paragraphs:
+      - "La maggior parte degli hotel offre il wifi, ma spesso è lento e salta con la corrente. Per le videochiamate i dati mobili funzionano spesso meglio."
+      - "Sulla RN7 la rete c'è nelle città e nella maggior parte dei villaggi. Sparisce sui lunghi tratti di pista, in molti parchi nazionali e su alcune isole. Avvisate i vostri cari prima di queste tappe e scaricate le mappe offline."
+
+  - heading: "Consigli pratici"
+    bullets:
+      - "Comprate la SIM già in aeroporto, così potrete chiamare l'autista o l'hotel appena usciti."
+      - "Annotate su carta i numeri dell'autista-guida e degli hotel, nel caso il telefono si guasti."
+      - "Portate un powerbank: i blackout sono frequenti, anche in città."
+      - "Prima di partire, disattivate il roaming dati sulla vostra SIM abituale per evitare una bolletta salata."
+
+sources:
+  - name: "Fairmoove: internet e SIM in Madagascar (in francese)"
+    url: "https://www.fairmoove.fr/guide-voyage/madagascar/guide-pratique/preparer-voyage/internet-carte-sim"
+  - name: "Selectra: gli operatori mobili in Madagascar (in francese)"
+    url: "https://selectra.info/telecom/international/voyage-madagascar"
+
+related:
+  - preparer/argent
+  - preparer/valise
+  - preparer/voyager-seul
+  - preparer/securite
