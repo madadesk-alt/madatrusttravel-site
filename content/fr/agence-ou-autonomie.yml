@@ -1,0 +1,164 @@
+template: choice
+name: Voyager sans agence ?
+headline: Voyager sans agence ?
+title: Voyager à Madagascar sans agence ? Agence locale, agence en Europe ou autonomie
+description: 'Agence en Europe, agence locale à Madagascar ou voyage en autonomie : avantages, limites, protection, prix et un test rapide pour savoir quelle formule vous convient.'
+kicker: Bien choisir
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: On peut tout organiser soi-même, réserver auprès d'une agence locale ou passer par une agence en Europe. Les trois se font, mais le prix, la protection et le confort ne sont pas les mêmes. Voici l'essentiel en deux minutes, et un test pour savoir ce qui vous convient.
+options_title: Trois façons de voyager
+labels:
+  pros: Les plus
+  cons: Les limites
+  meters: En un coup d'œil
+options:
+- id: agence-europe
+  name: Agence en Europe
+  for: Pour ceux qui veulent un interlocuteur proche de chez eux et la protection la plus forte.
+  pros:
+  - Un conseiller proche de chez vous.
+  - Si l'agence est établie dans l'Union européenne et vend un forfait, le droit européen vous protège, y compris contre sa faillite.
+  cons:
+  - 'En général la formule la plus chère : elle travaille elle-même avec une agence locale.'
+  meters:
+  - level: 3
+    label: Protection juridique
+  - level: 3
+    label: Prix
+  - level: 1
+    label: Liberté sur place
+- id: agence-locale
+  name: Agence locale
+  for: Pour ceux qui veulent un circuit sur mesure, organisé par des gens qui vivent sur place.
+  pros:
+  - Souvent moins cher, sans intermédiaire.
+  - Des gens qui connaissent les routes, les chauffeurs et les hôtels de près.
+  - Plus de souplesse en cours de route.
+  cons:
+  - Moins de protection juridique qu'en Europe. Vérifiez la licence du ministère du Tourisme et les avis.
+  meters:
+  - level: 2
+    label: Protection juridique
+  - level: 2
+    label: Prix
+  - level: 2
+    label: Liberté sur place
+- id: autonomie
+  name: En autonomie
+  for: Pour les voyageurs qui ont du temps, parlent français et aiment l'imprévu.
+  pros:
+  - 'Le budget le plus bas : taxi-brousse, petits hôtels, gargotes.'
+  - Une liberté totale.
+  cons:
+  - Tout prend plus de temps.
+  - Les autorités françaises déconseillent de partir seul, sans agence, dans les régions isolées.
+  meters:
+  - level: 1
+    label: Protection juridique
+  - level: 1
+    label: Prix
+  - level: 3
+    label: Liberté sur place
+quiz:
+  title: Faites le test
+  subtitle: Six questions, trente secondes
+  label_yes: Oui
+  label_no: Non
+  empty: 'Répondez aux six questions : la formule qui vous ressemble le plus s''affichera ici et sera mise en valeur plus haut.'
+  partial: 'Encore un effort : %n réponses sur %t.'
+  questions:
+  - text: Vous avez moins de trois semaines sur place ?
+    w_yes:
+    - 1
+    - 2
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: Vous voulez aller dans l'Ouest, le Sud ou dans des parcs isolés ?
+    w_yes:
+    - 1
+    - 1
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: Vous parlez français, et l'imprévu ne vous fait pas peur ?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: Votre budget est plus serré que votre temps ?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: Vous voulez la protection juridique la plus forte, pour un voyage en famille ou un voyage de noces par exemple ?
+    w_yes:
+    - 3
+    - 0
+    - 0
+    w_no:
+    - 0
+    - 1
+    - 1
+  - text: Vous aimez parler directement avec ceux qui organisent votre voyage sur place ?
+    w_yes:
+    - 0
+    - 2
+    - 1
+    w_no:
+    - 1
+    - 0
+    - 0
+  results:
+  - title: Une agence en Europe vous conviendra
+    text: 'Vous privilégiez la tranquillité et la protection. Vérifiez que l''agence est bien établie dans l''Union européenne et qu''elle vous vend un forfait : c''est ce qui vous donne les garanties du droit européen.'
+  - title: Une agence locale vous conviendra
+    text: Vous voulez un circuit sur mesure, bien organisé, au juste prix. Choisissez une agence qui a une licence du ministère du Tourisme, demandez plusieurs devis et lisez notre guide pour payer sans risque.
+  - title: Le voyage en autonomie vous conviendra
+    text: Vous avez le temps et le goût de l'aventure. Restez sur les grands axes, ne roulez jamais de nuit et faites appel à une agence ou à un guide pour les régions isolées.
+official:
+  title: Ce que disent les autorités françaises
+  paragraphs:
+  - France Diplomatie déconseille de s'aventurer seul, sans structure de type agence, dans les régions isolées, et recommande les véhicules avec chauffeur et l'absence de trajets de nuit. Sur les grands axes comme la RN7, beaucoup de voyageurs partent pourtant en autonomie, en taxi-brousse ou en bus.
+honest:
+  title: Notre position, en toute transparence
+  paragraphs:
+  - 'MadaTrust Travel met les voyageurs en relation avec des agences locales agréées : nous avons donc un intérêt à ce que vous choisissiez une agence, et nous préférons le dire. Si c''est votre choix, nous comparons gratuitement plusieurs devis pour vous. Vous payez ensuite directement l''agence : MadaTrust Travel ne touche jamais l''argent de votre voyage.'
+  cta: Demander mon devis gratuit
+  links:
+  - page: preparer/payer-agence
+    label: Payer une agence locale
+  - page: preparer/taxi-brousse
+    label: Voyager en taxi-brousse
+  - page: preparer/voyager-seul
+    label: Voyager seul
+faq:
+- q: Peut-on voyager à Madagascar sans agence ?
+  a: Oui, notamment sur la RN7 et les grands axes, en taxi-brousse ou en bus. Il faut du temps et de la souplesse. Pour les régions isolées, les autorités françaises déconseillent de partir seul sans structure de type agence.
+- q: Est-ce moins cher de passer par une agence locale ?
+  a: Souvent, oui. Une agence en Europe travaille elle-même avec une agence locale, et chaque intermédiaire a un coût. En réservant directement sur place, vous payez moins d'intermédiaires, mais vous avez aussi moins de protection juridique.
+- q: Quelle formule protège le mieux ?
+  a: 'Un forfait acheté auprès d''un organisateur établi dans l''Union européenne : il répond de toutes les prestations et doit être garanti contre la faillite. Avec une agence locale, les recours sont plus difficiles. En autonomie, vous gérez seul chaque prestation.'
+- q: MadaTrust Travel est-il une agence ?
+  a: Non. MadaTrust Travel est un service gratuit de mise en relation. Nous demandons et comparons des devis d'agences locales agréées. Vous signez et vous payez directement l'agence choisie, qui est responsable du voyage.
+sources:
+- name: 'France Diplomatie : Madagascar, conseils aux voyageurs (agences, régions isolées, véhicules avec chauffeur)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'L''Europe est à vous : voyages à forfait et prestations de voyage liées'
+  url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_fr.htm
+- name: 'L''Express de Madagascar via AllAfrica : la licence C exigée aux opérateurs touristiques (novembre 2026)'
+  url: https://fr.allafrica.com/stories/202611190437.html
