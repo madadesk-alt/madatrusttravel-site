@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを10のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを22のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -21,6 +21,18 @@ items:
 - name: 12月・1月
   page: preparer/decembre-janvier
   text: 年末年始の旅：天気のよい地域、楽しみ方、避けたい場所。
+- name: "2月と3月"
+  page: preparer/fevrier-mars
+  text: "雨季とサイクロン。それでも行ける場所と注意点。"
+- name: "4月と5月"
+  page: preparer/avril-mai
+  text: "雨季の終わり、緑の景色、まだ少ない旅行者。"
+- name: "7月と8月"
+  page: preparer/juillet-aout
+  text: "ハイシーズン、クジラ、中央高地の冷える夜。予約はお早めに。"
+- name: "9月から11月"
+  page: preparer/septembre-novembre
+  text: "乾燥して暖かく、ジャカランダとキツネザルの赤ちゃん。最高の季節のひとつ。"
 - name: 予算
   page: preparer/budget
   text: 航空券、運転手、宿、食事、公園。予算を立てるための価格の目安。
@@ -39,3 +51,27 @@ items:
 - name: 持ち物
   page: preparer/valise
   text: 衣類、薬、装備、書類。忘れ物をしないためのリスト。
+- name: "子ども連れの旅"
+  page: preparer/en-famille
+  text: "健康、旅のペース、ルート、子ども向けの国立公園。"
+- name: "ハネムーン"
+  page: preparer/voyage-de-noces
+  text: "ハネムーンにぴったりのビーチ、島、静かな宿。"
+- name: "ひとり旅"
+  page: preparer/voyager-seul
+  text: "ひとり旅のための安全、移動手段、出会い。"
+- name: "電話とインターネット"
+  page: preparer/telephone-internet
+  text: "SIMカード、eSIM、電波状況、現地のWi-Fi。"
+- name: "チップと値段交渉"
+  page: preparer/pourboires-marchandage
+  text: "いくら渡すか、市場でいつ交渉するか。"
+- name: "タクシーブルース"
+  page: preparer/taxi-brousse
+  text: "バスターミナル、予約、料金、安全のルール。"
+- name: "旅で使えるマダガスカル語"
+  page: preparer/mots-malgaches
+  text: "あいさつ、お礼、値段の聞き方を発音つきで。"
+- name: "人と聖なる場所の撮影"
+  page: preparer/photographier
+  text: "許可の取り方、墓、儀式、ドローン。"
