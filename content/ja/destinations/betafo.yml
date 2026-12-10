@@ -1,0 +1,64 @@
+template: destination
+name: ベタフ
+title: ベタフ：棚田、火口湖、温泉
+description: ベタフの実用ガイド。棚田、タタマリナ湖、アンタフフの滝と温泉。アンツィラベの西22km。
+favourite: false
+photo_note: 実際の写真は後日掲載：ベタフの田んぼ
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 中央高地
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: ベタフをお得に
+verdict: アンツィラベの西22km、モロンダヴァへ向かう道沿いにある高原の小さな町です。死火山と、国内でも指折りの美しい棚田に囲まれています。町はずれでは古い火口をタタマリナ湖が満たし、温泉が小さな湯治場に湧いています。かつてヴァキナンカラトラの都だったベタフには、王の墓とマダガスカル初のルーテル教会が残っています。アンツィラベから日帰りで、トリトリヴァ湖と組み合わせて訪れることが多いです。
+likes:
+- 町を囲む棚田
+- 湖、滝、村を歩いて巡る一日
+dislikes:
+- 宿は少なく、アンツィラベに泊まる
+- 雨季はぬかるむ道
+sights:
+- name: 棚田
+  must: true
+  text: 町の周りの谷や斜面を覆う、水を引いた棚田。
+- name: タタマリナ湖
+  text: 町はずれの小さな火口湖。湖を一周する小道があります。
+- name: アンタフフの滝
+  text: 田んぼを抜けて歩いて行ける、数キロ先の滝。
+tips:
+- kind: bonplan
+  text: 村のガイドと一緒に、ベタフからアンタフフの滝まで歩いて一周しましょう。
+- kind: avoid
+  text: 雨季に未舗装路の奥まで車で入ること。すぐに通れなくなります。
+getting_there:
+- how: アンツィラベから
+  text: RN34を西へ22km、約30分。
+- how: タクシーブルースで
+  text: アンツィラベのバスターミナルから、ベタフ行きかミアンドリヴァズ行きで。
+facts:
+- label: 滞在日数
+  value: アンツィラベから日帰り
+- label: ベストシーズン
+  value: 4月〜11月
+- label: アクセス
+  value: RN34で
+related:
+- destinations/antsirabe
+- destinations/ambatolampy
+faq:
+- q: ベタフへの行き方は？
+  a: アンツィラベから西へ向かうRN34で。町までは22km、車かタクシーブルースで30分です。ほとんどの旅行者はアンツィラベから日帰りで訪れます。
+- q: 温泉に入れますか？
+  a: ベタフには温泉が湧く小さな湯治場があります。設備は簡素で、地元の人が使っています。営業時間は現地で確認しましょう。
+- q: ベタフとトリトリヴァは一緒に回れますか？
+  a: はい。火口湖のトリトリヴァは、アンツィラベとベタフのあいだの同じ地域にあります。途中のアンドライキバ湖も含めて、1日で簡単に組み合わせられます。
+- q: ベストシーズンはいつですか？
+  a: ぬかるみなく歩ける、4月〜11月の乾季です。田んぼは雨のあとの年始めがいちばん青く、収穫期には黄金色になります。
+sources:
+- name: Wikipedia：ベタフ
+  url: https://www.wikiwand.com/en/articles/Betafo
+- name: Routard：ベタフ
+  url: https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/betafo
