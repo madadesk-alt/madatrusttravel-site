@@ -1,0 +1,82 @@
+template: article
+name: "Feste e calendario"
+title: "Le feste in Madagascar: giorni festivi, festival e grandi momenti dell'anno"
+description: "Il calendario delle feste in Madagascar: giorni festivi, il Capodanno malgascio Alahamady Be, la festa dell'Indipendenza del 26 giugno, i festival musicali, la stagione dei famadihana e le feste di fine anno."
+kicker: "Cultura"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Cultura"
+intro: "In Madagascar l'anno segue diversi calendari insieme. Ci sono i giorni festivi ufficiali, le grandi feste cristiane, il Capodanno malgascio, i festival musicali e le cerimonie familiari come i famadihana. Durante queste feste trasporti e hotel si riempiono in fretta: meglio saperlo prima di prenotare."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "La grande festa nazionale"
+    value: "Il 26 giugno, giorno dell'Indipendenza"
+  - label: "Capodanno malgascio"
+    value: "Alahamady Be, fine marzo o inizio aprile"
+  - label: "Festival musicali"
+    value: "Donia a Nosy Be, Zegny'Zo a Diego, Madajazzcar a Tana"
+  - label: "Stagione dei famadihana"
+    value: "Da giugno a ottobre, sugli Altopiani"
+  - label: "Da prevedere"
+    value: "Prenotare voli e hotel intorno alle feste"
+
+sections:
+  - heading: "I giorni festivi"
+    paragraphs:
+      - "In questi giorni chiudono uffici pubblici, banche e molti negozi. Le famiglie viaggiano, e sia i taxi-brousse sia i voli interni sono molto richiesti."
+    table:
+      head: ["Data", "Festa"]
+      rows:
+        - ["1° gennaio", "Capodanno"]
+        - ["8 marzo", "Giornata internazionale della donna"]
+        - ["29 marzo", "Commemorazione dell'insurrezione del 1947"]
+        - ["Marzo o aprile", "Lunedì di Pasqua"]
+        - ["1° maggio", "Festa del lavoro"]
+        - ["Maggio o giugno", "Ascensione e lunedì di Pentecoste"]
+        - ["26 giugno", "Festa dell'Indipendenza"]
+        - ["15 agosto", "Assunzione"]
+        - ["1° novembre", "Ognissanti"]
+        - ["25 dicembre", "Natale"]
+
+  - heading: "Alahamady Be, il Capodanno malgascio"
+    photo: "destinations/antananarivo"
+    caption: "Il palazzo della Regina, ad Antananarivo. Il Capodanno malgascio risale all'epoca dei sovrani merina."
+    paragraphs:
+      - "L'Alahamady Be segna l'inizio dell'anno secondo il calendario lunare malgascio. La data cambia ogni anno e cade di solito a fine marzo o inizio aprile. È una festa legata agli antenati, con riti di purificazione, offerte e raduni sulle colline sacre intorno a Tana, come Ambohimanga."
+      - "A lungo celebrata soprattutto in famiglia e dai custodi della tradizione, negli ultimi anni ha ritrovato un posto importante, con celebrazioni pubbliche ad Antananarivo."
+
+  - heading: "Il 26 giugno, la festa dell'Indipendenza"
+    photo: "culture/hira-gasy"
+    caption: "Una compagnia di hira gasy in costume. Le feste sono spesso occasione di spettacoli di canto e danza."
+    paragraphs:
+      - "Il 26 giugno commemora l'indipendenza del 1960. È la festa più grande dell'anno. Nei giorni precedenti le strade si riempiono di lanterne, bandiere e bancarelle. La sera del 25 i bambini sfilano con le lanterne. Il 26 si tengono parate militari allo stadio di Mahamasina a Tana e in tutte le città, seguite da concerti e balli popolari."
+      - "Molti malgasci indossano abiti tradizionali per l'occasione. Se siete sul posto, è un ottimo momento per respirare l'atmosfera del paese, ma gli ingorghi a Tana sono impressionanti."
+
+  - heading: "I festival musicali"
+    bullets:
+      - "Zegny'Zo, a Diego-Suarez, a maggio. Riunisce artisti di tutto il Madagascar e delle isole dell'Oceano Indiano."
+      - "Donia, a Nosy Be, a fine maggio o inizio giugno, spesso nel fine settimana di Pentecoste. Diversi giorni di concerti, sport e animazioni."
+      - "Il festival delle balene a Sainte-Marie, a luglio, all'inizio della stagione delle megattere."
+      - "Madajazzcar, ad Antananarivo, a ottobre. Concerti jazz in diverse sale della capitale."
+
+  - heading: "Le cerimonie familiari"
+    paragraphs:
+      - "Da giugno a ottobre, durante la stagione secca, le famiglie degli Altopiani organizzano i famadihana, il rivolgimento dei morti. A ovest, presso i Sakalava del Menabe, il fitampoha, il bagno delle reliquie reali, si tiene circa ogni dieci anni a Belo-sur-Tsiribihina. Vi si assiste solo su invito, spesso tramite la propria guida."
+
+  - heading: "Natale e Capodanno"
+    paragraphs:
+      - "Il Natale è una grande festa di famiglia in un paese a maggioranza cristiana. Le chiese sono piene per le messe cantate e si condivide un pranzo di festa, spesso con pollo o zebù. La sera del 31 dicembre ci si augura «Arahaba tratry ny taona», buon anno. Tra Natale e il 5 gennaio, voli interni e hotel sul mare si riempiono in fretta."
+
+sources:
+  - name: "Lonely Planet: feste e festival in Madagascar (in francese)"
+    url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/fetes-festivals"
+  - name: "Le Routard: agenda culturale del Madagascar (in francese)"
+    url: "https://www.routard.com/guide_agenda/madagascar.htm"
+
+related:
+  - culture/famadihana
+  - culture/fitampoha
+  - culture/hira-gasy
+  - preparer/juillet-aout

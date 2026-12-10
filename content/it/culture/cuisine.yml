@@ -1,0 +1,73 @@
+template: article
+name: "La cucina malgascia"
+title: "La cucina malgascia: il riso, il romazava, il ravitoto e cosa assaggiare"
+description: "Scoprire la cucina malgascia: il riso a ogni pasto, i piatti nazionali romazava e ravitoto, le specialità della costa, il cibo di strada e i nostri consigli per mangiare senza pensieri."
+kicker: "Cultura"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Cultura"
+intro: "In malgascio, fare un pasto si dice mihinam-bary, letteralmente «mangiare riso». Il riso, vary, è al centro di quasi ogni pasto, mattina, mezzogiorno e sera. Intorno si serve un accompagnamento, il laoka: un brodo di zebù con le erbe, pesce al cocco, fagioli. La cucina è profumata e poco piccante, e a tavola si aggiunge, se si vuole, un cucchiaino di sakay, il peperoncino."
+
+facts_title: "L'essenziale"
+facts:
+  - label: "La base"
+    value: "Il riso (vary) e il suo accompagnamento (laoka)"
+  - label: "I piatti nazionali"
+    value: "Romazava e ravitoto"
+  - label: "A colazione"
+    value: "Mofo gasy e zuppa di riso"
+  - label: "Dove mangiare"
+    value: "In una hotely, la trattoria malgascia"
+  - label: "Da bere"
+    value: "Il ranovola, l'acqua di riso tostato"
+
+sections:
+  - heading: "Prima di tutto il riso"
+    photo: "img/rizieres-collines"
+    caption: "Risaie a terrazze sugli Altopiani. Il riso fornisce più della metà dell'alimentazione dei malgasci."
+    paragraphs:
+      - "Il riso rappresenta circa il 60 % dell'alimentazione quotidiana dei malgasci. Si mangia asciutto a mezzogiorno, in un grande piatto, e spesso in zuppa la mattina e la sera: è il vary sosoa. Il fondo tostato della pentola serve a preparare il ranovola, un'acqua di riso leggermente affumicata che si beve a tavola al posto dell'acqua."
+      - "L'accompagnamento, il laoka, cambia secondo la regione e i mezzi. Sugli Altopiani si mangiano più zebù, maiale e verdure. Sulle coste dominano pesce, gamberi e latte di cocco."
+
+  - heading: "I piatti da assaggiare"
+    bullets:
+      - "Il romazava. Il piatto nazionale: un brodo di zebù con diverse brèdes, le erbe verdi locali. La brède mafana, che pizzica leggermente la lingua, gli dà il suo sapore."
+      - "Il ravitoto. Foglie di manioca pestate, cotte a lungo con carne di maiale, spesso grassa. Un piatto sostanzioso e molto amato, servito nelle grandi occasioni come tutti i giorni."
+      - "Il vary amin'anana. Riso cotto con erbe e un po' di carne, molto diffuso a colazione sugli Altopiani."
+      - "L'hen'omby ritra. Zebù stufato finché il sugo si è ristretto."
+      - "L'akoho sy voanio. Pollo al latte di cocco, una specialità delle coste."
+      - "Il kitoza. Strisce di zebù essiccate o affumicate, grigliate sul fuoco di legna."
+      - "Gli achards, o lasary. Verdure sott'aceto, mango verde o limone, serviti accanto al riso."
+
+  - heading: "Il cibo di strada"
+    photo: "img/marche-legumes"
+    caption: "Pomodori, aglio, zenzero e spezie su una bancarella del mercato."
+    paragraphs:
+      - "In città si mangia per strada a ogni ora. La mattina le venditrici cuociono i mofo gasy, piccole frittelle di farina di riso leggermente dolci, in stampi di ghisa posati sulla brace. Si mangiano caldi con un caffè. Durante il giorno si trovano i masikita, spiedini di zebù alla griglia, i sambos, frittelle triangolari ripiene, e il koba, una pasta di riso, banana e arachidi cotta in una foglia di banano."
+
+  - heading: "Dove mangiare"
+    paragraphs:
+      - "La hotely è la trattoria malgascia. Nonostante il nome, lì non si dorme. Si servono riso e qualche laoka per qualche migliaio di ariary, di solito in fretta e in abbondanza. È il modo più semplice per mangiare come i malgasci."
+      - "A Tana e nelle città turistiche molti ristoranti servono una cucina malgascia più curata, accanto a piatti francesi, creoli o cinesi. La cucina cinese fa del resto parte della vita quotidiana: il mine sao, spaghetti saltati, e la zuppa cinese sono ovunque."
+
+  - heading: "Mangiare senza pensieri"
+    bullets:
+      - "Preferite piatti ben cotti e serviti caldi."
+      - "Evitate verdure crude, ghiaccio e succhi allungati con acqua del rubinetto."
+      - "Bevete acqua in bottiglia sigillata. Il ranovola, bollito, è in genere sicuro."
+      - "Il ravitoto e alcune salse sono grassi: andateci piano i primi giorni."
+      - "Se siete allergici alle arachidi, fate attenzione al koba e ad alcune salse."
+      - "Niente maiale vicino ad alcuni siti o in alcuni villaggi: è un fady frequente. La vostra guida ve lo segnalerà."
+
+sources:
+  - name: "Le Routard: cucina e bevande in Madagascar (in francese)"
+    url: "https://www.routard.com/guide/madagascar/952/cuisine_et_boissons.htm"
+  - name: "Alimentarium: le delizie della cucina malgascia (in inglese)"
+    url: "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+
+related:
+  - culture/fruits
+  - nature/epices
+  - culture/zebu
+  - culture/fady
