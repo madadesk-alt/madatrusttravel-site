@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Diez guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Veintidós guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -21,6 +21,18 @@ items:
 - name: Diciembre y enero
   page: preparer/decembre-janvier
   text: 'Viajar en las fiestas: dónde hace buen tiempo, qué hacer y qué conviene evitar.'
+- name: "Febrero y marzo"
+  page: preparer/fevrier-mars
+  text: "La temporada de ciclones: las regiones que siguen accesibles y cómo mantener un viaje flexible."
+- name: "Abril y mayo"
+  page: preparer/avril-mai
+  text: "El final de las lluvias, la reapertura de los Tsingy, las cosechas de arroz y los festivales del norte."
+- name: "Julio y agosto"
+  page: preparer/juillet-aout
+  text: "Temporada alta: ballenas en Sainte-Marie, noches frescas en las Tierras Altas, reservas con antelación."
+- name: "De septiembre a noviembre"
+  page: preparer/septembre-novembre
+  text: "Jacarandás en Tana, crías de lémur, últimas ballenas y primeras lluvias."
 - name: Presupuesto
   page: preparer/budget
   text: 'Vuelos, conductor, alojamiento, comidas y parques: horquillas de precios para su presupuesto.'
@@ -39,3 +51,27 @@ items:
 - name: La maleta
   page: preparer/valise
   text: 'Ropa, salud, equipo y documentos: la lista para no olvidar nada.'
+- name: "En familia"
+  page: preparer/en-famille
+  text: "Viajar con niños: itinerario, salud, documentos y actividades que les gustan."
+- name: "Luna de miel"
+  page: preparer/voyage-de-noces
+  text: "Las islas, las combinaciones de naturaleza y playa, la buena época y los errores que evitar."
+- name: "Viajar solo"
+  page: preparer/voyager-seul
+  text: "Desplazarse, compartir gastos, ser prudente y conocer gente viajando en solitario."
+- name: "Teléfono e internet"
+  page: preparer/telephone-internet
+  text: "Los operadores, la tarjeta SIM, la eSIM, el dinero móvil y la cobertura."
+- name: "Propinas y regateo"
+  page: preparer/pourboires-marchandage
+  text: "Cuánto dar al guía o en el restaurante, y cómo regatear en el mercado sin ofender."
+- name: "El taxi-brousse"
+  page: preparer/taxi-brousse
+  text: "Estaciones, reserva, compañías más cómodas, precios y normas de seguridad."
+- name: "Algunas palabras de malgache"
+  page: preparer/mots-malgaches
+  text: "Saludar, dar las gracias, preguntar un precio: las palabras útiles y su pronunciación."
+- name: "Fotografiar con respeto"
+  page: preparer/photographier
+  text: "La gente, las tumbas, las ceremonias, los parques y los drones: lo que hay que saber."
