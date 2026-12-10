@@ -1,0 +1,82 @@
+template: article
+name: "Madagascar en febrero y marzo"
+title: "Madagascar en febrero y marzo: viajar en temporada de ciclones"
+description: "Viajar a Madagascar en febrero o marzo: las regiones que siguen accesibles, el riesgo de ciclón, los sitios cerrados y nuestros consejos para mantener un viaje flexible."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+    page: preparer
+intro: "Febrero y marzo son los meses más delicados del año en Madagascar. Hace calor, llueve mucho en buena parte de la isla y es el corazón de la temporada de ciclones. Aun así se puede viajar, siempre que apunte al suroeste, guarde días de margen y acepte cambiar de programa en el último momento."
+warning: "De enero a marzo, un ciclón puede cerrar carreteras, aeropuertos y puertos durante varios días. Compre billetes modificables y un seguro que cubra las cancelaciones, y siga las alertas de Météo Madagascar durante toda la estancia."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Adónde ir"
+    value: "Suroeste (Tuléar, Ifaty, Anakao), Isalo, Tierras Altas"
+  - label: "Temperaturas"
+    value: "Unos 30 °C en las costas, 25 °C en Tana"
+  - label: "Conviene evitar"
+    value: "Costa este, pistas del oeste, Tsingy de Bemaraha (cerrados)"
+  - label: "El mejor momento"
+    value: "Finales de marzo, cuando las lluvias se calman en las Tierras Altas"
+  - label: "Para quién"
+    value: "Viajeros flexibles, que ya conocen el país o buscan parques vacíos"
+
+sections:
+  - heading: "Por qué es la temporada más difícil"
+    paragraphs:
+      - "La temporada de lluvias alcanza su punto máximo en febrero. Las tormentas llegan casi a diario a las Tierras Altas y a la costa este, los ríos del oeste se desbordan y muchas pistas quedan impracticables. También es cuando los ciclones del océano Índico son más frecuentes. Afectan sobre todo a la costa este, a veces al norte y más rara vez al sur y al oeste."
+      - "En el campo es la época de escasez: las reservas de arroz del año anterior se agotan antes de la nueva cosecha. Los mercados están menos surtidos y la vida es más dura para muchas familias. Téngalo en cuenta si viaja en estas fechas."
+
+  - heading: "El suroeste, la apuesta segura"
+    photo: "destinations/tulear-ifaty"
+    caption: "Una piragua de pescadores en la laguna de Ifaty, la costa más seca de la isla."
+    paragraphs:
+      - "Como en diciembre y enero, la costa entre Tuléar, Ifaty y Anakao es la opción más segura. Llueve poco, incluso en febrero, y los días siguen soleados. Hace calor, a menudo más de 32 °C por la tarde: báñese por la mañana, descanse en las horas de más calor y vuelva a salir cuando baje el sol."
+      - "A la costa se llega en avión hasta Tuléar o por la RN7 desde Tana. La carretera suele seguir abierta, pero un puente puede quedar cortado unas horas tras una tormenta fuerte. Contrate un chófer-guía que sepa en qué estado está la carretera esa semana."
+
+  - heading: "El Isalo y las Tierras Altas entre chaparrones"
+    photo: "destinations/ambalavao"
+    caption: "El sitio de Anja, cerca de Ambalavao, en la RN7. Las Tierras Altas se visitan bien entre chaparrón y chaparrón."
+    paragraphs:
+      - "El Isalo se visita bien en febrero y marzo. Las tormentas suelen caer al final del día, las piscinas naturales están llenas y las cascadas bajan con fuerza. Salga al amanecer y renuncie a los cañones estrechos si amenaza tormenta: el agua sube muy deprisa."
+      - "En las Tierras Altas, las mañanas suelen ser despejadas y la lluvia llega por la tarde. Antsirabe, Ambositra, Fianarantsoa y Ambalavao se visitan sin problema. A finales de marzo el arroz empieza a madurar y en algunos valles llegan las primeras cosechas."
+
+  - heading: "Lo que es mejor dejar para otra temporada"
+    bullets:
+      - "La costa este y Sainte-Marie. Es la región más expuesta a los ciclones y la más lluviosa. Los barcos a Sainte-Marie se cancelan a menudo."
+      - "Los Tsingy de Bemaraha. El parque está cerrado hasta abril y la pista desde Morondava está inundada en algunos tramos."
+      - "El descenso del Tsiribihina y las pistas del noreste. Requieren tiempo y tiempo seco, dos cosas escasas en febrero."
+      - "Los circuitos largos y muy ajustados. Basta un vuelo interior cancelado o una carretera cortada para que se caiga todo lo demás."
+
+  - heading: "Ventajas e inconvenientes"
+    table:
+      head: ["Ventajas", "Inconvenientes"]
+      rows:
+        - ["Parques y hoteles casi vacíos", "Lluvias fuertes en gran parte de la isla"]
+        - ["Paisajes muy verdes, cascadas llenas", "Riesgo de ciclón, sobre todo en la costa este"]
+        - ["Ranas, camaleones y lémures muy activos en el bosque", "Pistas cortadas, Tsingy cerrados"]
+        - ["El suroeste sigue soleado", "Calor fuerte y húmedo en las costas"]
+
+  - heading: "Nuestros consejos para viajar en febrero o marzo"
+    bullets:
+      - "Prepare un circuito corto y sencillo: Tierras Altas, Isalo y después playa en el suroeste, con regreso en avión desde Tuléar."
+      - "Guarde al menos dos días libres antes del vuelo internacional, por si se cancela un vuelo interior."
+      - "No reserve nada no reembolsable en la costa este."
+      - "Siga los boletines de Météo Madagascar y de Météo-France La Réunion, que vigila los ciclones del suroeste del océano Índico."
+      - "Lleve un poncho, calzado que se seque rápido y un buen repelente: hay muchos mosquitos y la malaria está presente en las costas."
+      - "El 29 de marzo el país conmemora la insurrección de 1947. Es festivo: administraciones y bancos cierran."
+
+sources:
+  - name: "Lonely Planet: fiestas y clima en Madagascar, mes a mes (en francés)"
+    url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/fetes-festivals"
+  - name: "Diplomacia belga: consejos para viajar a Madagascar (en francés)"
+    url: "https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/securite-generale-madagascar"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/decembre-janvier
+  - preparer/avril-mai
+  - destinations/tulear-ifaty

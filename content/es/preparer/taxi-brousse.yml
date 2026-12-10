@@ -1,0 +1,75 @@
+template: article
+name: "El taxi-brousse en la práctica"
+title: "El taxi-brousse en Madagascar: cómo funciona, precios y precauciones"
+description: "Viajar en taxi-brousse por Madagascar: las estaciones, la reserva, las compañías más cómodas, el equipaje, los precios y las normas de seguridad que conviene conocer."
+kicker: "Preparar el viaje"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Preparar"
+    page: preparer
+intro: "El taxi-brousse es el transporte de los malgaches. Son minibuses o furgonetas acondicionadas que unen ciudades y pueblos, desde estaciones a menudo ruidosas y animadas. Es la forma más barata de recorrer la isla y una buena manera de compartir el día a día de los viajeros malgaches. También es la más lenta y la menos segura."
+warning: "No viaje nunca de noche por las carreteras nacionales, ni siquiera con una compañía de confianza. Los ministerios de Asuntos Exteriores lo desaconsejan firmemente por los accidentes y los asaltos."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Dónde tomarlo"
+    value: "En la estación, a menudo cerca del mercado"
+  - label: "Reservar"
+    value: "La víspera para los trayectos largos"
+  - label: "Más cómodo"
+    value: "Las compañías Cotisse o Soatrans, en los grandes ejes"
+  - label: "Salida"
+    value: "Cuando el vehículo está lleno, sin hora fija"
+  - label: "Conviene evitar"
+    value: "Los trayectos nocturnos"
+
+sections:
+  - heading: "Cómo funciona"
+    photo: "preparer/securite"
+    caption: "Una carretera mojada atraviesa un pueblo. En las nacionales, los taxis-brousse paran a menudo para recoger o dejar pasajeros."
+    paragraphs:
+      - "Cada ciudad tiene su estación, a veces varias según la dirección. En Tana, las salidas hacia el norte parten de Ambodivona, las del este de Ampasampito y las del sur, por la RN7, de una estación al sur de la ciudad. Los taxis-brousse los gestionan cooperativas: cada una tiene su taquilla, sus vehículos y sus destinos."
+      - "Al llegar, le rodearán gancheros que le preguntan adónde va. Mantenga la calma, diga su destino y compre el billete en la taquilla de la cooperativa, nunca a alguien en la calle. El precio debe figurar en el billete."
+      - "El vehículo sale cuando está lleno. Puede esperar una hora, a veces más. Por el camino para a menudo, para cargar un saco de arroz, dejar a un pasajero o comer en un comedor."
+
+  - heading: "Reservar y elegir asiento"
+    paragraphs:
+      - "Para un trayecto de varias horas, pase por la estación la víspera para reservar. Pida un asiento delante, junto al chófer: a veces cuesta algo más, pero hay más sitio para las piernas y mejor vista de la carretera."
+      - "En los grandes ejes, como Tana-Tamatave, Tana-Fianarantsoa, Tana-Majunga o Tana-Diego, compañías como Cotisse y Soatrans ofrecen autobuses más nuevos, con horarios fijos y a veces una clase más cómoda. Cuestan más, pero siguen siendo mucho más baratas que un coche con chófer. Sus billetes se reservan con antelación, en la estación o por teléfono."
+
+  - heading: "Los precios"
+    paragraphs:
+      - "Las tarifas las fijan las cooperativas y suben con el precio del carburante. En 2024, un Tuléar-Tana costaba unos 75.000 Ar en un taxi-brousse normal. Los trayectos cortos cuestan unos miles de ariary. Pregunte el precio en la taquilla y compruebe que coincide con el que pagan los pasajeros malgaches."
+
+  - heading: "Equipaje y comodidad"
+    photo: "preparer/transports"
+    caption: "La pista de la avenida de los Baobabs. En las pistas, los trayectos en taxi-brousse pueden durar mucho más de lo previsto."
+    bullets:
+      - "Las bolsas grandes viajan en el techo, bajo una lona. Meta sus cosas en una bolsa resistente y cerrada, y lleve encima pasaporte, dinero, teléfono y medicamentos."
+      - "Los asientos son estrechos y el vehículo suele ir lleno. Lleve ropa cómoda, un jersey para las zonas de altura y un pañuelo contra el polvo."
+      - "Lleve agua, algo de comer, papel higiénico y monedas para las paradas."
+      - "Si se marea, tome precauciones: las carreteras de las Tierras Altas tienen muchas curvas."
+
+  - heading: "Seguridad"
+    paragraphs:
+      - "El taxi-brousse es práctico y animado, pero el estado de los vehículos y la conducción dejan a veces que desear. No suba si el chófer parece ebrio o agotado, o si el vehículo va claramente sobrecargado. En un trayecto largo, una compañía de confianza merece el suplemento."
+      - "Organice las etapas para llegar antes del anochecer. Se ofrecen algunas salidas nocturnas para ganar tiempo: rechácelas. Un trayecto que termina tarde obliga además a buscar hotel o taxi a oscuras."
+
+  - heading: "Cuándo es mejor otra opción"
+    bullets:
+      - "Si solo tiene una o dos semanas: el coche con chófer o el avión ahorran días."
+      - "Para las pistas del oeste y del noreste: hace falta un 4x4, y allí los taxis-brousse son escasos y muy lentos."
+      - "En plena temporada de lluvias, cuando las carreteras pueden quedar cortadas durante horas."
+
+sources:
+  - name: "Le Routard: transportes en Madagascar (en francés)"
+    url: "https://www.routard.com/guide/madagascar/945/transport.htm"
+  - name: "L'Express de Madagascar vía AllAfrica: subida de tarifas Toliara-Antananarivo (en francés)"
+    url: "https://fr.allafrica.com/stories/202408270134.html"
+
+related:
+  - preparer/transports
+  - preparer/securite
+  - preparer/voyager-seul
+  - preparer/budget
