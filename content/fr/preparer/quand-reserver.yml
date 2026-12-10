@@ -1,0 +1,86 @@
+template: article
+name: "Quand réserver ?"
+title: "Quand réserver son voyage à Madagascar : vols, lodges et chauffeurs"
+description: "Combien de temps à l'avance réserver le vol international, les vols intérieurs, les hôtels et le chauffeur pour Madagascar, selon la saison, et ce qu'on peut garder pour plus tard."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+intro: "À Madagascar, les bons hôtels sont peu nombreux dans certaines régions, les vols intérieurs ont peu de places et les meilleurs chauffeurs sont réservés tôt en haute saison. Réserver au bon moment évite de payer plus cher pour moins bien."
+warning: "Les horaires des vols intérieurs changent souvent, parfois peu de temps avant le départ. Réserver tôt ne dispense pas de vérifier les horaires la veille et le jour du vol, comme le conseille France Diplomatie."
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Haute saison"
+    value: "Juillet-août, puis octobre-novembre et les fêtes de fin d'année"
+  - label: "En haute saison"
+    value: "Réserver 4 à 6 mois à l'avance"
+  - label: "Hors saison"
+    value: "2 à 3 mois suffisent en général"
+  - label: "À réserver en premier"
+    value: "Le vol international, puis les vols intérieurs et les lodges"
+
+sections:
+  - heading: "Les périodes les plus demandées"
+    photo: "preparer/meilleure-saison"
+    caption: "Rizières des Hautes Terres. La saison sèche, d'avril à novembre, est la plus demandée."
+    paragraphs:
+      - "Juillet et août concentrent le plus de voyageurs : c'est la saison sèche, les vacances d'été en Europe et la saison des baleines à Sainte-Marie. Les fêtes de fin d'année sont aussi très demandées, surtout à Nosy Be. Octobre et novembre attirent beaucoup de voyageurs, avec un temps encore sec et les bébés lémuriens."
+      - "Pendant ces périodes, les lodges des parcs les plus connus, comme Andasibe, l'Isalo, les Tsingy ou Nosy Be, peuvent être complets plusieurs mois à l'avance. Les vols intérieurs vers Morondava, Tuléar, Nosy Be ou Sainte-Marie se remplissent vite."
+
+  - heading: "Le calendrier conseillé"
+    table:
+      head: ["Quoi", "Haute saison", "Reste de l'année"]
+      rows:
+        - ["Vol international", "4 à 6 mois avant", "2 à 3 mois avant"]
+        - ["Vols intérieurs", "En même temps que le circuit", "1 à 2 mois avant"]
+        - ["Lodges dans les parcs et petites îles", "4 à 6 mois avant", "1 à 2 mois avant"]
+        - ["Chauffeur et véhicule", "3 à 4 mois avant", "1 mois avant"]
+        - ["Guides de parc", "Sur place, par l'agence ou l'hôtel", "Sur place"]
+        - ["Excursions en bateau, sorties baleines", "Quelques semaines avant, ou sur place", "Sur place"]
+    paragraphs:
+      - "Ces délais sont des repères, pas des règles. Un voyage simple sur la RN7 en mai se prépare plus vite qu'un circuit dans l'Ouest avec plusieurs vols intérieurs en août."
+
+  - heading: "Dans quel ordre réserver"
+    bullets:
+      - "Fixez d'abord vos dates et la durée du voyage, puis réservez le vol international. Tout le reste en dépend."
+      - "Faites ensuite bâtir le circuit avec l'agence, en même temps que les vols intérieurs, pour que les horaires correspondent."
+      - "Réservez les lodges des parcs et des petites îles dès que le circuit est validé."
+      - "Gardez pour plus tard ce qui se réserve facilement sur place : guides de parc, excursions, restaurants."
+      - "Prenez une assurance voyage au moment du premier paiement, pour être couvert si vous devez annuler."
+
+  - heading: "Réserver tard, est-ce possible ?"
+    paragraphs:
+      - "Oui, surtout hors saison, d'avril à juin ou en septembre. Les agences locales peuvent souvent monter un circuit en quelques semaines. Vous aurez moins de choix d'hôtels et de chauffeurs, et les vols intérieurs peuvent manquer de places. En haute saison, un voyage réservé un mois avant risque de se faire avec des hôtels de second choix, ou en remplaçant un vol par de longues journées de route."
+
+tips:
+  - kind: bonplan
+    text: "Partir en mai-juin ou en septembre : la météo reste agréable, il y a plus de disponibilités et les prix sont souvent plus doux qu'en juillet-août."
+  - kind: avoid
+    text: "Réserver le vol international avant de vérifier les jours où circulent les vols intérieurs dont vous avez besoin. Certaines lignes ne volent que quelques jours par semaine."
+
+faq:
+  - q: "Combien de temps à l'avance réserver pour juillet-août ?"
+    a: "Quatre à six mois à l'avance, surtout si vous voulez des lodges dans les parcs connus ou des vols intérieurs vers l'Ouest, le Sud ou les îles. Les meilleures adresses se remplissent vite."
+  - q: "Peut-on réserver un mois avant ?"
+    a: "Hors saison, souvent oui. En haute saison, c'est plus risqué : moins de choix d'hôtels, vols intérieurs complets, chauffeurs déjà pris."
+  - q: "Faut-il réserver les guides de parc à l'avance ?"
+    a: "En général non. Les guides se prennent à l'entrée du parc, ou par l'agence et l'hôtel la veille. Pour un guide spécialisé, en ornithologie par exemple, mieux vaut prévenir l'agence."
+  - q: "Quelle est la période la moins chère ?"
+    a: "La saison des pluies, de janvier à mars, est la moins demandée, mais certaines régions sont alors difficiles d'accès. Le meilleur compromis entre prix et météo se trouve en mai-juin et en septembre."
+  - q: "Faut-il réserver les vols intérieurs soi-même ?"
+    a: "Mieux vaut les réserver avec l'agence qui organise votre circuit. Elle cale les horaires avec les étapes et peut réorganiser le programme si un vol change."
+
+sources:
+  - name: "France Diplomatie : Madagascar, conseils aux voyageurs (vols intérieurs)"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "KAYAK : prix des vols Paris-Antananarivo selon la période"
+    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
+
+related:
+  - preparer/meilleure-saison
+  - preparer/budget
+  - preparer/vols-interieurs
+  - preparer/payer-agence

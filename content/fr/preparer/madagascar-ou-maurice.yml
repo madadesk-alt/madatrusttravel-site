@@ -1,0 +1,90 @@
+template: article
+name: "Madagascar ou Maurice ?"
+title: "Madagascar ou Maurice : deux voyages très différents dans l'océan Indien"
+description: "Taille, paysages, faune, plages, confort, routes, budget et saison : ce qui sépare un voyage à Madagascar d'un séjour à Maurice, pour choisir celui qui vous convient."
+kicker: "Préparer son voyage"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Préparer"
+    page: preparer
+intro: "Les deux îles sont voisines, à environ deux heures d'avion l'une de l'autre, et on les compare souvent. Pourtant, elles offrent deux voyages qui n'ont presque rien en commun. Maurice est une petite île faite pour se reposer au bord d'un lagon. Madagascar est un pays-continent qu'on parcourt, avec ses routes, ses forêts et ses villages."
+warning: "Cette comparaison reste générale. Les prix, les vols et les conditions d'entrée changent : vérifiez-les pour vos dates avant de réserver."
+
+facts_title: "L'essentiel"
+facts:
+  - label: "Taille"
+    value: "Madagascar est près de 300 fois plus grande que Maurice"
+  - label: "Pour se reposer"
+    value: "Maurice"
+  - label: "Pour découvrir"
+    value: "Madagascar"
+  - label: "Les deux à la fois"
+    value: "Un circuit à Madagascar, puis quelques jours à Maurice"
+
+sections:
+  - heading: "Deux échelles qui n'ont rien à voir"
+    photo: "destinations/nosy-be"
+    caption: "L'archipel de Nosy Be. À Madagascar aussi, on trouve des plages, mais elles se méritent souvent après des jours de route."
+    paragraphs:
+      - "Madagascar couvre environ 587 000 km², plus que la France. Maurice fait un peu plus de 2 000 km² : on en fait le tour en voiture en une journée. À Maurice, on choisit un hôtel et on rayonne autour. À Madagascar, on change d'hôtel presque chaque soir, on passe des heures sur la route et on prend souvent un ou deux vols intérieurs."
+
+  - heading: "Ce qu'on vient chercher"
+    table:
+      head: ["", "Madagascar", "Maurice"]
+      rows:
+        - ["Paysages", "Forêts humides, baobabs, tsingy, canyons, rizières, plages", "Lagons, plages, montagnes volcaniques, champs de canne"]
+        - ["Faune", "Lémuriens, caméléons, baleines : une faune unique au monde", "Faune plus limitée, belle plongée et dauphins"]
+        - ["Rythme", "Circuit, journées de route, plusieurs étapes", "Séjour sur place, excursions à la journée"]
+        - ["Confort", "Très variable : du lodge de charme à l'hôtel très simple", "Hôtellerie de bon niveau presque partout"]
+        - ["Routes", "Lentes, souvent abîmées, jamais de nuit", "Bonnes, distances courtes"]
+        - ["Santé", "Paludisme sur une grande partie de l'île, soins limités hors de Tana", "Pas de paludisme"]
+        - ["Formalités pour les Français", "Visa obligatoire, en ligne ou à l'arrivée", "Pas de visa pour un séjour touristique de moins de trois mois"]
+
+  - heading: "Le budget"
+    paragraphs:
+      - "Sur place, Madagascar coûte moins cher au quotidien : repas, petits hôtels, artisanat. Mais le prix d'un circuit grimpe vite avec la voiture et le chauffeur, les vols intérieurs et les lodges des parcs. Maurice, à l'inverse, coûte plus cher par nuit, surtout dans les grands hôtels de bord de mer, mais on y dépense peu en transport."
+      - "Deux semaines dans chacune des îles peuvent coûter un prix proche. L'écart dépend surtout du niveau de confort choisi et du nombre de vols intérieurs."
+
+  - heading: "Pour qui, quelle île"
+    bullets:
+      - "Maurice si vous voulez surtout vous reposer, voyager avec de jeunes enfants sans contrainte, ou faire un voyage de noces tout confort."
+      - "Madagascar si vous voulez découvrir, voir des animaux qu'on ne trouve nulle part ailleurs, rencontrer des gens et accepter un peu d'imprévu."
+      - "Madagascar avec une fin à Nosy Be ou Sainte-Marie si vous voulez les deux, sans changer de pays."
+      - "Un combiné Madagascar puis Maurice si vous voulez un vrai circuit et une vraie pause, avec un hôtel de grand confort à la fin."
+
+  - heading: "Et la saison ?"
+    paragraphs:
+      - "Les deux îles ont le même rythme général : une saison plus sèche et plus fraîche de mai à octobre, et une saison chaude et humide de novembre à avril, avec un risque de cyclone, surtout de janvier à mars. À Madagascar, la saison décide de ce qu'on peut voir, car certaines pistes deviennent impraticables sous la pluie. À Maurice, elle change surtout la température de l'eau et le nombre de jours de beau temps."
+
+tips:
+  - kind: bonplan
+    text: "Vous hésitez ? Faites les deux. Air Mauritius relie Maurice à Antananarivo : un circuit de deux semaines à Madagascar suivi de quatre jours à Maurice est un combiné classique."
+  - kind: avoid
+    text: "Choisir Madagascar en pensant y trouver le confort et la facilité de Maurice. Le voyage sera magnifique, mais il demande de la patience."
+
+faq:
+  - q: "Madagascar ou Maurice pour un voyage de noces ?"
+    a: "Maurice pour un séjour tout confort au bord d'un lagon. Madagascar pour un voyage plus aventureux, avec une fin de séjour à Nosy Be ou Sainte-Marie. Beaucoup de couples combinent les deux."
+  - q: "Laquelle est la moins chère ?"
+    a: "La vie sur place coûte moins cher à Madagascar, mais un circuit avec chauffeur et vols intérieurs revient vite cher. Maurice coûte plus par nuit, mais peu en transport. Sur deux semaines, les budgets peuvent être proches."
+  - q: "Peut-on voir des lémuriens à Maurice ?"
+    a: "Non. À l'état sauvage, les lémuriens ne vivent qu'à Madagascar et dans l'archipel des Comores, dont Mayotte, où l'homme les a introduits. C'est l'une des grandes raisons de choisir Madagascar."
+  - q: "Faut-il un visa pour les deux ?"
+    a: "Pour Madagascar, oui : le visa se prend en ligne ou à l'arrivée. Pour Maurice, les voyageurs français n'ont pas besoin de visa pour un séjour touristique de moins de trois mois."
+  - q: "Combien de temps de vol entre les deux îles ?"
+    a: "Environ deux heures entre Antananarivo et Maurice, avec Air Mauritius."
+
+sources:
+  - name: "France Diplomatie : Maurice, conseils aux voyageurs (entrée et séjour)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice"
+  - name: "France Diplomatie : Madagascar, conseils aux voyageurs"
+    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+  - name: "Air Mauritius : vols au départ d'Antananarivo"
+    url: "https://www.airmauritius.com/flights/fr/vols-de-antananarivo"
+
+related:
+  - preparer/combiner-iles
+  - preparer/voyage-de-noces
+  - preparer/quelle-region
+  - destinations/nosy-be
