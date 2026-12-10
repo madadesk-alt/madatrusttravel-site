@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを22のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを31のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -75,3 +75,30 @@ items:
 - name: "人と聖なる場所の撮影"
   page: preparer/photographier
   text: "許可の取り方、墓、儀式、ドローン。"
+- name: 何日必要？
+  page: preparer/combien-de-jours
+  text: 7日、10日、15日、21日で見られるものと、日数を無駄にする失敗。
+- name: どの地域を選ぶ？
+  page: preparer/quelle-region
+  text: 中央高地、西部、東部、北部、島々。地域ごとの魅力と向いている人。
+- name: いつ予約する？
+  page: preparer/quand-reserver
+  text: 航空券、ロッジ、国内線、ドライバー。季節ごとの予約の目安。
+- name: ドライバーガイドの選び方
+  page: preparer/chauffeur-guide
+  text: ドライバー、車両、ライセンス、見積もりの中身について聞いておきたいこと。
+- name: 現地の旅行会社への支払い
+  page: preparer/payer-agence
+  text: 前金、送金かカードか、契約と保護。無駄なリスクを負わずに支払うには。
+- name: 国内線
+  page: preparer/vols-interieurs
+  text: エール・マダガスカル、手荷物、遅延と欠航、そしてプランB。
+- name: ドライバーなしでレンタカーを借りる
+  page: preparer/location-voiture
+  text: 免許、レンタカー会社、道路と安全。自分で運転する前に知っておきたいこと。
+- name: ほかの島と組み合わせる
+  page: preparer/combiner-iles
+  text: レユニオン、モーリシャス、マヨット、コモロ。航空便とうまくいく組み合わせ。
+- name: マダガスカルかモーリシャスか
+  page: preparer/madagascar-ou-maurice
+  text: まったく違う二つの旅。景色、野生動物、快適さ、予算、季節。
