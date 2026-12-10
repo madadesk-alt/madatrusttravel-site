@@ -1,0 +1,164 @@
+template: choice
+name: ¿Viajar sin agencia?
+headline: ¿Viajar sin agencia?
+title: ¿Madagascar sin agencia? Agencia local, agencia en Europa o viaje por libre
+description: 'Agencia en Europa, agencia local en Madagascar o viaje por libre: ventajas, límites, protección, precio y un test rápido para saber qué fórmula le conviene.'
+kicker: Elegir bien
+breadcrumb:
+- name: Madagascar
+  page: index
+intro: Se puede organizar todo uno mismo, reservar con una agencia local o pasar por una agencia en Europa. Las tres funcionan, pero el precio, la protección y la comodidad no son iguales. Aquí tiene lo esencial en dos minutos, y un test para saber qué le conviene.
+options_title: Tres formas de viajar
+labels:
+  pros: A favor
+  cons: Límites
+  meters: De un vistazo
+options:
+- id: agence-europe
+  name: Agencia en Europa
+  for: Para quien quiere un interlocutor cerca de casa y la protección más fuerte.
+  pros:
+  - Un asesor cerca de casa.
+  - Si la agencia está establecida en la Unión Europea y le vende un viaje combinado, el derecho europeo le protege, también frente a su quiebra.
+  cons:
+  - 'Por lo general la fórmula más cara: trabaja a su vez con una agencia local.'
+  meters:
+  - level: 3
+    label: Protección jurídica
+  - level: 3
+    label: Precio
+  - level: 1
+    label: Libertad sobre el terreno
+- id: agence-locale
+  name: Agencia local
+  for: Para quien quiere un circuito a medida, organizado por gente que vive allí.
+  pros:
+  - A menudo más barato, sin intermediarios.
+  - Gente que conoce de cerca las carreteras, los chóferes y los hoteles.
+  - Más flexibilidad durante el viaje.
+  cons:
+  - Menos protección jurídica que en Europa. Compruebe la licencia del Ministerio de Turismo y las opiniones.
+  meters:
+  - level: 2
+    label: Protección jurídica
+  - level: 2
+    label: Precio
+  - level: 2
+    label: Libertad sobre el terreno
+- id: autonomie
+  name: Por libre
+  for: Para viajeros con tiempo, que hablan algo de francés y disfrutan de lo imprevisto.
+  pros:
+  - 'El presupuesto más bajo: taxi-brousse, hoteles pequeños, gargotes.'
+  - Libertad total.
+  cons:
+  - Todo lleva más tiempo.
+  - Las autoridades francesas desaconsejan ir solo, sin agencia, a las regiones aisladas.
+  meters:
+  - level: 1
+    label: Protección jurídica
+  - level: 1
+    label: Precio
+  - level: 3
+    label: Libertad sobre el terreno
+quiz:
+  title: Haga el test
+  subtitle: Seis preguntas, treinta segundos
+  label_yes: Sí
+  label_no: 'No'
+  empty: 'Responda a las seis preguntas: la fórmula que mejor le encaja aparecerá aquí y se destacará más arriba.'
+  partial: 'Un último esfuerzo: %n respuestas de %t.'
+  questions:
+  - text: ¿Tiene menos de tres semanas en el país?
+    w_yes:
+    - 1
+    - 2
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: ¿Quiere ir al oeste, al sur o a parques aislados?
+    w_yes:
+    - 1
+    - 1
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: ¿Habla algo de francés y no le asusta lo imprevisto?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: ¿Su presupuesto es más ajustado que su tiempo?
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: ¿Quiere la protección jurídica más fuerte, para un viaje en familia o de novios por ejemplo?
+    w_yes:
+    - 3
+    - 0
+    - 0
+    w_no:
+    - 0
+    - 1
+    - 1
+  - text: ¿Le gusta hablar directamente con quienes organizan su viaje allí?
+    w_yes:
+    - 0
+    - 2
+    - 1
+    w_no:
+    - 1
+    - 0
+    - 0
+  results:
+  - title: Le conviene una agencia en Europa
+    text: 'Prioriza la tranquilidad y la protección. Compruebe que la agencia esté establecida en la Unión Europea y que le venda un viaje combinado: eso es lo que le da las garantías del derecho europeo.'
+  - title: Le conviene una agencia local
+    text: Quiere un circuito a medida, bien organizado, a un precio justo. Elija una agencia con licencia del Ministerio de Turismo, pida varios presupuestos y lea nuestra guía para pagar sin riesgos.
+  - title: Le conviene viajar por libre
+    text: Tiene tiempo y gusto por la aventura. Quédese en los grandes ejes, no circule nunca de noche y recurra a una agencia o a un guía para las regiones aisladas.
+official:
+  title: Lo que dicen las autoridades francesas
+  paragraphs:
+  - France Diplomatie desaconseja aventurarse solo, sin una estructura de tipo agencia, en las regiones aisladas, y recomienda los vehículos con chófer y no viajar de noche. En los grandes ejes como la RN7, muchos viajeros viajan sin embargo por libre, en taxi-brousse o en autobús.
+honest:
+  title: Nuestra posición, con total transparencia
+  paragraphs:
+  - 'MadaTrust Travel pone en contacto a los viajeros con agencias locales acreditadas: tenemos por tanto interés en que elija una agencia, y preferimos decirlo. Si esa es su elección, comparamos gratis varios presupuestos para usted. Después paga directamente a la agencia: MadaTrust Travel nunca toca el dinero de su viaje.'
+  cta: Pedir mi presupuesto gratis
+  links:
+  - page: preparer/payer-agence
+    label: Pagar a una agencia local
+  - page: preparer/taxi-brousse
+    label: Viajar en taxi-brousse
+  - page: preparer/voyager-seul
+    label: Viajar solo
+faq:
+- q: ¿Se puede viajar por Madagascar sin agencia?
+  a: Sí, sobre todo por la RN7 y los grandes ejes, en taxi-brousse o en autobús. Hace falta tiempo y flexibilidad. Para las regiones aisladas, las autoridades francesas desaconsejan ir solo sin una estructura de tipo agencia.
+- q: ¿Sale más barato con una agencia local?
+  a: A menudo, sí. Una agencia en Europa trabaja a su vez con una agencia local, y cada intermediario tiene un coste. Reservando directamente allí, paga menos intermediarios, pero también tiene menos protección jurídica.
+- q: ¿Qué fórmula protege mejor?
+  a: 'Un viaje combinado comprado a un organizador establecido en la Unión Europea: responde de todos los servicios y debe estar garantizado frente a la quiebra. Con una agencia local, los recursos son más difíciles. Por libre, gestiona usted solo cada servicio.'
+- q: ¿MadaTrust Travel es una agencia?
+  a: No. MadaTrust Travel es un servicio gratuito de puesta en contacto. Pedimos y comparamos presupuestos de agencias locales acreditadas. Usted firma y paga directamente a la agencia elegida, que es responsable del viaje.
+sources:
+- name: 'France Diplomatie: consejos a los viajeros para Madagascar (agencias, regiones aisladas, vehículos con chófer; en francés)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'Tu Europa: viajes combinados y servicios de viaje vinculados'
+  url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_es.htm
+- name: 'L''Express de Madagascar vía AllAfrica: la licencia C exigida a los operadores turísticos (noviembre de 2026, en francés)'
+  url: https://fr.allafrica.com/stories/202611190437.html
