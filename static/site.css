@@ -68,9 +68,12 @@ h2 { font-size: 44px; font-weight: 800; }
 .header-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--cond); font-weight: 800; font-size: 28px; text-transform: uppercase; color: var(--forest); }
 .logo em { font-style: normal; color: var(--laterite); }
-.mainnav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-family: var(--cond); font-weight: 700; font-size: 17px; text-transform: uppercase; letter-spacing: 0.03em; }
+.mainnav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-family: var(--cond); font-weight: 700; font-size: 16px; text-transform: uppercase; letter-spacing: 0.03em; }
 .mainnav a { text-decoration: none; }
 .mainnav [aria-current] { color: var(--laterite); }
+.mainnav a.nav-hl { background: #FBE6D6; color: var(--laterite-dark); border: 2px solid var(--laterite); border-radius: 999px; padding: 0 8px; line-height: 1.5; }
+.header-in .btn { padding-left: 14px; padding-right: 14px; }
+.mainnav a.nav-hl:hover, .mainnav a.nav-hl[aria-current] { background: var(--laterite); color: #fff; }
 
 /* Accueil */
 .hero { position: relative; min-height: 500px; border-radius: 10px; background: var(--sand); border: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 36px; gap: 14px; }
