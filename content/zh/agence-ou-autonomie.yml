@@ -1,0 +1,164 @@
+template: choice
+name: 不跟旅行社出行？
+headline: 不跟旅行社出行？
+title: 不跟旅行社去马达加斯加？当地旅行社、本国旅行社还是自由行
+description: 本国旅行社、马达加斯加当地旅行社还是自由行：优点、局限、保障、价格，再加一个快速测试，看看哪种方式适合您。
+kicker: 选对方式
+breadcrumb:
+- name: 马达加斯加
+  page: index
+intro: 您可以全部自己安排，也可以向当地旅行社预订，或者通过本国的旅行社。三种方式都行得通，但价格、保障和舒适度各不相同。这里用两分钟讲清要点，再做个测试，看看哪种适合您。
+options_title: 三种旅行方式
+labels:
+  pros: 优点
+  cons: 局限
+  meters: 一目了然
+options:
+- id: agence-europe
+  name: 本国旅行社
+  for: 适合想要身边有人可以咨询、并希望得到最强保障的人。
+  pros:
+  - 顾问就在身边。
+  - 如果旅行社设在欧盟并向您出售包价旅游，欧盟法律会保护您，包括在它破产时。其他国家和地区有各自的规定。
+  cons:
+  - 通常最贵：它自己也要和当地旅行社合作。
+  meters:
+  - level: 3
+    label: 法律保障
+  - level: 3
+    label: 价格
+  - level: 1
+    label: 当地自由度
+- id: agence-locale
+  name: 当地旅行社
+  for: 适合想要由当地人量身定制行程的人。
+  pros:
+  - 往往更便宜，没有中间商。
+  - 对道路、司机和酒店都很熟悉的人。
+  - 旅途中更灵活。
+  cons:
+  - 法律保障不如本国的组团社。请核实旅游部执照并查看评价。
+  meters:
+  - level: 2
+    label: 法律保障
+  - level: 2
+    label: 价格
+  - level: 2
+    label: 当地自由度
+- id: autonomie
+  name: 自由行
+  for: 适合有时间、会一点法语、喜欢意外的旅行者。
+  pros:
+  - 预算最低：丛林出租车、小旅馆、小饭馆。
+  - 完全自由。
+  cons:
+  - 做什么都更花时间。
+  - 法国政府不建议没有旅行社、独自前往偏远地区。
+  meters:
+  - level: 1
+    label: 法律保障
+  - level: 1
+    label: 价格
+  - level: 3
+    label: 当地自由度
+quiz:
+  title: 做个测试
+  subtitle: 六个问题，三十秒
+  label_yes: 是
+  label_no: 否
+  empty: 回答六个问题：最适合您的方式会显示在这里，并在上方突出显示。
+  partial: 再加把劲：已回答%n题，共%t题。
+  questions:
+  - text: 您在当地的时间少于三周吗？
+    w_yes:
+    - 1
+    - 2
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: 您想去西部、南部或偏远的国家公园吗？
+    w_yes:
+    - 1
+    - 1
+    - 0
+    w_no:
+    - 0
+    - 0
+    - 1
+  - text: 您会一点法语，而且不怕意外吗？
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: 您的预算比时间更紧吗？
+    w_yes:
+    - 0
+    - 1
+    - 2
+    w_no:
+    - 1
+    - 1
+    - 0
+  - text: 您想要最强的法律保障吗？比如家庭出游或蜜月旅行。
+    w_yes:
+    - 3
+    - 0
+    - 0
+    w_no:
+    - 0
+    - 1
+    - 1
+  - text: 您喜欢直接和当地安排行程的人沟通吗？
+    w_yes:
+    - 0
+    - 2
+    - 1
+    w_no:
+    - 1
+    - 0
+    - 0
+  results:
+  - title: 本国旅行社适合您
+    text: 您看重安心和保障。如果是欧盟的旅行社，请确认它以包价旅游的形式销售；其他国家和地区，请了解当地的旅客保护制度。
+  - title: 当地旅行社适合您
+    text: 您想要一个安排周到、价格合理的定制行程。请选择持有旅游部执照的旅行社，多要几份报价，并阅读我们的安全付款指南。
+  - title: 自由行适合您
+    text: 您有时间，也喜欢冒险。请留在主干道上，绝不夜间赶路，去偏远地区时请找旅行社或向导。
+official:
+  title: 法国政府怎么说
+  paragraphs:
+  - 法国外交部不建议在没有旅行社这类机构陪同的情况下独自前往偏远地区，并建议使用带司机的车辆、不在夜间出行。不过在7号国道这样的主干道上，仍有很多旅行者乘丛林出租车或巴士自由行。
+honest:
+  title: 坦诚说明我们的立场
+  paragraphs:
+  - MadaTrust Travel为旅行者对接持证的当地旅行社，所以您选择旅行社对我们有利，我们宁愿直说。如果您这样选择，我们免费为您比较多份报价。之后您直接付款给旅行社：MadaTrust Travel从不经手您的旅费。
+  cta: 免费获取报价
+  links:
+  - page: preparer/payer-agence
+    label: 向当地旅行社付款
+  - page: preparer/taxi-brousse
+    label: 乘丛林出租车旅行
+  - page: preparer/voyager-seul
+    label: 独自旅行
+faq:
+- q: 不跟旅行社能游马达加斯加吗？
+  a: 能，尤其是在7号国道和主干道上，可以乘丛林出租车或巴士。需要时间和灵活性。至于偏远地区，法国政府不建议在没有旅行社这类机构的情况下独自前往。
+- q: 找当地旅行社更便宜吗？
+  a: 通常是的。本国旅行社自己也要和当地旅行社合作，每多一个中间商就多一份成本。直接在当地预订，中间商更少，但法律保障也更弱。
+- q: 哪种方式保障最好？
+  a: 向设在欧盟的组团社购买包价旅游：组团社对所有服务负责，并须有破产保障。其他国家和地区有各自的规定。找当地旅行社，维权更难；自由行则一切自己处理。
+- q: MadaTrust Travel是旅行社吗？
+  a: 不是。MadaTrust Travel是免费的对接服务。我们向持证的当地旅行社索取报价并加以比较。您直接与所选旅行社签约并付款，由它对旅行负责。
+sources:
+- name: 法国外交部：马达加斯加旅行建议（旅行社、偏远地区、带司机车辆，法语）
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: Your Europe：包价旅游和关联旅游安排（英语）
+  url: https://europa.eu/youreurope/citizens/travel/holidays/package-travel/index_en.htm
+- name: L'Express de Madagascar（经AllAfrica）：旅游经营者须持C类执照（2026年11月，法语）
+  url: https://fr.allafrica.com/stories/202611190437.html
