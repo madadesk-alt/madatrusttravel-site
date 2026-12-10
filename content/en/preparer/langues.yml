@@ -1,0 +1,64 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Which language to speak?
+title: 'Which language to speak in Madagascar: Malagasy, French, English'
+description: 'Malagasy is spoken everywhere, French in towns and in tourism, English mainly on Nosy Be and with guides: what you need to know to make yourself understood in Madagascar.'
+intro: All Malagasy people speak the same language, Malagasy, from one end of the island to the other, with regional accents and words. French is still very present, a legacy of colonisation and school, but far less in the countryside than in towns. English is gaining ground in tourism.
+facts_title: Key points
+facts:
+- label: National language
+  value: Malagasy, spoken by everyone
+- label: Official languages
+  value: Malagasy and French
+- label: French
+  value: Common in towns, hotels and among guides
+- label: English
+  value: Mainly on Nosy Be, in large hotels and with some guides
+sections:
+- heading: Malagasy, everyone's language
+  photo: culture/kabary
+  caption: A speaker during a kabary performance, the art of oratory in Malagasy.
+  paragraphs:
+  - 'Malagasy belongs to the Austronesian language family, like Indonesian or Tagalog: a trace of the first inhabitants who came from South-East Asia over a thousand years ago. It has been written in the Latin alphabet since the early 19th century and is pronounced roughly as it is written, apart from a few final vowels that are swallowed.'
+  - The standard language comes from the Merina speech of the Highlands. On the coast, dialects change a lot, but everyone understands each other.
+- heading: French, mostly in towns
+  paragraphs:
+  - 'French is an official language alongside Malagasy. You hear it in government offices, newspapers, hotels, restaurants and among guides. In Antananarivo, many people speak it well. In the countryside, adults who had little schooling barely understand it: a gesture, a smile and a few words of Malagasy do the job.'
+  - 'Speak slowly, in simple sentences, and without raising your voice. Malagasy people are often too polite to say they didn''t understand: check by rephrasing.'
+- heading: What about English?
+  paragraphs:
+  - English was an official language from 2007 to 2010, but it is still not widespread. It is spoken in large hotels, on Nosy Be, and by many park guides, who work with travellers from all over the world. If you don't speak French, ask for an English-speaking guide when you book.
+- heading: Words that open doors
+  bullets:
+  - 'Salama: hello.'
+  - 'Manao ahoana: hello, how are you.'
+  - 'Misaotra: thank you. Misaotra betsaka: thank you very much.'
+  - 'Azafady: please, excuse me.'
+  - 'Tsara be: very good.'
+  - 'Veloma: goodbye.'
+tips:
+- kind: bonplan
+  text: Learn to say "misaotra" and "azafady" before you arrive. Said with a smile, they transform the welcome.
+- kind: avoid
+  text: Taking silence for agreement. If the person nods without answering, rephrase your question another way.
+faq:
+- q: Is French spoken in Madagascar?
+  a: Yes, in towns, hotels, restaurants and among guides. Much less in the countryside. French is an official language alongside Malagasy.
+- q: Can you travel in Madagascar speaking English?
+  a: Yes, with an English-speaking guide and in tourist hotels. In everyday life, English is still not widely spoken.
+- q: How do you say thank you in Malagasy?
+  a: '"Misaotra", pronounced roughly "mi-sowtr". "Misaotra betsaka" means thank you very much.'
+sources:
+- name: 'Wikipedia: Malagasy language (in French)'
+  url: https://fr.wikipedia.org/wiki/Malgache
+- name: 'Wikipedia: Languages of Madagascar (in French)'
+  url: https://fr.wikipedia.org/wiki/Langues_%C3%A0_Madagascar
+related:
+- preparer/mots-malgaches
+- preparer/chauffeur-guide
+- culture/peuples

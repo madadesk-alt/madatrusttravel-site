@@ -1,0 +1,67 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Plague, dengue, measles
+title: 'Plague, dengue, measles and mpox in Madagascar: what is the risk for travellers?'
+description: 'Plague still exists in Madagascar, dengue and chikungunya circulate on the coast, and measles caused a major epidemic: what these diseases really mean for a tourist, and how to protect yourself.'
+intro: When you plan a trip to Madagascar, you soon come across the word "plague". The disease does exist on the island, every year. The risk for a traveller is still very low. Dengue and other mosquito-borne diseases need more day-to-day attention.
+facts_title: Key points
+facts:
+- label: Plague
+  value: Endemic, mainly in rural Highlands, from September to April
+- label: Dengue and chikungunya
+  value: Spread by day-biting tiger mosquitoes, mostly in towns and on the coast
+- label: Measles
+  value: Check your vaccination is up to date
+- label: Health hotline
+  value: 115, to report a suspected case
+sections:
+- heading: 'Plague: real, but far from travellers'
+  photo: img/rizieres-collines
+  caption: The Highland countryside, where plague circulates in the hot season.
+  paragraphs:
+  - Madagascar accounts for about three quarters of the plague cases recorded worldwide. The disease lives in rats and passes to humans through their fleas. It mainly affects Highland villages during the hot, wet season, usually from September to April. In 2026, cases were again confirmed in the Analamanga, Haute Matsiatra and Amoron'i Mania regions.
+  - Travellers who sleep in hotels and follow a classic route are almost never affected. The big recent exception dates from 2017, when a pneumonic plague epidemic reached the towns and killed more than 200 people. There is no vaccine, but the disease responds very well to antibiotics if treated early, and treatment is free in every health centre in the country.
+  bullets:
+  - 'Use repellent on your legs and ankles: it also protects against fleas.'
+  - Do not touch dead animals, rats or others.
+  - Avoid gatherings in an area where an epidemic is announced.
+  - A high fever in the days after a stay in rural areas means seeing a doctor quickly.
+- heading: Dengue, chikungunya and malaria
+  paragraphs:
+  - 'Dengue and chikungunya are spread by the tiger mosquito, which bites during the day, mostly in towns and on the coast. Chikungunya cases were confirmed in Tamatave, Majunga and Antsirabe in early 2026. There is no specific treatment: the only real protection is avoiding bites.'
+  - Malaria is spread by a mosquito that bites at night. It remains the first disease to take seriously in Madagascar, and your doctor will tell you whether preventive treatment is needed for your route.
+  bullets:
+  - An effective repellent, reapplied often, day and evening.
+  - Long, light-coloured clothes at the end of the day.
+  - A mosquito net at night.
+  - 'No aspirin or ibuprofen for a fever without medical advice: with dengue, they increase the risk of bleeding.'
+- heading: Measles and mpox
+  paragraphs:
+  - Madagascar went through a major measles epidemic from 2018. Vaccination has been stepped up since, but the disease still circulates. For an adult, just check you have had two doses of vaccine.
+  - Since late December 2025, the country has faced its first mpox epidemic. It spreads through close contact, mainly skin contact and sex, and rarely affects travellers who avoid such contact. Check the situation before you leave.
+tips:
+- kind: bonplan
+  text: 'Book a travel health appointment four to six weeks before departure: one visit covers vaccines, malaria and your first-aid kit.'
+- kind: avoid
+  text: Cancelling your trip because of plague. For a traveller the risk is very low; mosquito bites deserve far more attention.
+faq:
+- q: Is plague dangerous for tourists in Madagascar?
+  a: The risk is very low. The disease mainly affects Highland villages in the hot season, and responds well to antibiotics if treated early. Repellent and common sense are enough.
+- q: Is there a plague vaccine?
+  a: No, there is no vaccine available for travellers. Prevention means protecting yourself from fleas and seeing a doctor quickly if you have a high fever.
+- q: Do I need a measles vaccine before leaving?
+  a: Just check that you have had two doses of measles vaccine. If not, catch up before departure.
+sources:
+- name: 'L''Express de Madagascar via AllAfrica: Madagascar has 75% of the world''s plague cases (November 2026)'
+  url: https://fr.allafrica.com/stories/202611090643.html
+- name: 'Institut Pasteur: plague in Madagascar, the seasonality of epidemics (in French)'
+  url: https://www.pasteur.fr/fr/en-ce-moment/nos-actualites/actualites/peste-madagascar-un-nouveau-modele-pour-comprendre-la-saisonnalite-des-epidemies
+related:
+- preparer/sante
+- preparer/petites-betes
+- preparer/valise

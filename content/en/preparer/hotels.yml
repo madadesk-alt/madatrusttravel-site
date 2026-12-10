@@ -1,0 +1,67 @@
+template: article
+name: 'Hotels: what to expect'
+title: 'Hotels in Madagascar: hot water, electricity, mosquito nets, what to expect for your budget'
+description: 'Small hotels, comfortable hotels and lodges: what you really find in rooms in Madagascar, hot water, power cuts, mosquito nets, wifi, and how to book.'
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+intro: A $22 room in Antsirabe and a $165 lodge on the edge of a park have little in common. Both can still run out of electricity in the evening.
+facts_title: Key points
+facts:
+- label: Simple room
+  value: $16 to $40 a night
+- label: Comfortable hotel
+  value: $55 to $165 a night
+- label: Electricity
+  value: Frequent cuts, even in town
+- label: Bring
+  value: Head torch, power bank, a warm layer for the Highlands
+sections:
+- heading: Small hotels
+  photo: preparer/sante
+  caption: A simple room with its mosquito net, standard in most hotels.
+  paragraphs:
+  - For $16 to $40 a room, you stay in a hotel usually run by a family. The room is clean in most cases, with a mosquito net, a fan on the coast and sometimes a hot shower from a small electric water heater. When the power goes, so does the hot water.
+  - 'There is often wifi at reception, slow outside the towns. Breakfast, coffee, bread, butter and jam, is rarely included: ask when you book.'
+- heading: Comfortable hotels and lodges
+  paragraphs:
+  - 'For $55 to $165 a night, you get air conditioning on the coast, proper hot water, a restaurant and often a pool. Park lodges, such as at Andasibe, Ranomafana or Isalo, focus on the setting: wooden or stone bungalows, terraces over the forest.'
+  - The more remote the lodge, the more precious the electricity. It often comes from a generator or solar panels, and only at certain hours, usually in the evening. Charge your devices as soon as the power comes back.
+- heading: Power cuts, cold and mosquitoes
+  paragraphs:
+  - The national utility Jirama regularly carries out load shedding, rotating power cuts, in the big towns, including Antananarivo, Tamatave and Diego-Suarez. Good hotels have a generator, small ones not always.
+  - 'In the Highlands, in Antsirabe or Fianarantsoa, nights from June to August are cold and rooms are almost never heated. Ask for an extra blanket. On the coast, check the mosquito net when you arrive and report any holes: a strip of tape does the job.'
+  bullets:
+  - A head torch for evening power cuts.
+  - A power bank charged at every opportunity.
+  - A fleece and warm socks for the Highlands.
+  - 'Earplugs: roosters, dogs and churches wake up early.'
+- heading: Booking and paying
+  paragraphs:
+  - Comfortable hotels can be booked on the big platforms. Small hotels tend to answer by phone, WhatsApp or email. In high season, from July to September and around Christmas, book the key stops in advance, especially near the parks.
+  - In small hotels you often pay in ariary, in cash. Pricier hotels take cards, sometimes with a fee. Ask before you settle in.
+tips:
+- kind: bonplan
+  text: Ask to see the room before paying. It is normal in Madagascar, and two rooms in the same hotel can be very different.
+- kind: avoid
+  text: Counting on your bank card in bush hotels. Always keep enough cash for one night.
+faq:
+- q: Is there hot water in hotels in Madagascar?
+  a: In most comfortable hotels, yes. In small hotels it comes from an electric water heater and stops during power cuts. In some remote lodges it depends on the hours the generator runs.
+- q: Should I bring a mosquito net?
+  a: 'It is not essential: most hotels provide one. A treated net is still useful if you stay with a local family or camp.'
+- q: Are hotels heated in the Highlands?
+  a: 'Almost never. From June to August, nights are cold in Antsirabe or Fianarantsoa: ask for an extra blanket and bring a warm layer.'
+sources:
+- name: 'L''Express de Madagascar via AllAfrica: rotating power cuts hit several towns (July 2026)'
+  url: https://fr.allafrica.com/stories/202607020180.html
+- name: 'L''Express de Madagascar: Jirama looks for a way out (October 2026)'
+  url: https://www.lexpress.mg/2026/10/energie-la-jirama-cherche-une-issue.html
+related:
+- preparer/chez-l-habitant
+- preparer/budget
+- preparer/valise
+- preparer/quand-reserver

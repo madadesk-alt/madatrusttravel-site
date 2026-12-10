@@ -1,0 +1,71 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: 15 Malagasy souvenirs
+title: 15 souvenirs from Madagascar that are useful, local and support artisans
+description: 'Raffia, lambahoany, silk, Antemoro paper, wild pepper, vanilla, chocolate: fifteen souvenirs made in Madagascar, where to buy them and how to bring them home.'
+intro: 'The best souvenirs from Madagascar get used once you are home: a raffia basket for the market, a sarong for the beach, wild pepper for cooking. They are made locally, often by women working in cooperatives, and the money stays in the country.'
+facts_title: Key points
+facts:
+- label: Where to buy
+  value: From the artisan, in a cooperative, or at La Digue market in Tana
+- label: The lightest
+  value: Raffia, lambahoany, Antemoro paper, spices
+- label: Keep
+  value: The invoices, especially for wood and vanilla
+- label: Avoid
+  value: Animals, protected plants, rosewood
+sections:
+- heading: To wear and use
+  photo: artisanat/papier-antemoro
+  caption: Antemoro paper with dried flowers, handmade in Ambalavao.
+  bullets:
+  - A handwoven raffia basket or bag, strong and light.
+  - A straw hat, essential on the spot and useful back home.
+  - 'A lambahoany, the printed sarong, with a Malagasy proverb written along the bottom: ask someone to translate it.'
+  - A wild silk scarf, woven in the Highlands around Ambalavao and Soatanana.
+  - An embroidered tablecloth or napkins, a speciality of Tana and Antsirabe.
+- heading: To hang and display
+  bullets:
+  - Antemoro paper, handmade in Ambalavao with dried flowers set into the pulp.
+  - A piece of Zafimaniry marquetry, such as a box or tray, bought in Ambositra.
+  - 'A zebu horn object: spoon, comb, bracelet.'
+  - A recycled metal toy, a car or bush taxi made from cans, in Antsirabe.
+  - A polished decorative stone, labradorite or quartz, with its invoice.
+- heading: To eat and drink
+  bullets:
+  - Vanilla from the Sava, supple and fragrant.
+  - Wild pepper, voatsiperifery, picked in the forest, with a woody, lemony scent.
+  - Pink peppercorns and cloves, for everyday cooking.
+  - Chocolate made in Madagascar from Sambirano cocoa.
+  - A rhum arrangé in a labelled bottle, well wrapped in the hold.
+- heading: Buying fairly
+  paragraphs:
+  - 'Buy from the artisan whenever you can, in their workshop or cooperative: in Ambalavao for silk and paper, in Ambositra for wood, in Antsirabe for embroidery and toys, in the Sava for vanilla. You pay the right price, and you often see the work.'
+  - 'La Digue market in Tana, on the road to the airport, has almost everything for last purchases. Bargain with a smile, but without crushing the price: a few thousand ariary make little difference to you and a lot to the artisan.'
+tips:
+- kind: bonplan
+  text: 'Leave room in your suitcase from the start, or bring a folding bag: raffia and fabrics take up space, not weight.'
+- kind: avoid
+  text: Bringing back a tortoise shell, rare shells, an orchid or a rosewood object. It is forbidden, and these purchases fuel looting.
+faq:
+- q: What souvenir should I bring back from Madagascar?
+  a: A raffia item, a lambahoany, a silk scarf, Antemoro paper, wild pepper or vanilla. They are light, useful and made locally.
+- q: Where can I buy crafts in Madagascar?
+  a: From Highland artisans in Ambalavao, Ambositra and Antsirabe, or at La Digue market in Antananarivo, on the road to the airport.
+- q: Which souvenirs are forbidden?
+  a: Animals and their parts, protected plants like orchids, rosewood and funerary objects. They are seized at customs.
+sources:
+- name: 'Wikipedia: lambahoany, the Malagasy sarong (in French)'
+  url: https://fr.wikipedia.org/wiki/Lambahoany
+- name: 'Wikipedia: voatsiperifery, Madagascar''s wild pepper (in French)'
+  url: https://fr.wikipedia.org/wiki/Voatsiperifery
+related:
+- artisanat/soie
+- artisanat/papier-antemoro
+- preparer/rapporter-douane
+- preparer/marches

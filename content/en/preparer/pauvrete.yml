@@ -1,0 +1,65 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Facing poverty
+title: 'Facing poverty in Madagascar: understanding it and acting fairly'
+description: Madagascar is one of the poorest countries in the world. How to handle that shock while travelling, which gestures help, and which do more harm than good.
+intro: 'Madagascar is one of the poorest countries in the world. According to the World Bank, about two in three Malagasy people lived below the international poverty line in 2025. When you travel, you see it at once: barefoot children, earth houses, beggars in the streets of Tana. Many travellers feel uneasy, guilty or powerless. These reactions are normal, and there are fair ways to respond to them.'
+facts_title: Key points
+facts:
+- label: Poverty
+  value: 66.5% of the population in 2025, according to the World Bank
+- label: The gesture that helps
+  value: Spending locally, at a fair price
+- label: Avoid
+  value: Money handed out at random, stolen photos
+- label: Keep in mind
+  value: Poverty does not mean misery or a lack of dignity
+sections:
+- heading: What you will see
+  photo: img/rizieres-collines
+  caption: Rice fields and hills of the Highlands.
+  paragraphs:
+  - 'In the countryside, most families live from growing rice, raising livestock and fishing, without electricity or running water. In towns, many get by on small trades: rickshaw pullers, street vendors, washerwomen. There are more beggars in Antananarivo than anywhere else.'
+  - 'You will also see children playing, lively markets, families in their Sunday best on worship days, and very strong solidarity. Malagasy people speak of fihavanana, the bond that unites relatives, neighbours and the village. Keep that in mind: these families are not defined by their poverty.'
+- heading: Gestures that help
+  paragraphs:
+  - 'Tourism supports tens of thousands of families. Every local expense counts: a park guide, a driver, a night in a small hotel, a meal in a hotely, an object bought from the artisan. Pay the fair price, leave a decent tip, and bargain without crushing the price.'
+  - 'If you want to give more, choose a reliable local charity, ideally recommended by someone who knows it, and give money rather than items bought in Europe: the charity knows what is lacking, and buying locally gives traders work.'
+  bullets:
+  - Hire local guides and drivers.
+  - Sleep and eat in places run by Malagasy people.
+  - Buy crafts directly from the makers.
+  - Support a local charity whose work you know.
+- heading: What does more harm than good
+  paragraphs:
+  - Giving money or sweets to children encourages begging and missing school. Photographing without asking, especially someone in a difficult situation, robs people of their dignity. Orphanage visits, often offered to travellers, can sustain a system in which children are separated from their families to attract donations.
+- heading: Living with the shock
+  paragraphs:
+  - 'The first days, especially in Tana, can be hard. Talk about it with your guide: most are happy to explain their country, its difficulties and what is changing. Reading a little Malagasy history and news before you leave also helps you understand what you see, instead of just taking it in.'
+tips:
+- kind: bonplan
+  text: Ask your guide about their family, village and work. You will understand the country better, and the relationship changes.
+- kind: avoid
+  text: Visiting an orphanage as you would a sight. If you want to help children, go through a recognised charity that works with families.
+faq:
+- q: Is Madagascar a poor country?
+  a: Yes, one of the poorest in the world. According to the World Bank, about two in three inhabitants lived below the international poverty line in 2025.
+- q: How can you help when travelling in Madagascar?
+  a: 'By spending locally at a fair price: guides, drivers, hotels and restaurants run by Malagasy people, crafts bought from the makers. To go further, a reliable local charity.'
+- q: Should you give to beggars?
+  a: It is a personal choice. Avoid giving to children, and prefer supporting charities that work for the long term.
+sources:
+- name: 'World Bank: Madagascar overview'
+  url: https://www.banquemondiale.org/fr/country/madagascar/overview
+- name: 'Wikipedia: fihavanana, the Malagasy value of solidarity (in French)'
+  url: https://fr.wikipedia.org/wiki/Fihavanana
+related:
+- preparer/donner-aux-enfants
+- preparer/volontariat
+- preparer/photographier
+- preparer/pourboires-marchandage

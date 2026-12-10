@@ -1,0 +1,62 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Seniors, pregnancy, reduced mobility
+title: Madagascar for seniors, pregnant women and travellers with reduced mobility
+description: 'Tiring roads, heat, limited healthcare, malaria: how to adapt a trip to Madagascar when you are a senior, pregnant or have reduced mobility.'
+intro: 'Madagascar is not just for young hikers. Many travellers over 70 have wonderful trips there. The country still asks for stamina: long hours on the road, heat, few adapted facilities, limited healthcare outside the capital. With a suitable itinerary, everything becomes simpler.'
+warning: International health authorities advise pregnant women to avoid malaria areas when possible. Talk to your doctor before booking.
+facts_title: Key points
+facts:
+- label: Insurance
+  value: With repatriation, essential
+- label: Pace
+  value: Four to five hours on the road a day at most
+- label: Accessibility
+  value: Very few adapted hotels and sites
+- label: Healthcare
+  value: Adequate in Tana, very limited elsewhere
+sections:
+- heading: For seniors
+  photo: destinations/canal-des-pangalanes
+  caption: The Pangalanes canal is explored by boat, with no effort.
+  paragraphs:
+  - The most tiring part is the roads. A comfortable car with a driver, shorter stages and two nights in the same place every two or three days make the trip far more restful. One or two domestic flights spare you long days on rough tracks.
+  - 'In the parks, choose the short circuits: at Andasibe, Ranomafana or Montagne d''Ambre, guides offer loops of one to two hours. Isalo, the Tsingy or Ankarana take more effort and good legs. Tell the guide your level before setting off: they will adapt.'
+- heading: During pregnancy
+  paragraphs:
+  - Malaria is more serious during pregnancy, and not all preventive treatments suit pregnant women. Dengue, chikungunya and bumpy roads add to the risks. Health authorities advise avoiding malaria areas during pregnancy if the trip can wait.
+  - If you go anyway, do so with your doctor's agreement, choose a simple stay near Antananarivo or a hospital, and check that your insurance covers pregnancy and repatriation.
+- heading: With reduced mobility
+  paragraphs:
+  - 'Adapted facilities are rare. Pavements are high or missing, Tana is a city of hills and steps, and few hotels have adapted rooms. Domestic flights often board on foot or by stairs: ask for assistance when you book.'
+  - The trip is still possible with an agency that understands your needs. It will choose ground-floor hotels, a suitable vehicle and easily accessible sites, such as the seafronts of Nosy Be or some flat trails near the parks. Ask for photos of the rooms and bathrooms before confirming.
+- heading: Health and insurance
+  paragraphs:
+  - Outside Antananarivo, hospitals often lack resources, and evacuation to Réunion or Europe is very expensive. Travel insurance with assistance and repatriation is essential. Bring enough of your medication, with the prescription, in your cabin bag.
+tips:
+- kind: bonplan
+  text: 'Ask the agency for a front seat or a minibus with a step: a detail that spares your knees over several hundred kilometres.'
+- kind: avoid
+  text: Stringing together several long days on the road. Better to see fewer regions and enjoy them.
+faq:
+- q: Can you go to Madagascar at 75?
+  a: Yes, many travellers of that age do. Plan a comfortable car, short stages, domestic flights for long distances and good insurance with repatriation.
+- q: Can you travel to Madagascar while pregnant?
+  a: Health authorities advise avoiding malaria areas during pregnancy when possible. If you go, do so with your doctor's agreement and insurance that covers pregnancy.
+- q: Is Madagascar wheelchair accessible?
+  a: 'It is difficult but possible with an agency that understands your needs: ground-floor hotels, a suitable vehicle, chosen sites. Public facilities are rare.'
+sources:
+- name: 'CDC: Madagascar, health information for travellers (malaria, pregnancy)'
+  url: https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar
+- name: 'France Diplomatie: Madagascar travel advice (health, medical facilities)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/sante
+- preparer/temps-de-trajet
+- preparer/chauffeur-guide
+- preparer/en-famille

@@ -1,0 +1,62 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: 'Volunteering: the pitfalls'
+title: 'Volunteering and voluntourism in Madagascar: the pitfalls to avoid'
+description: 'Orphanages, short paid placements, projects that need no skills: why voluntourism can harm Madagascar, and how to get involved usefully if you want to help.'
+intro: 'Spending two weeks in Madagascar building a school or looking after orphans: the idea appeals to many travellers, and agencies sell these trips at a high price. This voluntourism, a mix of travel and volunteering, starts from good intentions. Badly designed, though, it does more harm than good.'
+facts_title: Key points
+facts:
+- label: Steer clear of
+  value: Stays in orphanages
+- label: Be wary of
+  value: Short paid placements that ask for no skills
+- label: Useful
+  value: Rare skills, a long time, or a donation to a local charity
+- label: The right question
+  value: Could a Malagasy person do this work, for pay?
+sections:
+- heading: Why orphanages are a problem
+  photo: destinations/ambalavao
+  caption: Rice fields and granite massifs near Ambalavao.
+  paragraphs:
+  - In many countries, investigations have shown that most children living in orphanages have at least one parent. When volunteers pay to come, an orphanage can become a source of income, and some centres keep children away from their families to keep the money coming.
+  - The children, meanwhile, become attached to adults who leave after two weeks, again and again. Child protection specialists, including UNICEF, advise against volunteering in orphanages and recommend supporting programmes that help families keep their children instead.
+- heading: The other pitfalls
+  paragraphs:
+  - Building a wall or repainting a school for a week often takes work from a local mason or painter, who would have been paid to do it, and done it better. Teaching English for two weeks, with no training and no follow-up, leaves little trace on the pupils.
+  - Be wary of organisations that ask for no skills, charge high fees without saying where the money goes, or offer photos with children.
+  bullets:
+  - Who asked for this project, and who runs it locally?
+  - How much of what I pay goes to the project?
+  - Do I have a skill nobody has locally?
+  - What happens when I leave?
+- heading: How to help usefully
+  paragraphs:
+  - 'If you have a rare skill, doctor, nurse, engineer, trained teacher, and time, ideally several months, reliable charities and NGOs are looking for profiles like yours. They will ask for qualifications, training and commitment: that is a good sign.'
+  - Otherwise, the most useful thing is often a well-planned trip, with local spending and a regular donation to a Malagasy charity whose work you know. It employs local people, who speak the language and stay when you leave.
+tips:
+- kind: bonplan
+  text: Before committing, ask to speak to former volunteers and to the local team, in Malagasy or French, not just to the office in Europe.
+- kind: avoid
+  text: Paying to spend a few days in an orphanage, or posting photos of children met on a project.
+faq:
+- q: Is volunteering in Madagascar a good idea?
+  a: Yes, if it meets a real need, uses a rare skill and lasts a long time. Short paid placements, especially in orphanages, often do more harm than good.
+- q: Why avoid volunteering in orphanages?
+  a: Because paying volunteers can push centres to keep children away from their families, and children suffer from repeated departures. Child protection specialists advise against it.
+- q: How can you help without volunteering?
+  a: By travelling responsibly, spending locally, and supporting a reliable Malagasy charity with a regular donation.
+sources:
+- name: 'Better Care Network: orphanage volunteering and child protection'
+  url: https://bettercarenetwork.org/
+- name: 'Wikipedia: Voluntourism (in French)'
+  url: https://fr.wikipedia.org/wiki/Volontourisme
+related:
+- preparer/pauvrete
+- preparer/donner-aux-enfants
+- preparer/chez-l-habitant

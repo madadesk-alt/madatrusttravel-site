@@ -1,0 +1,66 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: What you can bring home
+title: What you can bring home from Madagascar, and what customs forbid
+description: 'Vanilla, spices, crafts, stones, wood, rum, cash: what Malagasy customs allow on departure, the limits to know, and what is forbidden, such as animals, certain plants and rosewood.'
+intro: 'Vanilla, raffia, polished stones, rhum arrangé: suitcases fill up fast in Madagascar. Most purchases pass customs without difficulty. Some products are limited in quantity, others need authorisation, and a few are forbidden. Here are the rules in one place.'
+warning: 'It is forbidden to take protected animals and plants: lemurs, tortoises, chameleons, orchids, pachypodiums, or rosewood. Seizures are frequent and penalties heavy.'
+facts_title: Key points
+facts:
+- label: Cash on departure
+  value: The equivalent of 1,000 euros at most without an exchange certificate
+- label: Vanilla
+  value: Stated limit of 2 kg per traveller
+- label: Worked stones
+  value: 250 g, above that authorisation from the Ministry of Mines
+- label: Keep
+  value: All invoices and certificates
+sections:
+- heading: What passes without trouble
+  photo: nature/epices
+  caption: 'Dried cloves: spices pass customs without difficulty.'
+  paragraphs:
+  - 'Everyday crafts travel without difficulty: raffia, basketwork, embroidery, tablecloths, silk, Antemoro paper, zebu horn and recycled metal objects. So do spices, wild pepper, pink peppercorns, coffee and chocolate, for personal use.'
+  - For plant products, a document from Madagascar's civil aviation authority sets limits of 2 kg of vanilla and 1 kg of other products per traveller. Keep the invoices, especially for vanilla, which is sometimes checked.
+- heading: What needs paperwork
+  paragraphs:
+  - Wooden objects, even small ones, may need authorisation from the Water and Forests service. Reputable shops provide it with the item or know how to get it. For a statuette or a tray, ask for it when you buy.
+  - Precious and semi-precious stones are regulated by the Ministry of Mines. For a traveller, the quantities allowed without formalities are small, around 250 g of worked stones. Above that, or for valuable rough stones, you need authorisation and a seal. Always ask the seller for an invoice and a certificate of origin.
+- heading: What is forbidden
+  bullets:
+  - 'Live or dead animals and their parts: lemurs, tortoises and their shells, chameleons, geckos, birds, protected shells.'
+  - 'Protected plants: orchids, pachypodiums, aloes, succulents, baobab seeds, except with an official permit.'
+  - Rosewood and palisander, whose logging is banned.
+  - Funerary and sacred objects, such as aloalo taken from tombs, and antiques.
+  - Gold, except within set limits and with a declaration.
+- heading: Cash and arriving home
+  paragraphs:
+  - When leaving Madagascar you may take only the equivalent of 1,000 euros in cash unless you show an exchange certificate. Customs stepped up checks in 2026, at Ivato as at Nosy Be.
+  - 'On arrival in your own country, its rules apply: in the European Union, for example, 1 litre of spirits per adult, a ban on live plants and fresh fruit without a certificate, and the CITES convention on protected species. A forbidden souvenir can be seized on departure as well as on arrival.'
+tips:
+- kind: bonplan
+  text: Put all your invoices in one envelope, with the certificates for wood and stones. At customs you can produce them in a second.
+- kind: avoid
+  text: Buying a tortoise shell, a rare shell or an orchid "because the seller says it's allowed". It is not.
+faq:
+- q: Can you bring vanilla back from Madagascar?
+  a: Yes, for personal use. An official document sets a limit of 2 kg per traveller. Keep the invoice.
+- q: Do wooden objects need a certificate?
+  a: 'Often, yes: wooden objects may require authorisation from Water and Forests. Ask the shop for it when you buy. Rosewood is forbidden.'
+- q: How much cash can you take out of Madagascar?
+  a: The equivalent of 1,000 euros at most, unless you have an exchange certificate issued by an authorised establishment.
+sources:
+- name: 'Madagascar civil aviation via ICAO: customs, mining and plant-health rules for travellers'
+  url: https://www.icao.int/Meetings/AirTransport-Madagascar/Documents/CustomsRegulations.pdf
+- name: 'L''Express de Madagascar via AllAfrica: tighter checks on currency and gold (February 2026)'
+  url: https://fr.allafrica.com/stories/202602260532.html
+related:
+- preparer/vanille
+- preparer/pierres-precieuses
+- preparer/souvenirs
+- preparer/derniere-nuit-tana

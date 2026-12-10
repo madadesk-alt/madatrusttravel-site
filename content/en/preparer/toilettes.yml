@@ -1,0 +1,64 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Toilets and hygiene on the road
+title: 'Toilets and hygiene on the road in Madagascar: what nobody tells you'
+description: 'Squat toilets, bush stops, fady, paper and hand gel: how to cope with toilets and hygiene on a road trip in Madagascar.'
+intro: 'Guidebooks rarely mention it, yet the question comes up on the very first day on the road: where do you go to the toilet between two towns? In Madagascar public toilets are rare, and the ones you find are often basic. Nothing serious with a little organisation, and a few customs to know.'
+facts_title: Key points
+facts:
+- label: On the road
+  value: In the hotels, restaurants and stations where you stop
+- label: In the bush
+  value: Nature, discreetly, away from tombs and sacred places
+- label: Always have
+  value: Paper, hand gel, small change
+- label: In the parks
+  value: Toilets at the entrance, none on the trails
+sections:
+- heading: On the road
+  photo: preparer/transports
+  caption: On the tracks, stops often happen out in the open.
+  paragraphs:
+  - 'The best toilets are in the hotels and restaurants where you stop for lunch. Your driver knows the clean places along the route: just tell them when you need to stop, it is a perfectly ordinary request.'
+  - In towns, some public toilets charge a few hundred ariary. They are often squat toilets, with no paper and a bucket of water to flush. Keep small change and your own paper.
+- heading: In the bush
+  paragraphs:
+  - Between two villages, nature is often the only option, and everyone knows it. Move away from the road, stay discreet and take your paper away in a small bag rather than leaving it on the ground.
+  - 'Watch out for fady, the local taboos. Some places are sacred: tombs, trees or rocks where offerings are made, the banks of certain rivers. Urinating nearby is a serious offence. Ask your driver or guide where to go: they will show you a safe spot.'
+- heading: In the parks and villages
+  paragraphs:
+  - National parks have toilets at the visitor centre, and none on the trails. Go before setting off on a three-hour walk. In villages, the toilet is a small hut at the back of the yard, with a hole. A head torch helps at night.
+- heading: The hygiene kit that saves the day
+  bullets:
+  - A roll of toilet paper in your day bag, protected in a pouch.
+  - Hand gel and a few wipes.
+  - Small bags to carry rubbish away.
+  - 'Enough sanitary products: you find them in town, rarely in the bush.'
+  - For women, a long skirt or sarong makes stops in the open more discreet.
+tips:
+- kind: bonplan
+  text: Use every stop at a good hotel or restaurant, even without an urgent need. The next chance may be three hours down the road.
+- kind: avoid
+  text: Going off near a tomb, a sacred tree or a place of offerings. Always ask your guide.
+faq:
+- q: Are there toilets along the road in Madagascar?
+  a: Few. You stop at hotels, restaurants and some petrol stations. Between two towns, nature is often the only option.
+- q: Do public toilets charge?
+  a: Often, a few hundred ariary. They are basic and rarely have paper.
+- q: What should I avoid when going in the open?
+  a: The surroundings of tombs, sacred trees and places of offerings, protected by fady. Ask your guide or driver where to go, and take your paper with you.
+sources:
+- name: 'Wikipedia: fady, taboos in Malagasy culture (in French)'
+  url: https://fr.wikipedia.org/wiki/Fady
+- name: 'France Diplomatie: Madagascar travel advice (hygiene, health)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- culture/fady
+- preparer/valise
+- preparer/temps-de-trajet
+- preparer/sante
