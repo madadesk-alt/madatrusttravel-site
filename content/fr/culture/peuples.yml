@@ -1,0 +1,60 @@
+template: article
+kicker: "Culture"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Culture"
+name: "Les peuples de Madagascar"
+title: "Les peuples de Madagascar : Merina, Betsileo, Sakalava et les autres"
+description: "Les dix-huit groupes reconnus à Madagascar, d'où ils viennent, où ils vivent et ce qui les distingue, des riziculteurs des Hautes Terres aux pasteurs du Sud et aux pêcheurs vezo."
+intro: "On dit souvent qu'il y a dix-huit ethnies à Madagascar. Le chiffre vient d'un découpage établi au temps de la colonisation, et les Malgaches eux-mêmes le discutent. Il aide pourtant à comprendre la diversité de l'île : les riziculteurs des Hautes Terres, les pasteurs de zébus du Sud, les pêcheurs de la côte ouest. Tous parlent la même langue, avec leurs accents, et partagent le culte des ancêtres."
+facts_title: "L'essentiel"
+facts:
+  - label: "Origines"
+    value: "Austronésiennes, venues d'Asie du Sud-Est, et africaines"
+  - label: "Nombre"
+    value: "Dix-huit groupes souvent cités"
+  - label: "Les plus nombreux"
+    value: "Merina et Betsimisaraka"
+  - label: "Ce qui les rassemble"
+    value: "La langue malgache, le culte des ancêtres, le fihavanana"
+sections:
+  - heading: "Des origines venues de deux océans"
+    photo: "culture/tombeaux"
+    caption: "Un tombeau mahafaly orné d'aloalo sculptés, dans le Sud."
+    paragraphs:
+      - "Les premiers habitants sont arrivés par la mer au cours du premier millénaire, depuis l'Asie du Sud-Est, probablement de la région de Bornéo. Ils ont apporté la langue, la culture du riz et la pirogue à balancier. Des populations venues d'Afrique de l'Est les ont rejoints, puis des marchands arabes, et plus tard des Européens, des Indiens et des Chinois."
+      - "Les études génétiques montrent que tous les Malgaches ont des ancêtres à la fois asiatiques et africains, dans des proportions qui varient selon les régions."
+  - heading: "Les Hautes Terres"
+    paragraphs:
+      - "Les Merina, autour d'Antananarivo, sont les plus nombreux. Leur royaume a unifié une grande partie de l'île au XIXe siècle. Ce sont des riziculteurs, et leur dialecte est à la base du malgache officiel."
+      - "Plus au sud, les Betsileo, autour de Fianarantsoa et Ambositra, sont réputés pour leurs rizières en terrasses, sculptées à flanc de colline. Dans leurs forêts vivent aussi les Zafimaniry, célèbres pour leur art du bois."
+  - heading: "Les côtes et le Sud"
+    paragraphs:
+      - "Sur la côte Est, les Betsimisaraka vivent de la pêche, du girofle, du café et de la vanille. À l'Ouest, les Sakalava ont fondé de puissants royaumes, le Menabe et le Boina. Les Vezo, souvent rattachés aux Sakalava, sont des pêcheurs nomades de la mer, sur leurs pirogues à voile du canal du Mozambique."
+      - "Dans le Sud aride vivent les Antandroy, le peuple des épines, les Mahafaly, connus pour leurs tombeaux ornés d'aloalo sculptés, et les Bara, éleveurs de zébus autour de l'Isalo. Au nord, les Tsimihety et les Antakarana. Au sud-est, les Antaimoro, gardiens des écritures arabico-malgaches, les sorabe, et du papier qui porte leur nom."
+  - heading: "La liste des dix-huit"
+    paragraphs:
+      - "Les dix-huit groupes le plus souvent cités sont les Antaifasy, Antaimoro, Antaisaka, Antakarana, Antambahoaka, Antandroy, Antanosy, Bara, Betsileo, Betsimisaraka, Bezanozano, Mahafaly, Makoa, Merina, Sakalava, Sihanaka, Tanala et Tsimihety. Beaucoup de Malgaches insistent aujourd'hui sur ce qui les unit plutôt que sur ces découpages."
+tips:
+  - kind: bonplan
+    text: "Demandez à votre guide de quel peuple il est, et quels fady son village respecte. La conversation dure souvent des kilomètres."
+  - kind: avoid
+    text: "Classer les gens par leur apparence. Les origines se mélangent depuis des siècles, et le sujet peut être sensible."
+faq:
+  - q: "Combien y a-t-il d'ethnies à Madagascar ?"
+    a: "On en cite souvent dix-huit, un découpage hérité de la période coloniale. Tous parlent le malgache, avec des variantes régionales."
+  - q: "D'où viennent les Malgaches ?"
+    a: "D'Asie du Sud-Est, probablement de la région de Bornéo, et d'Afrique de l'Est. Tous les Malgaches ont des ancêtres venus des deux régions."
+  - q: "Quel est le peuple le plus nombreux ?"
+    a: "Les Merina, sur les Hautes Terres autour d'Antananarivo, suivis des Betsimisaraka de la côte Est."
+sources:
+  - name: "Wikipédia : les groupes ethniques de Madagascar"
+    url: "https://fr.wikipedia.org/wiki/Groupes_ethniques_de_Madagascar"
+  - name: "Wikipédia : le peuplement de Madagascar"
+    url: "https://fr.wikipedia.org/wiki/Peuplement_de_Madagascar"
+related:
+  - culture/histoire
+  - culture/tombeaux
+  - preparer/langues
+  - artisanat/bois-zafimaniry
