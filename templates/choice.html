@@ -33,6 +33,11 @@
 .ch-official h2{font-size:34px;margin-bottom:10px}
 .ch-honest{border:2px dashed var(--laterite);border-radius:10px;padding:22px 24px}
 .ch-honest h2{font-size:34px;margin-bottom:10px}
+.ch-article{max-width:760px}
+.ch-article h2{font-size:38px;margin-bottom:6px}
+.ch-article .lead{margin-bottom:18px}
+.ch-article h3{font-size:24px;margin:26px 0 8px;color:var(--forest,#2F4A3A)}
+.ch-article p{font-size:18px;line-height:1.65}
 .ch-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 [dir=rtl] .ch-result{border-left:0;border-right:6px solid var(--laterite)}
 @media (max-width:600px){.ch-hero{padding:28px 20px}}
@@ -95,7 +100,16 @@ f.addEventListener('change',run);})();
 </script>
 </section>
 
-{% if page.table %}{% endif %}
+{% if page.article %}
+<section class="wrap section" id="eloge">
+<article class="ch-article">
+<h2>{{ page.article.title }}</h2>
+{% if page.article.intro %}<p class="lead">{{ page.article.intro }}</p>{% endif %}
+{% for s in page.article.sections %}<h3>{{ s.h }}</h3>
+{% for p in s.p %}<p class="body-text">{{ p }}</p>{% endfor %}{% endfor %}
+</article>
+</section>
+{% endif %}
 
 <section class="wrap section">
 <div class="ch-official">
