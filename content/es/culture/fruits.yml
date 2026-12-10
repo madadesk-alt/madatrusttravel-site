@@ -1,0 +1,74 @@
+template: article
+name: "Calendario de frutas"
+title: "Las frutas de Madagascar, temporada a temporada: lichis, mangos, piñas y más"
+description: "Qué frutas probar en Madagascar según el mes de su viaje: lichis, mangos, piñas, cítricos, maracuyás, guanábanas, y dónde encontrarlas."
+kicker: "Cultura"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Cultura"
+intro: "En los mercados malgaches nunca faltan frutas. Plátanos, papayas y cocos se encuentran todo el año, pero muchas otras frutas solo duran unas semanas. La gran temporada va del final del invierno austral a las primeras lluvias, de septiembre a enero: es el momento de los mangos y luego de los lichis."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "Todo el año"
+    value: "Plátanos, papayas, cocos, piñas en la costa este"
+  - label: "La gran temporada"
+    value: "De septiembre a enero"
+  - label: "Los lichis"
+    value: "De finales de noviembre a enero"
+  - label: "Los cítricos"
+    value: "Durante el invierno austral, de mayo a agosto"
+  - label: "Dónde encontrarlas"
+    value: "Mercados y puestos al borde de la carretera"
+
+sections:
+  - heading: "El calendario, mes a mes"
+    paragraphs:
+      - "Las épocas varían de una región a otra y de un año a otro. Las frutas suelen madurar antes en las costas cálidas que en las Tierras Altas. Esta tabla da referencias para las frutas más comunes."
+    table:
+      head: ["Fruta", "Temporada principal", "Dónde"]
+      rows:
+        - ["Lichis", "Finales de noviembre a enero", "Costa este, en torno a Tamatave, e Itasy"]
+        - ["Mangos", "Octubre a enero", "Oeste, norte y costa este"]
+        - ["Piñas", "Casi todo el año, sobre todo de octubre a enero", "Costa este, Tierras Altas"]
+        - ["Naranjas, mandarinas", "Mayo a agosto", "Tierras Altas y costa este"]
+        - ["Maracuyás", "Varias cosechas al año", "En todas partes"]
+        - ["Plátanos, papayas, cocos", "Todo el año", "En todas partes, cocos en las costas"]
+
+  - heading: "Los lichis, el emblema del fin de año"
+    photo: "img/litchis"
+    caption: "Lichis en sus ramas. En Madagascar se venden en manojos o en cajas al borde de la carretera."
+    paragraphs:
+      - "Madagascar es uno de los grandes exportadores mundiales de lichis. La cosecha suele empezar en la segunda quincena de noviembre en la costa este, en torno a Tamatave. En 2026, el Centro técnico hortícola de Tamatave la anunciaba entre el 19 y el 21 de noviembre. Durante unas semanas se encuentran por todas partes, en manojos colgados de los puestos y en cajas al borde de la carretera."
+      - "Buena parte se envía en barco a Europa para las fiestas de fin de año. Allí cuestan mucho menos y se recogen mucho más maduros."
+
+  - heading: "Mangos y otras frutas de la temporada cálida"
+    photo: "destinations/ambanja"
+    caption: "Mazorcas de cacao recién cosechadas, en la región de Ambanja."
+    paragraphs:
+      - "Los mangos llegan antes que los lichis, a partir de octubre en el oeste y el norte. Los hay de todos los tamaños, desde los mangos pequeños y fibrosos que se chupan hasta los grandes mangos injertados. Las yacas, enormes frutas que crecen directamente en el tronco, se venden por rodajas en el mercado."
+      - "Busque también las guanábanas y las chirimoyas, de pulpa blanca y dulce, las guayabas, a menudo en mermelada o zumo, y en la costa oeste el fruto del baobab, de sabor ácido. En el norte, en torno a Ambanja, el valle del Sambirano produce además cacao, cuya pulpa blanca se puede probar visitando una plantación."
+
+  - heading: "El invierno austral, temporada de cítricos"
+    paragraphs:
+      - "De mayo a agosto, cuando hace fresco en las Tierras Altas, los mercados se llenan de naranjas y mandarinas. Las frutas tropicales siguen ahí, pero con menos variedad."
+
+  - heading: "Comer fruta sin problemas"
+    bullets:
+      - "Elija frutas que se pelan: plátanos, mangos, lichis, cítricos. Pélelas usted mismo."
+      - "Evite la fruta ya cortada que se vende en la carretera, salvo que la preparen delante de usted con un cuchillo limpio."
+      - "Desconfíe de los zumos naturales: a menudo se mezclan con agua del grifo."
+      - "Enjuague la fruta con agua embotellada si se come la piel."
+
+sources:
+  - name: "AllAfrica: anuncio de la apertura de la recogida del lichi (en francés)"
+    url: "https://fr.allafrica.com/stories/202611100711.html"
+  - name: "Rove.me: la temporada de frutas exóticas en Madagascar (en inglés)"
+    url: "https://rove.me/to/madagascar/exotic-fruits-season"
+
+related:
+  - culture/cuisine
+  - nature/epices
+  - preparer/decembre-janvier
+  - destinations/tamatave

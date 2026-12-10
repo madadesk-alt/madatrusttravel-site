@@ -1,0 +1,73 @@
+template: article
+name: "La cocina malgache"
+title: "La cocina malgache: el arroz, el romazava, el ravitoto y lo que hay que probar"
+description: "Descubrir la cocina malgache: el arroz en cada comida, los platos nacionales romazava y ravitoto, las especialidades de la costa, la comida callejera y nuestros consejos para comer sin problemas."
+kicker: "Cultura"
+breadcrumb:
+  - name: "Madagascar"
+    page: index
+  - name: "Cultura"
+intro: "En malgache, comer se dice mihinam-bary, literalmente «comer arroz». El arroz, vary, está en el centro de casi todas las comidas, por la mañana, a mediodía y por la noche. Alrededor se sirve un acompañamiento, el laoka: un caldo de cebú con hojas verdes, pescado al coco, alubias. La cocina es aromática y poco picante, y en la mesa se añade, si se quiere, una cucharadita de sakay, la guindilla."
+
+facts_title: "Lo esencial"
+facts:
+  - label: "La base"
+    value: "El arroz (vary) y su acompañamiento (laoka)"
+  - label: "Los platos nacionales"
+    value: "Romazava y ravitoto"
+  - label: "En el desayuno"
+    value: "Mofo gasy y sopa de arroz"
+  - label: "Dónde comer"
+    value: "En un hotely, el comedor malgache"
+  - label: "Para beber"
+    value: "El ranovola, el agua de arroz tostado"
+
+sections:
+  - heading: "El arroz ante todo"
+    photo: "img/rizieres-collines"
+    caption: "Arrozales en terrazas en las Tierras Altas. El arroz aporta más de la mitad de la alimentación de los malgaches."
+    paragraphs:
+      - "El arroz representa cerca del 60 % de la alimentación diaria de los malgaches. Se come seco a mediodía, en un plato grande, y a menudo en sopa por la mañana y por la noche: es el vary sosoa. El fondo tostado de la olla sirve para hacer el ranovola, un agua de arroz ligeramente ahumada que se bebe en la mesa en lugar de agua."
+      - "El acompañamiento, el laoka, cambia según la región y el bolsillo. En las Tierras Altas se come más cebú, cerdo y verduras. En las costas dominan el pescado, las gambas y la leche de coco."
+
+  - heading: "Los platos que hay que probar"
+    bullets:
+      - "El romazava. El plato nacional: un caldo de cebú con varias brèdes, las hojas verdes locales. La brède mafana, que pica ligeramente en la lengua, le da su sabor."
+      - "El ravitoto. Hojas de mandioca machacadas, cocidas largo rato con cerdo, a menudo graso. Un plato contundente y muy apreciado, que se sirve tanto en grandes ocasiones como a diario."
+      - "El vary amin'anana. Arroz cocido con hojas verdes y un poco de carne, muy habitual en el desayuno en las Tierras Altas."
+      - "El hen'omby ritra. Cebú guisado hasta que la salsa se reduce."
+      - "El akoho sy voanio. Pollo con leche de coco, una especialidad de las costas."
+      - "El kitoza. Tiras de cebú secas o ahumadas, asadas al fuego de leña."
+      - "Los achards, o lasary. Verduras en vinagre, mango verde o limón, que se sirven junto al arroz."
+
+  - heading: "La comida callejera"
+    photo: "img/marche-legumes"
+    caption: "Tomates, ajos, jengibre y especias en un puesto de mercado."
+    paragraphs:
+      - "En las ciudades se come en la calle a cualquier hora. Por la mañana, las vendedoras cuecen los mofo gasy, pequeñas tortitas de harina de arroz ligeramente dulces, en moldes de hierro fundido sobre el carbón. Se comen calientes con un café. Durante el día hay masikita, brochetas de cebú a la brasa, sambos, buñuelos triangulares rellenos, y koba, una pasta de arroz, plátano y cacahuete cocida en hoja de platanero."
+
+  - heading: "Dónde comer"
+    paragraphs:
+      - "El hotely es el comedor malgache. A pesar del nombre, no se duerme allí. Sirve arroz y algunos laoka por unos miles de ariary, normalmente rápido y en abundancia. Es la forma más sencilla de comer como los malgaches."
+      - "En Tana y en las ciudades turísticas, muchos restaurantes sirven cocina malgache más elaborada, junto a platos franceses, criollos o chinos. La cocina china forma parte del día a día: el mine sao, fideos salteados, y la sopa china están por todas partes."
+
+  - heading: "Comer sin problemas"
+    bullets:
+      - "Elija platos bien cocinados y servidos calientes."
+      - "Evite las verduras crudas, el hielo y los zumos mezclados con agua del grifo."
+      - "Beba agua embotellada con precinto. El ranovola, hervido, suele ser seguro."
+      - "El ravitoto y algunas salsas son grasos: vaya con calma los primeros días."
+      - "Si es alérgico al cacahuete, tenga cuidado con el koba y algunas salsas."
+      - "Nada de cerdo cerca de algunos sitios o en algunos pueblos: es un fady frecuente. Su guía se lo indicará."
+
+sources:
+  - name: "Le Routard: cocina y bebidas en Madagascar (en francés)"
+    url: "https://www.routard.com/guide/madagascar/952/cuisine_et_boissons.htm"
+  - name: "Alimentarium: las delicias de la cocina malgache (en inglés)"
+    url: "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+
+related:
+  - culture/fruits
+  - nature/epices
+  - culture/zebu
+  - culture/fady
