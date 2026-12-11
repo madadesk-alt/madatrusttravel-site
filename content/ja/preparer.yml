@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを57のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを76のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -180,3 +180,60 @@ items:
 - name: "ボランティアの落とし穴"
   page: preparer/volontariat
   text: "孤児院と短期活動。避けたいことと助け方。"
+- name: "ダイビングとシュノーケリング"
+  page: preparer/plongee-snorkeling
+  text: "ノシベ、イファティ、アナカオ、サントマリー：潜る場所と季節。"
+- name: "ジンベエザメ"
+  page: preparer/requins-baleines
+  text: "9月から12月、ルールを守ってノシベで一緒に泳ぐ。"
+- name: "カイトサーフィンとサーフィン"
+  page: preparer/kitesurf-surf
+  text: "サカラヴァ湾の風と南部の波。"
+- name: "ヨットクルーズ"
+  page: preparer/croisiere-voilier
+  text: "ミツィオ諸島、ラダマ諸島、ノシイランジャを数日かけて帆走。"
+- name: "トレッキング"
+  page: preparer/trekking
+  text: "ボビー峰、マロジェジ、イサロ：主要トレッキングの難易度、日数、季節。"
+- name: "バイク、四輪バギー、自転車"
+  page: preparer/moto-velo
+  text: "二輪で旅する：免許、道路、安全、おすすめの地域。"
+- name: "スポーツフィッシング"
+  page: preparer/peche-sportive
+  text: "ノシベ周辺のトローリング：ポイント、魚種、季節、キャッチアンドリリース。"
+- name: "国立公園：料金とルール"
+  page: preparer/parcs-nationaux-tarifs
+  text: "入園料、ガイド同行義務、支払い方法、知っておくべきルール。"
+- name: "私設保護区と動物園"
+  page: preparer/reserves-privees
+  text: "見られる動物と、動物を大切にする保護区の選び方。"
+- name: "人に慣れたキツネザル"
+  page: preparer/lemuriens-apprivoises
+  text: "肩に乗るキツネザルを避ける理由と、野生の姿を見られる場所。"
+- name: "森林破壊：何ができるか"
+  page: preparer/deforestation
+  text: "その原因と、旅行者にできること。"
+- name: "驚きの昆虫"
+  page: preparer/insectes
+  text: "キリンクビナガオトシブミ、オナガヤママユ、ナナフシ：探す場所と時期。"
+- name: "カエル"
+  page: preparer/grenouilles
+  text: "300種以上：主に夜、どこでどう観察するか。"
+- name: "マングローブとイルカ"
+  page: preparer/mangroves-dauphins
+  text: "クジラの季節以外のイルカとマングローブ。ノシベからマハジャンガまで。"
+- name: "リモートワーク"
+  page: preparer/teletravail
+  text: "キャリア、スターリンク、停電：リモートワークができる場所。"
+- name: "タナ以外での医療"
+  page: preparer/se-soigner
+  text: "首都から離れたときの医療、薬局、救急セット、保険。"
+- name: "携帯すべき書類"
+  page: preparer/papiers-sur-soi
+  text: "パスポート、コピー、道路の検問：身につけておくもの。"
+- name: "フライトと時差"
+  page: preparer/vols-decalage-horaire
+  text: "飛行時間、乗り継ぎ、時差、ノシベやディエゴへの到着。"
+- name: "必見スポット"
+  page: preparer/incontournables
+  text: "バオバブ、ツィンギ、イサロ、アンダシベ、ノシベ：見るべき場所と組み合わせ方。"
