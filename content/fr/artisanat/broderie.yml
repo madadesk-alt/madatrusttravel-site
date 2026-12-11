@@ -1,0 +1,55 @@
+template: article
+name: Broderie
+title: 'La broderie malgache : nappes, smocks et brodeuses de Nosy Be'
+description: 'Nappes brodées, linge de maison et robes à smocks : l''art de la broderie à Madagascar, de Tana à Hell-Ville, et comment choisir une belle pièce.'
+kicker: Artisanat
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Artisanat
+intro: Sur les marchés de Tana comme sur le front de mer de Hell-Ville, à Nosy Be, des nappes et des draps brodés sèchent au vent. La broderie malgache est un travail de patience, souvent fait par des femmes chez elles ou en petits groupes. Une grande nappe peut demander des semaines de travail.
+facts_title: L'essentiel
+facts:
+- label: Les pièces
+  value: Nappes, serviettes, linge de lit, robes d'enfant
+- label: La spécialité
+  value: Les smocks, broderies sur fronces
+- label: Où la voir
+  value: Tana, Antsirabe, Hell-Ville à Nosy Be
+- label: Le temps
+  value: Trois semaines à un mois pour une grande nappe
+sections:
+- heading: Un travail de patience
+  paragraphs:
+  - Les brodeuses travaillent à l'aiguille, point par point. On retrouve des points hérités de l'époque coloniale, comme le point Richelieu, des motifs malgaches et des influences venues de l'océan Indien. À Hell-Ville, les brodeuses disent compter de trois semaines à un mois pour une nappe.
+  - 'Madagascar est aussi réputée pour les smocks : on fronce d''abord le tissu en lignes parfaitement alignées, puis on brode par-dessus. C''est la technique des robes d''enfant brodées.'
+- heading: Où acheter
+  paragraphs:
+  - À Tana, les marchés artisanaux proposent nappes, serviettes et robes. À Nosy Be, les brodeuses de Hell-Ville vendent à l'écart du marché, souvent assises au sol avec leur ouvrage. À Antsirabe, plusieurs ateliers mêlent broderie et autres artisanats.
+  bullets:
+  - 'Retournez la pièce : un bel envers est propre et régulier'
+  - Vérifiez que les fils de couleur n'ont pas bavé
+  - Demandez la composition du tissu, coton ou synthétique
+  - Pour une commande, laissez plusieurs semaines
+tips:
+- kind: bonplan
+  text: 'Achetez directement aux brodeuses : vous voyez le travail en cours, vous pouvez choisir les couleurs, et l''argent va à celle qui a brodé.'
+- kind: avoid
+  text: Laver une nappe brodée à chaud dès le retour. Un premier lavage à froid évite que les couleurs ne déteignent.
+faq:
+- q: Qu'est-ce qu'un smock ?
+  a: Une broderie faite sur un tissu froncé. On fronce d'abord le tissu, puis on brode des motifs par-dessus. C'est une spécialité malgache, utilisée surtout pour les robes d'enfant.
+- q: Combien de temps faut-il pour broder une nappe ?
+  a: Pour une grande nappe brodée à la main, les brodeuses de Hell-Ville parlent de trois semaines à un mois.
+- q: Où acheter du linge brodé à Madagascar ?
+  a: Sur les marchés artisanaux de Tana, auprès des brodeuses de Hell-Ville à Nosy Be, et dans les ateliers d'Antsirabe.
+sources:
+- name: 'Mayotte Hebdo : les brodeuses de Hell-Ville'
+  url: https://www.mayottehebdo.com/?p=69617
+- name: 'Copeps : artisanat de Madagascar, les smocks'
+  url: https://copeps.fr/actualites/hautex-artisanat-de-madagascar/
+related:
+- artisanat/soie
+- destinations/nosy-be
+- destinations/antananarivo
+- preparer/souvenirs

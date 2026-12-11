@@ -1,0 +1,58 @@
+template: article
+name: Vannerie
+title: 'La vannerie de Madagascar : sisal, mahampy, palmier et bambou'
+description: 'Paniers, nattes, chapeaux et corbeilles : les fibres de la vannerie malgache au-delà du raphia, les régions où on les tresse et comment bien acheter.'
+kicker: Artisanat
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Artisanat
+intro: La vannerie est l'artisanat le plus répandu de Madagascar. Sur presque tous les marchés, des femmes vendent des paniers, des nattes et des chapeaux qu'elles ont tressés elles-mêmes. Le raphia est la fibre la plus connue, mais chaque région travaille aussi ses propres plantes, avec des formes et des motifs différents.
+facts_title: L'essentiel
+facts:
+- label: Les fibres
+  value: Raphia, sisal, mahampy, palmier, bambou
+- label: Qui tresse
+  value: Surtout les femmes, souvent à la maison
+- label: Les objets
+  value: Paniers, nattes, chapeaux, corbeilles, sacs
+- label: Prix
+  value: Parmi les souvenirs les moins chers du pays
+sections:
+- heading: Une fibre par région
+  paragraphs:
+  - Chaque région tresse ce qui pousse autour d'elle. Le mahampy, une plante des marais, donne des nattes et des paniers souples. Dans le Sud, on travaille le sisal, une agave cultivée en grandes plantations, pour des corbeilles et des sacs solides. Sur la côte ouest, les feuilles de palmier servent aux chapeaux et aux paniers, et à l'est le bambou donne des objets plus rigides.
+  - Le raphia, lui, se retrouve partout et fait l'objet d'une page à part. La façon de tresser donne souvent son nom à l'objet, et les motifs changent d'un village à l'autre.
+- heading: Une ressource à ménager
+  paragraphs:
+  - La vannerie fait vivre de nombreuses familles rurales, parfois comme seule source de revenus. Les tiges de mahampy, par exemple, sont parfois récoltées plus vite qu'elles ne repoussent. Acheter directement aux tresseuses, au juste prix, aide à garder ce savoir-faire vivant sans épuiser les marais.
+- heading: Bien acheter
+  paragraphs:
+  - 'On trouve de la vannerie sur tous les marchés, au marché artisanal de la Digue à Tana, à Antsirabe et à Tuléar. Les paniers voyagent bien : ils sont légers et se glissent dans la valise en servant de rangement.'
+  bullets:
+  - Regardez la régularité du tressage et la solidité des anses
+  - 'Sentez la fibre : une odeur de moisi signale un séchage raté'
+  - Préférez les teintures naturelles, qui déteignent moins
+  - Négociez avec le sourire, sans casser le prix d'un travail long
+tips:
+- kind: bonplan
+  text: 'Achetez un grand panier dès le début du voyage : il remplace les sacs plastiques au marché et sert de bagage pour les souvenirs au retour.'
+- kind: avoid
+  text: Laisser un panier humide au fond d'un sac. Les fibres végétales moisissent vite si elles ne sèchent pas.
+faq:
+- q: Quelle est la fibre la plus utilisée en vannerie à Madagascar ?
+  a: Le raphia est la plus connue, mais le sisal, le mahampy, les feuilles de palmier et le bambou sont aussi très utilisés selon les régions.
+- q: La vannerie passe-t-elle la douane ?
+  a: Oui, les paniers et nattes en fibres végétales passent sans problème, à condition d'être bien secs et propres.
+- q: Où acheter de la vannerie à Madagascar ?
+  a: Sur les marchés de presque toutes les villes, et notamment au marché artisanal de la Digue à Tana, à Antsirabe et à Tuléar.
+sources:
+- name: 'Copeps : techniques et histoire de la vannerie malgache'
+  url: https://copeps.fr/actualites/vannerie-artisanat-malgache/
+- name: 'Bois et Forêts des Tropiques (CIRAD) : la vannerie de mahampy'
+  url: https://revues.cirad.fr/index.php/BFT/article/view/20543/20302
+related:
+- artisanat/raphia
+- preparer/souvenirs
+- preparer/marches
+- destinations/tulear-ifaty

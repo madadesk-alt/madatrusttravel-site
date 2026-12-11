@@ -1,0 +1,55 @@
+template: article
+name: Lapidaires
+title: 'Les lapidaires de Madagascar : pierres taillées et polies à Antsirabe et Tana'
+description: 'Quartz, labradorite, tourmaline : comment travaillent les lapidaires, où voir des ateliers de taille à Antsirabe et à Tana, et comment acheter sans se tromper.'
+kicker: Artisanat
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Artisanat
+intro: 'Quartz rose, améthyste, labradorite, agate, tourmaline : le sous-sol de Madagascar en regorge. Une partie des pierres est taillée et polie sur place par des lapidaires, qui en font des bijoux, des œufs, des sphères ou des pierres facettées. Antsirabe, au cœur d''une région riche en gemmes, est le meilleur endroit pour les voir travailler.'
+facts_title: L'essentiel
+facts:
+- label: La région clé
+  value: Antsirabe et le Vakinankaratra
+- label: Les objets
+  value: Pierres roulées, œufs, sphères, bijoux, pierres facettées
+- label: Les pierres courantes
+  value: Quartz, améthyste, labradorite, agate, tourmaline
+- label: Bon à savoir
+  value: La taille coûte bien moins cher qu'en Europe
+sections:
+- heading: Le travail du lapidaire
+  paragraphs:
+  - Le lapidaire scie la pierre brute, la dégrossit, puis la façonne sur des meules de plus en plus fines avant le polissage. Pour les pierres fines, il taille des facettes qui font jouer la lumière. Beaucoup d'ateliers sont de petites affaires familiales, où l'on peut regarder le travail.
+  - La région d'Antsirabe est riche en gisements, et plusieurs ateliers de taille s'y trouvent. À Tana aussi, on peut faire tailler une pierre brute pour un prix bien inférieur à ce qu'on paierait en Europe.
+- heading: Où voir et acheter
+  paragraphs:
+  - À Antsirabe, des kiosques de pierres sont installés dans la cour de l'hôtel Cercle-Mess, et d'autres au bord du lac Andraikiba. À Tana, les marchés artisanaux et quelques boutiques spécialisées proposent pierres polies et minéraux. Pour les pierres précieuses comme le saphir, lisez d'abord notre guide sur les achats et la douane.
+  bullets:
+  - Achetez dans un atelier ou une boutique qui fournit une facture
+  - Méfiez-vous des rabatteurs et des « affaires » trop belles
+  - Pour une pierre de valeur, demandez un certificat
+  - Gardez la facture pour la douane au départ
+tips:
+- kind: bonplan
+  text: 'Faites polir une pierre que vous avez choisie brute : le lapidaire vous montre le travail et vous repartez avec une pièce unique.'
+- kind: avoid
+  text: Acheter des pierres précieuses à des vendeurs de rue sans facture. Ce sont souvent des imitations, et la douane peut les saisir.
+faq:
+- q: Où voir des lapidaires à Madagascar ?
+  a: À Antsirabe surtout, où plusieurs ateliers taillent et polissent les pierres de la région, et à Antananarivo.
+- q: Faut-il une facture pour rapporter des pierres ?
+  a: 'Oui. Gardez la facture du vendeur. Pour les pierres précieuses et les quantités importantes, des documents d''exportation sont exigés : voyez notre guide sur les pierres précieuses.'
+- q: Quelles pierres trouve-t-on facilement ?
+  a: Le quartz, l'améthyste, la labradorite, l'agate et la tourmaline sont courants, polis ou en bijoux.
+sources:
+- name: 'Antsirabe Tourisme : l''artisanat et les pierres du Vakinankaratra'
+  url: https://www.antsirabe-tourisme.com/SiteM/artisanat-en.php
+- name: 'Routard : forum, acheter des pierres à Madagascar'
+  url: https://www.routard.com/forums/t/amatrice-de-pierres-a-madagascar/40484
+related:
+- preparer/pierres-precieuses
+- destinations/antsirabe
+- destinations/ilakaka
+- preparer/rapporter-douane
