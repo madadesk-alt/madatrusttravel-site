@@ -1,0 +1,75 @@
+template: article
+name: Voli e fuso orario
+title: 'Voli per il Madagascar: durata, scali, fuso orario e arrivo a Nosy Be o Diego'
+description: Quanto dura il volo per il Madagascar, quali scali ci sono, qual è la differenza di fuso, e come arrivare direttamente a Nosy Be o a Diego-Suarez senza passare da Tana.
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: La maggior parte dei viaggiatori arriva ad Antananarivo, ma non è l'unica porta d'ingresso. A seconda della città di partenza e dell'itinerario, un volo con scalo può portarvi direttamente a Nosy Be, o persino a Diego-Suarez. La differenza di fuso con l'Europa è piccola.
+warning: I collegamenti aerei con il Madagascar cambiano spesso da una stagione all'altra. Verificate gli orari con le compagnie prima di costruire l'itinerario.
+facts_title: L'essenziale
+facts:
+- label: Volo diretto da Parigi
+  value: Circa 10 h 45 fino a Tana
+- label: Fuso orario
+  value: UTC+3 tutto l'anno, senza ora legale
+- label: Aeroporti di arrivo
+  value: Tana (Ivato), Nosy Be (Fascene), a volte Diego-Suarez
+- label: Scali frequenti
+  value: Addis Abeba, Nairobi, Dubai, La Riunione, Mauritius
+sections:
+- heading: 'Dall''Europa: diretto o con scalo'
+  photo: preparer/visa
+  caption: 'Passaporto e biglietti pronti: il volo diretto da Parigi dura poco meno di undici ore.'
+  paragraphs:
+  - 'Air France e Air Madagascar collegano Parigi e Antananarivo senza scalo. Contate circa 10 h 45 all''andata e poco più di 11 h al ritorno. Sono spesso voli notturni: si parte la sera e si atterra a Tana la mattina dopo.'
+  - I voli con uno scalo costano spesso meno e partono da più città, anche dall'Italia. I più comuni passano per Addis Abeba con Ethiopian Airlines, Nairobi con Kenya Airways, Dubai con Emirates, o per La Riunione e Mauritius. Il viaggio totale dura allora tra 14 e 20 ore a seconda della coincidenza.
+- heading: Arrivare direttamente a Nosy Be
+  photo: destinations/nosy-be
+  caption: L'arcipelago di Nosy Be. Il suo aeroporto internazionale, Fascene, evita di ripassare da Tana.
+  paragraphs:
+  - 'Nosy Be ha un proprio aeroporto internazionale, Fascene. Nessun volo vi arriva senza scalo da Parigi, ma diverse compagnie ci volano con una coincidenza: Ethiopian Airlines via Addis Abeba, Air Austral via La Riunione, e altri collegamenti via Mauritius o Mayotte a seconda della stagione.'
+  - 'Se il viaggio si limita al nord e alle isole, questa opzione fa risparmiare una giornata e un volo interno. È comoda anche per un circuito in un solo senso: arrivare a Nosy Be e finire a Tana, o viceversa.'
+- heading: E Diego-Suarez?
+  photo: destinations/diego-suarez
+  caption: La baia di Diego-Suarez e il Pan di Zucchero.
+  paragraphs:
+  - 'L''aeroporto di Arrachart, a Diego-Suarez, riceve soprattutto voli regionali: Air Austral da La Riunione, ed Ewa Air da Mayotte, una linea stagionale di solito da aprile a ottobre. Dall''Europa, bisogna quindi passare da La Riunione o da Mayotte.'
+  - Altrimenti si raggiunge Diego con un volo interno da Tana, oppure da Nosy Be in barca fino ad Ankify e poi su strada via Ambanja, in una lunga giornata.
+- heading: Il fuso orario
+  paragraphs:
+  - Il Madagascar è a UTC+3 tutto l'anno, senza cambio d'ora. Rispetto a Roma, a Tana sono due ore avanti in inverno e un'ora avanti in estate.
+  - 'Con una differenza così piccola dall''Europa, il fuso si sente poco. La stanchezza viene soprattutto dalla notte in aereo: prevedete un primo giorno tranquillo.'
+  bullets:
+  - 'Roma, Milano, Parigi: +2 h in inverno, +1 h in estate'
+  - 'Londra: +3 h in inverno, +2 h in estate'
+  - 'La Riunione e Mauritius: 1 h in meno in Madagascar'
+  - 'New York: +8 h in inverno, +7 h in estate'
+tips:
+- kind: bonplan
+  text: 'Se il circuito comincia al nord, confrontate un biglietto diretto per Nosy Be con un biglietto per Tana più un volo interno: la differenza di prezzo a volte è piccola, e guadagnate una giornata.'
+- kind: avoid
+  text: 'Prenotare il volo internazionale e un volo interno lo stesso giorno. Basta un ritardo per mandare tutto all''aria: prevedete una notte a Tana tra i due.'
+faq:
+- q: Quanto dura il volo dall'Europa al Madagascar?
+  a: Circa 10 h 45 con il volo diretto da Parigi ad Antananarivo. Con uno scalo, contate in genere tra 14 e 20 ore.
+- q: Qual è la differenza di fuso con il Madagascar?
+  a: Il Madagascar è a UTC+3 tutto l'anno. Rispetto all'Italia sono due ore avanti in inverno e un'ora avanti in estate.
+- q: Si può atterrare direttamente a Nosy Be?
+  a: Sì, con uno scalo, per esempio ad Addis Abeba o a La Riunione. Non c'è un volo senza scalo da Parigi.
+- q: Bisogna passare da Tana per andare a Diego-Suarez?
+  a: Non per forza. Diego-Suarez riceve voli da La Riunione e, in stagione, da Mayotte. Altrimenti si passa da Tana, o in barca e su strada da Nosy Be.
+sources:
+- name: 'Air Austral: destinazioni in Madagascar'
+  url: https://www.air-austral.com/en/destinations/madagascar.html
+- name: 'Aeroporto di La Riunione Roland Garros: voli per Diego-Suarez'
+  url: https://www.reunion.aeroport.fr/en/passagers/destinations/diego-suarez-madagascar
+related:
+- preparer/aeroport-ivato
+- preparer/vols-interieurs
+- preparer/visa
+- destinations/nosy-be
+- destinations/diego-suarez
