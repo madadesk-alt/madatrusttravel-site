@@ -1,0 +1,59 @@
+template: article
+name: Rabies and bites
+title: 'Rabies and animals in Madagascar: dogs, bites and what to do'
+description: Rabies circulates in Madagascar, mainly among dogs. How to avoid bites, what to do after a bite or scratch, and where to get the vaccine.
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+intro: 'Rabies is present in Madagascar, transmitted mainly by dogs. The risk for travellers is low, but a bite must be treated quickly and without waiting: once symptoms appear, the disease is almost always fatal.'
+facts_title: Key points
+facts:
+- label: Animals involved
+  value: Mainly dogs, also cats
+- label: After a bite
+  value: Wash for 15 minutes with soap and water, then see a doctor
+- label: Where to get treatment
+  value: The rabies centre at the Institut Pasteur de Madagascar, in Tana
+- label: Before you go
+  value: Ask your doctor whether the preventive vaccine is worthwhile
+sections:
+- heading: The risk in Madagascar
+  photo: preparer/sante
+  caption: Before you leave, a travel health appointment helps decide whether the rabies vaccine is worthwhile.
+  paragraphs:
+  - 'Canine rabies still circulates in Madagascar, and a few people die of it every year. The virus is passed on through saliva: a bite, a scratch or a lick on a wound. Stray dogs are common in towns and villages.'
+  - Lemurs can bite too, especially those used to being fed. That is one more reason not to touch them.
+- heading: After a bite or a scratch
+  paragraphs:
+  - 'Wash the wound straight away for fifteen minutes with soap and water, then disinfect it. Then see a doctor as soon as possible: treatment involves several vaccine injections, sometimes with immunoglobulins. The rabies treatment centre at the Institut Pasteur de Madagascar, in Antananarivo, treats exposed people free of charge.'
+  - Inform your insurer. If you are far from Tana, it will help you reach a centre that can give the treatment.
+  bullets:
+  - Don't stroke dogs and cats, even calm ones
+  - Don't feed animals, lemurs included
+  - Watch children closely, as they are more often bitten on the face
+  - Keep a small bottle of soap and antiseptic in your bag
+tips:
+- kind: bonplan
+  text: 'If you are travelling for a long time, in remote areas or with young children, talk to your doctor about the preventive vaccine: it greatly simplifies treatment after a bite.'
+- kind: avoid
+  text: Telling yourself that a small cat scratch or a lick on a wound doesn't count. Any exposure should be shown to a doctor.
+faq:
+- q: Do you need a rabies vaccine for Madagascar?
+  a: It is not compulsory. The preventive vaccine is recommended for long stays, remote areas or children. Ask your doctor.
+- q: What should you do after a dog bite in Madagascar?
+  a: Wash the wound for fifteen minutes with soap and water, disinfect it, then seek rabies treatment as soon as possible, for example at the Institut Pasteur de Madagascar in Tana.
+- q: Do lemurs carry rabies?
+  a: The main risk comes from dogs. A lemur bite should still be shown to a doctor.
+sources:
+- name: 'AllAfrica: fighting rabies, the Institut Pasteur de Madagascar'
+  url: https://fr.allafrica.com/stories/202412100416.html
+- name: 'France Diplomatie: rabies, advice for travellers'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/fiches-pratiques/risques/les-principaux-risques-sanitaires/rage
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/lemuriens-apprivoises
+- preparer/en-famille

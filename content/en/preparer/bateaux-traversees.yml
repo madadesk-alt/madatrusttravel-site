@@ -1,0 +1,64 @@
+template: article
+name: Boats and crossings
+title: 'Boats and sea crossings in Madagascar: Nosy Be, Sainte-Marie and the islands'
+description: 'Taking the boat in Madagascar: Ankify to Nosy Be, Soanierana-Ivongo to Sainte-Marie, dugouts to the islets. Timings, sea conditions, safety and good habits.'
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+intro: To reach Nosy Be or Sainte-Marie without flying, you have to cross by boat. These trips are short and usually go smoothly, but the sea sets the timetable and safety standards vary a lot from one boat to the next.
+facts_title: Key points
+facts:
+- label: Ankify to Nosy Be
+  value: Speedboat, about 30 to 45 minutes
+- label: Soanierana-Ivongo to Sainte-Marie
+  value: About an hour with the established companies
+- label: Best time
+  value: Morning, before the wind picks up
+- label: Insist on
+  value: One life jacket per passenger
+sections:
+- heading: Ankify to Nosy Be
+  photo: destinations/nosy-be
+  caption: The Nosy Be archipelago, under an hour by boat from Ankify.
+  paragraphs:
+  - 'The port of Ankify, about twenty kilometres from Ambanja, is the usual departure point for Nosy Be. The speedboats, known locally as coques, have no fixed schedule: they leave as soon as they are full. There are also slower, cheaper boats that take an hour and a half to two hours.'
+  - 'Arrive in the morning. In the afternoon the wind often picks up and the crossing becomes much rougher, with fewer departures. Keep an eye on your bags when boarding: the port is busy and thefts have been reported there.'
+- heading: Soanierana-Ivongo to Sainte-Marie
+  photo: destinations/sainte-marie
+  caption: The east coast, where boats to Sainte-Marie leave from Soanierana-Ivongo.
+  paragraphs:
+  - Most travellers going to Sainte-Marie by sea leave from Soanierana-Ivongo, north of Tamatave. A few established companies sell the road transfer from Tamatave and the crossing as a single booking. Before boarding, you often have to register with the company, the gendarmerie and the port.
+  - 'This crossing can be rough. When the sea is too strong, departures are cancelled, sometimes for several days, especially during the trade-wind and cyclone seasons. Overloaded wooden boats have sunk off Sainte-Marie: choose a recognised company, even if it costs more.'
+- heading: Dugouts and small boats
+  paragraphs:
+  - For Nosy Komba, Nosy Tanikely, Île aux Nattes or boat trips, you take motorboats or dugout canoes. The Belgian authorities point out that many boats are in poor condition with no safety equipment, and strongly advise against sailing at night.
+  bullets:
+  - Ask for a life jacket before you board, and wear it
+  - Refuse a boat that is visibly overloaded
+  - Put your phone and papers in a waterproof bag
+  - Give up if the crew hesitates because of the sea
+tips:
+- kind: bonplan
+  text: 'For Sainte-Marie, book the road transfer and the boat with the same company from Tamatave: the transfer is organised and you are not left alone at the port if the sea cancels the departure.'
+- kind: avoid
+  text: Planning a crossing on the afternoon before your flight home. One departure cancelled for bad weather is enough to make you miss the plane.
+faq:
+- q: How long is the crossing from Ankify to Nosy Be?
+  a: About 30 to 45 minutes by speedboat, an hour and a half to two hours on the slow boats.
+- q: Is the crossing to Sainte-Marie dangerous?
+  a: With a recognised company and a reasonable sea, it usually goes well. Serious accidents have mostly involved overloaded wooden boats. Avoid them, and be ready to postpone if the sea is rough.
+- q: Do you need to book the boat in advance?
+  a: 'For Nosy Be, no: the speedboats leave when they are full. For Sainte-Marie, booking is safer, especially in July and August.'
+sources:
+- name: 'Belgian Foreign Affairs: transport in Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/transport-madagascar
+- name: 'L''Express de Madagascar: shipwreck off Sainte-Marie (2021)'
+  url: https://lexpress.mg/21/12/2021/soanierana-ivongo-plusieurs-morts-dans-un-naufrage/
+related:
+- destinations/nosy-be
+- destinations/sainte-marie
+- preparer/transports
+- preparer/baignade
