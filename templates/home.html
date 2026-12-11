@@ -104,7 +104,7 @@
 <p class="box-title">{{ b.title }}</p>
 <p class="muted">{{ b.text }}</p>
 <ul class="cloud">
-{% for it in b['items'] %}{% if link(lang, it.page) %}<li><a class="cloud-{{ it.size or 2 }}" href="{{ link(lang, it.page) }}">{{ titles[lang][it.page] }}</a></li>{% endif %}{% endfor %}
+{% for it in b['items'] %}{% if link(lang, it.page) %}<li><a class="cloud-{{ it.size or 2 }}" href="{{ link(lang, it.page) }}">{{ it.label or titles[lang][it.page] }}</a></li>{% endif %}{% endfor %}
 </ul>
 </div>
 {% endfor %}
