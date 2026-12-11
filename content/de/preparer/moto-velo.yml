@@ -1,0 +1,62 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Motorrad, Quad oder Fahrrad
+title: Mit Motorrad, Quad oder Fahrrad durch Madagaskar
+description: 'Ein Motorrad oder Quad in Madagaskar mieten, mit dem Fahrrad reisen: Führerschein, Straßenzustand, Sicherheit, empfohlene Regionen und Vorsichtsmaßnahmen auf zwei Rädern.'
+intro: Madagaskars Straßen schrecken viele Reisende ab. Wer Pisten liebt, findet hier sein Glück. Mit Motorrad, Quad oder Fahrrad kommt man dort durch, wo Autos sich schwertun, und fährt durch Dörfer fern der üblichen Routen. Vorausgesetzt, man ist gut vorbereitet.
+facts_title: Das Wichtigste
+facts:
+- label: Führerschein
+  value: Der nationale, dazu ein internationaler Führerschein
+- label: Verleih
+  value: Vor allem auf Nosy Be, in Diego und Tana
+- label: Das richtige Fahrzeug
+  value: Eine kleine Enduro, etwa 125-250 ccm
+- label: Größte Gefahr
+  value: Straßenzustand und Verkehr
+sections:
+- heading: Mit Motorrad oder Quad
+  photo: preparer/securite
+  caption: Eine nasse Straße führt durch ein Dorf im Grünen.
+  paragraphs:
+  - Motorräder, Roller und Quads mietet man vor allem auf Nosy Be, in Diego-Suarez und Antananarivo. Einige Agenturen organisieren auch geführte Touren über mehrere Tage mit Begleitfahrzeug.
+  - 'Ihr nationaler Führerschein wird für einen kurzen Aufenthalt meist anerkannt, doch nehmen Sie einen internationalen mit: Das erspart Diskussionen an Straßenkontrollen. Verleiher verlangen oft eine hohe Kaution, bar oder per Karte.'
+- heading: Der Straßenzustand
+  paragraphs:
+  - Die asphaltierten Nationalstraßen wie die RN7 sind in sehr unterschiedlichem Zustand. Der Rest des Netzes besteht aus Erd-, Sand- oder Lateritpisten, die in der Regenzeit zu Schlamm werden. Ein leichtes Motorrad kommt besser durch als eine schwere Straßenmaschine.
+  - 'Tankstellen sind außerhalb der Städte selten: Tanken Sie bei jeder Gelegenheit. Fahren Sie nicht nachts: Fußgänger, Zebukarren und Fahrzeuge ohne Licht sind schwer zu sehen.'
+  bullets:
+  - Helm, Handschuhe und bedeckende Kleidung
+  - Ersatzschlauch und Flickzeug
+  - Offline-Karte auf dem Handy
+  - Kopie des Führerscheins und der Fahrzeugpapiere
+- heading: Mit dem Fahrrad
+  paragraphs:
+  - 'Einige Reisende durchqueren das Land mit dem Rad, oft über das Hochland und die RN7. Die Anstiege sind lang, an den Küsten ist es heiß, und Ersatzteile sind schwer zu finden: Starten Sie mit einem robusten Rad und dem Nötigen, um es zu reparieren.'
+  - Buschtaxis können ein Fahrrad auf dem Dach mitnehmen, um eine Etappe zu überspringen. Vor Ort ist ein Mountainbike für einen Tag, etwa in Antsirabe oder auf Nosy Be, eine gute Art, eine Gegend zu entdecken.
+tips:
+- kind: bonplan
+  text: 'Beginnen Sie mit einem Tag per Quad oder Motorrad auf Nosy Be: Die Entfernungen sind kurz und die Insel ist leicht zu erkunden.'
+- kind: avoid
+  text: Nachts fahren oder ohne Versicherung, die Zweiräder abdeckt.
+faq:
+- q: Braucht man in Madagaskar einen internationalen Führerschein?
+  a: Der nationale wird für einen kurzen Aufenthalt oft anerkannt, der internationale ist aber empfohlen und wird von Verleihern manchmal verlangt.
+- q: Wo mietet man in Madagaskar ein Motorrad?
+  a: Vor allem auf Nosy Be, in Diego-Suarez und Antananarivo. Anderswo ist das Angebot gering.
+- q: Kann man Madagaskar mit dem Fahrrad durchqueren?
+  a: 'Ja, aber es ist anstrengend: kaputte Straßen, lange Anstiege und wenig Ersatzteile. Reparaturen muss man selbst können.'
+sources:
+- name: 'Belgisches Außenministerium: praktische Informationen zu Madagaskar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/informations-pratiques-pour-madagascar
+- name: 'Nosy Be Tourisme: motorisierte Touren'
+  url: https://nosybe-tourisme.com/en/what-to-do/motorizedraid/
+related:
+- preparer/location-voiture
+- preparer/securite
+- preparer/temps-de-trajet

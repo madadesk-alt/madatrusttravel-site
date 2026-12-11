@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Frösche
+title: 'Die Frösche Madagaskars: der Goldfröschchen und die anderen'
+description: 'Madagaskar hat über 300 Froscharten, fast alle endemisch. Goldenes Fröschchen, Baumfrösche, Tomatenfrosch: wo und wie man sie beobachtet.'
+intro: Madagaskar hat weder einheimische Kröten noch Salamander, dafür Hunderte Froscharten, die es nirgendwo sonst gibt. Manche sind winzig, andere leuchtend rot oder moosfarben. Eine Nachtwanderung im Regenwald zeigt oft mehrere davon.
+facts_title: Das Wichtigste
+facts:
+- label: Beschriebene Arten
+  value: Über 300, Hunderte noch nicht beschrieben
+- label: Endemismus
+  value: Fast 100 %
+- label: Der berühmteste
+  value: Das Goldene Fröschchen, eine bedrohte Art
+- label: Wo
+  value: Andasibe, Ranomafana, Marojejy, Masoala
+sections:
+- heading: Eine eigene Welt
+  photo: destinations/andasibe
+  caption: Ein Indri mit seinem Jungen auf einem Baum im Wald von Andasibe.
+  paragraphs:
+  - 'In Madagaskar sind etwas mehr als 300 Froscharten beschrieben, und genetische Analysen zeigen Hunderte weitere, die noch keinen Namen haben. Fast alle sind endemisch: Es gibt sie nur hier.'
+  - Forscher halten die Insel für einen der Orte der Welt, an denen man in einer einzigen Nacht die meisten Arten und Individuen sehen kann. Abholzung und Klimawandel bedrohen dennoch viele von ihnen.
+- heading: Arten, nach denen man suchen sollte
+  paragraphs:
+  - Das Goldene Fröschchen (Goldmantella) ist ein kleiner leuchtend orangefarbener Frosch, der zu den bedrohten Arten zählt. Es lebt in einigen Feuchtgebieten um Moramanga bei Andasibe. Andere Mantellas, grün, schwarz oder blau, begegnet man in den Wäldern des Ostens. Wie die Pfeilgiftfrösche Amerikas nehmen sie Giftstoffe mit der Nahrung auf und zeigen sie durch ihre Farben an.
+  - Baumfrösche der Gattung Boophis haben große, oft farbige Augen und leben an Bächen. Der leuchtend rote Tomatenfrosch kommt in Maroantsetra und im Nordosten vor. Manche Zwergarten sind kaum länger als ein Zentimeter.
+- heading: Wie man sie beobachtet
+  paragraphs:
+  - 'Die Nachtwanderung ist unverzichtbar: Die meisten Frösche sind nach Sonnenuntergang aktiv, besonders in der Regenzeit von November bis März. Die Guides finden sie an ihren Rufen, an Bächen und auf niedrigen Blättern.'
+  bullets:
+  - Stirnlampe und Schuhe, die Schlamm vertragen
+  - 'Nehmen Sie Frösche nicht in die Hand: Ihre Haut ist empfindlich und manchmal giftig'
+  - Waschen Sie sich die Hände, wenn Sie Pflanzen berührt haben
+  - Bleiben Sie auf dem Weg, auch nachts
+tips:
+- kind: bonplan
+  text: 'Andasibe ist ein guter Ort für den Einstieg: Die Nachtwanderung entlang der Straße oder im Gemeindereservat zeigt oft mehrere Arten.'
+- kind: avoid
+  text: Frösche kaufen oder zulassen, dass jemand einen aus seinem Lebensraum holt, um ihn Ihnen in der Hand zu zeigen.
+faq:
+- q: Wie viele Froscharten gibt es in Madagaskar?
+  a: Etwas mehr als 300 beschriebene Arten, und wahrscheinlich mehrere Hundert, die noch beschrieben werden müssen.
+- q: Wo sieht man das Goldene Fröschchen?
+  a: In einigen Feuchtgebieten um Moramanga bei Andasibe. Es ist selten und bedroht; ein lokaler Guide weiß, ob eine Beobachtung möglich ist.
+- q: Wann ist die beste Zeit für Frösche?
+  a: Die heiße, feuchte Jahreszeit von November bis März, wenn sie rufen und sich fortpflanzen.
+sources:
+- name: 'Wikipedia: Liste der Amphibien Madagaskars'
+  url: https://www.wikipedia.org/wiki/Amphibians_of_Madagascar
+- name: 'Mongabay: die Frösche Madagaskars'
+  url: https://news.mongabay.com/2010/03/photos-madagascars-wonderful-and-wild-frogs-an-interview-with-sahonagasy
+related:
+- preparer/insectes
+- destinations/andasibe
+- nature/cameleons

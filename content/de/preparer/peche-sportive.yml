@@ -1,0 +1,62 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Sportfischen
+title: 'Hochseefischen in Madagaskar: Nosy Be, Mitsio und der Norden'
+description: 'Sport- und Hochseefischen in Madagaskar: Spots um Nosy Be, die Mitsio- und Radama-Inseln, Arten, Saisons, Kosten einer Ausfahrt und Catch and Release.'
+intro: Der Nordwesten Madagaskars lockt Sportangler mit Stachelmakrelen, Thunfischen und Schwertfischartigen. Die Ausfahrten starten vor allem von Nosy Be, als Tagestour oder als mehrtägiger Törn zu den Archipelen.
+facts_title: Das Wichtigste
+facts:
+- label: Hauptstützpunkt
+  value: Nosy Be
+- label: Arten
+  value: Riesen-Stachelmakrele, Hundezahn-Thun, Königsmakrele, Marlin, Segelfisch
+- label: Saison
+  value: Fast das ganze Jahr, außer Februar und März
+- label: Empfohlene Praxis
+  value: Catch and Release bei großen Fischen
+sections:
+- heading: Wo man fischt
+  photo: destinations/nosy-mitsio
+  caption: Türkisfarbenes Wasser bei Nosy Tsarabanjina im Mitsio-Archipel.
+  paragraphs:
+  - Auf Nosy Be konzentrieren sich die Clubs und ausgerüsteten Boote. Von dort fischt man mit Schleppangel auf offener See, mit Popper an den Riffen der Mitsio-Inseln oder mit Jig über den weiter draußen liegenden Bänken. Mehrtägige Törns zu den Radama- oder Mitsio-Inseln erreichen wenig befischte Gebiete.
+  - Sainte-Marie im Osten hat ebenfalls einige Boote für Hochseefischen, wetterbedingt mit kürzerer Saison.
+- heading: Arten und Saisons
+  paragraphs:
+  - Riesen-Stachelmakrele, Hundezahn-Thun, Königsmakrele und Goldmakrele sind die begehrtesten Fänge. Marline und Segelfische ziehen laut einigen Anbietern vor allem von April bis Juli vorbei, während das Popperfischen auf Stachelmakrelen oft von September bis Dezember empfohlen wird.
+  - Februar und März, mitten in der Regen- und Zyklonzeit, sind die ungünstigste Zeit.
+- heading: Die Ausfahrt organisieren
+  paragraphs:
+  - 'Man bucht eine Ausfahrt für einen halben Tag, einen ganzen Tag oder als kompletten Aufenthalt. Die Preise hängen von Bootsgröße, Treibstoff und Entfernung ab: Fordern Sie ein genaues Angebot an und prüfen Sie, was gestellt wird.'
+  - Wählen Sie einen Anbieter, der große Fische zurücksetzt und Schutzgebiete wie den Meerespark Nosy Tanikely respektiert. Behaltene Fische sollten im vernünftigen Rahmen einer Mahlzeit an Bord oder im Dorf bleiben.
+  bullets:
+  - Gestelltes oder mitzubringendes Gerät
+  - Schwimmwesten, Funk und Erste-Hilfe-Set an Bord
+  - Regeln zum Zurücksetzen
+  - 'Was inbegriffen ist: Treibstoff, Mahlzeiten, Getränke'
+tips:
+- kind: bonplan
+  text: Für eine erste Ausfahrt reicht ein halber Tag Schleppfischen rund um Nosy Be, um einen Eindruck zu bekommen, ohne viel Geld auszugeben.
+- kind: avoid
+  text: In einem Meeresschutzgebiet fischen oder Trophäenfische behalten, die niemand essen wird.
+faq:
+- q: Wann ist die beste Saison zum Hochseefischen in Madagaskar?
+  a: Man fischt fast das ganze Jahr, außer im Februar und März. Die besten Zeiten hängen von den gesuchten Arten ab.
+- q: Braucht man einen Angelschein?
+  a: Darum kümmern sich meist die Anbieter. Fragen Sie vor der Buchung, was inbegriffen ist.
+- q: Darf man seine Fänge behalten?
+  a: Manche Boote behalten ein paar Fische für eine Mahlzeit. Bei großen Fischen wird das Zurücksetzen immer mehr zur Regel.
+sources:
+- name: 'Nosy Be Tourisme: Sportfischen'
+  url: https://nosybe-tourisme.com/en/what-to-do/sport-fishing/
+- name: 'Constance Hotels: Leitfaden zum Fischen in Madagaskar'
+  url: https://www.constancehotels.com/en/blog/activities-sports/a-guide-to-fishing-in-madagascar/
+related:
+- preparer/croisiere-voilier
+- destinations/nosy-be
+- destinations/nosy-mitsio

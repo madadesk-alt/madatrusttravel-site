@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Privatreservate und Farmen
+title: 'Privatreservate und Tierparks in Madagaskar: welche man wählen sollte'
+description: 'Privatreservate, Reptilienfarmen und Tierparks in Madagaskar: was man dort sieht, welche Fragen zum Tierwohl man stellen sollte und wie man auswählt.'
+intro: Zwischen zwei Nationalparks halten viele Rundreisen in einem Privatreservat oder auf einer Reptilienfarm. Man sieht Chamäleons aus der Nähe, manchmal an Besucher gewöhnte Lemuren. Manche dieser Orte leisten echte Arbeit, andere behandeln die Tiere wie Dekoration.
+facts_title: Das Wichtigste
+facts:
+- label: Zwei Arten
+  value: Geschützte Privatwälder, und Tierparks mit Gehegen
+- label: Bekanntes Beispiel
+  value: Das Reservat Peyrieras an der RN2
+- label: Gutes Zeichen
+  value: Wildtiere in Freiheit, kein Anfassen
+- label: Schlechtes Zeichen
+  value: Lemuren zum Halten, Tiere für Fotos hervorgeholt
+sections:
+- heading: Sehr unterschiedliche Reservate
+  photo: destinations/montagne-d-ambre
+  caption: Chamäleon des Montagne d'Ambre (Calumma amber), Männchen.
+  paragraphs:
+  - 'Manche Privatreservate schützen einen echten Wald: Die Tiere leben frei, und der Guide sucht sie, wie in einem Nationalpark. Andere sind Tierparks oder Farmen mit Gehegen, Gewächshäusern und gefütterten Tieren, damit man sie leicht sieht.'
+  - Das Reservat Peyrieras, auch Madagascar Exotic genannt, 75 km östlich von Tana an der Straße nach Andasibe, ist das bekannteste Beispiel. Ursprünglich für den Handel mit exotischen Tieren gegründet, zeigt es Chamäleons, Geckos und Schlangen in Gehegen sowie Sifakas, die täglich gefüttert werden.
+- heading: Das Problem des Anfassens
+  paragraphs:
+  - Auf mehreren Farmen holen Guides Chamäleons und Geckos aus ihren Verstecken und setzen sie für das Foto auf einen Ast oder eine Hand. Diese Tiere vertragen wiederholtes Anfassen schlecht. Anderswo teilen sich Arten, die in der Natur nicht zusammenleben, dasselbe Gehege.
+  - Diese Orte sind beliebt, weil man in kurzer Zeit viele Tiere sieht. Eine Stunde Nachtwanderung mit Guide in Andasibe oder Ranomafana zeigt oft mehrere Chamäleons in ihrem Lebensraum.
+- heading: Wie man auswählt
+  paragraphs:
+  - Ein paar einfache Fragen helfen, seriöse Orte zu erkennen.
+  bullets:
+  - Können sich die Tiere frei verstecken?
+  - Zeigt der Guide sie, ohne sie anzufassen?
+  - Kann man einen Lemur halten oder füttern? Wenn ja, gehen Sie weiter.
+  - Beteiligt sich der Ort an einem Schutz- oder Pflegeprogramm?
+tips:
+- kind: bonplan
+  text: 'Wählen Sie lieber eine Nachtwanderung in einem Nationalpark oder Waldreservat: Dort sieht man Chamäleons, Frösche und Mausmakis in Freiheit.'
+- kind: avoid
+  text: Dafür bezahlen, ein Chamäleon oder einen Lemur zu halten, oder für ein Foto mit einem aus dem Gehege geholten Tier.
+faq:
+- q: Sind Chamäleonfarmen ethisch?
+  a: Das kommt darauf an. Farmen, die Tiere für Fotos anfassen oder Arten mischen, sind problematisch. Beobachten ohne Kontakt ist besser.
+- q: Sollte man das Reservat Peyrieras besuchen?
+  a: Man sieht dort in kurzer Zeit viele Reptilien, doch die Tiere werden oft angefasst. Eine Nachtwanderung in Andasibe ist eine gute Alternative.
+- q: Kann ein Privatreservat einen Nationalpark ersetzen?
+  a: Ein privates Waldreservat ja, wenn es einen echten Wald schützt. Ein Tierpark mit Gehegen nein.
+sources:
+- name: 'Wikipedia: das Reservat Peyrieras (Madagascar Exotic)'
+  url: https://en.wikipedia.org/wiki/Peyrieras_Reptile_Reserve
+- name: 'Lemur Conservation Network: warum man Lemuren nicht anfassen sollte'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- preparer/lemuriens-apprivoises
+- nature/cameleons
+- destinations/andasibe

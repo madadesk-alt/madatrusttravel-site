@@ -1,0 +1,62 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Trekking
+title: 'Trekking in Madagaskar: die schönsten mehrtägigen Wanderungen'
+description: 'Die großen Treks Madagaskars: Pic Boby im Andringitra, Gipfel des Marojejy, Schluchten des Isalo, Tsaranoro-Tal. Dauer, Niveau, Saison und Organisation.'
+intro: Madagaskar lässt sich sehr gut zu Fuß entdecken. Mehrere Parks bieten Treks von zwei bis sechs Tagen an, mit Biwak oder eingerichteten Camps, Pflicht-Guide und auf Wunsch Trägern.
+facts_title: Das Wichtigste
+facts:
+- label: Saison
+  value: April bis November, die Trockenzeit
+- label: Guide
+  value: Pflicht in den Nationalparks
+- label: Höchster begehbarer Gipfel
+  value: Pic Boby, 2.658 m
+- label: Unterkunft
+  value: Camps, Biwak oder Dorfunterkünfte
+sections:
+- heading: Andringitra und der Pic Boby
+  photo: destinations/andringitra
+  caption: Das Tsaranoro-Massiv über dem Tal.
+  paragraphs:
+  - 'Der Andringitra-Nationalpark südlich von Ambalavao beherbergt den Pic Boby (Imarivolanitra), mit 2.658 m der zweithöchste Gipfel des Landes und der höchste, der Wanderern offensteht. Der Aufstieg dauert zwei oder drei Tage: Man schläft am Fuß des Gipfels und bricht oft gegen 3 Uhr morgens auf, um zum Sonnenaufgang oben zu sein.'
+  - 'Der Aufstieg erfordert keine Technik, aber gute Kondition. Die Nächte in der Höhe sind kalt, auch in den Tropen: Nehmen Sie einen guten Schlafsack und eine Stirnlampe mit. Man kann den Trek durch das Tsaranoro-Tal mit seinen Granitwänden verlängern.'
+- heading: Marojejy, Isalo und andere
+  paragraphs:
+  - 'Im Nordosten ist der Marojejy einer der anstrengendsten Treks: Man durchquert den Regenwald bis zu einem felsigen Gipfel auf 2.132 m, in drei oder vier Tagen, auf steilen und oft schlammigen Pfaden. Er ist auch eine der letzten Zufluchten des Seidensifakas.'
+  - Der Isalo im Süden eignet sich für sanftere Treks von zwei bis fünf Tagen zwischen Sandsteinschluchten, Naturpools und Savannen. Anderswo bieten Ankarana, das Makay oder das Hochland weitere Routen, oft abgelegener und am besten über eine Agentur zu organisieren.
+- heading: Den Trek organisieren
+  paragraphs:
+  - 'In den Nationalparks ist ein lokaler Guide Pflicht; man bucht ihn am Eingang oder über eine Agentur. Für mehrtägige Treks kann man Träger und einen Koch dazunehmen: Sie tragen Zelte und Essen, was Ihren Rucksack stark entlastet.'
+  - Zahlen Sie Eintritt und Guides in Ariary, in bar. Für Wasser nehmen Sie eine Filterflasche oder Tabletten mit.
+  bullets:
+  - Eingelaufene Wanderschuhe
+  - Warmer Schlafsack für den Andringitra
+  - Stirnlampe und Powerbank
+  - Erste-Hilfe-Set und Sonnencreme
+tips:
+- kind: bonplan
+  text: 'Nehmen Sie Träger: Die Kosten sind gering, die Anstrengung viel kleiner, und die Nachbardörfer bekommen Arbeit.'
+- kind: avoid
+  text: 'Von Dezember bis März aufbrechen: Der Regen macht die Pfade rutschig und die Flüsse schwer passierbar.'
+faq:
+- q: Welcher ist der schönste Trek Madagaskars?
+  a: Der Aufstieg zum Pic Boby im Andringitra ist der bekannteste. Der Marojejy ist wilder und schwieriger.
+- q: Braucht man zum Wandern einen Guide?
+  a: Ja, in den Nationalparks. Der Guide kennt die Pfade, die Tierwelt und die Parkregeln.
+- q: Welche Kondition braucht man?
+  a: Für den Isalo reicht eine gute Grundkondition. Pic Boby und vor allem Marojejy bedeuten 6 bis 8 Stunden Gehzeit am Tag mit großen Höhenunterschieden.
+sources:
+- name: 'Le Routard: der Andringitra-Nationalpark und der Pic Boby'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra
+- name: 'Wikipedia: das Andringitra-Massiv'
+  url: https://en.wikipedia.org/wiki/Andringitra_Massif
+related:
+- destinations/andringitra
+- destinations/marojejy
+- preparer/parcs-nationaux-tarifs

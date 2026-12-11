@@ -1,0 +1,62 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: 'Nationalparks: Gebühren und Regeln'
+title: 'Madagaskars Nationalparks: Eintrittsgebühren, Guides und Regeln'
+description: 'Was der Eintritt in einen Nationalpark in Madagaskar kostet, ob man einen Guide braucht, wie man zahlt und was verboten ist: die Regeln von Madagascar National Parks einfach erklärt.'
+intro: Die meisten großen Naturstätten Madagaskars werden von Madagascar National Parks (MNP) verwaltet. Man zahlt eine Tagesgebühr, geht mit einem lokalen Guide hinein, und ein paar einfache Regeln schützen die Tierwelt. Eine Gebührenerhöhung wurde Ende 2026 angekündigt und dann ausgesetzt.
+facts_title: Das Wichtigste
+facts:
+- label: Eintritt (ausländischer Erwachsener)
+  value: Zum Beispiel 45.000 Ariary pro Tag im Marojejy, vor der angekündigten Erhöhung
+- label: Guide
+  value: Pflicht, extra zu bezahlen
+- label: Zahlung
+  value: In Ariary, in bar, am Eingang
+- label: Gebührenerhöhung
+  value: Für 2026 angekündigt, im November 2026 ausgesetzt
+sections:
+- heading: Was es kostet
+  photo: destinations/isalo
+  caption: Das Fenster von Isalo, ein Sandsteinbogen in der Dämmerung.
+  paragraphs:
+  - 'Die Gebühren unterscheiden sich von Park zu Park. Vor der angekündigten Erhöhung kostete der Eintritt für einen ausländischen Erwachsenen zum Beispiel 45.000 Ariary pro Tag im Marojejy oder in Ankarafantsika, für Kinder weniger. Das Ticket gilt pro Person und Tag: Zwei Tage im selben Park bedeuten zweimal Eintritt.'
+  - 'MNP hatte für 2026 eine Verdopplung der Gebühren angekündigt. Nach Protesten der Guides gaben das Umweltministerium und MNP im November 2026 die Aussetzung der Erhöhung bekannt. Das kann sich noch ändern: Prüfen Sie vor der Abreise die am Parkbüro ausgehängte Gebühr oder fragen Sie Ihre Agentur.'
+- heading: Guide und weitere Kosten
+  paragraphs:
+  - Ein Guide ist in den Nationalparks Pflicht. Er gehört meist einem lokalen Verband an, und sein Preis hängt von Route, Dauer und Zahl der Besucher ab. Die Tarife hängen am Eingang aus.
+  - Manchmal kommen Träger, Koch, Camping oder eine Nachtwanderung hinzu. Laut MNP fließt ein Teil der Eintrittsgelder an die lokalen Gemeinden und in den Naturschutz.
+- heading: Die Regeln
+  paragraphs:
+  - Sie sind einfach, und der Guide erinnert daran. Sie schützen die Tiere und Ihre eigene Sicherheit.
+  bullets:
+  - Tiere weder füttern noch anfassen.
+  - Auf den Wegen bleiben und dem Guide folgen.
+  - Keine Pflanzen, Steine oder Tiere mitnehmen.
+  - Den eigenen Müll wieder mitnehmen.
+  - Keine Drohnen ohne Genehmigung.
+tips:
+- kind: bonplan
+  text: 'Nehmen Sie genug Ariary in kleinen Scheinen mit: An den meisten Parkeingängen gibt es weder Geldautomat noch Kartenterminal.'
+- kind: avoid
+  text: 'Ohne Ticket hineingehen oder einen inoffiziellen Guide bezahlen: Es gibt Kontrollen, und die Guides der Verbände sind ausgebildet.'
+faq:
+- q: Was kostet der Eintritt in einen Nationalpark in Madagaskar?
+  a: Die Gebühren unterscheiden sich je nach Park. Vor der für 2026 angekündigten und im November 2026 ausgesetzten Erhöhung kostete der Eintritt für einen ausländischen Erwachsenen im Marojejy zum Beispiel 45.000 Ariary pro Tag. Prüfen Sie den Tarif vor Ort.
+- q: Ist ein Guide Pflicht?
+  a: Ja, in den Nationalparks. Sein Honorar kommt zur Eintrittsgebühr hinzu.
+- q: Kann man mit Karte zahlen?
+  a: Selten. Nehmen Sie Ariary in bar mit.
+sources:
+- name: 'L''Express de Madagascar: Erhöhung der Eintrittsgebühren ausgesetzt'
+  url: https://www.lexpress.mg/2026/11/parcs-nationaux-la-hausse-des-tarifs.html
+- name: 'Marojejy.com: Parkgebühren für 2026'
+  url: https://marojejy.com/park-entry-fees-for-2026/
+related:
+- preparer/budget
+- preparer/trekking
+- preparer/reserves-privees

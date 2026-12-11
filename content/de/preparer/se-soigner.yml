@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Medizinische Versorgung außerhalb von Tana
+title: 'Krank werden fern von Tana: Kliniken, Apotheken und Evakuierung'
+description: 'Was tun, wenn man fern von Antananarivo krank wird oder sich verletzt: Versorgungsniveau, Apotheken, Reiseapotheke, Versicherung mit Rücktransport und Evakuierung.'
+intro: Außerhalb der Hauptstadt sind Madagaskars Krankenhäuser und Kliniken oft weit weg und schlecht ausgestattet. Ein kleines Problem lässt sich vor Ort lösen, ein ernstes erfordert die Fahrt nach Tana, manchmal ins Ausland.
+facts_title: Das Wichtigste
+facts:
+- label: Vor der Abreise
+  value: Versicherung für Arztkosten und Rücktransport
+- label: Gute Versorgung
+  value: Vor allem in Antananarivo
+- label: Schwere Fälle
+  value: Evakuierung nach Tana oder ins Ausland
+- label: Mitnehmen
+  value: Eine Grundausstattung und Ihre Medikamente
+sections:
+- heading: Das Versorgungsniveau
+  photo: preparer/sante
+  caption: Ein Zimmer mit einem über dem Bett geknoteten Moskitonetz.
+  paragraphs:
+  - Die madagassischen Gesundheitseinrichtungen entsprechen nicht europäischen Standards, erinnern die offiziellen Reisehinweise. Die besten Privatkliniken liegen in Antananarivo. In Provinzstädten gibt es ein Krankenhaus und manchmal eine Klinik mit begrenzten Mitteln. Auf dem Land gibt es oft nur eine einfache Gesundheitsstation.
+  - 'Der öffentliche Rettungsdienst ist sehr begrenzt: Kein Krankenwagen ist in wenigen Minuten auf einer abgelegenen Piste. Ihr Fahrer, Guide oder Hotel wird oft als Erstes helfen.'
+- heading: Die Versicherung ist unverzichtbar
+  paragraphs:
+  - Eine Reiseversicherung, die Arztkosten und medizinische Evakuierung abdeckt, ist unverzichtbar, betont das belgische Außenministerium. Eine Evakuierung per Flugzeug nach Tana oder ins Ausland ist sehr teuer.
+  - 'Speichern Sie die Notrufnummer der Assistance im Handy und auf Papier. Rufen Sie bei einem ernsten Problem zuerst die Assistance an, bevor Kosten entstehen: Sie organisiert oft den Transport und kann die Klinik direkt bezahlen.'
+- heading: Apotheken und Reiseapotheke
+  paragraphs:
+  - In den Städten gibt es Apotheken, aber nicht jedes Medikament ist erhältlich. Nehmen Sie Ihre üblichen Medikamente in ausreichender Menge mit Rezept mit, dazu eine Grundausstattung.
+  bullets:
+  - Schmerzmittel, Mittel gegen Durchfall und Rehydrationssalze
+  - Desinfektionsmittel, Pflaster und Kompressen
+  - Mückenschutz und Malariamittel, falls verschrieben
+  - Ihre üblichen Medikamente, im Handgepäck
+tips:
+- kind: bonplan
+  text: Notieren Sie vor der Abreise die Kontaktdaten Ihrer Versicherung, der Botschaft und einer Klinik in Tana und hinterlassen Sie eine Kopie bei einer vertrauten Person.
+- kind: avoid
+  text: 'Ohne Rücktransportversicherung reisen oder bei Fieber mehrere Tage mit dem Arztbesuch warten: Denken Sie an Malaria.'
+faq:
+- q: Wo lässt man sich in Madagaskar behandeln?
+  a: Die besten Einrichtungen sind in Antananarivo. In der Provinz kann das Krankenhaus oder eine örtliche Klinik häufige Probleme behandeln.
+- q: Braucht man für Madagaskar eine Rücktransportversicherung?
+  a: 'Sie ist für die Einreise nicht vorgeschrieben, aber dringend empfohlen: Medizinische Evakuierungen sind sehr teuer.'
+- q: Bekommt man in Madagaskar Medikamente?
+  a: Ja, in den Apotheken der Städte, aber nicht immer die, die Sie brauchen. Nehmen Sie Ihre Medikamente mit.
+sources:
+- name: 'Belgisches Außenministerium: Gesundheit und Hygiene in Madagaskar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/sante-et-hygiene-madagascar
+- name: 'ADOCC: Leben und Reisen in Madagaskar'
+  url: https://export.agence-adocc.com/fr/fiches-pays/madagascar/voyager
+related:
+- preparer/sante
+- preparer/peste-dengue-rougeole
+- preparer/papiers-sur-soi

@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: 'Abholzung: was tun?'
+title: 'Abholzung in Madagaskar: was Reisende tun können'
+description: 'Die Abholzung in Madagaskar sieht man von der Straße aus: verbrannte Hügel, Holzkohle, schrumpfende Wälder. Ursachen, was die Zahlen sagen und sinnvolle Schritte für Reisende.'
+intro: Unterwegs fallen vielen Reisenden die kahlen Hügel, der Rauch der Brandrodung und die Holzkohlesäcke am Rand der RN7 auf. Die Abholzung ist eines der großen Probleme Madagaskars. Ein Tourist wird sie nicht lösen, doch einige Entscheidungen zählen.
+facts_title: Das Wichtigste
+facts:
+- label: 2001-2023
+  value: Rund 4,9 Millionen Hektar Baumbestand verloren, also 29 %
+- label: Schutzgebiete
+  value: Fast die Hälfte des ursprünglichen Waldes bis Ende 2023 verloren
+- label: Hauptursachen
+  value: Brandrodungsfeldbau, Holzkohle, Edelhölzer
+- label: Was hilft
+  value: Für Parks, Guides und lokale Projekte bezahlen
+sections:
+- heading: Was man sieht, und warum
+  photo: img/rizieres-collines
+  caption: Reisterrassen am Fuß von Hügeln im Hochland.
+  paragraphs:
+  - Laut Daten von Global Forest Watch verlor Madagaskar zwischen 2001 und 2023 rund 4,9 Millionen Hektar Baumbestand, also 29 % des Bestands von 2000. Selbst die Schutzgebiete haben laut einer 2024 veröffentlichten Bilanz fast die Hälfte ihres ursprünglichen Waldes verloren.
+  - 'Eine wichtige Ursache ist Tavy, der Brandrodungsfeldbau: Man rodet und brennt, um Reis oder Maniok anzupflanzen, danach ist der Boden erschöpft. Hinzu kommen Holzkohle, die viel zum Kochen genutzt wird, und der illegale Einschlag von Edelhölzern wie Rosenholz und Ebenholz.'
+- heading: Ursachen, die mit Armut zusammenhängen
+  paragraphs:
+  - Für die meisten Familien auf dem Land liefert der Wald ein Feld, Holz und ein Einkommen. Oft gibt es keine einfache Alternative. Deshalb beziehen die Projekte, die funktionieren, die Dörfer in den Schutz ein, mit Arbeitsplätzen, Schulen oder nachhaltigerem Anbau.
+  - Ein Teil der Parkeintrittsgelder geht an die benachbarten Gemeinden. Ihr Besuch finanziert so Arbeitsplätze, die am Wald hängen.
+- heading: Was Sie tun können
+  paragraphs:
+  - Sinnvolle Schritte sind einfach und laufen vor allem über Ihre Ausgaben.
+  bullets:
+  - Besuchen Sie Parks und bezahlen Sie Guides lokaler Verbände.
+  - Übernachten Sie in Lodges, die Einheimische beschäftigen und einen Wald schützen.
+  - Kaufen Sie keine Gegenstände aus Rosenholz, Ebenholz oder unbekanntem Holz.
+  - Unterstützen Sie einen madagassischen Aufforstungs- oder Naturschutzverein, dessen Arbeit Sie kennen.
+tips:
+- kind: bonplan
+  text: Gemeindeparks und von Dörfern verwaltete Reservate wie Anja bei Ambalavao zeigen, wie Schutz eine Gemeinschaft ernähren kann.
+- kind: avoid
+  text: 'Gegenstände aus Edelholz kaufen: Der Handel befeuert den illegalen Einschlag.'
+faq:
+- q: Verliert Madagaskar noch immer seine Wälder?
+  a: Ja. Zwischen 2001 und 2023 verlor das Land laut Global Forest Watch rund 29 % seines Baumbestands.
+- q: Was sind die Ursachen der Abholzung in Madagaskar?
+  a: Vor allem Brandrodungsfeldbau, Holzkohle und illegaler Einschlag von Edelhölzern, vor dem Hintergrund ländlicher Armut.
+- q: Hilft der Tourismus dem Wald?
+  a: Er kann helfen, wenn er Einheimische beschäftigt und Schutzgebiete finanziert. Ein Teil der Parkeintrittsgelder geht an die Gemeinden.
+sources:
+- name: 'Forest Trends: Verlust an Baumbestand in Madagaskar'
+  url: https://www.forest-trends.org/idat_countries/madagascar/
+- name: 'Global Forest Watch: Waldüberwachung in Madagaskar'
+  url: https://www.globalforestwatch.org/blog/forest-insights/tailoring-forest-monitoring-madagascar
+related:
+- preparer/volontariat
+- preparer/parcs-nationaux-tarifs
+- nature/especes-disparues

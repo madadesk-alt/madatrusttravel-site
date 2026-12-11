@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Mangroven und Delfine
+title: 'Mangroven und Delfine: Bootsausflüge in Madagaskar außerhalb der Walsaison'
+description: 'Wo man in Madagaskar außerhalb der Walsaison Delfine sieht und Mangroven erkundet: Nosy Be, Nosy Iranja, Lokobe, Andavadoaka, Mahajanga. Tipps für respektvolle Ausflüge.'
+intro: 'Buckelwale ziehen nur einen Teil des Jahres vorbei. In der übrigen Zeit bieten Meer und Mangroven andere Begegnungen: Delfine, Schildkröten, Rochen, Vögel und Jungfische.'
+facts_title: Das Wichtigste
+facts:
+- label: Delfine
+  value: Vor allem rund um Nosy Be und seine Inseln
+- label: Arten
+  value: Spinnerdelfine, Große Tümmler und Indopazifische Große Tümmler
+- label: Mangroven
+  value: Nordwesten, Westen und Südwesten
+- label: Saison
+  value: Ganzjährig, ruhigeres Meer von April bis Dezember
+sections:
+- heading: Delfine rund um Nosy Be
+  photo: destinations/nosy-iranja
+  caption: Die Sandbank von Nosy Iranja bei Ebbe.
+  paragraphs:
+  - Bootsausflüge ab Nosy Be begegnen oft Delfinen, vor allem auf dem Weg nach Nosy Iranja oder Nosy Tanikely. Man sieht Spinnerdelfine, die sich beim Springen um die eigene Achse drehen, Große Tümmler und manchmal andere Wale.
+  - Manche Anbieter bieten an, in der Nähe der Gruppen ins Wasser zu gehen. Das ist nur vertretbar, wenn das Boot Abstand hält, den Motor abstellt und die Delfine frei kommen und gehen lässt.
+- heading: Die Mangroven
+  paragraphs:
+  - Mangroven säumen einen großen Teil der Westküste. Sie sind Kinderstube für Fische und Krabben, schützen die Küste vor Stürmen und beherbergen viele Vögel.
+  - 'Man erkundet sie mit der Piroge: auf dem Weg nach Lokobe auf Nosy Be, rund um Andavadoaka, wo die Vezo-Dörfer sie schützen, oder bei Mahajanga und Morondava. Fahren Sie bei Flut, wenn die Kanäle befahrbar sind, und früh am Morgen für die Vögel.'
+- heading: Ein respektvoller Ausflug
+  paragraphs:
+  - Die Regeln für Wale gelten auch für Delfine und Schildkröten. Sie ersparen den Tieren Stress und Verletzungen durch Schiffsschrauben.
+  bullets:
+  - Das Boot nähert sich langsam, seitlich, nie frontal.
+  - Keine Gruppe verfolgen oder einkreisen.
+  - Wenige Schwimmer gleichzeitig im Wasser.
+  - Nicht anfassen, nicht füttern.
+tips:
+- kind: bonplan
+  text: 'Kombinieren Sie einen Vormittag in der Piroge in den Mangroven mit einem Nachmittag Schnorcheln: Das wird auf Nosy Be und im Südwesten oft angeboten.'
+- kind: avoid
+  text: Boote, die auf Delfingruppen zurasen, damit alle ins Wasser springen können.
+faq:
+- q: Wo sieht man in Madagaskar Delfine?
+  a: Vor allem rund um Nosy Be und seine Inseln, bei Bootsausflügen nach Nosy Iranja oder Nosy Tanikely.
+- q: Kann man mit Delfinen schwimmen?
+  a: Manche Anbieter bieten es an. Vertretbar ist es nur, wenn das Boot Abstand hält und die Delfine selbst entscheiden, ob sie sich nähern.
+- q: Wo kann man Mangroven erkunden?
+  a: Mit der Piroge bei Lokobe auf Nosy Be, rund um Andavadoaka, Mahajanga oder Morondava.
+sources:
+- name: 'Reef and Rainforest: rund um Nosy Iranja beobachtete Wale und Delfine'
+  url: https://reefandrainforest.co.uk/accommodation/bivouac-a-nosy-iranja
+- name: 'Wikipedia: die Mangroven Madagaskars'
+  url: https://en.wikipedia.org/wiki/Madagascar_mangroves
+related:
+- nature/baleines
+- destinations/lokobe
+- destinations/andavadoaka

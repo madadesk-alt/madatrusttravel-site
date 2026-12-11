@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Zahme Lemuren
+title: 'Ein Foto mit einem Lemur auf der Schulter: warum Nein sagen'
+description: Die zahmen Lemuren, die Touristen in Madagaskar auf die Schulter gesetzt werden, sind oft illegal gefangene Tiere. Was das Gesetz sagt, welche Risiken das Tier trägt und wie man Lemuren anders erlebt.
+intro: Ein Lemur auf der Schulter ist das Foto, von dem viele Reisende träumen. In manchen Hotels, Restaurants oder auf kleinen Inseln wird es für ein paar Scheine angeboten. Dahinter steckt oft ein wildes Tier, das illegal gefangen und gehalten wird.
+facts_title: Das Wichtigste
+facts:
+- label: Das Gesetz
+  value: Lemuren zu halten ist in Madagaskar seit 1962 verboten
+- label: Das Ausmaß
+  value: Über 28.000 Lemuren in drei Jahren illegal in Städten gehalten, laut einer Studie von 2015
+- label: Das Risiko
+  value: Krankheiten, die in beide Richtungen übertragen werden
+- label: Die gute Alternative
+  value: Im Wald beobachten, ohne Kontakt
+sections:
+- heading: Woher diese Lemuren kommen
+  photo: destinations/nosy-komba
+  caption: Ein weiblicher Mohrenmaki, frei an einem Baumstamm auf Nosy Komba.
+  paragraphs:
+  - Alle Lemuren stehen unter Schutz, und einen als Haustier zu halten ist in Madagaskar seit 1962 verboten. Dennoch schätzte eine 2015 in der Zeitschrift Oryx veröffentlichte Studie, dass in drei Jahren über 28.000 Lemuren illegal in den Städten des Landes gehalten wurden.
+  - Viele werden jung im Wald gefangen. Manche landen in Hotels oder Restaurants, um Touristen anzulocken. Jedes bezahlte Foto fördert diesen Handel.
+- heading: Schlecht für das Tier, und für Sie
+  paragraphs:
+  - Ein Lemur ist ein soziales Tier. Allein, angebunden oder eingesperrt, schlecht ernährt, lebt er schlecht und oft nicht lange. Wiederholter Kontakt mit Menschen überträgt ihm Krankheiten, und ein gestresster Lemur kann beißen oder kratzen.
+  - Forscher und Schutzorganisationen, unter anderem im Lemur Conservation Network, bitten Reisende, Lemuren weder zu halten noch anzufassen und solche Fotos nicht zu teilen, weil sie andere zur Nachahmung anregen.
+- heading: Wie man sie anders erlebt
+  paragraphs:
+  - In Nationalparks und Waldreservaten kommt man wilden Lemuren bis auf wenige Meter nahe. In Andasibe, Ranomafana, Isalo oder Berenty wissen die Guides, wo sie zu finden sind.
+  bullets:
+  - Lehnen Sie Fotoangebote mit einem Lemur höflich ab.
+  - Füttern Sie nie einen Lemur, auch keinen frei lebenden.
+  - Halten Sie einige Meter Abstand.
+  - Wählen Sie Hotels, die keine Wildtiere halten.
+tips:
+- kind: bonplan
+  text: 'Fragen Sie Ihren Parkguide nach den besten Tageszeiten: Früh am Morgen sind Lemuren aktiv und leichter zu sehen.'
+- kind: avoid
+  text: Für ein Foto mit einem Lemur an der Leine, im Käfig oder auf der Schulter bezahlen.
+faq:
+- q: Ist es in Madagaskar verboten, einen Lemur anzufassen?
+  a: Einen Lemur zu halten ist verboten, und der Kontakt mit Lemuren ist in Schutzgebieten untersagt. Fachleute raten, sie nie zu berühren.
+- q: Sind die Lemuren von Nosy Komba zahm?
+  a: Die Lemuren auf Nosy Komba leben frei, sind aber an Besucher gewöhnt, die sie seit Langem füttern. Auch dort sollten Sie sie weder füttern noch auf den Arm nehmen.
+- q: Wo sieht man Lemuren in freier Wildbahn?
+  a: In Nationalparks wie Andasibe, Ranomafana, Isalo oder Ankarafantsika und in einigen privaten Waldreservaten.
+sources:
+- name: 'Science Daily: über 28.000 illegal gehaltene Lemuren'
+  url: https://www.sciencedaily.com/releases/2015/01/150105112740.htm
+- name: 'Lemur Conservation Network: warum man Lemuren nicht anfassen sollte'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- nature/lemuriens
+- preparer/reserves-privees
+- preparer/photographier

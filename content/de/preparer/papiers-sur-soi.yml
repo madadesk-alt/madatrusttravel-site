@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Papiere, die man dabeihaben sollte
+title: Welche Papiere man auf einer Madagaskar-Reise dabeihaben sollte
+description: 'Welche Dokumente man in Madagaskar bei sich tragen sollte: Pass, Visum, Kopien, Führerschein, Versicherung. Wie Straßenkontrollen ablaufen und wie man seine Papiere schützt.'
+intro: Auf Madagaskars Straßen sind Polizei- und Gendarmeriekontrollen häufig. Man muss seine Papiere vorzeigen können, ohne den Pass deshalb in der Stadt überallhin mitzunehmen.
+facts_title: Das Wichtigste
+facts:
+- label: Reisepass
+  value: 6 Monate über die Ankunft hinaus gültig, mit Visum
+- label: Unterwegs
+  value: Pass oder Kopie je nach Fall, Führerschein, wenn Sie fahren
+- label: Kopien
+  value: Auf Papier und digital, getrennt vom Original
+- label: Immer
+  value: Kontaktdaten von Versicherung und Botschaft
+sections:
+- heading: Die wichtigsten Dokumente
+  photo: preparer/visa
+  caption: Europäische Pässe und Euroscheine auf einer Landkarte.
+  paragraphs:
+  - Ihr Pass muss mindestens sechs Monate über das Ankunftsdatum hinaus gültig sein und das Visum oder den Einreisestempel tragen. Er ist das Dokument, das bei Kontrollen, im Hotel und beim Kauf einer SIM-Karte zählt.
+  - Bewahren Sie auch die Versicherungsbestätigung mit der Notrufnummer, Ihr Rückflugticket und, wenn Sie fahren, Ihren Führerschein und einen internationalen Führerschein auf.
+- heading: Straßenkontrollen
+  paragraphs:
+  - 'Die Behörden errichten regelmäßig Kontrollposten an den Straßen. Die Kontrollen sind meist Routine: Geprüft werden die Fahrzeugpapiere und manchmal die Identität der Mitfahrer. Bleiben Sie ruhig und höflich, und lassen Sie Ihren Fahrer sprechen, wenn er das Verfahren kennt.'
+  - Verlangt man ohne klaren Grund Geld von Ihnen, fragen Sie höflich nach einer Quittung oder dem Grund der Strafe. Bei einem ernsten Problem wenden Sie sich an Ihre Botschaft.
+- heading: Papiere schützen
+  paragraphs:
+  - In den Städten gibt es Taschendiebe. Viele Reisende lassen den Pass im Hotelsafe und gehen mit einer Kopie aus. Unterwegs dagegen tragen Sie das Original bei sich oder im Fahrzeug, in einer sicheren Hülle.
+  bullets:
+  - Farbkopie von Pass und Visum, getrennt aufbewahrt
+  - Digitale Kopie im E-Mail-Postfach oder in einem Online-Speicher
+  - Notrufnummern auf Papier notiert
+  - Registrierung beim Dienst Ihres Außenministeriums (Elefand für Deutsche)
+tips:
+- kind: bonplan
+  text: Fotografieren Sie jede wichtige Seite Ihres Passes, Ihr Visum und Ihren Führerschein und schicken Sie sich die Bilder vor der Abreise per E-Mail.
+- kind: avoid
+  text: Pass, Geld und Handy in derselben Tasche oder demselben Beutel tragen.
+faq:
+- q: Muss man in Madagaskar den Pass bei sich tragen?
+  a: Unterwegs ja, oder zumindest im Fahrzeug. In der Stadt reicht oft eine Kopie, das Original bleibt im Hotelsafe.
+- q: Was tun bei Verlust des Passes?
+  a: Melden Sie den Verlust der Polizei und wenden Sie sich dann an Ihre Botschaft oder Ihr Konsulat, das ein Reisedokument ausstellen kann. Eine Kopie beschleunigt das Verfahren.
+- q: Sind Straßenkontrollen häufig?
+  a: Ja, im ganzen Land. Sie gehen meist schnell, wenn die Papiere in Ordnung sind.
+sources:
+- name: 'Voyage.gc.ca: Reisehinweise für Madagaskar'
+  url: https://voyage.gc.ca/destinations/madagascar
+- name: 'Europäischer Auswärtiger Dienst: konsularischer Schutz in Madagaskar'
+  url: https://eeas.europa.eu/delegations/madagascar/protection-consulaire-des-citoyens-de-lue-%C3%A0-madagascar_fr
+related:
+- preparer/visa
+- preparer/securite
+- preparer/se-soigner

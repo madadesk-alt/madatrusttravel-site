@@ -1,0 +1,62 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Segeltörn
+title: Segel- oder Katamarantörn im Nosy-Be-Archipel und zu den Radama-Inseln
+description: 'Ein Segel- oder Katamarantörn ab Nosy Be: Mitsio- und Radama-Archipel, Nosy Iranja, Dauer, Saison und Buchung.'
+intro: 'Rund um Nosy Be erreicht man viele Inseln nur per Boot. Ein Törn von einigen Tagen führt weiter als die Tagesausflüge: ruhige Ankerplätze, Fischerdörfer, Schnorcheln an wenig besuchten Riffen.'
+facts_title: Das Wichtigste
+facts:
+- label: Abfahrt
+  value: Nosy Be, oft die Marina du Cratère
+- label: Im Norden
+  value: Der Mitsio-Archipel
+- label: Im Süden
+  value: Nosy Iranja und die Radama-Inseln
+- label: Form
+  value: Boot mit Skipper und Crew
+sections:
+- heading: Die Routen
+  photo: destinations/nosy-iranja
+  caption: Die Sandbank von Nosy Iranja bei Ebbe.
+  paragraphs:
+  - Im Norden bietet der Mitsio-Archipel Basaltsäulen, einsame Strände und gute Schnorchelplätze. Im Süden führt die Route über Nosy Iranja und seine Sandbank zum Radama-Archipel.
+  - Die Radama-Inseln gehören zum Nationalpark Sahamalaza-Radama-Inseln, einem Unesco-Biosphärenreservat. Man erreicht sie nur auf dem Seeweg, mit Trockenwäldern, Mangroven und Korallenriffen.
+- heading: Das Leben an Bord
+  paragraphs:
+  - Die meisten Törns finden auf einem Segelboot oder Katamaran mit Skipper statt, oft auch mit Koch. Charter ohne Crew ist selten, manche Anbieter lehnen es ab. Man kann das Boot exklusiv mieten oder eine Kabine auf einem geteilten Törn buchen.
+  - 'Die Tage wechseln zwischen Segeln, Baden und Landgängen. Gerätetauchen wird manchmal als Option angeboten. Süßwasser und Strom sind knapp: Man lebt einfach.'
+- heading: Saison und Budget
+  paragraphs:
+  - Gesegelt wird je nach Anbieter von März oder April bis Dezember, ohne den Kern der Regen- und Zyklonzeit. Gegen Jahresende kann man vor Nosy Be Walhaien begegnen.
+  - 'Die Preise schwanken stark je nach Bootsgröße, Saison und Zahl der Gäste. Fordern Sie ein detailliertes Angebot an: Essen, Getränke, Treibstoff, Parkgebühren und Tauchgänge kosten manchmal extra.'
+  bullets:
+  - Zahl der Nächte und geplante Stopps
+  - 'Was inbegriffen ist: Mahlzeiten, Getränke, Treibstoff, Gebühren'
+  - Sicherheits- und Schnorchelausrüstung an Bord
+  - Stornobedingungen bei schlechtem Wetter
+tips:
+- kind: bonplan
+  text: Ein Törn von drei oder vier Nächten reicht bis zu den Mitsio-Inseln oder nach Nosy Iranja, ohne die Tage nur auf See zu verbringen.
+- kind: avoid
+  text: 'Buchen, ohne zu wissen, was inbegriffen ist: Zuschläge für Treibstoff und Gebühren können die Rechnung erhöhen.'
+faq:
+- q: Wie viele Tage für einen Törn rund um Nosy Be?
+  a: Meist drei bis sechs Nächte. Für die Radama-Inseln eher fünf Nächte oder mehr.
+- q: Kann man ein Segelboot ohne Skipper mieten?
+  a: Selten. Die meisten Anbieter verlangen einen Skipper, der Strömungen, Riffe und Ankerplätze kennt.
+- q: Wann ist die beste Zeit?
+  a: Von April bis Dezember, außerhalb der Regenzeit. Die genauen Bedingungen hängen vom Archipel und vom Anbieter ab.
+sources:
+- name: 'Le Routard: die Radama-Inseln'
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: 'Liveaboard: Törns im Radama-Archipel'
+  url: https://www.liveaboard.com/fr/diving/madagascar/radama-archipelago
+related:
+- destinations/nosy-be
+- destinations/nosy-mitsio
+- preparer/plongee-snorkeling

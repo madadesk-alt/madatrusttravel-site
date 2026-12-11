@@ -1,0 +1,61 @@
+template: article
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+name: Tauchen und Schnorcheln
+title: 'Tauchen und Schnorcheln in Madagaskar: die besten Spots und die richtige Saison'
+description: 'Wo man in Madagaskar taucht und schnorchelt: Nosy Be und seine Inseln, Ifaty und Anakao im Südwesten, Sainte-Marie im Osten. Jahreszeiten, Sicht und Tipps für die richtige Wahl.'
+intro: 'Madagaskar hat fast 5.000 km Küste, doch das Tauchen konzentriert sich auf drei Regionen: den Nosy-Be-Archipel im Nordwesten, die Lagune von Ifaty und Anakao im Südwesten und die Insel Sainte-Marie im Osten. Jede hat ihre eigene Saison und ihren eigenen Charakter.'
+facts_title: Das Wichtigste
+facts:
+- label: Beste Reisezeit
+  value: April bis Dezember, ruhigeres Meer
+- label: Meiden
+  value: Januar bis März, Regen und Zyklone
+- label: Zuverlässigste Küste
+  value: 'Die Westküste: Nosy Be, Ifaty, Anakao'
+- label: Einfaches Schnorcheln
+  value: Nosy Tanikely, Meerespark bei Nosy Be
+sections:
+- heading: Nosy Be und seine Inseln
+  photo: destinations/nosy-tanikely
+  caption: Ein gepunkteter Lippfisch am Riff von Nosy Tanikely.
+  paragraphs:
+  - Dies ist die am besten ausgestattete Region, mit mehreren Tauchbasen in Ambatoloaka und an der Westküste der Insel. Die Ausfahrten führen zu den Nachbarinseln, und mehrtägige Törns reichen bis zu den Mitsio- und Radama-Archipelen.
+  - 'Zum Schnorcheln ist Nosy Tanikely die erste Adresse, ein kleiner Meerespark eine halbe Bootsstunde entfernt: Man sieht Schildkröten und Rifffische, ohne das flache Wasser zu verlassen. Von September bis Dezember zieht die Bucht auch Walhaie an.'
+- heading: Ifaty, Anakao und der Südwesten
+  paragraphs:
+  - Nördlich von Tuléar wird die Lagune von Ifaty von einem langen Korallenriff geschützt. Die Tauchbasen in Mangily bringen Anfänger und Erfahrene zu den Steilwänden außerhalb des Riffs.
+  - Weiter südlich bieten Anakao und das Inselchen Nosy Ve gute Schnorchelplätze vom Strand oder mit der Piroge aus. Die Region ist einen Großteil des Jahres trocken und sonnig, was der Sicht hilft.
+- heading: Sainte-Marie und die Ostküste
+  paragraphs:
+  - 'Sainte-Marie hat Riffe, einige Wracks und Tauchbasen in Ambodifotatra. Das Wetter ist launischer: Es regnet viel, besonders von Januar bis Mai, und das Meer kann rau bleiben.'
+  - Man kommt vor allem wegen der Buckelwale, von Juli bis September. Wenn Tauchen Ihre Priorität ist, ist die Westküste die sicherere Wahl.
+  bullets:
+  - Bringen Sie Ihr Logbuch und, falls vorhanden, Ihr ärztliches Attest mit.
+  - Prüfen Sie den Zustand der Ausrüstung und ob Sauerstoff an Bord ist.
+  - Berühren Sie weder Korallen noch Schildkröten und füttern Sie keine Fische.
+tips:
+- kind: bonplan
+  text: 'Für einen ersten Eindruck reicht ein Schnorchelausflug nach Nosy Tanikely oder Nosy Ve: flach, günstig und voller Fische.'
+- kind: avoid
+  text: 'Von Januar bis März tauchen: Die Sicht sinkt mit dem Regen, und Zyklone können Ausfahrten ausfallen lassen.'
+faq:
+- q: Wann ist die beste Saison zum Tauchen in Madagaskar?
+  a: Im Allgemeinen von April bis Dezember, wenn das Meer ruhiger und das Wasser klarer ist. Die Westküste, von Nosy Be bis Anakao, bietet die gleichmäßigsten Bedingungen.
+- q: Kann man in Madagaskar zum ersten Mal tauchen?
+  a: Ja. Die Tauchbasen in Nosy Be, Ifaty und Sainte-Marie bieten Schnuppertauchgänge und Kurse an. Wählen Sie eine Basis, die einer anerkannten Organisation angeschlossen ist.
+- q: Wo kann man ohne Boot schnorcheln?
+  a: Vom Strand in Anakao und in Teilen der Lagune von Ifaty. Für Nosy Tanikely und Nosy Ve braucht man eine kurze Überfahrt mit Boot oder Piroge.
+sources:
+- name: 'PADI: Tauchen in Madagaskar'
+  url: https://www.padi.com/fr/diving-in/madagascar/
+- name: 'Partir Où: wann man in Madagaskar taucht'
+  url: https://www.partirou.com/quand/plonger/madagascar/
+related:
+- preparer/requins-baleines
+- destinations/nosy-tanikely
+- destinations/tulear-ifaty
