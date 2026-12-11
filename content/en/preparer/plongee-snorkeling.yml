@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Diving and snorkelling
+title: 'Diving and snorkelling in Madagascar: the best spots and the right season'
+description: 'Where to dive and snorkel in Madagascar: Nosy Be and its islands, Ifaty and Anakao in the south-west, Sainte-Marie in the east. Seasons, visibility and tips to choose well.'
+intro: 'Madagascar has nearly 5,000 km of coastline, but diving is concentrated in three regions: the Nosy Be archipelago in the north-west, the Ifaty and Anakao lagoon in the south-west, and Sainte-Marie island in the east. Each has its own season and style.'
+facts_title: Key points
+facts:
+- label: Best time
+  value: April to December, calmer sea
+- label: Avoid
+  value: January to March, rain and cyclones
+- label: Most reliable coast
+  value: 'The west coast: Nosy Be, Ifaty, Anakao'
+- label: Easy snorkelling
+  value: Nosy Tanikely, a marine park near Nosy Be
+sections:
+- heading: Nosy Be and its islands
+  photo: destinations/nosy-tanikely
+  caption: A spotted wrasse on the Nosy Tanikely reef.
+  paragraphs:
+  - This is the best-equipped region, with several dive centres in Ambatoloaka and on the island's west coast. Trips head to the neighbouring islands, and cruises of several days go as far as the Mitsio and Radama archipelagos.
+  - 'For snorkelling, the reference is Nosy Tanikely, a small marine park half an hour away by boat: you see turtles and reef fish without leaving shallow water. From September to December, the bay also draws whale sharks.'
+- heading: Ifaty, Anakao and the south-west
+  paragraphs:
+  - North of Tuléar, the Ifaty lagoon is protected by a long coral reef. The Mangily dive centres take beginners and experienced divers to the drop-offs outside the reef.
+  - Further south, Anakao and the islet of Nosy Ve offer good snorkelling spots from the beach or by pirogue. The region is dry and sunny much of the year, which helps visibility.
+- heading: Sainte-Marie and the east coast
+  paragraphs:
+  - 'Sainte-Marie has reefs, a few wrecks and dive centres in Ambodifotatra. The weather is more unpredictable: it rains a lot, especially from January to May, and the sea can stay rough.'
+  - People come mainly for the humpback whales, from July to September. If diving is your priority, the west coast is a safer bet.
+  bullets:
+  - Bring your logbook and your medical certificate if you have one.
+  - Check the condition of the equipment and that there is oxygen on the boat.
+  - Do not touch coral or turtles, and do not feed the fish.
+tips:
+- kind: bonplan
+  text: 'For a first taste, a snorkelling trip to Nosy Tanikely or Nosy Ve is enough: shallow, inexpensive and full of fish.'
+- kind: avoid
+  text: 'Diving from January to March: visibility drops with the rain and cyclones can cancel trips.'
+faq:
+- q: What is the best season for diving in Madagascar?
+  a: Generally from April to December, when the sea is calmer and the water clearer. The west coast, from Nosy Be to Anakao, offers the most consistent conditions.
+- q: Can you try diving for the first time in Madagascar?
+  a: Yes. Dive centres in Nosy Be, Ifaty and Sainte-Marie offer try dives and courses. Choose a centre affiliated with a recognised organisation.
+- q: Where can you snorkel without a boat?
+  a: From the beach at Anakao and in some parts of the Ifaty lagoon. For Nosy Tanikely and Nosy Ve, you need a short crossing by boat or pirogue.
+sources:
+- name: 'PADI: diving in Madagascar'
+  url: https://www.padi.com/fr/diving-in/madagascar/
+- name: 'Partir Où: when to dive in Madagascar'
+  url: https://www.partirou.com/quand/plonger/madagascar/
+related:
+- preparer/requins-baleines
+- destinations/nosy-tanikely
+- destinations/tulear-ifaty

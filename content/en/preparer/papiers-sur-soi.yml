@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Documents to carry
+title: Documents to carry with you on a trip to Madagascar
+description: 'Which documents to keep on you in Madagascar: passport, visa, copies, driving licence, insurance. How road checks work and how to protect your papers.'
+intro: Police and gendarmerie checks are frequent on Madagascar's roads. You need to be able to show your papers, without carrying your passport everywhere in town.
+facts_title: Key points
+facts:
+- label: Passport
+  value: Valid 6 months after arrival, with the visa
+- label: On the road
+  value: Passport or copy depending on the case, licence if you drive
+- label: Copies
+  value: Paper and digital, kept apart from the original
+- label: Always
+  value: Insurance and embassy contact details
+sections:
+- heading: The essential documents
+  photo: preparer/visa
+  caption: European passports and euro notes laid on a map.
+  paragraphs:
+  - Your passport must be valid for at least six months after your arrival date and carry the visa or entry stamp. It is the document that counts at a check, at the hotel and when buying a SIM card.
+  - Also keep your insurance certificate with the assistance number, your return ticket and, if you drive, your licence and an international driving permit.
+- heading: Road checks
+  paragraphs:
+  - 'The authorities regularly set up checkpoints on the roads. Checks are usually routine: officers look at the vehicle''s papers and sometimes the passengers'' identity. Stay calm and polite, and let your driver do the talking if he knows the procedure.'
+  - If someone asks you for money without a clear reason, politely ask for a receipt or the reason for the fine. If there is a serious problem, contact your embassy.
+- heading: Protecting your papers
+  paragraphs:
+  - Pickpocketing happens in towns. Many travellers leave their passport in the hotel safe and go out with a copy. On the road, however, keep the original with you or in the vehicle, in a secure pouch.
+  bullets:
+  - Colour photocopy of your passport and visa, kept separately
+  - Digital copy in your email or online storage
+  - Emergency numbers written on paper
+  - Registration with your foreign ministry's service (Fil d'Ariane for French citizens)
+tips:
+- kind: bonplan
+  text: Photograph every useful page of your passport, your visa and your licence, and email them to yourself before you leave.
+- kind: avoid
+  text: Keeping your passport, money and phone in the same pocket or bag.
+faq:
+- q: Do you need to carry your passport in Madagascar?
+  a: On the road, yes, or at least keep it in the vehicle. In town a copy is often enough, with the original in the hotel safe.
+- q: What should you do if you lose your passport?
+  a: Report the loss to the police, then contact your embassy or consulate, which can issue a travel document. A copy speeds things up.
+- q: Are road checks frequent?
+  a: Yes, all over the country. They are usually quick if your papers are in order.
+sources:
+- name: 'Travel.gc.ca: travel advice for Madagascar'
+  url: https://voyage.gc.ca/destinations/madagascar
+- name: 'European External Action Service: consular protection in Madagascar'
+  url: https://eeas.europa.eu/delegations/madagascar/protection-consulaire-des-citoyens-de-lue-%C3%A0-madagascar_fr
+related:
+- preparer/visa
+- preparer/securite
+- preparer/se-soigner

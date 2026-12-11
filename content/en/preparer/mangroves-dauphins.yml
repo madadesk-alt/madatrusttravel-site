@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Mangroves and dolphins
+title: 'Mangroves and dolphins: boat trips in Madagascar outside whale season'
+description: 'Where to see dolphins and explore mangroves in Madagascar outside whale season: Nosy Be, Nosy Iranja, Lokobe, Andavadoaka, Mahajanga. Tips for respectful trips.'
+intro: 'Humpback whales only pass through for part of the year. The rest of the time, the sea and the mangroves offer other encounters: dolphins, turtles, rays, birds and juvenile fish.'
+facts_title: Key points
+facts:
+- label: Dolphins
+  value: Mainly around Nosy Be and its islands
+- label: Species
+  value: Spinner dolphins, common and Indo-Pacific bottlenose dolphins
+- label: Mangroves
+  value: North-west, west and south-west
+- label: Season
+  value: All year, calmer sea from April to December
+sections:
+- heading: Dolphins around Nosy Be
+  photo: destinations/nosy-iranja
+  caption: The sandbar of Nosy Iranja at low tide.
+  paragraphs:
+  - Boat trips from Nosy Be often come across dolphins, especially on the way to Nosy Iranja or Nosy Tanikely. You see spinner dolphins, which leap and spin, bottlenose dolphins and sometimes other cetaceans.
+  - Some operators offer to get in the water near the pods. This is only acceptable if the boat keeps its distance, cuts the engine and lets the dolphins come or go freely.
+- heading: Mangroves
+  paragraphs:
+  - Mangroves line much of the west coast. They are a nursery for fish and crabs, protect the coast from storms and shelter many birds.
+  - 'You explore them by pirogue: on the way to Lokobe on Nosy Be, around Andavadoaka where Vezo villages protect them, or near Mahajanga and Morondava. Go at high tide, when the channels are navigable, and early in the morning for the birds.'
+- heading: A respectful trip
+  paragraphs:
+  - The rules that apply to whales also apply to dolphins and turtles. They avoid stressing the animals and injuring them with propellers.
+  bullets:
+  - The boat approaches slowly, from the side, never head-on.
+  - No chasing or surrounding a pod.
+  - Few swimmers in the water at once.
+  - No touching, no feeding.
+tips:
+- kind: bonplan
+  text: 'Combine a morning by pirogue in the mangroves with an afternoon of snorkelling: it is often offered in Nosy Be and the south-west.'
+- kind: avoid
+  text: Boats that speed towards dolphin pods so everyone can jump in.
+faq:
+- q: Where can you see dolphins in Madagascar?
+  a: Mainly around Nosy Be and its islands, on boat trips to Nosy Iranja or Nosy Tanikely.
+- q: Can you swim with dolphins?
+  a: Some operators offer it. It is only acceptable if the boat keeps its distance and lets the dolphins choose to approach.
+- q: Where can you explore mangroves?
+  a: By pirogue near Lokobe on Nosy Be, around Andavadoaka, Mahajanga or Morondava.
+sources:
+- name: 'Reef and Rainforest: cetaceans seen around Nosy Iranja'
+  url: https://reefandrainforest.co.uk/accommodation/bivouac-a-nosy-iranja
+- name: 'Wikipedia: Madagascar mangroves'
+  url: https://en.wikipedia.org/wiki/Madagascar_mangroves
+related:
+- nature/baleines
+- destinations/lokobe
+- destinations/andavadoaka

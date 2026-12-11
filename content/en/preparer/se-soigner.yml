@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Medical care outside Tana
+title: 'Falling ill far from Tana: clinics, pharmacies and evacuation'
+description: 'What to do if you fall ill or get hurt far from Antananarivo: standard of care, pharmacies, what to pack, insurance with repatriation and evacuation.'
+intro: Outside the capital, Madagascar's hospitals and clinics are often far away and poorly equipped. A minor problem is dealt with locally; a serious one means getting to Tana, sometimes abroad.
+facts_title: Key points
+facts:
+- label: Before you leave
+  value: Insurance covering medical costs and repatriation
+- label: Good-quality care
+  value: Mainly in Antananarivo
+- label: Serious cases
+  value: Evacuation to Tana or abroad
+- label: What to pack
+  value: A basic kit and your regular medication
+sections:
+- heading: The standard of care
+  photo: preparer/sante
+  caption: A room with a mosquito net knotted above the bed.
+  paragraphs:
+  - Malagasy health facilities do not meet European standards, official travel advice reminds us. The best private clinics are in Antananarivo. Provincial towns have a hospital and sometimes a clinic, with limited means. In the countryside, there is often only a basic health centre.
+  - 'Public emergency services are very limited: no ambulance arrives within minutes on a remote track. Your driver, guide or hotel will often be the first to help you.'
+- heading: Insurance is essential
+  paragraphs:
+  - Travel insurance covering medical costs and medical evacuation is essential, the Belgian foreign ministry insists. An evacuation by plane, to Tana or abroad, is very expensive.
+  - 'Keep the assistance number in your phone and on paper. If something serious happens, call the assistance service before spending money: it often arranges transport and can pay the clinic directly.'
+- heading: Pharmacies and first-aid kit
+  paragraphs:
+  - Towns have pharmacies, but not every medicine is available. Bring enough of your usual medication, with the prescription, and a basic kit.
+  bullets:
+  - Painkillers, anti-diarrhoea medicine and rehydration salts
+  - Antiseptic, plasters and dressings
+  - Mosquito repellent and antimalarials if prescribed
+  - Your usual medication, in your hand luggage
+tips:
+- kind: bonplan
+  text: Before you leave, note the contact details of your insurer, the embassy and a clinic in Tana, and leave a copy with someone close.
+- kind: avoid
+  text: 'Travelling without repatriation insurance, or waiting several days before seeing a doctor if you have a fever: think malaria.'
+faq:
+- q: Where can you get medical care in Madagascar?
+  a: The best facilities are in Antananarivo. In the provinces, the hospital or a local clinic can treat common problems.
+- q: Do you need repatriation insurance for Madagascar?
+  a: 'It is not required for entry, but it is strongly recommended: medical evacuations are very expensive.'
+- q: Can you find medicines in Madagascar?
+  a: Yes, in town pharmacies, but not always the ones you need. Bring your own medication.
+sources:
+- name: 'Belgian Foreign Affairs: health and hygiene in Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/sante-et-hygiene-madagascar
+- name: 'ADOCC: living and travelling in Madagascar'
+  url: https://export.agence-adocc.com/fr/fiches-pays/madagascar/voyager
+related:
+- preparer/sante
+- preparer/peste-dengue-rougeole
+- preparer/papiers-sur-soi

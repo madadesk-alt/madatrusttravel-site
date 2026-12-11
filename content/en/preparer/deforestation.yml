@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: 'Deforestation: what to do?'
+title: 'Deforestation in Madagascar: what travellers can do'
+description: 'Deforestation in Madagascar is visible from the road: burnt hills, charcoal, shrinking forests. Its causes, what the figures say and useful steps for a traveller.'
+intro: On the road, the bare hills, the smoke from slash-and-burn and the sacks of charcoal along the RN7 strike many travellers. Deforestation is one of Madagascar's big problems. A tourist will not solve it, but a few choices matter.
+facts_title: Key points
+facts:
+- label: 2001-2023
+  value: About 4.9 million hectares of tree cover lost, or 29%
+- label: Protected areas
+  value: Nearly half of their original forest lost by the end of 2023
+- label: Main causes
+  value: Slash-and-burn farming, charcoal, precious woods
+- label: What helps
+  value: Paying for parks, guides and local projects
+sections:
+- heading: What you see, and why
+  photo: img/rizieres-collines
+  caption: Terraced rice fields at the foot of hills, in the highlands.
+  paragraphs:
+  - According to Global Forest Watch data, Madagascar lost about 4.9 million hectares of tree cover between 2001 and 2023, or 29% of its 2000 cover. Even protected areas have lost nearly half of their original forest, according to an assessment published in 2024.
+  - 'A major cause is tavy, slash-and-burn farming: land is cleared and burnt to plant rice or cassava, then the soil wears out. Add to this charcoal, widely used for cooking, and the illegal logging of precious woods such as rosewood and ebony.'
+- heading: Causes rooted in poverty
+  paragraphs:
+  - For most rural families, the forest provides a field, wood and an income. There is often no simple alternative. That is why the projects that work involve villages in protection, with jobs, schools or more sustainable farming.
+  - Part of park entry fees goes to neighbouring communities. Your visit thus funds jobs linked to the forest.
+- heading: What you can do
+  paragraphs:
+  - Useful steps are simple and mostly come down to how you spend.
+  bullets:
+  - Visit parks and pay guides from local associations.
+  - Stay in lodges that employ local people and protect a forest.
+  - Do not buy objects made of rosewood, ebony or unidentified wood.
+  - Support a Malagasy reforestation or conservation association whose work you know.
+tips:
+- kind: bonplan
+  text: Community parks and village-run reserves, such as Anja near Ambalavao, show how protection can support a community.
+- kind: avoid
+  text: 'Buying objects made of precious wood: the trade fuels illegal logging.'
+faq:
+- q: Is Madagascar still losing its forests?
+  a: Yes. Between 2001 and 2023, the country lost about 29% of its tree cover, according to Global Forest Watch.
+- q: What causes deforestation in Madagascar?
+  a: Mainly slash-and-burn farming, charcoal and illegal logging of precious woods, against a background of rural poverty.
+- q: Does tourism help the forest?
+  a: It can, when it employs local people and funds protected areas. Part of park entry fees goes to communities.
+sources:
+- name: 'Forest Trends: tree cover loss in Madagascar'
+  url: https://www.forest-trends.org/idat_countries/madagascar/
+- name: 'Global Forest Watch: forest monitoring in Madagascar'
+  url: https://www.globalforestwatch.org/blog/forest-insights/tailoring-forest-monitoring-madagascar
+related:
+- preparer/volontariat
+- preparer/parcs-nationaux-tarifs
+- nature/especes-disparues

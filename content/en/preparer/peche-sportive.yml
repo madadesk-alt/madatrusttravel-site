@@ -1,0 +1,62 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Sport fishing
+title: 'Big-game fishing in Madagascar: Nosy Be, Mitsio and the north'
+description: 'Sport and big-game fishing in Madagascar: spots around Nosy Be, the Mitsio and Radama islands, species, seasons, cost of a trip and catch-and-release.'
+intro: North-west Madagascar draws sport anglers with its trevallies, tunas and billfish. Trips leave mainly from Nosy Be, for the day or on cruises of several days to the archipelagos.
+facts_title: Key points
+facts:
+- label: Main base
+  value: Nosy Be
+- label: Species
+  value: Giant trevally, dogtooth tuna, kingfish, marlin, sailfish
+- label: Season
+  value: Almost all year, except February and March
+- label: Recommended practice
+  value: Catch-and-release for big fish
+sections:
+- heading: Where to fish
+  photo: destinations/nosy-mitsio
+  caption: Turquoise water at Nosy Tsarabanjina, in the Mitsio archipelago.
+  paragraphs:
+  - Nosy Be has most of the clubs and equipped boats. From there, you troll offshore, cast poppers on the Mitsio reefs, or jig over the banks further out to sea. Cruises of several days to the Radama or Mitsio islands reach rarely fished areas.
+  - Sainte-Marie, in the east, also has a few big-game boats, with a shorter season because of the weather.
+- heading: Species and seasons
+  paragraphs:
+  - Giant trevally, dogtooth tuna, kingfish and dorado are the most sought-after catches. Marlin and sailfish pass mainly from April to July according to some operators, while popper fishing for trevally is often recommended from September to December.
+  - February and March, at the heart of the rainy and cyclone season, are the least favourable period.
+- heading: Organising your trip
+  paragraphs:
+  - 'Trips are booked by the half day, the day or as a full stay. Prices depend on the size of the boat, fuel and distance: ask for a precise quote and check what is provided.'
+  - Choose an operator who practises catch-and-release on big fish and respects protected areas, such as the Nosy Tanikely marine park. Any fish kept should stay within reasonable limits, for a meal on board or in the village.
+  bullets:
+  - Tackle provided or to bring
+  - Life jackets, radio and first-aid kit on board
+  - Release policy
+  - 'What is included: fuel, meals, drinks'
+tips:
+- kind: bonplan
+  text: For a first trip, half a day of trolling around Nosy Be is enough to get a feel without a big budget.
+- kind: avoid
+  text: Fishing in a marine protected area or keeping trophy fish that nobody will eat.
+faq:
+- q: What is the best season for big-game fishing in Madagascar?
+  a: You can fish almost all year, avoiding February and March. Peak periods vary with the species you are after.
+- q: Do you need a fishing permit?
+  a: Sport fishing operators usually handle it. Ask them what is included before booking.
+- q: Can you keep your catch?
+  a: Some boats keep a few fish for a meal. For big fish, release is increasingly the rule.
+sources:
+- name: 'Nosy Be Tourisme: sport fishing'
+  url: https://nosybe-tourisme.com/en/what-to-do/sport-fishing/
+- name: 'Constance Hotels: a guide to fishing in Madagascar'
+  url: https://www.constancehotels.com/en/blog/activities-sports/a-guide-to-fishing-in-madagascar/
+related:
+- preparer/croisiere-voilier
+- destinations/nosy-be
+- destinations/nosy-mitsio

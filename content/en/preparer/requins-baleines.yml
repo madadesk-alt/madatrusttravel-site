@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Whale sharks
+title: 'Swimming with whale sharks in Nosy Be: season and good practice'
+description: 'The whale sharks of Nosy Be: season from September to December, boat trips, code of conduct and the role of the Madagascar Whale Shark Project.'
+intro: Every year, young whale sharks come to feed in the waters of Nosy Be. The world's largest fish is harmless to humans, and you can swim near it with mask and snorkel. You still need to go at the right time, with an operator who respects the animal.
+facts_title: Key points
+facts:
+- label: Season
+  value: About September to December
+- label: Where
+  value: Off Nosy Be, in the north-west
+- label: Status
+  value: Endangered species (IUCN Red List)
+- label: Equipment
+  value: Mask, snorkel and fins, no tank
+sections:
+- heading: Why Nosy Be
+  photo: destinations/nosy-be
+  caption: Sandbank and turquoise lagoon in the Nosy Be archipelago.
+  paragraphs:
+  - 'Whale sharks follow the shoals of small fish and the plankton that abound off Nosy Be at the end of the year. The Madagascar Whale Shark Project has studied them since 2016: its team has identified more than 500 different individuals, thanks to the spots unique to each animal.'
+  - They are mostly young. Since 2022, however, the project has recorded a drop in sightings, with no clear explanation so far. A trip is therefore never guaranteed.
+- heading: How a trip works
+  paragraphs:
+  - Boats leave in the morning and search for the sharks at sea. When one is spotted, a small group gets into the water with the guide and swims alongside it for a few minutes.
+  - The trip takes a good part of the day and often includes snorkelling elsewhere, or even dolphins or rays. Bring mineral sunscreen, a rash vest and something against seasickness.
+- heading: Good practice
+  paragraphs:
+  - The project has drafted a voluntary code of conduct for operators. It aims to limit stress for the animal and accidents with propellers. Ask your operator whether they follow it.
+  bullets:
+  - Stay several metres from the animal, and further from the tail.
+  - Do not touch it or block its path.
+  - Limit the number of swimmers in the water at the same time.
+  - No flash for photos.
+tips:
+- kind: bonplan
+  text: 'Go on a weekday and early in the season: there are fewer boats around the same sharks.'
+- kind: avoid
+  text: Operators who promise a guaranteed encounter or let the whole boat jump in at once.
+faq:
+- q: When can you see whale sharks in Nosy Be?
+  a: About September to December, with variations from year to year.
+- q: Is it dangerous to swim with a whale shark?
+  a: 'Not for the swimmer: it feeds on plankton and small fish. The risk is mainly for the animal, if it is touched or hit by a boat.'
+- q: Do you need to know how to dive?
+  a: No. You swim at the surface with mask, snorkel and fins. You do need to be comfortable in the water, in the open sea.
+sources:
+- name: 'Marine Megafauna Foundation: the Madagascar whale shark project'
+  url: https://marinemegafauna.org/whale-sharks/madagascar-research-project
+- name: 'Save Our Seas: where have the whale sharks gone?'
+  url: https://saveourseas.com/update/where-have-all-the-whale-sharks-gone/
+related:
+- preparer/plongee-snorkeling
+- nature/baleines
+- destinations/nosy-be

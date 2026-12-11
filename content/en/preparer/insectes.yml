@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Remarkable insects
+title: 'Giraffe weevil, comet moth: the insects of Madagascar'
+description: 'Madagascar''s most remarkable insects: giraffe weevil, comet moth, stick insects, planthoppers and hissing cockroaches. Where and when to see them.'
+intro: People come to Madagascar for the lemurs and often leave with photos of insects. Many live nowhere else. Some are so strange that you first take them for a leaf, a twig or a toy.
+facts_title: Key points
+facts:
+- label: The most famous
+  value: The giraffe weevil
+- label: The star moth
+  value: The comet moth, a large night-flying silk moth
+- label: Where to look
+  value: 'Rainforests: Andasibe, Ranomafana, Masoala'
+- label: When
+  value: Hot, wet season, from October to April
+sections:
+- heading: The giraffe weevil
+  photo: destinations/ranomafana
+  caption: A waterfall on the Namorona river in the Ranomafana forest.
+  paragraphs:
+  - This small beetle, about 2.5 cm long, has a black body, bright red wing cases and, in the male, a neck two to three times longer than the female's. It lives only in the rainforests of eastern Madagascar, on a few trees whose leaves it eats.
+  - 'The female rolls a leaf into a small cylinder to lay an egg inside. Guides at Andasibe and Ranomafana often know the trees where it lives. It is harmless: it does not sting or bite.'
+- heading: The comet moth and others
+  paragraphs:
+  - The comet moth is a large bright yellow silk moth, with long tails on its hind wings and eyespots. It flies at night in the eastern rainforests. The adult does not feed and lives only a few days.
+  - 'Other insects are worth a look: stick insects that mimic a twig or moss, planthopper nymphs covered in white filaments, brightly coloured mantises, and the Madagascar hissing cockroach, which forces out air to make a hissing sound.'
+- heading: How to see them
+  paragraphs:
+  - 'The night walk, offered in most rainforest parks, is the best time: guides light up the branches and spot insects, chameleons and frogs. By day, look under leaves and along trunks.'
+  bullets:
+  - A headlamp with soft light
+  - A macro lens or a phone with macro mode
+  - Long clothes against mosquitoes
+  - 'Patience: do not shake the branches'
+tips:
+- kind: bonplan
+  text: 'Tell your guide you are interested in insects: they can adapt the route and take time to look for giraffe weevils.'
+- kind: avoid
+  text: 'Touching or moving insects for photos, or taking any home: collecting is banned in parks.'
+faq:
+- q: Where can you see the giraffe weevil?
+  a: In the eastern rainforests, especially at Andasibe and Ranomafana, on trees the guides know.
+- q: Does the comet moth live only in Madagascar?
+  a: Yes, it is endemic to the island's rainforests. It flies mainly at night.
+- q: Are there dangerous insects in Madagascar?
+  a: Few. Mosquitoes are the main risk, because of malaria. Protect yourself in the evening.
+sources:
+- name: 'Wikipedia: the giraffe weevil'
+  url: https://en.wikipedia.org/wiki/Giraffe_weevil
+- name: 'BBC Wildlife: giraffe weevil facts'
+  url: https://www.discoverwildlife.com/wildlife/insects-invertebrates/giraffe-necked-weevil-facts
+related:
+- preparer/grenouilles
+- destinations/ranomafana
+- destinations/andasibe

@@ -1,0 +1,75 @@
+template: article
+name: Flights and time difference
+title: 'Flights to Madagascar: flight time, stopovers, time difference and arriving in Nosy Be or Diego'
+description: How long the flight to Madagascar takes, which stopovers to expect, the time difference, and how to fly straight into Nosy Be or Diego-Suarez without going through Tana.
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+intro: Most travellers land in Antananarivo, but it is not the only way in. Depending on where you start and on your route, a flight with one stop can take you straight to Nosy Be, or even Diego-Suarez. The time difference with Europe is small.
+warning: Flight routes to Madagascar often change from one season to the next. Check schedules with the airlines before you build your itinerary.
+facts_title: Key points
+facts:
+- label: Direct flight from Paris
+  value: About 10 h 45 to Tana
+- label: Time zone
+  value: UTC+3 all year, no daylight saving
+- label: Arrival airports
+  value: Tana (Ivato), Nosy Be (Fascene), sometimes Diego-Suarez
+- label: Common stopovers
+  value: Addis Ababa, Nairobi, Dubai, Réunion, Mauritius
+sections:
+- heading: 'From Europe: direct or with a stop'
+  photo: preparer/visa
+  caption: 'Passport and tickets ready: the direct flight from Paris takes just under eleven hours.'
+  paragraphs:
+  - 'Air France and Air Madagascar fly non-stop between Paris and Antananarivo. Allow about 10 h 45 on the way out and just over 11 h on the way back. These are often night flights: you take off in the evening and land in Tana the next morning.'
+  - Flights with one stop are often cheaper and leave from more cities. The most common go through Addis Ababa with Ethiopian Airlines, Nairobi with Kenya Airways, Dubai with Emirates, or via Réunion and Mauritius. The whole journey then takes 14 to 20 hours depending on the connection.
+- heading: Flying straight into Nosy Be
+  photo: destinations/nosy-be
+  caption: The Nosy Be archipelago. Its international airport, Fascene, saves you a trip back through Tana.
+  paragraphs:
+  - 'Nosy Be has its own international airport, Fascene. No flight arrives there non-stop from Paris, but several airlines fly in with one connection: Ethiopian Airlines via Addis Ababa, Air Austral via Réunion, and other routes via Mauritius or Mayotte depending on the season.'
+  - 'If your trip covers only the north and the islands, this saves a day and a domestic flight. It also suits a one-way route: arrive in Nosy Be and finish in Tana, or the other way round.'
+- heading: What about Diego-Suarez?
+  photo: destinations/diego-suarez
+  caption: Diego-Suarez Bay and the Sugar Loaf.
+  paragraphs:
+  - 'Arrachart airport in Diego-Suarez mostly handles regional flights: Air Austral from Réunion, and Ewa Air from Mayotte, a seasonal route usually running from April to October. From Europe, that means going through Réunion or Mayotte.'
+  - Otherwise, you reach Diego on a domestic flight from Tana, or from Nosy Be by boat to Ankify and then by road via Ambanja, in one long day.
+- heading: The time difference
+  paragraphs:
+  - Madagascar runs on UTC+3 all year, with no clock change. From London it is three hours later in Tana in winter and two hours later in summer. From New York, allow eight hours in winter and seven in summer.
+  - 'From Europe the gap is small and you will hardly feel it. The tiredness comes mostly from the night on the plane: plan an easy first day.'
+  bullets:
+  - 'London: +3 h in winter, +2 h in summer'
+  - 'Paris, Brussels, Berlin: +2 h in winter, +1 h in summer'
+  - 'Réunion and Mauritius: 1 h earlier in Madagascar'
+  - 'New York: +8 h in winter, +7 h in summer'
+tips:
+- kind: bonplan
+  text: 'If your route starts in the north, compare a ticket straight to Nosy Be with a ticket to Tana plus a domestic flight: the price difference is sometimes small, and you gain a day.'
+- kind: avoid
+  text: 'Booking your international flight and a domestic flight on the same day. One delay can throw everything off: plan a night in Tana in between.'
+faq:
+- q: How long is the flight from Paris to Madagascar?
+  a: About 10 h 45 non-stop to Antananarivo. With one stop, allow 14 to 20 hours in general.
+- q: What is the time difference with Madagascar?
+  a: Madagascar is on UTC+3 all year. It is three hours ahead of London in winter and two hours ahead in summer.
+- q: Can you fly straight into Nosy Be?
+  a: Yes, with one stop, for example in Addis Ababa or Réunion. There is no non-stop flight from Paris.
+- q: Do you have to go through Tana to reach Diego-Suarez?
+  a: Not necessarily. Diego-Suarez has flights from Réunion and, in season, from Mayotte. Otherwise, go through Tana, or by boat and road from Nosy Be.
+sources:
+- name: 'Air Austral: destinations in Madagascar'
+  url: https://www.air-austral.com/en/destinations/madagascar.html
+- name: 'Réunion Roland Garros Airport: flights to Diego-Suarez'
+  url: https://www.reunion.aeroport.fr/en/passagers/destinations/diego-suarez-madagascar
+related:
+- preparer/aeroport-ivato
+- preparer/vols-interieurs
+- preparer/visa
+- destinations/nosy-be
+- destinations/diego-suarez

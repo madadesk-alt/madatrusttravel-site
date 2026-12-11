@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Frogs
+title: 'The frogs of Madagascar: the golden mantella and the others'
+description: 'Madagascar has more than 300 frog species, almost all endemic. Golden mantella, tree frogs, tomato frog: where and how to see them.'
+intro: Madagascar has no native toads or salamanders, but hundreds of frog species found nowhere else. Some are tiny, others bright red or the colour of moss. A night walk in the rainforest often shows several.
+facts_title: Key points
+facts:
+- label: Described species
+  value: More than 300, with hundreds still to be described
+- label: Endemism
+  value: Almost 100%
+- label: The most famous
+  value: The golden mantella, a threatened species
+- label: Where
+  value: Andasibe, Ranomafana, Marojejy, Masoala
+sections:
+- heading: A world apart
+  photo: destinations/andasibe
+  caption: An indri and its young in a tree in the Andasibe forest.
+  paragraphs:
+  - 'A little over 300 frog species have been described in Madagascar, and genetic studies reveal hundreds more that do not yet have a name. Almost all are endemic: they exist only here.'
+  - Researchers regard the island as one of the places in the world where you can see the most species and individuals in a single night. Deforestation and climate change nevertheless threaten many of them.
+- heading: Species to look for
+  paragraphs:
+  - The golden mantella is a small bright orange frog listed among threatened species. It lives in a few wetlands around Moramanga, near Andasibe. Other mantellas, green, black or blue, turn up in the eastern forests. Like the poison dart frogs of the Americas, they take toxins from their diet and advertise them with their colours.
+  - Tree frogs of the genus Boophis have large, often colourful eyes and live near streams. The bright red tomato frog is found at Maroantsetra and in the north-east. Some dwarf species are barely more than a centimetre long.
+- heading: How to see them
+  paragraphs:
+  - 'The night walk is essential: most frogs are active after sunset, especially in the rainy season, from November to March. Guides find them by their calls, along streams and on low leaves.'
+  bullets:
+  - Headlamp and shoes that can handle mud
+  - 'Do not pick frogs up: their skin is fragile and sometimes toxic'
+  - Wash your hands if you have touched the vegetation
+  - Stay on the trail, even at night
+tips:
+- kind: bonplan
+  text: 'Andasibe is a good place to start: the night walk along the road or in the community reserve often shows several species.'
+- kind: avoid
+  text: Buying frogs or letting someone take one out of its habitat to show it to you in their hand.
+faq:
+- q: How many frog species are there in Madagascar?
+  a: A little over 300 described species, and probably several hundred more still to be described.
+- q: Where can you see the golden mantella?
+  a: In a few wetlands around Moramanga, near Andasibe. It is rare and threatened; a local guide will know whether a sighting is possible.
+- q: What is the best season for frogs?
+  a: The hot, wet season, from November to March, when they call and breed.
+sources:
+- name: 'Wikipedia: list of amphibians of Madagascar'
+  url: https://www.wikipedia.org/wiki/Amphibians_of_Madagascar
+- name: 'Mongabay: the frogs of Madagascar'
+  url: https://news.mongabay.com/2010/03/photos-madagascars-wonderful-and-wild-frogs-an-interview-with-sahonagasy
+related:
+- preparer/insectes
+- destinations/andasibe
+- nature/cameleons

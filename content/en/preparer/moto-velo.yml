@@ -1,0 +1,62 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Motorbike, quad or bicycle
+title: Travelling around Madagascar by motorbike, quad or bicycle
+description: 'Renting a motorbike or quad in Madagascar, travelling by bike: licence, road conditions, safety, recommended regions and precautions for setting off on two wheels.'
+intro: Madagascar's roads put off many travellers. They also delight those who love dirt tracks. By motorbike, quad or bicycle, you get through where cars struggle and cross villages far from the usual circuits. As long as you prepare well.
+facts_title: Key points
+facts:
+- label: Licence
+  value: Your national licence, with an international permit
+- label: Rental
+  value: Mainly in Nosy Be, Diego and Tana
+- label: The right machine
+  value: A small trail bike, around 125-250 cc
+- label: Main danger
+  value: Road conditions and traffic
+sections:
+- heading: By motorbike or quad
+  photo: preparer/securite
+  caption: A wet road crosses a village surrounded by greenery.
+  paragraphs:
+  - Motorbike, scooter and quad rental is found mainly in Nosy Be, Diego-Suarez and Antananarivo. Some agencies also run guided rides of several days, with a support vehicle.
+  - 'Your national licence is usually accepted for a short stay, but bring an international driving permit: it avoids discussions at road checkpoints. Rental companies often ask for a large deposit, in cash or by card.'
+- heading: Road conditions
+  paragraphs:
+  - The paved national roads, such as the RN7, vary widely in condition. The rest of the network is dirt, sand or laterite tracks, which turn to mud in the rainy season. A light bike copes better than a big road machine.
+  - 'Petrol stations are rare outside towns: fill up whenever you can. Avoid riding at night: pedestrians, zebu carts and vehicles without lights are hard to see.'
+  bullets:
+  - Helmet, gloves and covering clothes
+  - Spare inner tube and repair kit
+  - Offline map on your phone
+  - Copy of your licence and the vehicle papers
+- heading: By bicycle
+  paragraphs:
+  - 'A few travellers cross the country by bike, often through the highlands and along the RN7. The climbs are long, the heat strong on the coasts, and spare parts hard to find: set off with a sturdy bike and the means to repair it.'
+  - Bush taxis can carry a bike on the roof to skip a stage. Locally, renting a mountain bike for the day, in Antsirabe or Nosy Be for example, is a good way to discover a region.
+tips:
+- kind: bonplan
+  text: 'Start with a day by quad or motorbike on Nosy Be: distances are short and the island is easy to get around.'
+- kind: avoid
+  text: Riding at night or without insurance that covers two-wheelers.
+faq:
+- q: Do you need an international permit to drive in Madagascar?
+  a: Your national licence is often accepted for a short stay, but an international permit is recommended and sometimes required by rental companies.
+- q: Where can you rent a motorbike in Madagascar?
+  a: Mainly in Nosy Be, Diego-Suarez and Antananarivo. Elsewhere, there is little on offer.
+- q: Can you cross Madagascar by bicycle?
+  a: 'Yes, but it is demanding: damaged roads, long climbs and few spare parts. You need to handle your own repairs.'
+sources:
+- name: 'Belgian Foreign Affairs: practical information on Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/informations-pratiques-pour-madagascar
+- name: 'Nosy Be Tourisme: motorised rides'
+  url: https://nosybe-tourisme.com/en/what-to-do/motorizedraid/
+related:
+- preparer/location-voiture
+- preparer/securite
+- preparer/temps-de-trajet

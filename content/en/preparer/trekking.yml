@@ -1,0 +1,62 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Trekking
+title: 'Trekking in Madagascar: the finest multi-day hikes'
+description: 'Madagascar''s great treks: Pic Boby in Andringitra, the Marojejy summit, the Isalo canyons, the Tsaranoro valley. Length, level, season and organisation.'
+intro: Madagascar is a fine country to explore on foot. Several parks offer treks of two to six days, with bivouacs or equipped camps, a compulsory guide and optional porters.
+facts_title: Key points
+facts:
+- label: Season
+  value: April to November, the dry season
+- label: Guide
+  value: Compulsory in national parks
+- label: Highest accessible peak
+  value: Pic Boby, 2,658 m
+- label: Accommodation
+  value: Camps, bivouac or village guesthouses
+sections:
+- heading: Andringitra and Pic Boby
+  photo: destinations/andringitra
+  caption: The Tsaranoro massif above the valley.
+  paragraphs:
+  - 'Andringitra National Park, south of Ambalavao, is home to Pic Boby (Imarivolanitra), the country''s second-highest peak at 2,658 m and the highest open to hikers. The climb takes two or three days: you sleep at the foot of the summit and often set off around 3 am to arrive for sunrise.'
+  - 'The ascent needs no technical skills, but good fitness. Nights are cold at altitude, even in the tropics: bring a good sleeping bag and a headlamp. You can extend the trek through the Tsaranoro valley and its granite cliffs.'
+- heading: Marojejy, Isalo and others
+  paragraphs:
+  - 'In the north-east, Marojejy is one of the most demanding treks: you cross the rainforest to a rocky summit at 2,132 m, in three or four days, on steep and often muddy trails. It is also one of the last refuges of the silky sifaka.'
+  - Isalo, in the south, suits gentler treks of two to five days among sandstone canyons, natural pools and savannah. Elsewhere, Ankarana, the Makay or the highlands offer other routes, often more remote and best arranged through an agency.
+- heading: Organising your trek
+  paragraphs:
+  - 'In national parks, a local guide is compulsory and can be booked at the entrance or through an agency. For multi-day treks, you can add porters and a cook: they carry tents and food, which lightens your pack a lot.'
+  - Pay entry fees and guides in ariary, in cash. For water, bring a filter bottle or purification tablets.
+  bullets:
+  - Walking boots already broken in
+  - A warm sleeping bag for Andringitra
+  - Headlamp and power bank
+  - First-aid kit and sunscreen
+tips:
+- kind: bonplan
+  text: 'Hire porters: the cost is modest, the effort much lower, and it provides work for nearby villages.'
+- kind: avoid
+  text: 'Going from December to March: rain makes trails slippery and rivers hard to cross.'
+faq:
+- q: What is the most beautiful trek in Madagascar?
+  a: The ascent of Pic Boby in Andringitra is the best known. Marojejy is wilder and harder.
+- q: Do you need a guide to hike?
+  a: Yes in national parks. The guide knows the trails, the wildlife and the park rules.
+- q: What fitness level is needed?
+  a: Good general fitness is enough for Isalo. Pic Boby and above all Marojejy mean 6 to 8 hours of walking a day with steep climbs.
+sources:
+- name: 'Le Routard: Andringitra National Park and Pic Boby'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra
+- name: 'Wikipedia: the Andringitra massif'
+  url: https://en.wikipedia.org/wiki/Andringitra_Massif
+related:
+- destinations/andringitra
+- destinations/marojejy
+- preparer/parcs-nationaux-tarifs

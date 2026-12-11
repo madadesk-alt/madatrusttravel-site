@@ -1,0 +1,62 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Sailing cruise
+title: Sailing or catamaran cruise in the Nosy Be archipelago and the Radama islands
+description: 'Going on a sailing or catamaran cruise from Nosy Be: the Mitsio and Radama archipelagos, Nosy Iranja, length, season and how to book.'
+intro: 'Around Nosy Be, many islands can only be reached by boat. A cruise of a few days lets you go further than day trips: quiet anchorages, fishing villages, snorkelling on little-visited reefs.'
+facts_title: Key points
+facts:
+- label: Departure
+  value: Nosy Be, often the Crater marina
+- label: To the north
+  value: The Mitsio archipelago
+- label: To the south
+  value: Nosy Iranja and the Radama islands
+- label: Format
+  value: Boat with skipper and crew
+sections:
+- heading: The routes
+  photo: destinations/nosy-iranja
+  caption: The sandbar of Nosy Iranja at low tide.
+  paragraphs:
+  - To the north, the Mitsio archipelago offers basalt columns, deserted beaches and good snorkelling sites. To the south, the route passes Nosy Iranja and its sandbar, then reaches the Radama archipelago.
+  - The Radama islands are part of the Sahamalaza-Radama Islands National Park, a Unesco biosphere reserve. They can only be reached by sea, with dry forests, mangroves and coral reefs.
+- heading: Life on board
+  paragraphs:
+  - Most cruises are on a sailboat or catamaran with a skipper, and often a cook. Bareboat charter is rare, and some companies refuse it outright. You can charter the whole boat or book a cabin on a shared departure.
+  - 'Days alternate sailing, swimming and stops ashore. Scuba diving is sometimes offered as an option. Fresh water and electricity are limited: life on board is simple.'
+- heading: Season and budget
+  paragraphs:
+  - Boats sail from March or April to December depending on the operator, avoiding the heart of the rainy and cyclone season. At the end of the year, you may come across whale sharks off Nosy Be.
+  - 'Prices vary a lot with the size of the boat, the season and the number of passengers. Ask for a detailed quote: food, drinks, fuel, park fees and diving are sometimes extra.'
+  bullets:
+  - The number of nights and planned stops
+  - 'What is included: meals, drinks, fuel, fees'
+  - Safety and snorkelling equipment on board
+  - Cancellation terms in bad weather
+tips:
+- kind: bonplan
+  text: A cruise of three or four nights is enough to reach the Mitsio islands or Nosy Iranja without spending your days at sea.
+- kind: avoid
+  text: 'Booking without knowing what is included: extra fuel and fee charges can push the bill up.'
+faq:
+- q: How many days for a cruise around Nosy Be?
+  a: Usually three to six nights. The Radama islands need five nights or more.
+- q: Can you rent a sailboat without a skipper?
+  a: Rarely. Most companies require a skipper, who knows the currents, reefs and anchorages.
+- q: What is the best time?
+  a: April to December, outside the rainy season. Exact conditions depend on the archipelago and the operator.
+sources:
+- name: 'Le Routard: the Radama islands'
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: 'Liveaboard: cruises in the Radama archipelago'
+  url: https://www.liveaboard.com/fr/diving/madagascar/radama-archipelago
+related:
+- destinations/nosy-be
+- destinations/nosy-mitsio
+- preparer/plongee-snorkeling

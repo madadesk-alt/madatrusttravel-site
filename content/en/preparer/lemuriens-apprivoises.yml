@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Tame lemurs
+title: 'A photo with a lemur on your shoulder: why say no'
+description: In Madagascar, the tame lemurs placed on tourists' shoulders are often illegally captured animals. What the law says, the risks for the animal and how to see them differently.
+intro: A lemur on your shoulder is the photo many travellers dream of taking home. In some hotels, restaurants or islets, it is offered for a few notes. Behind it there is often a wild animal captured and kept illegally.
+facts_title: Key points
+facts:
+- label: The law
+  value: Keeping a lemur has been illegal in Madagascar since 1962
+- label: The scale
+  value: More than 28,000 lemurs kept illegally in towns over three years, according to a 2015 study
+- label: The risk
+  value: Diseases passed in both directions
+- label: The right alternative
+  value: Watch them in the forest, without contact
+sections:
+- heading: Where these lemurs come from
+  photo: destinations/nosy-komba
+  caption: A female black lemur, roaming free on a trunk on Nosy Komba.
+  paragraphs:
+  - All lemurs are protected, and keeping one as a pet has been illegal in Madagascar since 1962. Yet a study published in 2015 in the journal Oryx estimated that more than 28,000 lemurs had been kept illegally in the country's towns over three years.
+  - Many are captured young in the forest. Some end up in hotels or restaurants to attract tourists. Every paid photo encourages this trade.
+- heading: Bad for the animal, and for you
+  paragraphs:
+  - A lemur is a social animal. Alone, tied up or caged, poorly fed, it lives badly and often not for long. Repeated contact with humans passes diseases to it, and a stressed lemur may bite or scratch.
+  - Researchers and conservation groups, including those in the Lemur Conservation Network, ask travellers not to hold or touch lemurs, and not to share these photos, which make others want to do the same.
+- heading: How to see them differently
+  paragraphs:
+  - National parks and forest reserves let you get within a few metres of wild lemurs. At Andasibe, Ranomafana, Isalo or Berenty, guides know where to find them.
+  bullets:
+  - Politely refuse offers of a photo with a lemur.
+  - Never feed a lemur, even a free one.
+  - Keep a few metres away.
+  - Choose hotels that do not keep wild animals.
+tips:
+- kind: bonplan
+  text: 'Ask your park guide about the best times of day: early in the morning, lemurs are active and easier to see.'
+- kind: avoid
+  text: Paying for a photo with a lemur on a lead, in a cage or on your shoulder.
+faq:
+- q: Is it forbidden to touch a lemur in Madagascar?
+  a: Keeping a lemur is illegal, and contact with lemurs is banned in protected areas. Specialists advise never touching them.
+- q: Are the lemurs of Nosy Komba tame?
+  a: Those on Nosy Komba live free but are used to visitors, who have fed them for a long time. Even there, avoid feeding or holding them.
+- q: Where can you see lemurs in the wild?
+  a: In national parks such as Andasibe, Ranomafana, Isalo or Ankarafantsika, and in some private forest reserves.
+sources:
+- name: 'Science Daily: more than 28,000 lemurs kept illegally'
+  url: https://www.sciencedaily.com/releases/2015/01/150105112740.htm
+- name: 'Lemur Conservation Network: why not to touch lemurs'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- nature/lemuriens
+- preparer/reserves-privees
+- preparer/photographier

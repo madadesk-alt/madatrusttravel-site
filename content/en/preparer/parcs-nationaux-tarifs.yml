@@ -1,0 +1,62 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: 'National parks: fees and rules'
+title: 'Madagascar''s national parks: entry fees, guides and rules'
+description: 'How much a national park costs in Madagascar, whether you need a guide, how to pay, what is forbidden: the rules of Madagascar National Parks explained simply.'
+intro: Most of Madagascar's major natural sites are managed by Madagascar National Parks (MNP). You pay a daily entry fee, you go in with a local guide, and a few simple rules protect the wildlife. A fee increase was announced and then suspended at the end of 2026.
+facts_title: Key points
+facts:
+- label: Entry (foreign adult)
+  value: For example 45,000 ariary a day at Marojejy, before the announced increase
+- label: Guide
+  value: Compulsory, paid separately
+- label: Payment
+  value: In ariary, in cash, at the entrance
+- label: Fee increase
+  value: Announced for 2026, suspended in November 2026
+sections:
+- heading: What it costs
+  photo: destinations/isalo
+  caption: The Isalo Window, a sandstone arch at dusk.
+  paragraphs:
+  - 'Fees vary from park to park. Before the announced increase, entry cost for example 45,000 ariary a day for a foreign adult at Marojejy or Ankarafantsika, and less for a child. The ticket is valid per person and per day: two days in the same park means two entry fees.'
+  - 'MNP had announced a doubling of fees for 2026. After protests from guides, the Ministry of the Environment and MNP announced in November 2026 that the increase was suspended. Things may still change: check the fee posted at the park office or with your agency before you go.'
+- heading: Guides and other costs
+  paragraphs:
+  - A guide is compulsory in national parks. Guides usually belong to a local association, and their fee depends on the circuit, its length and the number of visitors. Rates are posted at the entrance.
+  - Porters, a cook, camping or a night walk are sometimes extra. According to MNP, part of the entry fees goes to local communities and to conservation.
+- heading: The rules to follow
+  paragraphs:
+  - They are simple and your guide will remind you. They protect the animals and your own safety.
+  bullets:
+  - Do not feed or touch the animals.
+  - Stay on the trails and follow your guide.
+  - Take no plants, stones or animals.
+  - Carry your rubbish out.
+  - No drones without permission.
+tips:
+- kind: bonplan
+  text: 'Bring enough ariary in small notes: most park entrances have no ATM or card terminal.'
+- kind: avoid
+  text: 'Going in without a ticket or paying an unofficial guide: checks do happen and association guides are trained.'
+faq:
+- q: How much does a national park cost in Madagascar?
+  a: Fees vary by park. Before the increase announced for 2026 and then suspended in November 2026, entry cost for example 45,000 ariary a day for a foreign adult at Marojejy. Check the fee on site.
+- q: Is a guide compulsory?
+  a: Yes, in national parks. The guide's fee comes on top of the entry fee.
+- q: Can you pay by card?
+  a: Rarely. Bring ariary in cash.
+sources:
+- name: 'L''Express de Madagascar: the fee increase suspended'
+  url: https://www.lexpress.mg/2026/11/parcs-nationaux-la-hausse-des-tarifs.html
+- name: 'Marojejy.com: park fees for 2026'
+  url: https://marojejy.com/park-entry-fees-for-2026/
+related:
+- preparer/budget
+- preparer/trekking
+- preparer/reserves-privees

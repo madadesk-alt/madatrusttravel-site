@@ -1,0 +1,61 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Private reserves and farms
+title: 'Private reserves and wildlife parks in Madagascar: which to choose'
+description: 'Private reserves, reptile farms and wildlife parks in Madagascar: what you see there, the animal welfare questions to ask and how to choose.'
+intro: Between two national parks, many tours stop at a private reserve or a reptile farm. You see chameleons up close, sometimes lemurs used to visitors. Some of these places do real work, others treat the animals as decoration.
+facts_title: Key points
+facts:
+- label: Two kinds
+  value: Protected private forests, and wildlife parks with enclosures
+- label: Well-known example
+  value: The Peyrieras reserve, on the RN2
+- label: Good sign
+  value: Wild animals roaming free, no handling
+- label: Bad sign
+  value: Lemurs to hold, animals brought out for photos
+sections:
+- heading: Very different reserves
+  photo: destinations/montagne-d-ambre
+  caption: Amber Mountain chameleon (Calumma amber), male.
+  paragraphs:
+  - 'Some private reserves protect a real forest: the animals live free and the guide looks for them, as in a national park. Others are wildlife parks or farms, with enclosures, greenhouses and animals fed so they are easy to see.'
+  - The Peyrieras reserve, also called Madagascar Exotic, 75 km east of Tana on the road to Andasibe, is the best-known example. Originally set up for the exotic animal trade, it shows chameleons, geckos and snakes in enclosures, and sifakas that are fed every day.
+- heading: The handling problem
+  paragraphs:
+  - In several farms, guides take chameleons and geckos out of their hiding places and put them on a branch or a hand for photos. These animals cope badly with repeated handling. Elsewhere, species that do not live together in the wild share the same enclosure.
+  - These places are popular because you see many animals in little time. An hour's night walk with a guide at Andasibe or Ranomafana often shows several chameleons, in their own habitat.
+- heading: How to choose
+  paragraphs:
+  - A few simple questions help spot the serious places.
+  bullets:
+  - Are the animals free to hide?
+  - Does the guide show them without touching them?
+  - Can you hold or feed a lemur? If so, move on.
+  - Is the place involved in a conservation or care programme?
+tips:
+- kind: bonplan
+  text: 'Choose a night walk in a national park or forest reserve: you see chameleons, frogs and mouse lemurs living free.'
+- kind: avoid
+  text: Paying to hold a chameleon or a lemur, or for a photo with an animal taken out of its enclosure.
+faq:
+- q: Are chameleon farms ethical?
+  a: It depends. Those that handle animals for photos or mix species are a problem. Watching without contact is better.
+- q: Should you visit the Peyrieras reserve?
+  a: It lets you see many reptiles in little time, but the animals there are often handled. A night walk at Andasibe is a good alternative.
+- q: Can a private reserve replace a national park?
+  a: A private forest reserve, yes, if it protects a real forest. A wildlife park with enclosures, no.
+sources:
+- name: 'Wikipedia: the Peyrieras reserve (Madagascar Exotic)'
+  url: https://en.wikipedia.org/wiki/Peyrieras_Reptile_Reserve
+- name: 'Lemur Conservation Network: why not to touch lemurs'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- preparer/lemuriens-apprivoises
+- nature/cameleons
+- destinations/andasibe
