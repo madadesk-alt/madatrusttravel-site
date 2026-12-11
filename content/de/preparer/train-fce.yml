@@ -1,0 +1,59 @@
+template: article
+name: Der FCE-Zug
+title: 'Der FCE-Zug von Fianarantsoa nach Manakara: Strecke, Zustand der Linie und Tipps'
+description: Der Zug Fianarantsoa Côte Est verbindet das Hochland mit der Küste, durch Wälder, Tunnel und Dörfer. Was man über den Zustand der Strecke, die Fahrtdauer und die Planung wissen sollte.
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+intro: 'Der FCE-Zug fährt vom Hochland hinunter an die Ostküste, zwischen Fianarantsoa und Manakara. Es ist eine langsame, unvergessliche Reise im Rhythmus der Halte in den Dörfern. Es ist aber auch eine anfällige, oft unterbrochene Strecke: Prüfen Sie ihren Zustand kurz vor der Abreise.'
+warning: Im Oktober 2026 erklärte die Bahnverwaltung, dass der Zug nicht mehr bis Manakara fährt und etwa 70 km vor der Stadt endet; die vollständige Wiedereröffnung ist bis Jahresende geplant. Prüfen Sie die Lage vor Ort, bevor Sie Ihre Route um den Zug herum planen.
+facts_title: Das Wichtigste
+facts:
+- label: Strecke
+  value: Etwa 163 km, von Fianarantsoa nach Manakara
+- label: Dauer
+  value: Ein langer Tag, oft länger als geplant
+- label: Stand Ende 2026
+  value: Der Zug endet vor Manakara, vollständige Wiedereröffnung angekündigt
+- label: Für wen
+  value: Flexible Reisende mit einem Tag Puffer
+sections:
+- heading: Eine Reise für sich
+  photo: destinations/manakara
+  caption: Der FCE-Zug im Bahnhof Manampatrana.
+  paragraphs:
+  - Die 1936 eröffnete Strecke führt durch Dutzende Tunnel und über viele Brücken, vom Hochplateau hinab in den Regenwald und dann in die Küstenebene. An jedem Bahnhof reichen Händler Obst, Krapfen und Flusskrebse durch die Fenster. Für die oft straßenlosen Dörfer der Region ist der Zug eine Lebensader.
+  - In der Regel fährt der Zug zweimal pro Woche in jede Richtung, doch die Tage ändern sich je nach Zeitraum. Erkundigen Sie sich am Bahnhof Fianarantsoa oder in Ihrem Hotel.
+- heading: Die Kehrseite
+  paragraphs:
+  - Pannen und Verspätungen sind häufig, und die Strecke war schon lange stillgelegt, darunter achtzehn Monate ohne Betrieb vor der Wiedereröffnung im Juni 2023. Eine für einen Tag geplante Fahrt kann deutlich länger dauern. Wenn Sie am nächsten Tag einen Flug oder eine gebuchte Etappe haben, planen Sie eine Alternative auf der Straße.
+  bullets:
+  - Nehmen Sie Wasser, Essen, Stirnlampe und Kleingeld mit
+  - Behalten Sie Ihre Sachen nah bei sich, besonders nachts
+  - Buchen Sie bei Ankunft ein Hotel ohne feste Ankunftszeit
+  - Haben Sie einen Plan B mit dem Auto, falls der Zug nicht fährt
+tips:
+- kind: bonplan
+  text: Fährt der Zug nicht die ganze Strecke, ermöglicht eine Teilfahrt ab Fianarantsoa, bei der ein Fahrer Sie weiter unten abholt, die schönsten Landschaften ohne das Risiko einer Nacht im Zug.
+- kind: avoid
+  text: Den Zug auf den Tag vor einem Flug oder einer nicht verschiebbaren Etappe legen.
+faq:
+- q: Fährt der FCE-Zug derzeit?
+  a: Im Oktober 2026 fuhr er, aber nicht bis Manakara; die vollständige Wiedereröffnung ist bis Jahresende angekündigt. Prüfen Sie es vor Ort.
+- q: Wie lange dauert die Fahrt von Fianarantsoa nach Manakara?
+  a: Theoretisch einen langen Tag, wegen Pannen und Halten oft deutlich mehr.
+- q: Wie kauft man ein Ticket?
+  a: Am Bahnhof Fianarantsoa oder Manakara, einige Tage vor der Abfahrt. Auch Ihr Hotel oder Ihre Agentur kann das übernehmen.
+sources:
+- name: 'L''Express de Madagascar: Der Zug beginnt seine Wiederbelebung (Oktober 2026)'
+  url: https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html
+- name: 'Newsmada: Wiedereröffnung der FCE-Strecke'
+  url: https://newsmada.com/?p=36386
+related:
+- destinations/fianarantsoa
+- destinations/manakara
+- preparer/transports
+- preparer/temps-de-trajet

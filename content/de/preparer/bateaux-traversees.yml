@@ -1,0 +1,64 @@
+template: article
+name: Boote und Überfahrten
+title: 'Boote und Überfahrten in Madagaskar: Nosy Be, Sainte-Marie und die Inseln'
+description: 'Mit dem Boot in Madagaskar: von Ankify nach Nosy Be, von Soanierana-Ivongo nach Sainte-Marie, Pirogen zu den kleinen Inseln. Abfahrtszeiten, Seegang, Sicherheit und gute Gewohnheiten.'
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+intro: Wer ohne Flugzeug nach Nosy Be oder Sainte-Marie will, muss mit dem Boot übersetzen. Die Fahrten sind kurz und verlaufen meist problemlos, aber das Meer bestimmt den Fahrplan, und die Sicherheit ist von Boot zu Boot sehr unterschiedlich.
+facts_title: Das Wichtigste
+facts:
+- label: Ankify nach Nosy Be
+  value: Schnellboot, etwa 30 bis 45 Minuten
+- label: Soanierana-Ivongo nach Sainte-Marie
+  value: Etwa eine Stunde mit den etablierten Gesellschaften
+- label: Beste Zeit
+  value: Morgens, bevor der Wind auffrischt
+- label: Bestehen Sie auf
+  value: Einer Rettungsweste pro Passagier
+sections:
+- heading: Ankify nach Nosy Be
+  photo: destinations/nosy-be
+  caption: Das Archipel von Nosy Be, weniger als eine Bootsstunde von Ankify entfernt.
+  paragraphs:
+  - 'Der Hafen von Ankify, rund zwanzig Kilometer von Ambanja, ist der übliche Ausgangspunkt nach Nosy Be. Die Schnellboote, hier coques genannt, haben keinen festen Fahrplan: Sie fahren ab, sobald sie voll sind. Es gibt auch langsamere, billigere Boote, die eineinhalb bis zwei Stunden brauchen.'
+  - 'Kommen Sie am Morgen. Nachmittags frischt der Wind oft auf, die Überfahrt wird deutlich unruhiger, und es gibt weniger Abfahrten. Behalten Sie beim Einsteigen Ihr Gepäck im Blick: Im Hafen herrscht viel Betrieb, und es wurden Diebstähle gemeldet.'
+- heading: Soanierana-Ivongo nach Sainte-Marie
+  photo: destinations/sainte-marie
+  caption: Die Ostküste, wo in Soanierana-Ivongo die Boote nach Sainte-Marie ablegen.
+  paragraphs:
+  - Die meisten Reisenden, die übers Meer nach Sainte-Marie fahren, starten in Soanierana-Ivongo nördlich von Tamatave. Einige etablierte Gesellschaften verkaufen Straßentransfer ab Tamatave und Überfahrt in einer Buchung. Vor dem Einsteigen muss man sich oft bei der Gesellschaft, der Gendarmerie und dem Hafen registrieren.
+  - 'Diese Überfahrt kann ruppig sein. Ist die See zu stark, fallen Abfahrten aus, manchmal mehrere Tage lang, vor allem in der Passat- und Zyklonzeit. Überladene Holzboote sind vor Sainte-Marie gesunken: Wählen Sie eine anerkannte Gesellschaft, auch wenn sie teurer ist.'
+- heading: Pirogen und kleine Boote
+  paragraphs:
+  - Nach Nosy Komba, Nosy Tanikely, auf die Île aux Nattes oder für Ausflüge aufs Meer nimmt man Motorboote oder Pirogen. Die belgischen Behörden weisen darauf hin, dass viele Boote in schlechtem Zustand und ohne Sicherheitsausrüstung sind, und raten dringend von Fahrten bei Nacht ab.
+  bullets:
+  - Verlangen Sie vor dem Einsteigen eine Rettungsweste und tragen Sie sie
+  - Lehnen Sie ein sichtbar überladenes Boot ab
+  - Packen Sie Handy und Papiere in einen wasserdichten Beutel
+  - Verzichten Sie, wenn die Besatzung wegen des Seegangs zögert
+tips:
+- kind: bonplan
+  text: 'Für Sainte-Marie buchen Sie Straßentransfer und Boot bei derselben Gesellschaft ab Tamatave: Der Transfer ist organisiert, und Sie stehen nicht allein am Hafen, wenn die See die Abfahrt verhindert.'
+- kind: avoid
+  text: Eine Überfahrt am Nachmittag vor dem Rückflug einplanen. Eine wegen schlechten Wetters ausgefallene Abfahrt genügt, um den Flug zu verpassen.
+faq:
+- q: Wie lange dauert die Überfahrt von Ankify nach Nosy Be?
+  a: Etwa 30 bis 45 Minuten mit dem Schnellboot, eineinhalb bis zwei Stunden mit den langsamen Booten.
+- q: Ist die Überfahrt nach Sainte-Marie gefährlich?
+  a: Mit einer anerkannten Gesellschaft und vernünftigem Seegang verläuft sie meist gut. Schwere Unglücke betrafen vor allem überladene Holzboote. Meiden Sie diese und verschieben Sie lieber, wenn die See rau ist.
+- q: Muss man das Boot im Voraus buchen?
+  a: 'Für Nosy Be nicht: Die Schnellboote fahren ab, wenn sie voll sind. Für Sainte-Marie ist eine Buchung sicherer, vor allem im Juli und August.'
+sources:
+- name: 'Belgisches Außenministerium: Verkehr in Madagaskar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/transport-madagascar
+- name: 'L''Express de Madagascar: Schiffsunglück vor Sainte-Marie (2021)'
+  url: https://lexpress.mg/21/12/2021/soanierana-ivongo-plusieurs-morts-dans-un-naufrage/
+related:
+- destinations/nosy-be
+- destinations/sainte-marie
+- preparer/transports
+- preparer/baignade

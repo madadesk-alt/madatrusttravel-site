@@ -1,0 +1,59 @@
+template: article
+name: Tollwut und Bisse
+title: 'Tollwut und Tiere in Madagaskar: Hunde, Bisse und was zu tun ist'
+description: Tollwut kommt in Madagaskar vor, vor allem bei Hunden. Wie man Bisse vermeidet, was nach einem Biss oder Kratzer zu tun ist und wo man den Impfstoff bekommt.
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+intro: 'Tollwut kommt in Madagaskar vor und wird vor allem durch Hunde übertragen. Das Risiko für Reisende ist gering, doch ein Biss muss schnell und ohne Abwarten behandelt werden: Sind die Symptome erst da, verläuft die Krankheit fast immer tödlich.'
+facts_title: Das Wichtigste
+facts:
+- label: Betroffene Tiere
+  value: Vor allem Hunde, auch Katzen
+- label: Nach einem Biss
+  value: 15 Minuten mit Wasser und Seife waschen, dann zum Arzt
+- label: Behandlung
+  value: Das Tollwutzentrum des Institut Pasteur de Madagascar in Tana
+- label: Vor der Abreise
+  value: Den Arzt fragen, ob die vorbeugende Impfung sinnvoll ist
+sections:
+- heading: Das Risiko in Madagaskar
+  photo: preparer/sante
+  caption: Vor der Abreise hilft eine reisemedizinische Beratung bei der Entscheidung über die Tollwutimpfung.
+  paragraphs:
+  - 'Hundetollwut kommt in Madagaskar noch vor, und jedes Jahr sterben einige Menschen daran. Das Virus wird über den Speichel übertragen: Biss, Kratzer oder Lecken an einer Wunde. Streunende Hunde gibt es in Städten und Dörfern viele.'
+  - Auch Lemuren können beißen, besonders solche, die gefüttert werden. Ein Grund mehr, sie nicht anzufassen.
+- heading: Nach einem Biss oder Kratzer
+  paragraphs:
+  - 'Waschen Sie die Wunde sofort fünfzehn Minuten mit Wasser und Seife und desinfizieren Sie sie. Gehen Sie dann so schnell wie möglich zum Arzt: Die Behandlung besteht aus mehreren Impfdosen, manchmal mit Immunglobulinen. Das Tollwut-Behandlungszentrum des Institut Pasteur de Madagascar in Antananarivo behandelt exponierte Personen kostenlos.'
+  - Informieren Sie Ihre Versicherung. Sind Sie weit von Tana entfernt, hilft sie Ihnen, ein Zentrum zu erreichen, das die Behandlung durchführen kann.
+  bullets:
+  - Streicheln Sie keine Hunde und Katzen, auch keine ruhigen
+  - Füttern Sie keine Tiere, auch keine Lemuren
+  - Behalten Sie Kinder im Auge, sie werden öfter ins Gesicht gebissen
+  - Haben Sie eine kleine Flasche Seife und ein Desinfektionsmittel dabei
+tips:
+- kind: bonplan
+  text: 'Wenn Sie lange, in abgelegene Gebiete oder mit kleinen Kindern reisen, sprechen Sie mit Ihrem Arzt über die vorbeugende Impfung: Sie vereinfacht die Behandlung nach einem Biss stark.'
+- kind: avoid
+  text: Glauben, ein kleiner Katzenkratzer oder ein Lecken an einer Wunde zähle nicht. Jede Exposition gehört zum Arzt.
+faq:
+- q: Braucht man für Madagaskar eine Tollwutimpfung?
+  a: Sie ist nicht vorgeschrieben. Die vorbeugende Impfung wird für lange Aufenthalte, abgelegene Gebiete oder Kinder empfohlen. Fragen Sie Ihren Arzt.
+- q: Was tun nach einem Hundebiss in Madagaskar?
+  a: Die Wunde fünfzehn Minuten mit Wasser und Seife waschen, desinfizieren und so schnell wie möglich eine Tollwutbehandlung beginnen, zum Beispiel am Institut Pasteur de Madagascar in Tana.
+- q: Übertragen Lemuren Tollwut?
+  a: Das Hauptrisiko geht von Hunden aus. Einen Lemurenbiss sollte man trotzdem einem Arzt zeigen.
+sources:
+- name: 'AllAfrica: Kampf gegen Tollwut, das Institut Pasteur de Madagascar'
+  url: https://fr.allafrica.com/stories/202412100416.html
+- name: 'France Diplomatie: Tollwut, Hinweise für Reisende'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/fiches-pratiques/risques/les-principaux-risques-sanitaires/rage
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/lemuriens-apprivoises
+- preparer/en-famille

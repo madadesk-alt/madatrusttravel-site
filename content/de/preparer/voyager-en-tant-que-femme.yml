@@ -1,0 +1,62 @@
+template: article
+name: Als Frau reisen
+title: 'Als Frau durch Madagaskar reisen: Sicherheit, Kleidung und gute Gewohnheiten'
+description: 'Tipps für Frauen, die allein oder mit Freundinnen durch Madagaskar reisen: Sicherheit, Kleidung, Sprüche auf der Straße, Wahl von Guide und Unterkunft, Verkehrsmittel.'
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+intro: Viele Frauen reisen allein oder mit Freundinnen durch Madagaskar, ohne besondere Schwierigkeiten. Die Vorsichtsmaßnahmen sind vor allem dieselben wie für alle Reisenden, ergänzt um ein paar einfache Gewohnheiten für mehr Gelassenheit.
+facts_title: Das Wichtigste
+facts:
+- label: Größtes Risiko
+  value: Diebstahl, wie für alle Reisenden
+- label: Nachts
+  value: Nicht allein durch die Stadt gehen, nicht über Land fahren
+- label: Kleidung
+  value: Schultern und Knie bedeckt, außer am Strand
+- label: Am beruhigendsten
+  value: Ein von einer Agentur empfohlener Fahrer-Guide
+sections:
+- heading: Was man wissen sollte
+  photo: img/marche-parasols
+  caption: Eine Marktstraße unter Sonnenschirmen. Tagsüber lassen sich belebte Viertel problemlos erkunden.
+  paragraphs:
+  - Madagaskar ist insgesamt kein gefährliches Reiseziel. Die häufigsten Risiken sind Taschendiebstahl und nächtliche Überfälle, die Männer wie Frauen treffen. Eine allein reisende Frau zieht jedoch mehr Blicke, Fragen und manchmal hartnäckige Annäherungsversuche auf sich.
+  - Man wird Sie oft vazaha nennen, das Wort für Ausländer. Es ist keine Beleidigung. Ein ruhiges, bestimmtes Nein reicht meist, um ein unerwünschtes Gespräch zu beenden.
+- heading: Kleidung und Verhalten
+  paragraphs:
+  - An Touristenstränden sind Badeanzug und Shorts kein Problem. In Städten, Dörfern und bei Zeremonien vermeidet Kleidung, die Schultern und Knie bedeckt, aufdringliche Blicke und zeigt Respekt. Oben ohne schockiert vielerorts.
+- heading: Verkehrsmittel, Guides und Unterkunft
+  paragraphs:
+  - 'Ein von einer seriösen Agentur empfohlener Fahrer-Guide ist die bequemste Art zu reisen. Wenn Sie lieber von einer Frau begleitet werden möchten, fragen Sie die Agentur: Es ist nicht immer möglich, aber manche können es anbieten.'
+  - Wählen Sie bei Taxi-brousse bekannte Gesellschaften und fahren Sie tagsüber. Nehmen Sie Hotels mit Rezeption und gut abschließbarem Zimmer, und geben Sie Ihre Route einer vertrauten Person.
+  bullets:
+  - Gehen Sie abends nicht allein zu Fuß zurück, auch nicht kurze Strecken
+  - Behalten Sie Ihr Glas in Bars im Blick
+  - Sagen Sie Fremden nicht, wo Sie übernachten
+  - Haben Sie die Nummern von Hotel und Agentur dabei
+tips:
+- kind: bonplan
+  text: Kombinieren Sie bei der ersten Reise allein einen Fahrer-Guide auf der Straße mit ein paar freieren Tagen an ruhigen Orten wie Sainte-Marie oder Nosy Be.
+- kind: avoid
+  text: Sich abends von einem Fremden nach Hause begleiten lassen, auch wenn er den ganzen Tag reizend war.
+faq:
+- q: Kann eine Frau allein durch Madagaskar reisen?
+  a: Ja, viele tun es. Halten Sie sich an dieselben Regeln wie alle Reisenden, vor allem nachts nicht zu Fuß unterwegs sein, und wählen Sie einen empfohlenen Fahrer-Guide.
+- q: Wie sollte man sich als Frau in Madagaskar kleiden?
+  a: In Städten und Dörfern Schultern und Knie bedecken. An Touristenstränden ist Badekleidung normal.
+- q: Kann man eine weibliche Reiseleiterin verlangen?
+  a: Fragen kann man die Agentur immer. Garantiert ist es nicht, aber manche können eine Begleiterin anbieten.
+sources:
+- name: 'Belgisches Außenministerium: allgemeine Sicherheit in Madagaskar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/securite-generale-madagascar
+- name: 'France Diplomatie: Reisehinweise für Madagaskar'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/voyager-seul
+- preparer/securite
+- preparer/s-habiller
+- preparer/chauffeur-guide
