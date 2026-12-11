@@ -1,0 +1,62 @@
+template: article
+name: Voyager avec moins de déchets
+title: 'Voyager à Madagascar avec moins de déchets : plastique, eau et bons gestes'
+description: 'Comment limiter ses déchets en voyage à Madagascar : interdiction des sacs plastiques, eau sans bouteilles, piles, emballages et gestes simples dans les parcs.'
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+intro: Madagascar a peu de moyens pour collecter et traiter ses déchets, et le plastique finit souvent dans la nature ou brûlé. Un voyageur en produit beaucoup en quelques semaines, surtout des bouteilles d'eau. Quelques habitudes suffisent à en réduire une grande partie.
+facts_title: L'essentiel
+facts:
+- label: Sacs plastiques
+  value: Interdits sous 50 microns depuis 2015, encore courants
+- label: Le plus gros déchet
+  value: Les bouteilles d'eau
+- label: La solution
+  value: Gourde et filtre ou pastilles
+- label: À rapporter
+  value: Piles, batteries et médicaments
+sections:
+- heading: Le problème
+  photo: img/marche-legumes
+  caption: Un étal de marché. Avec un sac en tissu, on repart sans plastique.
+  paragraphs:
+  - Le pays produit jusqu'à 240 000 tonnes de déchets plastiques par an. Les sacs et sachets plastiques fins sont interdits depuis 2015, mais l'interdiction est peu appliquée et on en voit partout. Hors des grandes villes, il n'y a souvent ni collecte ni recyclage.
+- heading: L'eau sans bouteilles
+  paragraphs:
+  - 'L''eau du robinet n''est pas potable. Plutôt que d''acheter plusieurs bouteilles par jour, emportez une gourde avec filtre, ou des pastilles de purification. Beaucoup d''hôtels et de lodges proposent aussi de remplir les gourdes avec de l''eau filtrée : demandez-le.'
+  - Si vous achetez de l'eau, préférez les grands bidons de cinq litres aux petites bouteilles, et laissez-les à votre chauffeur ou à l'hôtel, qui les réutiliseront.
+- heading: Les gestes simples
+  paragraphs:
+  - Ces habitudes ne coûtent presque rien et réduisent beaucoup ce que vous laissez derrière vous.
+  bullets:
+  - Un sac en tissu pour le marché et les courses
+  - Refuser pailles et sachets quand on vous en propose
+  - Rapporter chez vous piles, batteries et médicaments entamés
+  - Dans les parcs et sur les plages, repartir avec tous vos déchets
+  - Choisir les produits locaux en vrac plutôt qu'emballés
+tips:
+- kind: bonplan
+  text: 'Achetez un panier ou un sac en raphia au marché dès les premiers jours : il remplace les sacs plastiques et fait un bon souvenir.'
+- kind: avoid
+  text: Laisser des piles ou des batteries usagées dans une poubelle d'hôtel. Elles finiront brûlées ou dans la nature.
+faq:
+- q: Les sacs plastiques sont-ils interdits à Madagascar ?
+  a: Oui, les sacs et sachets fins de 50 microns ou moins sont interdits depuis 2015, mais l'interdiction est encore mal appliquée.
+- q: Peut-on boire l'eau du robinet à Madagascar ?
+  a: Non. Utilisez une gourde filtrante, des pastilles de purification ou de l'eau en bidon.
+- q: Que faire de ses déchets dans un parc national ?
+  a: Les rapporter avec soi jusqu'à une ville où ils seront collectés, ou les remettre à votre guide s'il le propose.
+sources:
+- name: 'FAOLEX : décret n° 2017-010 interdisant les sacs et sachets plastiques'
+  url: https://leap.unep.org/en/countries/mg/national-legislation/decret-ndeg-2017-010-du-03-janvier-2017-portant-interdiction-de
+- name: 'AllAfrica : pollution et déchets plastiques à Madagascar (2026)'
+  url: https://fr.allafrica.com/stories/202610100042.html
+related:
+- preparer/deforestation
+- preparer/sante
+- preparer/valise
+- preparer/souvenirs

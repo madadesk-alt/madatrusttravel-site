@@ -1,0 +1,59 @@
+template: article
+name: Le train FCE
+title: 'Le train FCE Fianarantsoa Manakara : trajet, état de la ligne et conseils'
+description: Le train Fianarantsoa Côte Est relie les Hautes Terres à la côte à travers forêts, tunnels et villages. Ce qu'il faut savoir sur l'état de la ligne, la durée du trajet et l'organisation.
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+intro: 'Le train FCE descend des Hautes Terres jusqu''à la côte est, entre Fianarantsoa et Manakara. C''est un voyage lent et inoubliable, au rythme des arrêts dans les villages. C''est aussi une ligne fragile, souvent interrompue : il faut vérifier son état juste avant de partir.'
+warning: En octobre 2026, la direction du réseau indiquait que le train ne va plus jusqu'à Manakara et s'arrête à environ 70 km de la ville, avec un objectif de réouverture complète d'ici la fin de l'année. Vérifiez la situation sur place avant de construire votre itinéraire autour du train.
+facts_title: L'essentiel
+facts:
+- label: Trajet
+  value: Environ 163 km, de Fianarantsoa à Manakara
+- label: Durée
+  value: Une longue journée, souvent plus que prévu
+- label: État fin 2026
+  value: Le train s'arrête avant Manakara, réouverture complète annoncée
+- label: Pour qui
+  value: Les voyageurs flexibles, qui ont une journée de marge
+sections:
+- heading: Un voyage à part
+  photo: destinations/manakara
+  caption: Le train FCE en gare de Manampatrana.
+  paragraphs:
+  - Ouverte en 1936, la ligne franchit des dizaines de tunnels et de ponts en descendant des plateaux vers la forêt humide puis la plaine côtière. À chaque gare, des vendeurs proposent fruits, beignets et écrevisses aux fenêtres. Pour les villages de la région, souvent sans route, ce train est un lien vital.
+  - Les départs se font en général deux fois par semaine dans chaque sens, mais les jours changent selon les périodes. Renseignez-vous à la gare de Fianarantsoa ou auprès de votre hôtel.
+- heading: Le revers de la médaille
+  paragraphs:
+  - Les pannes et les retards sont fréquents, et la ligne a connu de longs arrêts, dont dix-huit mois sans service avant une réouverture en juin 2023. Un trajet prévu sur une journée peut durer bien plus longtemps. Si vous avez un vol ou une étape réservée le lendemain, prévoyez une solution par la route.
+  bullets:
+  - Emportez eau, nourriture, lampe frontale et petite monnaie
+  - Gardez vos affaires près de vous, surtout la nuit
+  - Prévoyez une nuit d'hôtel à l'arrivée sans heure limite
+  - Ayez un plan B en voiture si le train ne part pas
+tips:
+- kind: bonplan
+  text: Si le train ne fait pas tout le trajet, un parcours partiel depuis Fianarantsoa, avec un chauffeur qui vous récupère plus bas, permet de profiter des plus beaux paysages sans risquer la nuit dans le train.
+- kind: avoid
+  text: Placer le train la veille d'un vol ou d'une étape impossible à décaler.
+faq:
+- q: Le train FCE fonctionne-t-il en ce moment ?
+  a: En octobre 2026, il circulait sans aller jusqu'à Manakara, avec une réouverture complète annoncée pour la fin de l'année. Vérifiez sur place.
+- q: Combien de temps dure le trajet Fianarantsoa Manakara ?
+  a: Une longue journée en théorie, souvent bien plus à cause des pannes et des arrêts.
+- q: Comment acheter son billet ?
+  a: À la gare de Fianarantsoa ou de Manakara, quelques jours avant le départ. Votre hôtel ou votre agence peut aussi s'en charger.
+sources:
+- name: 'L''Express de Madagascar : le train entame sa résurrection (octobre 2026)'
+  url: https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html
+- name: 'Newsmada : réouverture de la ligne FCE'
+  url: https://newsmada.com/?p=36386
+related:
+- destinations/fianarantsoa
+- destinations/manakara
+- preparer/transports
+- preparer/temps-de-trajet

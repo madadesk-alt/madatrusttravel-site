@@ -1,0 +1,66 @@
+template: article
+name: Jours fériés et horaires
+title: 'Jours fériés et horaires à Madagascar : banques, magasins et administrations'
+description: 'Les jours fériés à Madagascar, la fête du 26 juin, les horaires des banques et des magasins, la pause de midi et le dimanche : ce qu''il faut savoir pour organiser son voyage.'
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+intro: 'Quelques jours par an, Madagascar s''arrête : banques, administrations et beaucoup de commerces ferment. Le reste du temps, les horaires suivent un rythme matinal, avec une longue pause à midi. Mieux vaut le savoir pour retirer de l''argent ou faire une démarche.'
+facts_title: L'essentiel
+facts:
+- label: Fête nationale
+  value: Le 26 juin, jour de l'indépendance
+- label: Nombre de jours fériés
+  value: Une douzaine par an, fixés chaque année par décret
+- label: Pause de midi
+  value: Souvent de 12 h à 14 h
+- label: Le dimanche
+  value: Beaucoup de commerces fermés, surtout l'après-midi
+sections:
+- heading: Les jours fériés
+  paragraphs:
+  - 'La liste officielle est publiée chaque année par le gouvernement. Les dates des fêtes musulmanes ne sont confirmées qu''au dernier moment. On retrouve en général :'
+  bullets:
+  - '1er janvier : jour de l''An'
+  - '8 mars : Journée internationale des droits des femmes'
+  - '29 mars : commémoration de l''insurrection de 1947'
+  - Lundi de Pâques, Ascension et lundi de Pentecôte
+  - '1er mai : fête du Travail'
+  - '26 juin : fête de l''Indépendance'
+  - '15 août : Assomption'
+  - '1er novembre : Toussaint'
+  - '25 décembre : Noël'
+  - Les fêtes musulmanes, à des dates confirmées chaque année
+- heading: Le 26 juin et les longs week-ends
+  photo: img/marche-parasols
+  caption: Les marchés restent souvent ouverts quand les bureaux ferment.
+  paragraphs:
+  - La fête de l'Indépendance est la plus grande fête de l'année, avec défilés, feux d'artifice et lampions les jours qui précèdent. Les transports sont chargés et les hôtels des destinations proches de Tana se remplissent. Quand un jour férié tombe un vendredi ou un lundi, beaucoup de Malgaches partent en week-end prolongé.
+- heading: Les horaires au quotidien
+  paragraphs:
+  - Les journées commencent tôt. Banques et administrations ouvrent en général du lundi au vendredi, le matin puis l'après-midi, avec une pause à midi. Beaucoup de magasins ferment aussi à midi et le dimanche après-midi. Les marchés, eux, s'animent dès l'aube. Les distributeurs fonctionnent les jours fériés, mais peuvent être vides en fin de week-end.
+tips:
+- kind: bonplan
+  text: 'Retirez de l''argent la veille d''un long week-end ou d''un jour férié : les distributeurs des petites villes se vident vite.'
+- kind: avoid
+  text: Prévoir une démarche à la banque ou à l'administration un vendredi après-midi, ou à midi.
+faq:
+- q: Quels sont les jours fériés à Madagascar ?
+  a: Les principaux sont le 1er janvier, le 8 mars, le 29 mars, le lundi de Pâques, le 1er mai, l'Ascension, le lundi de Pentecôte, le 26 juin, le 15 août, le 1er novembre et le 25 décembre, plus les fêtes musulmanes.
+- q: Quelle est la fête nationale de Madagascar ?
+  a: Le 26 juin, jour de l'Indépendance, obtenue en 1960.
+- q: Les magasins sont-ils ouverts le dimanche ?
+  a: Certains le matin, surtout dans les villes. Beaucoup ferment le dimanche après-midi.
+sources:
+- name: 'AllAfrica : les jours fériés de 2026 à Madagascar'
+  url: https://fr.allafrica.com/stories/202601090139.html
+- name: 'Public Holidays Africa : jours fériés à Madagascar'
+  url: https://publicholidays.africa/?p=4334
+related:
+- culture/fetes
+- preparer/argent
+- preparer/meilleure-saison
+- preparer/juillet-aout

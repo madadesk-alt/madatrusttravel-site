@@ -1,0 +1,62 @@
+template: article
+name: Voyager en tant que femme
+title: 'Voyager à Madagascar en tant que femme : sécurité, tenue et bons réflexes'
+description: 'Conseils pour les femmes qui voyagent à Madagascar, seules ou entre amies : sécurité, tenue, remarques dans la rue, choix du guide et du logement, transports.'
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+intro: Beaucoup de femmes voyagent à Madagascar, seules ou entre amies, sans difficulté particulière. Les précautions sont surtout celles qui valent pour tout voyageur, auxquelles s'ajoutent quelques réflexes simples pour être plus tranquille.
+facts_title: L'essentiel
+facts:
+- label: Le principal risque
+  value: Le vol, comme pour tous les voyageurs
+- label: La nuit
+  value: Ne pas marcher seule en ville, ne pas rouler sur les routes
+- label: Tenue
+  value: Épaules et genoux couverts hors des plages
+- label: Le plus rassurant
+  value: Un chauffeur-guide recommandé par une agence
+sections:
+- heading: Ce qu'il faut savoir
+  photo: img/marche-parasols
+  caption: Une rue de marché à parasols. En journée, les quartiers animés se visitent sans souci.
+  paragraphs:
+  - Madagascar n'est pas une destination dangereuse dans son ensemble. Les risques les plus courants sont le vol à la tire et les agressions de nuit, qui touchent hommes et femmes. Une femme seule attire en revanche davantage les regards, les questions et parfois les avances insistantes.
+  - On vous appellera souvent vazaha, le mot qui désigne les étrangers. Ce n'est pas une insulte. Un refus calme et ferme suffit en général à couper court à une conversation qui ne vous plaît pas.
+- heading: Tenue et comportement
+  paragraphs:
+  - Sur les plages touristiques, maillot et short ne posent pas de problème. En ville, dans les villages et lors des cérémonies, une tenue qui couvre épaules et genoux évite les regards appuyés et montre du respect. Le monokini choque dans beaucoup d'endroits.
+- heading: Transports, guides et logement
+  paragraphs:
+  - 'Un chauffeur-guide recommandé par une agence sérieuse est la façon la plus confortable de voyager. Si vous préférez être accompagnée par une femme, posez la question à l''agence : ce n''est pas toujours possible, mais certaines peuvent le proposer.'
+  - Dans les taxis-brousse, préférez les compagnies connues et voyagez de jour. Choisissez des hôtels avec réception et chambre qui ferme bien, et donnez votre itinéraire à un proche.
+  bullets:
+  - Ne rentrez pas seule à pied le soir, même sur une courte distance
+  - Gardez votre verre en vue dans les bars
+  - Ne dites pas à des inconnus où vous dormez
+  - Ayez sur vous le numéro de votre hôtel et de votre agence
+tips:
+- kind: bonplan
+  text: Pour un premier voyage seule, combinez un chauffeur-guide sur les routes et quelques jours plus libres dans des endroits calmes comme Sainte-Marie ou Nosy Be.
+- kind: avoid
+  text: Accepter qu'un inconnu vous raccompagne le soir, même s'il a été charmant toute la journée.
+faq:
+- q: Une femme peut-elle voyager seule à Madagascar ?
+  a: Oui, beaucoup le font. Suivez les mêmes règles que tous les voyageurs, surtout éviter de sortir à pied la nuit, et choisissez un chauffeur-guide recommandé.
+- q: Comment s'habiller à Madagascar quand on est une femme ?
+  a: En ville et dans les villages, couvrez épaules et genoux. Sur les plages touristiques, le maillot est normal.
+- q: Peut-on demander une guide femme ?
+  a: On peut toujours le demander à l'agence. Ce n'est pas garanti, mais certaines peuvent proposer une accompagnatrice.
+sources:
+- name: 'Diplomatie belge : sécurité générale à Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/securite-generale-madagascar
+- name: 'France Diplomatie : conseils aux voyageurs pour Madagascar'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/voyager-seul
+- preparer/securite
+- preparer/s-habiller
+- preparer/chauffeur-guide
