@@ -1,0 +1,62 @@
+template: article
+name: 女性旅行
+title: 女性在马达加斯加旅行：安全、着装与注意事项
+description: 给独自或与朋友同行的女性旅行者的建议：安全、着装、街头搭讪、选择向导和住宿、交通。
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+intro: 很多女性独自或结伴在马达加斯加旅行，并没有特别的困难。需要注意的大多和所有旅行者一样，再加上几个简单的习惯，就能更安心。
+facts_title: 要点
+facts:
+- label: 主要风险
+  value: 和所有旅行者一样，是盗窃
+- label: 夜间
+  value: 不要独自在城里步行，不要在路上赶夜路
+- label: 着装
+  value: 海滩以外遮住肩膀和膝盖
+- label: 最让人放心
+  value: 旅行社推荐的司机兼向导
+sections:
+- heading: 需要了解
+  photo: img/marche-parasols
+  caption: 撑满阳伞的市场街。白天热闹的街区可以放心游览。
+  paragraphs:
+  - 马达加斯加整体上不是危险的目的地。最常见的风险是扒窃和夜间抢劫，男女都会遇到。不过独自出行的女性会引来更多目光、询问，有时还有纠缠不休的搭讪。
+  - 你会常被叫作"vazaha"，这是对外国人的称呼，不是骂人。平静而坚定地说"不"，通常就能结束不想继续的对话。
+- heading: 着装与举止
+  paragraphs:
+  - 在旅游海滩，泳衣和短裤都没问题。在城镇、乡村和仪式场合，遮住肩膀和膝盖的衣服可以避免被盯着看，也显得尊重。很多地方的人会对裸露上身感到震惊。
+- heading: 交通、向导和住宿
+  paragraphs:
+  - 由可靠旅行社推荐的司机兼向导陪同，是最舒适的旅行方式。如果希望由女性陪同，可以问问旅行社：不一定能安排，但有些可以。
+  - 坐丛林出租车时选知名公司，并在白天出行。选择有前台、房门能锁好的酒店，并把行程告诉亲友。
+  bullets:
+  - 晚上即使距离很短也不要独自步行回去
+  - 在酒吧里看好自己的杯子
+  - 不要告诉陌生人你住在哪里
+  - 随身带着酒店和旅行社的电话
+tips:
+- kind: bonplan
+  text: 第一次独自旅行，可以在路上请司机兼向导，再到圣玛丽岛或贝岛等安静的地方自由安排几天。
+- kind: avoid
+  text: 晚上让陌生人送你回去，即使他一整天都很友善。
+faq:
+- q: 女性可以独自去马达加斯加旅行吗？
+  a: 可以，很多人都这样做。遵守所有旅行者都适用的规则，尤其是晚上不要步行外出，并选择推荐的司机兼向导。
+- q: 女性在马达加斯加应该怎么穿？
+  a: 在城镇和乡村遮住肩膀和膝盖。在旅游海滩穿泳衣很正常。
+- q: 可以要求女性向导吗？
+  a: 随时可以向旅行社提出。不能保证，但有些旅行社能安排女性陪同。
+sources:
+- name: 比利时外交部：马达加斯加总体安全
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/securite-generale-madagascar
+- name: 法国外交部：马达加斯加旅行建议
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/voyager-seul
+- preparer/securite
+- preparer/s-habiller
+- preparer/chauffeur-guide

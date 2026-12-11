@@ -1,0 +1,59 @@
+template: article
+name: 狂犬病与咬伤
+title: 马达加斯加的狂犬病与动物：狗、咬伤及处理方法
+description: 马达加斯加存在狂犬病，主要在狗之间传播。如何避免被咬，被咬或抓伤后怎么办，以及在哪里接种疫苗。
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+intro: 马达加斯加存在狂犬病，主要由狗传播。对旅行者来说风险不高，但被咬后必须尽快处理，不能拖延：一旦出现症状，几乎都会致命。
+facts_title: 要点
+facts:
+- label: 相关动物
+  value: 主要是狗，也有猫
+- label: 被咬后
+  value: 用肥皂和清水冲洗15分钟，然后就医
+- label: 就医地点
+  value: 塔那那利佛的马达加斯加巴斯德研究所狂犬病中心
+- label: 出发前
+  value: 咨询医生是否需要接种预防疫苗
+sections:
+- heading: 马达加斯加的风险
+  photo: preparer/sante
+  caption: 出发前看一次旅行门诊，可以判断是否需要接种狂犬病疫苗。
+  paragraphs:
+  - 马达加斯加仍有犬类狂犬病，每年都有人因此死亡。病毒通过唾液传播：咬伤、抓伤或舔舐伤口。城镇和乡村都有很多流浪狗。
+  - 狐猴也会咬人，尤其是习惯被投喂的。这又是一个不要摸它们的理由。
+- heading: 被咬或抓伤后
+  paragraphs:
+  - 立即用肥皂和清水冲洗伤口十五分钟，然后消毒。之后尽快就医：治疗需要注射几剂疫苗，有时还需要免疫球蛋白。塔那那利佛的马达加斯加巴斯德研究所狂犬病治疗中心为暴露者免费治疗。
+  - 通知你的保险公司。如果离塔那那利佛很远，他们会协助你前往能治疗的机构。
+  bullets:
+  - 即使看起来温顺，也不要抚摸狗和猫
+  - 不要喂动物，包括狐猴
+  - 看好孩子，孩子更容易被咬到脸部
+  - 包里放一小瓶肥皂和消毒液
+tips:
+- kind: bonplan
+  text: 如果长期旅行、去偏远地区或带小孩，请和医生讨论预防疫苗：它能大大简化被咬后的治疗。
+- kind: avoid
+  text: 以为被猫轻轻抓一下或伤口被舔一下没关系。任何暴露都应让医生看看。
+faq:
+- q: 去马达加斯加需要打狂犬病疫苗吗？
+  a: 不是强制的。长期停留、前往偏远地区或带孩子时建议接种预防疫苗。请咨询医生。
+- q: 在马达加斯加被狗咬了怎么办？
+  a: 用肥皂和清水冲洗伤口十五分钟并消毒，然后尽快接受狂犬病治疗，例如在塔那那利佛的马达加斯加巴斯德研究所。
+- q: 狐猴会传播狂犬病吗？
+  a: 主要风险来自狗。被狐猴咬伤后仍应就医。
+sources:
+- name: AllAfrica：抗击狂犬病与马达加斯加巴斯德研究所
+  url: https://fr.allafrica.com/stories/202412100416.html
+- name: 法国外交部：狂犬病旅行建议
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/fiches-pratiques/risques/les-principaux-risques-sanitaires/rage
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/lemuriens-apprivoises
+- preparer/en-famille
