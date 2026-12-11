@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Sechsundsiebzig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Fünfundachtzig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -237,3 +237,30 @@ items:
 - name: "Die Highlights"
   page: preparer/incontournables
   text: "Baobabs, Tsingy, Isalo, Andasibe, Nosy Be: was man sehen sollte und wie man es kombiniert."
+- name: "Boote und Überfahrten"
+  page: preparer/bateaux-traversees
+  text: "Ankify nach Nosy Be, Soanierana-Ivongo nach Sainte-Marie: Zeiten, Seegang und Sicherheit."
+- name: "Unterwegs in Tana"
+  page: preparer/se-deplacer-tana
+  text: "Taxis, Apps, Taxi-be und Stadtbahn: unterwegs, ohne übers Ohr gehauen zu werden."
+- name: "Als Frau reisen"
+  page: preparer/voyager-en-tant-que-femme
+  text: "Sicherheit, Kleidung und gute Gewohnheiten für reisende Frauen."
+- name: "LGBT+-Reisende"
+  page: preparer/voyageurs-lgbt
+  text: "Was das Gesetz sagt und wie gleichgeschlechtliche Paare entspannt reisen."
+- name: "Tollwut und Bisse"
+  page: preparer/rage-animaux
+  text: "Hunde, Bisse und Impfung: was nach einer Exposition zu tun ist."
+- name: "Der FCE-Zug"
+  page: preparer/train-fce
+  text: "Fianarantsoa nach Manakara: die Fahrt, der Zustand der Strecke und Tipps."
+- name: "Mit weniger Müll reisen"
+  page: preparer/moins-de-dechets
+  text: "Plastik, Wasser ohne Flaschen und einfache Gewohnheiten unterwegs."
+- name: "Kinder schützen"
+  page: preparer/protection-enfants
+  text: "Das Gesetz, Anzeichen erkennen und die 147 zum Melden."
+- name: "Feiertage und Öffnungszeiten"
+  page: preparer/jours-feries
+  text: "Der 26. Juni, Feiertage und Öffnungszeiten von Banken und Geschäften."
