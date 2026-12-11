@@ -1,0 +1,62 @@
+template: article
+name: Muoversi a Tana
+title: 'Muoversi ad Antananarivo: taxi, app, taxi-be e treno urbano'
+description: 'Come spostarsi ad Antananarivo: taxi da contrattare, app di trasporto con conducente, taxi-be, treno urbano, ingorghi e precauzioni la sera.'
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: Antananarivo è una città di colline, scalinate e ingorghi. Ci si muove soprattutto in taxi e, da poco, con le app. Qualche riferimento evita di pagare troppo o di perdere mezza giornata nel traffico.
+facts_title: L'essenziale
+facts:
+- label: Il più semplice
+  value: Taxi o app, con prezzo fissato prima di partire
+- label: Di notte
+  value: Sempre in auto, mai a piedi
+- label: Ingorghi
+  value: Soprattutto la mattina e nel tardo pomeriggio
+- label: Buono a sapersi
+  value: I taxi di strada spesso raddoppiano il prezzo di notte
+sections:
+- heading: I taxi
+  photo: destinations/antananarivo
+  caption: Il palazzo della Regina domina Antananarivo, una città costruita su colline.
+  paragraphs:
+  - I taxi di Tana non hanno tassametro. Accordatevi sul prezzo prima di salire e chiedete in hotel quanto costa di solito il tragitto. Di notte molti autisti raddoppiano la tariffa.
+  - All'aeroporto di Ivato prendete un taxi alla stazione ufficiale davanti agli arrivi, oppure fatevi venire a prendere dall'hotel. Evitate gli autisti che vi avvicinano dentro il terminal.
+- heading: App e nuovi trasporti
+  paragraphs:
+  - Le app di trasporto con conducente si stanno diffondendo. Yango Ride ha lanciato il servizio a Tana l'11 novembre 2026, in auto e in moto, e anche altre app locali offrono corse. Il prezzo è indicato prima della partenza e resta uguale di notte.
+  - Un treno urbano collega Soarano e Ambohimanambola da dicembre 2025, con alcune corse di andata e ritorno la mattina e la sera. Serve soprattutto agli abitanti, ma evita gli ingorghi se il vostro tragitto è sulla linea.
+- heading: Taxi-be, a piedi e precauzioni
+  paragraphs:
+  - I taxi-be, minibus collettivi, costano quasi niente ma sono stracolmi e difficili da usare senza conoscere la città. I borseggi sono frequenti. Di giorno il centro si visita bene a piedi, soprattutto Analakely e la città alta, con buone scarpe per le scale.
+  bullets:
+  - La sera spostatevi in auto, anche per poche centinaia di metri
+  - Tenete il telefono in tasca per strada
+  - Prevedete molto margine per raggiungere l'aeroporto nelle ore di punta
+  - Abbiate banconote di piccolo taglio per il taxi
+tips:
+- kind: bonplan
+  text: Per una giornata di visite contrattate un taxi per mezza giornata o per l'intera giornata. Spesso costa meno ed è più semplice di tante corse separate.
+- kind: avoid
+  text: Andare a Ivato nel tardo pomeriggio di un giorno feriale senza margine. Gli ingorghi possono trasformare quaranta minuti in due ore.
+faq:
+- q: Quanto costa un taxi a Tana?
+  a: Il prezzo si contratta e dipende da distanza, orario e traffico. Chiedete in hotel la tariffa abituale prima di partire.
+- q: Si può prenotare una corsa con un'app a Tana?
+  a: Sì. Funzionano diverse app, tra cui Yango Ride da novembre 2026, con il prezzo indicato prima della partenza.
+- q: Si può camminare a Tana?
+  a: Sì di giorno, nel centro e nella città alta, facendo attenzione alle proprie cose. La sera prendete un'auto.
+sources:
+- name: 'Newsmada: arriva Yango Ride ad Antananarivo'
+  url: https://newsmada.com/?p=205168
+- name: 'L''Express de Madagascar: il trasporto urbano diventa digitale'
+  url: https://www.lexpress.mg/2025/04/mobilite-le-transport-urbain-lheure-de.html
+related:
+- destinations/antananarivo
+- preparer/aeroport-ivato
+- preparer/derniere-nuit-tana
+- preparer/securite

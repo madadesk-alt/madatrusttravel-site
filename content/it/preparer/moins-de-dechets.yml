@@ -1,0 +1,62 @@
+template: article
+name: Viaggiare con meno rifiuti
+title: 'Viaggiare in Madagascar con meno rifiuti: plastica, acqua e gesti semplici'
+description: 'Come ridurre i rifiuti in viaggio in Madagascar: divieto dei sacchetti di plastica, acqua senza bottiglie, pile, imballaggi e gesti semplici nei parchi.'
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: Il Madagascar ha pochi mezzi per raccogliere e trattare i rifiuti, e la plastica finisce spesso nella natura o bruciata. Un viaggiatore ne produce molta in poche settimane, soprattutto bottiglie d'acqua. Bastano poche abitudini per ridurne gran parte.
+facts_title: L'essenziale
+facts:
+- label: Sacchetti di plastica
+  value: Vietati sotto i 50 micron dal 2015, ancora diffusi
+- label: Il rifiuto principale
+  value: Le bottiglie d'acqua
+- label: La soluzione
+  value: Borraccia con filtro o pastiglie
+- label: Da riportare a casa
+  value: Pile, batterie e medicinali
+sections:
+- heading: Il problema
+  photo: img/marche-legumes
+  caption: Una bancarella del mercato. Con una borsa di stoffa si riparte senza plastica.
+  paragraphs:
+  - Il paese produce fino a 240 000 tonnellate di rifiuti di plastica l'anno. I sacchetti sottili sono vietati dal 2015, ma il divieto è poco applicato e se ne vedono ovunque. Fuori dalle grandi città spesso non ci sono né raccolta né riciclo.
+- heading: L'acqua senza bottiglie
+  paragraphs:
+  - 'L''acqua del rubinetto non è potabile. Invece di comprare diverse bottiglie al giorno, portate una borraccia con filtro o pastiglie potabilizzanti. Molti hotel e lodge riempiono anche le borracce con acqua filtrata: chiedetelo.'
+  - Se comprate acqua, preferite le taniche da cinque litri alle bottigliette e lasciatele all'autista o all'hotel, che le riutilizzeranno.
+- heading: I gesti semplici
+  paragraphs:
+  - Queste abitudini non costano quasi nulla e riducono molto ciò che lasciate dietro di voi.
+  bullets:
+  - Una borsa di stoffa per il mercato e la spesa
+  - Rifiutare cannucce e sacchetti quando ve li offrono
+  - Riportare a casa pile, batterie e medicinali aperti
+  - Nei parchi e sulle spiagge, ripartire con tutti i propri rifiuti
+  - Scegliere prodotti locali sfusi invece che confezionati
+tips:
+- kind: bonplan
+  text: 'Comprate un cesto o una borsa di rafia al mercato nei primi giorni: sostituisce i sacchetti di plastica ed è un bel ricordo.'
+- kind: avoid
+  text: Lasciare pile o batterie usate nel cestino dell'hotel. Finiranno bruciate o nella natura.
+faq:
+- q: I sacchetti di plastica sono vietati in Madagascar?
+  a: Sì, i sacchetti sottili di 50 micron o meno sono vietati dal 2015, ma il divieto è ancora poco applicato.
+- q: Si può bere l'acqua del rubinetto in Madagascar?
+  a: No. Usate una borraccia filtrante, pastiglie potabilizzanti o acqua in tanica.
+- q: Cosa fare dei rifiuti in un parco nazionale?
+  a: Riportarli con sé fino a una città dove verranno raccolti, o consegnarli alla guida se lo propone.
+sources:
+- name: 'FAOLEX: decreto n. 2017-010 che vieta i sacchetti di plastica'
+  url: https://leap.unep.org/en/countries/mg/national-legislation/decret-ndeg-2017-010-du-03-janvier-2017-portant-interdiction-de
+- name: 'AllAfrica: inquinamento e rifiuti di plastica in Madagascar (2026)'
+  url: https://fr.allafrica.com/stories/202610100042.html
+related:
+- preparer/deforestation
+- preparer/sante
+- preparer/valise
+- preparer/souvenirs

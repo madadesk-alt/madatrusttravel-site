@@ -1,0 +1,59 @@
+template: article
+name: Rabbia e morsi
+title: 'Rabbia e animali in Madagascar: cani, morsi e cosa fare'
+description: La rabbia circola in Madagascar, soprattutto tra i cani. Come evitare i morsi, cosa fare dopo un morso o un graffio e dove trovare il vaccino.
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: 'La rabbia è presente in Madagascar, trasmessa soprattutto dai cani. Il rischio per un viaggiatore è basso, ma un morso va trattato in fretta e senza aspettare: quando compaiono i sintomi, la malattia è quasi sempre mortale.'
+facts_title: L'essenziale
+facts:
+- label: Animali coinvolti
+  value: Soprattutto cani, anche gatti
+- label: Dopo un morso
+  value: Lavare 15 minuti con acqua e sapone, poi consultare un medico
+- label: Dove curarsi
+  value: Il centro antirabbico dell'Institut Pasteur de Madagascar, a Tana
+- label: Prima di partire
+  value: Chiedere al medico se il vaccino preventivo è utile
+sections:
+- heading: Il rischio in Madagascar
+  photo: preparer/sante
+  caption: Prima di partire, una visita per viaggiatori aiuta a decidere se il vaccino contro la rabbia è utile.
+  paragraphs:
+  - 'La rabbia canina circola ancora in Madagascar e ogni anno alcune persone ne muoiono. Il virus passa con la saliva: morso, graffio o leccata su una ferita. I cani randagi sono numerosi in città e nei villaggi.'
+  - Anche i lemuri possono mordere, soprattutto quelli abituati a essere nutriti. È un motivo in più per non toccarli.
+- heading: In caso di morso o graffio
+  paragraphs:
+  - 'Lavate subito la ferita per quindici minuti con acqua e sapone, poi disinfettate. Consultate quindi un medico il prima possibile: il trattamento prevede diverse iniezioni di vaccino, a volte con immunoglobuline. Il centro antirabbico dell''Institut Pasteur de Madagascar, ad Antananarivo, cura gratuitamente le persone esposte.'
+  - Avvisate l'assicurazione. Se siete lontani da Tana, vi aiuterà a raggiungere un centro in grado di fare il trattamento.
+  bullets:
+  - Non accarezzate cani e gatti, anche se sembrano tranquilli
+  - Non date da mangiare agli animali, lemuri compresi
+  - Sorvegliate i bambini, più spesso morsi al viso
+  - Tenete in borsa una piccola bottiglia di sapone e un antisettico
+tips:
+- kind: bonplan
+  text: 'Se partite a lungo, in zone isolate o con bambini piccoli, parlate al medico del vaccino preventivo: semplifica molto il trattamento dopo un morso.'
+- kind: avoid
+  text: Pensare che un piccolo graffio di gatto o una leccata su una ferita non contino. Ogni esposizione va mostrata a un medico.
+faq:
+- q: Serve il vaccino contro la rabbia per il Madagascar?
+  a: Non è obbligatorio. Il vaccino preventivo è consigliato per soggiorni lunghi, zone isolate o bambini. Chiedete al vostro medico.
+- q: Cosa fare dopo il morso di un cane in Madagascar?
+  a: Lavare la ferita quindici minuti con acqua e sapone, disinfettare e cercare al più presto un trattamento antirabbico, per esempio all'Institut Pasteur de Madagascar a Tana.
+- q: I lemuri trasmettono la rabbia?
+  a: Il rischio principale viene dai cani. Un morso di lemure va comunque mostrato a un medico.
+sources:
+- name: 'AllAfrica: lotta contro la rabbia, l''Institut Pasteur de Madagascar'
+  url: https://fr.allafrica.com/stories/202412100416.html
+- name: 'France Diplomatie: la rabbia, consigli ai viaggiatori'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/fiches-pratiques/risques/les-principaux-risques-sanitaires/rage
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/lemuriens-apprivoises
+- preparer/en-famille
