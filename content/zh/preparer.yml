@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "七十六篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "八十五篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -237,3 +237,30 @@ items:
 - name: "必看景点"
   page: preparer/incontournables
   text: "猴面包树、石林、伊萨卢、安达西贝、贝岛：必看景点及组合方式。"
+- name: "乘船与渡海"
+  page: preparer/bateaux-traversees
+  text: "安基菲到贝岛，苏阿尼拉纳-伊冯古到圣玛丽岛：时间、海况和安全。"
+- name: "塔那那利佛市内交通"
+  page: preparer/se-deplacer-tana
+  text: "出租车、打车软件、小巴和城市火车：出行不踩坑。"
+- name: "女性旅行"
+  page: preparer/voyager-en-tant-que-femme
+  text: "给女性旅行者的安全、着装和注意事项。"
+- name: "LGBT+旅行者"
+  page: preparer/voyageurs-lgbt
+  text: "法律规定，以及同性伴侣如何安心旅行。"
+- name: "狂犬病与咬伤"
+  page: preparer/rage-animaux
+  text: "狗、咬伤和疫苗：暴露后该怎么办。"
+- name: "FCE火车"
+  page: preparer/train-fce
+  text: "菲亚纳兰楚阿到马纳卡拉：行程、线路状况和建议。"
+- name: "少产生垃圾的旅行"
+  page: preparer/moins-de-dechets
+  text: "塑料、不靠瓶装水，以及旅途中的简单习惯。"
+- name: "保护儿童"
+  page: preparer/protection-enfants
+  text: "法律、需要留意的迹象，以及举报热线147。"
+- name: "公共假日与营业时间"
+  page: preparer/jours-feries
+  text: "6月26日、公共假日以及银行和商店的营业时间。"
