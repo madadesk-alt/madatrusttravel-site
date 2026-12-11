@@ -265,6 +265,13 @@ discover:
         - { page: artisanat/raphia, size: 1 }
         - { page: artisanat/corne-de-zebu, size: 2 }
         - { page: artisanat/metal-recycle, size: 1 }
+        - { page: artisanat/vannerie, size: 2 }
+        - { page: artisanat/cuir, size: 2 }
+        - { page: artisanat/broderie, size: 2 }
+        - { page: artisanat/lapidaire, size: 2 }
+        - { page: artisanat/maquettes-bateaux, size: 1 }
+        - { page: destinations/ambatolampy, size: 2, label: "Fonderies d'aluminium d'Ambatolampy" }
+        - { page: preparer/pierres-precieuses, size: 1 }
 
 tips:
   - kind: bonplan
