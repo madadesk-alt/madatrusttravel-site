@@ -1,0 +1,55 @@
+template: article
+name: Ricamo
+title: 'Il ricamo malgascio: tovaglie, smock e ricamatrici di Nosy Be'
+description: 'Tovaglie ricamate, biancheria per la casa e abiti a smock: l''arte del ricamo in Madagascar, da Tana a Hell-Ville, e come scegliere un bel pezzo.'
+kicker: Artigianato
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Artigianato
+intro: Nei mercati di Tana come sul lungomare di Hell-Ville, a Nosy Be, tovaglie e lenzuola ricamate asciugano al vento. Il ricamo malgascio è un lavoro di pazienza, spesso fatto da donne in casa o in piccoli gruppi. Una grande tovaglia può richiedere settimane.
+facts_title: L'essenziale
+facts:
+- label: I pezzi
+  value: Tovaglie, tovaglioli, biancheria da letto, abiti da bambina
+- label: La specialità
+  value: Lo smock, ricamo sulle arricciature
+- label: Dove vederlo
+  value: Tana, Antsirabe, Hell-Ville a Nosy Be
+- label: Il tempo
+  value: Da tre settimane a un mese per una grande tovaglia
+sections:
+- heading: Un lavoro di pazienza
+  paragraphs:
+  - Le ricamatrici lavorano con l'ago, punto dopo punto. Si ritrovano punti ereditati dall'epoca coloniale, come il punto Richelieu, insieme a motivi malgasci e influenze dell'oceano Indiano. A Hell-Ville, le ricamatrici dicono di impiegare da tre settimane a un mese per una tovaglia.
+  - 'Il Madagascar è noto anche per lo smock: si arriccia prima il tessuto in file perfettamente allineate, poi si ricama sopra. È la tecnica degli abitini ricamati per bambini.'
+- heading: Dove comprare
+  paragraphs:
+  - A Tana, i mercati artigianali propongono tovaglie, tovaglioli e abiti. A Nosy Be, le ricamatrici di Hell-Ville vendono in disparte rispetto al mercato, spesso sedute a terra con il loro lavoro. Ad Antsirabe, diversi laboratori uniscono ricamo e altri mestieri.
+  bullets:
+  - 'Girate il pezzo: un bel rovescio è pulito e regolare'
+  - Verificate che i fili colorati non abbiano stinto
+  - Chiedete la composizione del tessuto, cotone o sintetico
+  - Per un ordine su misura, calcolate diverse settimane
+tips:
+- kind: bonplan
+  text: 'Comprate direttamente dalle ricamatrici: vedete il lavoro in corso, potete scegliere i colori e il denaro va a chi ha ricamato.'
+- kind: avoid
+  text: Lavare una tovaglia ricamata ad alta temperatura appena tornati. Un primo lavaggio a freddo evita che i colori stingano.
+faq:
+- q: Che cos'è lo smock?
+  a: Un ricamo eseguito su un tessuto arricciato. Si arriccia prima il tessuto, poi si ricamano i motivi sopra. È una specialità malgascia, usata soprattutto per gli abiti da bambina.
+- q: Quanto tempo serve per ricamare una tovaglia?
+  a: Per una grande tovaglia ricamata a mano, le ricamatrici di Hell-Ville parlano di tre settimane a un mese.
+- q: Dove comprare biancheria ricamata in Madagascar?
+  a: Nei mercati artigianali di Tana, dalle ricamatrici di Hell-Ville a Nosy Be e nei laboratori di Antsirabe.
+sources:
+- name: 'Mayotte Hebdo: le ricamatrici di Hell-Ville'
+  url: https://www.mayottehebdo.com/?p=69617
+- name: 'Copeps: artigianato del Madagascar, gli smock'
+  url: https://copeps.fr/actualites/hautex-artisanat-de-madagascar/
+related:
+- artisanat/soie
+- destinations/nosy-be
+- destinations/antananarivo
+- preparer/souvenirs
