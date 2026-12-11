@@ -1,0 +1,62 @@
+template: article
+name: Viajar siendo mujer
+title: 'Viajar a Madagascar siendo mujer: seguridad, ropa y buenos hábitos'
+description: 'Consejos para las mujeres que viajan a Madagascar, solas o con amigas: seguridad, ropa, comentarios en la calle, elección del guía y del alojamiento, transportes.'
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: Muchas mujeres viajan a Madagascar, solas o con amigas, sin dificultades especiales. Las precauciones son sobre todo las de cualquier viajero, a las que se suman algunos hábitos sencillos para estar más tranquila.
+facts_title: Lo esencial
+facts:
+- label: El principal riesgo
+  value: El robo, como para todos los viajeros
+- label: De noche
+  value: No caminar sola por la ciudad, no viajar por carretera
+- label: Ropa
+  value: Hombros y rodillas cubiertos fuera de la playa
+- label: Lo más tranquilizador
+  value: Un conductor-guía recomendado por una agencia
+sections:
+- heading: Lo que hay que saber
+  photo: img/marche-parasols
+  caption: Una calle de mercado con sombrillas. De día, los barrios animados se visitan sin problema.
+  paragraphs:
+  - Madagascar no es un destino peligroso en conjunto. Los riesgos más comunes son los carteristas y las agresiones nocturnas, que afectan a hombres y mujeres. Una mujer sola atrae en cambio más miradas, preguntas y a veces insinuaciones insistentes.
+  - A menudo la llamarán vazaha, la palabra que designa a los extranjeros. No es un insulto. Un no tranquilo y firme suele bastar para cortar una conversación que no le gusta.
+- heading: Ropa y comportamiento
+  paragraphs:
+  - En las playas turísticas, el bañador y el pantalón corto no plantean problema. En la ciudad, en los pueblos y en las ceremonias, una ropa que cubra hombros y rodillas evita miradas insistentes y muestra respeto. El topless choca en muchos lugares.
+- heading: Transportes, guías y alojamiento
+  paragraphs:
+  - 'Un conductor-guía recomendado por una agencia seria es la forma más cómoda de viajar. Si prefiere que le acompañe una mujer, pregunte a la agencia: no siempre es posible, pero algunas pueden proponerlo.'
+  - En los taxi-brousse, elija compañías conocidas y viaje de día. Escoja hoteles con recepción y una habitación que cierre bien, y deje su itinerario a un allegado.
+  bullets:
+  - No vuelva sola a pie por la noche, aunque sea una distancia corta
+  - Mantenga su vaso a la vista en los bares
+  - No diga a desconocidos dónde duerme
+  - Lleve encima el número de su hotel y de su agencia
+tips:
+- kind: bonplan
+  text: Para un primer viaje sola, combine un conductor-guía en carretera con unos días más libres en lugares tranquilos como Sainte-Marie o Nosy Be.
+- kind: avoid
+  text: Aceptar que un desconocido la acompañe por la noche, aunque haya sido encantador todo el día.
+faq:
+- q: ¿Puede una mujer viajar sola a Madagascar?
+  a: Sí, muchas lo hacen. Siga las mismas reglas que todos los viajeros, sobre todo no salir a pie de noche, y elija un conductor-guía recomendado.
+- q: ¿Cómo vestirse en Madagascar siendo mujer?
+  a: En la ciudad y en los pueblos, cubra hombros y rodillas. En las playas turísticas, el bañador es lo normal.
+- q: ¿Se puede pedir una guía mujer?
+  a: Siempre se puede pedir a la agencia. No está garantizado, pero algunas pueden proponer una acompañante.
+sources:
+- name: 'Diplomacia belga: seguridad general en Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/securite-generale-madagascar
+- name: 'France Diplomatie: consejos a los viajeros para Madagascar'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+related:
+- preparer/voyager-seul
+- preparer/securite
+- preparer/s-habiller
+- preparer/chauffeur-guide

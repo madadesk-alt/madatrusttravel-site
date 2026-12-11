@@ -1,0 +1,66 @@
+template: article
+name: Días festivos y horarios
+title: 'Días festivos y horarios en Madagascar: bancos, tiendas y administraciones'
+description: 'Los días festivos en Madagascar, la fiesta del 26 de junio, los horarios de bancos y tiendas, la pausa del mediodía y el domingo: lo que hay que saber para organizar el viaje.'
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: 'Algunos días al año, Madagascar se detiene: bancos, administraciones y muchos comercios cierran. El resto del tiempo, los horarios siguen un ritmo madrugador, con una larga pausa a mediodía. Conviene saberlo para sacar dinero o hacer un trámite.'
+facts_title: Lo esencial
+facts:
+- label: Fiesta nacional
+  value: El 26 de junio, día de la independencia
+- label: Número de festivos
+  value: Una docena al año, fijados cada año por decreto
+- label: Pausa del mediodía
+  value: A menudo de 12 a 14 h
+- label: El domingo
+  value: Muchos comercios cerrados, sobre todo por la tarde
+sections:
+- heading: Los días festivos
+  paragraphs:
+  - 'La lista oficial la publica cada año el gobierno. Las fechas de las fiestas musulmanas se confirman en el último momento. Suelen ser:'
+  bullets:
+  - '1 de enero: Año Nuevo'
+  - '8 de marzo: Día Internacional de la Mujer'
+  - '29 de marzo: conmemoración de la insurrección de 1947'
+  - Lunes de Pascua, Ascensión y lunes de Pentecostés
+  - '1 de mayo: Día del Trabajo'
+  - '26 de junio: Día de la Independencia'
+  - '15 de agosto: Asunción'
+  - '1 de noviembre: Todos los Santos'
+  - '25 de diciembre: Navidad'
+  - Las fiestas musulmanas, en fechas confirmadas cada año
+- heading: El 26 de junio y los puentes
+  photo: img/marche-parasols
+  caption: Los mercados suelen seguir abiertos cuando cierran las oficinas.
+  paragraphs:
+  - El Día de la Independencia es la mayor fiesta del año, con desfiles, fuegos artificiales y farolillos los días previos. Los transportes van llenos y los hoteles de los destinos cercanos a Tana se llenan. Cuando un festivo cae en viernes o lunes, muchos malgaches se van de puente.
+- heading: Los horarios del día a día
+  paragraphs:
+  - Los días empiezan temprano. Bancos y administraciones abren en general de lunes a viernes, por la mañana y por la tarde, con una pausa a mediodía. Muchas tiendas también cierran a mediodía y el domingo por la tarde. Los mercados se animan desde el amanecer. Los cajeros funcionan los festivos, pero pueden quedarse vacíos al final del fin de semana.
+tips:
+- kind: bonplan
+  text: 'Saque dinero la víspera de un puente o de un festivo: los cajeros de las pequeñas ciudades se vacían rápido.'
+- kind: avoid
+  text: Prever un trámite en el banco o la administración un viernes por la tarde o a mediodía.
+faq:
+- q: ¿Cuáles son los días festivos en Madagascar?
+  a: Los principales son el 1 de enero, el 8 de marzo, el 29 de marzo, el lunes de Pascua, el 1 de mayo, la Ascensión, el lunes de Pentecostés, el 26 de junio, el 15 de agosto, el 1 de noviembre y el 25 de diciembre, más las fiestas musulmanas.
+- q: ¿Cuál es la fiesta nacional de Madagascar?
+  a: El 26 de junio, Día de la Independencia, obtenida en 1960.
+- q: ¿Abren las tiendas el domingo?
+  a: Algunas por la mañana, sobre todo en las ciudades. Muchas cierran el domingo por la tarde.
+sources:
+- name: 'AllAfrica: los días festivos de 2026 en Madagascar'
+  url: https://fr.allafrica.com/stories/202601090139.html
+- name: 'Public Holidays Africa: días festivos en Madagascar'
+  url: https://publicholidays.africa/?p=4334
+related:
+- culture/fetes
+- preparer/argent
+- preparer/meilleure-saison
+- preparer/juillet-aout

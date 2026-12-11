@@ -1,0 +1,64 @@
+template: article
+name: Barcos y travesías
+title: 'Barcos y travesías en Madagascar: Nosy Be, Sainte-Marie y las islas'
+description: 'Tomar el barco en Madagascar: de Ankify a Nosy Be, de Soanierana-Ivongo a Sainte-Marie, piraguas hacia los islotes. Horarios, estado del mar, seguridad y buenos hábitos.'
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: Para llegar a Nosy Be o Sainte-Marie sin avión hay que cruzar en barco. Son trayectos cortos que suelen ir bien, pero el mar decide el horario y el nivel de seguridad varía mucho de un barco a otro.
+facts_title: Lo esencial
+facts:
+- label: De Ankify a Nosy Be
+  value: Lancha rápida, unos 30 a 45 minutos
+- label: De Soanierana-Ivongo a Sainte-Marie
+  value: Alrededor de una hora con las compañías establecidas
+- label: Mejor momento
+  value: Por la mañana, antes de que suba el viento
+- label: Exija
+  value: Un chaleco salvavidas por pasajero
+sections:
+- heading: De Ankify a Nosy Be
+  photo: destinations/nosy-be
+  caption: El archipiélago de Nosy Be, a menos de una hora en barco desde Ankify.
+  paragraphs:
+  - 'El puerto de Ankify, a unos veinte kilómetros de Ambanja, es el punto de salida habitual hacia Nosy Be. Las lanchas rápidas, llamadas aquí coques, no tienen horario fijo: salen en cuanto se llenan. También hay barcos más lentos y baratos, que tardan entre hora y media y dos horas.'
+  - 'Llegue por la mañana. Por la tarde el viento suele subir y la travesía se vuelve mucho más movida, con menos salidas. Vigile su equipaje al embarcar: el puerto es muy animado y se han señalado robos.'
+- heading: De Soanierana-Ivongo a Sainte-Marie
+  photo: destinations/sainte-marie
+  caption: La costa este, desde donde salen los barcos a Sainte-Marie, en Soanierana-Ivongo.
+  paragraphs:
+  - La mayoría de los viajeros que van a Sainte-Marie por mar salen de Soanierana-Ivongo, al norte de Tamatave. Algunas compañías establecidas venden la carretera desde Tamatave y la travesía en una sola reserva. Antes de embarcar, a menudo hay que registrarse ante la compañía, la gendarmería y el puerto.
+  - 'Esta travesía puede ser movida. Cuando el mar está demasiado fuerte, se cancelan las salidas, a veces durante varios días, sobre todo en la temporada de alisios y de ciclones. Barcos de madera sobrecargados han naufragado frente a Sainte-Marie: elija una compañía reconocida, aunque cueste más.'
+- heading: Piraguas y barcas pequeñas
+  paragraphs:
+  - Para Nosy Komba, Nosy Tanikely, la isla de las Nattes o las excursiones en el mar se toman barcas a motor o piraguas. Las autoridades belgas recuerdan que muchos barcos están en mal estado y sin equipo de seguridad, y desaconsejan firmemente navegar de noche.
+  bullets:
+  - Pida un chaleco salvavidas antes de subir, y póngaselo
+  - Rechace un barco visiblemente sobrecargado
+  - Guarde el teléfono y los papeles en una bolsa estanca
+  - Renuncie si la tripulación duda por el estado del mar
+tips:
+- kind: bonplan
+  text: 'Para Sainte-Marie, reserve la carretera y el barco con la misma compañía desde Tamatave: el traslado está organizado y no se queda solo en el puerto si el mar anula la salida.'
+- kind: avoid
+  text: Prever una travesía la tarde antes de su vuelo de regreso. Basta una salida cancelada por mal tiempo para perder el avión.
+faq:
+- q: ¿Cuánto dura la travesía de Ankify a Nosy Be?
+  a: Unos 30 a 45 minutos en lancha rápida, entre hora y media y dos horas en los barcos lentos.
+- q: ¿Es peligrosa la travesía a Sainte-Marie?
+  a: Con una compañía reconocida y un mar razonable, suele ir bien. Los accidentes graves han afectado sobre todo a barcos de madera sobrecargados. Evítelos y acepte aplazar si el mar está fuerte.
+- q: ¿Hay que reservar el barco con antelación?
+  a: 'Para Nosy Be no hace falta: las lanchas salen cuando se llenan. Para Sainte-Marie es más seguro reservar, sobre todo en julio y agosto.'
+sources:
+- name: 'Diplomacia belga: transporte en Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/transport-madagascar
+- name: 'L''Express de Madagascar: naufragio frente a Sainte-Marie (2021)'
+  url: https://lexpress.mg/21/12/2021/soanierana-ivongo-plusieurs-morts-dans-un-naufrage/
+related:
+- destinations/nosy-be
+- destinations/sainte-marie
+- preparer/transports
+- preparer/baignade

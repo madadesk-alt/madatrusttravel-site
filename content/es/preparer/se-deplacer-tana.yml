@@ -1,0 +1,62 @@
+template: article
+name: Moverse por Tana
+title: 'Moverse por Antananarivo: taxis, aplicaciones, taxi-be y tren urbano'
+description: 'Cómo circular por Antananarivo: taxis a negociar, aplicaciones de VTC, taxi-be, tren urbano, atascos y precauciones por la noche.'
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: Antananarivo es una ciudad de colinas, escaleras y atascos. Se circula sobre todo en taxi y, desde hace poco, con aplicaciones. Unas cuantas referencias evitan pagar de más o perder media jornada en el tráfico.
+facts_title: Lo esencial
+facts:
+- label: Lo más sencillo
+  value: Taxi o aplicación, con el precio fijado antes de salir
+- label: De noche
+  value: Siempre en coche, nunca a pie
+- label: Atascos
+  value: Sobre todo por la mañana y al final de la tarde
+- label: Conviene saber
+  value: Los taxis de la calle suelen doblar el precio de noche
+sections:
+- heading: Los taxis
+  photo: destinations/antananarivo
+  caption: El palacio de la Reina domina Antananarivo, una ciudad construida sobre colinas.
+  paragraphs:
+  - Los taxis de Tana no tienen taxímetro. Acuerde el precio antes de subir y pregunte en su hotel cuánto cuesta normalmente el trayecto. De noche, muchos conductores doblan la tarifa.
+  - En el aeropuerto de Ivato, tome un taxi en la parada oficial, delante de llegadas, o pida que le recoja su hotel. Evite a los conductores que le abordan dentro de la terminal.
+- heading: Aplicaciones y nuevos transportes
+  paragraphs:
+  - Las aplicaciones de VTC se extienden. Yango Ride lanzó su servicio en Tana el 11 de noviembre de 2026, en coche y en moto, y otras aplicaciones locales también ofrecen trayectos. El precio se anuncia antes de salir y no cambia de noche.
+  - Un tren urbano une Soarano y Ambohimanambola desde diciembre de 2025, con algunos viajes de ida y vuelta por la mañana y por la tarde. Sirve sobre todo a los habitantes, pero evita los atascos si su trayecto coincide con la línea.
+- heading: Taxi-be, a pie y precauciones
+  paragraphs:
+  - Los taxi-be, minibuses colectivos, casi no cuestan nada, pero van abarrotados y son difíciles de seguir sin conocer la ciudad. Los carteristas son frecuentes en ellos. De día, el centro se visita bien a pie, sobre todo Analakely y la ciudad alta, con buen calzado para las escaleras.
+  bullets:
+  - Por la noche, desplácese en coche, aunque sean unos cientos de metros
+  - Lleve el teléfono guardado en la calle
+  - Calcule tiempo de sobra para llegar al aeropuerto en hora punta
+  - Tenga billetes pequeños para pagar el taxi
+tips:
+- kind: bonplan
+  text: Para un día de visitas, negocie un taxi por media jornada o por el día entero. Suele salir más barato y más sencillo que varias carreras sueltas.
+- kind: avoid
+  text: Ir a Ivato al final de la tarde en un día laborable sin margen. Los atascos pueden convertir cuarenta minutos en dos horas.
+faq:
+- q: ¿Cuánto cuesta un taxi en Tana?
+  a: El precio se negocia y depende de la distancia, la hora y el tráfico. Pregunte en su hotel la tarifa habitual antes de salir.
+- q: ¿Se puede pedir un viaje con una aplicación en Tana?
+  a: Sí. Funcionan varias aplicaciones de VTC, entre ellas Yango Ride desde noviembre de 2026, con el precio anunciado antes de salir.
+- q: ¿Se puede caminar por Tana?
+  a: Sí de día, en el centro y la ciudad alta, vigilando sus cosas. Por la noche, tome un coche.
+sources:
+- name: 'Newsmada: llegada de Yango Ride a Antananarivo'
+  url: https://newsmada.com/?p=205168
+- name: 'L''Express de Madagascar: el transporte urbano se digitaliza'
+  url: https://www.lexpress.mg/2025/04/mobilite-le-transport-urbain-lheure-de.html
+related:
+- destinations/antananarivo
+- preparer/aeroport-ivato
+- preparer/derniere-nuit-tana
+- preparer/securite

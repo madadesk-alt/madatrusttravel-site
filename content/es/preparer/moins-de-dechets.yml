@@ -1,0 +1,62 @@
+template: article
+name: Viajar con menos residuos
+title: 'Viajar a Madagascar con menos residuos: plástico, agua y gestos sencillos'
+description: 'Cómo reducir sus residuos al viajar a Madagascar: prohibición de las bolsas de plástico, agua sin botellas, pilas, envases y gestos sencillos en los parques.'
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: Madagascar tiene pocos medios para recoger y tratar sus residuos, y el plástico suele acabar en la naturaleza o quemado. Un viajero produce mucho en pocas semanas, sobre todo botellas de agua. Unos pocos hábitos bastan para reducir una gran parte.
+facts_title: Lo esencial
+facts:
+- label: Bolsas de plástico
+  value: Prohibidas por debajo de 50 micras desde 2015, aún frecuentes
+- label: El mayor residuo
+  value: Las botellas de agua
+- label: La solución
+  value: Cantimplora con filtro o pastillas
+- label: Para llevarse a casa
+  value: Pilas, baterías y medicamentos
+sections:
+- heading: El problema
+  photo: img/marche-legumes
+  caption: Un puesto de mercado. Con una bolsa de tela, se va sin plástico.
+  paragraphs:
+  - El país genera hasta 240 000 toneladas de residuos plásticos al año. Las bolsas finas están prohibidas desde 2015, pero la prohibición apenas se aplica y se ven por todas partes. Fuera de las grandes ciudades, a menudo no hay ni recogida ni reciclaje.
+- heading: Agua sin botellas
+  paragraphs:
+  - 'El agua del grifo no es potable. En lugar de comprar varias botellas al día, lleve una cantimplora con filtro o pastillas potabilizadoras. Muchos hoteles y lodges también rellenan las cantimploras con agua filtrada: pregunte.'
+  - Si compra agua, prefiera las garrafas grandes de cinco litros a las botellas pequeñas, y déjeselas a su conductor o al hotel, que las reutilizarán.
+- heading: Gestos sencillos
+  paragraphs:
+  - Estos hábitos casi no cuestan nada y reducen mucho lo que deja atrás.
+  bullets:
+  - Una bolsa de tela para el mercado y las compras
+  - Rechazar pajitas y bolsitas cuando se las ofrecen
+  - Llevarse a casa pilas, baterías y medicamentos empezados
+  - En los parques y las playas, irse con todos sus residuos
+  - Elegir productos locales a granel en vez de envasados
+tips:
+- kind: bonplan
+  text: 'Compre una cesta o una bolsa de rafia en el mercado los primeros días: sustituye las bolsas de plástico y es un buen recuerdo.'
+- kind: avoid
+  text: Dejar pilas o baterías usadas en una papelera del hotel. Acabarán quemadas o en la naturaleza.
+faq:
+- q: ¿Están prohibidas las bolsas de plástico en Madagascar?
+  a: Sí, las bolsas finas de 50 micras o menos están prohibidas desde 2015, pero la prohibición aún se aplica mal.
+- q: ¿Se puede beber agua del grifo en Madagascar?
+  a: No. Use una cantimplora con filtro, pastillas potabilizadoras o agua en garrafa.
+- q: ¿Qué hacer con los residuos en un parque nacional?
+  a: Llevárselos hasta una ciudad donde se recojan, o entregárselos a su guía si se lo propone.
+sources:
+- name: 'FAOLEX: decreto n.º 2017-010 que prohíbe las bolsas de plástico'
+  url: https://leap.unep.org/en/countries/mg/national-legislation/decret-ndeg-2017-010-du-03-janvier-2017-portant-interdiction-de
+- name: 'AllAfrica: contaminación y residuos plásticos en Madagascar (2026)'
+  url: https://fr.allafrica.com/stories/202610100042.html
+related:
+- preparer/deforestation
+- preparer/sante
+- preparer/valise
+- preparer/souvenirs
