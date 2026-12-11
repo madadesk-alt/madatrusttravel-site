@@ -1,0 +1,82 @@
+template: article
+name: Die Highlights
+title: 'Madagaskars Highlights: was man bei der ersten Reise sehen sollte'
+description: 'Baobab-Allee, Tsingy de Bemaraha, Isalo, Andasibe, die RN7, Nosy Be, Sainte-Marie: Madagaskars bekannteste Orte, die passende Reisezeit für jeden und wie man sie kombiniert.'
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+intro: 'Madagaskar ist riesig und die Straßen sind langsam: Niemand sieht auf einer Reise alles. Hier sind die Orte, die die meisten Reisenden ganz oben auf ihre Liste setzen, jeweils mit der passenden Jahreszeit. Wählen Sie drei oder vier, die zusammenpassen, statt allen hinterherzujagen.'
+facts_title: Das Wichtigste
+facts:
+- label: Das berühmteste Motiv
+  value: Die Baobab-Allee bei Morondava
+- label: Am einfachsten für Lemuren
+  value: Andasibe, wenige Stunden von Tana
+- label: Der große Klassiker
+  value: Die RN7, vom Hochland bis zum Isalo
+- label: Für das Meer
+  value: Nosy Be, Sainte-Marie, Ifaty und Anakao
+sections:
+- heading: Die Baobab-Allee und die Tsingy de Bemaraha
+  photo: destinations/morondava
+  caption: Ein Geländewagen auf der Piste der Baobab-Allee bei Morondava.
+  paragraphs:
+  - Die Baobab-Allee bei Morondava ist wohl das bekannteste Bild des Landes. Man kommt zum Sonnenuntergang, und im nahen Kirindy-Wald sieht man Lemuren und manchmal die Fossa.
+  - 'Weiter nördlich liegen die Tsingy de Bemaraha, Wälder aus Kalksteinnadeln und UNESCO-Weltnaturerbe. Man erkundet sie über Stege und Leitern. Die Anfahrt führt über lange Pisten, und der Park schließt in der Regel während der Regenzeit: Heben Sie sich den Westen für die Trockenzeit auf.'
+- heading: Die RN7 und der Isalo-Nationalpark
+  photo: destinations/isalo
+  caption: Das Fenster des Isalo, ein Sandsteinbogen in der Abenddämmerung, an der RN7.
+  paragraphs:
+  - 'Die Nationalstraße 7 führt von Tana nach Süden und vereint viele Highlights auf einer Route: die Reisterrassen des Hochlands, das Kunsthandwerk von Antsirabe und Ambositra, den Regenwald von Ranomafana, dann die Schluchten und Naturbecken des Isalo. Sie endet an der Küste, in Ifaty oder Anakao.'
+  - 'Für eine erste Reise ist das die einfachste Route: Die Straße ist asphaltiert, die Etappen sind gut eingespielt.'
+- heading: Andasibe und die Wälder des Ostens
+  photo: destinations/andasibe
+  caption: Ein Indri mit seinem Jungen im Wald von Andasibe.
+  paragraphs:
+  - Andasibe ist der Park, den man von der Hauptstadt am leichtesten erreicht. Man hört den Ruf des Indri, des größten Lemuren, und Nachtwanderungen zeigen Chamäleons und Frösche. Zwei Nächte genügen.
+  - 'Die Regenwälder des Ostens, darunter Ranomafana, Masoala und Marojejy, gehören zu einem Weltnaturerbe. Masoala und Marojejy sind großartig, aber abgelegener: Sie passen besser zu einer zweiten Reise.'
+- heading: Der Norden, Nosy Be und Sainte-Marie
+  photo: destinations/sainte-marie
+  caption: Strand, Einbaum und Kokospalmen an der Ostküste, wo Sainte-Marie liegt.
+  paragraphs:
+  - Nosy Be und die Nachbarinseln sind das bekannteste Badeziel, mit Bootsausflügen nach Nosy Iranja oder Nosy Tanikely. Auf der Hauptinsel bietet der Norden zusätzlich die Bucht von Diego-Suarez, das Smaragdmeer, die Montagne d'Ambre und die Tsingy des Ankarana.
+  - Sainte-Marie an der Ostküste ist ruhiger. Von Juli bis September kommen Buckelwale zur Fortpflanzung hierher, und es ist einer der besten Orte im Land, um sie zu beobachten.
+- heading: Wie man diese Orte kombiniert
+  paragraphs:
+  - Für zwei Wochen ist die RN7 mit Andasibe oder der Westen mit den Tsingy eine gute Basis, danach ein paar Tage am Meer. Der Norden und Nosy Be lassen sich gut verbinden, brauchen aber einen Inlandsflug, wenn sie zur RN7 dazukommen.
+  bullets:
+  - 'Zwei Wochen, klassisch: Andasibe, RN7 bis zum Isalo, dann Ifaty oder Anakao'
+  - 'Zwei Wochen, Westen: Morondava, Kirindy, Tsingy de Bemaraha, dann Nosy Be per Flug'
+  - 'Zehn Tage, Norden: Diego-Suarez, Ankarana, Montagne d''Ambre, dann Nosy Be'
+  - 'Drei Wochen: RN7 und Westen oder RN7 und Norden, mit Inlandsflügen'
+tips:
+- kind: bonplan
+  text: 'Kommen Sie eine Stunde vor Sonnenuntergang zur Baobab-Allee: Das Licht ist schöner, und Sie finden einen guten Platz vor dem Andrang.'
+- kind: avoid
+  text: Westen, Norden und RN7 in eine zweiwöchige Reise packen. Sie würden die meiste Zeit auf der Straße oder an Flughäfen verbringen.
+faq:
+- q: Was sollte man in Madagaskar nicht verpassen?
+  a: Am gefragtesten sind die Baobab-Allee, die Tsingy de Bemaraha, der Isalo, Andasibe, die RN7, Nosy Be und Sainte-Marie. Wählen Sie einige, die gut zusammenpassen, statt alle auf einmal.
+- q: Kann man Baobabs und Tsingy auf einer Reise sehen?
+  a: Ja, beide liegen in derselben Region, im Westen. Rechnen Sie mit mindestens fünf oder sechs Tagen ab Morondava, in der Trockenzeit.
+- q: Wie viele Tage braucht man für das Wichtigste?
+  a: In zwei Wochen sieht man eine große Region und etwas Küste. In drei Wochen lassen sich zwei kombinieren, mit Inlandsflügen.
+- q: Welches Highlight wählt man bei wenig Zeit?
+  a: Andasibe, wenige Autostunden von Tana, ist für einen kurzen Aufenthalt die beste Wahl, um Lemuren zu sehen.
+sources:
+- name: 'UNESCO: Strenges Naturreservat Tsingy de Bemaraha'
+  url: https://whc.unesco.org/fr/list/494/
+- name: 'UNESCO: Regenwälder von Atsinanana'
+  url: https://whc.unesco.org/fr/list/1257/
+related:
+- preparer/quelle-region
+- preparer/combien-de-jours
+- destinations/morondava
+- destinations/tsingy-de-bemaraha
+- destinations/isalo
+- destinations/andasibe
+- destinations/nosy-be
+- destinations/sainte-marie
