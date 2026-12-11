@@ -1,0 +1,62 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Moto, quad o bicicletta
+title: Viaggiare in Madagascar in moto, in quad o in bicicletta
+description: 'Noleggiare una moto o un quad in Madagascar, viaggiare in bici: patente, stato delle strade, sicurezza, regioni consigliate e precauzioni per partire su due ruote.'
+intro: Le strade del Madagascar scoraggiano molti viaggiatori. Fanno però la gioia di chi ama le piste. In moto, in quad o in bici si passa dove le auto faticano e si attraversano villaggi lontani dai circuiti. A patto di prepararsi bene.
+facts_title: L'essenziale
+facts:
+- label: Patente
+  value: Quella del vostro paese, con un permesso internazionale
+- label: Noleggio
+  value: Soprattutto a Nosy Be, Diego e Tana
+- label: Il mezzo giusto
+  value: Una piccola moto da enduro, sui 125-250 cc
+- label: Pericolo principale
+  value: Lo stato delle strade e il traffico
+sections:
+- heading: In moto o in quad
+  photo: preparer/securite
+  caption: Una strada bagnata attraversa un villaggio circondato dal verde.
+  paragraphs:
+  - Il noleggio di moto, scooter e quad si trova soprattutto a Nosy Be, Diego-Suarez e Antananarivo. Alcune agenzie organizzano anche raid guidati di più giorni, con veicolo di assistenza.
+  - 'La patente del vostro paese è in genere accettata per un soggiorno breve, ma portate un permesso internazionale: evita discussioni ai posti di blocco. I noleggiatori chiedono spesso una cauzione elevata, in contanti o con carta.'
+- heading: Lo stato delle strade
+  paragraphs:
+  - Le strade nazionali asfaltate, come la RN7, sono in condizioni molto variabili. Il resto della rete è fatto di piste di terra, sabbia o laterite, che diventano fango nella stagione delle piogge. Una moto leggera passa meglio di una grossa stradale.
+  - 'I distributori sono rari fuori dalle città: fate il pieno a ogni occasione. Evitate di guidare di notte: pedoni, carretti di zebù e veicoli senza luci sono difficili da vedere.'
+  bullets:
+  - Casco, guanti e abiti coprenti
+  - Camera d'aria di ricambio e kit di riparazione
+  - Mappa offline sul telefono
+  - Copia della patente e dei documenti del veicolo
+- heading: In bicicletta
+  paragraphs:
+  - 'Alcuni viaggiatori attraversano il paese in bici, spesso per gli altopiani e la RN7. Le salite sono lunghe, il caldo forte sulle coste e i ricambi difficili da trovare: partite con una bici robusta e il necessario per ripararla.'
+  - I taxi-brousse possono caricare una bici sul tetto per saltare una tappa. Sul posto, noleggiare una mountain bike per un giorno, ad Antsirabe o a Nosy Be per esempio, è un buon modo per scoprire una regione.
+tips:
+- kind: bonplan
+  text: 'Cominciate con una giornata in quad o in moto a Nosy Be: le distanze sono brevi e l''isola si gira facilmente.'
+- kind: avoid
+  text: Guidare di notte o senza un'assicurazione che copra le due ruote.
+faq:
+- q: Serve un permesso internazionale per guidare in Madagascar?
+  a: La patente del vostro paese è spesso accettata per un soggiorno breve, ma il permesso internazionale è consigliato e a volte richiesto dai noleggiatori.
+- q: Dove noleggiare una moto in Madagascar?
+  a: Soprattutto a Nosy Be, Diego-Suarez e Antananarivo. Altrove l'offerta è scarsa.
+- q: Si può attraversare il Madagascar in bici?
+  a: 'Sì, ma è impegnativo: strade rovinate, lunghe salite e pochi ricambi. Bisogna essere autonomi per le riparazioni.'
+sources:
+- name: 'Diplomazia belga: informazioni pratiche sul Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/informations-pratiques-pour-madagascar
+- name: 'Nosy Be Tourisme: raid motorizzati'
+  url: https://nosybe-tourisme.com/en/what-to-do/motorizedraid/
+related:
+- preparer/location-voiture
+- preparer/securite
+- preparer/temps-de-trajet

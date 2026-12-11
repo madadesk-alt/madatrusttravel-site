@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Immersioni e snorkeling
+title: 'Immersioni e snorkeling in Madagascar: i posti migliori e la stagione giusta'
+description: 'Dove fare immersioni e snorkeling in Madagascar: Nosy Be e le sue isole, Ifaty e Anakao nel sud-ovest, Sainte-Marie a est. Stagioni, visibilità e consigli per scegliere bene.'
+intro: 'Il Madagascar ha quasi 5.000 km di coste, ma le immersioni si concentrano in tre regioni: l''arcipelago di Nosy Be a nord-ovest, la laguna di Ifaty e Anakao a sud-ovest e l''isola di Sainte-Marie a est. Ognuna ha la sua stagione e il suo stile.'
+facts_title: L'essenziale
+facts:
+- label: Periodo migliore
+  value: Da aprile a dicembre, mare più calmo
+- label: Da evitare
+  value: Da gennaio a marzo, piogge e cicloni
+- label: Costa più affidabile
+  value: 'La costa ovest: Nosy Be, Ifaty, Anakao'
+- label: Snorkeling facile
+  value: Nosy Tanikely, parco marino vicino a Nosy Be
+sections:
+- heading: Nosy Be e le sue isole
+  photo: destinations/nosy-tanikely
+  caption: Un labride maculato sulla barriera di Nosy Tanikely.
+  paragraphs:
+  - È la regione meglio attrezzata, con diversi centri immersioni ad Ambatoloaka e sulla costa ovest dell'isola. Le uscite raggiungono le isole vicine, e crociere di più giorni arrivano fino agli arcipelaghi delle Mitsio e delle Radama.
+  - 'Per lo snorkeling il riferimento è Nosy Tanikely, un piccolo parco marino a mezz''ora di barca: si vedono tartarughe e pesci di barriera senza lasciare l''acqua bassa. Da settembre a dicembre la baia attira anche gli squali balena.'
+- heading: Ifaty, Anakao e il sud-ovest
+  paragraphs:
+  - A nord di Tuléar, la laguna di Ifaty è protetta da una lunga barriera corallina. I centri di Mangily portano sub principianti ed esperti sulle pareti all'esterno della barriera.
+  - Più a sud, Anakao e l'isolotto di Nosy Ve offrono buoni punti per lo snorkeling dalla spiaggia o in piroga. La regione è secca e soleggiata gran parte dell'anno, il che aiuta la visibilità.
+- heading: Sainte-Marie e la costa est
+  paragraphs:
+  - 'Sainte-Marie ha barriere coralline, qualche relitto e centri immersioni ad Ambodifotatra. Il tempo è più capriccioso: piove molto, soprattutto da gennaio a maggio, e il mare può restare mosso.'
+  - Ci si viene soprattutto per le megattere, da luglio a settembre. Se le immersioni sono la vostra priorità, la costa ovest è più sicura.
+  bullets:
+  - Portate il logbook e il certificato medico se lo avete.
+  - Controllate lo stato dell'attrezzatura e la presenza di ossigeno a bordo.
+  - Non toccate né il corallo né le tartarughe, e non date da mangiare ai pesci.
+tips:
+- kind: bonplan
+  text: 'Per un primo approccio basta un''uscita di snorkeling a Nosy Tanikely o a Nosy Ve: acqua bassa, poca spesa e tanti pesci.'
+- kind: avoid
+  text: 'Immergersi da gennaio a marzo: la visibilità cala con le piogge e i cicloni possono annullare le uscite.'
+faq:
+- q: Qual è la stagione migliore per le immersioni in Madagascar?
+  a: In generale da aprile a dicembre, quando il mare è più calmo e l'acqua più limpida. La costa ovest, da Nosy Be ad Anakao, offre le condizioni più regolari.
+- q: Si può fare il battesimo subacqueo in Madagascar?
+  a: Sì. I centri di Nosy Be, Ifaty e Sainte-Marie propongono battesimi e corsi. Scegliete un centro affiliato a un'organizzazione riconosciuta.
+- q: Dove fare snorkeling senza barca?
+  a: Dalla spiaggia ad Anakao e in alcune zone della laguna di Ifaty. Per Nosy Tanikely e Nosy Ve serve una breve traversata in barca o in piroga.
+sources:
+- name: 'PADI: immersioni in Madagascar'
+  url: https://www.padi.com/fr/diving-in/madagascar/
+- name: 'Partir Où: quando fare immersioni in Madagascar'
+  url: https://www.partirou.com/quand/plonger/madagascar/
+related:
+- preparer/requins-baleines
+- destinations/nosy-tanikely
+- destinations/tulear-ifaty

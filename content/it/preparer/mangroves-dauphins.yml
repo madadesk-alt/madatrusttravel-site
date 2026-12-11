@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Mangrovie e delfini
+title: 'Mangrovie e delfini: uscite in mare in Madagascar fuori dalla stagione delle balene'
+description: 'Dove vedere i delfini ed esplorare le mangrovie in Madagascar fuori dalla stagione delle balene: Nosy Be, Nosy Iranja, Lokobe, Andavadoaka, Mahajanga. Consigli per uscite rispettose.'
+intro: 'Le megattere passano solo una parte dell''anno. Il resto del tempo, il mare e le mangrovie offrono altri incontri: delfini, tartarughe, razze, uccelli e pesci giovani.'
+facts_title: L'essenziale
+facts:
+- label: Delfini
+  value: Soprattutto intorno a Nosy Be e alle sue isole
+- label: Specie
+  value: Stenelle, tursiopi comuni e indopacifici
+- label: Mangrovie
+  value: Nord-ovest, ovest e sud-ovest
+- label: Stagione
+  value: Tutto l'anno, mare più calmo da aprile a dicembre
+sections:
+- heading: I delfini intorno a Nosy Be
+  photo: destinations/nosy-iranja
+  caption: La lingua di sabbia di Nosy Iranja con la bassa marea.
+  paragraphs:
+  - Le uscite in barca da Nosy Be incrociano spesso delfini, soprattutto sulla rotta per Nosy Iranja o Nosy Tanikely. Si vedono stenelle, che saltano ruotando su sé stesse, tursiopi e a volte altri cetacei.
+  - Alcuni operatori propongono di entrare in acqua vicino ai gruppi. È accettabile solo se la barca mantiene le distanze, spegne il motore e lascia che i delfini vengano o se ne vadano liberamente.
+- heading: Le mangrovie
+  paragraphs:
+  - Le mangrovie fiancheggiano gran parte della costa ovest. Fanno da nursery per pesci e granchi, proteggono la costa dalle tempeste e ospitano molti uccelli.
+  - 'Si scoprono in piroga: sulla rotta per Lokobe a Nosy Be, intorno ad Andavadoaka dove i villaggi vezo le proteggono, o vicino a Mahajanga e Morondava. Partite con l''alta marea, quando i canali sono navigabili, e di buon mattino per gli uccelli.'
+- heading: Un'uscita rispettosa
+  paragraphs:
+  - Le regole che valgono per le balene valgono anche per delfini e tartarughe. Evitano di stressarli e di ferirli con le eliche.
+  bullets:
+  - La barca si avvicina piano, di lato, mai di fronte.
+  - Niente inseguimenti né accerchiamenti di un gruppo.
+  - Pochi nuotatori in acqua alla volta.
+  - Non si tocca, non si dà da mangiare.
+tips:
+- kind: bonplan
+  text: 'Abbinate una mattinata in piroga nelle mangrovie a un pomeriggio di snorkeling: è spesso proposto a Nosy Be e nel sud-ovest.'
+- kind: avoid
+  text: Le barche che si lanciano verso i gruppi di delfini perché tutti si tuffino.
+faq:
+- q: Dove vedere i delfini in Madagascar?
+  a: Soprattutto intorno a Nosy Be e alle sue isole, durante le uscite verso Nosy Iranja o Nosy Tanikely.
+- q: Si può nuotare con i delfini?
+  a: Alcuni operatori lo propongono. È accettabile solo se la barca resta a distanza e lascia ai delfini la scelta di avvicinarsi.
+- q: Dove scoprire le mangrovie?
+  a: In piroga vicino a Lokobe a Nosy Be, intorno ad Andavadoaka, Mahajanga o Morondava.
+sources:
+- name: 'Reef and Rainforest: cetacei osservati intorno a Nosy Iranja'
+  url: https://reefandrainforest.co.uk/accommodation/bivouac-a-nosy-iranja
+- name: 'Wikipedia: le mangrovie del Madagascar'
+  url: https://en.wikipedia.org/wiki/Madagascar_mangroves
+related:
+- nature/baleines
+- destinations/lokobe
+- destinations/andavadoaka

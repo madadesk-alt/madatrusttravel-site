@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: 'Deforestazione: che fare?'
+title: 'Deforestazione in Madagascar: cosa può fare il viaggiatore'
+description: 'La deforestazione in Madagascar si vede dalla strada: colline bruciate, carbone di legna, foreste ridotte. Le cause, cosa dicono i numeri e i gesti utili per un viaggiatore.'
+intro: Lungo la strada, le colline spoglie, il fumo dei roghi e i sacchi di carbone sul bordo della RN7 colpiscono molti viaggiatori. La deforestazione è uno dei grandi problemi del Madagascar. Un turista non la risolverà, ma alcune scelte contano.
+facts_title: L'essenziale
+facts:
+- label: 2001-2023
+  value: Circa 4,9 milioni di ettari di copertura arborea persi, cioè il 29 %
+- label: Aree protette
+  value: Quasi metà della foresta originaria persa a fine 2023
+- label: Cause principali
+  value: Agricoltura taglia e brucia, carbone di legna, legni pregiati
+- label: Cosa aiuta
+  value: Pagare parchi, guide e progetti locali
+sections:
+- heading: Cosa si vede, e perché
+  photo: img/rizieres-collines
+  caption: Risaie a terrazze ai piedi delle colline, sugli altopiani.
+  paragraphs:
+  - Secondo i dati di Global Forest Watch, il Madagascar ha perso circa 4,9 milioni di ettari di copertura arborea tra il 2001 e il 2023, il 29 % della copertura del 2000. Persino le aree protette hanno perso quasi metà della foresta originaria, secondo un bilancio pubblicato nel 2024.
+  - 'Una causa importante è il tavy, l''agricoltura taglia e brucia: si disbosca e si brucia per piantare riso o manioca, poi la terra si impoverisce. Si aggiungono il carbone di legna, molto usato per cucinare, e il taglio illegale di legni pregiati come il palissandro e l''ebano.'
+- heading: Cause legate alla povertà
+  paragraphs:
+  - Per la maggior parte delle famiglie rurali la foresta fornisce un campo, legna e un reddito. Spesso non c'è un'alternativa semplice. Per questo i progetti che funzionano coinvolgono i villaggi nella protezione, con posti di lavoro, scuole o colture più sostenibili.
+  - Una parte degli ingressi dei parchi va alle comunità vicine. La vostra visita finanzia così posti di lavoro legati alla foresta.
+- heading: Cosa potete fare
+  paragraphs:
+  - I gesti utili sono semplici e passano soprattutto dalle vostre spese.
+  bullets:
+  - Visitate i parchi e pagate le guide delle associazioni locali.
+  - Dormite in lodge che impiegano gente del posto e proteggono una foresta.
+  - Non comprate oggetti in palissandro, ebano o legno non identificato.
+  - Sostenete un'associazione malgascia di riforestazione o conservazione di cui conoscete il lavoro.
+tips:
+- kind: bonplan
+  text: I parchi comunitari e le riserve gestite dai villaggi, come Anja vicino ad Ambalavao, mostrano come la protezione possa far vivere una comunità.
+- kind: avoid
+  text: 'Comprare oggetti in legno pregiato: il loro commercio alimenta il taglio illegale.'
+faq:
+- q: Il Madagascar sta ancora perdendo le sue foreste?
+  a: Sì. Tra il 2001 e il 2023 il paese ha perso circa il 29 % della copertura arborea, secondo Global Forest Watch.
+- q: Quali sono le cause della deforestazione in Madagascar?
+  a: Soprattutto l'agricoltura taglia e brucia, il carbone di legna e il taglio illegale di legni pregiati, su uno sfondo di povertà rurale.
+- q: Il turismo aiuta la foresta?
+  a: Può aiutare quando impiega gente del posto e finanzia le aree protette. Una parte degli ingressi dei parchi va alle comunità.
+sources:
+- name: 'Forest Trends: perdita di copertura arborea in Madagascar'
+  url: https://www.forest-trends.org/idat_countries/madagascar/
+- name: 'Global Forest Watch: monitoraggio delle foreste in Madagascar'
+  url: https://www.globalforestwatch.org/blog/forest-insights/tailoring-forest-monitoring-madagascar
+related:
+- preparer/volontariat
+- preparer/parcs-nationaux-tarifs
+- nature/especes-disparues

@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Riserve private e fattorie
+title: 'Riserve private e parchi faunistici in Madagascar: quali scegliere'
+description: 'Riserve private, fattorie di rettili e parchi faunistici in Madagascar: cosa si vede, le domande da porsi sul benessere animale e come scegliere.'
+intro: Tra un parco nazionale e l'altro, molti circuiti si fermano in una riserva privata o in una fattoria di rettili. Si vedono camaleonti da vicino, a volte lemuri abituati ai visitatori. Alcune di queste strutture fanno un lavoro serio, altre trattano gli animali come un elemento decorativo.
+facts_title: L'essenziale
+facts:
+- label: Due tipi
+  value: Foreste private protette, e parchi faunistici con recinti
+- label: Esempio noto
+  value: La riserva Peyrieras, sulla RN2
+- label: Buon segno
+  value: Animali selvatici liberi, nessuna manipolazione
+- label: Cattivo segno
+  value: Lemuri da tenere in braccio, animali tirati fuori per la foto
+sections:
+- heading: Riserve molto diverse
+  photo: destinations/montagne-d-ambre
+  caption: Camaleonte della Montagne d'Ambre (Calumma amber), maschio.
+  paragraphs:
+  - 'Alcune riserve private proteggono una vera foresta: gli animali vivono liberi e la guida li cerca, come in un parco nazionale. Altre sono parchi faunistici o fattorie, con recinti, serre e animali nutriti per essere visti facilmente.'
+  - La riserva Peyrieras, detta anche Madagascar Exotic, a 75 km a est di Tana sulla strada per Andasibe, è l'esempio più noto. Nata in origine per il commercio di animali esotici, mostra camaleonti, gechi e serpenti nei recinti, e sifaka nutriti ogni giorno.
+- heading: Il problema della manipolazione
+  paragraphs:
+  - In diverse fattorie le guide tirano fuori camaleonti e gechi dai loro nascondigli e li mettono su un ramo o una mano per la foto. Questi animali sopportano male le manipolazioni ripetute. Altrove, specie che in natura non vivono insieme condividono lo stesso recinto.
+  - Questi luoghi piacciono perché si vedono molti animali in poco tempo. Un'ora di passeggiata notturna con una guida ad Andasibe o a Ranomafana mostra spesso diversi camaleonti, nel loro ambiente.
+- heading: Come scegliere
+  paragraphs:
+  - Qualche domanda semplice aiuta a riconoscere le strutture serie.
+  bullets:
+  - Gli animali sono liberi di nascondersi?
+  - La guida li mostra senza toccarli?
+  - Si può tenere in braccio o nutrire un lemure? Se sì, passate oltre.
+  - La struttura partecipa a un programma di conservazione o di cura?
+tips:
+- kind: bonplan
+  text: 'Preferite una visita notturna in un parco nazionale o in una riserva forestale: si vedono camaleonti, rane e microcebi in libertà.'
+- kind: avoid
+  text: Pagare per tenere un camaleonte o un lemure, o per una foto con un animale tolto dal recinto.
+faq:
+- q: Le fattorie di camaleonti sono etiche?
+  a: Dipende. Quelle che manipolano gli animali per le foto o mescolano le specie sono un problema. È meglio osservare senza contatto.
+- q: Vale la pena visitare la riserva Peyrieras?
+  a: Permette di vedere molti rettili in poco tempo, ma lì gli animali vengono spesso manipolati. Una visita notturna ad Andasibe è una buona alternativa.
+- q: Una riserva privata può sostituire un parco nazionale?
+  a: Una riserva forestale privata sì, se protegge una vera foresta. Un parco faunistico con recinti no.
+sources:
+- name: 'Wikipedia: la riserva Peyrieras (Madagascar Exotic)'
+  url: https://en.wikipedia.org/wiki/Peyrieras_Reptile_Reserve
+- name: 'Lemur Conservation Network: perché non toccare i lemuri'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- preparer/lemuriens-apprivoises
+- nature/cameleons
+- destinations/andasibe

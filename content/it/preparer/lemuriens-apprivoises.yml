@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Lemuri addomesticati
+title: 'Foto con un lemure sulla spalla: perché dire di no'
+description: In Madagascar, i lemuri addomesticati messi sulla spalla dei turisti sono spesso animali catturati illegalmente. Cosa dice la legge, i rischi per l'animale e come osservarli in altro modo.
+intro: Un lemure sulla spalla è la foto che molti viaggiatori sognano di riportare a casa. In alcuni hotel, ristoranti o isolotti ve la propongono per qualche banconota. Dietro c'è spesso un animale selvatico catturato e tenuto illegalmente.
+facts_title: L'essenziale
+facts:
+- label: La legge
+  value: Detenere un lemure è vietato in Madagascar dal 1962
+- label: Le dimensioni
+  value: Oltre 28.000 lemuri tenuti illegalmente in città in tre anni, secondo uno studio del 2015
+- label: Il rischio
+  value: Malattie trasmesse nei due sensi
+- label: La buona alternativa
+  value: Osservare nella foresta, senza contatto
+sections:
+- heading: Da dove vengono questi lemuri
+  photo: destinations/nosy-komba
+  caption: Una lemure nera femmina, libera su un tronco a Nosy Komba.
+  paragraphs:
+  - Tutti i lemuri sono protetti, e tenerne uno come animale domestico è illegale in Madagascar dal 1962. Eppure uno studio pubblicato nel 2015 sulla rivista Oryx stimava che oltre 28.000 lemuri fossero stati tenuti illegalmente nelle città del paese in tre anni.
+  - Molti vengono catturati giovani nella foresta. Alcuni finiscono in hotel o ristoranti per attirare i turisti. Ogni foto pagata incoraggia questo commercio.
+- heading: Male per l'animale, e per voi
+  paragraphs:
+  - Il lemure è un animale sociale. Solo, legato o rinchiuso, mal nutrito, vive male e spesso per poco tempo. Il contatto ripetuto con gli esseri umani gli trasmette malattie, e un lemure stressato può mordere o graffiare.
+  - I ricercatori e le associazioni di tutela, riuniti tra l'altro nella Lemur Conservation Network, chiedono ai viaggiatori di non prendere in braccio né toccare i lemuri, e di non condividere queste foto, che invogliano altri a fare lo stesso.
+- heading: Come osservarli in altro modo
+  paragraphs:
+  - Parchi nazionali e riserve forestali permettono di avvicinare lemuri selvatici a pochi metri. Ad Andasibe, Ranomafana, Isalo o Berenty le guide sanno dove trovarli.
+  bullets:
+  - Rifiutate con cortesia le offerte di foto con un lemure.
+  - Non date mai da mangiare a un lemure, nemmeno se è libero.
+  - Mantenete qualche metro di distanza.
+  - Scegliete hotel che non tengono animali selvatici.
+tips:
+- kind: bonplan
+  text: 'Chiedete alla guida del parco i momenti migliori della giornata: di mattina presto i lemuri sono attivi e più facili da vedere.'
+- kind: avoid
+  text: Pagare per una foto con un lemure al guinzaglio, in gabbia o sulla spalla.
+faq:
+- q: È vietato toccare un lemure in Madagascar?
+  a: Detenere un lemure è vietato, e il contatto con i lemuri è proibito nelle aree protette. Gli specialisti raccomandano di non toccarli mai.
+- q: I lemuri di Nosy Komba sono addomesticati?
+  a: Quelli di Nosy Komba vivono liberi ma sono abituati ai visitatori, che li nutrono da tempo. Anche lì evitate di nutrirli o di prenderli in braccio.
+- q: Dove vedere lemuri in libertà?
+  a: Nei parchi nazionali come Andasibe, Ranomafana, Isalo o Ankarafantsika, e in alcune riserve forestali private.
+sources:
+- name: 'Science Daily: oltre 28.000 lemuri tenuti illegalmente'
+  url: https://www.sciencedaily.com/releases/2015/01/150105112740.htm
+- name: 'Lemur Conservation Network: perché non toccare i lemuri'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- nature/lemuriens
+- preparer/reserves-privees
+- preparer/photographier

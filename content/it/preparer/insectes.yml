@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Insetti sorprendenti
+title: 'Curculione giraffa, falena cometa: gli insetti del Madagascar'
+description: 'Gli insetti più sorprendenti del Madagascar: curculione giraffa, falena cometa, insetti stecco, fulgoridi e scarafaggi sibilanti. Dove e quando osservarli.'
+intro: Si va in Madagascar per i lemuri e spesso si torna con foto di insetti. Molti non vivono da nessun'altra parte. Alcuni sono così strani che all'inizio si scambiano per una foglia, un rametto o un giocattolo.
+facts_title: L'essenziale
+facts:
+- label: Il più famoso
+  value: Il curculione giraffa
+- label: La falena vedette
+  value: La falena cometa, un grande bombice notturno
+- label: Dove cercare
+  value: 'Foreste pluviali: Andasibe, Ranomafana, Masoala'
+- label: Quando
+  value: Stagione calda e umida, da ottobre ad aprile
+sections:
+- heading: Il curculione giraffa
+  photo: destinations/ranomafana
+  caption: Cascata del fiume Namorona nella foresta di Ranomafana.
+  paragraphs:
+  - Questo piccolo coleottero di circa 2,5 cm ha il corpo nero, le elitre rosso vivo e, nel maschio, un collo due o tre volte più lungo di quello della femmina. Vive solo nelle foreste pluviali dell'est del Madagascar, su pochi alberi di cui mangia le foglie.
+  - 'La femmina arrotola una foglia in un piccolo cilindro per deporvi un uovo. Le guide di Andasibe e Ranomafana conoscono spesso gli alberi dove vive. È innocuo: non punge e non morde.'
+- heading: La falena cometa e gli altri
+  paragraphs:
+  - La falena cometa è un grande bombice giallo vivo, con lunghe code sulle ali posteriori e ocelli a forma di occhio. Vola di notte nelle foreste pluviali dell'est. L'adulto non si nutre e vive solo pochi giorni.
+  - 'Altri insetti meritano attenzione: gli insetti stecco, che imitano un rametto o il muschio, le ninfe di fulgoridi coperte di filamenti bianchi, le mantidi dai colori vivaci e lo scarafaggio sibilante del Madagascar, che espelle aria per emettere un sibilo.'
+- heading: Come osservarli
+  paragraphs:
+  - 'La visita notturna, proposta nella maggior parte dei parchi di foresta pluviale, è il momento migliore: le guide illuminano i rami e scovano insetti, camaleonti e rane. Di giorno guardate sotto le foglie e lungo i tronchi.'
+  bullets:
+  - Una lampada frontale a luce morbida
+  - Un obiettivo macro o un telefono con modalità macro
+  - Abiti lunghi contro le zanzare
+  - 'Pazienza: non scuotete i rami'
+tips:
+- kind: bonplan
+  text: 'Dite alla guida che vi interessano gli insetti: potrà adattare il percorso e prendersi il tempo di cercare i curculioni giraffa.'
+- kind: avoid
+  text: 'Toccare o spostare gli insetti per la foto, o portarseli via: la raccolta è vietata nei parchi.'
+faq:
+- q: Dove vedere il curculione giraffa?
+  a: Nelle foreste pluviali dell'est, soprattutto ad Andasibe e Ranomafana, su alberi che le guide conoscono.
+- q: La falena cometa vive solo in Madagascar?
+  a: Sì, è endemica delle foreste pluviali dell'isola. Vola soprattutto di notte.
+- q: Ci sono insetti pericolosi in Madagascar?
+  a: Pochi. Le zanzare sono il rischio principale, a causa della malaria. Proteggetevi la sera.
+sources:
+- name: 'Wikipedia: il curculione giraffa'
+  url: https://en.wikipedia.org/wiki/Giraffe_weevil
+- name: 'BBC Wildlife: curiosità sul curculione giraffa'
+  url: https://www.discoverwildlife.com/wildlife/insects-invertebrates/giraffe-necked-weevil-facts
+related:
+- preparer/grenouilles
+- destinations/ranomafana
+- destinations/andasibe

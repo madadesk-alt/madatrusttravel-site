@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Lavorare da remoto
+title: 'Lavorare da remoto dal Madagascar: dove il wifi regge'
+description: 'Lavorare a distanza dal Madagascar: qualità di internet, operatori mobili, Starlink, città meglio connesse, interruzioni e consigli per restare raggiungibili.'
+intro: 'Lavorare a distanza dal Madagascar è possibile, ma non ovunque né senza preparazione: la connessione dipende molto dalla città, dal luogo e dall''elettricità.'
+facts_title: L'essenziale
+facts:
+- label: Operatori mobili
+  value: Yas (ex Telma), Orange, Airtel
+- label: Satellite
+  value: Starlink, disponibile dal 2024
+- label: Più affidabile
+  value: Antananarivo, poi le grandi città costiere
+- label: Il problema
+  value: Interruzioni di corrente e reti sature
+sections:
+- heading: Lo stato di internet
+  photo: destinations/antananarivo
+  caption: Facciata del palazzo della Regina (Rova di Manjakamiadana) ad Antananarivo.
+  paragraphs:
+  - La maggior parte dei malgasci si connette tramite la rete mobile. I tre grandi operatori sono Yas (ex Telma), Orange e Airtel. Il 4G copre le città e i grandi assi, molto meno le campagne. Il prezzo dei dati è sceso a fine 2025 su richiesta del governo, il che ha fatto aumentare l'uso e a volte satura le reti.
+  - Starlink è disponibile commercialmente da giugno 2024. Un alloggio isolato dotato di Starlink permette di lavorare lontano dalle città. Nuove linee in fibra ottica sono in costruzione tra le grandi città.
+- heading: Dove stabilirsi
+  paragraphs:
+  - Antananarivo offre le connessioni migliori, caffè attrezzati e qualche spazio di coworking. Seguono le città costiere turistiche come Nosy Be, Diego-Suarez, Tamatave o Tuléar, dove alcuni hotel hanno la fibra o una buona rete 4G.
+  - Nelle piccole città e nei parchi contate sulla rete mobile, quando c'è. Prima di prenotare un soggiorno lungo chiedete all'hotel che tipo di connessione offre e provatela appena arrivati.
+- heading: Restare raggiungibili
+  paragraphs:
+  - Le interruzioni di corrente, chiamate delestage, sono frequenti, anche a Tana. Un power bank e piani dati con due operatori diversi vi eviteranno la maggior parte delle brutte sorprese.
+  bullets:
+  - Comprate una SIM locale in aeroporto o in negozio, con il passaporto.
+  - Tenete un piano di riserva con un secondo operatore.
+  - Portate un power bank per il portatile o un gruppo di continuità.
+  - Programmate le videochiamate importanti da una grande città.
+tips:
+- kind: bonplan
+  text: Scegliete un alloggio con Starlink o fibra e chiedete uno screenshot di un test di velocità prima di prenotare.
+- kind: avoid
+  text: Prevedere riunioni in diretta da un parco nazionale o da una pista isolata.
+faq:
+- q: Si può lavorare da remoto in Madagascar?
+  a: Sì, soprattutto ad Antananarivo e nelle città costiere turistiche. Altrove la connessione resta irregolare.
+- q: Starlink è disponibile in Madagascar?
+  a: Sì, da giugno 2024. Alcuni alloggi isolati lo usano per offrire una connessione decente.
+- q: Quale operatore scegliere?
+  a: Yas (ex Telma) è il primo operatore del paese; Orange e Airtel completano l'offerta. Due SIM su reti diverse limitano le interruzioni.
+sources:
+- name: 'Ecofin Agency: Starlink lancia i suoi servizi in Madagascar'
+  url: https://ecofinagency.com/telecom/2806-45682-starlink-launches-commercial-operations-in-madagascar
+- name: 'The Rio Times: il calo del prezzo di internet mette sotto pressione le reti'
+  url: https://www.riotimesonline.com/madagascar-internet-price-cut-networks-pressure-2026/
+related:
+- preparer/telephone-internet
+- preparer/voyager-seul
+- destinations/antananarivo

@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Curarsi fuori da Tana
+title: 'Ammalarsi lontano da Tana: cliniche, farmacie ed evacuazione'
+description: 'Cosa fare se vi ammalate o vi ferite lontano da Antananarivo: livello delle cure, farmacie, kit da portare, assicurazione con rimpatrio ed evacuazione.'
+intro: Fuori dalla capitale, ospedali e cliniche del Madagascar sono spesso lontani e poco attrezzati. Un piccolo problema si risolve sul posto; uno serio richiede di raggiungere Tana, a volte l'estero.
+facts_title: L'essenziale
+facts:
+- label: Prima di partire
+  value: Assicurazione per spese mediche e rimpatrio
+- label: Cure di qualità
+  value: Soprattutto ad Antananarivo
+- label: Casi gravi
+  value: Evacuazione verso Tana o all'estero
+- label: Da portare
+  value: Un kit di base e i vostri farmaci
+sections:
+- heading: Il livello delle cure
+  photo: preparer/sante
+  caption: Una camera con una zanzariera annodata sopra il letto.
+  paragraphs:
+  - Le strutture sanitarie malgasce non rispettano gli standard europei, ricordano i consigli ufficiali ai viaggiatori. Le migliori cliniche private sono ad Antananarivo. Nelle città di provincia c'è un ospedale e a volte una clinica, con mezzi limitati. In campagna spesso c'è solo un centro di salute di base.
+  - 'I soccorsi pubblici sono molto limitati: nessuna ambulanza arriva in pochi minuti su una pista isolata. Il vostro autista, la guida o l''hotel saranno spesso i primi ad aiutarvi.'
+- heading: L'assicurazione, indispensabile
+  paragraphs:
+  - Un'assicurazione di viaggio che copra le spese mediche e l'evacuazione sanitaria è indispensabile, insiste la diplomazia belga. Un'evacuazione in aereo, verso Tana o all'estero, costa moltissimo.
+  - 'Tenete il numero dell''assistenza nel telefono e su carta. In caso di problema serio, chiamate l''assistenza prima di sostenere spese: spesso organizza il trasporto e può pagare direttamente la clinica.'
+- heading: Farmacie e kit
+  paragraphs:
+  - Le città hanno farmacie, ma non tutti i farmaci sono disponibili. Portate i vostri farmaci abituali in quantità sufficiente, con la ricetta, e un kit di base.
+  bullets:
+  - Antidolorifico, antidiarroico e sali reidratanti
+  - Antisettico, cerotti e garze
+  - Repellente per zanzare e antimalarico se prescritto
+  - I vostri farmaci abituali, nel bagaglio a mano
+tips:
+- kind: bonplan
+  text: Prima di partire annotate i recapiti dell'assicurazione, dell'ambasciata e di una clinica a Tana, e lasciatene una copia a una persona cara.
+- kind: avoid
+  text: 'Partire senza assicurazione con rimpatrio, o aspettare diversi giorni prima di farsi visitare in caso di febbre: pensate alla malaria.'
+faq:
+- q: Dove farsi curare in Madagascar?
+  a: Le strutture migliori sono ad Antananarivo. In provincia, l'ospedale o una clinica locale può trattare i problemi comuni.
+- q: Serve un'assicurazione con rimpatrio per il Madagascar?
+  a: 'Non è richiesta all''ingresso, ma è vivamente consigliata: le evacuazioni sanitarie costano molto.'
+- q: Si trovano farmaci in Madagascar?
+  a: Sì, nelle farmacie delle città, ma non sempre quelli di cui avete bisogno. Portate i vostri farmaci.
+sources:
+- name: 'Diplomazia belga: salute e igiene in Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/sante-et-hygiene-madagascar
+- name: 'ADOCC: vivere e viaggiare in Madagascar'
+  url: https://export.agence-adocc.com/fr/fiches-pays/madagascar/voyager
+related:
+- preparer/sante
+- preparer/peste-dengue-rougeole
+- preparer/papiers-sur-soi

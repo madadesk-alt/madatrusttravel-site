@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Le rane
+title: 'Le rane del Madagascar: la mantella dorata e le altre'
+description: 'Il Madagascar conta più di 300 specie di rane, quasi tutte endemiche. Mantella dorata, raganelle, rana pomodoro: dove e come osservarle.'
+intro: Il Madagascar non ha rospi autoctoni né salamandre, ma centinaia di specie di rane che non si trovano altrove. Alcune sono minuscole, altre rosso vivo o color muschio. Una passeggiata notturna nella foresta pluviale permette spesso di vederne diverse.
+facts_title: L'essenziale
+facts:
+- label: Specie descritte
+  value: Oltre 300, e centinaia ancora da descrivere
+- label: Endemismo
+  value: Quasi il 100 %
+- label: La più famosa
+  value: La mantella dorata, specie minacciata
+- label: Dove
+  value: Andasibe, Ranomafana, Marojejy, Masoala
+sections:
+- heading: Un mondo a parte
+  photo: destinations/andasibe
+  caption: Un indri e il suo piccolo su un albero della foresta di Andasibe.
+  paragraphs:
+  - 'In Madagascar sono state descritte poco più di 300 specie di rane, e le analisi genetiche ne rivelano centinaia di altre ancora senza nome. Quasi tutte sono endemiche: esistono solo qui.'
+  - I ricercatori considerano l'isola uno dei luoghi al mondo dove si possono vedere più specie e individui in una sola notte. Deforestazione e cambiamento climatico minacciano però molte di loro.
+- heading: Le specie da cercare
+  paragraphs:
+  - La mantella dorata è una piccola rana arancione vivo inserita tra le specie minacciate. Vive in alcune zone umide intorno a Moramanga, vicino ad Andasibe. Altre mantelle, verdi, nere o blu, si incontrano nelle foreste dell'est. Come le rane freccia delle Americhe, ricavano tossine dall'alimentazione e le segnalano con i loro colori.
+  - Le raganelle del genere Boophis hanno grandi occhi spesso colorati e vivono vicino ai ruscelli. La rana pomodoro, rosso vivo, si trova a Maroantsetra e nel nord-est. Alcune specie nane superano appena il centimetro.
+- heading: Come osservarle
+  paragraphs:
+  - 'La visita notturna è indispensabile: la maggior parte delle rane è attiva dopo il tramonto, soprattutto nella stagione delle piogge, da novembre a marzo. Le guide le individuano dal canto, lungo i ruscelli e sulle foglie basse.'
+  bullets:
+  - Lampada frontale e scarpe che non temono il fango
+  - 'Non prendete le rane in mano: la loro pelle è fragile e a volte tossica'
+  - Lavatevi le mani se avete toccato la vegetazione
+  - Restate sul sentiero, anche di notte
+tips:
+- kind: bonplan
+  text: 'Andasibe è un buon posto per cominciare: la visita notturna lungo la strada o nella riserva comunitaria mostra spesso diverse specie.'
+- kind: avoid
+  text: Comprare rane o accettare che ne tolgano una dal suo ambiente per mostrarvela in mano.
+faq:
+- q: Quante specie di rane ci sono in Madagascar?
+  a: Poco più di 300 specie descritte, e probabilmente diverse centinaia ancora da descrivere.
+- q: Dove vedere la mantella dorata?
+  a: In alcune zone umide intorno a Moramanga, vicino ad Andasibe. È rara e minacciata; una guida locale saprà se un avvistamento è possibile.
+- q: Qual è la stagione migliore per le rane?
+  a: La stagione calda e umida, da novembre a marzo, quando cantano e si riproducono.
+sources:
+- name: 'Wikipedia: elenco degli anfibi del Madagascar'
+  url: https://www.wikipedia.org/wiki/Amphibians_of_Madagascar
+- name: 'Mongabay: le rane del Madagascar'
+  url: https://news.mongabay.com/2010/03/photos-madagascars-wonderful-and-wild-frogs-an-interview-with-sahonagasy
+related:
+- preparer/insectes
+- destinations/andasibe
+- nature/cameleons

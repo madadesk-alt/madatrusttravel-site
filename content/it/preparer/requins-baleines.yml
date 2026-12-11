@@ -1,0 +1,61 @@
+template: article
+kicker: Preparare il viaggio
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+name: Gli squali balena
+title: 'Nuotare con gli squali balena a Nosy Be: stagione e buone pratiche'
+description: 'Gli squali balena di Nosy Be: stagione da settembre a dicembre, uscite in barca, codice di condotta e ruolo del Madagascar Whale Shark Project.'
+intro: Ogni anno giovani squali balena vengono a nutrirsi nelle acque di Nosy Be. Il pesce più grande del mondo è innocuo per l'uomo, e si può nuotare vicino a lui con maschera e boccaglio. Bisogna però farlo nel momento giusto, con un operatore che rispetti l'animale.
+facts_title: L'essenziale
+facts:
+- label: Stagione
+  value: Circa da settembre a dicembre
+- label: Dove
+  value: Al largo di Nosy Be, a nord-ovest
+- label: Stato
+  value: Specie in pericolo (lista rossa IUCN)
+- label: Attrezzatura
+  value: Maschera, boccaglio e pinne, niente bombola
+sections:
+- heading: Perché Nosy Be
+  photo: destinations/nosy-be
+  caption: Banco di sabbia e laguna turchese nell'arcipelago di Nosy Be.
+  paragraphs:
+  - 'Gli squali balena seguono i banchi di piccoli pesci e il plancton che abbondano al largo di Nosy Be a fine anno. Il Madagascar Whale Shark Project li studia dal 2016: il suo team ha identificato più di 500 individui diversi, grazie alle macchie proprie di ogni animale.'
+  - Sono soprattutto giovani. Dal 2022, però, il progetto registra un calo degli avvistamenti, senza una spiegazione chiara per ora. Un'uscita non è quindi mai garantita.
+- heading: Come si svolge un'uscita
+  paragraphs:
+  - Le barche partono la mattina e cercano gli squali in mare. Quando ne avvistano uno, un piccolo gruppo entra in acqua con la guida e nuota accanto a lui per qualche minuto.
+  - L'uscita dura buona parte della giornata e spesso include snorkeling altrove, o anche delfini e razze. Portate crema solare minerale, una maglia in lycra e qualcosa contro il mal di mare.
+- heading: Le buone pratiche
+  paragraphs:
+  - Il progetto ha redatto un codice di condotta volontario per gli operatori. Serve a limitare lo stress dell'animale e gli incidenti con le eliche. Chiedete al vostro operatore se lo applica.
+  bullets:
+  - Restate a diversi metri dall'animale, e più lontano dalla coda.
+  - Non toccatelo e non tagliategli la strada.
+  - Limitate il numero di nuotatori in acqua contemporaneamente.
+  - Niente flash per le foto.
+tips:
+- kind: bonplan
+  text: 'Uscite in settimana e all''inizio della stagione: ci sono meno barche intorno agli stessi squali.'
+- kind: avoid
+  text: Gli operatori che promettono un incontro garantito o che fanno tuffare tutta la barca insieme.
+faq:
+- q: Quando vedere gli squali balena a Nosy Be?
+  a: Circa da settembre a dicembre, con variazioni da un anno all'altro.
+- q: È pericoloso nuotare con uno squalo balena?
+  a: 'Non per il nuotatore: si nutre di plancton e piccoli pesci. Il rischio riguarda soprattutto l''animale, se viene toccato o urtato da una barca.'
+- q: Bisogna saper fare immersioni?
+  a: No. Si nuota in superficie con maschera, boccaglio e pinne. Bisogna però sentirsi a proprio agio in acqua, in mare aperto.
+sources:
+- name: 'Marine Megafauna Foundation: il progetto squali balena del Madagascar'
+  url: https://marinemegafauna.org/whale-sharks/madagascar-research-project
+- name: 'Save Our Seas: dove sono finiti gli squali balena?'
+  url: https://saveourseas.com/update/where-have-all-the-whale-sharks-gone/
+related:
+- preparer/plongee-snorkeling
+- nature/baleines
+- destinations/nosy-be
