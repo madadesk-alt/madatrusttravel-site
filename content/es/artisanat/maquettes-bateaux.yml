@@ -1,0 +1,55 @@
+template: article
+name: Maquetas de barcos
+title: 'Las maquetas de barcos de Madagascar: el taller Le Village en Tana'
+description: Réplicas de madera de barcos célebres, hechas a mano en Antananarivo a partir de los planos originales. La historia del taller Le Village y lo que conviene saber antes de comprar.
+kicker: Artesanía
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Artesanía
+intro: Es en Antananarivo, lejos del mar, donde un equipo de artesanos fabrica desde 1993 maquetas de madera de barcos célebres que se venden en todo el mundo. El taller se llama Le Village.
+facts_title: Lo esencial
+facts:
+- label: El taller
+  value: Le Village, en Antananarivo, desde 1993
+- label: Los artesanos
+  value: Una treintena, en nueve talleres
+- label: Los modelos
+  value: Barcos históricos, veleros, transatlánticos
+- label: Precio
+  value: De pequeños modelos a réplicas de colección
+sections:
+- heading: Barcos rehechos a partir de los planos
+  paragraphs:
+  - 'El taller lo fundó un francés y desde 2023 pertenece a Grégory Postel. Los artesanos trabajan con los planos originales de los barcos e intentan reproducirlos con la mayor fidelidad: casco, cañones, velas y jarcias.'
+  - Una treintena de artesanos se reparten en nueve talleres, y cada maqueta pasa de uno a otro. El papa Francisco recibió una, y la familia real española y el príncipe Alberto de Mónaco tienen algunas.
+- heading: Visitar y comprar
+  paragraphs:
+  - 'Le Village ofrece decenas de modelos, desde grandes veleros antiguos hasta transatlánticos. Los más pequeños son asequibles para un coleccionista; las réplicas más grandes superan los 2000 euros. Infórmese antes de ir: el taller recibe visitas según su disponibilidad.'
+  bullets:
+  - Pida un embalaje adecuado para el avión
+  - Para una pieza grande, mejor enviarla que llevarla
+  - Compruebe que mástiles y vergas estén bien fijados
+  - Guarde la factura para la aduana
+tips:
+- kind: bonplan
+  text: 'Compare varios modelos allí mismo: el precio depende sobre todo del tamaño y del nivel de detalle, y un barco pequeño bien acabado es un regalo precioso.'
+- kind: avoid
+  text: Meter una maqueta en el equipaje facturado sin caja rígida. Los mástiles y las jarcias no resisten los golpes.
+faq:
+- q: ¿Se puede visitar el taller Le Village?
+  a: El taller, en Antananarivo, recibe visitas según su disponibilidad. Infórmese antes de ir, a través de su hotel o su agencia.
+- q: ¿Cuánto cuesta una maqueta de barco?
+  a: Los precios van de pequeños modelos asequibles a grandes réplicas de colección que superan los 2000 euros.
+- q: ¿Cómo llevarse una maqueta?
+  a: En un embalaje rígido que da el taller, en cabina para las pequeñas. Para las grandes, el envío es más seguro.
+sources:
+- name: 'ABC News (AP): maquetistas malgaches devuelven la vida a barcos desaparecidos'
+  url: https://abcnews.go.com/Lifestyle/wireStory/model-makers-madagascar-bringing-historys-long-lost-ships-114324510
+- name: 'Africanews: los constructores de maquetas de Madagascar'
+  url: https://www.africanews.com/amp/2024/09/30/madagascars-model-ship-builders-make-countrys-crafstmanship-shine/
+related:
+- destinations/antananarivo
+- artisanat/bois-zafimaniry
+- preparer/souvenirs
+- preparer/rapporter-douane

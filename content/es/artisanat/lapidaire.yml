@@ -1,0 +1,55 @@
+template: article
+name: Lapidarios
+title: 'Los lapidarios de Madagascar: piedras talladas y pulidas en Antsirabe y Tana'
+description: 'Cuarzo, labradorita, turmalina: cómo trabajan los lapidarios, dónde ver talleres de tallado en Antsirabe y Tana, y cómo comprar sin que le engañen.'
+kicker: Artesanía
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Artesanía
+intro: 'Cuarzo rosa, amatista, labradorita, ágata, turmalina: el subsuelo de Madagascar está lleno de ellas. Parte de las piedras se tallan y pulen allí mismo, a manos de lapidarios que las convierten en joyas, huevos, esferas o piedras facetadas. Antsirabe, en el corazón de una región rica en gemas, es el mejor lugar para verlos trabajar.'
+facts_title: Lo esencial
+facts:
+- label: La región clave
+  value: Antsirabe y Vakinankaratra
+- label: Los objetos
+  value: Piedras rodadas, huevos, esferas, joyas, piedras facetadas
+- label: Piedras comunes
+  value: Cuarzo, amatista, labradorita, ágata, turmalina
+- label: Bueno saber
+  value: Tallar cuesta mucho menos que en Europa
+sections:
+- heading: El trabajo del lapidario
+  paragraphs:
+  - El lapidario sierra la piedra en bruto, la desbasta y luego le da forma en muelas cada vez más finas antes de pulirla. En las piedras finas talla facetas que juegan con la luz. Muchos talleres son pequeños negocios familiares donde se puede ver el trabajo.
+  - La región de Antsirabe es rica en yacimientos y allí hay varios talleres de tallado. También en Tana se puede hacer tallar una piedra en bruto por mucho menos de lo que costaría en Europa.
+- heading: Dónde ver y comprar
+  paragraphs:
+  - En Antsirabe hay quioscos de piedras en el patio del hotel Cercle-Mess y otros a orillas del lago Andraikiba. En Tana, los mercados artesanales y algunas tiendas especializadas venden piedras pulidas y minerales. Para piedras preciosas como el zafiro, lea antes nuestra guía sobre compras y aduana.
+  bullets:
+  - Compre en un taller o tienda que dé factura
+  - Desconfíe de los ganchos y las gangas demasiado buenas
+  - Para una piedra de valor, pida un certificado
+  - Guarde la factura para la aduana a la salida
+tips:
+- kind: bonplan
+  text: 'Haga pulir una piedra que eligió en bruto: el lapidario le enseña el trabajo y usted se va con una pieza única.'
+- kind: avoid
+  text: Comprar piedras preciosas a vendedores callejeros sin factura. Suelen ser imitaciones, y la aduana puede confiscarlas.
+faq:
+- q: ¿Dónde ver lapidarios en Madagascar?
+  a: Sobre todo en Antsirabe, donde varios talleres tallan y pulen las piedras de la región, y en Antananarivo.
+- q: ¿Hace falta factura para llevarse piedras?
+  a: 'Sí. Guarde la factura del vendedor. Para piedras preciosas y cantidades importantes se exigen documentos de exportación: vea nuestra guía sobre las piedras preciosas.'
+- q: ¿Qué piedras se encuentran fácilmente?
+  a: El cuarzo, la amatista, la labradorita, el ágata y la turmalina son comunes, pulidos o en joyas.
+sources:
+- name: 'Antsirabe Turismo: la artesanía y las piedras de Vakinankaratra'
+  url: https://www.antsirabe-tourisme.com/SiteM/artisanat-en.php
+- name: 'Foro Routard: comprar piedras en Madagascar'
+  url: https://www.routard.com/forums/t/amatrice-de-pierres-a-madagascar/40484
+related:
+- preparer/pierres-precieuses
+- destinations/antsirabe
+- destinations/ilakaka
+- preparer/rapporter-douane
