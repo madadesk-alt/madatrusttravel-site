@@ -1,0 +1,62 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 运动钓鱼
+title: 马达加斯加深海钓鱼：贝岛、米齐奥和北部
+description: 马达加斯加的运动钓鱼和深海钓鱼：贝岛、米齐奥群岛和拉达马群岛周边钓点，鱼种、季节、出海费用和钓后放生。
+intro: 马达加斯加西北部以浪人鲹、金枪鱼和旗鱼类吸引着运动钓鱼爱好者。出海主要从贝岛出发，可当天往返，也可乘多日航行前往各群岛。
+facts_title: 要点
+facts:
+- label: 主要基地
+  value: 贝岛
+- label: 鱼种
+  value: 浪人鲹、犬齿金枪鱼、马鲛、马林鱼、旗鱼
+- label: 季节
+  value: 几乎全年，2月和3月除外
+- label: 推荐做法
+  value: 大鱼钓后放生
+sections:
+- heading: 在哪里钓
+  photo: destinations/nosy-mitsio
+  caption: 米齐奥群岛察拉班吉纳岛的碧蓝海水。
+  paragraphs:
+  - 贝岛集中了钓鱼俱乐部和装备齐全的船。从这里可以在近海拖钓，在米齐奥群岛的礁石上抛波扒，或在更远的浅滩上铁板钓。前往拉达马或米齐奥群岛的多日航行，能到达很少有人钓的海域。
+  - 东部的圣玛丽岛也有几艘深海钓船，但受天气影响季节较短。
+- heading: 鱼种和季节
+  paragraphs:
+  - 浪人鲹、犬齿金枪鱼、马鲛和鲯鳅是最受追捧的鱼。据一些运营商说，马林鱼和旗鱼主要在4月至7月经过，而用波扒钓浪人鲹常被推荐在9月至12月。
+  - 2月和3月正值雨季和气旋高峰，是最不适合的时期。
+- heading: 安排出海
+  paragraphs:
+  - 可以按半天、全天或整个行程预订。价格取决于船的大小、燃油和距离：索要准确报价，并核实提供哪些装备。
+  - 选择对大鱼实行钓后放生、尊重保护区（如塔尼凯利海洋公园）的运营商。留下的鱼应控制在船上或村里食用的合理范围内。
+  bullets:
+  - 提供的或需自带的钓具
+  - 船上的救生衣、无线电和急救包
+  - 放生规定
+  - 包含哪些：燃油、餐食、饮料
+tips:
+- kind: bonplan
+  text: 第一次出海，在贝岛周围拖钓半天就足以体验一下，花费也不大。
+- kind: avoid
+  text: 在海洋保护区钓鱼，或留下没人会吃的战利品鱼。
+faq:
+- q: 马达加斯加深海钓鱼的最佳季节是什么时候？
+  a: 除2月和3月外，几乎全年都可以钓。高峰期因目标鱼种而异。
+- q: 需要钓鱼许可证吗？
+  a: 一般由运动钓鱼运营商办理。预订前问清楚包含哪些。
+- q: 钓到的鱼可以带走吗？
+  a: 有些船会留几条鱼当餐。对于大鱼，放生越来越成为惯例。
+sources:
+- name: Nosy Be Tourisme：运动钓鱼
+  url: https://nosybe-tourisme.com/en/what-to-do/sport-fishing/
+- name: Constance Hotels：马达加斯加钓鱼指南
+  url: https://www.constancehotels.com/en/blog/activities-sports/a-guide-to-fishing-in-madagascar/
+related:
+- preparer/croisiere-voilier
+- destinations/nosy-be
+- destinations/nosy-mitsio

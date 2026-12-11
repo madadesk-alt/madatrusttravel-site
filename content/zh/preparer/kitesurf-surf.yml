@@ -1,0 +1,57 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 风筝冲浪与冲浪
+title: 在迭戈（萨卡拉瓦湾）玩风筝冲浪，在马达加斯加南部冲浪
+description: 在迭戈-苏亚雷斯附近的萨卡拉瓦湾，借4月至11月的瓦拉特拉扎风玩风筝冲浪；在拉瓦诺诺和南部冲浪：季节、水平和建议。
+intro: 马达加斯加北部一年中大部分时间都刮着强劲而稳定的风。正因如此，迭戈-苏亚雷斯旁的萨卡拉瓦湾成了知名的风筝冲浪地点。南部则迎来大洋涌浪，吸引着少数冲浪者。
+facts_title: 要点
+facts:
+- label: 风筝冲浪
+  value: 拉梅纳附近的萨卡拉瓦湾
+- label: 风季
+  value: 4月至11月，6月至10月最强
+- label: 风
+  value: 瓦拉特拉扎风，常在15至40节之间
+- label: 冲浪
+  value: 拉瓦诺诺和南部深处
+sections:
+- heading: 萨卡拉瓦湾
+  photo: destinations/diego-suarez
+  caption: 从法国人山眺望迭戈-苏亚雷斯湾和糖面包山。
+  paragraphs:
+  - 海湾位于东海岸，离拉梅纳几分钟，离迭戈-苏亚雷斯约半小时。浅而受庇护的泻湖适合学习，近海的礁浪则吸引有经验的玩家。
+  - 这股名为瓦拉特拉扎的风，是被地形加强的信风。它从4月吹到11月，6月至10月最强。风从侧面吹来，会把人带回海滩，让初学者更安心。几家学校和度假屋出租装备并提供课程。
+- heading: 入门或提高
+  paragraphs:
+  - 真正入门大约需要十个小时的课程。风特别大的日子，可达35到40节，初学者通常留在岸上：预订前先查看当月的风力统计。
+  - 海湾也适合帆板和水翼板。上岸后，拉梅纳、翡翠海和琥珀山都是休息日的好去处。
+- heading: 南部冲浪
+  paragraphs:
+  - 南部深处迎来远洋涌浪。圣玛丽角附近的拉瓦诺诺村以规律的海浪和与世隔绝闻名于冲浪者：要走好几天土路才能到达，住宿也很简陋。
+  - 这里没有海上救援：结伴冲浪，向当地人打听水流情况，绝不要独自出海。
+tips:
+- kind: bonplan
+  text: 想学的话选4月、5月或11月：风已稳定，又不像6月至10月那样达到峰值。
+- kind: avoid
+  text: 12月至3月来玩风筝冲浪。风变弱，雨季开始。
+faq:
+- q: 迭戈-苏亚雷斯什么时候可以玩风筝冲浪？
+  a: 4月至11月，6月至10月风最大。
+- q: 在萨卡拉瓦可以学风筝冲浪吗？
+  a: 可以。浅泻湖和把人带回岸边的风很适合学习，当地也有学校。
+- q: 在马达加斯加哪里可以冲浪？
+  a: 主要在南部的拉瓦诺诺一带，以及西南海岸的一些礁石处。这些地点偏远，无人看护。
+sources:
+- name: IKSURFMAG：萨卡拉瓦湾的风筝冲浪
+  url: https://iksurfmag.com/travel-guides/africa/madagascar/sakalava-bay
+- name: Manawa：萨卡拉瓦湾的租赁和风况
+  url: https://www.manawa.com/fr-FR/activite/madagascar/baie-de-sakalava/windsurf/location-de-materiel-de-windsurf-et-de-kitesurf-baie-de-sakalava-madagascar/5217
+related:
+- destinations/diego-suarez
+- destinations/cap-sainte-marie
+- preparer/meilleure-saison

@@ -1,0 +1,62 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 国家公园：费用和规定
+title: 马达加斯加国家公园：门票、向导和规定
+description: 马达加斯加国家公园门票多少钱、是否需要向导、怎么付款、哪些行为被禁止：简明解读马达加斯加国家公园管理局的规定。
+intro: 马达加斯加大部分主要自然景点由马达加斯加国家公园管理局（MNP）管理。门票按天收取，须与当地向导同行，几条简单的规定保护着野生动物。2026年底曾宣布涨价，随后又暂停。
+facts_title: 要点
+facts:
+- label: 门票（外国成人）
+  value: 例如马罗杰吉每天45000阿里亚里（宣布涨价前）
+- label: 向导
+  value: 必须，另外付费
+- label: 付款
+  value: 入口处用阿里亚里现金支付
+- label: 门票涨价
+  value: 宣布于2026年实施，2026年11月暂停
+sections:
+- heading: 费用
+  photo: destinations/isalo
+  caption: 黄昏时伊萨鲁之窗的砂岩拱门。
+  paragraphs:
+  - 各公园门票不同。宣布涨价前，例如马罗杰吉或安卡拉凡齐卡对外国成人每天收45000阿里亚里，儿童更便宜。门票按人按天计算：在同一公园待两天就要付两天门票。
+  - MNP曾宣布2026年门票翻倍。在向导抗议后，环境部和MNP于2026年11月宣布暂停涨价。情况仍可能变化：出发前请查看公园办公室公布的价格或向旅行社确认。
+- heading: 向导和其他费用
+  paragraphs:
+  - 国家公园内必须请向导。向导通常隶属于当地协会，费用取决于路线、时长和游客人数。价格在入口处公布。
+  - 有时还要加上背夫、厨师、露营或夜游的费用。据MNP称，部分门票收入用于当地社区和保护工作。
+- heading: 需遵守的规定
+  paragraphs:
+  - 规定很简单，向导也会提醒。它们保护动物，也保护你自己的安全。
+  bullets:
+  - 不要喂食或触摸动物。
+  - 走在步道上，跟着向导。
+  - 不带走任何植物、石头或动物。
+  - 带走自己的垃圾。
+  - 未经许可不得使用无人机。
+tips:
+- kind: bonplan
+  text: 带足小面额的阿里亚里：大多数公园入口没有取款机，也不能刷卡。
+- kind: avoid
+  text: 无票入园或雇用非官方向导。会有检查，协会的向导都受过培训。
+faq:
+- q: 马达加斯加国家公园门票多少钱？
+  a: 各公园不同。在2026年宣布、又于当年11月暂停的涨价之前，例如马罗杰吉对外国成人每天收45000阿里亚里。请在现场确认价格。
+- q: 必须请向导吗？
+  a: 在国家公园内必须。向导费另加在门票之外。
+- q: 可以刷卡吗？
+  a: 很少可以。请带阿里亚里现金。
+sources:
+- name: L'Express de Madagascar：门票涨价暂停
+  url: https://www.lexpress.mg/2026/11/parcs-nationaux-la-hausse-des-tarifs.html
+- name: Marojejy.com：2026年公园费用
+  url: https://marojejy.com/park-entry-fees-for-2026/
+related:
+- preparer/budget
+- preparer/trekking
+- preparer/reserves-privees

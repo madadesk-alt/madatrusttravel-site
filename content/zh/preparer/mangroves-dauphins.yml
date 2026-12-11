@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 红树林与海豚
+title: 红树林与海豚：马达加斯加观鲸季以外的出海活动
+description: 观鲸季以外，在马达加斯加哪里看海豚、探索红树林：贝岛、伊兰贾岛、洛科贝、安达瓦多阿卡、马任加。负责任出海的建议。
+intro: 座头鲸只在一年中的一段时间经过。其余时间，大海和红树林也有别样的相遇：海豚、海龟、鳐鱼、鸟类和幼鱼。
+facts_title: 要点
+facts:
+- label: 海豚
+  value: 主要在贝岛及其周边岛屿
+- label: 种类
+  value: 飞旋海豚、宽吻海豚和印太瓶鼻海豚
+- label: 红树林
+  value: 西北部、西部和西南部
+- label: 季节
+  value: 全年，4月至12月海面较平静
+sections:
+- heading: 贝岛周边的海豚
+  photo: destinations/nosy-iranja
+  caption: 低潮时伊兰贾岛的沙洲。
+  paragraphs:
+  - 从贝岛出发的出海常常遇到海豚，尤其是在去伊兰贾岛或塔尼凯利岛的路上。可以看到边跳边旋转的飞旋海豚、宽吻海豚，有时还有其他鲸类。
+  - 有些运营商会安排在海豚群附近下水。只有当船保持距离、关掉引擎、让海豚自由来去时，这才可以接受。
+- heading: 红树林
+  paragraphs:
+  - 西海岸大部分地区都有红树林。它们是鱼和螃蟹的育苗场，保护海岸免受风暴侵袭，也是许多鸟类的家。
+  - 乘独木舟游览：在贝岛去洛科贝的路上，在韦佐村庄守护红树林的安达瓦多阿卡一带，或在马任加和穆龙达瓦附近。涨潮时出发，水道才能通航；想看鸟就清晨出发。
+- heading: 负责任的出海
+  paragraphs:
+  - 适用于鲸鱼的规则同样适用于海豚和海龟，避免让它们受惊或被螺旋桨伤到。
+  bullets:
+  - 船缓慢地从侧面靠近，绝不正面迎上。
+  - 不追逐、不包围海豚群。
+  - 同时下水的人要少。
+  - 不触摸，不喂食。
+tips:
+- kind: bonplan
+  text: 上午乘独木舟游红树林，下午浮潜：贝岛和西南部常有这样的安排。
+- kind: avoid
+  text: 为了让所有人跳下水而冲向海豚群的船。
+faq:
+- q: 在马达加斯加哪里能看到海豚？
+  a: 主要在贝岛及其周边岛屿，在去伊兰贾岛或塔尼凯利岛的出海途中。
+- q: 可以和海豚一起游泳吗？
+  a: 有些运营商提供。只有当船保持距离、让海豚自己选择是否靠近时，才可以接受。
+- q: 在哪里探索红树林？
+  a: 乘独木舟在贝岛洛科贝附近，或安达瓦多阿卡、马任加、穆龙达瓦一带。
+sources:
+- name: Reef and Rainforest：伊兰贾岛周边观察到的鲸豚
+  url: https://reefandrainforest.co.uk/accommodation/bivouac-a-nosy-iranja
+- name: 维基百科：马达加斯加的红树林
+  url: https://en.wikipedia.org/wiki/Madagascar_mangroves
+related:
+- nature/baleines
+- destinations/lokobe
+- destinations/andavadoaka

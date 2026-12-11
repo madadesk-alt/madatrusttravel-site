@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 被驯养的狐猴
+title: 肩上站着狐猴的合影：为什么要拒绝
+description: 在马达加斯加，被放到游客肩上的驯养狐猴往往是非法捕获的动物。法律怎么规定、对动物的风险，以及换一种方式观赏它们。
+intro: 肩上站着一只狐猴，是很多旅行者梦想带回家的照片。在一些酒店、餐馆或小岛上，花几张钞票就能拍。但这背后往往是一只被非法捕获和圈养的野生动物。
+facts_title: 要点
+facts:
+- label: 法律
+  value: 自1962年起，在马达加斯加饲养狐猴属违法
+- label: 规模
+  value: 据2015年的一项研究，三年间城市中非法饲养的狐猴超过2.8万只
+- label: 风险
+  value: 疾病双向传播
+- label: 更好的选择
+  value: 在森林中观察，不接触
+sections:
+- heading: 这些狐猴从哪里来
+  photo: destinations/nosy-komba
+  caption: 贝岛附近科姆巴岛树干上一只自由生活的雌性黑美狐猴。
+  paragraphs:
+  - 所有狐猴都受保护，自1962年起在马达加斯加把狐猴当宠物饲养属违法。然而，2015年发表在《Oryx》期刊上的一项研究估计，三年间全国城市里非法饲养的狐猴超过2.8万只。
+  - 很多是在幼年时从森林里抓来的。有些被送到酒店或餐馆招揽游客。每一张付费合影都在助长这种买卖。
+- heading: 对动物不好，对你也不好
+  paragraphs:
+  - 狐猴是群居动物。孤零零地被拴着或关着，吃得也差，它们过得很糟，往往活不长。与人反复接触会让它们染病，受惊的狐猴还可能咬人或抓人。
+  - 研究人员和保护组织，包括狐猴保护网络的成员，呼吁旅行者不要抱或触摸狐猴，也不要分享这类照片，因为这会让别人也想这样做。
+- heading: 换一种方式观赏
+  paragraphs:
+  - 在国家公园和森林保护区，可以在几米之外观察野生狐猴。在安达西贝、拉努马法纳、伊萨鲁或贝伦蒂，向导知道去哪里找它们。
+  bullets:
+  - 礼貌地拒绝与狐猴合影的邀请。
+  - 永远不要喂狐猴，即使是自由生活的狐猴。
+  - 保持几米距离。
+  - 选择不饲养野生动物的酒店。
+tips:
+- kind: bonplan
+  text: 向公园向导打听一天中最好的观察时段：清晨狐猴活跃，更容易看到。
+- kind: avoid
+  text: 付钱与拴着绳、关在笼子里或站在肩上的狐猴合影。
+faq:
+- q: 在马达加斯加触摸狐猴是违法的吗？
+  a: 饲养狐猴违法，在保护区内也禁止与狐猴接触。专家建议永远不要触摸它们。
+- q: 科姆巴岛的狐猴是驯养的吗？
+  a: 科姆巴岛的狐猴自由生活，但早已习惯了长期喂食它们的游客。即使在那里，也不要喂食或抱它们。
+- q: 在哪里能看到野生狐猴？
+  a: 在安达西贝、拉努马法纳、伊萨鲁、安卡拉凡齐卡等国家公园，以及一些私人森林保护区。
+sources:
+- name: Science Daily：超过2.8万只狐猴被非法饲养
+  url: https://www.sciencedaily.com/releases/2015/01/150105112740.htm
+- name: Lemur Conservation Network：为什么不要触摸狐猴
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- nature/lemuriens
+- preparer/reserves-privees
+- preparer/photographier

@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 随身携带的证件
+title: 马达加斯加旅行期间应随身携带的证件
+description: 在马达加斯加应随身带哪些证件：护照、签证、复印件、驾照、保险。公路检查如何进行，以及如何保护证件。
+intro: 马达加斯加的公路上，警察和宪兵检查很常见。你需要能出示证件，但在城里不必走到哪儿都带着护照。
+facts_title: 要点
+facts:
+- label: 护照
+  value: 入境后有效期6个月以上，附签证
+- label: 在路上
+  value: 视情况带护照或复印件，开车需带驾照
+- label: 复印件
+  value: 纸质和电子版，与原件分开存放
+- label: 随时
+  value: 保险公司和大使馆的联系方式
+sections:
+- heading: 必备证件
+  photo: preparer/visa
+  caption: 放在地图上的欧洲护照和欧元纸币。
+  paragraphs:
+  - 护照在入境日期后至少要有六个月有效期，并有签证或入境章。遇到检查、入住酒店和购买SIM卡时，都要用到它。
+  - 还要带好写有救援电话的保险证明、回程机票；如果开车，带上驾照和国际驾照。
+- heading: 公路检查
+  paragraphs:
+  - 当局经常在公路上设检查站。检查通常是例行公事：查看车辆证件，有时核对乘客身份。保持冷静和礼貌，如果司机熟悉流程，就让他来应对。
+  - 如果有人无明确理由向你要钱，礼貌地要求开收据或说明罚款理由。遇到严重问题，请联系本国大使馆。
+- heading: 保护证件
+  paragraphs:
+  - 城里有扒手。很多旅行者把护照留在酒店保险箱里，带复印件出门。但在路上，原件要随身带着或放在车里的安全证件袋中。
+  bullets:
+  - 护照和签证的彩色复印件，单独存放
+  - 在邮箱或网盘保存电子版
+  - 把紧急电话写在纸上
+  - 在本国外交部的服务平台登记（法国人可用Fil d'Ariane）
+tips:
+- kind: bonplan
+  text: 出发前，把护照的重要页面、签证和驾照拍照，发到自己的邮箱。
+- kind: avoid
+  text: 把护照、钱和手机放在同一个口袋或同一个包里。
+faq:
+- q: 在马达加斯加需要随身携带护照吗？
+  a: 在路上需要，至少要放在车里。在城里通常带复印件就够了，原件放在酒店保险箱。
+- q: 护照丢了怎么办？
+  a: 先向警方报失，再联系本国大使馆或领事馆，他们可以签发旅行证件。有复印件能加快办理。
+- q: 公路检查多吗？
+  a: 多，全国各地都有。证件齐全的话通常很快。
+sources:
+- name: Voyage.gc.ca：马达加斯加旅行建议
+  url: https://voyage.gc.ca/destinations/madagascar
+- name: 欧洲对外行动署：在马达加斯加的领事保护
+  url: https://eeas.europa.eu/delegations/madagascar/protection-consulaire-des-citoyens-de-lue-%C3%A0-madagascar_fr
+related:
+- preparer/visa
+- preparer/securite
+- preparer/se-soigner

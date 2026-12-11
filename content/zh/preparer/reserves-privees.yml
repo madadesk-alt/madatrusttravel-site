@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 私人保护区和动物农场
+title: 马达加斯加的私人保护区和动物园：怎么选
+description: 马达加斯加的私人保护区、爬行动物农场和动物园：能看到什么、关于动物福利应该问的问题，以及如何选择。
+intro: 在两个国家公园之间，很多行程会在私人保护区或爬行动物农场停留。在那里能近距离看到变色龙，有时还有习惯了游客的狐猴。有些地方做着实实在在的保护工作，有些则把动物当作摆设。
+facts_title: 要点
+facts:
+- label: 两类
+  value: 受保护的私人森林，以及有围栏的动物园
+- label: 著名例子
+  value: 7号国道旁的佩里耶拉斯保护区
+- label: 好的迹象
+  value: 野生动物自由生活，不被摆弄
+- label: 坏的迹象
+  value: 可以抱狐猴，把动物拿出来拍照
+sections:
+- heading: 差别很大的保护区
+  photo: destinations/montagne-d-ambre
+  caption: 琥珀山变色龙（Calumma amber），雄性。
+  paragraphs:
+  - 有些私人保护区保护着真正的森林：动物自由生活，向导像在国家公园里一样去寻找它们。另一些则是动物园或农场，有围栏、温室，动物被喂养以便游客轻松看到。
+  - 佩里耶拉斯保护区，又称马达加斯加奇珍园，位于塔那那利佛以东75公里、去安达西贝的路上，是最有名的例子。它最初是为异国动物贸易而建，展示围栏里的变色龙、壁虎和蛇，以及每天投喂的冕狐猴。
+- heading: 摆弄动物的问题
+  paragraphs:
+  - 在一些农场，向导会把变色龙和壁虎从藏身处拿出来，放在树枝或手上供人拍照。这些动物很难承受反复摆弄。还有的地方，把野外不在一起生活的物种关在同一个围栏里。
+  - 这些地方受欢迎，是因为能在短时间内看到很多动物。在安达西贝或拉努马法纳跟向导夜游一小时，常常就能在自然环境中看到好几只变色龙。
+- heading: 怎么选
+  paragraphs:
+  - 几个简单的问题能帮你分辨正规的地方。
+  bullets:
+  - 动物能自由躲藏吗？
+  - 向导展示时会不会触碰它们？
+  - 能抱狐猴或喂狐猴吗？如果能，就别去了。
+  - 这里是否参与保护或救护项目？
+tips:
+- kind: bonplan
+  text: 优先选择国家公园或森林保护区的夜游：能看到自由生活的变色龙、青蛙和鼠狐猴。
+- kind: avoid
+  text: 花钱抱变色龙或狐猴，或与从围栏里拿出来的动物合影。
+faq:
+- q: 变色龙农场合乎道德吗？
+  a: 要看情况。为拍照而摆弄动物或混养物种的地方有问题。不接触的观察更好。
+- q: 值得去佩里耶拉斯保护区吗？
+  a: 能在短时间内看到很多爬行动物，但那里的动物经常被摆弄。去安达西贝夜游是不错的替代。
+- q: 私人保护区能代替国家公园吗？
+  a: 保护真正森林的私人森林保护区可以。有围栏的动物园不行。
+sources:
+- name: 维基百科：佩里耶拉斯保护区（马达加斯加奇珍园）
+  url: https://en.wikipedia.org/wiki/Peyrieras_Reptile_Reserve
+- name: Lemur Conservation Network：为什么不要触摸狐猴
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- preparer/lemuriens-apprivoises
+- nature/cameleons
+- destinations/andasibe

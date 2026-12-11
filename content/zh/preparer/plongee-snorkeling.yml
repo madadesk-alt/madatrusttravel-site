@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 潜水与浮潜
+title: 马达加斯加潜水与浮潜：最佳地点与合适季节
+description: 在马达加斯加哪里潜水和浮潜：贝岛及周边岛屿、西南部的伊法蒂和阿纳卡奥、东部的圣玛丽岛。季节、能见度和选择建议。
+intro: 马达加斯加有近5000公里海岸线，但潜水主要集中在三个地区：西北部的贝岛群岛、西南部的伊法蒂和阿纳卡奥泻湖，以及东部的圣玛丽岛。每个地区都有自己的季节和特点。
+facts_title: 要点
+facts:
+- label: 最佳时间
+  value: 4月至12月，海面较平静
+- label: 避开
+  value: 1月至3月，降雨和气旋
+- label: 最可靠的海岸
+  value: 西海岸：贝岛、伊法蒂、阿纳卡奥
+- label: 轻松浮潜
+  value: 贝岛附近的塔尼凯利岛海洋公园
+sections:
+- heading: 贝岛及周边岛屿
+  photo: destinations/nosy-tanikely
+  caption: 塔尼凯利岛珊瑚礁上的一条斑点隆头鱼。
+  paragraphs:
+  - 这是设施最完善的地区，安巴托洛阿卡和岛的西海岸有多家潜水中心。出海可去周边岛屿，多日航行可一直到米齐奥群岛和拉达马群岛。
+  - 浮潜首选塔尼凯利岛，一个乘船半小时可达的小型海洋公园：不用离开浅水区，就能看到海龟和礁鱼。9月至12月，海湾还会迎来鲸鲨。
+- heading: 伊法蒂、阿纳卡奥和西南部
+  paragraphs:
+  - 在图利亚拉以北，伊法蒂泻湖受一道长长的珊瑚礁保护。曼吉利的潜水中心会带新手和老手去礁外的峭壁潜水。
+  - 再往南，阿纳卡奥和韦岛小岛从海滩或乘独木舟都能找到不错的浮潜点。这里一年大部分时间干燥晴朗，有利于能见度。
+- heading: 圣玛丽岛和东海岸
+  paragraphs:
+  - 圣玛丽岛有珊瑚礁、几处沉船，安博迪福塔特拉有潜水中心。这里天气多变：雨水很多，尤其是1月至5月，海面可能持续不平静。
+  - 人们来这里主要是为了7月至9月的座头鲸。如果潜水是你的首要目标，西海岸更稳妥。
+  bullets:
+  - 带上潜水日志，有体检证明的话也带上。
+  - 检查装备状况，以及船上是否配有氧气。
+  - 不要触碰珊瑚和海龟，不要喂鱼。
+tips:
+- kind: bonplan
+  text: 初次体验的话，去塔尼凯利岛或韦岛浮潜一次就够了：水浅、花费不高，鱼也多。
+- kind: avoid
+  text: 1月至3月潜水。雨季能见度下降，气旋还可能取消出海。
+faq:
+- q: 马达加斯加潜水的最佳季节是什么时候？
+  a: 一般是4月至12月，海面更平静，海水更清澈。从贝岛到阿纳卡奥的西海岸条件最稳定。
+- q: 在马达加斯加可以体验潜水吗？
+  a: 可以。贝岛、伊法蒂和圣玛丽岛的潜水中心都提供体验潜水和课程。请选择隶属于认可机构的中心。
+- q: 不坐船哪里可以浮潜？
+  a: 阿纳卡奥的海滩和伊法蒂泻湖的部分区域。去塔尼凯利岛和韦岛需要乘船或独木舟短程渡海。
+sources:
+- name: PADI：在马达加斯加潜水
+  url: https://www.padi.com/fr/diving-in/madagascar/
+- name: Partir Où：马达加斯加什么时候潜水
+  url: https://www.partirou.com/quand/plonger/madagascar/
+related:
+- preparer/requins-baleines
+- destinations/nosy-tanikely
+- destinations/tulear-ifaty

@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 森林砍伐：能做什么？
+title: 马达加斯加的森林砍伐：旅行者能做什么
+description: 马达加斯加的森林砍伐在路上就能看到：烧过的山丘、木炭、缩小的森林。原因、数据说明了什么，以及旅行者可做的事。
+intro: 路上光秃的山丘、刀耕火种的烟雾和7号国道边成袋的木炭，让很多旅行者印象深刻。森林砍伐是马达加斯加的大问题之一。游客无法解决它，但有些选择确实有意义。
+facts_title: 要点
+facts:
+- label: 2001-2023年
+  value: 约490万公顷林木覆盖消失，占29%
+- label: 保护区
+  value: 到2023年底，原有森林已失去近一半
+- label: 主要原因
+  value: 刀耕火种、木炭、珍贵木材
+- label: 有帮助的做法
+  value: 为公园、向导和当地项目付费
+sections:
+- heading: 看到了什么，为什么
+  photo: img/rizieres-collines
+  caption: 高原山脚下的梯田。
+  paragraphs:
+  - 根据全球森林观察的数据，2001年至2023年间，马达加斯加失去了约490万公顷林木覆盖，相当于2000年覆盖面积的29%。据2024年发布的一份评估，就连保护区也失去了近一半的原有森林。
+  - 一个主要原因是"塔维"，即刀耕火种：砍伐焚烧后种稻米或木薯，之后土地变得贫瘠。此外还有广泛用于做饭的木炭，以及紫檀、乌木等珍贵木材的非法采伐。
+- heading: 与贫困相关的原因
+  paragraphs:
+  - 对大多数农村家庭来说，森林提供田地、木柴和收入。往往没有简单的替代办法。所以成功的项目会让村庄参与保护，提供工作、学校或更可持续的农业。
+  - 公园门票收入的一部分会回馈周边社区。你的到访因此支持了与森林相关的工作。
+- heading: 你能做什么
+  paragraphs:
+  - 有用的做法很简单，主要体现在你怎么花钱。
+  bullets:
+  - 参观公园，雇用当地协会的向导。
+  - 住在雇用当地人并保护森林的度假屋。
+  - 不买紫檀、乌木或来源不明的木制品。
+  - 支持你了解其工作的马达加斯加植树或保护组织。
+tips:
+- kind: bonplan
+  text: 社区公园和由村庄管理的保护区，比如安巴拉瓦附近的安加，展示了保护如何养活一个社区。
+- kind: avoid
+  text: 购买珍贵木材制品。这种买卖助长非法采伐。
+faq:
+- q: 马达加斯加还在失去森林吗？
+  a: 是的。据全球森林观察，2001年至2023年间，该国失去了约29%的林木覆盖。
+- q: 马达加斯加森林砍伐的原因是什么？
+  a: 主要是刀耕火种、木炭和珍贵木材的非法采伐，背景是农村贫困。
+- q: 旅游对森林有帮助吗？
+  a: 如果它雇用当地人并资助保护区，就能有帮助。公园门票收入的一部分会回馈社区。
+sources:
+- name: Forest Trends：马达加斯加的林木覆盖损失
+  url: https://www.forest-trends.org/idat_countries/madagascar/
+- name: Global Forest Watch：马达加斯加的森林监测
+  url: https://www.globalforestwatch.org/blog/forest-insights/tailoring-forest-monitoring-madagascar
+related:
+- preparer/volontariat
+- preparer/parcs-nationaux-tarifs
+- nature/especes-disparues

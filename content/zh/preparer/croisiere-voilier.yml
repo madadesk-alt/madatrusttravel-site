@@ -1,0 +1,62 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 帆船游
+title: 贝岛群岛和拉达马群岛的帆船或双体船游
+description: 从贝岛出发的帆船或双体船航行：米齐奥群岛和拉达马群岛、伊兰贾岛、行程天数、季节和预订方式。
+intro: 贝岛周围很多岛屿只能坐船去。几天的航行能比一日游走得更远：安静的锚地、渔村，以及少有人去的珊瑚礁浮潜。
+facts_title: 要点
+facts:
+- label: 出发地
+  value: 贝岛，常在火山口码头
+- label: 向北
+  value: 米齐奥群岛
+- label: 向南
+  value: 伊兰贾岛和拉达马群岛
+- label: 形式
+  value: 配船长和船员的船
+sections:
+- heading: 航线
+  photo: destinations/nosy-iranja
+  caption: 低潮时伊兰贾岛的沙洲。
+  paragraphs:
+  - 向北，米齐奥群岛有玄武岩柱、无人海滩和不错的浮潜点。向南，航线经过伊兰贾岛及其沙洲，然后到达拉达马群岛。
+  - 拉达马群岛属于萨哈马拉扎-拉达马群岛国家公园，是联合国教科文组织生物圈保护区。只能走海路到达，有干旱林、红树林和珊瑚礁。
+- heading: 船上生活
+  paragraphs:
+  - 大多数航行乘坐配船长的帆船或双体船，常常还有厨师。不带船员的租船很少见，有的公司干脆拒绝。可以包下整艘船，也可以在拼船航次中订一个船舱。
+  - 每天在航行、游泳和登岸之间交替。有时可选水肺潜水。淡水和电力有限，船上生活很简单。
+- heading: 季节和预算
+  paragraphs:
+  - 根据运营商不同，航行季从3月或4月到12月，避开雨季和气旋最盛的时期。年底时可能在贝岛近海遇到鲸鲨。
+  - 价格因船的大小、季节和人数差别很大。请索要详细报价：饮食、燃料、公园费和潜水有时另外收费。
+  bullets:
+  - 夜数和计划停靠点
+  - 包含哪些：餐食、饮料、燃料、费用
+  - 船上的安全和浮潜装备
+  - 恶劣天气时的取消条件
+tips:
+- kind: bonplan
+  text: 三到四晚的航行就足以到达米齐奥群岛或伊兰贾岛，不必整天都在海上。
+- kind: avoid
+  text: 不清楚包含哪些就预订。燃料和各种费用的附加会让账单上涨。
+faq:
+- q: 贝岛周边航行需要几天？
+  a: 一般三到六晚。去拉达马群岛则需五晚或更久。
+- q: 可以不带船长租帆船吗？
+  a: 很少。大多数公司要求配船长，他熟悉水流、礁石和锚地。
+- q: 最佳时间是什么时候？
+  a: 雨季以外的4月至12月。具体条件取决于群岛和运营商。
+sources:
+- name: Le Routard：拉达马群岛
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: Liveaboard：拉达马群岛的航行
+  url: https://www.liveaboard.com/fr/diving/madagascar/radama-archipelago
+related:
+- destinations/nosy-be
+- destinations/nosy-mitsio
+- preparer/plongee-snorkeling

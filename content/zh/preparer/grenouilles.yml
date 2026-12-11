@@ -1,0 +1,61 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 青蛙
+title: 马达加斯加的青蛙：金色曼蛙及其他
+description: 马达加斯加有300多种青蛙，几乎全是特有种。金色曼蛙、树蛙、番茄蛙：在哪里、如何观察。
+intro: 马达加斯加没有本土蟾蜍，也没有蝾螈，却有数百种别处没有的青蛙。有的极小，有的鲜红，有的是苔藓色。在雨林夜游，常常能看到好几种。
+facts_title: 要点
+facts:
+- label: 已描述物种
+  value: 300多种，还有数百种有待描述
+- label: 特有率
+  value: 接近100%
+- label: 最有名的
+  value: 金色曼蛙，受威胁物种
+- label: 地点
+  value: 安达西贝、拉努马法纳、马罗杰吉、马苏阿拉
+sections:
+- heading: 另一个世界
+  photo: destinations/andasibe
+  caption: 安达西贝森林树上的一只大狐猴和它的幼崽。
+  paragraphs:
+  - 马达加斯加已描述的青蛙有300多种，基因分析还发现了数百种尚未命名的种类。几乎全部是特有种：只在这里存在。
+  - 研究人员认为，这个岛是世界上一夜之间能看到最多物种和个体的地方之一。但森林砍伐和气候变化正威胁着其中很多种类。
+- heading: 值得寻找的种类
+  paragraphs:
+  - 金色曼蛙是一种鲜橙色的小青蛙，被列为受威胁物种。它生活在安达西贝附近莫拉曼加周边的几片湿地中。其他曼蛙有绿色、黑色或蓝色的，在东部森林中可以见到。像美洲的箭毒蛙一样，它们从食物中获取毒素，并用鲜艳的颜色示警。
+  - 马岛树蛙属的树蛙眼睛大，常常颜色鲜艳，生活在溪流附近。鲜红的番茄蛙见于马鲁安采特拉和东北部。有些侏儒种只有一厘米多长。
+- heading: 如何观察
+  paragraphs:
+  - 夜游必不可少：大多数青蛙在日落后活跃，尤其是11月至3月的雨季。向导会循着叫声，在溪边和低矮叶片上找到它们。
+  bullets:
+  - 头灯和不怕泥的鞋
+  - 不要用手抓青蛙：它们的皮肤脆弱，有时有毒
+  - 碰过植物后要洗手
+  - 即使在夜里也不要离开步道
+tips:
+- kind: bonplan
+  text: 安达西贝是入门的好地方：在路边或社区保护区夜游，常常能看到好几种。
+- kind: avoid
+  text: 买青蛙，或让人把青蛙从栖息地拿出来放在手上给你看。
+faq:
+- q: 马达加斯加有多少种青蛙？
+  a: 已描述的有300多种，可能还有数百种有待描述。
+- q: 在哪里能看到金色曼蛙？
+  a: 在安达西贝附近莫拉曼加周边的几片湿地。它很稀少且受威胁，当地向导会知道能否看到。
+- q: 观察青蛙的最佳季节是什么时候？
+  a: 11月至3月炎热潮湿的季节，它们鸣叫和繁殖的时候。
+sources:
+- name: 维基百科：马达加斯加两栖动物列表
+  url: https://www.wikipedia.org/wiki/Amphibians_of_Madagascar
+- name: Mongabay：马达加斯加的青蛙
+  url: https://news.mongabay.com/2010/03/photos-madagascars-wonderful-and-wild-frogs-an-interview-with-sahonagasy
+related:
+- preparer/insectes
+- destinations/andasibe
+- nature/cameleons

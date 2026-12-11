@@ -1,0 +1,62 @@
+template: article
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+name: 摩托车、四轮摩托或自行车
+title: 骑摩托车、四轮摩托或自行车游马达加斯加
+description: 在马达加斯加租摩托车或四轮摩托、骑自行车旅行：驾照、路况、安全、推荐地区和两轮出行的注意事项。
+intro: 马达加斯加的道路让很多旅行者望而却步，却也让喜欢土路的人乐在其中。骑摩托、四轮摩托或自行车，能走汽车难走的路，穿过远离常规线路的村庄。前提是做好准备。
+facts_title: 要点
+facts:
+- label: 驾照
+  value: 本国驾照加国际驾照
+- label: 租赁
+  value: 主要在贝岛、迭戈和塔那那利佛
+- label: 合适的车
+  value: 125至250毫升左右的小型越野摩托
+- label: 最大危险
+  value: 路况和交通
+sections:
+- heading: 骑摩托车或四轮摩托
+  photo: preparer/securite
+  caption: 一条湿漉漉的公路穿过绿意环绕的村庄。
+  paragraphs:
+  - 摩托车、踏板车和四轮摩托的租赁主要集中在贝岛、迭戈-苏亚雷斯和塔那那利佛。有些旅行社还组织带保障车的多日向导骑行。
+  - 短期停留时本国驾照通常被认可，但请带上国际驾照：能免去检查站的麻烦。租车公司常要求较高押金，现金或刷卡。
+- heading: 路况
+  paragraphs:
+  - 柏油国道，如7号国道，状况参差不齐。其余路网是土路、沙路或红土路，雨季会变成泥地。轻便的摩托比大型公路摩托更好走。
+  - 城外加油站很少：一有机会就加满油。避免夜间骑行：行人、瘤牛车和不开灯的车辆都很难看清。
+  bullets:
+  - 头盔、手套和遮盖身体的衣服
+  - 备用内胎和修补工具
+  - 手机离线地图
+  - 驾照和车辆证件复印件
+- heading: 骑自行车
+  paragraphs:
+  - 有些旅行者骑自行车穿越全国，常经高原和7号国道。上坡漫长，沿海炎热，零件难找：出发时要带一辆结实的车和修理工具。
+  - 丛林出租车可以把自行车放在车顶，帮你跳过一段路程。在当地，比如在安齐拉贝或贝岛租一天山地车，是探索一个地区的好方法。
+tips:
+- kind: bonplan
+  text: 先在贝岛骑一天四轮摩托或摩托车：距离短，环岛很容易。
+- kind: avoid
+  text: 夜间骑行，或买了不涵盖两轮车的保险。
+faq:
+- q: 在马达加斯加开车需要国际驾照吗？
+  a: 短期停留时本国驾照常被认可，但建议带国际驾照，有些租车公司会要求。
+- q: 在马达加斯加哪里能租摩托车？
+  a: 主要在贝岛、迭戈-苏亚雷斯和塔那那利佛。其他地方很少。
+- q: 可以骑自行车穿越马达加斯加吗？
+  a: 可以，但很辛苦：道路破损、长坡多、零件少。需要能自己修车。
+sources:
+- name: 比利时外交部：马达加斯加实用信息
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/informations-pratiques-pour-madagascar
+- name: Nosy Be Tourisme：摩托骑行
+  url: https://nosybe-tourisme.com/en/what-to-do/motorizedraid/
+related:
+- preparer/location-voiture
+- preparer/securite
+- preparer/temps-de-trajet
