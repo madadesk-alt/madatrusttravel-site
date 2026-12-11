@@ -1,0 +1,55 @@
+template: article
+name: Schiffsmodelle
+title: 'Schiffsmodelle aus Madagaskar: die Werkstatt Le Village in Tana'
+description: Holznachbauten berühmter Schiffe, in Antananarivo von Hand nach den Originalplänen gefertigt. Die Geschichte der Werkstatt Le Village und was man vor dem Kauf wissen sollte.
+kicker: Kunsthandwerk
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Kunsthandwerk
+intro: In Antananarivo, weit weg vom Meer, baut ein Team von Handwerkern seit 1993 Holzmodelle berühmter Schiffe, die in die ganze Welt verkauft werden. Die Werkstatt heißt Le Village.
+facts_title: Das Wichtigste
+facts:
+- label: Die Werkstatt
+  value: Le Village, in Antananarivo, seit 1993
+- label: Die Handwerker
+  value: Rund dreißig, in neun Werkstätten
+- label: Die Modelle
+  value: Historische Schiffe, Segelschiffe, Ozeandampfer
+- label: Preis
+  value: Von kleinen Modellen bis zu Sammlerstücken
+sections:
+- heading: Schiffe nach den Plänen
+  paragraphs:
+  - 'Gegründet hat die Werkstatt ein Franzose, seit 2023 gehört sie Grégory Postel. Die Handwerker arbeiten nach den Originalplänen der Schiffe und versuchen, sie so getreu wie möglich nachzubauen: Rumpf, Kanonen, Segel und Takelage.'
+  - Rund dreißig Handwerker verteilen sich auf neun Werkstätten, und jedes Modell wandert von einer zur nächsten. Papst Franziskus hat eines bekommen, und die spanische Königsfamilie sowie Fürst Albert von Monaco besitzen welche.
+- heading: Besuchen und kaufen
+  paragraphs:
+  - 'Le Village bietet Dutzende Modelle an, von alten Großseglern bis zu Ozeandampfern. Die kleinsten sind für Sammler erschwinglich, die größten Nachbauten kosten über 2000 Euro. Erkundigen Sie sich vorher: Die Werkstatt empfängt Besucher, wenn es ihr passt.'
+  bullets:
+  - Verlangen Sie eine flugtaugliche Verpackung
+  - Ein großes Stück lieber verschicken als selbst tragen
+  - Prüfen Sie, ob Masten und Rahen fest sitzen
+  - Bewahren Sie die Rechnung für den Zoll auf
+tips:
+- kind: bonplan
+  text: 'Vergleichen Sie vor Ort mehrere Modelle: Der Preis hängt vor allem von Größe und Detailgrad ab, und ein kleines, sauber gearbeitetes Schiff ist ein schönes Geschenk.'
+- kind: avoid
+  text: Ein Modell ohne feste Kiste ins aufgegebene Gepäck legen. Masten und Takelage überstehen keine Stöße.
+faq:
+- q: Kann man die Werkstatt Le Village besichtigen?
+  a: Die Werkstatt in Antananarivo empfängt Besucher, wenn es ihr passt. Erkundigen Sie sich vorher, über Ihr Hotel oder Ihre Agentur.
+- q: Was kostet ein Schiffsmodell?
+  a: Die Preise reichen von erschwinglichen kleinen Modellen bis zu großen Sammlerstücken, die über 2000 Euro kosten.
+- q: Wie bringt man ein Modell nach Hause?
+  a: In einer festen Verpackung der Werkstatt, kleine Modelle im Handgepäck. Für große ist der Versand sicherer.
+sources:
+- name: 'ABC News (AP): Madagassische Modellbauer lassen verschollene Schiffe wieder aufleben'
+  url: https://abcnews.go.com/Lifestyle/wireStory/model-makers-madagascar-bringing-historys-long-lost-ships-114324510
+- name: 'Africanews: die Schiffsmodellbauer Madagaskars'
+  url: https://www.africanews.com/amp/2024/09/30/madagascars-model-ship-builders-make-countrys-crafstmanship-shine/
+related:
+- destinations/antananarivo
+- artisanat/bois-zafimaniry
+- preparer/souvenirs
+- preparer/rapporter-douane
