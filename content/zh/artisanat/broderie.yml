@@ -1,0 +1,55 @@
+template: article
+name: 刺绣
+title: 马达加斯加刺绣:桌布、司麦克与贝岛的绣娘
+description: 绣花桌布、家居织品和司麦克连衣裙:从塔那那利佛到埃尔维尔的马达加斯加刺绣艺术,以及如何挑选好作品。
+kicker: 手工艺
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 手工艺
+intro: 无论在塔那那利佛的市场,还是在贝岛埃尔维尔的海滨,都能看到绣花桌布和床单在风中晾晒。马达加斯加刺绣是需要耐心的活计,常由妇女在家或以小团体完成。一块大桌布可能要绣上好几周。
+facts_title: 要点
+facts:
+- label: 作品
+  value: 桌布、餐巾、床品、童装连衣裙
+- label: 特色
+  value: 司麦克,即在褶皱上刺绣
+- label: 在哪里看
+  value: 塔那那利佛、安齐拉贝、贝岛埃尔维尔
+- label: 耗时
+  value: 一块大桌布需三周到一个月
+sections:
+- heading: 耐心的手艺
+  paragraphs:
+  - 绣娘们用针一针一针地绣。可以看到殖民时期传下来的针法,如黎塞留镂空绣,也有马达加斯加图案和来自印度洋各地的影响。埃尔维尔的绣娘说,一块桌布需要三周到一个月。
+  - 马达加斯加还以司麦克闻名:先把布料抽成整整齐齐的褶皱,再在上面刺绣。绣花童装用的就是这种技法。
+- heading: 在哪里买
+  paragraphs:
+  - 在塔那那利佛,手工艺市场出售桌布、餐巾和连衣裙。在贝岛,埃尔维尔的绣娘在市场旁边摆卖,常常坐在地上一边做活一边卖。安齐拉贝有几家作坊把刺绣与其他手工艺结合在一起。
+  bullets:
+  - 翻到背面看看:好作品背面也干净整齐
+  - 检查彩线是否晕色
+  - 问清布料是棉还是化纤
+  - 定做的话要留出几周时间
+tips:
+- kind: bonplan
+  text: 直接向绣娘购买:你能看到正在绣的作品,可以挑选颜色,钱也直接交到绣它的人手里。
+- kind: avoid
+  text: 回家后马上用热水洗绣花桌布。第一次用冷水洗可以防止掉色。
+faq:
+- q: 什么是司麦克?
+  a: 在抽褶布料上进行的刺绣。先把布料抽褶,再在上面绣出图案。这是马达加斯加的特色,主要用于童装连衣裙。
+- q: 绣一块桌布需要多久?
+  a: 手工绣制的大桌布,埃尔维尔的绣娘说需要三周到一个月。
+- q: 在马达加斯加哪里买绣品?
+  a: 塔那那利佛的手工艺市场、贝岛埃尔维尔的绣娘,以及安齐拉贝的作坊。
+sources:
+- name: Mayotte Hebdo:埃尔维尔的绣娘
+  url: https://www.mayottehebdo.com/?p=69617
+- name: Copeps:马达加斯加手工艺,司麦克
+  url: https://copeps.fr/actualites/hautex-artisanat-de-madagascar/
+related:
+- artisanat/soie
+- destinations/nosy-be
+- destinations/antananarivo
+- preparer/souvenirs

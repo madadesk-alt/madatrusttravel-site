@@ -1,0 +1,58 @@
+template: article
+name: 编织工艺
+title: 马达加斯加编织:剑麻、马汉皮草、棕榈与竹
+description: 篮子、草席、帽子和果盘:除了酒椰纤维之外的马达加斯加编织材料、编织地区以及选购要点。
+kicker: 手工艺
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 手工艺
+intro: 编织是马达加斯加最普遍的手工艺。几乎每个市场上都有妇女出售自己编的篮子、草席和帽子。酒椰纤维最为有名,但每个地区也使用本地植物,形状和图案各不相同。
+facts_title: 要点
+facts:
+- label: 材料
+  value: 酒椰纤维、剑麻、马汉皮草、棕榈、竹
+- label: 编织者
+  value: 多为妇女,常在家中编织
+- label: 物品
+  value: 篮子、草席、帽子、果盘、包
+- label: 价格
+  value: 全国最便宜的纪念品之一
+sections:
+- heading: 一地一种纤维
+  paragraphs:
+  - 每个地区都编织身边生长的植物。马汉皮草是一种沼泽植物,可编成柔软的草席和篮子。南部使用大型种植园出产的龙舌兰类植物剑麻,做成结实的果盘和包。西海岸用棕榈叶编帽子和篮子,东部则用竹子做出较硬挺的物品。
+  - 酒椰纤维随处可见,另有专页介绍。编法常常就是物品的名字,图案也因村而异。
+- heading: 需要珍惜的资源
+  paragraphs:
+  - 编织养活了许多农村家庭,有时是唯一的收入来源。例如马汉皮草的茎有时被采割得比再生还快。以公平价格直接向编织者购买,有助于在不耗尽沼泽的前提下传承这门手艺。
+- heading: 选购要点
+  paragraphs:
+  - 各地市场都有编织品,塔那那利佛的拉迪格手工艺市场、安齐拉贝和图利亚拉也能买到。篮子很适合旅行携带:轻巧,能放进行李箱,还能用来收纳。
+  bullets:
+  - 检查编织是否均匀、提手是否结实
+  - 闻一闻纤维:有霉味说明没有晾干
+  - 优先选择天然染料,不易褪色
+  - 笑着讲价,但不要压低费时手工的价钱
+tips:
+- kind: bonplan
+  text: 旅行一开始就买个大篮子:在市场上可以代替塑料袋,回程时还能装纪念品。
+- kind: avoid
+  text: 把潮湿的篮子塞在包底。植物纤维不晾干很快就会发霉。
+faq:
+- q: 马达加斯加编织最常用的纤维是什么?
+  a: 酒椰纤维最有名,但剑麻、马汉皮草、棕榈叶和竹子也因地区而广泛使用。
+- q: 编织品能通过海关吗?
+  a: 可以。植物纤维的篮子和草席只要干燥清洁,通关没有问题。
+- q: 在马达加斯加哪里买编织品?
+  a: 几乎每个城镇的市场都有,尤其是塔那那利佛的拉迪格手工艺市场、安齐拉贝和图利亚拉。
+sources:
+- name: Copeps:马达加斯加编织的技法与历史
+  url: https://copeps.fr/actualites/vannerie-artisanat-malgache/
+- name: Bois et Forêts des Tropiques(CIRAD):马汉皮草编织
+  url: https://revues.cirad.fr/index.php/BFT/article/view/20543/20302
+related:
+- artisanat/raphia
+- preparer/souvenirs
+- preparer/marches
+- destinations/tulear-ifaty
