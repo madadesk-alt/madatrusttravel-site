@@ -1,0 +1,61 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Manglares y delfines
+title: 'Manglares y delfines: salidas al mar en Madagascar fuera de la temporada de ballenas'
+description: 'Dónde ver delfines y explorar manglares en Madagascar fuera de la temporada de ballenas: Nosy Be, Nosy Iranja, Lokobe, Andavadoaka, Mahajanga. Consejos para salidas respetuosas.'
+intro: 'Las ballenas jorobadas solo pasan una parte del año. El resto del tiempo, el mar y los manglares ofrecen otros encuentros: delfines, tortugas, rayas, aves y peces juveniles.'
+facts_title: Lo esencial
+facts:
+- label: Delfines
+  value: Sobre todo alrededor de Nosy Be y sus islas
+- label: Especies
+  value: Delfines acróbatas, delfines mulares comunes y del Indo-Pacífico
+- label: Manglares
+  value: Noroeste, oeste y suroeste
+- label: Temporada
+  value: Todo el año, mar más tranquilo de abril a diciembre
+sections:
+- heading: Los delfines alrededor de Nosy Be
+  photo: destinations/nosy-iranja
+  caption: La lengua de arena de Nosy Iranja con marea baja.
+  paragraphs:
+  - Las salidas en barco desde Nosy Be se cruzan a menudo con delfines, sobre todo camino de Nosy Iranja o de Nosy Tanikely. Se ven delfines acróbatas, que saltan girando sobre sí mismos, delfines mulares y a veces otros cetáceos.
+  - Algunos operadores proponen meterse al agua cerca de los grupos. Solo es aceptable si el barco mantiene la distancia, apaga el motor y deja que los delfines vengan o se vayan libremente.
+- heading: Los manglares
+  paragraphs:
+  - Los manglares bordean gran parte de la costa oeste. Sirven de criadero a peces y cangrejos, protegen la costa de las tormentas y albergan muchas aves.
+  - 'Se descubren en piragua: camino de Lokobe en Nosy Be, alrededor de Andavadoaka, donde los pueblos vezo los protegen, o cerca de Mahajanga y Morondava. Salga con marea alta, cuando los canales son navegables, y temprano por la mañana para las aves.'
+- heading: Una salida respetuosa
+  paragraphs:
+  - Las normas que valen para las ballenas valen también para los delfines y las tortugas. Evitan estresarlos y herirlos con las hélices.
+  bullets:
+  - El barco se acerca despacio, de lado, nunca de frente.
+  - Nada de perseguir ni rodear a un grupo.
+  - Pocos nadadores en el agua a la vez.
+  - No se toca, no se alimenta.
+tips:
+- kind: bonplan
+  text: 'Combine una mañana en piragua por los manglares con una tarde de snorkel: se ofrece a menudo en Nosy Be y en el suroeste.'
+- kind: avoid
+  text: Los barcos que se lanzan hacia los grupos de delfines para que todos salten al agua.
+faq:
+- q: ¿Dónde ver delfines en Madagascar?
+  a: Sobre todo alrededor de Nosy Be y sus islas, en las salidas hacia Nosy Iranja o Nosy Tanikely.
+- q: ¿Se puede nadar con delfines?
+  a: Algunos operadores lo proponen. Solo es aceptable si el barco se mantiene a distancia y deja que los delfines elijan acercarse.
+- q: ¿Dónde descubrir los manglares?
+  a: En piragua cerca de Lokobe en Nosy Be, alrededor de Andavadoaka, Mahajanga o Morondava.
+sources:
+- name: 'Reef and Rainforest: cetáceos observados alrededor de Nosy Iranja'
+  url: https://reefandrainforest.co.uk/accommodation/bivouac-a-nosy-iranja
+- name: 'Wikipedia: los manglares de Madagascar'
+  url: https://en.wikipedia.org/wiki/Madagascar_mangroves
+related:
+- nature/baleines
+- destinations/lokobe
+- destinations/andavadoaka

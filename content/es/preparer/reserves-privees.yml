@@ -1,0 +1,61 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Reservas privadas y granjas
+title: 'Reservas privadas y parques de animales en Madagascar: cuáles elegir'
+description: 'Reservas privadas, granjas de reptiles y parques de animales en Madagascar: qué se ve, las preguntas sobre bienestar animal que conviene hacerse y cómo elegir.'
+intro: Entre dos parques nacionales, muchos circuitos se detienen en una reserva privada o una granja de reptiles. Allí se ven camaleones de cerca, a veces lémures acostumbrados a los visitantes. Algunos de estos lugares hacen un trabajo serio, otros tratan a los animales como decorado.
+facts_title: Lo esencial
+facts:
+- label: Dos tipos
+  value: Bosques privados protegidos, y parques de animales con recintos
+- label: Ejemplo conocido
+  value: La reserva Peyrieras, en la RN2
+- label: Buena señal
+  value: Animales salvajes en libertad, sin manipulación
+- label: Mala señal
+  value: Lémures para coger, animales sacados para la foto
+sections:
+- heading: Reservas muy distintas
+  photo: destinations/montagne-d-ambre
+  caption: Camaleón de la Montagne d'Ambre (Calumma amber), macho.
+  paragraphs:
+  - 'Algunas reservas privadas protegen un bosque de verdad: los animales viven en libertad y el guía los busca, como en un parque nacional. Otras son parques de animales o granjas, con recintos, invernaderos y animales alimentados para verlos fácilmente.'
+  - La reserva Peyrieras, también llamada Madagascar Exotic, a 75 km al este de Tana en la carretera de Andasibe, es el ejemplo más conocido. Creada al principio para el comercio de animales exóticos, muestra camaleones, geckos y serpientes en recintos, y sifakas alimentados cada día.
+- heading: El problema de la manipulación
+  paragraphs:
+  - En varias granjas, los guías sacan a los camaleones y geckos de sus escondites y los ponen en una rama o una mano para la foto. Estos animales soportan mal la manipulación repetida. En otros lugares, especies que no conviven en libertad comparten el mismo recinto.
+  - Estos lugares gustan porque se ven muchos animales en poco tiempo. Una hora de paseo nocturno con guía en Andasibe o Ranomafana suele mostrar varios camaleones, en su medio.
+- heading: Cómo elegir
+  paragraphs:
+  - Unas preguntas sencillas permiten reconocer los lugares serios.
+  bullets:
+  - ¿Los animales pueden esconderse libremente?
+  - ¿El guía los muestra sin tocarlos?
+  - ¿Se puede coger o alimentar a un lémur? Si es así, siga su camino.
+  - ¿Participa el lugar en un programa de conservación o de cuidados?
+tips:
+- kind: bonplan
+  text: 'Prefiera una visita nocturna en un parque nacional o una reserva forestal: se ven camaleones, ranas y microcebos en libertad.'
+- kind: avoid
+  text: Pagar por sostener un camaleón o un lémur, o por una foto con un animal sacado de su recinto.
+faq:
+- q: ¿Son éticas las granjas de camaleones?
+  a: Depende. Las que manipulan a los animales para la foto o mezclan especies plantean problemas. Es preferible observar sin contacto.
+- q: ¿Hay que visitar la reserva Peyrieras?
+  a: Permite ver muchos reptiles en poco tiempo, pero allí los animales se manipulan a menudo. Una visita nocturna en Andasibe es una buena alternativa.
+- q: ¿Puede una reserva privada sustituir a un parque nacional?
+  a: Una reserva forestal privada, sí, si protege un bosque de verdad. Un parque de animales con recintos, no.
+sources:
+- name: 'Wikipedia: la reserva Peyrieras (Madagascar Exotic)'
+  url: https://en.wikipedia.org/wiki/Peyrieras_Reptile_Reserve
+- name: 'Lemur Conservation Network: por qué no tocar a los lémures'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- preparer/lemuriens-apprivoises
+- nature/cameleons
+- destinations/andasibe

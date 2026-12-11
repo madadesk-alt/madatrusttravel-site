@@ -1,0 +1,61 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Las ranas
+title: 'Las ranas de Madagascar: la mantela dorada y las demás'
+description: 'Madagascar tiene más de 300 especies de ranas, casi todas endémicas. Mantela dorada, ranas arborícolas, rana tomate: dónde y cómo observarlas.'
+intro: Madagascar no tiene sapos nativos ni salamandras, pero sí cientos de especies de ranas que no existen en ningún otro lugar. Algunas son diminutas, otras rojo vivo o del color del musgo. Un paseo nocturno por la selva húmeda suele permitir ver varias.
+facts_title: Lo esencial
+facts:
+- label: Especies descritas
+  value: Más de 300, y cientos aún por describir
+- label: Endemismo
+  value: Casi el 100 %
+- label: La más famosa
+  value: La mantela dorada, especie amenazada
+- label: Dónde
+  value: Andasibe, Ranomafana, Marojejy, Masoala
+sections:
+- heading: Un mundo aparte
+  photo: destinations/andasibe
+  caption: Un indri y su cría en un árbol del bosque de Andasibe.
+  paragraphs:
+  - 'En Madagascar se han descrito algo más de 300 especies de ranas, y los análisis genéticos revelan cientos más que aún no tienen nombre. Casi todas son endémicas: solo existen aquí.'
+  - Los investigadores consideran la isla uno de los lugares del mundo donde se pueden ver más especies e individuos en una sola noche. Aun así, la deforestación y el cambio climático amenazan a muchas de ellas.
+- heading: Las especies que buscar
+  paragraphs:
+  - La mantela dorada es una ranita naranja vivo incluida entre las especies amenazadas. Vive en algunas zonas húmedas alrededor de Moramanga, cerca de Andasibe. Otras mantelas, verdes, negras o azules, aparecen en los bosques del este. Como las ranas flecha de América, obtienen toxinas de su alimentación y las anuncian con sus colores.
+  - Las ranas arborícolas del género Boophis tienen ojos grandes, a menudo de colores, y viven cerca de los arroyos. La rana tomate, rojo vivo, se encuentra en Maroantsetra y el noreste. Algunas especies enanas apenas superan el centímetro.
+- heading: Cómo observarlas
+  paragraphs:
+  - 'La visita nocturna es imprescindible: la mayoría de las ranas están activas tras la puesta de sol, sobre todo en la temporada de lluvias, de noviembre a marzo. Los guías las localizan por su canto, a lo largo de los arroyos y en las hojas bajas.'
+  bullets:
+  - Linterna frontal y calzado que no tema el barro
+  - 'No coja las ranas en la mano: su piel es frágil y a veces tóxica'
+  - Lávese las manos si ha tocado la vegetación
+  - No salga del sendero, ni siquiera de noche
+tips:
+- kind: bonplan
+  text: 'Andasibe es un buen lugar para empezar: la visita nocturna junto a la carretera o en la reserva comunitaria suele mostrar varias especies.'
+- kind: avoid
+  text: Comprar ranas o aceptar que saquen una de su medio para enseñársela en la mano.
+faq:
+- q: ¿Cuántas especies de ranas hay en Madagascar?
+  a: Algo más de 300 especies descritas, y probablemente varios cientos más por describir.
+- q: ¿Dónde ver la mantela dorada?
+  a: En algunas zonas húmedas alrededor de Moramanga, cerca de Andasibe. Es rara y está amenazada; un guía local sabrá si es posible verla.
+- q: ¿Cuál es la mejor temporada para las ranas?
+  a: La estación cálida y húmeda, de noviembre a marzo, cuando cantan y se reproducen.
+sources:
+- name: 'Wikipedia: lista de anfibios de Madagascar'
+  url: https://www.wikipedia.org/wiki/Amphibians_of_Madagascar
+- name: 'Mongabay: las ranas de Madagascar'
+  url: https://news.mongabay.com/2010/03/photos-madagascars-wonderful-and-wild-frogs-an-interview-with-sahonagasy
+related:
+- preparer/insectes
+- destinations/andasibe
+- nature/cameleons

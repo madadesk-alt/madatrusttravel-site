@@ -1,0 +1,61 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Los papeles que llevar encima
+title: Los papeles que llevar encima durante un viaje a Madagascar
+description: 'Qué documentos llevar encima en Madagascar: pasaporte, visado, copias, permiso de conducir, seguro. Cómo son los controles de carretera y cómo proteger sus papeles.'
+intro: En las carreteras de Madagascar, los controles de policía y gendarmería son frecuentes. Hay que poder mostrar los papeles, sin por ello llevar el pasaporte a todas partes por la calle.
+facts_title: Lo esencial
+facts:
+- label: Pasaporte
+  value: Válido 6 meses después de la llegada, con el visado
+- label: En carretera
+  value: Pasaporte o copia según el caso, permiso si conduce
+- label: Copias
+  value: En papel y digitales, separadas del original
+- label: Siempre
+  value: Datos del seguro y de la embajada
+sections:
+- heading: Los documentos esenciales
+  photo: preparer/visa
+  caption: Pasaportes europeos y billetes en euros sobre un mapa.
+  paragraphs:
+  - Su pasaporte debe ser válido al menos seis meses después de la fecha de llegada y llevar el visado o el sello de entrada. Es el documento que cuenta en un control, en el hotel y para comprar una tarjeta SIM.
+  - Guarde también el certificado del seguro con el número de asistencia, su billete de vuelta y, si conduce, su permiso y un permiso internacional.
+- heading: Los controles de carretera
+  paragraphs:
+  - 'Las autoridades instalan con regularidad controles en las carreteras. Suelen ser de rutina: se revisan los papeles del vehículo y a veces la identidad de los pasajeros. Mantenga la calma y la cortesía, y deje hablar a su conductor si conoce el procedimiento.'
+  - Si le piden una suma sin motivo claro, pida educadamente un recibo o el motivo de la multa. Ante un problema serio, contacte con su embajada.
+- heading: Proteger sus papeles
+  paragraphs:
+  - En la ciudad hay carteristas. Muchos viajeros dejan el pasaporte en la caja fuerte del hotel y salen con una copia. En carretera, en cambio, lleve el original consigo o en el vehículo, en una funda segura.
+  bullets:
+  - Fotocopia en color del pasaporte y del visado, guardada aparte
+  - Copia digital en su correo o en un almacenamiento en línea
+  - Números de emergencia anotados en papel
+  - Inscripción en el servicio de su ministerio (Fil d'Ariane para los franceses)
+tips:
+- kind: bonplan
+  text: Fotografíe cada página útil del pasaporte, el visado y el permiso, y envíeselas por correo antes de salir.
+- kind: avoid
+  text: Llevar el pasaporte, el dinero y el teléfono en el mismo bolsillo o la misma bolsa.
+faq:
+- q: ¿Hay que llevar el pasaporte encima en Madagascar?
+  a: En carretera sí, o al menos en el vehículo. En la ciudad a menudo basta una copia, con el original en la caja fuerte del hotel.
+- q: ¿Qué hacer si pierde el pasaporte?
+  a: Denuncie la pérdida a la policía y luego contacte con su embajada o consulado, que puede expedir un documento de viaje. Una copia agiliza los trámites.
+- q: ¿Son frecuentes los controles de carretera?
+  a: Sí, en todo el país. Suelen ser rápidos si los papeles están en regla.
+sources:
+- name: 'Voyage.gc.ca: consejos a los viajeros para Madagascar'
+  url: https://voyage.gc.ca/destinations/madagascar
+- name: 'Servicio Europeo de Acción Exterior: protección consular en Madagascar'
+  url: https://eeas.europa.eu/delegations/madagascar/protection-consulaire-des-citoyens-de-lue-%C3%A0-madagascar_fr
+related:
+- preparer/visa
+- preparer/securite
+- preparer/se-soigner

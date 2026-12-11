@@ -1,0 +1,62 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Pesca deportiva
+title: 'Pesca de altura en Madagascar: Nosy Be, Mitsio y el norte'
+description: 'Pesca deportiva y de altura en Madagascar: lugares en torno a Nosy Be, las Mitsio y las Radama, especies, temporadas, coste de una salida y captura y suelta.'
+intro: El noroeste de Madagascar atrae a los pescadores deportivos por sus jureles, atunes y peces de pico. Las salidas parten sobre todo de Nosy Be, por un día o en cruceros de varios días hacia los archipiélagos.
+facts_title: Lo esencial
+facts:
+- label: Base principal
+  value: Nosy Be
+- label: Especies
+  value: Jurel gigante, atún diente de perro, sierra, marlín, pez vela
+- label: Temporada
+  value: Casi todo el año, salvo febrero y marzo
+- label: Práctica recomendada
+  value: Captura y suelta para los peces grandes
+sections:
+- heading: Dónde pescar
+  photo: destinations/nosy-mitsio
+  caption: El agua turquesa de Nosy Tsarabanjina, en el archipiélago de las Mitsio.
+  paragraphs:
+  - Nosy Be concentra los clubes y los barcos equipados. Desde allí se pesca al curricán mar adentro, con popper en los arrecifes de las Mitsio o con jig en los bancos más alejados. Los cruceros de varios días hacia las Radama o las Mitsio permiten llegar a zonas poco pescadas.
+  - Sainte-Marie, en el este, tiene también algunos barcos de pesca de altura, con una temporada más corta por el tiempo.
+- heading: Especies y temporadas
+  paragraphs:
+  - El jurel gigante, el atún diente de perro, la sierra y el dorado son las capturas más buscadas. Los marlines y los peces vela pasan sobre todo de abril a julio según algunos operadores, mientras que la pesca con popper del jurel suele recomendarse de septiembre a diciembre.
+  - Febrero y marzo, en plena temporada de lluvias y ciclones, son el periodo menos favorable.
+- heading: Organizar la salida
+  paragraphs:
+  - 'Una salida se reserva por media jornada, por jornada o como estancia completa. Los precios dependen del tamaño del barco, del combustible y de la distancia: pida un presupuesto preciso y compruebe qué se incluye.'
+  - Prefiera un operador que practique la captura y suelta en los peces grandes y respete las zonas protegidas, como el parque marino de Nosy Tanikely. Los peces que se guarden deben limitarse a un consumo razonable a bordo o en el pueblo.
+  bullets:
+  - Material incluido o que hay que llevar
+  - Chalecos salvavidas, radio y botiquín a bordo
+  - Política de suelta
+  - 'Qué incluye: combustible, comidas, bebidas'
+tips:
+- kind: bonplan
+  text: Para una primera salida, media jornada de curricán alrededor de Nosy Be basta para hacerse una idea sin gran presupuesto.
+- kind: avoid
+  text: Pescar en un área marina protegida o quedarse con peces trofeo que nadie se comerá.
+faq:
+- q: ¿Cuál es la mejor temporada para la pesca de altura en Madagascar?
+  a: Se pesca casi todo el año, evitando febrero y marzo. Los periodos punta varían según las especies buscadas.
+- q: ¿Hace falta licencia de pesca?
+  a: En general se encargan los operadores de pesca deportiva. Pregúnteles qué incluye antes de reservar.
+- q: ¿Se pueden guardar las capturas?
+  a: Algunos barcos guardan unos peces para comer. Para los peces grandes, la suelta es cada vez más la norma.
+sources:
+- name: 'Nosy Be Tourisme: la pesca deportiva'
+  url: https://nosybe-tourisme.com/en/what-to-do/sport-fishing/
+- name: 'Constance Hotels: guía de la pesca en Madagascar'
+  url: https://www.constancehotels.com/en/blog/activities-sports/a-guide-to-fishing-in-madagascar/
+related:
+- preparer/croisiere-voilier
+- destinations/nosy-be
+- destinations/nosy-mitsio

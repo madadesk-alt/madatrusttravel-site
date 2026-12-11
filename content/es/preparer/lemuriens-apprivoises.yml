@@ -1,0 +1,61 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Lémures domesticados
+title: 'Una foto con un lémur en el hombro: por qué decir que no'
+description: En Madagascar, los lémures domesticados que se posan en el hombro de los turistas son a menudo animales capturados ilegalmente. Lo que dice la ley, los riesgos para el animal y cómo verlos de otra manera.
+intro: Un lémur en el hombro es la foto que muchos viajeros sueñan con llevarse. En algunos hoteles, restaurantes o islotes se la ofrecen a cambio de unos billetes. Detrás suele haber un animal salvaje capturado y retenido ilegalmente.
+facts_title: Lo esencial
+facts:
+- label: La ley
+  value: Tener un lémur está prohibido en Madagascar desde 1962
+- label: La magnitud
+  value: Más de 28.000 lémures retenidos ilegalmente en ciudades en tres años, según un estudio de 2015
+- label: El riesgo
+  value: Enfermedades transmitidas en ambos sentidos
+- label: La buena alternativa
+  value: Observar en el bosque, sin contacto
+sections:
+- heading: De dónde vienen estos lémures
+  photo: destinations/nosy-komba
+  caption: Una lémur negra hembra, en libertad en un tronco en Nosy Komba.
+  paragraphs:
+  - Todos los lémures están protegidos, y tener uno como mascota es ilegal en Madagascar desde 1962. Sin embargo, un estudio publicado en 2015 en la revista Oryx estimaba que más de 28.000 lémures habían sido retenidos ilegalmente en las ciudades del país en tres años.
+  - Muchos se capturan jóvenes en el bosque. Algunos acaban en hoteles o restaurantes para atraer a los turistas. Cada foto pagada alimenta este comercio.
+- heading: Malo para el animal, y para usted
+  paragraphs:
+  - El lémur es un animal social. Solo, atado o encerrado, mal alimentado, vive mal y a menudo poco tiempo. El contacto repetido con los humanos le transmite enfermedades, y un lémur estresado puede morder o arañar.
+  - Los investigadores y las asociaciones de protección, reunidos entre otros en la Lemur Conservation Network, piden a los viajeros que no cojan ni toquen lémures y que no compartan esas fotos, que animan a otros a hacer lo mismo.
+- heading: Cómo verlos de otra manera
+  paragraphs:
+  - Los parques nacionales y las reservas forestales permiten acercarse a lémures salvajes a pocos metros. En Andasibe, Ranomafana, Isalo o Berenty, los guías saben dónde encontrarlos.
+  bullets:
+  - Rechace con educación las ofertas de foto con un lémur.
+  - No dé nunca de comer a un lémur, ni siquiera en libertad.
+  - Mantenga unos metros de distancia.
+  - Elija hoteles que no tengan animales salvajes.
+tips:
+- kind: bonplan
+  text: 'Pregunte a su guía del parque por los mejores momentos del día: temprano por la mañana, los lémures están activos y son más fáciles de ver.'
+- kind: avoid
+  text: Pagar por una foto con un lémur atado, enjaulado o en el hombro.
+faq:
+- q: ¿Está prohibido tocar un lémur en Madagascar?
+  a: Tener un lémur está prohibido, y el contacto con los lémures está vetado en las áreas protegidas. Los especialistas recomiendan no tocarlos nunca.
+- q: ¿Están domesticados los lémures de Nosy Komba?
+  a: Los de Nosy Komba viven en libertad pero están acostumbrados a los visitantes, que les dan de comer desde hace mucho. Incluso allí, evite alimentarlos o cogerlos.
+- q: ¿Dónde ver lémures en libertad?
+  a: En parques nacionales como Andasibe, Ranomafana, Isalo o Ankarafantsika, y en algunas reservas forestales privadas.
+sources:
+- name: 'Science Daily: más de 28.000 lémures retenidos ilegalmente'
+  url: https://www.sciencedaily.com/releases/2015/01/150105112740.htm
+- name: 'Lemur Conservation Network: por qué no tocar a los lémures'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- nature/lemuriens
+- preparer/reserves-privees
+- preparer/photographier

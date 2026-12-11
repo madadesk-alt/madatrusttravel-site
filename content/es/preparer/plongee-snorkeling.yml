@@ -1,0 +1,61 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Buceo y snorkel
+title: 'Buceo y snorkel en Madagascar: los mejores lugares y la buena temporada'
+description: 'Dónde bucear y hacer snorkel en Madagascar: Nosy Be y sus islas, Ifaty y Anakao en el suroeste, Sainte-Marie en el este. Temporadas, visibilidad y consejos para elegir bien.'
+intro: 'Madagascar tiene cerca de 5.000 km de costa, pero el buceo se concentra en tres regiones: el archipiélago de Nosy Be en el noroeste, la laguna de Ifaty y Anakao en el suroeste, y la isla de Sainte-Marie en el este. Cada una tiene su temporada y su estilo.'
+facts_title: Lo esencial
+facts:
+- label: Mejor época
+  value: De abril a diciembre, mar más tranquilo
+- label: A evitar
+  value: De enero a marzo, lluvias y ciclones
+- label: Costa más fiable
+  value: 'La costa oeste: Nosy Be, Ifaty, Anakao'
+- label: Snorkel fácil
+  value: Nosy Tanikely, parque marino cerca de Nosy Be
+sections:
+- heading: Nosy Be y sus islas
+  photo: destinations/nosy-tanikely
+  caption: Un lábrido moteado en el arrecife de Nosy Tanikely.
+  paragraphs:
+  - Es la región mejor equipada, con varios centros de buceo en Ambatoloaka y en la costa oeste de la isla. Las salidas van a las islas vecinas, y cruceros de varios días llegan hasta los archipiélagos de las Mitsio y las Radama.
+  - 'Para el snorkel, la referencia es Nosy Tanikely, un pequeño parque marino a media hora en barco: se ven tortugas y peces de arrecife sin salir de aguas poco profundas. De septiembre a diciembre, la bahía atrae también a los tiburones ballena.'
+- heading: Ifaty, Anakao y el suroeste
+  paragraphs:
+  - Al norte de Tuléar, la laguna de Ifaty está protegida por una larga barrera de coral. Los centros de Mangily llevan a buceadores principiantes y experimentados a las paredes del exterior del arrecife.
+  - Más al sur, Anakao y el islote de Nosy Ve ofrecen buenos lugares de snorkel desde la playa o en piragua. La región es seca y soleada gran parte del año, lo que ayuda a la visibilidad.
+- heading: Sainte-Marie y la costa este
+  paragraphs:
+  - 'Sainte-Marie tiene arrecifes, algunos pecios y centros de buceo en Ambodifotatra. El tiempo es más caprichoso: llueve mucho, sobre todo de enero a mayo, y el mar puede seguir agitado.'
+  - Se viene sobre todo por las ballenas jorobadas, de julio a septiembre. Si el buceo es su prioridad, la costa oeste es más segura.
+  bullets:
+  - Lleve su cuaderno de inmersiones y su certificado médico si lo tiene.
+  - Compruebe el estado del material y que haya oxígeno en el barco.
+  - No toque ni el coral ni las tortugas, y no dé de comer a los peces.
+tips:
+- kind: bonplan
+  text: 'Para un primer contacto, una salida de snorkel a Nosy Tanikely o a Nosy Ve basta: poco profundo, barato y lleno de peces.'
+- kind: avoid
+  text: 'Bucear de enero a marzo: la visibilidad baja con las lluvias y los ciclones pueden anular las salidas.'
+faq:
+- q: ¿Cuál es la mejor temporada para bucear en Madagascar?
+  a: En general de abril a diciembre, cuando el mar está más tranquilo y el agua más clara. La costa oeste, de Nosy Be a Anakao, ofrece las condiciones más regulares.
+- q: ¿Se puede hacer un bautismo de buceo en Madagascar?
+  a: Sí. Los centros de Nosy Be, Ifaty y Sainte-Marie ofrecen bautismos y cursos. Elija un centro afiliado a una organización reconocida.
+- q: ¿Dónde hacer snorkel sin barco?
+  a: Desde la playa en Anakao y en algunas partes de la laguna de Ifaty. Para Nosy Tanikely y Nosy Ve hace falta una corta travesía en barco o en piragua.
+sources:
+- name: 'PADI: bucear en Madagascar'
+  url: https://www.padi.com/fr/diving-in/madagascar/
+- name: 'Partir Où: cuándo bucear en Madagascar'
+  url: https://www.partirou.com/quand/plonger/madagascar/
+related:
+- preparer/requins-baleines
+- destinations/nosy-tanikely
+- destinations/tulear-ifaty

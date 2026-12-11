@@ -1,0 +1,62 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Crucero en velero
+title: Crucero en velero o catamarán por el archipiélago de Nosy Be y las Radama
+description: 'Hacer un crucero en velero o catamarán desde Nosy Be: archipiélagos de las Mitsio y las Radama, Nosy Iranja, duración, temporada y forma de reservar.'
+intro: 'Alrededor de Nosy Be, muchas islas solo se alcanzan en barco. Un crucero de unos días permite ir más lejos que las excursiones de un día: fondeaderos tranquilos, pueblos de pescadores, snorkel en arrecifes poco visitados.'
+facts_title: Lo esencial
+facts:
+- label: Salida
+  value: Nosy Be, a menudo la marina del Cráter
+- label: Al norte
+  value: El archipiélago de las Mitsio
+- label: Al sur
+  value: Nosy Iranja y las islas Radama
+- label: Fórmula
+  value: Barco con patrón y tripulación
+sections:
+- heading: Los itinerarios
+  photo: destinations/nosy-iranja
+  caption: La lengua de arena de Nosy Iranja con marea baja.
+  paragraphs:
+  - Hacia el norte, el archipiélago de las Mitsio ofrece columnas basálticas, playas desiertas y buenos lugares de snorkel. Hacia el sur, la ruta pasa por Nosy Iranja y su lengua de arena, y luego llega al archipiélago de las Radama.
+  - Las Radama forman parte del parque nacional de Sahamalaza-Islas Radama, reserva de la biosfera de la Unesco. Solo se llega por mar, y hay bosques secos, manglares y arrecifes de coral.
+- heading: La vida a bordo
+  paragraphs:
+  - La mayoría de los cruceros se hacen en velero o catamarán con patrón, y a menudo un cocinero. El alquiler sin tripulación es raro, e incluso lo rechazan algunas empresas. Se puede privatizar el barco o reservar un camarote en una salida compartida.
+  - 'Los días alternan navegación, baño y escalas en tierra. A veces se ofrece buceo con botella como opción. El agua dulce y la electricidad están contadas: se vive con sencillez.'
+- heading: Temporada y presupuesto
+  paragraphs:
+  - Se navega de marzo o abril a diciembre según los operadores, evitando el corazón de la temporada de lluvias y ciclones. A final de año, se pueden cruzar tiburones ballena frente a Nosy Be.
+  - 'Los precios varían mucho según el tamaño del barco, la temporada y el número de pasajeros. Pida un presupuesto detallado: comida, bebidas, combustible, tasas de parque y buceo a veces se pagan aparte.'
+  bullets:
+  - El número de noches y las escalas previstas
+  - 'Lo que está incluido: comidas, bebidas, combustible, tasas'
+  - El material de seguridad y de snorkel a bordo
+  - Las condiciones de cancelación por mal tiempo
+tips:
+- kind: bonplan
+  text: Un crucero de tres o cuatro noches basta para llegar a las Mitsio o a Nosy Iranja sin pasar los días navegando.
+- kind: avoid
+  text: 'Reservar sin saber qué está incluido: los extras de combustible y tasas pueden encarecer la cuenta.'
+faq:
+- q: ¿Cuántos días para un crucero alrededor de Nosy Be?
+  a: En general de tres a seis noches. Las Radama piden más bien cinco noches o más.
+- q: ¿Se puede alquilar un velero sin patrón?
+  a: Rara vez. La mayoría de las empresas exigen un patrón, que conoce las corrientes, los arrecifes y los fondeaderos.
+- q: ¿Cuál es la mejor época?
+  a: De abril a diciembre, fuera de la temporada de lluvias. Las condiciones exactas dependen del archipiélago y del operador.
+sources:
+- name: 'Le Routard: las islas Radama'
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: 'Liveaboard: cruceros por el archipiélago de las Radama'
+  url: https://www.liveaboard.com/fr/diving/madagascar/radama-archipelago
+related:
+- destinations/nosy-be
+- destinations/nosy-mitsio
+- preparer/plongee-snorkeling
