@@ -1,0 +1,61 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Lémuriens apprivoisés
+title: 'Photo avec un lémurien sur l''épaule : pourquoi dire non'
+description: À Madagascar, les lémuriens apprivoisés posés sur l'épaule des touristes sont souvent des animaux capturés illégalement. Ce que dit la loi, les risques pour l'animal et comment les observer autrement.
+intro: Un lémurien sur l'épaule, c'est la photo que beaucoup de voyageurs rêvent de ramener. Dans certains hôtels, restaurants ou îlots, on vous la propose contre quelques billets. Derrière, il y a souvent un animal sauvage capturé et gardé illégalement.
+facts_title: L'essentiel
+facts:
+- label: La loi
+  value: Détenir un lémurien est interdit à Madagascar depuis 1962
+- label: L'ampleur
+  value: Plus de 28 000 lémuriens gardés illégalement en ville en trois ans, selon une étude de 2015
+- label: Le risque
+  value: Maladies transmises dans les deux sens
+- label: La bonne alternative
+  value: Observer en forêt, sans contact
+sections:
+- heading: D'où viennent ces lémuriens
+  photo: destinations/nosy-komba
+  caption: Un lémurien noir femelle, en liberté sur un tronc à Nosy Komba.
+  paragraphs:
+  - Tous les lémuriens sont protégés, et en garder un comme animal de compagnie est illégal à Madagascar depuis 1962. Pourtant, une étude publiée en 2015 dans la revue Oryx estimait que plus de 28 000 lémuriens avaient été gardés illégalement dans les villes du pays en trois ans.
+  - Beaucoup sont capturés jeunes dans la forêt. Certains finissent dans des hôtels ou des restaurants pour attirer les touristes. Chaque photo payée encourage ce commerce.
+- heading: Mauvais pour l'animal, et pour vous
+  paragraphs:
+  - Un lémurien est un animal social. Seul, attaché ou enfermé, mal nourri, il vit mal et souvent peu de temps. Le contact répété avec les humains lui transmet des maladies, et un lémurien stressé peut mordre ou griffer.
+  - Les chercheurs et les associations de protection, réunis notamment dans le Lemur Conservation Network, demandent aux voyageurs de ne pas porter ni toucher de lémuriens, et de ne pas partager ces photos, qui donnent envie à d'autres d'en faire autant.
+- heading: Comment les voir autrement
+  paragraphs:
+  - Les parcs nationaux et les réserves forestières permettent d'approcher des lémuriens sauvages à quelques mètres. À Andasibe, Ranomafana, Isalo ou Berenty, les guides savent où les trouver.
+  bullets:
+  - Refusez poliment les offres de photo avec un lémurien.
+  - Ne nourrissez jamais un lémurien, même en liberté.
+  - Gardez quelques mètres de distance.
+  - Choisissez des hôtels qui ne gardent pas d'animaux sauvages.
+tips:
+- kind: bonplan
+  text: 'Demandez à votre guide de parc les meilleurs moments de la journée : tôt le matin, les lémuriens sont actifs et plus faciles à voir.'
+- kind: avoid
+  text: Payer pour une photo avec un lémurien tenu en laisse, en cage ou sur l'épaule.
+faq:
+- q: Est-il interdit de toucher un lémurien à Madagascar ?
+  a: Détenir un lémurien est interdit, et le contact avec les lémuriens est proscrit dans les aires protégées. Les spécialistes recommandent de ne jamais les toucher.
+- q: Les lémuriens de Nosy Komba sont-ils apprivoisés ?
+  a: Ceux de Nosy Komba vivent en liberté mais sont habitués aux visiteurs, qui les nourrissent depuis longtemps. Même là, évitez de les nourrir ou de les porter.
+- q: Où voir des lémuriens en liberté ?
+  a: Dans les parcs nationaux comme Andasibe, Ranomafana, Isalo ou Ankarafantsika, et dans certaines réserves forestières privées.
+sources:
+- name: 'Science Daily : plus de 28 000 lémuriens gardés illégalement'
+  url: https://www.sciencedaily.com/releases/2015/01/150105112740.htm
+- name: 'Lemur Conservation Network : pourquoi ne pas toucher les lémuriens'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- nature/lemuriens
+- preparer/reserves-privees
+- preparer/photographier

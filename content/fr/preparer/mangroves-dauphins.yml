@@ -1,0 +1,61 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Mangroves et dauphins
+title: 'Mangroves et dauphins : les sorties en mer à Madagascar en dehors des baleines'
+description: 'Où voir des dauphins et explorer des mangroves à Madagascar hors saison des baleines : Nosy Be, Nosy Iranja, Lokobe, Andavadoaka, Mahajanga. Conseils pour des sorties respectueuses.'
+intro: 'Les baleines à bosse ne passent qu''une partie de l''année. Le reste du temps, la mer et les mangroves offrent d''autres rencontres : dauphins, tortues, raies, oiseaux et poissons juvéniles.'
+facts_title: L'essentiel
+facts:
+- label: Dauphins
+  value: Surtout autour de Nosy Be et de ses îles
+- label: Espèces
+  value: Dauphins à long bec, grands dauphins communs et de l'Indo-Pacifique
+- label: Mangroves
+  value: Nord-ouest, ouest et sud-ouest
+- label: Saison
+  value: Toute l'année, mer plus calme d'avril à décembre
+sections:
+- heading: Les dauphins autour de Nosy Be
+  photo: destinations/nosy-iranja
+  caption: La langue de sable de Nosy Iranja à marée basse.
+  paragraphs:
+  - Les excursions en mer depuis Nosy Be croisent souvent des dauphins, surtout sur la route de Nosy Iranja ou de Nosy Tanikely. On y voit des dauphins à long bec, qui sautent en tournant sur eux-mêmes, des grands dauphins et parfois d'autres cétacés.
+  - Certains opérateurs proposent de se mettre à l'eau près des groupes. Ce n'est acceptable que si le bateau garde ses distances, coupe le moteur et laisse les dauphins venir ou partir librement.
+- heading: Les mangroves
+  paragraphs:
+  - Les mangroves bordent une grande partie de la côte ouest. Elles servent de nurserie aux poissons et aux crabes, protègent la côte des tempêtes et abritent de nombreux oiseaux.
+  - 'On les découvre en pirogue : sur la route de Lokobe à Nosy Be, autour d''Andavadoaka où les villages vezo les protègent, ou près de Mahajanga et de Morondava. Partez à marée haute, quand les chenaux sont navigables, et tôt le matin pour les oiseaux.'
+- heading: Une sortie respectueuse
+  paragraphs:
+  - Les règles qui valent pour les baleines valent aussi pour les dauphins et les tortues. Elles évitent de les stresser et de les blesser avec les hélices.
+  bullets:
+  - Le bateau approche lentement, sur le côté, jamais de face.
+  - Pas de poursuite ni d'encerclement d'un groupe.
+  - Peu de nageurs à l'eau en même temps.
+  - On ne touche pas, on ne nourrit pas.
+tips:
+- kind: bonplan
+  text: 'Combinez une matinée en pirogue dans les mangroves et une après-midi de snorkeling : c''est souvent proposé à Nosy Be et dans le Sud-Ouest.'
+- kind: avoid
+  text: Les bateaux qui foncent sur les groupes de dauphins pour que tout le monde saute à l'eau.
+faq:
+- q: Où voir des dauphins à Madagascar ?
+  a: Surtout autour de Nosy Be et de ses îles, lors des sorties en mer vers Nosy Iranja ou Nosy Tanikely.
+- q: Peut-on nager avec les dauphins ?
+  a: Certains opérateurs le proposent. Ce n'est acceptable que si le bateau reste à distance et laisse les dauphins choisir de s'approcher.
+- q: Où découvrir les mangroves ?
+  a: En pirogue près de Lokobe à Nosy Be, autour d'Andavadoaka, de Mahajanga ou de Morondava.
+sources:
+- name: 'Reef and Rainforest : cétacés observés autour de Nosy Iranja'
+  url: https://reefandrainforest.co.uk/accommodation/bivouac-a-nosy-iranja
+- name: 'Wikipédia : les mangroves de Madagascar'
+  url: https://en.wikipedia.org/wiki/Madagascar_mangroves
+related:
+- nature/baleines
+- destinations/lokobe
+- destinations/andavadoaka

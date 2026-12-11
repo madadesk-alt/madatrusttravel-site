@@ -1,0 +1,61 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Réserves privées et fermes
+title: 'Réserves privées et parcs animaliers à Madagascar : lesquels choisir'
+description: 'Réserves privées, fermes à reptiles et parcs animaliers à Madagascar : ce qu''on y voit, les questions à se poser sur le bien-être animal et comment choisir.'
+intro: Entre deux parcs nationaux, beaucoup de circuits s'arrêtent dans une réserve privée ou une ferme à reptiles. On y voit des caméléons de près, parfois des lémuriens habitués aux visiteurs. Certaines de ces structures font un vrai travail, d'autres traitent les animaux comme un décor.
+facts_title: L'essentiel
+facts:
+- label: Deux familles
+  value: Forêts privées protégées, et parcs animaliers avec enclos
+- label: Exemple connu
+  value: La réserve Peyrieras, sur la RN2
+- label: Bon signe
+  value: Animaux sauvages en liberté, pas de manipulation
+- label: Mauvais signe
+  value: Lémuriens à porter, animaux sortis pour la photo
+sections:
+- heading: Des réserves très différentes
+  photo: destinations/montagne-d-ambre
+  caption: Caméléon de la Montagne d'Ambre (Calumma amber), mâle.
+  paragraphs:
+  - 'Certaines réserves privées protègent une vraie forêt : les animaux y vivent en liberté et le guide les cherche, comme dans un parc national. D''autres sont des parcs animaliers ou des fermes, avec des enclos, des serres et des animaux nourris pour être vus facilement.'
+  - La réserve Peyrieras, aussi appelée Madagascar Exotic, à 75 km à l'est de Tana sur la route d'Andasibe, est l'exemple le plus connu. Créée à l'origine pour le commerce d'animaux exotiques, elle montre des caméléons, des geckos et des serpents en enclos, et des propithèques nourris chaque jour.
+- heading: Le problème de la manipulation
+  paragraphs:
+  - Dans plusieurs fermes, les guides sortent les caméléons et les geckos de leurs cachettes et les posent sur une branche ou une main pour la photo. Ces animaux supportent mal ces manipulations répétées. Ailleurs, des espèces qui ne vivent pas ensemble à l'état sauvage partagent le même enclos.
+  - Ces lieux plaisent parce qu'on voit beaucoup d'animaux en peu de temps. Une heure de marche de nuit avec un guide à Andasibe ou à Ranomafana montre souvent plusieurs caméléons, dans leur milieu.
+- heading: Comment choisir
+  paragraphs:
+  - Quelques questions simples permettent de repérer les structures sérieuses.
+  bullets:
+  - Les animaux sont-ils libres de se cacher ?
+  - Le guide les montre-t-il sans les toucher ?
+  - Peut-on porter ou nourrir un lémurien ? Si oui, passez votre chemin.
+  - La structure participe-t-elle à un programme de conservation ou de soins ?
+tips:
+- kind: bonplan
+  text: 'Préférez une visite de nuit dans un parc national ou une réserve forestière : on y voit caméléons, grenouilles et microcèbes en liberté.'
+- kind: avoid
+  text: Payer pour tenir un caméléon ou un lémurien, ou pour une photo avec un animal sorti de son enclos.
+faq:
+- q: Les fermes à caméléons sont-elles éthiques ?
+  a: Cela dépend. Celles qui manipulent les animaux pour la photo ou mélangent les espèces posent problème. Une observation sans contact est préférable.
+- q: Faut-il visiter la réserve Peyrieras ?
+  a: Elle permet de voir beaucoup de reptiles en peu de temps, mais les animaux y sont souvent manipulés. Une visite de nuit à Andasibe est une bonne alternative.
+- q: Une réserve privée peut-elle remplacer un parc national ?
+  a: Une réserve forestière privée, oui, si elle protège une vraie forêt. Un parc animalier avec enclos, non.
+sources:
+- name: 'Wikipédia : la réserve Peyrieras (Madagascar Exotic)'
+  url: https://en.wikipedia.org/wiki/Peyrieras_Reptile_Reserve
+- name: 'Lemur Conservation Network : pourquoi ne pas toucher les lémuriens'
+  url: https://www.lemurconservationnetwork.org/?p=3178
+related:
+- preparer/lemuriens-apprivoises
+- nature/cameleons
+- destinations/andasibe

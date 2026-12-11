@@ -1,0 +1,62 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Pêche sportive
+title: 'Pêche au gros à Madagascar : Nosy Be, Mitsio et le Nord'
+description: 'Pêche sportive et pêche au gros à Madagascar : spots autour de Nosy Be, des Mitsio et des Radama, espèces, saisons, coût d''une sortie et pratique du no-kill.'
+intro: Le nord-ouest de Madagascar attire les pêcheurs sportifs pour ses carangues, ses thons et ses poissons à rostre. Les sorties partent surtout de Nosy Be, à la journée ou en croisière de plusieurs jours vers les archipels.
+facts_title: L'essentiel
+facts:
+- label: Base principale
+  value: Nosy Be
+- label: Espèces
+  value: Carangue ignoble, thon à dents de chien, thazard, marlin, voilier
+- label: Saison
+  value: Presque toute l'année, sauf février et mars
+- label: Pratique conseillée
+  value: Le no-kill pour les gros poissons
+sections:
+- heading: Où pêcher
+  photo: destinations/nosy-mitsio
+  caption: L'eau turquoise de Nosy Tsarabanjina, dans l'archipel des Mitsio.
+  paragraphs:
+  - Nosy Be concentre les clubs et les bateaux équipés. De là, on pêche à la traîne au large, au popper sur les récifs des Mitsio, ou au jig sur les bancs, plus loin en mer. Les croisières de plusieurs jours vers les Radama ou les Mitsio permettent d'atteindre des zones peu pêchées.
+  - Sainte-Marie, à l'est, a aussi quelques bateaux de pêche au gros, avec une saison plus courte à cause de la météo.
+- heading: Espèces et saisons
+  paragraphs:
+  - La carangue ignoble, le thon à dents de chien, le thazard et la coryphène sont les prises les plus recherchées. Les marlins et les voiliers passent surtout d'avril à juillet selon certains opérateurs, tandis que la pêche au popper sur la carangue est souvent conseillée de septembre à décembre.
+  - Février et mars, au cœur de la saison des pluies et des cyclones, sont la période la moins favorable.
+- heading: Organiser sa sortie
+  paragraphs:
+  - 'Une sortie se réserve à la demi-journée, à la journée ou en séjour complet. Les prix dépendent de la taille du bateau, du carburant et de la distance : demandez un devis précis et vérifiez ce qui est fourni.'
+  - Préférez un opérateur qui pratique le no-kill sur les gros poissons et respecte les zones protégées, comme le parc marin de Nosy Tanikely. Les poissons gardés doivent rester dans les limites raisonnables d'une consommation à bord ou au village.
+  bullets:
+  - Matériel fourni ou à apporter
+  - Gilets de sauvetage, radio et trousse de secours à bord
+  - Politique de remise à l'eau
+  - 'Ce qui est compris : carburant, repas, boissons'
+tips:
+- kind: bonplan
+  text: Pour une première sortie, une demi-journée à la traîne autour de Nosy Be suffit pour se faire une idée sans gros budget.
+- kind: avoid
+  text: Pêcher dans une aire marine protégée ou garder des poissons trophées que personne ne mangera.
+faq:
+- q: Quelle est la meilleure saison pour la pêche au gros à Madagascar ?
+  a: On pêche presque toute l'année, en évitant février et mars. Les périodes de pointe varient selon les espèces recherchées.
+- q: Faut-il un permis de pêche ?
+  a: Les opérateurs de pêche sportive s'en occupent en général. Demandez-leur ce qui est inclus avant de réserver.
+- q: Peut-on garder ses prises ?
+  a: Certains bateaux gardent quelques poissons pour le repas. Pour les gros poissons, la remise à l'eau est de plus en plus la règle.
+sources:
+- name: 'Nosy Be Tourisme : la pêche sportive'
+  url: https://nosybe-tourisme.com/en/what-to-do/sport-fishing/
+- name: 'Constance Hotels : guide de la pêche à Madagascar'
+  url: https://www.constancehotels.com/en/blog/activities-sports/a-guide-to-fishing-in-madagascar/
+related:
+- preparer/croisiere-voilier
+- destinations/nosy-be
+- destinations/nosy-mitsio

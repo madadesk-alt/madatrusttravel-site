@@ -1,0 +1,57 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Kitesurf et surf
+title: Kitesurf à Diego (baie de Sakalava) et surf dans le Sud de Madagascar
+description: 'Faire du kitesurf dans la baie de Sakalava près de Diego-Suarez, avec le vent varatraza d''avril à novembre, et du surf à Lavanono et dans le Sud : saisons, niveau, conseils.'
+intro: Le nord de Madagascar est balayé une bonne partie de l'année par un vent fort et régulier. La baie de Sakalava, à côté de Diego-Suarez, en a fait un spot de kitesurf connu. Le Sud, lui, reçoit la houle de l'océan et attire quelques surfeurs.
+facts_title: L'essentiel
+facts:
+- label: Kitesurf
+  value: Baie de Sakalava, près de Ramena
+- label: Saison du vent
+  value: D'avril à novembre, plus fort de juin à octobre
+- label: Le vent
+  value: Le varatraza, souvent entre 15 et 40 nœuds
+- label: Surf
+  value: Lavanono et le Grand Sud
+sections:
+- heading: La baie de Sakalava
+  photo: destinations/diego-suarez
+  caption: La baie de Diego-Suarez et le Pain de Sucre, vus de la Montagne des Français.
+  paragraphs:
+  - La baie se trouve sur la côte est, à quelques minutes de Ramena et à une demi-heure environ de Diego-Suarez. Un lagon peu profond et protégé permet d'apprendre, tandis que les vagues de récif au large attirent les riders confirmés.
+  - Le vent, appelé varatraza, est un alizé renforcé par le relief. Il souffle d'avril à novembre et atteint son maximum de juin à octobre. Il est orienté de côté et ramène vers la plage, ce qui rassure les débutants. Plusieurs écoles et lodges louent le matériel et donnent des cours.
+- heading: Débuter ou progresser
+  paragraphs:
+  - 'Pour une vraie initiation, comptez une dizaine d''heures de cours. Les jours de vent très fort, jusqu''à 35 ou 40 nœuds, les débutants restent souvent à terre : consultez les statistiques de vent du mois avant de réserver.'
+  - La baie convient aussi au windsurf et au wingfoil. Hors de l'eau, Ramena, la mer d'Émeraude et la Montagne d'Ambre font de bonnes journées de repos.
+- heading: Le surf dans le Sud
+  paragraphs:
+  - 'Le Grand Sud reçoit la houle du large. Le village de Lavanono, près du cap Sainte-Marie, est connu des surfeurs pour ses vagues régulières et son isolement : il faut plusieurs jours de piste pour y arriver, et l''hébergement reste rudimentaire.'
+  - 'Il n''y a pas de secours en mer : surfez avec quelqu''un, renseignez-vous sur les courants auprès des habitants et ne partez jamais seul au large.'
+tips:
+- kind: bonplan
+  text: 'Pour apprendre, visez avril, mai ou novembre : le vent est établi sans atteindre les pics de juin à octobre.'
+- kind: avoid
+  text: 'Venir pour le kite de décembre à mars : le vent tombe et la saison des pluies commence.'
+faq:
+- q: Quand faire du kitesurf à Diego-Suarez ?
+  a: D'avril à novembre, avec le vent le plus fort de juin à octobre.
+- q: Peut-on apprendre le kitesurf à Sakalava ?
+  a: Oui. Le lagon peu profond et le vent qui ramène vers la plage conviennent à l'apprentissage, avec des écoles sur place.
+- q: Où surfer à Madagascar ?
+  a: Surtout dans le Sud, autour de Lavanono, et sur certains récifs de la côte sud-ouest. Les spots sont isolés et sans surveillance.
+sources:
+- name: 'IKSURFMAG : kitesurf dans la baie de Sakalava'
+  url: https://iksurfmag.com/travel-guides/africa/madagascar/sakalava-bay
+- name: 'Manawa : location et vent dans la baie de Sakalava'
+  url: https://www.manawa.com/fr-FR/activite/madagascar/baie-de-sakalava/windsurf/location-de-materiel-de-windsurf-et-de-kitesurf-baie-de-sakalava-madagascar/5217
+related:
+- destinations/diego-suarez
+- destinations/cap-sainte-marie
+- preparer/meilleure-saison

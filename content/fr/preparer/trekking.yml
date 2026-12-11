@@ -1,0 +1,62 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Trekking
+title: 'Trekking à Madagascar : les plus belles randonnées de plusieurs jours'
+description: 'Les grands treks de Madagascar : pic Boby dans l''Andringitra, sommet du Marojejy, canyons de l''Isalo, vallée du Tsaranoro. Durée, niveau, saison et organisation.'
+intro: Madagascar se découvre très bien à pied. Plusieurs parcs proposent des treks de deux à six jours, avec bivouac ou camps aménagés, guide obligatoire et porteurs possibles.
+facts_title: L'essentiel
+facts:
+- label: Saison
+  value: D'avril à novembre, la saison sèche
+- label: Guide
+  value: Obligatoire dans les parcs nationaux
+- label: Le plus haut accessible
+  value: Pic Boby, 2 658 m
+- label: Hébergement
+  value: Camps, bivouac ou gîtes de village
+sections:
+- heading: Andringitra et le pic Boby
+  photo: destinations/andringitra
+  caption: Le massif du Tsaranoro au-dessus de la vallée.
+  paragraphs:
+  - 'Le parc de l''Andringitra, au sud d''Ambalavao, abrite le pic Boby (Imarivolanitra), deuxième sommet du pays à 2 658 m et le plus haut accessible aux randonneurs. L''ascension se fait en deux ou trois jours : on dort au pied du sommet et on part souvent vers 3 h du matin pour arriver au lever du soleil.'
+  - 'La montée ne demande pas de technique, mais une bonne condition physique. Les nuits sont froides en altitude, même sous les tropiques : prévoyez un bon sac de couchage et une lampe frontale. On peut prolonger par la vallée du Tsaranoro et ses falaises de granite.'
+- heading: Marojejy, Isalo et les autres
+  paragraphs:
+  - 'Dans le nord-est, le Marojejy est l''un des treks les plus sportifs : on traverse la forêt humide jusqu''à un sommet rocheux de 2 132 m, en trois ou quatre jours, sur des sentiers raides et souvent boueux. C''est aussi l''un des derniers refuges du propithèque soyeux.'
+  - L'Isalo, dans le Sud, se prête à des treks plus doux de deux à cinq jours entre canyons de grès, piscines naturelles et savanes. Ailleurs, l'Ankarana, le Makay ou les hautes terres offrent d'autres circuits, souvent plus isolés et à organiser avec une agence.
+- heading: Organiser son trek
+  paragraphs:
+  - 'Dans les parcs nationaux, le guide local est obligatoire et se réserve à l''entrée ou par une agence. Pour les treks de plusieurs jours, on peut ajouter des porteurs et un cuisinier : ils portent tentes et nourriture, ce qui allège beaucoup votre sac.'
+  - Payez les droits d'entrée et les guides en ariary, en espèces. Pour l'eau, prévoyez une gourde filtrante ou des pastilles.
+  bullets:
+  - Chaussures de marche déjà rodées
+  - Sac de couchage chaud pour l'Andringitra
+  - Lampe frontale et batterie de secours
+  - Trousse de premiers soins et crème solaire
+tips:
+- kind: bonplan
+  text: 'Prenez des porteurs : le coût est modeste, l''effort beaucoup moindre, et cela fait travailler les villages voisins.'
+- kind: avoid
+  text: 'Partir de décembre à mars : les pluies rendent les sentiers glissants et les rivières difficiles à traverser.'
+faq:
+- q: Quel est le plus beau trek de Madagascar ?
+  a: L'ascension du pic Boby dans l'Andringitra est la plus réputée. Le Marojejy est plus sauvage et plus difficile.
+- q: Faut-il un guide pour randonner ?
+  a: Oui dans les parcs nationaux. Le guide connaît les sentiers, la faune et les règles du parc.
+- q: Quelle condition physique faut-il ?
+  a: Une bonne forme suffit pour l'Isalo. Le pic Boby et surtout le Marojejy demandent des journées de 6 à 8 heures de marche avec de forts dénivelés.
+sources:
+- name: 'Le Routard : le parc de l''Andringitra et le pic Boby'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra
+- name: 'Wikipédia : le massif de l''Andringitra'
+  url: https://en.wikipedia.org/wiki/Andringitra_Massif
+related:
+- destinations/andringitra
+- destinations/marojejy
+- preparer/parcs-nationaux-tarifs

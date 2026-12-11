@@ -1,0 +1,62 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Moto, quad ou vélo
+title: Voyager à Madagascar à moto, en quad ou à vélo
+description: 'Louer une moto ou un quad à Madagascar, voyager à vélo : permis, état des routes, sécurité, régions conseillées et précautions pour partir sur deux roues.'
+intro: Les routes de Madagascar découragent beaucoup de voyageurs. Elles font aussi le bonheur de ceux qui aiment les pistes. À moto, en quad ou à vélo, on passe là où les voitures peinent et on traverse des villages loin des circuits. À condition de bien se préparer.
+facts_title: L'essentiel
+facts:
+- label: Permis
+  value: Le permis de votre pays, avec un permis international
+- label: Location
+  value: Surtout à Nosy Be, Diego et Tana
+- label: Le bon engin
+  value: Une petite moto tout-terrain, autour de 125-250 cm³
+- label: Danger principal
+  value: L'état des routes et la circulation
+sections:
+- heading: À moto ou en quad
+  photo: preparer/securite
+  caption: Une route mouillée traverse un village entouré de verdure.
+  paragraphs:
+  - On trouve des loueurs de motos, de scooters et de quads surtout à Nosy Be, à Diego-Suarez et à Antananarivo. Certaines agences organisent aussi des raids guidés de plusieurs jours, avec véhicule d'assistance.
+  - 'Le permis de votre pays est en général accepté pour un court séjour, mais emportez un permis international : il évite les discussions aux contrôles routiers. Les loueurs demandent souvent une caution élevée, en espèces ou par carte.'
+- heading: L'état des routes
+  paragraphs:
+  - Les routes nationales goudronnées, comme la RN7, sont en état très variable. Le reste du réseau est fait de pistes, de sable ou de latérite, qui deviennent de la boue en saison des pluies. Une moto légère passe mieux qu'une grosse routière.
+  - 'Les stations-service sont rares en dehors des villes : faites le plein à chaque occasion. Évitez de rouler la nuit : piétons, charrettes à zébus et véhicules sans phares sont difficiles à voir.'
+  bullets:
+  - Casque, gants et vêtements couvrants
+  - Chambre à air de rechange et kit de réparation
+  - Carte hors ligne sur le téléphone
+  - Copie du permis et des papiers du véhicule
+- heading: À vélo
+  paragraphs:
+  - 'Quelques voyageurs traversent le pays à vélo, souvent par les hautes terres et la RN7. Les montées sont longues, la chaleur forte sur les côtes, et les pièces détachées difficiles à trouver : partez avec un vélo robuste et de quoi le réparer.'
+  - Les taxis-brousse peuvent transporter un vélo sur le toit pour sauter une étape. Sur place, louer un VTT à la journée, à Antsirabe ou à Nosy Be par exemple, est une bonne façon de découvrir une région.
+tips:
+- kind: bonplan
+  text: 'Commencez par une journée en quad ou à moto à Nosy Be : les distances sont courtes et l''île se parcourt facilement.'
+- kind: avoid
+  text: Rouler de nuit ou sans assurance qui couvre les deux-roues.
+faq:
+- q: Faut-il un permis international pour conduire à Madagascar ?
+  a: Le permis de votre pays est souvent accepté pour un court séjour, mais le permis international est recommandé et parfois exigé par les loueurs.
+- q: Où louer une moto à Madagascar ?
+  a: Surtout à Nosy Be, à Diego-Suarez et à Antananarivo. Ailleurs, l'offre est rare.
+- q: Peut-on traverser Madagascar à vélo ?
+  a: 'Oui, mais c''est sportif : routes abîmées, longues côtes et peu de pièces de rechange. Il faut être autonome pour les réparations.'
+sources:
+- name: 'Diplomatie belge : informations pratiques sur Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/informations-pratiques-pour-madagascar
+- name: 'Nosy Be Tourisme : raids motorisés'
+  url: https://nosybe-tourisme.com/en/what-to-do/motorizedraid/
+related:
+- preparer/location-voiture
+- preparer/securite
+- preparer/temps-de-trajet

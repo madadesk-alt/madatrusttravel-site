@@ -1,0 +1,61 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Les grenouilles
+title: 'Les grenouilles de Madagascar : la mantelle dorée et les autres'
+description: 'Madagascar compte plus de 300 espèces de grenouilles, presque toutes endémiques. Mantelle dorée, grenouilles arboricoles, grenouille tomate : où et comment les observer.'
+intro: Madagascar n'a ni crapauds natifs, ni salamandres, mais des centaines d'espèces de grenouilles qu'on ne trouve nulle part ailleurs. Certaines sont minuscules, d'autres rouge vif ou couleur de mousse. Une marche de nuit en forêt humide permet souvent d'en voir plusieurs.
+facts_title: L'essentiel
+facts:
+- label: Espèces décrites
+  value: Plus de 300, et des centaines encore à décrire
+- label: Endémisme
+  value: Presque 100 %
+- label: La plus célèbre
+  value: La mantelle dorée, espèce menacée
+- label: Où
+  value: Andasibe, Ranomafana, Marojejy, Masoala
+sections:
+- heading: Un monde à part
+  photo: destinations/andasibe
+  caption: Un indri et son petit dans un arbre de la forêt d'Andasibe.
+  paragraphs:
+  - 'On compte un peu plus de 300 espèces de grenouilles décrites à Madagascar, et les analyses génétiques en révèlent des centaines d''autres qui n''ont pas encore de nom. Presque toutes sont endémiques : elles n''existent qu''ici.'
+  - Les chercheurs considèrent l'île comme l'un des endroits au monde où l'on peut voir le plus d'espèces et d'individus en une seule nuit. La déforestation et le changement climatique menacent pourtant beaucoup d'entre elles.
+- heading: Les espèces à chercher
+  paragraphs:
+  - La mantelle dorée est une petite grenouille orange vif, classée parmi les espèces menacées. Elle vit dans quelques zones humides autour de Moramanga, près d'Andasibe. D'autres mantelles, vertes, noires ou bleues, se croisent dans les forêts de l'est. Comme les dendrobates d'Amérique, elles tirent des toxines de leur alimentation et les affichent par leurs couleurs.
+  - Les grenouilles arboricoles du genre Boophis ont de grands yeux souvent colorés et vivent près des ruisseaux. La grenouille tomate, rouge vif, se rencontre à Maroantsetra et dans le nord-est. Certaines espèces naines mesurent à peine plus d'un centimètre.
+- heading: Comment les observer
+  paragraphs:
+  - 'La visite de nuit est indispensable : la plupart des grenouilles sont actives après le coucher du soleil, surtout pendant la saison des pluies, de novembre à mars. Les guides les repèrent à leur chant, le long des ruisseaux et sur les feuilles basses.'
+  bullets:
+  - Lampe frontale et chaussures qui ne craignent pas la boue
+  - 'Ne prenez pas les grenouilles en main : leur peau est fragile et parfois toxique'
+  - Lavez-vous les mains si vous avez touché la végétation
+  - Restez sur le sentier, même la nuit
+tips:
+- kind: bonplan
+  text: 'Andasibe est un bon endroit pour débuter : la visite de nuit en bord de route ou dans la réserve communautaire montre souvent plusieurs espèces.'
+- kind: avoid
+  text: Acheter des grenouilles ou accepter qu'on en sorte une de son milieu pour vous la montrer en main.
+faq:
+- q: Combien y a-t-il d'espèces de grenouilles à Madagascar ?
+  a: Un peu plus de 300 espèces décrites, et probablement plusieurs centaines d'autres encore à décrire.
+- q: Où voir la mantelle dorée ?
+  a: Dans quelques zones humides autour de Moramanga, près d'Andasibe. Elle est rare et menacée ; un guide local saura si une observation est possible.
+- q: Quelle est la meilleure saison pour les grenouilles ?
+  a: La saison chaude et humide, de novembre à mars, quand elles chantent et se reproduisent.
+sources:
+- name: 'Wikipédia : liste des amphibiens de Madagascar'
+  url: https://www.wikipedia.org/wiki/Amphibians_of_Madagascar
+- name: 'Mongabay : les grenouilles de Madagascar'
+  url: https://news.mongabay.com/2010/03/photos-madagascars-wonderful-and-wild-frogs-an-interview-with-sahonagasy
+related:
+- preparer/insectes
+- destinations/andasibe
+- nature/cameleons

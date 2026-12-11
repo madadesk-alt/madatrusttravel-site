@@ -1,0 +1,61 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Plongée et snorkeling
+title: 'Plongée et snorkeling à Madagascar : les meilleurs spots et la bonne saison'
+description: 'Où plonger et faire du snorkeling à Madagascar : Nosy Be et ses îles, Ifaty et Anakao dans le Sud-Ouest, Sainte-Marie à l''est. Saisons, visibilité et conseils pour bien choisir.'
+intro: 'Madagascar a près de 5 000 km de côtes, mais la plongée se concentre sur trois régions : l''archipel de Nosy Be au nord-ouest, le lagon d''Ifaty et d''Anakao au sud-ouest, et l''île Sainte-Marie à l''est. Chacune a sa saison et son style.'
+facts_title: L'essentiel
+facts:
+- label: Meilleure période
+  value: D'avril à décembre, mer plus calme
+- label: À éviter
+  value: Janvier à mars, pluies et cyclones
+- label: Côte la plus fiable
+  value: 'La côte ouest : Nosy Be, Ifaty, Anakao'
+- label: Snorkeling facile
+  value: Nosy Tanikely, parc marin près de Nosy Be
+sections:
+- heading: Nosy Be et ses îles
+  photo: destinations/nosy-tanikely
+  caption: Un labre tacheté sur le récif de Nosy Tanikely.
+  paragraphs:
+  - C'est la région la plus équipée, avec plusieurs centres de plongée à Ambatoloaka et sur la côte ouest de l'île. Les sorties partent vers les îles voisines, et des croisières de plusieurs jours vont jusqu'aux archipels des Mitsio et des Radama.
+  - 'Pour le snorkeling, la référence est Nosy Tanikely, un petit parc marin à une demi-heure de bateau : on y voit des tortues et des poissons de récif sans sortir des eaux peu profondes. De septembre à décembre, la baie attire aussi les requins-baleines.'
+- heading: Ifaty, Anakao et le Sud-Ouest
+  paragraphs:
+  - Au nord de Tuléar, le lagon d'Ifaty est protégé par une longue barrière de corail. Les centres de Mangily emmènent plongeurs débutants et confirmés sur les tombants à l'extérieur du récif.
+  - Plus au sud, Anakao et l'îlot de Nosy Ve offrent de bons spots de snorkeling depuis la plage ou en pirogue. La région est sèche et ensoleillée une grande partie de l'année, ce qui aide la visibilité.
+- heading: Sainte-Marie et la côte est
+  paragraphs:
+  - 'Sainte-Marie a des récifs, quelques épaves et des centres de plongée à Ambodifotatra. La météo y est plus capricieuse : il pleut beaucoup, surtout de janvier à mai, et la mer peut rester agitée.'
+  - On y vient surtout pour les baleines à bosse, de juillet à septembre. Si la plongée est votre priorité, la côte ouest reste plus sûre.
+  bullets:
+  - Apportez votre carnet de plongée et votre certificat médical si vous en avez un.
+  - Vérifiez l'état du matériel et la présence d'oxygène sur le bateau.
+  - Ne touchez ni le corail ni les tortues, et ne nourrissez pas les poissons.
+tips:
+- kind: bonplan
+  text: 'Pour un premier contact, une sortie snorkeling à Nosy Tanikely ou à Nosy Ve suffit : peu profond, peu cher et riche en poissons.'
+- kind: avoid
+  text: 'Plonger de janvier à mars : la visibilité baisse avec les pluies et les cyclones peuvent annuler les sorties.'
+faq:
+- q: Quelle est la meilleure saison pour plonger à Madagascar ?
+  a: En général d'avril à décembre, quand la mer est plus calme et l'eau plus claire. La côte ouest, de Nosy Be à Anakao, offre les conditions les plus régulières.
+- q: Peut-on faire son baptême de plongée à Madagascar ?
+  a: Oui. Les centres de Nosy Be, d'Ifaty et de Sainte-Marie proposent des baptêmes et des formations. Choisissez un centre affilié à un organisme reconnu.
+- q: Où faire du snorkeling sans bateau ?
+  a: Depuis la plage à Anakao et dans certaines parties du lagon d'Ifaty. Pour Nosy Tanikely et Nosy Ve, il faut une courte traversée en bateau ou en pirogue.
+sources:
+- name: 'PADI : plonger à Madagascar'
+  url: https://www.padi.com/fr/diving-in/madagascar/
+- name: 'Partir Où : quand plonger à Madagascar'
+  url: https://www.partirou.com/quand/plonger/madagascar/
+related:
+- preparer/requins-baleines
+- destinations/nosy-tanikely
+- destinations/tulear-ifaty

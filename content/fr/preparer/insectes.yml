@@ -1,0 +1,61 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Insectes étonnants
+title: 'Charançon girafe, papillon comète : les insectes de Madagascar'
+description: 'Les insectes les plus étonnants de Madagascar : charançon girafe, papillon comète, phasmes, fulgores et cafards siffleurs. Où et quand les observer.'
+intro: On vient à Madagascar pour les lémuriens et on repart souvent avec des photos d'insectes. Beaucoup ne vivent nulle part ailleurs. Certains sont si étranges qu'on les prend d'abord pour une feuille, une brindille ou un jouet.
+facts_title: L'essentiel
+facts:
+- label: Le plus célèbre
+  value: Le charançon girafe
+- label: Le papillon vedette
+  value: Le papillon comète, un grand bombyx nocturne
+- label: Où chercher
+  value: 'Forêts humides : Andasibe, Ranomafana, Masoala'
+- label: Quand
+  value: Saison chaude et humide, d'octobre à avril
+sections:
+- heading: Le charançon girafe
+  photo: destinations/ranomafana
+  caption: Cascade de la rivière Namorona dans la forêt de Ranomafana.
+  paragraphs:
+  - Ce petit coléoptère d'environ 2,5 cm a un corps noir, des élytres rouge vif et, chez le mâle, un cou deux à trois fois plus long que celui de la femelle. Il vit seulement dans les forêts humides de l'est de Madagascar, sur quelques arbres dont il mange les feuilles.
+  - 'La femelle roule une feuille en petit cylindre pour y pondre un œuf. Les guides d''Andasibe et de Ranomafana connaissent souvent les arbres où il se trouve. Il est inoffensif : il ne pique pas et ne mord pas.'
+- heading: Le papillon comète et les autres
+  paragraphs:
+  - Le papillon comète est un grand bombyx jaune vif, avec de longues queues sur les ailes arrière et des ocelles en forme d'yeux. Il vole la nuit dans les forêts humides de l'est. L'adulte ne se nourrit pas et ne vit que quelques jours.
+  - 'D''autres insectes valent le détour : les phasmes, qui imitent une branche ou de la mousse, les larves de fulgores couvertes de filaments blancs, les mantes aux couleurs vives, et le cafard siffleur de Madagascar, qui souffle de l''air pour produire un sifflement.'
+- heading: Comment les observer
+  paragraphs:
+  - 'La visite de nuit, proposée dans la plupart des parcs de forêt humide, est le meilleur moment : les guides éclairent les branches et repèrent insectes, caméléons et grenouilles. De jour, regardez sous les feuilles et le long des troncs.'
+  bullets:
+  - Une lampe frontale à lumière douce
+  - Un objectif macro ou un téléphone avec mode macro
+  - Des vêtements longs contre les moustiques
+  - 'De la patience : ne secouez pas les branches'
+tips:
+- kind: bonplan
+  text: 'Dites à votre guide que les insectes vous intéressent : il pourra adapter le circuit et prendre le temps de chercher les charançons girafes.'
+- kind: avoid
+  text: 'Toucher ou déplacer les insectes pour la photo, ou en rapporter : la collecte est interdite dans les parcs.'
+faq:
+- q: Où voir le charançon girafe ?
+  a: Dans les forêts humides de l'est, notamment à Andasibe et à Ranomafana, sur des arbres que les guides connaissent.
+- q: Le papillon comète vit-il seulement à Madagascar ?
+  a: Oui, c'est une espèce endémique des forêts humides de l'île. Il vole surtout la nuit.
+- q: Y a-t-il des insectes dangereux à Madagascar ?
+  a: Peu. Les moustiques posent le principal risque, à cause du paludisme. Protégez-vous le soir.
+sources:
+- name: 'Wikipédia : le charançon girafe'
+  url: https://en.wikipedia.org/wiki/Giraffe_weevil
+- name: 'BBC Wildlife : faits sur le charançon girafe'
+  url: https://www.discoverwildlife.com/wildlife/insects-invertebrates/giraffe-necked-weevil-facts
+related:
+- preparer/grenouilles
+- destinations/ranomafana
+- destinations/andasibe

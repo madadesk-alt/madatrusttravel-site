@@ -1,0 +1,61 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: 'Déforestation : que faire ?'
+title: 'Déforestation à Madagascar : ce que le voyageur peut faire'
+description: 'La déforestation à Madagascar se voit sur la route : collines brûlées, charbon de bois, forêts réduites. Ses causes, ce qu''en disent les chiffres et les gestes utiles pour un voyageur.'
+intro: Sur la route, les collines nues, les fumées de brûlis et les sacs de charbon au bord de la RN7 frappent beaucoup de voyageurs. La déforestation est l'un des grands problèmes de Madagascar. Un touriste ne la réglera pas, mais quelques choix comptent.
+facts_title: L'essentiel
+facts:
+- label: 2001-2023
+  value: Environ 4,9 millions d'hectares de couvert arboré perdus, soit 29 %
+- label: Aires protégées
+  value: Près de la moitié de leur forêt d'origine perdue fin 2023
+- label: Causes principales
+  value: Agriculture sur brûlis, charbon de bois, bois précieux
+- label: Ce qui aide
+  value: Payer les parcs, les guides et les projets locaux
+sections:
+- heading: Ce que l'on voit, et pourquoi
+  photo: img/rizieres-collines
+  caption: Rizières en terrasses au pied de collines, sur les hautes terres.
+  paragraphs:
+  - Selon les données de Global Forest Watch, Madagascar a perdu environ 4,9 millions d'hectares de couvert arboré entre 2001 et 2023, soit 29 % de son couvert de 2000. Même les aires protégées ont perdu près de la moitié de leur forêt d'origine, d'après un bilan publié en 2024.
+  - 'Une cause majeure est le tavy, la culture sur brûlis : on défriche et on brûle pour planter du riz ou du manioc, puis la terre s''épuise. S''y ajoutent le charbon de bois, très utilisé pour cuisiner, et l''exploitation illégale de bois précieux comme le palissandre et l''ébène.'
+- heading: Des causes liées à la pauvreté
+  paragraphs:
+  - Pour la plupart des familles rurales, la forêt fournit un champ, du bois et un revenu. Il n'y a souvent pas d'alternative simple. C'est pourquoi les projets qui réussissent associent les villages à la protection, avec des emplois, des écoles ou des cultures plus durables.
+  - Une partie des droits d'entrée des parcs revient aux communautés voisines. Votre visite finance ainsi des emplois liés à la forêt.
+- heading: Ce que vous pouvez faire
+  paragraphs:
+  - Les gestes utiles sont simples et passent surtout par vos dépenses.
+  bullets:
+  - Visitez les parcs et payez les guides des associations locales.
+  - Dormez dans des lodges qui emploient des habitants et protègent une forêt.
+  - N'achetez pas d'objets en palissandre, en ébène ou en bois non identifié.
+  - Soutenez une association malgache de reboisement ou de conservation dont vous connaissez le travail.
+tips:
+- kind: bonplan
+  text: Les parcs communautaires et les réserves gérées par les villages, comme Anja près d'Ambalavao, montrent comment la protection peut faire vivre une communauté.
+- kind: avoid
+  text: 'Acheter des objets en bois précieux : leur commerce alimente la coupe illégale.'
+faq:
+- q: Madagascar perd-il encore ses forêts ?
+  a: Oui. Entre 2001 et 2023, le pays a perdu environ 29 % de son couvert arboré, selon Global Forest Watch.
+- q: Quelles sont les causes de la déforestation à Madagascar ?
+  a: Surtout l'agriculture sur brûlis, le charbon de bois et l'exploitation illégale de bois précieux, sur fond de pauvreté rurale.
+- q: Le tourisme aide-t-il la forêt ?
+  a: Il peut aider quand il emploie des habitants et finance les aires protégées. Une partie des droits d'entrée des parcs revient aux communautés.
+sources:
+- name: 'Forest Trends : perte de couvert arboré à Madagascar'
+  url: https://www.forest-trends.org/idat_countries/madagascar/
+- name: 'Global Forest Watch : suivi des forêts à Madagascar'
+  url: https://www.globalforestwatch.org/blog/forest-insights/tailoring-forest-monitoring-madagascar
+related:
+- preparer/volontariat
+- preparer/parcs-nationaux-tarifs
+- nature/especes-disparues

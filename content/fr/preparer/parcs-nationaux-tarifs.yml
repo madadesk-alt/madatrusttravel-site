@@ -1,0 +1,62 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: 'Parcs nationaux : tarifs et règles'
+title: 'Parcs nationaux de Madagascar : tarifs d''entrée, guides et règles'
+description: 'Combien coûte l''entrée d''un parc national à Madagascar, faut-il un guide, comment payer, ce qui est interdit : les règles de Madagascar National Parks expliquées simplement.'
+intro: La plupart des grands sites naturels de Madagascar sont gérés par Madagascar National Parks (MNP). On y paie un droit d'entrée par jour, on y entre avec un guide local, et quelques règles simples protègent la faune. Les tarifs ont fait l'objet d'une hausse annoncée puis suspendue fin 2026.
+facts_title: L'essentiel
+facts:
+- label: Entrée (étranger adulte)
+  value: Par exemple 45 000 ariary par jour au Marojejy, avant la hausse annoncée
+- label: Guide
+  value: Obligatoire, payé en plus
+- label: Paiement
+  value: En ariary, en espèces, à l'entrée
+- label: Hausse des tarifs
+  value: Annoncée pour 2026, suspendue en novembre 2026
+sections:
+- heading: Combien ça coûte
+  photo: destinations/isalo
+  caption: La Fenêtre de l'Isalo, arche de grès au crépuscule.
+  paragraphs:
+  - 'Les tarifs varient d''un parc à l''autre. Avant la hausse annoncée, l''entrée coûtait par exemple 45 000 ariary par jour pour un adulte étranger au Marojejy ou à Ankarafantsika, et moins pour un enfant. Le billet est valable par personne et par jour : deux jours dans le même parc, c''est deux droits d''entrée.'
+  - 'MNP avait annoncé un doublement des tarifs pour 2026. Après des protestations des guides, le ministère de l''Environnement et MNP ont annoncé en novembre 2026 la suspension de cette hausse. La situation peut encore évoluer : vérifiez le tarif affiché au bureau du parc ou auprès de votre agence avant de partir.'
+- heading: Le guide et les autres frais
+  paragraphs:
+  - Le guide est obligatoire dans les parcs nationaux. Il appartient en général à une association locale, et son tarif dépend du circuit, de sa durée et du nombre de visiteurs. Les tarifs sont affichés à l'entrée.
+  - S'ajoutent parfois les porteurs, le cuisinier, le camping ou une visite de nuit. Selon MNP, une partie des droits d'entrée revient aux communautés locales et à la conservation.
+- heading: Les règles à respecter
+  paragraphs:
+  - Elles sont simples et le guide les rappelle. Elles protègent les animaux et votre propre sécurité.
+  bullets:
+  - Ne nourrissez pas et ne touchez pas les animaux.
+  - Restez sur les sentiers et suivez votre guide.
+  - N'emportez ni plante, ni pierre, ni animal.
+  - Ramenez vos déchets.
+  - Pas de drone sans autorisation.
+tips:
+- kind: bonplan
+  text: 'Prévoyez assez d''ariary en petites coupures : il n''y a ni distributeur ni terminal de carte à l''entrée de la plupart des parcs.'
+- kind: avoid
+  text: 'Entrer sans billet ou payer un guide non officiel : les contrôles existent et les guides des associations sont formés.'
+faq:
+- q: Combien coûte l'entrée d'un parc national à Madagascar ?
+  a: Les tarifs varient selon les parcs. Avant la hausse annoncée pour 2026, puis suspendue en novembre 2026, l'entrée coûtait par exemple 45 000 ariary par jour pour un adulte étranger au Marojejy. Vérifiez le tarif sur place.
+- q: Le guide est-il obligatoire ?
+  a: Oui, dans les parcs nationaux. Son tarif s'ajoute au droit d'entrée.
+- q: Peut-on payer par carte ?
+  a: Rarement. Prévoyez des ariary en espèces.
+sources:
+- name: 'L''Express de Madagascar : la hausse des tarifs d''entrée suspendue'
+  url: https://www.lexpress.mg/2026/11/parcs-nationaux-la-hausse-des-tarifs.html
+- name: 'Marojejy.com : tarifs du parc pour 2026'
+  url: https://marojejy.com/park-entry-fees-for-2026/
+related:
+- preparer/budget
+- preparer/trekking
+- preparer/reserves-privees
