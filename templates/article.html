@@ -24,6 +24,7 @@
 <div class="section-head"><h2>{{ s.heading }}</h2></div>
 {% if s.photo and photos.get(s.photo) %}<figure class="article-figure"><div class="article-photo">{% with ph = photos[s.photo], eager = false, sizes = "(max-width: 760px) 100vw, 760px" %}{% include "photo.html" %}{% endwith %}</div>{% if s.caption %}<figcaption class="muted small">{{ s.caption }}</figcaption>{% endif %}</figure>{% endif %}
 {% for p in s.paragraphs or [] %}<p class="body-text">{{ p }}</p>{% endfor %}
+{% if s.cta and link(lang, s.cta.page) %}<p><a class="btn btn-dark" href="{{ link(lang, s.cta.page) }}">{{ s.cta.label }}</a></p>{% endif %}
 {% if s.bullets %}<ul class="bullets">{% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}</ul>{% endif %}
 {% if s.table %}
 <div class="box table-box"><table class="data">

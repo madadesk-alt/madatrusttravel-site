@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} {{ '‹' if lang == 'ar' else '›' }} {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+<div class="article-head">
+<p class="kicker">{{ page.kicker }}</p>
+<h1 class="article-title">{{ page.name }}</h1>
+<p class="lead">{{ page.intro }}</p>
+</div>
+</section>
+
+<section class="wrap pt pro-layout">
+<div class="pro-explain">
+<aside class="box">
+<h2 class="box-title">{{ page.about_title }}</h2>
+{% for p in page.about %}<p>{{ p }}</p>{% endfor %}
+</aside>
+<aside class="box">
+<h2 class="box-title">{{ page.who_title }}</h2>
+<ul class="bullets">{% for w in page.who %}<li>{{ w }}</li>{% endfor %}</ul>
+</aside>
+<aside class="box box-strong">
+<h2 class="box-title">{{ page.how_title }}</h2>
+<ol class="steps-list">{% for h in page.how %}<li>{{ h }}</li>{% endfor %}</ol>
+<p class="small muted">{{ page.note }}</p>
+</aside>
+</div>
+
+<div class="pro-form">
+{% for n in [1, 2, 3] %}
+<div id="form-error-{{ n }}" class="tip tip-avoid" role="alert" tabindex="-1" hidden><p class="tip-title">{{ t.form.error_title }}</p><p>{{ t.form['error_' ~ n] }}</p></div>
+{% endfor %}
+<div class="quote quote-page">
+<p class="box-title pro-form-title">{{ page.form_title }}</p>
+<form id="pro-form" class="quote-form quote-form-full" action="/pro.php" method="post" data-devis data-pro>
+<input type="hidden" name="lang" value="{{ lang }}">
+<input type="hidden" name="page" value="{{ page.url }}">
+<input type="hidden" name="t" value="0">
+<div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<p class="small muted wide form-note">{{ page.form.required_note }}</p>
+<label>{{ page.form.name }}<input type="text" name="nom" autocomplete="name" required></label>
+<label>{{ page.form.org }}<input type="text" name="organisation" autocomplete="organization"></label>
+<label>{{ page.form.email }}<input type="email" name="email" autocomplete="email" required></label>
+<label>{{ page.form.phone }}<input type="tel" name="telephone" autocomplete="tel"></label>
+<label>{{ page.form.country }}<input type="text" name="pays"></label>
+<label>{{ page.form.website }}<input type="url" name="site" placeholder="https://"></label>
+<fieldset class="wide pro-topics">
+<legend>{{ page.form.topics }}</legend>
+{% for s in page.topics %}<label class="pro-topic"><input type="checkbox" name="sujets[]" value="{{ s.label }}" data-text="{{ s.text }}"><span>{{ s.label }}</span></label>
+{% endfor %}
+</fieldset>
+<label class="wide">{{ page.form.message }}<textarea name="message" rows="9" placeholder="{{ page.form.message_ph }}" required></textarea></label>
+<button class="pro-clear wide" type="button">{{ page.form.clear_label }}</button>
+<label class="consent wide"><input type="checkbox" name="consentement" value="oui" required><span>{{ page.form.consent }} <a href="{{ link(lang, 'confidentialite') }}" target="_blank" rel="noopener">{{ t.form.privacy_link }}</a></span></label>
+<button class="btn btn-accent wide" type="submit">{{ page.form.submit }}</button>
+<noscript><p class="small wide">{{ t.form.noscript }}</p></noscript>
+</form>
+</div>
+</div>
+</section>
+<script src="{{ asset('pro.js') }}" defer></script>
+{% endblock %}
