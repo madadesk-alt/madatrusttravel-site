@@ -1,0 +1,64 @@
+template: destination
+name: Katsepy
+title: 'Katsepy: il villaggio di pescatori di fronte a Mahajanga | MadaTrust'
+description: 'Guida pratica a Katsepy: traversata in traghetto da Mahajanga, villaggio di pescatori, faro del 1901 e passeggiate sulla costa, per mezza giornata o una giornata.'
+favourite: false
+photo_note: 'Foto reale da fornire: il traghetto per Katsepy'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord-Ovest
+verified_on: '[DATE]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Katsepy al miglior prezzo
+verdict: 'Un villaggio di pescatori alla foce del Betsiboka, proprio di fronte a Mahajanga, dall''altra parte della baia di Bombetoka. Ci si va soprattutto per la traversata, in traghetto o motoscafo, e per cambiare aria dopo la città: spiaggia, piroghe, vita del villaggio e un faro costruito nel 1901. È anche il punto di partenza della pista verso Soalala e gli tsingy di Namoroka. Mezza giornata basta, una giornata intera se salite al faro.'
+likes:
+- La traversata della baia tra le piroghe
+- La calma del villaggio dopo l'animazione di Mahajanga
+dislikes:
+- Un solo andata e ritorno in traghetto al giorno
+- Barche spesso piene durante le vacanze
+sights:
+- name: La traversata della baia di Bombetoka
+  must: true
+  text: Con il traghetto del mattino o in motoscafo, un'uscita a sé, con vista su Mahajanga e sui sambuchi.
+- name: Il villaggio di pescatori
+  text: Piroghe, reti stese ad asciugare e pesce del giorno, da scoprire a piedi.
+- name: Il faro di Katsepy
+  text: Costruito nel 1901, si raggiunge in auto dal villaggio, per la vista sulla costa.
+tips:
+- kind: bonplan
+  text: Prendete il traghetto del mattino e tenete il motoscafo per il ritorno se volete rientrare quando preferite.
+- kind: avoid
+  text: Salire su una barca senza giubbotto di salvataggio. Chiedetene uno prima della partenza.
+getting_there:
+- how: Da Mahajanga
+  text: in traghetto dal molo di Marolaka, partenza verso le 8, o in motoscafo. Calcolate circa un'ora di traversata.
+- how: Verso sud
+  text: Katsepy è il punto di partenza della pista RN19 verso Mitsinjo, Soalala e gli tsingy di Namoroka.
+facts:
+- label: Quanto tempo
+  value: Da mezza giornata a una giornata
+- label: Periodo migliore
+  value: Da aprile a novembre
+- label: Per chi
+  value: Curiosi, famiglie, viaggiatori diretti a sud
+related:
+- destinations/mahajanga
+- destinations/tsingy-de-namoroka
+- destinations/mahavavy-kinkony
+- preparer/bateaux-traversees
+faq:
+- q: Come si arriva a Katsepy da Mahajanga?
+  a: In traghetto, che parte verso le 8 dal molo di Marolaka e fa un andata e ritorno al giorno, o in motoscafo. La traversata dura circa un'ora.
+- q: Si può visitare Katsepy in giornata?
+  a: Sì. Mezza giornata basta per il villaggio e la spiaggia. Prevedete la giornata intera se volete arrivare al faro.
+- q: La traversata è sicura?
+  a: Nel 2025 le autorità portuali hanno ricordato l'obbligo del giubbotto di salvataggio. Pretendetene uno ed evitate le barche sovraccariche.
+sources:
+- name: 'Evaneos: Katsepy'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/91-katsepy/
+- name: 'L''Express de Madagascar: sicurezza marittima verso Katsepy (2025)'
+  url: https://www.lexpress.mg/2025/08/katsepy-rappel-des-mesures-de-securite.html
