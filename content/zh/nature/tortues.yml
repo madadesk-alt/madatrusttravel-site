@@ -1,72 +1,67 @@
 template: article
-name: "陆龟"
-title: "马达加斯加的陆龟：辐射陆龟、安哥洛卡和观赏地点"
-description: "马达加斯加栖息着世界上最濒危的几种陆龟，包括辐射陆龟和安哥洛卡。各个物种、面临的威胁、在哪里看，以及绝对不能买的东西。"
-kicker: "动物与植物"
+name: 陆龟
+title: 马达加斯加的陆龟：辐射陆龟、安哥洛卡和观赏地点
+description: 马达加斯加栖息着世界上最濒危的几种陆龟，包括辐射陆龟和安哥洛卡。各个物种、面临的威胁、在哪里看，以及绝对不能买的东西。
+kicker: 动物与植物
 breadcrumb:
-  - name: "马达加斯加"
-    page: index
-  - name: "动物与植物"
-intro: "辐射陆龟的黑色龟壳上布满黄色星纹。在南部的多刺森林里，土路边仍能偶遇。而安哥洛卡只生活在西北部的一小片地区，据认为野外成年个体只剩几十只。这两种以及岛上另外三种陆龟都被列为极危。主要威胁是宠物贸易。"
-facts_title: "要点"
+- name: 马达加斯加
+  page: index
+- name: 动物与植物
+intro: 辐射陆龟的黑色龟壳上布满黄色星纹。在南部的多刺森林里，土路边仍能偶遇。而安哥洛卡只生活在西北部的一小片地区，据认为野外成年个体只剩几十只。这两种以及岛上另外三种陆龟都被列为极危。主要威胁是宠物贸易。
+facts_title: 要点
 facts:
-  - label: "陆生物种"
-    value: "辐射陆龟、安哥洛卡、蛛网陆龟、平尾陆龟"
-  - label: "保护状况"
-    value: "全部极危（IUCN）"
-  - label: "在哪里看"
-    value: "南部多刺森林、伊法蒂附近的陆龟村、安卡拉凡齐卡的安皮约罗阿中心"
-  - label: "保护"
-    value: "CITES附录I，禁止国际贸易"
-  - label: "绝不"
-    value: "购买，哪怕是幼龟，哪怕是在市场上"
-
+- label: 陆生物种
+  value: 辐射陆龟、安哥洛卡、蛛网陆龟、平尾陆龟
+- label: 保护状况
+  value: 全部极危（IUCN）
+- label: 在哪里看
+  value: 南部多刺森林、伊法蒂附近的陆龟村、安卡拉凡齐卡的安皮约罗阿中心
+- label: 保护
+  value: CITES附录I，禁止国际贸易
+- label: 绝不
+  value: 购买，哪怕是幼龟，哪怕是在市场上
 sections:
-  - heading: "辐射陆龟sokake"
-    paragraphs:
-      - "辐射陆龟生活在岛屿的最南部和西南部，在多刺森林和干燥灌丛中。马达加斯加人叫它sokake。它能活到很大年纪：送给汤加国王的辐射陆龟Tu'i Malila据说死时约188岁。"
-      - "在一些地区，杀死或吃它是法迪，这长期保护了它。但成年龟在图莱亚尔和多凡堡的市场上被当作肉卖，幼龟被走私到亚洲当宠物。"
-  - heading: "安哥洛卡，最稀有的一种"
-    paragraphs:
-      - "安哥洛卡也叫犁头陆龟，只生活在西北部的巴利湾一带。它的英文名来自腹甲上一块形如犁铧的鳞片。2025年的一份报告估计，野外成年个体可能只剩几十只。"
-      - "巴利湾国家公园于1997年设立，就是为了保护它。安卡拉凡齐卡国家公园的安皮约罗阿中心人工繁育安哥洛卡以便放归。可以参观，看到两种大型陆龟的幼龟。"
-  - heading: "小型陆龟"
-    paragraphs:
-      - "蛛网陆龟（Pyxis arachnoides）可以放在手心里。它生活在西南海岸多刺森林的沙地上。平尾陆龟，即kapidolo，只生活在穆龙达瓦一带的梅纳贝地区。两者都被收藏者觊觎，都被列为极危。"
-      - "马达加斯加还有一种濒危的淡水龟rere，即马达加斯加大头侧颈龟，以及在北部和西部一些海滩上筑巢的海龟。"
-  - heading: "在哪里看"
-    photo: "destinations/tulear-ifaty"
-    caption: "图莱亚尔以北的伊法蒂海岸。附近的多刺森林里仍栖息着辐射陆龟。"
-    paragraphs:
-      - "在图莱亚尔以北的伊法蒂附近，陆龟村（Tortoise Village）收容从走私者手中查获的辐射陆龟和蛛网陆龟。参观会讲解它们的生物学和放归工作。在更南边的齐马南佩措察国家公园，可以在野外看到辐射陆龟。"
-      - "在西北部，安卡拉凡齐卡国家公园入口处的安皮约罗阿中心展示安哥洛卡的繁育项目。不要指望看到野生安哥洛卡：为防偷猎者，它们的栖息地点是保密的。"
-
+- heading: 辐射陆龟sokake
+  paragraphs:
+  - 辐射陆龟生活在岛屿的最南部和西南部，在多刺森林和干燥灌丛中。马达加斯加人叫它sokake。它能活到很大年纪：送给汤加国王的辐射陆龟Tu'i Malila据说死时约188岁。
+  - 在一些地区，杀死或吃它是法迪，这长期保护了它。但成年龟在图莱亚尔和多凡堡的市场上被当作肉卖，幼龟被走私到亚洲当宠物。
+- heading: 安哥洛卡，最稀有的一种
+  paragraphs:
+  - 安哥洛卡也叫犁头陆龟，只生活在西北部的巴利湾一带。它的英文名来自腹甲上一块形如犁铧的鳞片。2025年的一份报告估计，野外成年个体可能只剩几十只。
+  - 巴利湾国家公园于1997年设立，就是为了保护它。安卡拉凡齐卡国家公园的安皮约罗阿中心人工繁育安哥洛卡以便放归。可以参观，看到两种大型陆龟的幼龟。
+- heading: 小型陆龟
+  paragraphs:
+  - 蛛网陆龟（Pyxis arachnoides）可以放在手心里，生活在西南海岸多刺森林的沙地上。平尾陆龟，即kapidolo，只生活在穆龙达瓦一带的梅纳贝地区。两者都被收藏者觊觎，都被列为极危。
+  - 马达加斯加还有一种濒危的淡水龟rere，即马达加斯加大头侧颈龟，以及在北部和西部一些海滩上筑巢的海龟。
+- heading: 在哪里看
+  photo: destinations/tulear-ifaty
+  caption: 图莱亚尔以北的伊法蒂海岸。附近的多刺森林里仍栖息着辐射陆龟。
+  paragraphs:
+  - 在图莱亚尔以北的伊法蒂附近，陆龟村（Tortoise Village）收容从走私者手中查获的辐射陆龟和蛛网陆龟。参观会讲解它们的生物学和放归工作。在更南边的齐马南佩措察国家公园，可以在野外看到辐射陆龟。
+  - 在西北部，安卡拉凡齐卡国家公园入口处的安皮约罗阿中心展示安哥洛卡的繁育项目。不要指望看到野生安哥洛卡：为防偷猎者，它们的栖息地点是保密的。
 tips:
-  - kind: bonplan
-    text: "如果您经过伊法蒂，请留一小时给陆龟村。门票用于照顾被查获的动物，向导对走私问题讲解得很好。"
-  - kind: avoid
-    text: "购买陆龟或龟壳，即使对方说是人工繁育的。这是违法的，您会在机场被拦下，而每次购买都在助长偷猎。"
-
+- kind: bonplan
+  text: 如果您经过伊法蒂，请留一小时给陆龟村。门票用于照顾被查获的动物，向导对走私问题讲解得很好。
+- kind: avoid
+  text: 购买陆龟或龟壳，即使对方说是人工繁育的。这是违法的，您会在机场被拦下，而每次购买都在助长偷猎。
 faq:
-  - q: "马达加斯加的陆龟受保护吗？"
-    a: "是的。岛上的陆龟列入CITES附录I，禁止国际贸易，也受马达加斯加法律保护。全部为极危。"
-  - q: "安哥洛卡还剩多少？"
-    a: "非常少。2025年的一份报告估计，巴利湾一带野外成年个体可能只剩几十只。"
-  - q: "在哪里能看到辐射陆龟？"
-    a: "在伊法蒂附近收容被查获动物的陆龟村，以及南部多刺森林的野外，比如齐马南佩措察国家公园。"
-  - q: "如果有人向我兜售陆龟怎么办？"
-    a: "拒绝，如果可以，告诉您的向导或最近的公园管理部门。不要为了「救」它而买下：那是在给走私者付钱。"
-
+- q: 马达加斯加的陆龟受保护吗？
+  a: 是的。岛上的陆龟列入CITES附录I，禁止国际贸易，也受马达加斯加法律保护。全部为极危。
+- q: 安哥洛卡还剩多少？
+  a: 非常少。2025年的一份报告估计，巴利湾一带野外成年个体可能只剩几十只。
+- q: 在哪里能看到辐射陆龟？
+  a: 在伊法蒂附近收容被查获动物的陆龟村，以及南部多刺森林的野外，比如齐马南佩措察国家公园。
+- q: 如果有人向我兜售陆龟怎么办？
+  a: 拒绝，如果可以，告诉您的向导或最近的公园管理部门。不要为了「救」它而买下：那是在给走私者付钱。
 sources:
-  - name: "国际野生生物保护学会：「缓慢而持续的衰落」（英语）"
-    url: "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/4626/A-Slow-and-Steady-Decline.aspx"
-  - name: "Mongabay：「新报告警告54%的龟类面临灭绝风险」，2025年8月（英语）"
-    url: "https://news.mongabay.com/2025/08/new-report-warns-54-of-turtles-and-tortoises-are-at-risk-of-extinction/"
-
+- name: 国际野生生物保护学会：「缓慢而持续的衰落」（英语）
+  url: https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/4626/A-Slow-and-Steady-Decline.aspx
+- name: Mongabay：「新报告警告54%的龟类面临灭绝风险」，2025年8月（英语）
+  url: https://news.mongabay.com/2025/08/new-report-warns-54-of-turtles-and-tortoises-are-at-risk-of-extinction/
 related:
-  - destinations/tulear-ifaty
-  - destinations/ankarafantsika
-  - nature/foret-epineuse
-  - nature/especes-disparues
-  - culture/fady
-  - destinations/morondava
+- destinations/tulear-ifaty
+- destinations/ankarafantsika
+- nature/foret-epineuse
+- nature/especes-disparues
+- culture/fady
+- destinations/morondava
