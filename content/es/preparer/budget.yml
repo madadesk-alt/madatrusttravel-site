@@ -1,75 +1,96 @@
 template: article
-name: "Presupuesto"
-title: "Presupuesto para un viaje a Madagascar: ¿cuánto prever?"
-description: "Vuelos, visado, coche con conductor, alojamiento, comidas, parques: los gastos de un viaje a Madagascar y las horquillas de precios."
-kicker: "Preparar el viaje"
+name: Presupuesto
+title: 'Presupuesto para un viaje a Madagascar: ¿cuánto prever?'
+description: 'Vuelos, visado, coche con conductor, alojamiento, comidas, parques: los gastos de un viaje a Madagascar y las horquillas de precios.'
+kicker: Preparar el viaje
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparar"
-    page: preparer
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-intro: "Sobre el terreno, Madagascar sigue siendo un destino asequible. Lo que realmente pesa son las distancias: los vuelos internos y el coche con conductor suelen ser la mayor parte del presupuesto. Estos son los gastos que prever."
-warning: "Estos precios son horquillas, no tarifas exactas: varían de una agencia a otra, según la temporada, el nivel de confort y el tipo de cambio (unos 5.000 ariary por 1 € a finales de 2026). Estas horquillas son estimaciones hechas en diciembre de 2026 a partir de comparadores de vuelos, foros de viajeros y tarifas publicadas. Solo el presupuesto de la agencia es vinculante. Madagascar National Parks anunció que duplicaría las entradas y suspendió la subida en noviembre de 2026: compruébelo antes de salir."
-
-facts_title: "Lo esencial"
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+intro: 'Sobre el terreno, Madagascar sigue siendo un destino asequible. Lo que realmente pesa son las distancias: los vuelos internos y el coche con conductor suelen ser la mayor parte del presupuesto. Estos son los gastos que prever.'
+warning: 'Estos precios son horquillas, no tarifas exactas: varían de una agencia a otra, según la temporada, el nivel de confort y el tipo de cambio (unos 5.000 ariary por 1 € a finales de 2026). Estas horquillas son estimaciones hechas en diciembre de 2026 a partir de comparadores de vuelos, foros de viajeros y tarifas publicadas. Solo el presupuesto de la agencia es vinculante. Madagascar National Parks anunció que duplicaría las entradas y suspendió la subida en noviembre de 2026: compruébelo antes de salir.'
+facts_title: Lo esencial
 facts:
-  - label: "Moneda"
-    value: "Ariary (MGA)"
-  - label: "Visado"
-    value: "De 30 a 50 € según la duración"
-  - label: "Vuelo Tana-Nosy Be"
-    value: "Unos 300 a 400 € ida y vuelta"
-  - label: "Mayor gasto"
-    value: "Transporte interno"
-
+- label: Moneda
+  value: Ariary (MGA)
+- label: Visado
+  value: De 30 a 50 € según la duración
+- label: Vuelo Tana-Nosy Be
+  value: Unos 300 a 400 € ida y vuelta
+- label: Mayor gasto
+  value: Transporte interno
 sections:
-  - heading: "Los gastos"
-    table:
-      head: ["Concepto", "Horquilla orientativa", "Nota"]
-      rows:
-        - ["Vuelo internacional", "750 a 1.400 € ida y vuelta desde París", "Según la temporada y la ciudad de salida."]
-        - ["Visado", "De 30 a 50 €", "Precios vigentes desde febrero de 2026."]
-        - ["Vuelo interno", "200 a 400 € ida y vuelta", "Tana-Nosy Be: unos 300 € ida y vuelta, media observada en comparadores."]
-        - ["Coche con conductor", "40 a 60 € al día sin combustible; 70 a 120 € con combustible", "Combustible y gastos del conductor a menudo incluidos: compruébalo en cada presupuesto."]
-        - ["Alojamiento sencillo", "15 a 35 € la habitación", ""]
-        - ["Alojamiento confortable", "50 a 150 € la habitación", ""]
-        - ["Comidas", "3 a 8 € en una gargote, 10 a 20 € en un restaurante", "Los comedores locales (gargotes) son muy baratos."]
-        - ["Parques nacionales", "45.000 a 65.000 Ar de entrada al día (9 a 13 €), más 20.000 a 80.000 Ar de guía por circuito", "El guía local es obligatorio en los parques."]
-  - heading: "Ejemplos de presupuesto"
-    paragraphs:
-      - "Para 15 días, por persona, para dos, vuelo internacional incluido: unos 1.600 a 2.000 € con presupuesto ajustado (alojamientos sencillos, taxi-brousse, pocos vuelos interiores); 2.500 a 3.200 € de confort medio (coche con conductor, uno o dos vuelos interiores, buenos hoteles); 4.000 a 5.500 € de confort (lodges, varios vuelos interiores, excursiones privadas). Son estimaciones: el presupuesto de las agencias da el precio real."
-  - heading: "El dinero sobre el terreno"
-    bullets:
-      - "El ariary no se puede comprar antes de salir: se cambia a la llegada, en el aeropuerto o en la ciudad."
-      - "Hay cajeros en las ciudades, raramente en zonas rurales. Lleva efectivo antes de salir por las pistas."
-      - "La tarjeta se acepta sobre todo en hoteles y restaurantes de buen nivel."
-      - "Las propinas a guías y conductores son habituales: inclúyelas en el presupuesto."
-
+- heading: Los gastos
+  table:
+    head:
+    - Concepto
+    - Horquilla orientativa
+    - Nota
+    rows:
+    - - Vuelo internacional
+      - 750 a 1.400 € ida y vuelta desde París
+      - Según la temporada y la ciudad de salida.
+    - - Visado
+      - De 30 a 50 €
+      - Precios vigentes desde febrero de 2026.
+    - - Vuelo interno
+      - 200 a 400 € ida y vuelta
+      - 'Tana-Nosy Be: unos 300 € ida y vuelta, media observada en comparadores.'
+    - - Coche con conductor
+      - 40 a 60 € al día sin combustible; 70 a 120 € con combustible
+      - 'Combustible y gastos del conductor a menudo incluidos: compruébalo en cada presupuesto.'
+    - - Alojamiento sencillo
+      - 15 a 35 € la habitación
+      - ''
+    - - Alojamiento confortable
+      - 50 a 150 € la habitación
+      - ''
+    - - Comidas
+      - 3 a 8 € en una gargote, 10 a 20 € en un restaurante
+      - Los comedores locales (gargotes) son muy baratos.
+    - - Parques nacionales
+      - 45.000 a 65.000 Ar de entrada al día (9 a 13 €), más 20.000 a 80.000 Ar de guía por circuito
+      - El guía local es obligatorio en los parques.
+- heading: Ejemplos de presupuesto
+  paragraphs:
+  - 'Para 15 días, por persona, para dos, vuelo internacional incluido: unos 1.600 a 2.000 € con presupuesto ajustado (alojamientos sencillos, taxi-brousse, pocos vuelos interiores); 2.500 a 3.200 € de confort medio (coche con conductor, uno o dos vuelos interiores, buenos hoteles); 4.000 a 5.500 € de confort (lodges, varios vuelos interiores, excursiones privadas). Son estimaciones: el presupuesto de las agencias da el precio real.'
+- heading: El dinero sobre el terreno
+  bullets:
+  - 'El ariary no se puede comprar antes de salir: se cambia a la llegada, en el aeropuerto o en la ciudad.'
+  - Hay cajeros en las ciudades, raramente en zonas rurales. Lleva efectivo antes de salir por las pistas.
+  - La tarjeta se acepta sobre todo en hoteles y restaurantes de buen nivel.
+  - 'Las propinas a guías y conductores son habituales: inclúyelas en el presupuesto.'
 tips:
-  - kind: bonplan
-    text: "Viaja en mayo-junio o en septiembre-octubre: el mismo buen tiempo, pero más disponibilidad y a menudo mejores precios que en julio-agosto."
-  - kind: avoid
-    text: "Subestimar las distancias. Un itinerario demasiado cargado cuesta más en vuelos y días de carretera."
-
+- kind: bonplan
+  text: 'Viaja en mayo-junio o en septiembre-octubre: el mismo buen tiempo, pero más disponibilidad y a menudo mejores precios que en julio-agosto.'
+- kind: avoid
+  text: Subestimar las distancias. Un itinerario demasiado cargado cuesta más en vuelos y días de carretera.
 related:
-  - preparer/visa
-  - preparer/meilleure-saison
-  - preparer/sante
-
+- preparer/visa
+- preparer/meilleure-saison
+- preparer/sante
 sources:
-  - name: "Mada360: Precios del visado 2026 (en francés)"
-    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
-  - name: "Liligo: Precio medio del vuelo Antananarivo-Nosy Be (en francés)"
-    url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
-  - name: "L'Express de Madagascar: Subida de las entradas a los parques suspendida (noviembre de 2026, en francés)"
-    url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
-  - name: "KAYAK: Precios de los vuelos París-Antananarivo (en francés)"
-    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
-
+- name: 'Mada360: Precios del visado 2026 (en francés)'
+  url: https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/
+- name: 'Liligo: Precio medio del vuelo Antananarivo-Nosy Be (en francés)'
+  url: https://www.liligo.fr/vols/itineraires/antananarivo/nossibe
+- name: 'L''Express de Madagascar: Subida de las entradas a los parques suspendida (noviembre de 2026, en francés)'
+  url: https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html
+- name: 'KAYAK: Precios de los vuelos París-Antananarivo (en francés)'
+  url: https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR
 faq:
-  - q: "¿Qué presupuesto para 15 días en Madagascar?"
-    a: "Calcule unos 1.600 a 2.000 € por persona con presupuesto ajustado, 2.500 a 3.200 € de confort medio y 4.000 € o más de confort, vuelo internacional incluido. Los vuelos interiores y el coche con conductor marcan la mayor diferencia."
-  - q: "¿Conviene llevar euros?"
-    a: "Sí, los euros en efectivo son prácticos para cambiar a la llegada. Guarda una reserva por si un cajero no funciona."
+- q: ¿Qué presupuesto para 15 días en Madagascar?
+  a: Calcule unos 1.600 a 2.000 € por persona con presupuesto ajustado, 2.500 a 3.200 € de confort medio y 4.000 € o más de confort, vuelo internacional incluido. Los vuelos interiores y el coche con conductor marcan la mayor diferencia.
+- q: ¿Conviene llevar euros?
+  a: Sí, los euros en efectivo son prácticos para cambiar a la llegada. Guarda una reserva por si un cajero no funciona.
+- q: ¿Cuál es la mayor partida de gasto?
+  a: 'Los transportes interiores. Las distancias son grandes y las carreteras lentas: los vuelos interiores y el coche con chófer suelen representar la mayor parte del presupuesto. Un itinerario menos cargado cuesta menos y se disfruta más.'
+- q: ¿Se puede pagar con tarjeta?
+  a: 'Sobre todo en hoteles y restaurantes de buen nivel. En el resto, se paga en efectivo. Los cajeros están en las ciudades, rara vez en el campo: saque dinero antes de salir.'
+- q: ¿Hay que prever propinas?
+  a: Sí, son habituales para guías y chóferes. Inclúyalas en su presupuesto desde el principio. Su agencia puede indicarle lo que se suele dar.
+- q: ¿Cuándo viajar para pagar menos?
+  a: En mayo-junio o en septiembre-octubre. El tiempo es tan agradable como en julio-agosto, pero hay más disponibilidad y a menudo mejores precios. Para julio-agosto, reserve con varios meses de antelación.

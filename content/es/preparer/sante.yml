@@ -1,78 +1,78 @@
 template: article
-name: "Salud y malaria"
-title: "Salud en Madagascar: vacunas, malaria, precauciones | MadaTrust"
-description: "Vacunas recomendadas, prevención de la malaria, agua, rabia y seguro: las precauciones de salud antes de viajar a Madagascar."
-kicker: "Preparar el viaje"
+name: Salud y malaria
+title: 'Salud en Madagascar: vacunas, malaria, precauciones | MadaTrust'
+description: 'Vacunas recomendadas, prevención de la malaria, agua, rabia y seguro: las precauciones de salud antes de viajar a Madagascar.'
+kicker: Preparar el viaje
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparar"
-    page: preparer
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / PROFESIONAL DE LA SALUD]"
-intro: "La mayoría de los viajeros no necesita ninguna vacuna obligatoria para Madagascar, pero algunas precauciones son imprescindibles. La malaria está presente en toda la isla. Consulta a un médico o a un centro de vacunación internacional de 4 a 6 semanas antes de salir."
-warning: "Esta página ofrece indicaciones generales. No sustituye la opinión de un médico: solo un profesional puede adaptar las vacunas y el tratamiento preventivo a tu salud, tu edad y tu itinerario."
-
-facts_title: "Lo esencial"
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / PROFESIONAL DE LA SALUD]'
+intro: La mayoría de los viajeros no necesita ninguna vacuna obligatoria para Madagascar, pero algunas precauciones son imprescindibles. La malaria está presente en toda la isla. Consulta a un médico o a un centro de vacunación internacional de 4 a 6 semanas antes de salir.
+warning: 'Esta página ofrece indicaciones generales. No sustituye la opinión de un médico: solo un profesional puede adaptar las vacunas y el tratamiento preventivo a tu salud, tu edad y tu itinerario.'
+facts_title: Lo esencial
 facts:
-  - label: "Vacuna obligatoria"
-    value: "Fiebre amarilla, solo si llegas de un país de riesgo"
-  - label: "Recomendada para todos"
-    value: "Hepatitis A, y vacunas habituales al día"
-  - label: "Malaria"
-    value: "Presente en toda la isla, sobre todo en las costas"
-  - label: "Consulta médica"
-    value: "De 4 a 6 semanas antes de salir"
-  - label: "Seguro"
-    value: "Asistencia y repatriación imprescindibles"
-
+- label: Vacuna obligatoria
+  value: Fiebre amarilla, solo si llegas de un país de riesgo
+- label: Recomendada para todos
+  value: Hepatitis A, y vacunas habituales al día
+- label: Malaria
+  value: Presente en toda la isla, sobre todo en las costas
+- label: Consulta médica
+  value: De 4 a 6 semanas antes de salir
+- label: Seguro
+  value: Asistencia y repatriación imprescindibles
 sections:
-  - heading: "Las vacunas"
-    paragraphs:
-      - "Pon al día las vacunas habituales (en particular difteria, tétanos, poliomielitis y sarampión). El Institut Pasteur recomienda además la vacuna contra la hepatitis A a todos los viajeros."
-      - "Según la duración y el tipo de viaje pueden aconsejarse otras vacunas: fiebre tifoidea, hepatitis B, rabia. Lo decidirá tu médico."
-      - "El certificado de vacunación contra la fiebre amarilla solo se exige a los viajeros de 9 meses o más que llegan de un país donde circula la enfermedad, incluso tras una escala de más de 12 horas en ese país."
-  - heading: "La malaria"
-    paragraphs:
-      - "La malaria está presente en todo el país, con un riesgo mayor en las zonas costeras. Los mosquitos que la transmiten pican sobre todo desde el atardecer hasta el amanecer."
-      - "A menudo se prescribe un tratamiento preventivo: pregunta a tu médico cuál conviene a tu viaje."
-    bullets:
-      - "Desde el atardecer: ropa larga y clara, repelente cutáneo adecuado para zonas tropicales."
-      - "Duerme bajo una mosquitera impregnada (también se encuentran allí)."
-      - "Cualquier fiebre durante el viaje o en los meses posteriores al regreso requiere una consulta rápida, mencionando la estancia en Madagascar."
-  - heading: "Agua, comida y pequeños riesgos"
-    bullets:
-      - "Bebe agua embotellada precintada o tratada, sin hielo de origen desconocido."
-      - "Evita la verdura cruda y la fruta sin pelar fuera de los lugares de confianza."
-      - "No toques a los animales, ni siquiera a los lémures acostumbrados a los turistas. En caso de mordedura o arañazo, consulta sin esperar: el Institut Pasteur de Madagascar en Antananarivo es la referencia, en las 48 horas."
-      - "Lleva un botiquín básico: desinfectante, tiritas, antidiarreico, sales de rehidratación, crema solar."
-  - heading: "Atención médica sobre el terreno"
-    paragraphs:
-      - "Los centros médicos de buen nivel se concentran en Antananarivo. En zonas rurales, la atención puede quedar muy lejos. Un seguro que cubra asistencia y repatriación es, por tanto, imprescindible."
-
+- heading: Las vacunas
+  paragraphs:
+  - Pon al día las vacunas habituales (en particular difteria, tétanos, poliomielitis y sarampión). El Institut Pasteur recomienda además la vacuna contra la hepatitis A a todos los viajeros.
+  - 'Según la duración y el tipo de viaje pueden aconsejarse otras vacunas: fiebre tifoidea, hepatitis B, rabia. Lo decidirá tu médico.'
+  - El certificado de vacunación contra la fiebre amarilla solo se exige a los viajeros de 9 meses o más que llegan de un país donde circula la enfermedad, incluso tras una escala de más de 12 horas en ese país.
+- heading: La malaria
+  paragraphs:
+  - La malaria está presente en todo el país, con un riesgo mayor en las zonas costeras. Los mosquitos que la transmiten pican sobre todo desde el atardecer hasta el amanecer.
+  - 'A menudo se prescribe un tratamiento preventivo: pregunta a tu médico cuál conviene a tu viaje.'
+  bullets:
+  - 'Desde el atardecer: ropa larga y clara, repelente cutáneo adecuado para zonas tropicales.'
+  - Duerme bajo una mosquitera impregnada (también se encuentran allí).
+  - Cualquier fiebre durante el viaje o en los meses posteriores al regreso requiere una consulta rápida, mencionando la estancia en Madagascar.
+- heading: Agua, comida y pequeños riesgos
+  bullets:
+  - Bebe agua embotellada precintada o tratada, sin hielo de origen desconocido.
+  - Evita la verdura cruda y la fruta sin pelar fuera de los lugares de confianza.
+  - 'No toques a los animales, ni siquiera a los lémures acostumbrados a los turistas. En caso de mordedura o arañazo, consulta sin esperar: el Institut Pasteur de Madagascar en Antananarivo es la referencia, en las 48 horas.'
+  - 'Lleva un botiquín básico: desinfectante, tiritas, antidiarreico, sales de rehidratación, crema solar.'
+- heading: Atención médica sobre el terreno
+  paragraphs:
+  - Los centros médicos de buen nivel se concentran en Antananarivo. En zonas rurales, la atención puede quedar muy lejos. Un seguro que cubra asistencia y repatriación es, por tanto, imprescindible.
 tips:
-  - kind: bonplan
-    text: "Inscríbete en el registro de viajeros de tu país (en España, el Registro de Viajeros del Ministerio de Asuntos Exteriores) para recibir avisos durante el viaje."
-  - kind: avoid
-    text: "Viajar sin seguro de repatriación: una evacuación sanitaria desde una zona aislada es muy cara."
-
+- kind: bonplan
+  text: Inscríbete en el registro de viajeros de tu país (en España, el Registro de Viajeros del Ministerio de Asuntos Exteriores) para recibir avisos durante el viaje.
+- kind: avoid
+  text: 'Viajar sin seguro de repatriación: una evacuación sanitaria desde una zona aislada es muy cara.'
 related:
-  - preparer/visa
-  - preparer/meilleure-saison
-  - preparer/budget
-
+- preparer/visa
+- preparer/meilleure-saison
+- preparer/budget
 sources:
-  - name: "Institut Pasteur: Ficha de país Madagascar (en francés)"
-    url: "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar"
-  - name: "Institut Pasteur: Consejos de salud para viajeros (en francés)"
-    url: "https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/conseils-sante-aux-voyageurs-avant-pendant-et-apres-le-sejour"
-  - name: "France Diplomatie: Consejos para viajeros, Madagascar (en francés)"
-    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
-
+- name: 'Institut Pasteur: Ficha de país Madagascar (en francés)'
+  url: https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar
+- name: 'Institut Pasteur: Consejos de salud para viajeros (en francés)'
+  url: https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/conseils-sante-aux-voyageurs-avant-pendant-et-apres-le-sejour
+- name: 'France Diplomatie: Consejos para viajeros, Madagascar (en francés)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
 faq:
-  - q: "¿Hay vacunas obligatorias para Madagascar?"
-    a: "No para la mayoría de los viajeros. Solo se exige el certificado de fiebre amarilla si llegas de un país de riesgo."
-  - q: "¿Hace falta tratamiento contra la malaria?"
-    a: "Suele recomendarse, porque la malaria está presente en toda la isla. La elección del tratamiento corresponde a tu médico."
-  - q: "¿Hay malaria en las Tierras Altas?"
-    a: "El riesgo es menor que en las costas, pero un itinerario clásico casi siempre pasa por zonas de riesgo. Protégete en todas partes."
+- q: ¿Hay vacunas obligatorias para Madagascar?
+  a: No para la mayoría de los viajeros. Solo se exige el certificado de fiebre amarilla si llegas de un país de riesgo.
+- q: ¿Hace falta tratamiento contra la malaria?
+  a: Suele recomendarse, porque la malaria está presente en toda la isla. La elección del tratamiento corresponde a tu médico.
+- q: ¿Hay malaria en las Tierras Altas?
+  a: El riesgo es menor que en las costas, pero un itinerario clásico casi siempre pasa por zonas de riesgo. Protégete en todas partes.
+- q: ¿Se puede beber agua del grifo?
+  a: No. Beba agua embotellada con precinto o tratada, y evite el hielo de origen desconocido. Fuera de los buenos establecimientos, evite también la verdura cruda y la fruta sin pelar.
+- q: ¿Qué hacer en caso de mordedura de un animal?
+  a: Consulte sin esperar, incluso por un pequeño arañazo de lémur. El Instituto Pasteur de Madagascar, en Antananarivo, es la referencia, en las 48 horas. Lo mejor sigue siendo no acariciar a los animales, ni siquiera a los acostumbrados a los turistas.
+- q: ¿Es realmente útil el seguro de repatriación?
+  a: Sí, es imprescindible. Los centros médicos de buen nivel se concentran en Antananarivo, y una evacuación desde una región aislada cuesta muy caro. Compruebe que su contrato cubre la asistencia y la repatriación.
