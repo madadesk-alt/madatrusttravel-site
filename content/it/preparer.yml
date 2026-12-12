@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Novanta guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Novantuno guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -48,6 +48,9 @@ items:
 - name: Sicurezza
   page: preparer/securite
   text: Le precauzioni da prendere in città, sulle strade e nelle regioni sensibili.
+- name: "Droga e legge"
+  page: preparer/drogue-loi
+  text: "Cannabis, droghe pesanti, khat, farmaci: cosa dice la legge e cosa si rischia."
 - name: La valigia
   page: preparer/valise
   text: 'Vestiti, salute, attrezzatura e documenti: la lista per non dimenticare nulla.'
