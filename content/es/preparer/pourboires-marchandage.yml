@@ -1,78 +1,84 @@
 template: article
-name: "Propinas y regateo"
-title: "Propinas y regateo en Madagascar: cuánto dar y cuándo negociar"
-description: "Cuánto dejar al chófer-guía, al guía del parque o en el restaurante en Madagascar, y cómo regatear en el mercado sin ofender a nadie."
-kicker: "Preparar el viaje"
+name: Propinas y regateo
+title: 'Propinas y regateo en Madagascar: cuánto dar y cuándo negociar'
+description: Cuánto dejar al chófer-guía, al guía del parque o en el restaurante en Madagascar, y cómo regatear en el mercado sin ofender a nadie.
+kicker: Preparar el viaje
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparar"
-    page: preparer
-intro: "La propina no es obligatoria en Madagascar, pero se ha convertido en una costumbre en el turismo. Para un guía o un chófer, es una parte real de sus ingresos. El regateo, por su parte, forma parte de la vida diaria en el mercado, siempre que se mantenga la sonrisa y se sepa parar."
-
-facts_title: "Lo esencial"
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+intro: La propina no es obligatoria en Madagascar, pero se ha convertido en una costumbre en el turismo y representa una parte real de los ingresos de un guía o un chófer. El regateo, por su parte, forma parte de la vida diaria en el mercado, siempre que se mantenga la sonrisa y se sepa parar.
+facts_title: Lo esencial
 facts:
-  - label: "Restaurante"
-    value: "Redondear, o un 5 a 10 % de la cuenta"
-  - label: "Maletero, porteador"
-    value: "El equivalente de 1 a 2 € en ariary"
-  - label: "Chófer-guía"
-    value: "Al final del viaje, según la duración y el servicio"
-  - label: "Dónde regatear"
-    value: "Mercados, artesanía, taxis sin taxímetro"
-  - label: "Dónde no regatear"
-    value: "Tiendas con precios marcados, comedores, entradas de los parques"
-
+- label: Restaurante
+  value: Redondear, o un 5 a 10 % de la cuenta
+- label: Maletero, porteador
+  value: El equivalente de 1 a 2 € en ariary
+- label: Chófer-guía
+  value: Al final del viaje, según la duración y el servicio
+- label: Dónde regatear
+  value: Mercados, artesanía, taxis sin taxímetro
+- label: Dónde no regatear
+  value: Tiendas con precios marcados, comedores, entradas de los parques
 sections:
-  - heading: "Las propinas, caso por caso"
-    paragraphs:
-      - "Las cantidades siguientes son las que suelen aconsejar las agencias, como referencia. Dé según el servicio y preferiblemente en ariary: un billete pequeño en euros es difícil de cambiar para alguien que vive en el campo."
-    table:
-      head: ["Para quién", "Referencia habitual", "Cuándo"]
-      rows:
-        - ["Camarero en el restaurante", "Redondear, o 5 a 10 % de la cuenta", "Al pagar"]
-        - ["Maletero, porteador", "1 a 2 € en ariary", "En el momento del servicio"]
-        - ["Guía local de un parque", "Unos euros por persona por visita", "Al final de la visita"]
-        - ["Chófer-guía", "Una cantidad por día, entregada de una vez", "El último día"]
-        - ["Piragüero, pescador, pequeño servicio", "Unos miles de ariary", "Al final de la salida"]
-    bullets:
-      - "Para el chófer-guía, los consejos varían mucho según las agencias y los viajeros. Pregunte a su agencia lo que se suele dar, y fíjese también en si es asalariado o independiente: un asalariado depende más de las propinas."
-      - "Ponga el dinero en un sobre con una nota de agradecimiento. Es más discreto y se agradece."
-      - "Un gracias sincero y una buena reseña en internet también cuentan mucho para un guía."
-
-  - heading: "Regatear en el mercado"
-    photo: "preparer/ariary-franc-malgache"
-    caption: "Una vendedora ante su puesto de telas. En el mercado, el primer precio es solo un punto de partida."
-    paragraphs:
-      - "En los mercados de artesanía, como la Digue en Tana, o en los puestos de lambas, cestería y madera tallada, el primer precio suele estar inflado para los extranjeros. Proponer un precio más bajo forma parte del intercambio, mientras la conversación siga siendo relajada."
-    bullets:
-      - "Salude primero. Un salama sonriente cambia el tono de la conversación."
-      - "Pregunte el precio con ohatrinona? (¿cuánto?) y haga que se lo repitan en ariary."
-      - "Desconfíe de los precios en francos malgaches: un franco vale una quinta parte de un ariary, y la confusión sale cara."
-      - "Proponga un precio razonable y vaya acercándose poco a poco. Si dice un precio y se lo aceptan, compre."
-      - "No regatee por unos cientos de ariary: para usted son unos céntimos, para el vendedor a veces es una comida."
-      - "Puede irse educadamente si el precio no le conviene. A veces le vuelven a llamar."
-
-  - heading: "Donde no se regatea"
-    photo: "artisanat/papier-antemoro"
-    caption: "Papel antemoro decorado con flores secas, en Ambalavao. En los talleres, los precios suelen estar marcados."
-    paragraphs:
-      - "No se negocia en las tiendas de precio fijo, en los supermercados ni en los comedores donde se come el arroz del mediodía. Las entradas de los parques nacionales y las tarifas de los guías oficiales las fijan los parques. En los taxis de ciudad, que no tienen taxímetro, se acuerda el precio antes de subir."
-
-  - heading: "Lo que es mejor evitar"
-    bullets:
-      - "Dar dinero o caramelos a los niños que lo piden. Les empuja a dejar la escuela para acercarse a los turistas."
-      - "Sacar un gran fajo de billetes para pagar. Guarde aparte el cambio pequeño para las propinas."
-      - "Dar una propina enorme para quedar bien. Sube las expectativas para los siguientes viajeros y a veces crea tensiones entre guías."
-
+- heading: Las propinas, caso por caso
+  paragraphs:
+  - 'Las cantidades siguientes son las que suelen aconsejar las agencias, como referencia. Dé según el servicio y preferiblemente en ariary: un billete pequeño en euros es difícil de cambiar para alguien que vive en el campo.'
+  table:
+    head:
+    - Para quién
+    - Referencia habitual
+    - Cuándo
+    rows:
+    - - Camarero en el restaurante
+      - Redondear, o 5 a 10 % de la cuenta
+      - Al pagar
+    - - Maletero, porteador
+      - 1 a 2 € en ariary
+      - En el momento del servicio
+    - - Guía local de un parque
+      - Unos euros por persona por visita
+      - Al final de la visita
+    - - Chófer-guía
+      - Una cantidad por día, entregada de una vez
+      - El último día
+    - - Piragüero, pescador, pequeño servicio
+      - Unos miles de ariary
+      - Al final de la salida
+  bullets:
+  - 'Para el chófer-guía, los consejos varían mucho según las agencias y los viajeros. Pregunte a su agencia lo que se suele dar, y fíjese también en si es asalariado o independiente: un asalariado depende más de las propinas.'
+  - Ponga el dinero en un sobre con una nota de agradecimiento. Es más discreto y se agradece.
+  - Un gracias sincero y una buena reseña en internet también cuentan mucho para un guía.
+- heading: Regatear en el mercado
+  photo: preparer/ariary-franc-malgache
+  caption: Una vendedora ante su puesto de telas. En el mercado, el primer precio es solo un punto de partida.
+  paragraphs:
+  - En los mercados de artesanía, como la Digue en Tana, o en los puestos de lambas, cestería y madera tallada, el primer precio suele estar inflado para los extranjeros. Proponer un precio más bajo forma parte del intercambio, mientras la conversación siga siendo relajada.
+  bullets:
+  - Salude primero. Un salama sonriente cambia el tono de la conversación.
+  - Pregunte el precio con ohatrinona? (¿cuánto?) y haga que se lo repitan en ariary.
+  - 'Desconfíe de los precios en francos malgaches: un franco vale una quinta parte de un ariary, y la confusión sale cara.'
+  - Proponga un precio razonable y vaya acercándose poco a poco. Si dice un precio y se lo aceptan, compre.
+  - 'No regatee por unos cientos de ariary: para usted son unos céntimos, para el vendedor a veces es una comida.'
+  - Puede irse educadamente si el precio no le conviene. A veces le vuelven a llamar.
+- heading: Donde no se regatea
+  photo: artisanat/papier-antemoro
+  caption: Papel antemoro decorado con flores secas, en Ambalavao. En los talleres, los precios suelen estar marcados.
+  paragraphs:
+  - No se negocia en las tiendas de precio fijo, en los supermercados ni en los comedores donde se come el arroz del mediodía. Las entradas de los parques nacionales y las tarifas de los guías oficiales las fijan los parques. En los taxis de ciudad, que no tienen taxímetro, se acuerda el precio antes de subir.
+- heading: Lo que es mejor evitar
+  bullets:
+  - Dar dinero o caramelos a los niños que lo piden. Les empuja a dejar la escuela para acercarse a los turistas.
+  - Sacar un gran fajo de billetes para pagar. Guarde aparte el cambio pequeño para las propinas.
+  - Dar una propina enorme para quedar bien. Sube las expectativas para los siguientes viajeros y a veces crea tensiones entre guías.
 sources:
-  - name: "Voyageurs du Monde: lo que conviene saber antes de viajar a Madagascar (en francés)"
-    url: "https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/"
-  - name: "Evaneos: la propina en Madagascar (en inglés)"
-    url: "https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/"
-
+- name: 'Voyageurs du Monde: lo que conviene saber antes de viajar a Madagascar (en francés)'
+  url: https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/
+- name: 'Evaneos: la propina en Madagascar (en inglés)'
+  url: https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/
 related:
-  - preparer/argent
-  - preparer/ariary-franc-malgache
-  - preparer/budget
-  - preparer/mots-malgaches
+- preparer/argent
+- preparer/ariary-franc-malgache
+- preparer/budget
+- preparer/mots-malgaches
