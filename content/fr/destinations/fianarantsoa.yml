@@ -1,67 +1,67 @@
-template: "destination"
-name: "Fianarantsoa"
-title: "Fianarantsoa : ville haute, vignobles et thé | MadaTrust"
-description: "Guide pratique de Fianarantsoa : ville haute historique, vignobles du pays betsileo, plantation de thé de Sahambavy et départ du train FCE."
+template: destination
+name: Fianarantsoa
+title: 'Fianarantsoa : ville haute, vignobles et thé | MadaTrust'
+description: 'Guide pratique de Fianarantsoa : ville haute historique, vignobles du pays betsileo, plantation de thé de Sahambavy et départ du train FCE.'
 favourite: false
-photo_note: "Photo réelle à fournir : ville haute de Fianarantsoa"
+photo_note: 'Photo réelle à fournir : ville haute de Fianarantsoa'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "Les Hautes Terres"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Fianarantsoa au meilleur prix"
-verdict: "La capitale du pays betsileo, fondée en 1831 sur une colline. La ville haute garde ses églises et ses maisons de brique. Autour, vous trouvez les seuls vignobles de l'île et une grande plantation de thé. C'est aussi la gare de départ du train vers Manakara. Une nuit suffit pour la ville haute et un vignoble, souvent entre Ranomafana et Ambalavao. La ville basse est animée et embouteillée : dormez de préférence près du centre historique. C'est aussi la gare de départ du train vers Manakara, quand il circule."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Les Hautes Terres
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Fianarantsoa au meilleur prix
+verdict: 'La capitale du pays betsileo, fondée en 1831 sur une colline. La ville haute garde ses églises et ses maisons de brique. Autour se trouvent les seuls vignobles de l''île et une grande plantation de thé. Une nuit suffit pour la ville haute et un vignoble, souvent entre Ranomafana et Ambalavao. La ville basse est animée et embouteillée : dormez plutôt près du centre historique. C''est aussi la gare de départ du train vers Manakara, quand il circule.'
 likes:
-- "Les ruelles et les églises de la ville haute"
-- "La dégustation dans les vignobles"
+- Les ruelles et les églises de la ville haute
+- La dégustation dans les vignobles
 dislikes:
-- "Une ville basse bruyante et encombrée"
-- "Des nuits fraîches de juin à août"
+- Une ville basse bruyante et encombrée
+- Des nuits fraîches de juin à août
 sights:
-- name: "La ville haute"
+- name: La ville haute
   must: true
-  text: "Le cœur historique, protégé, avec ses maisons de brique, ses églises et la vue sur la ville basse."
-- name: "Les vignobles"
-  text: "Domaines du pays betsileo, autour de Fianarantsoa et d'Ambalavao, où l'on goûte des vins malgaches."
-- name: "La plantation de thé de Sahambavy"
-  text: "Une vingtaine de kilomètres à l'est : collines de théiers et visite de l'usine."
+  text: Le cœur historique, protégé, avec ses maisons de brique, ses églises et la vue sur la ville basse.
+- name: Les vignobles
+  text: Domaines du pays betsileo, autour de Fianarantsoa et d'Ambalavao, où l'on goûte des vins malgaches.
+- name: La plantation de thé de Sahambavy
+  text: 'Une vingtaine de kilomètres à l''est : collines de théiers et visite de l''usine.'
 tips:
-- kind: "bonplan"
-  text: "Visitez la ville haute tôt le matin, quand la lumière est douce et les rues calmes."
-- kind: "avoid"
-  text: "Compter sur le train FCE sans marge : ses horaires sont très incertains."
+- kind: bonplan
+  text: Visitez la ville haute tôt le matin, quand les rues sont calmes.
+- kind: avoid
+  text: 'Compter sur le train FCE sans marge : ses horaires sont très incertains.'
 getting_there:
-- how: "Depuis Antsirabe"
-  text: "environ 240 km au sud par la RN7, 5 à 6 heures, avec une halte à Ambositra."
-- how: "Depuis Ranomafana"
-  text: "environ 65 km, 2 heures."
+- how: Depuis Antsirabe
+  text: environ 240 km au sud par la RN7, 5 à 6 heures, avec une halte à Ambositra.
+- how: Depuis Ranomafana
+  text: environ 65 km, 2 heures.
 facts:
-- label: "Combien de jours"
-  value: "1 nuit"
-- label: "Meilleure période"
-  value: "Avril à novembre"
-- label: "Altitude"
-  value: "Environ 1 200 m"
+- label: Combien de jours
+  value: 1 nuit
+- label: Meilleure période
+  value: Avril à novembre
+- label: Altitude
+  value: Environ 1 200 m
 related:
-- "destinations/ranomafana"
-- "destinations/ambalavao"
-- "destinations/manakara"
+- destinations/ranomafana
+- destinations/ambalavao
+- destinations/manakara
 faq:
-- q: "Faut-il s'arrêter à Fianarantsoa ?"
-  a: "Une nuit suffit, souvent entre Ranomafana et Ambalavao. Elle permet de voir la ville haute et un vignoble. Dormez de préférence près du centre historique : la ville basse est animée et embouteillée."
-- q: "Peut-on prendre le train pour Manakara ?"
-  a: "En principe deux fois par semaine, mais la ligne s'arrête souvent. Renseignez-vous sur place quelques jours avant, et ne bâtissez pas votre voyage autour sans marge. Quand il circule, c'est une aventure mémorable."
-- q: "Que voir dans la ville haute ?"
-  a: "Le cœur historique, protégé, avec ses églises, ses maisons de brique et la vue sur la ville basse. Allez-y tôt le matin, quand la lumière est douce et les rues calmes."
-- q: "Peut-on visiter un vignoble ?"
-  a: "Oui. Le pays betsileo abrite les seuls vignobles de l'île, autour de Fianarantsoa et d'Ambalavao. On y goûte des vins malgaches. Une plantation de thé, à Sahambavy, se visite aussi à une vingtaine de kilomètres."
-- q: "Quelle est la meilleure période ?"
-  a: "D'avril à novembre, pendant la saison sèche. La ville est à environ 1 200 mètres d'altitude : les soirées sont fraîches, prévoyez une veste."
+- q: Faut-il s'arrêter à Fianarantsoa ?
+  a: Une nuit, souvent entre Ranomafana et Ambalavao, pour la ville haute et un vignoble.
+- q: Peut-on prendre le train pour Manakara ?
+  a: En principe deux fois par semaine, mais la ligne s'arrête souvent. Renseignez-vous sur place quelques jours avant et gardez de la marge dans votre programme.
+- q: Que voir dans la ville haute ?
+  a: 'Le quartier historique, protégé : églises, maisons de brique et vue sur la ville basse. Tôt le matin, les rues sont calmes.'
+- q: Peut-on visiter un vignoble ?
+  a: Oui, les seuls de l'île, autour de Fianarantsoa et d'Ambalavao, où l'on goûte des vins malgaches. À une vingtaine de kilomètres, la plantation de thé de Sahambavy se visite aussi.
+- q: Quelle est la meilleure période ?
+  a: 'D''avril à novembre, pendant la saison sèche. La ville est à environ 1 200 mètres d''altitude : les soirées sont fraîches, prévoyez une veste.'
 sources:
-- name: "Lonely Planet : Tanana Ambony, la ville haute"
-  url: "https://www.lonelyplanet.fr/poi/tanana-ambony"
-- name: "Routard : Sahambavy, plantation de thé"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"
+- name: 'Lonely Planet : Tanana Ambony, la ville haute'
+  url: https://www.lonelyplanet.fr/poi/tanana-ambony
+- name: 'Routard : Sahambavy, plantation de thé'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy

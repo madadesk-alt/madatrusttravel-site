@@ -1,66 +1,66 @@
-template: "destination"
-name: "Montagne d'Ambre"
-title: "Parc national de la Montagne d'Ambre : forêt et cascades"
-description: "Guide pratique de la Montagne d'Ambre : forêt humide de montagne, cascades, lacs de cratère, caméléons, à une heure de Diego-Suarez par Joffreville."
+template: destination
+name: Montagne d'Ambre
+title: 'Parc national de la Montagne d''Ambre : forêt et cascades'
+description: 'Guide pratique de la Montagne d''Ambre : forêt humide de montagne, cascades, lacs de cratère, caméléons, à une heure de Diego-Suarez par Joffreville.'
 favourite: false
-photo_note: "Photo réelle à fournir : cascade de la Montagne d'Ambre"
+photo_note: 'Photo réelle à fournir : cascade de la Montagne d''Ambre'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "Le Nord"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "La Montagne d'Ambre au meilleur prix"
-verdict: "Le premier parc national de Madagascar, créé en 1958, sur un massif volcanique au sud de Diego. La forêt humide y tranche avec la côte sèche. Vous marchez vers des cascades et des lacs de cratère, avec de bonnes chances de voir des lémuriens et de minuscules caméléons. Le parc reste frais et humide toute l'année, avec une forte chance de pluie. Les sentiers sont faciles, mais souvent boueux. Le village de Joffreville, à l'entrée, garde quelques maisons coloniales et des lodges calmes."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: La Montagne d'Ambre au meilleur prix
+verdict: Le premier parc national de Madagascar, créé en 1958, sur un massif volcanique au sud de Diego. La forêt humide y tranche avec la côte sèche. Vous marchez vers des cascades et des lacs de cratère, avec de bonnes chances de voir des lémuriens et de minuscules caméléons. Le parc reste frais et humide toute l'année, avec une forte chance de pluie. Les sentiers sont faciles, mais souvent boueux. Le village de Joffreville, à l'entrée, garde quelques maisons coloniales et des lodges calmes.
 likes:
-- "La fraîcheur de la forêt après la chaleur de Diego"
-- "Les cascades et les caméléons"
+- La fraîcheur de la forêt après la chaleur de Diego
+- Les cascades et les caméléons
 dislikes:
-- "Une piste abîmée entre Joffreville et l'entrée"
-- "Souvent de la pluie et de la boue"
+- Une piste abîmée entre Joffreville et l'entrée
+- Souvent de la pluie et de la boue
 sights:
-- name: "Les cascades"
+- name: Les cascades
   must: true
-  text: "La Cascade sacrée et la cascade d'Antomboka, au bout de sentiers dans la forêt."
-- name: "Les lacs de cratère"
-  text: "Des lacs au fond d'anciens volcans, entourés de forêt."
-- name: "La faune"
-  text: "Lémuriens couronnés, brookesia, geckos à queue plate et nombreux oiseaux."
+  text: La Cascade sacrée et la cascade d'Antomboka, au bout de sentiers dans la forêt.
+- name: Les lacs de cratère
+  text: Des lacs au fond d'anciens volcans, entourés de forêt.
+- name: La faune
+  text: Lémuriens couronnés, brookesia, geckos à queue plate et nombreux oiseaux.
 tips:
-- kind: "bonplan"
-  text: "Dormez à Joffreville : vous entrez dans le parc tôt, quand la faune est active."
-- kind: "avoid"
-  text: "Venir sans veste de pluie ni chaussures fermées."
+- kind: bonplan
+  text: 'Dormez à Joffreville : vous entrez dans le parc tôt, quand la faune est active.'
+- kind: avoid
+  text: Venir sans veste de pluie ni chaussures fermées.
 getting_there:
-- how: "Depuis Diego-Suarez"
-  text: "environ 30 à 35 km vers le sud par la RN6 puis une route locale jusqu'à Joffreville, environ 1 heure."
-- how: "Depuis Joffreville"
-  text: "l'entrée est à 3 km, par une piste à faire en 4x4."
+- how: Depuis Diego-Suarez
+  text: environ 30 à 35 km vers le sud par la RN6 puis une route locale jusqu'à Joffreville, environ 1 heure.
+- how: Depuis Joffreville
+  text: l'entrée est à 3 km, par une piste à faire en 4x4.
 facts:
-- label: "Combien de jours"
-  value: "Une journée, ou 1 nuit à Joffreville"
-- label: "Meilleure période"
-  value: "Septembre à novembre"
-- label: "Guide"
-  value: "Obligatoire dans le parc"
+- label: Combien de jours
+  value: Une journée, ou 1 nuit à Joffreville
+- label: Meilleure période
+  value: Septembre à novembre
+- label: Guide
+  value: Obligatoire dans le parc
 related:
-- "destinations/diego-suarez"
-- "destinations/ankarana"
+- destinations/diego-suarez
+- destinations/ankarana
 faq:
-- q: "Peut-on visiter la Montagne d'Ambre dans la journée depuis Diego ?"
-  a: "Oui, c'est l'excursion la plus courante, à environ une heure de route. Une nuit à Joffreville permet cependant une balade de nuit et une entrée dans le parc tôt le matin, quand la faune est la plus active."
-- q: "Fait-il froid ?"
-  a: "Plus frais qu'à Diego, et souvent humide. Le parc reste frais toute l'année, avec une forte chance de pluie. Une petite polaire et une veste de pluie suffisent."
-- q: "Que voir dans le parc ?"
-  a: "Des cascades, comme la Cascade sacrée et celle d'Antomboka, et des lacs au fond d'anciens volcans. Côté faune, des lémuriens couronnés, de minuscules caméléons Brookesia, des geckos à queue plate et de nombreux oiseaux."
-- q: "Les sentiers sont-ils difficiles ?"
-  a: "Non, ils sont faciles, mais souvent boueux. Prévoyez des chaussures fermées. Le parc convient bien aux familles et à ceux qui ne veulent pas une grosse randonnée."
-- q: "Quelle est la meilleure période ?"
-  a: "De septembre à novembre, quand la pluie est un peu moins fréquente. Mais le parc se visite toute l'année : la forêt humide reste verte et vivante en toute saison."
+- q: Peut-on visiter la Montagne d'Ambre dans la journée depuis Diego ?
+  a: Oui, c'est l'excursion la plus courante, à environ une heure de route. Une nuit à Joffreville permet cependant une balade de nuit et une entrée dans le parc tôt le matin, quand la faune est la plus active.
+- q: Fait-il froid ?
+  a: Plus frais qu'à Diego et souvent humide, avec une forte chance de pluie toute l'année. Une petite polaire et une veste de pluie suffisent.
+- q: Que voir dans le parc ?
+  a: Des cascades, comme la Cascade sacrée et celle d'Antomboka, et des lacs au fond d'anciens volcans. Côté faune, des lémuriens couronnés, de minuscules caméléons Brookesia, des geckos à queue plate et de nombreux oiseaux.
+- q: Les sentiers sont-ils difficiles ?
+  a: Non, ils sont faciles, mais souvent boueux. Prévoyez des chaussures fermées. Le parc convient bien aux familles et à ceux qui ne veulent pas une grosse randonnée.
+- q: Quelle est la meilleure période ?
+  a: De septembre à novembre, quand il pleut un peu moins. Le parc se visite toute l'année.
 sources:
-- name: "Routard : parc national de la Montagne d'Ambre"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre"
-- name: "WildMadagascar : Montagne d'Ambre (Joffreville, distance)"
-  url: "https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html"
+- name: 'Routard : parc national de la Montagne d''Ambre'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre
+- name: 'WildMadagascar : Montagne d''Ambre (Joffreville, distance)'
+  url: https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html

@@ -1,66 +1,66 @@
-template: "destination"
-name: "Foulpointe et Mahambo"
-title: "Foulpointe et Mahambo : plages et lagons de la côte est"
-description: "Guide pratique de Foulpointe et Mahambo : lagons protégés par le récif, baignade, vieux fort merina, à 60 et 90 km au nord de Tamatave."
+template: destination
+name: Foulpointe et Mahambo
+title: 'Foulpointe et Mahambo : plages et lagons de la côte est'
+description: 'Guide pratique de Foulpointe et Mahambo : lagons protégés par le récif, baignade, vieux fort merina, à 60 et 90 km au nord de Tamatave.'
 favourite: false
-photo_note: "Photo réelle à fournir : lagon de Foulpointe"
+photo_note: 'Photo réelle à fournir : lagon de Foulpointe'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "L'Est"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Foulpointe et Mahambo au meilleur prix"
-verdict: "Deux plages au nord de Tamatave, parmi les rares de la côte est où l'on se baigne sans crainte. À Foulpointe, un récif protège un lagon peu profond. Mahambo, plus loin, est plus calme et plus vert. Une bonne pause avant ou après Sainte-Marie. Sur cette côte, la mer est souvent dangereuse : ici, les récifs créent des lagons où l'on nage sans crainte. Foulpointe se remplit le week-end, Mahambo reste plus tranquille. Les deux se placent bien sur la route de Sainte-Marie."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Foulpointe et Mahambo au meilleur prix
+verdict: 'Deux plages au nord de Tamatave, parmi les rares de la côte est où l''on se baigne sans crainte : sur cette côte, la mer est souvent dangereuse, mais ici des récifs protègent des lagons. À Foulpointe, le lagon est peu profond et la plage se remplit le week-end. Mahambo, plus loin, est plus calme et plus vert. Les deux se placent bien sur la route de Sainte-Marie.'
 likes:
-- "Une baignade sûre dans le lagon"
-- "Le calme de Mahambo en semaine"
+- Une baignade sûre dans le lagon
+- Le calme de Mahambo en semaine
 dislikes:
-- "Foulpointe très fréquentée le week-end"
-- "Des pluies possibles toute l'année"
+- Foulpointe très fréquentée le week-end
+- Des pluies possibles toute l'année
 sights:
-- name: "Le lagon de Foulpointe"
+- name: Le lagon de Foulpointe
   must: true
-  text: "Une baie peu profonde, protégée par la barrière de corail, où l'eau reste calme."
-- name: "Le fort merina"
-  text: "Les ruines d'un fort du XIXe siècle aux murs épais, au nord de Foulpointe."
-- name: "La plage de Mahambo"
-  text: "Une longue plage bordée de végétation, avec un lagon plus grand et moins de monde."
+  text: Une baie peu profonde, protégée par la barrière de corail, où l'eau reste calme.
+- name: Le fort merina
+  text: Les ruines d'un fort du XIXe siècle aux murs épais, au nord de Foulpointe.
+- name: La plage de Mahambo
+  text: Une longue plage bordée de végétation, avec un lagon plus grand et moins de monde.
 tips:
-- kind: "bonplan"
-  text: "Choisissez Mahambo pour le calme, Foulpointe pour les restaurants et l'animation."
-- kind: "avoid"
-  text: "Rouler de nuit sur la RN5 : partez de jour."
+- kind: bonplan
+  text: Choisissez Mahambo pour le calme, Foulpointe pour les restaurants et l'animation.
+- kind: avoid
+  text: 'Rouler de nuit sur la RN5 : partez de jour.'
 getting_there:
-- how: "Depuis Tamatave"
-  text: "par la RN5 vers le nord : Foulpointe à environ 60 km (1 h 30), Mahambo environ 30 km plus loin."
-- how: "Vers Sainte-Marie"
-  text: "la route continue vers Soanierana-Ivongo, port des bateaux pour l'île."
+- how: Depuis Tamatave
+  text: 'par la RN5 vers le nord : Foulpointe à environ 60 km (1 h 30), Mahambo environ 30 km plus loin.'
+- how: Vers Sainte-Marie
+  text: la route continue vers Soanierana-Ivongo, port des bateaux pour l'île.
 facts:
-- label: "Combien de jours"
-  value: "1 à 3 nuits"
-- label: "Meilleure période"
-  value: "Septembre à décembre"
-- label: "Baignade"
-  value: "Dans le lagon"
+- label: Combien de jours
+  value: 1 à 3 nuits
+- label: Meilleure période
+  value: Septembre à décembre
+- label: Baignade
+  value: Dans le lagon
 related:
-- "destinations/tamatave"
-- "destinations/sainte-marie"
+- destinations/tamatave
+- destinations/sainte-marie
 faq:
-- q: "Foulpointe ou Mahambo ?"
-  a: "Foulpointe est plus animée, avec des restaurants et un lagon très peu profond. Elle se remplit le week-end. Mahambo est plus calme et plus verte, avec une plage plus longue. Choisissez selon que vous voulez de l'animation ou du repos."
-- q: "Peut-on y aller depuis Tamatave dans la journée ?"
-  a: "Oui pour Foulpointe, à une heure et demie de route. Pour Mahambo, une trentaine de kilomètres plus loin, mieux vaut dormir sur place. Partez de jour et évitez de rouler la nuit sur la RN5."
-- q: "Peut-on se baigner sans danger ?"
-  a: "Oui, dans les lagons protégés par le récif. C'est rare sur la côte est, où la mer est souvent dangereuse. Restez dans le lagon et demandez conseil à votre hôtel avant d'aller plus loin."
-- q: "Quelle est la meilleure période ?"
-  a: "De septembre à décembre, quand il pleut le moins sur la côte est. Le reste de l'année, les averses sont plus fréquentes, mais les lagons restent agréables entre deux pluies."
-- q: "Peut-on combiner avec Sainte-Marie ?"
-  a: "Oui, c'est sur la même route. La RN5 continue vers Soanierana-Ivongo, d'où partent les bateaux pour l'île. Une ou deux nuits à Foulpointe ou Mahambo font une bonne pause avant ou après Sainte-Marie."
+- q: Foulpointe ou Mahambo ?
+  a: Foulpointe est plus animée, avec des restaurants et un lagon très peu profond, et se remplit le week-end. Mahambo est plus calme et plus verte, avec une plage plus longue.
+- q: Peut-on y aller depuis Tamatave dans la journée ?
+  a: Oui pour Foulpointe, à une heure et demie de route. Pour Mahambo, une trentaine de kilomètres plus loin, mieux vaut dormir sur place. Partez de jour et évitez de rouler la nuit sur la RN5.
+- q: Peut-on se baigner sans danger ?
+  a: Oui, dans les lagons protégés par le récif, ce qui est rare sur la côte est. Restez dans le lagon et demandez conseil à votre hôtel avant d'aller plus loin.
+- q: Quelle est la meilleure période ?
+  a: De septembre à décembre, quand il pleut le moins sur la côte est. Le reste de l'année, les averses sont plus fréquentes, mais les lagons restent agréables entre deux pluies.
+- q: Peut-on combiner avec Sainte-Marie ?
+  a: 'Oui, c''est sur la même route : la RN5 continue vers Soanierana-Ivongo, d''où partent les bateaux pour l''île.'
 sources:
-- name: "Routard : Foulpointe (lagon protégé)"
-  url: "https://www.routard.com/guide_voyage_lieu/9954-foulpointe.htm"
-- name: "Lonely Planet : au nord de Tamatave (fort merina)"
-  url: "https://www.lonelyplanet.com/madagascar/eastern-madagascar/north-of-toamasina/attractions"
+- name: 'Routard : Foulpointe (lagon protégé)'
+  url: https://www.routard.com/guide_voyage_lieu/9954-foulpointe.htm
+- name: 'Lonely Planet : au nord de Tamatave (fort merina)'
+  url: https://www.lonelyplanet.com/madagascar/eastern-madagascar/north-of-toamasina/attractions

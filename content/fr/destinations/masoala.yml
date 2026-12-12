@@ -1,68 +1,68 @@
-template: "destination"
-name: "Masoala"
-title: "Parc national de Masoala : forêt tropicale et baie d'Antongil"
-description: "Guide pratique de Masoala : forêt primaire, vari roux, baleines de la baie d'Antongil, accès en avion puis en bateau depuis Maroantsetra."
+template: destination
+name: Masoala
+title: 'Parc national de Masoala : forêt tropicale et baie d''Antongil'
+description: 'Guide pratique de Masoala : forêt primaire, vari roux, baleines de la baie d''Antongil, accès en avion puis en bateau depuis Maroantsetra.'
 favourite: false
-photo_note: "Photo réelle à fournir : forêt de Masoala au bord de la mer"
+photo_note: 'Photo réelle à fournir : forêt de Masoala au bord de la mer'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "L'Est"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Masoala au meilleur prix"
-verdict: "Le plus grand parc national de Madagascar couvre presque toute une presqu'île du Nord-Est. La forêt primaire y descend jusqu'à la mer. Aucune route n'y entre : vous arrivez en avion à Maroantsetra, puis en bateau. Masoala demande du temps et du budget, et récompense ceux qui aiment la forêt. Les lodges et les camps sont simples, et la pluie tombe presque toute l'année. Prévoyez au moins quatre nuits sur la presqu'île pour la forêt, la mer et les transferts en bateau. De juillet à septembre, vous croisez souvent des baleines pendant la traversée."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Masoala au meilleur prix
+verdict: 'Le plus grand parc national de Madagascar couvre presque toute une presqu''île du Nord-Est, où la forêt primaire descend jusqu''à la mer. Aucune route n''y entre : on arrive en avion à Maroantsetra, puis en bateau. Le voyage demande du temps et du budget. Les lodges et les camps sont simples, et il pleut presque toute l''année. Prévoyez au moins quatre nuits sur la presqu''île pour la forêt, la mer et les transferts. De juillet à septembre, on croise souvent des baleines pendant la traversée.'
 likes:
-- "La forêt qui touche la mer"
-- "Le vari roux, qu'on ne voit qu'ici"
-- "Les baleines de juillet à septembre pendant la traversée"
+- La forêt qui touche la mer
+- Le vari roux, qu'on ne voit qu'ici
+- Les baleines de juillet à septembre pendant la traversée
 dislikes:
-- "Une des régions les plus pluvieuses de l'île"
-- "Un accès long et cher, qui dépend de la mer"
+- Une des régions les plus pluvieuses de l'île
+- Un accès long et cher, qui dépend de la mer
 sights:
-- name: "La forêt primaire"
+- name: La forêt primaire
   must: true
-  text: "Sentiers raides, ruisseaux à traverser, palmiers, orchidées et fougères. On y cherche le vari roux, endémique de la presqu'île."
-- name: "Nosy Mangabe"
-  text: "Une île boisée de la baie d'Antongil, rattachée au parc, à une courte traversée de Maroantsetra."
-- name: "Les baleines de la baie d'Antongil"
+  text: Sentiers raides, ruisseaux à traverser, palmiers, orchidées et fougères. On y cherche le vari roux, endémique de la presqu'île.
+- name: Nosy Mangabe
+  text: Une île boisée de la baie d'Antongil, rattachée au parc, à une courte traversée de Maroantsetra.
+- name: Les baleines de la baie d'Antongil
   must: true
-  text: "De juillet à septembre, les baleines à bosse viennent mettre bas dans la baie. Vous pouvez les voir depuis la côte et pendant les transferts en bateau."
+  text: De juillet à septembre, les baleines à bosse viennent mettre bas dans la baie. Vous pouvez les voir depuis la côte et pendant les transferts en bateau.
 tips:
-- kind: "bonplan"
-  text: "Partez de Maroantsetra tôt le matin : la mer est plus calme."
-- kind: "avoid"
-  text: "Venir pendant la saison des cyclones, de janvier à mars."
+- kind: bonplan
+  text: 'Partez de Maroantsetra tôt le matin : la mer est plus calme.'
+- kind: avoid
+  text: Venir pendant la saison des cyclones, de janvier à mars.
 getting_there:
-- how: "En avion"
-  text: "vol intérieur jusqu'à Maroantsetra, porte d'entrée du parc."
-- how: "En bateau"
-  text: "2 à 3 heures de traversée de la baie d'Antongil depuis Maroantsetra, selon la mer. Les lodges organisent les transferts : réservez-les à l'avance."
+- how: En avion
+  text: vol intérieur jusqu'à Maroantsetra, porte d'entrée du parc.
+- how: En bateau
+  text: '2 à 3 heures de traversée de la baie d''Antongil depuis Maroantsetra, selon la mer. Les lodges organisent les transferts : réservez-les à l''avance.'
 facts:
-- label: "Combien de jours"
-  value: "3 à 4 nuits, en plus de Maroantsetra"
-- label: "Meilleure période"
-  value: "Septembre à décembre, la période la moins pluvieuse"
-- label: "Guide"
-  value: "Obligatoire dans le parc"
+- label: Combien de jours
+  value: 3 à 4 nuits, en plus de Maroantsetra
+- label: Meilleure période
+  value: Septembre à décembre, la période la moins pluvieuse
+- label: Guide
+  value: Obligatoire dans le parc
 related:
-- "destinations/sainte-marie"
-- "preparer/meilleure-saison"
+- destinations/sainte-marie
+- preparer/meilleure-saison
 faq:
-- q: "Peut-on aller à Masoala par la route ?"
-  a: "Non. Aucune route n'entre dans le parc. Vous rejoignez Maroantsetra en avion, puis le parc en bateau, en deux à trois heures selon la mer. Il existe aussi un long trek à pied, pour les très bons marcheurs."
-- q: "Masoala convient-il à un premier voyage ?"
-  a: "Plutôt à un second. Le parc demande plusieurs jours, des transferts qui dépendent de la météo et une bonne forme pour les sentiers raides. Mais pour ceux qui aiment la forêt, c'est l'un des plus beaux endroits du pays."
-- q: "Combien de nuits prévoir ?"
-  a: "Au moins quatre nuits sur la presqu'île, en plus de Maroantsetra. Vous avez alors le temps pour la forêt, la mer et les transferts en bateau, sans courir après la météo."
-- q: "Quand partir ?"
-  a: "De septembre à décembre, la période la moins pluvieuse. Évitez la saison des cyclones, de janvier à mars. De juillet à septembre, vous croisez souvent des baleines pendant la traversée."
-- q: "Les lodges sont-ils confortables ?"
-  a: "Ils sont simples, au bord de la mer et de la forêt. Ici, on vient pour la nature, pas pour le confort. Réservez à l'avance, car les lodges organisent aussi les transferts en bateau."
+- q: Peut-on aller à Masoala par la route ?
+  a: Non. Aucune route n'entre dans le parc. Vous rejoignez Maroantsetra en avion, puis le parc en bateau, en deux à trois heures selon la mer. Il existe aussi un long trek à pied, pour les très bons marcheurs.
+- q: Masoala convient-il à un premier voyage ?
+  a: Plutôt à un second. Le parc demande plusieurs jours, des transferts qui dépendent de la météo et une bonne forme pour les sentiers raides.
+- q: Combien de nuits prévoir ?
+  a: Au moins quatre nuits sur la presqu'île, sans compter Maroantsetra, pour garder de la marge si la météo retarde un transfert.
+- q: Quand partir ?
+  a: De septembre à décembre, quand il pleut le moins. Évitez janvier à mars, la saison des cyclones. De juillet à septembre, les baleines croisent souvent la route des bateaux.
+- q: Les lodges sont-ils confortables ?
+  a: 'Simples, entre la mer et la forêt. Réservez tôt : ce sont aussi les lodges qui organisent les transferts en bateau.'
 sources:
-- name: "Wikipedia : Masoala National Park (saison, accès en bateau)"
-  url: "https://en.wikipedia.org/wiki/Masoala_National_Park"
-- name: "Lonely Planet : Parc national de Masoala (baleines, saison)"
-  url: "https://www.lonelyplanet.com/madagascar/attractions/parc-national-de-masoala/a/poi-sig/1521721/355367"
+- name: 'Wikipedia : Masoala National Park (saison, accès en bateau)'
+  url: https://en.wikipedia.org/wiki/Masoala_National_Park
+- name: 'Lonely Planet : Parc national de Masoala (baleines, saison)'
+  url: https://www.lonelyplanet.com/madagascar/attractions/parc-national-de-masoala/a/poi-sig/1521721/355367

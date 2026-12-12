@@ -1,70 +1,63 @@
 template: destination
-name: "Andasibe"
-title: "Andasibe-Mantadia : l'indri et la forêt humide | MadaTrust"
-description: "Guide pratique d'Andasibe : observer l'indri, balades de nuit, parc de Mantadia, à quelques heures de route d'Antananarivo."
+name: Andasibe
+title: 'Andasibe-Mantadia : l''indri et la forêt humide | MadaTrust'
+description: 'Guide pratique d''Andasibe : observer l''indri, balades de nuit, parc de Mantadia, à quelques heures de route d''Antananarivo.'
 favourite: false
-photo_note: "Photo réelle à fournir : indri dans la canopée"
+photo_note: 'Photo réelle à fournir : indri dans la canopée'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinations"
-    page: destinations
-  - name: "L'Est"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Andasibe au meilleur prix"
-
-verdict: "La forêt humide la plus facile d'accès depuis la capitale. On y vient pour l'indri, le plus grand des lémuriens, dont le chant résonne dans la forêt le matin. Une étape idéale en début ou en fin de voyage. Deux nuits vous laissent le temps de faire Analamazaotra un matin, Mantadia une journée et une balade de nuit. Le parc se trouve à environ 150 km de Tana par la RN2, soit trois à quatre heures de route. Prévoyez une veste : il pleut souvent et les nuits sont fraîches."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Andasibe au meilleur prix
+verdict: 'La forêt humide la plus facile d''accès depuis la capitale. On y vient pour l''indri, le plus grand des lémuriens, dont le chant résonne dans la forêt le matin. On la place souvent en début ou en fin de voyage. Deux nuits vous laissent le temps de faire Analamazaotra un matin, Mantadia une journée et une balade de nuit. Le parc se trouve à environ 150 km de Tana par la RN2, soit trois à quatre heures de route. Prévoyez une veste : il pleut souvent et les nuits sont fraîches.'
 likes:
-  - "Le chant de l'indri au petit matin"
-  - "Les balades de nuit à la recherche des caméléons"
-  - "La proximité avec Tana"
+- Le chant de l'indri au petit matin
+- Les balades de nuit à la recherche des caméléons
+- La proximité avec Tana
 dislikes:
-  - "La pluie, possible toute l'année"
-  - "Des sentiers parfois très fréquentés à Analamazaotra en haute saison"
-
+- La pluie, possible toute l'année
+- Des sentiers parfois très fréquentés à Analamazaotra en haute saison
 sights:
-  - name: "Réserve d'Analamazaotra"
-    must: true
-    text: "La partie la plus visitée du parc, avec des familles d'indris habituées à la présence humaine."
-  - name: "Parc national de Mantadia"
-    text: "Plus au nord, plus sauvage et moins fréquenté."
-  - name: "Balade de nuit"
-    must: true
-    text: "Caméléons, grenouilles et petits lémuriens nocturnes, avec un guide local. Les balades de nuit sont interdites dans le parc national : elles se font dans les réserves communautaires voisines (Mitsinjo, VOIMMA), dans certaines réserves privées ou le long de la route."
-
+- name: Réserve d'Analamazaotra
+  must: true
+  text: La partie la plus visitée du parc, avec des familles d'indris habituées à la présence humaine.
+- name: Parc national de Mantadia
+  text: Plus au nord, plus sauvage et moins fréquenté.
+- name: Balade de nuit
+  must: true
+  text: 'Caméléons, grenouilles et petits lémuriens nocturnes, avec un guide local. Les balades de nuit sont interdites dans le parc national : elles se font dans les réserves communautaires voisines (Mitsinjo, VOIMMA), dans certaines réserves privées ou le long de la route.'
 tips:
-  - kind: bonplan
-    text: "Commencez la visite tôt le matin : c'est le moment où les indris chantent."
-  - kind: avoid
-    text: "Partir sans vêtement de pluie ni chaussures fermées : les sentiers peuvent être boueux."
-
+- kind: bonplan
+  text: 'Commencez la visite tôt le matin : c''est le moment où les indris chantent.'
+- kind: avoid
+  text: 'Partir sans vêtement de pluie ni chaussures fermées : les sentiers peuvent être boueux.'
 getting_there:
-  - how: "Depuis Tana"
-    text: "par la route nationale 2, vers l'est. Environ 150 km et 3 h 30 à 4 heures de route selon la circulation."
-
+- how: Depuis Tana
+  text: par la route nationale 2, vers l'est. Environ 150 km et 3 h 30 à 4 heures de route selon la circulation.
 facts:
-  - label: "Combien de jours"
-    value: "1 à 2 nuits"
-  - label: "Meilleure période"
-    value: "Toute l'année, moins de pluie de septembre à novembre"
-  - label: "Guide"
-    value: "Obligatoire dans le parc"
-  - label: "Budget"
-    value: "Fourchette indicative : environ 60 à 120 € par jour et par personne sur place, à deux, hors vols"
-
+- label: Combien de jours
+  value: 1 à 2 nuits
+- label: Meilleure période
+  value: Toute l'année, moins de pluie de septembre à novembre
+- label: Guide
+  value: Obligatoire dans le parc
+- label: Budget
+  value: 'Fourchette indicative : environ 60 à 120 € par jour et par personne sur place, à deux, hors vols'
 related:
-  - destinations/sainte-marie
-  - preparer/meilleure-saison
-
+- destinations/sainte-marie
+- preparer/meilleure-saison
 faq:
-  - q: "Est-on sûr de voir l'indri à Andasibe ?"
-    a: "Les chances sont très bonnes avec un guide local, car plusieurs familles d'indris sont habituées aux visiteurs dans la réserve d'Analamazaotra. Rien n'est jamais garanti avec des animaux sauvages, mais rares sont ceux qui repartent sans l'avoir vu ou entendu."
-  - q: "Peut-on faire Andasibe en une journée depuis Tana ?"
-    a: "C'est possible, mais fatigant : la route prend trois heures et demie à quatre heures dans chaque sens. Une nuit sur place permet de voir la forêt au lever du jour, quand les indris chantent, et de faire une balade de nuit."
-  - q: "Où faire une balade de nuit ?"
-    a: "Pas dans le parc national, où elles sont interdites. Les balades de nuit se font dans les réserves communautaires voisines, comme Mitsinjo ou VOIMMA, dans certaines réserves privées ou le long de la route. On y voit des caméléons, des grenouilles et de petits lémuriens nocturnes."
-  - q: "Que mettre dans son sac ?"
-    a: "Un vêtement de pluie et des chaussures fermées : il pleut souvent et les sentiers peuvent être boueux. Ajoutez une veste pour les soirées, qui sont fraîches, et une lampe frontale pour la balade de nuit."
-  - q: "Analamazaotra ou Mantadia ?"
-    a: "Analamazaotra est la partie la plus visitée, avec les familles d'indris habituées aux visiteurs. Mantadia, plus au nord, est plus sauvage et moins fréquenté. Avec deux nuits, vous pouvez faire les deux : Analamazaotra un matin, Mantadia une journée."
+- q: Est-on sûr de voir l'indri à Andasibe ?
+  a: Les chances sont très bonnes avec un guide local, car plusieurs familles d'indris sont habituées aux visiteurs dans la réserve d'Analamazaotra. Rien n'est jamais garanti avec des animaux sauvages, mais rares sont ceux qui repartent sans l'avoir vu ou entendu.
+- q: Peut-on faire Andasibe en une journée depuis Tana ?
+  a: 'C''est possible, mais fatigant : la route prend trois heures et demie à quatre heures dans chaque sens. Une nuit sur place permet de voir la forêt au lever du jour, quand les indris chantent, et de faire une balade de nuit.'
+- q: Où faire une balade de nuit ?
+  a: Non, elles sont interdites dans le parc national. Elles se font dans les réserves communautaires voisines, comme Mitsinjo ou VOIMMA, dans certaines réserves privées ou le long de la route, à la recherche de caméléons, de grenouilles et de petits lémuriens nocturnes.
+- q: Que mettre dans son sac ?
+  a: 'Un vêtement de pluie et des chaussures fermées : il pleut souvent et les sentiers peuvent être boueux. Ajoutez une veste pour les soirées, qui sont fraîches, et une lampe frontale pour la balade de nuit.'
+- q: Analamazaotra ou Mantadia ?
+  a: Analamazaotra est la partie la plus visitée, avec des familles d'indris habituées aux visiteurs. Mantadia, plus au nord, est plus sauvage. Deux nuits permettent de faire les deux.

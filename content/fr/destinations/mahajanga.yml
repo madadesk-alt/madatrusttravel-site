@@ -1,69 +1,69 @@
-template: "destination"
-name: "Mahajanga"
-title: "Mahajanga (Majunga) : baobab, Cirque Rouge et front de mer"
-description: "Guide pratique de Mahajanga : le grand baobab, le Cirque Rouge, le bord de mer, et l'accès par la RN4 ou en avion depuis Antananarivo."
+template: destination
+name: Mahajanga
+title: 'Mahajanga (Majunga) : baobab, Cirque Rouge et front de mer'
+description: 'Guide pratique de Mahajanga : le grand baobab, le Cirque Rouge, le bord de mer, et l''accès par la RN4 ou en avion depuis Antananarivo.'
 favourite: false
-photo_note: "Photo réelle à fournir : Cirque Rouge au coucher du soleil"
+photo_note: 'Photo réelle à fournir : Cirque Rouge au coucher du soleil'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "Le Nord-Ouest"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Mahajanga au meilleur prix"
-verdict: "Une ville portuaire du Nord-Ouest, au bord du canal du Mozambique. Les Malgaches y viennent en vacances pour le front de mer et le soleil. Vous la combinez avec le Cirque Rouge et le parc d'Ankarafantsika, sur la même route. Deux nuits suffisent pour la ville, le Cirque Rouge et une soirée sur le front de mer. Il fait chaud toute l'année, et l'eau de la baie est souvent trouble près de la ville. La RN4 la relie à Tana en une longue journée de route, par Ankarafantsika."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord-Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Mahajanga au meilleur prix
+verdict: Une ville portuaire du Nord-Ouest, au bord du canal du Mozambique. Les Malgaches y viennent en vacances pour le front de mer et le soleil. Vous la combinez avec le Cirque Rouge et le parc d'Ankarafantsika, sur la même route. Deux nuits suffisent pour la ville, le Cirque Rouge et une soirée sur le front de mer. Il fait chaud toute l'année, et l'eau de la baie est souvent trouble près de la ville. La RN4 la relie à Tana en une longue journée de route, par Ankarafantsika.
 likes:
-- "Le Cirque Rouge en fin d'après-midi"
-- "Les soirées sur le front de mer"
+- Le Cirque Rouge en fin d'après-midi
+- Les soirées sur le front de mer
 dislikes:
-- "La chaleur, forte une grande partie de l'année"
-- "Une longue journée de route depuis Tana"
+- La chaleur, forte une grande partie de l'année
+- Une longue journée de route depuis Tana
 sights:
-- name: "Le grand baobab"
+- name: Le grand baobab
   must: true
-  text: "Le symbole de la ville, au milieu d'un rond-point près du front de mer. Son tronc mesure 21 m de tour : c'est le plus gros baobab africain de Madagascar."
-- name: "Le Cirque Rouge"
+  text: 'Le symbole de la ville, au milieu d''un rond-point près du front de mer. Son tronc mesure 21 m de tour : c''est le plus gros baobab africain de Madagascar.'
+- name: Le Cirque Rouge
   must: true
-  text: "À 12 km au nord de la ville, l'érosion a sculpté un amphithéâtre de roche rouge, rose, ocre et blanche. Venez en fin d'après-midi et restez jusqu'au coucher du soleil."
-- name: "Le front de mer"
-  text: "Le soir, les habitants s'y promènent et des stands vendent brochettes et boissons."
+  text: À 12 km au nord de la ville, l'érosion a sculpté un amphithéâtre de roche rouge, rose, ocre et blanche. Venez en fin d'après-midi et restez jusqu'au coucher du soleil.
+- name: Le front de mer
+  text: Le soir, les habitants s'y promènent et des stands vendent brochettes et boissons.
 tips:
-- kind: "bonplan"
-  text: "Faites l'aller par la route pour vous arrêter à Ankarafantsika, et le retour en avion."
-- kind: "avoid"
-  text: "Grimper sur les parois du Cirque Rouge : la roche est fragile."
+- kind: bonplan
+  text: Faites l'aller par la route pour vous arrêter à Ankarafantsika, et le retour en avion.
+- kind: avoid
+  text: 'Grimper sur les parois du Cirque Rouge : la roche est fragile.'
 getting_there:
-- how: "En avion"
-  text: "vols réguliers depuis Antananarivo. L'aéroport se trouve au nord de la ville."
-- how: "Par la route"
-  text: "la RN4 relie Antananarivo à Mahajanga, environ 570 km. Comptez une longue journée de route."
+- how: En avion
+  text: vols réguliers depuis Antananarivo. L'aéroport se trouve au nord de la ville.
+- how: Par la route
+  text: la RN4 relie Antananarivo à Mahajanga, environ 570 km. Comptez une longue journée de route.
 facts:
-- label: "Combien de jours"
-  value: "2 à 3 nuits avec Ankarafantsika"
-- label: "Meilleure période"
-  value: "Avril à novembre (saison sèche)"
-- label: "Climat"
-  value: "Chaud toute l'année"
+- label: Combien de jours
+  value: 2 à 3 nuits avec Ankarafantsika
+- label: Meilleure période
+  value: Avril à novembre (saison sèche)
+- label: Climat
+  value: Chaud toute l'année
 related:
-- "destinations/ankarafantsika"
-- "preparer/meilleure-saison"
+- destinations/ankarafantsika
+- preparer/meilleure-saison
 faq:
-- q: "Combien de temps faut-il pour le Cirque Rouge ?"
-  a: "Deux à trois heures depuis la ville, trajet compris. Un taxi peut vous y conduire et vous attendre. Venez en fin d'après-midi et restez jusqu'au coucher du soleil : les couleurs de la roche sont alors magnifiques. Ne grimpez pas sur les parois, la roche est fragile."
-- q: "Peut-on se baigner à Mahajanga ?"
-  a: "Oui, sur les plages autour de la ville. Près du centre, l'eau de la baie est souvent trouble. Demandez à votre hôtel quelles plages sont les plus sûres et les plus agréables."
-- q: "Combien de nuits prévoir ?"
-  a: "Deux nuits suffisent pour la ville, le Cirque Rouge et une soirée sur le front de mer. Ajoutez une nuit à Ankarafantsika si vous venez par la route."
-- q: "Route ou avion ?"
-  a: "Le plus agréable est de faire l'aller par la route, pour vous arrêter à Ankarafantsika, et le retour en avion. La route depuis Tana fait environ 570 km, soit une longue journée."
-- q: "Quand venir à Mahajanga ?"
-  a: "D'avril à novembre, pendant la saison sèche. Il fait chaud toute l'année. Le soir, le front de mer s'anime, avec des stands de brochettes et de boissons."
+- q: Combien de temps faut-il pour le Cirque Rouge ?
+  a: Deux à trois heures depuis la ville, trajet compris. Un taxi peut vous y conduire et vous attendre. Venez en fin d'après-midi et restez jusqu'au coucher du soleil, quand la roche prend ses couleurs les plus vives. Ne grimpez pas sur les parois, la roche est fragile.
+- q: Peut-on se baigner à Mahajanga ?
+  a: Oui, sur les plages autour de la ville. Près du centre, l'eau de la baie est souvent trouble. Demandez à votre hôtel quelles plages sont les plus sûres et les plus agréables.
+- q: Combien de nuits prévoir ?
+  a: Deux nuits pour la ville, le Cirque Rouge et une soirée sur le front de mer, plus une à Ankarafantsika si vous venez par la route.
+- q: Route ou avion ?
+  a: Par la route à l'aller, environ 570 km depuis Tana, soit une longue journée avec un arrêt à Ankarafantsika, puis en avion au retour.
+- q: Quand venir à Mahajanga ?
+  a: D'avril à novembre, pendant la saison sèche. Il fait chaud toute l'année.
 sources:
-- name: "Lonely Planet : Cirque Rouge (12 km de Majunga)"
-  url: "https://www.lonelyplanet.com/pois/1616838"
-- name: "Wikipedia : Majunga (baobab de 21 m de circonférence)"
-  url: "https://en.wikipedia.org/wiki/Mahajanga"
-- name: "Wikipedia : Route nationale 4 (570 km)"
-  url: "https://en.wikipedia.org/wiki/Route_nationale_4_(Madagascar)"
+- name: 'Lonely Planet : Cirque Rouge (12 km de Majunga)'
+  url: https://www.lonelyplanet.com/pois/1616838
+- name: 'Wikipedia : Majunga (baobab de 21 m de circonférence)'
+  url: https://en.wikipedia.org/wiki/Mahajanga
+- name: 'Wikipedia : Route nationale 4 (570 km)'
+  url: https://en.wikipedia.org/wiki/Route_nationale_4_(Madagascar)

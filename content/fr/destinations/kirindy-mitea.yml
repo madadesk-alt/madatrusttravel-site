@@ -1,67 +1,67 @@
-template: "destination"
-name: "Kirindy Mitea et Belo-sur-Mer"
-title: "Kirindy Mitea et Belo-sur-Mer : baobabs, lagons et boutres"
-description: "Guide pratique de Kirindy Mitea et Belo-sur-Mer : parc national côtier, lacs à flamants, baobabs, chantiers de boutres, accès par piste ou bateau depuis Morondava."
+template: destination
+name: Kirindy Mitea et Belo-sur-Mer
+title: 'Kirindy Mitea et Belo-sur-Mer : baobabs, lagons et boutres'
+description: 'Guide pratique de Kirindy Mitea et Belo-sur-Mer : parc national côtier, lacs à flamants, baobabs, chantiers de boutres, accès par piste ou bateau depuis Morondava.'
 favourite: false
-photo_note: "Photo réelle à fournir : boutre en construction à Belo-sur-Mer"
+photo_note: 'Photo réelle à fournir : boutre en construction à Belo-sur-Mer'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "L'Ouest"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Belo-sur-Mer au meilleur prix"
-verdict: "Au sud de Morondava, le parc national de Kirindy Mitea mêle forêt sèche, baobabs, mangroves, lacs salés et îlots. Belo-sur-Mer, village de pêcheurs vezo, sert de base. On y vient pour le calme, les oiseaux et les charpentiers qui construisent encore des boutres à la main. L'endroit reste peu fréquenté, avec quelques hôtels simples au bord de la lagune. Le voyage depuis Morondava fait partie de l'aventure, par la piste ou par la mer. Restez trois ou quatre nuits pour en profiter sans vous presser."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Belo-sur-Mer au meilleur prix
+verdict: Au sud de Morondava, le parc national de Kirindy Mitea mêle forêt sèche, baobabs, mangroves, lacs salés et îlots. Belo-sur-Mer, village de pêcheurs vezo, sert de base. On y vient pour le calme, les oiseaux et les charpentiers qui construisent encore des boutres à la main. L'endroit reste peu fréquenté, avec quelques hôtels simples au bord de la lagune. On y arrive de Morondava par la piste ou par la mer.
 likes:
-- "Les chantiers de boutres sur la plage"
-- "Les flamants sur les lacs du parc"
+- Les chantiers de boutres sur la plage
+- Les flamants sur les lacs du parc
 dislikes:
-- "Un accès long, par piste ou par mer"
-- "La chaleur forte de décembre à février"
+- Un accès long, par piste ou par mer
+- La chaleur forte de décembre à février
 sights:
-- name: "Les chantiers de boutres"
+- name: Les chantiers de boutres
   must: true
-  text: "À Belo-sur-Mer, les charpentiers montent des voiliers en bois sans plans, avec des gestes transmis de père en fils."
-- name: "Le parc national de Kirindy Mitea"
+  text: À Belo-sur-Mer, les charpentiers montent des voiliers en bois sans plans, avec des gestes transmis de père en fils.
+- name: Le parc national de Kirindy Mitea
   must: true
-  text: "Forêt sèche, baobabs et lacs où vivent des flamants. Le parc compte une soixantaine d'espèces d'oiseaux et plusieurs lémuriens."
-- name: "Les îlots au large"
-  text: "Des bancs de sable où l'on fait du snorkeling, à rejoindre en pirogue."
+  text: Forêt sèche, baobabs et lacs où vivent des flamants. Le parc compte une soixantaine d'espèces d'oiseaux et plusieurs lémuriens.
+- name: Les îlots au large
+  text: Des bancs de sable où l'on fait du snorkeling, à rejoindre en pirogue.
 tips:
-- kind: "bonplan"
-  text: "Restez au moins trois ou quatre nuits : l'accès est long, et le parc se visite mieux tôt le matin."
-- kind: "avoid"
-  text: "Prendre la piste après de fortes pluies : elle peut devenir impraticable."
+- kind: bonplan
+  text: 'Restez au moins trois ou quatre nuits : l''accès est long, et le parc se visite mieux tôt le matin.'
+- kind: avoid
+  text: 'Prendre la piste après de fortes pluies : elle peut devenir impraticable.'
 getting_there:
-- how: "Depuis Morondava par la piste"
-  text: "environ 70 à 80 km de piste sablonneuse, 4 heures en 4x4, de mai à novembre."
-- how: "Depuis Morondava par la mer"
-  text: "2 h 30 à 3 heures en bateau à moteur, selon la mer."
+- how: Depuis Morondava par la piste
+  text: environ 70 à 80 km de piste sablonneuse, 4 heures en 4x4, de mai à novembre.
+- how: Depuis Morondava par la mer
+  text: 2 h 30 à 3 heures en bateau à moteur, selon la mer.
 facts:
-- label: "Combien de jours"
-  value: "3 à 4 nuits"
-- label: "Meilleure période"
-  value: "Mai à novembre"
-- label: "Guide"
-  value: "Obligatoire dans le parc"
+- label: Combien de jours
+  value: 3 à 4 nuits
+- label: Meilleure période
+  value: Mai à novembre
+- label: Guide
+  value: Obligatoire dans le parc
 related:
-- "destinations/morondava"
-- "destinations/tsingy-de-bemaraha"
+- destinations/morondava
+- destinations/tsingy-de-bemaraha
 faq:
-- q: "Kirindy Mitea, c'est la même chose que la forêt de Kirindy ?"
-  a: "Non, et la confusion est fréquente. La forêt de Kirindy, connue pour le fossa, se trouve au nord de Morondava. Le parc de Kirindy Mitea est au sud, autour de Belo-sur-Mer. Les deux se visitent depuis Morondava, mais pas dans la même direction."
-- q: "Piste ou bateau ?"
-  a: "Le bateau est plus rapide quand la mer est calme : deux heures et demie à trois heures. La piste traverse des villages et des rivières, mais demande un 4x4, la saison sèche et environ quatre heures. Évitez-la après de fortes pluies."
-- q: "Combien de nuits prévoir ?"
-  a: "Trois ou quatre nuits. L'accès est long, et le parc se visite mieux tôt le matin. Vous aurez aussi le temps de voir les chantiers de boutres et d'aller faire du snorkeling sur les îlots."
-- q: "Que voir à Belo-sur-Mer ?"
-  a: "Les chantiers de boutres, où les charpentiers montent encore des voiliers en bois sans plans, avec des gestes transmis de père en fils. Le village de pêcheurs vezo, la lagune, et les îlots au large pour le snorkeling."
-- q: "Les hôtels sont-ils confortables ?"
-  a: "Ils sont simples, au bord de la lagune. C'est un endroit peu fréquenté, qu'on choisit pour le calme et l'authenticité, pas pour le confort. Prévoyez de quoi vous occuper sans électricité permanente."
+- q: Kirindy Mitea, c'est la même chose que la forêt de Kirindy ?
+  a: Non, et la confusion est fréquente. La forêt de Kirindy, connue pour le fossa, se trouve au nord de Morondava. Le parc de Kirindy Mitea est au sud, autour de Belo-sur-Mer. Les deux se visitent depuis Morondava, mais pas dans la même direction.
+- q: Piste ou bateau ?
+  a: 'Le bateau est plus rapide quand la mer est calme : deux heures et demie à trois heures. La piste traverse des villages et des rivières, mais demande un 4x4, la saison sèche et environ quatre heures. Évitez-la après de fortes pluies.'
+- q: Combien de nuits prévoir ?
+  a: 'Trois ou quatre nuits : l''accès est long, le parc se visite tôt le matin, et il faut aussi du temps pour les chantiers de boutres et le snorkeling sur les îlots.'
+- q: Que voir à Belo-sur-Mer ?
+  a: Les chantiers de boutres, où les charpentiers montent encore des voiliers en bois sans plans, avec des gestes transmis de père en fils. Le village de pêcheurs vezo, la lagune, et les îlots au large pour le snorkeling.
+- q: Les hôtels sont-ils confortables ?
+  a: 'Simples, au bord de la lagune. L''électricité n''est pas permanente : prévoyez de quoi vous occuper.'
 sources:
-- name: "Wikipedia : Kirindy Mitea National Park (accès par bateau ou piste)"
-  url: "https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park"
-- name: "Routard : Belo-sur-Mer (chantiers navals, salines)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer"
+- name: 'Wikipedia : Kirindy Mitea National Park (accès par bateau ou piste)'
+  url: https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park
+- name: 'Routard : Belo-sur-Mer (chantiers navals, salines)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer

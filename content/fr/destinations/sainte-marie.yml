@@ -1,84 +1,100 @@
 template: destination
-name: "Sainte-Marie"
-title: "Sainte-Marie (Nosy Boraha) : baleines, plages, que voir"
-description: "Guide pratique de l'île Sainte-Marie : baleines à bosse, île aux Nattes, cimetière des pirates, quand partir et comment y aller."
+name: Sainte-Marie
+title: 'Sainte-Marie (Nosy Boraha) : baleines, plages, que voir'
+description: 'Guide pratique de l''île Sainte-Marie : baleines à bosse, île aux Nattes, cimetière des pirates, quand partir et comment y aller.'
 favourite: true
-photo_note: "Photo réelle à fournir : lagon de l'île aux Nattes ou saut de baleine"
+photo_note: 'Photo réelle à fournir : lagon de l''île aux Nattes ou saut de baleine'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinations"
-    page: destinations
-  - name: "L'Est"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Sainte-Marie au meilleur prix"
-
-verdict: "Une longue île étroite au large de la côte Est, avec ses cocotiers, ses lagons et une ambiance tranquille. De juillet à septembre, les baleines à bosse viennent s'y reproduire et mettre bas. Comptez trois à cinq nuits pour profiter de l'île, de l'île aux Nattes et des sorties en mer. Vous y arrivez en avion ou en bateau depuis Soanierana-Ivongo. Hors saison des baleines, l'île reste agréable pour la plage et le vélo, avec moins de monde."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Sainte-Marie au meilleur prix
+verdict: Une longue île étroite au large de la côte Est, avec ses cocotiers, ses lagons et une ambiance tranquille. De juillet à septembre, les baleines à bosse viennent s'y reproduire et mettre bas. Comptez trois à cinq nuits pour profiter de l'île, de l'île aux Nattes et des sorties en mer. Vous y arrivez en avion ou en bateau depuis Soanierana-Ivongo. Hors saison des baleines, l'île reste agréable pour la plage et le vélo, avec moins de monde.
 likes:
-  - "L'observation des baleines en saison"
-  - "L'île aux Nattes et son lagon"
-  - "Le rythme lent de l'île, à vélo ou à scooter"
+- L'observation des baleines en saison
+- L'île aux Nattes et son lagon
+- Le rythme lent de l'île, à vélo ou à scooter
 dislikes:
-  - "Une météo plus capricieuse que sur la côte Ouest"
-  - "Un accès qui demande un vol intérieur ou une longue route suivie d'une traversée en bateau"
-
+- Une météo plus capricieuse que sur la côte Ouest
+- Un accès qui demande un vol intérieur ou une longue route suivie d'une traversée en bateau
 sights:
-  - name: "Les baleines à bosse"
-    must: true
-    text: "Sorties en mer de juillet à septembre, avec des opérateurs qui respectent les règles d'approche."
-  - name: "Île aux Nattes"
-    must: true
-    text: "Petite île sans voiture à la pointe sud, à quelques minutes en pirogue."
-  - name: "Cimetière des pirates"
-    text: "Près d'Ambodifotatra, souvenir de l'époque où l'île servait de repaire."
-  - name: "Ambodifotatra"
-    text: "Le chef-lieu de l'île : marché, port et église ancienne."
-  - name: "Piscine naturelle d'Ambodiatafana"
-    text: "Bassins rocheux sur la côte nord-est. Site sacré : guide obligatoire et fady à respecter. La mer est trop forte pour se baigner de juin à septembre ; idéal d'octobre à février."
-
+- name: Les baleines à bosse
+  must: true
+  text: Sorties en mer de juillet à septembre, avec des opérateurs qui respectent les règles d'approche.
+- name: Île aux Nattes
+  must: true
+  text: Petite île sans voiture à la pointe sud, à quelques minutes en pirogue.
+- name: Cimetière des pirates
+  text: Près d'Ambodifotatra, souvenir de l'époque où l'île servait de repaire.
+- name: Ambodifotatra
+  text: 'Le chef-lieu de l''île : marché, port et église ancienne.'
+- name: Piscine naturelle d'Ambodiatafana
+  text: 'Bassins rocheux sur la côte nord-est. Site sacré : guide obligatoire et fady à respecter. La mer est trop forte pour se baigner de juin à septembre ; idéal d''octobre à février.'
 tips:
-  - kind: bonplan
-    text: "Réservez la sortie baleines dès l'arrivée en haute saison et choisissez un opérateur qui respecte les distances d'approche."
-  - kind: avoid
-    text: "Embarquer par mer agitée, sur un bateau surchargé ou sans gilet de sauvetage, que ce soit pour la traversée ou une sortie baleines. Dans ce cas, reportez : la sécurité passe avant le programme."
-
+- kind: bonplan
+  text: Réservez la sortie baleines dès l'arrivée en haute saison et choisissez un opérateur qui respecte les distances d'approche.
+- kind: avoid
+  text: Embarquer par mer agitée, sur un bateau surchargé ou sans gilet de sauvetage, que ce soit pour la traversée ou une sortie baleines. Dans ce cas, reportez.
 calendar:
-  - label: "Baleines à bosse"
-    months: [0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 0, 0]
-  - label: "Temps le plus sec"
-    months: [0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1]
-calendar_note: "Risque cyclonique de janvier à avril. Septembre et octobre sont les mois les moins pluvieux ; pluies parfois fortes de juin à août."
-
+- label: Baleines à bosse
+  months:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 1
+  - 0
+  - 0
+- label: Temps le plus sec
+  months:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 1
+calendar_note: Risque cyclonique de janvier à avril. Septembre et octobre sont les mois les moins pluvieux ; pluies parfois fortes de juin à août.
 getting_there:
-  - how: "En avion depuis Tana"
-    text: "vols intérieurs vers l'aérodrome de Sainte-Marie. Environ 1 heure depuis Tana, quelques vols par semaine. Une liaison depuis La Réunion reprend deux fois par semaine à partir du 16 décembre 2026."
-  - how: "Par la route et le bateau"
-    text: "route jusqu'à Soanierana-Ivongo, puis traversée en bateau. Comptez 3 à 4 heures de route depuis Tamatave, puis 1 h à 1 h 30 de traversée, souvent agitée. Choisissez une compagnie reconnue et réservez."
-
+- how: En avion depuis Tana
+  text: vols intérieurs vers l'aérodrome de Sainte-Marie. Environ 1 heure depuis Tana, quelques vols par semaine. Une liaison depuis La Réunion reprend deux fois par semaine à partir du 16 décembre 2026.
+- how: Par la route et le bateau
+  text: route jusqu'à Soanierana-Ivongo, puis traversée en bateau. Comptez 3 à 4 heures de route depuis Tamatave, puis 1 h à 1 h 30 de traversée, souvent agitée. Choisissez une compagnie reconnue et réservez.
 facts:
-  - label: "Combien de jours"
-    value: "3 à 5 jours"
-  - label: "Meilleure période"
-    value: "Juillet à septembre pour les baleines"
-  - label: "Se déplacer"
-    value: "Tuk-tuk, scooter, vélo"
-  - label: "Budget"
-    value: "Fourchette indicative : environ 60 à 130 € par jour et par personne sur place, à deux, hors vols"
-
+- label: Combien de jours
+  value: 3 à 5 jours
+- label: Meilleure période
+  value: Juillet à septembre pour les baleines
+- label: Se déplacer
+  value: Tuk-tuk, scooter, vélo
+- label: Budget
+  value: 'Fourchette indicative : environ 60 à 130 € par jour et par personne sur place, à deux, hors vols'
 related:
-  - destinations/andasibe
-  - preparer/meilleure-saison
-  - destinations/nosy-be
-
+- destinations/andasibe
+- preparer/meilleure-saison
+- destinations/nosy-be
 faq:
-  - q: "Quand voir les baleines à Sainte-Marie ?"
-    a: "De juillet à septembre, avec un pic en juillet-août selon les années. Pendant cette période, on les aperçoit parfois depuis la côte, mais une sortie en mer permet de les voir de beaucoup plus près. Réservez-la dès votre arrivée en haute saison."
-  - q: "Combien de jours rester à Sainte-Marie ?"
-    a: "Trois à cinq jours permettent de voir les baleines en saison, d'aller sur l'île aux Nattes et de profiter des plages. Gardez un jour de marge pour reporter une sortie en mer si le temps est mauvais."
-  - q: "Avion ou bateau pour venir ?"
-    a: "L'avion depuis Tana prend environ une heure, avec quelques vols par semaine. Par la route et le bateau, comptez trois à quatre heures de route depuis Tamatave, puis une heure à une heure et demie de traversée, souvent agitée. Si vous prenez le bateau, choisissez une compagnie reconnue et réservez."
-  - q: "Comment se déplacer sur l'île ?"
-    a: "En tuk-tuk, en scooter ou à vélo. L'île est longue et étroite, et la route qui la parcourt se fait très bien en deux-roues. Le vélo est une belle façon de découvrir les villages, hors des heures les plus chaudes."
-  - q: "L'île vaut-elle le voyage hors saison des baleines ?"
-    a: "Oui. Hors saison, l'île reste agréable pour la plage et le vélo, avec moins de monde. Septembre et octobre sont les mois les moins pluvieux. Évitez la saison des cyclones, de janvier à avril."
+- q: Quand voir les baleines à Sainte-Marie ?
+  a: De juillet à septembre, avec un pic en juillet-août selon les années. Pendant cette période, on les aperçoit parfois depuis la côte, mais une sortie en mer permet de les voir de beaucoup plus près. Réservez-la dès votre arrivée en haute saison.
+- q: Combien de jours rester à Sainte-Marie ?
+  a: Trois à cinq jours permettent de voir les baleines en saison, d'aller sur l'île aux Nattes et de profiter des plages. Gardez un jour de marge pour reporter une sortie en mer si le temps est mauvais.
+- q: Avion ou bateau pour venir ?
+  a: L'avion depuis Tana prend environ une heure, avec quelques vols par semaine. Par la route et le bateau, comptez trois à quatre heures de route depuis Tamatave, puis une heure à une heure et demie de traversée, souvent agitée. Si vous prenez le bateau, choisissez une compagnie reconnue et réservez.
+- q: Comment se déplacer sur l'île ?
+  a: En tuk-tuk, en scooter ou à vélo. L'île est longue et étroite, et sa route se parcourt bien en deux-roues. À vélo, évitez les heures les plus chaudes.
+- q: L'île vaut-elle le voyage hors saison des baleines ?
+  a: Oui. Hors saison, l'île reste agréable pour la plage et le vélo, avec moins de monde. Septembre et octobre sont les mois les moins pluvieux. Évitez la saison des cyclones, de janvier à avril.

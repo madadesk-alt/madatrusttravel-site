@@ -1,66 +1,66 @@
-template: "destination"
-name: "Manakara et le train FCE"
-title: "Manakara et le train FCE : la côte sud-est | MadaTrust"
-description: "Guide pratique de Manakara : train Fianarantsoa-Côte Est, canal des Pangalanes, plage et pirogues, sur la côte sud-est."
+template: destination
+name: Manakara et le train FCE
+title: 'Manakara et le train FCE : la côte sud-est | MadaTrust'
+description: 'Guide pratique de Manakara : train Fianarantsoa-Côte Est, canal des Pangalanes, plage et pirogues, sur la côte sud-est.'
 favourite: false
-photo_note: "Photo réelle à fournir : train FCE en gare"
+photo_note: 'Photo réelle à fournir : train FCE en gare'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "L'Est"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Manakara au meilleur prix"
-verdict: "Une ville côtière du sud-est, au terminus du train qui descend de Fianarantsoa. Le voyage en train dure une journée ou plus, à travers 48 tunnels, des forêts et des villages. Une fois arrivé, vous découvrez le sud du canal des Pangalanes en pirogue. La ville se trouve au bout de la RN12, à l'écart des grands circuits. Deux nuits vous laissent le temps du canal et d'une balade en pirogue. Le train fait la réputation de Manakara, mais vérifiez qu'il circule avant de construire votre voyage autour."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Manakara au meilleur prix
+verdict: Une ville côtière du sud-est, au terminus du train qui descend de Fianarantsoa en une journée ou plus, à travers 48 tunnels, des forêts et des villages. Sur place, on découvre en pirogue le sud du canal des Pangalanes. La ville est au bout de la RN12, à l'écart des grands circuits, et deux nuits y suffisent. Vérifiez que le train circule avant de construire votre voyage autour.
 likes:
-- "La vie des villages vue depuis le train"
-- "Les balades en pirogue sur le canal"
+- La vie des villages vue depuis le train
+- Les balades en pirogue sur le canal
 dislikes:
-- "Un train lent et souvent suspendu"
-- "Une mer trop dangereuse pour se baigner"
+- Un train lent et souvent suspendu
+- Une mer trop dangereuse pour se baigner
 sights:
-- name: "Le train FCE"
+- name: Le train FCE
   must: true
-  text: "163 km de voie, 48 tunnels et 67 ponts entre Fianarantsoa et Manakara. Le trajet prend souvent dix heures ou plus."
-- name: "Le canal des Pangalanes"
-  text: "Balades en pirogue entre villages de pêcheurs et forêts au bord de l'eau."
-- name: "Le bord de mer"
-  text: "Une longue plage battue par les vagues, belle pour marcher, pas pour nager."
+  text: 163 km de voie, 48 tunnels et 67 ponts entre Fianarantsoa et Manakara. Le trajet prend souvent dix heures ou plus.
+- name: Le canal des Pangalanes
+  text: Balades en pirogue entre villages de pêcheurs et forêts au bord de l'eau.
+- name: Le bord de mer
+  text: Une longue plage battue par les vagues, où l'on marche mais où l'on ne nage pas.
 tips:
-- kind: "bonplan"
-  text: "Prenez le train de Fianarantsoa vers Manakara : vous passez le plus beau tronçon en plein jour."
-- kind: "avoid"
-  text: "Se baigner dans l'océan : les courants sont forts et il y a des requins."
+- kind: bonplan
+  text: 'Prenez le train de Fianarantsoa vers Manakara : vous passez le plus beau tronçon en plein jour.'
+- kind: avoid
+  text: 'Se baigner dans l''océan : les courants sont forts et il y a des requins.'
 getting_there:
-- how: "En train depuis Fianarantsoa"
-  text: "en principe les mardis et samedis, retour les mercredis et dimanches. Confirmez sur place, la ligne s'arrête souvent."
-- how: "Par la route"
-  text: "depuis Ranomafana par la RN25 puis la RN12, plusieurs heures de route."
+- how: En train depuis Fianarantsoa
+  text: en principe les mardis et samedis, retour les mercredis et dimanches. Confirmez sur place, la ligne s'arrête souvent.
+- how: Par la route
+  text: depuis Ranomafana par la RN25 puis la RN12, plusieurs heures de route.
 facts:
-- label: "Combien de jours"
-  value: "2 nuits"
-- label: "Meilleure période"
-  value: "Septembre à décembre, plus sec"
-- label: "Train"
-  value: "Horaires à confirmer sur place"
+- label: Combien de jours
+  value: 2 nuits
+- label: Meilleure période
+  value: Septembre à décembre, plus sec
+- label: Train
+  value: Horaires à confirmer sur place
 related:
-- "destinations/fianarantsoa"
-- "destinations/canal-des-pangalanes"
+- destinations/fianarantsoa
+- destinations/canal-des-pangalanes
 faq:
-- q: "Le train FCE circule-t-il en ce moment ?"
-  a: "La ligne a connu de longues coupures, et l'État annonce sa relance. Demandez à votre agence de vérifier juste avant le départ. Ne construisez pas votre voyage autour du train sans un plan de secours par la route."
-- q: "Combien dure le trajet en train ?"
-  a: "Comptez au moins une dizaine d'heures pour 163 km, 48 tunnels et 67 ponts. Les pannes peuvent l'allonger beaucoup. Prenez de l'eau, des en-cas et de la patience : le voyage fait partie de l'aventure."
-- q: "Combien de nuits prévoir à Manakara ?"
-  a: "Deux nuits vous laissent le temps d'une balade en pirogue sur le canal des Pangalanes et d'une promenade en ville. La ville est au bout de la RN12, à l'écart des grands circuits."
-- q: "Peut-on se baigner à Manakara ?"
-  a: "Pas dans l'océan : les courants sont forts et il y a des requins. La longue plage est belle pour marcher, pas pour nager. Pour la baignade, préférez le canal ou les lacs."
-- q: "Quand venir ?"
-  a: "De septembre à décembre, la période la plus sèche. Le reste de l'année, il pleut souvent sur cette côte. Si vous prenez le train, partez de Fianarantsoa pour voir le plus beau tronçon en plein jour."
+- q: Le train FCE circule-t-il en ce moment ?
+  a: La ligne a connu de longues coupures, et l'État annonce sa relance. Demandez à votre agence de vérifier juste avant le départ. Ne construisez pas votre voyage autour du train sans un plan de secours par la route.
+- q: Combien dure le trajet en train ?
+  a: Comptez au moins une dizaine d'heures pour 163 km, 48 tunnels et 67 ponts. Les pannes peuvent l'allonger beaucoup. Prenez de l'eau, des en-cas et de la patience.
+- q: Combien de nuits prévoir à Manakara ?
+  a: 'Deux nuits : une balade en pirogue sur le canal des Pangalanes et une promenade en ville.'
+- q: Peut-on se baigner à Manakara ?
+  a: 'Pas dans l''océan : les courants sont forts et il y a des requins. La longue plage se prête à la marche ; pour nager, allez sur le canal ou les lacs.'
+- q: Quand venir ?
+  a: De septembre à décembre, la période la plus sèche ; le reste de l'année, il pleut souvent sur cette côte. Si vous prenez le train, partez de Fianarantsoa pour voir le plus beau tronçon en plein jour.
 sources:
-- name: "Lonely Planet : voyager sur le train FCE"
-  url: "https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train"
-- name: "L'Express de Madagascar : le train entame sa résurrection (octobre 2026)"
-  url: "https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html"
+- name: 'Lonely Planet : voyager sur le train FCE'
+  url: https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train
+- name: 'L''Express de Madagascar : le train entame sa résurrection (octobre 2026)'
+  url: https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html

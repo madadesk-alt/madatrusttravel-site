@@ -1,66 +1,66 @@
-template: "destination"
-name: "Ambanja et le Sambirano"
-title: "Ambanja et la vallée du Sambirano : cacao et épices | MadaTrust"
-description: "Guide pratique d'Ambanja : plantations de cacao, d'ylang-ylang et d'épices de la vallée du Sambirano, à 18 km du port d'Ankify."
+template: destination
+name: Ambanja et le Sambirano
+title: 'Ambanja et la vallée du Sambirano : cacao et épices | MadaTrust'
+description: 'Guide pratique d''Ambanja : plantations de cacao, d''ylang-ylang et d''épices de la vallée du Sambirano, à 18 km du port d''Ankify.'
 favourite: false
-photo_note: "Photo réelle à fournir : cabosses de cacao du Sambirano"
+photo_note: 'Photo réelle à fournir : cabosses de cacao du Sambirano'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "Le Nord"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Ambanja au meilleur prix"
-verdict: "Une ville du nord-ouest, au cœur de la vallée du Sambirano, où pousse l'un des cacaos les plus réputés au monde. Les plantations ouvrent leurs portes pour montrer la récolte, la fermentation et le séchage. Ambanja se trouve à 18 km d'Ankify, d'où partent les bateaux pour Nosy Be. La ville elle-même est surtout une étape sur la route entre Diego et Nosy Be. Le vrai intérêt se trouve autour, dans les plantations de la vallée. Comptez une demi-journée pour une visite guidée avec dégustation."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Ambanja au meilleur prix
+verdict: Une ville du nord-ouest, au cœur de la vallée du Sambirano, où pousse l'un des cacaos les plus réputés au monde. Les plantations de la vallée ouvrent leurs portes pour montrer la récolte, la fermentation et le séchage ; comptez une demi-journée pour une visite guidée avec dégustation. La ville elle-même sert surtout d'étape entre Diego et Nosy Be, à 18 km d'Ankify, d'où partent les bateaux pour l'île.
 likes:
-- "La visite d'une plantation, du cacaoyer à la fève"
-- "Les parfums d'ylang-ylang et de poivre"
+- La visite d'une plantation, du cacaoyer à la fève
+- Les parfums d'ylang-ylang et de poivre
 dislikes:
-- "Une ville de passage, sans plage"
-- "Une chaleur humide toute l'année"
+- Une ville de passage, sans plage
+- Une chaleur humide toute l'année
 sights:
-- name: "La plantation Millot"
+- name: La plantation Millot
   must: true
-  text: "Une plantation historique fondée en 1904, entre Ambanja et Ankify : cacao bio, épices et huiles essentielles."
-- name: "La route du cacao"
-  text: "Des chocolatiers d'Ambanja font découvrir la filière, de l'arbre à la tablette."
-- name: "Le marché d'Ambanja"
-  text: "Fruits, épices et cacao, dans une ville animée."
+  text: 'Une plantation historique fondée en 1904, entre Ambanja et Ankify : cacao bio, épices et huiles essentielles.'
+- name: La route du cacao
+  text: Des chocolatiers d'Ambanja font découvrir la filière, de l'arbre à la tablette.
+- name: Le marché d'Ambanja
+  text: Fruits, épices et cacao, dans une ville animée.
 tips:
-- kind: "bonplan"
-  text: "Faites une halte plantation sur la route entre Diego et Ankify, avant de traverser vers Nosy Be."
-- kind: "avoid"
-  text: "Arriver à Ankify en fin d'après-midi : la mer se lève souvent et les traversées deviennent agitées."
+- kind: bonplan
+  text: Faites une halte plantation sur la route entre Diego et Ankify, avant de traverser vers Nosy Be.
+- kind: avoid
+  text: 'Arriver à Ankify en fin d''après-midi : la mer se lève souvent et les traversées deviennent agitées.'
 getting_there:
-- how: "Depuis Diego-Suarez"
-  text: "environ 240 km au sud par la RN6, 5 à 6 heures, avec l'Ankarana sur la route."
-- how: "Depuis Nosy Be"
-  text: "bateau jusqu'à Ankify (30 à 45 minutes), puis 18 km de route."
+- how: Depuis Diego-Suarez
+  text: environ 240 km au sud par la RN6, 5 à 6 heures, avec l'Ankarana sur la route.
+- how: Depuis Nosy Be
+  text: bateau jusqu'à Ankify (30 à 45 minutes), puis 18 km de route.
 facts:
-- label: "Combien de jours"
-  value: "Une étape, ou 1 nuit"
-- label: "Meilleure période"
-  value: "Mai à novembre"
-- label: "Spécialité"
-  value: "Cacao fin du Sambirano"
+- label: Combien de jours
+  value: Une étape, ou 1 nuit
+- label: Meilleure période
+  value: Mai à novembre
+- label: Spécialité
+  value: Cacao fin du Sambirano
 related:
-- "destinations/nosy-be"
-- "destinations/diego-suarez"
+- destinations/nosy-be
+- destinations/diego-suarez
 faq:
-- q: "Peut-on visiter une plantation sans réserver ?"
-  a: "Mieux vaut prévenir la veille par votre agence ou votre hôtel, surtout si vous voulez une visite guidée avec repas. Les plantations accueillent volontiers les visiteurs, mais elles organisent mieux la visite quand elles savent que vous venez."
-- q: "Faut-il dormir à Ambanja ?"
-  a: "Ce n'est pas indispensable. Beaucoup de voyageurs font la visite d'une plantation en route, puis dorment à Nosy Be ou à Ankify. Si vous aimez le chocolat et voulez prendre votre temps, une nuit sur place permet de voir aussi le marché."
-- q: "Combien de temps prévoir pour une plantation ?"
-  a: "Une demi-journée pour une visite guidée avec dégustation. Vous voyez la récolte, la fermentation et le séchage du cacao, puis vous goûtez le résultat. Avec un repas sur place, comptez un peu plus."
-- q: "Comment aller d'Ambanja à Nosy Be ?"
-  a: "Par la route jusqu'à Ankify, à 18 km, puis en bateau, en 30 à 45 minutes. Essayez de traverser le matin : en fin d'après-midi, la mer se lève souvent et la traversée devient agitée."
-- q: "Quelle est la meilleure période ?"
-  a: "De mai à novembre, pendant la saison sèche. Les routes sont plus faciles et les traversées vers Nosy Be plus calmes. Le cacao se visite toute l'année, mais le temps est plus agréable à cette période."
+- q: Peut-on visiter une plantation sans réserver ?
+  a: Mieux vaut prévenir la veille par votre agence ou votre hôtel, surtout si vous voulez une visite guidée avec repas. Les plantations accueillent volontiers les visiteurs, mais elles organisent mieux la visite quand elles savent que vous venez.
+- q: Faut-il dormir à Ambanja ?
+  a: Ce n'est pas indispensable. Beaucoup de voyageurs font la visite d'une plantation en route, puis dorment à Nosy Be ou à Ankify. Si vous aimez le chocolat et voulez prendre votre temps, une nuit sur place permet de voir aussi le marché.
+- q: Combien de temps prévoir pour une plantation ?
+  a: 'Une demi-journée : récolte, fermentation et séchage du cacao, puis dégustation. Un peu plus avec un repas sur place.'
+- q: Comment aller d'Ambanja à Nosy Be ?
+  a: 'Par la route jusqu''à Ankify, à 18 km, puis en bateau, en 30 à 45 minutes. Essayez de traverser le matin : en fin d''après-midi, la mer se lève souvent et la traversée devient agitée.'
+- q: Quelle est la meilleure période ?
+  a: 'De mai à novembre, pendant la saison sèche : routes plus faciles et traversées vers Nosy Be plus calmes. Le cacao se visite toute l''année.'
 sources:
-- name: "Routard : Ambanja (vallée du Sambirano)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ambanja"
-- name: "Lonely Planet : Millot Plantations"
-  url: "https://www.lonelyplanet.com/madagascar/ambanja/attractions/millot-plantations/a/poi-sig/1436013/1331376"
+- name: 'Routard : Ambanja (vallée du Sambirano)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ambanja
+- name: 'Lonely Planet : Millot Plantations'
+  url: https://www.lonelyplanet.com/madagascar/ambanja/attractions/millot-plantations/a/poi-sig/1436013/1331376

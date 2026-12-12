@@ -1,67 +1,67 @@
-template: "destination"
-name: "Canal des Pangalanes"
-title: "Canal des Pangalanes : lacs, pirogues et Palmarium | MadaTrust"
-description: "Guide pratique du canal des Pangalanes : navigation au sud de Tamatave, réserve du Palmarium, villages de pêcheurs, accès par Manambato."
+template: destination
+name: Canal des Pangalanes
+title: 'Canal des Pangalanes : lacs, pirogues et Palmarium | MadaTrust'
+description: 'Guide pratique du canal des Pangalanes : navigation au sud de Tamatave, réserve du Palmarium, villages de pêcheurs, accès par Manambato.'
 favourite: false
-photo_note: "Photo réelle à fournir : pirogue sur le canal des Pangalanes"
+photo_note: 'Photo réelle à fournir : pirogue sur le canal des Pangalanes'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "L'Est"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Les Pangalanes au meilleur prix"
-verdict: "Une suite de lacs, de lagunes et de rivières reliés par des canaux, le long de la côte Est, au sud de Tamatave. Vous y circulez en bateau entre des villages de pêcheurs et des plages de lac. C'est une pause au calme, facile à placer après Andasibe. Comptez une ou deux nuits dans un lodge au bord d'un lac, accessible seulement en bateau. Vous y venez pour le calme, pas pour l'action : baignade dans les lacs, pirogue, lecture. Évitez la mer, souvent dangereuse sur cette côte."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Les Pangalanes au meilleur prix
+verdict: Une suite de lacs, de lagunes et de rivières reliés par des canaux, le long de la côte Est, au sud de Tamatave. On y circule en bateau entre des villages de pêcheurs et des plages de lac. Après Andasibe, c'est une pause facile à placer. Comptez une ou deux nuits dans un lodge au bord d'un lac, accessible seulement en bateau, pour la baignade, la pirogue ou la lecture. Évitez la mer, souvent dangereuse sur cette côte.
 likes:
-- "Les lémuriens du Palmarium, au bord de l'eau"
-- "La vie des pêcheurs vue depuis le bateau"
+- Les lémuriens du Palmarium, au bord de l'eau
+- La vie des pêcheurs vue depuis le bateau
 dislikes:
-- "La pluie, fréquente sur la côte Est"
-- "Une seule nuit ne suffit pas : prévoyez-en deux"
+- La pluie, fréquente sur la côte Est
+- 'Une seule nuit ne suffit pas : prévoyez-en deux'
 sights:
-- name: "Le Palmarium (Ankanin'ny Nofy)"
+- name: Le Palmarium (Ankanin'ny Nofy)
   must: true
-  text: "Réserve privée au bord du lac Ampitabe. Des lémuriens habitués aux visiteurs vivent en semi-liberté au milieu des palmiers, des orchidées et des plantes carnivores."
-- name: "La navigation sur le canal"
+  text: Réserve privée au bord du lac Ampitabe. Des lémuriens habitués aux visiteurs vivent en semi-liberté au milieu des palmiers, des orchidées et des plantes carnivores.
+- name: La navigation sur le canal
   must: true
-  text: "Le trajet en bateau fait partie de la visite : pirogues, filets de pêche, villages et forêt sur les rives."
-- name: "Les lacs Rasoabe et Ampitabe"
-  text: "De grands lacs aux plages de sable, entre l'océan et la forêt, pour se baigner et se reposer."
+  text: 'Le trajet en bateau fait partie de la visite : pirogues, filets de pêche, villages et forêt sur les rives.'
+- name: Les lacs Rasoabe et Ampitabe
+  text: De grands lacs aux plages de sable, entre l'océan et la forêt, pour se baigner et se reposer.
 tips:
-- kind: "bonplan"
-  text: "Combinez Andasibe et les Pangalanes : la RN2 relie les deux."
-- kind: "avoid"
-  text: "Arriver tard à Manambato : le dernier bateau vers les hôtels part souvent avant la nuit."
+- kind: bonplan
+  text: 'Combinez Andasibe et les Pangalanes : la RN2 relie les deux.'
+- kind: avoid
+  text: 'Arriver tard à Manambato : le dernier bateau vers les hôtels part souvent avant la nuit.'
 getting_there:
-- how: "Depuis Andasibe ou Tamatave"
-  text: "par la route jusqu'au village de Manambato, puis environ une heure de bateau jusqu'aux hôtels du lac Ampitabe."
-- how: "Depuis Tamatave"
-  text: "il existe aussi des bateaux depuis le port fluvial de la ville. Le Palmarium se trouve à une soixantaine de kilomètres au sud."
+- how: Depuis Andasibe ou Tamatave
+  text: par la route jusqu'au village de Manambato, puis environ une heure de bateau jusqu'aux hôtels du lac Ampitabe.
+- how: Depuis Tamatave
+  text: il existe aussi des bateaux depuis le port fluvial de la ville. Le Palmarium se trouve à une soixantaine de kilomètres au sud.
 facts:
-- label: "Combien de jours"
-  value: "2 nuits"
-- label: "Meilleure période"
-  value: "Avril à novembre, hors fortes pluies"
-- label: "Accès"
-  value: "Bateau obligatoire pour la dernière étape"
+- label: Combien de jours
+  value: 2 nuits
+- label: Meilleure période
+  value: Avril à novembre, hors fortes pluies
+- label: Accès
+  value: Bateau obligatoire pour la dernière étape
 related:
-- "destinations/andasibe"
-- "destinations/sainte-marie"
+- destinations/andasibe
+- destinations/sainte-marie
 faq:
-- q: "Le Palmarium est-il un zoo ?"
-  a: "Non. C'est une réserve privée au bord du lac Ampitabe, où les lémuriens circulent librement au milieu des palmiers et des orchidées. Certains sont très habitués aux visiteurs, ce qui permet de les voir de très près."
-- q: "Faut-il réserver le bateau ?"
-  a: "Oui. Les hôtels et les agences organisent le transfert depuis Manambato ou Tamatave. Arrivez à Manambato assez tôt : le dernier bateau vers les hôtels part souvent avant la nuit."
-- q: "Combien de nuits prévoir ?"
-  a: "Une ou deux nuits dans un lodge au bord d'un lac. Vous venez ici pour le calme : baignade dans les lacs, pirogue, lecture. C'est une très bonne pause après Andasibe, que la RN2 relie aux Pangalanes."
-- q: "Peut-on se baigner ?"
-  a: "Oui, dans les lacs, qui ont de belles plages de sable. Évitez en revanche la mer, souvent dangereuse sur cette côte, avec des courants forts."
-- q: "Quelle est la meilleure période ?"
-  a: "D'avril à novembre, en dehors des fortes pluies. Le trajet en bateau fait partie de la visite : il est plus agréable par beau temps, entre villages, filets de pêche et forêt."
+- q: Le Palmarium est-il un zoo ?
+  a: Non. C'est une réserve privée au bord du lac Ampitabe, où les lémuriens circulent librement au milieu des palmiers et des orchidées. Certains sont très habitués aux visiteurs, ce qui permet de les voir de très près.
+- q: Faut-il réserver le bateau ?
+  a: Oui. Les hôtels et les agences organisent le transfert depuis Manambato ou Tamatave.
+- q: Combien de nuits prévoir ?
+  a: Une ou deux nuits dans un lodge au bord d'un lac, pour la baignade, la pirogue et le repos. La RN2 relie Andasibe aux Pangalanes, ce qui en fait une étape facile.
+- q: Peut-on se baigner ?
+  a: 'Oui, dans les lacs, bordés de plages de sable. Pas dans la mer : sur cette côte, les courants y sont forts.'
+- q: Quelle est la meilleure période ?
+  a: D'avril à novembre, en dehors des fortes pluies. Par beau temps, le trajet en bateau entre villages et forêt est plus agréable.
 sources:
-- name: "Routard : Le Palmarium (Ankanin'ny Nofy)"
-  url: "https://www.routard.com/guide_voyage_lieu/8951-le_palmarium_(ankanin_ny_nofy).htm"
-- name: "Fairmoove : le canal des Pangalanes"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/est-mada/canal-pangalanes"
+- name: 'Routard : Le Palmarium (Ankanin''ny Nofy)'
+  url: https://www.routard.com/guide_voyage_lieu/8951-le_palmarium_(ankanin_ny_nofy).htm
+- name: 'Fairmoove : le canal des Pangalanes'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/est-mada/canal-pangalanes

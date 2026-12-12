@@ -1,74 +1,67 @@
 template: destination
-name: "Isalo"
-title: "Parc national de l'Isalo : randonnées, piscines naturelles"
-description: "Guide pratique de l'Isalo : canyons, piscines naturelles, lémuriens, randonnées, quand partir et comment y aller sur la RN7."
+name: Isalo
+title: 'Parc national de l''Isalo : randonnées, piscines naturelles'
+description: 'Guide pratique de l''Isalo : canyons, piscines naturelles, lémuriens, randonnées, quand partir et comment y aller sur la RN7.'
 favourite: true
-photo_note: "Photo réelle à fournir : piscine naturelle ou fenêtre de l'Isalo"
+photo_note: 'Photo réelle à fournir : piscine naturelle ou fenêtre de l''Isalo'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinations"
-    page: destinations
-  - name: "Le Sud"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "L'Isalo au meilleur prix"
-
-verdict: "Un massif de grès sculpté de canyons, de falaises et d'oasis, sur la route du Sud. On y marche entre piscines naturelles et forêts-galeries où vivent les makis. L'une des plus belles étapes de la RN7. Deux nuits vous laissent le temps de faire la piscine naturelle, le canyon des Makis et un coucher de soleil à la Fenêtre. Il fait très chaud en milieu de journée : partez marcher tôt. Ranohira, à l'entrée du parc, concentre les hôtels et le bureau des guides."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Sud
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: L'Isalo au meilleur prix
+verdict: Un massif de grès creusé de canyons, de falaises et d'oasis, sur la RN7 entre Fianarantsoa et Tuléar. On marche entre piscines naturelles et forêts-galeries où vivent les makis. Deux nuits suffisent pour la piscine naturelle, le canyon des Makis et le coucher de soleil à la Fenêtre. En milieu de journée la chaleur est forte, alors on part marcher tôt. Les hôtels et le bureau des guides sont à Ranohira, à l'entrée du parc.
 likes:
-  - "La baignade dans les piscines naturelles"
-  - "Les makis du canyon"
-  - "Le coucher de soleil à la fenêtre de l'Isalo"
+- La baignade dans les piscines naturelles
+- Les makis du canyon
+- Le coucher de soleil à la fenêtre de l'Isalo
 dislikes:
-  - "La chaleur de décembre à février"
-  - "Peu d'ombre sur le plateau entre deux canyons"
-
+- La chaleur de décembre à février
+- Peu d'ombre sur le plateau entre deux canyons
 sights:
-  - name: "La piscine naturelle"
-    must: true
-    text: "Bassin d'eau claire au pied d'une cascade, au bout d'une belle randonnée."
-  - name: "Canyon des Makis"
-    must: true
-    text: "Gorge ombragée où l'on croise souvent les makis (lémurs catta)."
-  - name: "Piscines bleue et noire"
-    text: "Deux bassins successifs dans un cadre de falaises."
-  - name: "La fenêtre de l'Isalo"
-    text: "Arche rocheuse célèbre pour le coucher du soleil."
-
+- name: La piscine naturelle
+  must: true
+  text: Bassin d'eau claire au pied d'une cascade, au bout de la randonnée la plus connue du parc.
+- name: Canyon des Makis
+  must: true
+  text: Gorge ombragée où l'on croise souvent les makis (lémurs catta).
+- name: Piscines bleue et noire
+  text: Deux bassins l'un après l'autre, au pied des falaises.
+- name: La fenêtre de l'Isalo
+  text: Arche rocheuse où l'on vient voir le coucher du soleil.
 tips:
-  - kind: bonplan
-    text: "Partez marcher tôt le matin : il fait plus frais et les animaux sont plus actifs."
-  - kind: avoid
-    text: "Sous-estimer l'eau et le soleil : emportez au moins deux litres par personne pour une randonnée."
-
+- kind: bonplan
+  text: 'Partez marcher tôt le matin : il fait plus frais et les animaux sont plus actifs.'
+- kind: avoid
+  text: 'Sous-estimer l''eau et le soleil : emportez au moins deux litres par personne pour une randonnée.'
 getting_there:
-  - how: "Par la RN7"
-    text: "l'Isalo est une étape de la RN7, entre Fianarantsoa et Tuléar. Le village de Ranohira est la porte d'entrée du parc. Ranohira est à environ 285 km de Fianarantsoa, soit 5 à 6 heures de route."
-  - how: "Depuis Tuléar"
-    text: "l'aéroport le plus proche est celui de Tuléar, relié à Tana par vols intérieurs. Comptez ensuite environ 240 km et 5 à 6 heures de route jusqu'à Ranohira ; le tronçon proche de Tuléar est en mauvais état."
-
+- how: Par la RN7
+  text: l'Isalo est une étape de la RN7, entre Fianarantsoa et Tuléar. Le village de Ranohira est la porte d'entrée du parc. Ranohira est à environ 285 km de Fianarantsoa, soit 5 à 6 heures de route.
+- how: Depuis Tuléar
+  text: l'aéroport le plus proche est celui de Tuléar, relié à Tana par vols intérieurs. Comptez ensuite environ 240 km et 5 à 6 heures de route jusqu'à Ranohira ; le tronçon proche de Tuléar est en mauvais état.
 facts:
-  - label: "Combien de jours"
-    value: "2 à 3 jours"
-  - label: "Meilleure période"
-    value: "Avril à juin, septembre-octobre"
-  - label: "Guide"
-    value: "Obligatoire dans le parc"
-  - label: "Budget"
-    value: "Fourchette indicative : environ 60 à 120 € par jour et par personne sur place, à deux, hors vols"
-
+- label: Combien de jours
+  value: 2 à 3 jours
+- label: Meilleure période
+  value: Avril à juin, septembre-octobre
+- label: Guide
+  value: Obligatoire dans le parc
+- label: Budget
+  value: 'Fourchette indicative : environ 60 à 120 € par jour et par personne sur place, à deux, hors vols'
 related:
-  - preparer/meilleure-saison
-  - destinations/andasibe
-
+- preparer/meilleure-saison
+- destinations/andasibe
 faq:
-  - q: "Quelle randonnée faire dans l'Isalo ?"
-    a: "La boucle vers la piscine naturelle est la plus connue, avec un bassin d'eau claire au pied d'une cascade. Le canyon des Makis et les piscines bleue et noire complètent bien. Votre guide adaptera le circuit à votre niveau et au temps dont vous disposez."
-  - q: "Peut-on se baigner dans l'Isalo ?"
-    a: "Oui, dans les piscines naturelles, en respectant les consignes du guide. Après plusieurs heures de marche sous le soleil, c'est un vrai plaisir. Prévoyez un maillot dans votre sac."
-  - q: "Combien de jours prévoir ?"
-    a: "Deux nuits vous laissent le temps de faire la piscine naturelle, le canyon des Makis et un coucher de soleil à la Fenêtre de l'Isalo. Trois jours si vous aimez marcher et voulez des circuits plus longs."
-  - q: "Fait-il très chaud ?"
-    a: "Oui, en milieu de journée. Partez marcher tôt le matin : il fait plus frais et les animaux sont plus actifs. Emportez au moins deux litres d'eau par personne, un chapeau et de la crème solaire."
-  - q: "Où dormir ?"
-    a: "À Ranohira, le village à l'entrée du parc, qui concentre les hôtels et le bureau des guides. C'est le plus pratique pour partir marcher tôt le matin."
+- q: Quelle randonnée faire dans l'Isalo ?
+  a: La boucle vers la piscine naturelle est la plus connue, avec un bassin d'eau claire au pied d'une cascade. Le canyon des Makis et les piscines bleue et noire s'y ajoutent facilement. Votre guide adapte le circuit à votre niveau et au temps dont vous disposez.
+- q: Peut-on se baigner dans l'Isalo ?
+  a: Oui, dans les piscines naturelles, en suivant les consignes du guide. Prévoyez un maillot dans votre sac.
+- q: Combien de jours prévoir ?
+  a: Deux nuits, ou trois si vous aimez marcher et voulez faire des circuits plus longs.
+- q: Fait-il très chaud ?
+  a: Oui, de la fin de matinée au milieu de l'après-midi. Emportez au moins deux litres d'eau par personne, un chapeau et de la crème solaire.
+- q: Où dormir ?
+  a: À Ranohira, le village à l'entrée du parc. Dormir sur place permet de partir marcher tôt.

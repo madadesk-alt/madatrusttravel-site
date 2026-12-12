@@ -1,66 +1,66 @@
-template: "destination"
-name: "Marojejy"
-title: "Parc national de Marojejy : forêt de montagne et trek | MadaTrust"
-description: "Guide pratique de Marojejy : forêt primaire de montagne, camps, trek au sommet, propithèque soyeux, accès depuis Sambava par Manantenina."
+template: destination
+name: Marojejy
+title: 'Parc national de Marojejy : forêt de montagne et trek | MadaTrust'
+description: 'Guide pratique de Marojejy : forêt primaire de montagne, camps, trek au sommet, propithèque soyeux, accès depuis Sambava par Manantenina.'
 favourite: false
-photo_note: "Photo réelle à fournir : forêt et sommets de Marojejy"
+photo_note: 'Photo réelle à fournir : forêt et sommets de Marojejy'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "Le Nord"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Marojejy au meilleur prix"
-verdict: "Un massif de forêt primaire au nord-est, classé par l'UNESCO, entre Sambava et Andapa. Trois camps jalonnent un sentier raide qui monte jusqu'au sommet à 2 132 m. On y cherche le propithèque soyeux, l'un des lémuriens les plus rares au monde. Le parc reçoit peu de visiteurs, ce qui rend la forêt très calme. Les sentiers sont raides et glissants, et les camps n'ont pas d'électricité. Vous y allez pour la forêt intacte et le propithèque soyeux, pas pour le confort."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Marojejy au meilleur prix
+verdict: Un massif de forêt primaire au nord-est, classé par l'UNESCO, entre Sambava et Andapa. Trois camps jalonnent un sentier raide qui monte jusqu'au sommet à 2 132 m. On y cherche le propithèque soyeux, l'un des lémuriens les plus rares au monde. Le parc reçoit peu de visiteurs et la forêt est très calme. Les sentiers sont raides et glissants, et les camps n'ont pas d'électricité.
 likes:
-- "Une forêt intacte et très peu visitée"
-- "Les chances de voir le propithèque soyeux"
+- Une forêt intacte et très peu visitée
+- Les chances de voir le propithèque soyeux
 dislikes:
-- "Des sentiers raides, glissants et humides"
-- "Pas d'électricité dans les camps"
+- Des sentiers raides, glissants et humides
+- Pas d'électricité dans les camps
 sights:
-- name: "Le camp Mantella"
+- name: Le camp Mantella
   must: true
-  text: "Le premier camp, à 4 ou 5 heures de marche de Manantenina, avec des cabanes équipées de lits."
-- name: "Le camp Marojejia"
-  text: "Plus haut, avec une vue sur les pics et la forêt. Le meilleur secteur pour le propithèque soyeux."
-- name: "Le sommet"
-  text: "Le trek jusqu'au sommet à 2 132 m demande au moins quatre jours aller-retour."
+  text: Le premier camp, à 4 ou 5 heures de marche de Manantenina, avec des cabanes équipées de lits.
+- name: Le camp Marojejia
+  text: Plus haut, avec une vue sur les pics et la forêt. Le meilleur secteur pour le propithèque soyeux.
+- name: Le sommet
+  text: Le trek jusqu'au sommet à 2 132 m demande au moins quatre jours aller-retour.
 tips:
-- kind: "bonplan"
-  text: "Restez au moins deux nuits dans le parc pour avoir le temps de chercher le propithèque soyeux."
-- kind: "avoid"
-  text: "Monter sans avoir chargé vos batteries à Sambava : les camps n'ont pas de courant."
+- kind: bonplan
+  text: Restez au moins deux nuits dans le parc pour avoir le temps de chercher le propithèque soyeux.
+- kind: avoid
+  text: 'Monter sans avoir chargé vos batteries à Sambava : les camps n''ont pas de courant.'
 getting_there:
-- how: "Depuis Sambava"
-  text: "environ 65 km de route goudronnée jusqu'au bureau du parc à Manantenina, 1 heure à 1 h 30."
-- how: "Vers les camps"
-  text: "à pied depuis Manantenina. Billets, guides et porteurs se prennent au bureau du parc, en espèces."
+- how: Depuis Sambava
+  text: environ 65 km de route goudronnée jusqu'au bureau du parc à Manantenina, 1 heure à 1 h 30.
+- how: Vers les camps
+  text: à pied depuis Manantenina. Billets, guides et porteurs se prennent au bureau du parc, en espèces.
 facts:
-- label: "Combien de jours"
-  value: "2 à 4 nuits"
-- label: "Meilleure période"
-  value: "Août à mi-novembre"
-- label: "Guide"
-  value: "Obligatoire dans le parc"
+- label: Combien de jours
+  value: 2 à 4 nuits
+- label: Meilleure période
+  value: Août à mi-novembre
+- label: Guide
+  value: Obligatoire dans le parc
 related:
-- "destinations/sambava"
-- "destinations/masoala"
+- destinations/sambava
+- destinations/masoala
 faq:
-- q: "Faut-il aller jusqu'au sommet ?"
-  a: "Non. Les deux premiers camps offrent déjà la forêt, la faune et la vue sur les pics. Le sommet, à 2 132 mètres, demande au moins quatre jours aller-retour et s'adresse aux bons marcheurs."
-- q: "Peut-on payer par carte ?"
-  a: "Non. L'entrée, les guides et les porteurs se payent en espèces, en ariary, au bureau du parc à Manantenina. Retirez assez d'argent à Sambava avant de partir."
-- q: "Combien de nuits prévoir ?"
-  a: "Au moins deux nuits dans le parc, pour avoir le temps de chercher le propithèque soyeux, l'un des lémuriens les plus rares au monde. Le meilleur secteur pour le voir est autour du camp Marojejia."
-- q: "Les camps sont-ils confortables ?"
-  a: "Ils sont simples. Le camp Mantella a des cabanes avec des lits, mais il n'y a pas d'électricité. Chargez vos batteries à Sambava, et prévoyez une frontale et des piles de rechange."
-- q: "Les sentiers sont-ils difficiles ?"
-  a: "Ils sont raides et souvent glissants. Il faut quatre à cinq heures de marche pour atteindre le premier camp. Une bonne condition physique et de bonnes chaussures sont indispensables."
+- q: Faut-il aller jusqu'au sommet ?
+  a: Non. Les deux premiers camps offrent déjà la forêt, la faune et la vue sur les pics. Le sommet, à 2 132 mètres, demande au moins quatre jours aller-retour et s'adresse aux bons marcheurs.
+- q: Peut-on payer par carte ?
+  a: Non. L'entrée, les guides et les porteurs se payent en espèces, en ariary, au bureau du parc à Manantenina. Retirez assez d'argent à Sambava avant de partir.
+- q: Combien de nuits prévoir ?
+  a: Au moins deux nuits dans le parc, pour avoir le temps de chercher le propithèque soyeux, l'un des lémuriens les plus rares au monde. Le meilleur secteur pour le voir est autour du camp Marojejia.
+- q: Les camps sont-ils confortables ?
+  a: Ils sont simples. Le camp Mantella a des cabanes avec des lits, mais il n'y a pas d'électricité. Chargez vos batteries à Sambava, et prévoyez une frontale et des piles de rechange.
+- q: Les sentiers sont-ils difficiles ?
+  a: Ils sont raides et souvent glissants. Il faut quatre à cinq heures de marche pour atteindre le premier camp. Une bonne condition physique et de bonnes chaussures sont indispensables.
 sources:
-- name: "Marojejy.com : visiter le parc (Manantenina, camps)"
-  url: "https://marojejy.com/visiting"
-- name: "Marojejy.com : logistique (4 jours pour le sommet)"
-  url: "https://marojejy.com/logistics/"
+- name: 'Marojejy.com : visiter le parc (Manantenina, camps)'
+  url: https://marojejy.com/visiting
+- name: 'Marojejy.com : logistique (4 jours pour le sommet)'
+  url: https://marojejy.com/logistics/

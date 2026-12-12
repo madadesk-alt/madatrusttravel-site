@@ -1,81 +1,85 @@
 template: destination
-name: "Tsingy de Bemaraha"
-title: "Tsingy de Bemaraha : accès, saison, Grands et Petits Tsingy"
-description: "Guide pratique du parc national des Tsingy de Bemaraha : accès depuis Morondava, saison d'ouverture, circuits, gorges de la Manambolo."
+name: Tsingy de Bemaraha
+title: 'Tsingy de Bemaraha : accès, saison, Grands et Petits Tsingy'
+description: 'Guide pratique du parc national des Tsingy de Bemaraha : accès depuis Morondava, saison d''ouverture, circuits, gorges de la Manambolo.'
 favourite: true
-photo_note: "Photo réelle à fournir : passerelle au-dessus des Grands Tsingy"
+photo_note: 'Photo réelle à fournir : passerelle au-dessus des Grands Tsingy'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinations"
-    page: destinations
-  - name: "L'Ouest"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Les Tsingy au meilleur prix"
-
-verdict: "Une forêt de pics calcaires classée au patrimoine mondial de l'Unesco, que l'on parcourt par des passerelles, des échelles et des câbles. L'accès se mérite : une longue journée de piste depuis Morondava. Mais le paysage ne ressemble à rien d'autre. Prévoyez au moins deux nuits à Bekopaka, l'une pour les Grands Tsingy, l'autre pour les Petits. Le parc n'ouvre qu'en saison sèche, en général d'avril ou mai à novembre selon les pistes. Le circuit des Grands Tsingy demande un harnais, de bonnes chaussures et l'absence de vertige."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Les Tsingy au meilleur prix
+verdict: Une forêt de pics calcaires classée au patrimoine mondial de l'Unesco, que l'on parcourt par des passerelles, des échelles et des câbles. Il faut une longue journée de piste depuis Morondava pour y arriver. Prévoyez au moins deux nuits à Bekopaka, l'une pour les Grands Tsingy, l'autre pour les Petits. Le parc n'ouvre qu'en saison sèche, en général d'avril ou mai à novembre selon les pistes. Pour les Grands Tsingy, il faut un harnais, de bonnes chaussures et ne pas avoir le vertige.
 likes:
-  - "Les passerelles suspendues des Grands Tsingy"
-  - "La descente des gorges de la Manambolo en pirogue"
-  - "L'arrêt dans la forêt de Kirindy en chemin"
+- Les passerelles suspendues des Grands Tsingy
+- La descente des gorges de la Manambolo en pirogue
+- L'arrêt dans la forêt de Kirindy en chemin
 dislikes:
-  - "Une journée de piste à l'aller comme au retour"
-  - "Un accès impossible en saison des pluies"
-
+- Une journée de piste à l'aller comme au retour
+- Un accès impossible en saison des pluies
 sights:
-  - name: "Les Grands Tsingy"
-    must: true
-    text: "Le circuit le plus complet : cheminées de calcaire, passerelles et panoramas. Bonne condition physique demandée."
-  - name: "Les Petits Tsingy"
-    must: true
-    text: "Plus proches de Bekopaka et plus faciles, une bonne introduction."
-  - name: "Gorges de la Manambolo"
-    text: "Descente en pirogue entre les falaises, avec des grottes et des tombeaux."
-  - name: "Forêt de Kirindy"
-    text: "Sur la route de Morondava, l'un des meilleurs endroits pour observer le fossa."
-
+- name: Les Grands Tsingy
+  must: true
+  text: 'Le circuit le plus complet : cheminées de calcaire, passerelles et panoramas. Bonne condition physique demandée.'
+- name: Les Petits Tsingy
+  must: true
+  text: Plus proches de Bekopaka et plus faciles, pour commencer.
+- name: Gorges de la Manambolo
+  text: Descente en pirogue entre les falaises, avec des grottes et des tombeaux.
+- name: Forêt de Kirindy
+  text: Sur la route de Morondava, l'un des meilleurs endroits pour observer le fossa.
 tips:
-  - kind: bonplan
-    text: "Dormez au moins deux nuits à Bekopaka pour faire les Grands et les Petits Tsingy sans courir."
-  - kind: avoid
-    text: "Prévoir la visite trop tôt ou trop tard dans la saison : la piste peut être coupée par la pluie."
-
+- kind: bonplan
+  text: Dormez au moins deux nuits à Bekopaka pour faire les Grands et les Petits Tsingy sans courir.
+- kind: avoid
+  text: 'Prévoir la visite trop tôt ou trop tard dans la saison : la piste peut être coupée par la pluie.'
 calendar:
-  - label: "Accès au parc"
-    months: [0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0]
-calendar_note: "Ouvert seulement en saison sèche, en général de mai à mi-novembre : le parc ferme quand les pluies font monter la Manambolo. Idéal de juin à septembre."
-
+- label: Accès au parc
+  months:
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 1
+  - 0
+calendar_note: 'Ouvert seulement en saison sèche, en général de mai à mi-novembre : le parc ferme quand les pluies font monter la Manambolo. Idéal de juin à septembre.'
 getting_there:
-  - how: "Depuis Morondava"
-    text: "environ 200 km de piste en 4x4 jusqu'à Bekopaka, soit une longue journée de route avec traversées en bac. Comptez 7 à 8 heures selon l'état de la piste."
-  - how: "Depuis Tana"
-    text: "rejoindre d'abord Morondava, en vol intérieur ou par la route en deux jours."
-
+- how: Depuis Morondava
+  text: environ 200 km de piste en 4x4 jusqu'à Bekopaka, soit une longue journée de route avec traversées en bac. Comptez 7 à 8 heures selon l'état de la piste.
+- how: Depuis Tana
+  text: rejoindre d'abord Morondava, en vol intérieur ou par la route en deux jours.
 facts:
-  - label: "Combien de jours"
-    value: "4 à 5 jours aller-retour depuis Morondava"
-  - label: "Saison"
-    value: "Mai à octobre"
-  - label: "Niveau"
-    value: "Bonne condition physique pour les Grands Tsingy"
-  - label: "Guide"
-    value: "Obligatoire dans le parc"
-  - label: "Budget"
-    value: "Fourchette indicative : environ 90 à 170 € par jour et par personne sur place, à deux, 4x4 et carburant compris"
-
+- label: Combien de jours
+  value: 4 à 5 jours aller-retour depuis Morondava
+- label: Saison
+  value: Mai à octobre
+- label: Niveau
+  value: Bonne condition physique pour les Grands Tsingy
+- label: Guide
+  value: Obligatoire dans le parc
+- label: Budget
+  value: 'Fourchette indicative : environ 90 à 170 € par jour et par personne sur place, à deux, 4x4 et carburant compris'
 related:
-  - destinations/morondava
-  - preparer/meilleure-saison
-
+- destinations/morondava
+- preparer/meilleure-saison
 faq:
-  - q: "Peut-on visiter les Tsingy en avril ou en novembre ?"
-    a: "C'est parfois possible, mais risqué : tout dépend de l'état de la piste après les pluies. Le parc n'ouvre qu'en saison sèche, en général de mai à mi-novembre. Demandez l'avis de l'agence juste avant le départ."
-  - q: "Faut-il avoir le vertige pour faire les Grands Tsingy ?"
-    a: "Le circuit comporte des passerelles, des échelles et des passages équipés de câbles, avec un harnais. Il n'est pas technique, mais il est déconseillé en cas de fort vertige. Les Petits Tsingy sont une bonne alternative, plus faciles."
-  - q: "Combien de jours prévoir ?"
-    a: "Quatre à cinq jours aller-retour depuis Morondava. Dormez au moins deux nuits à Bekopaka : une journée pour les Grands Tsingy, une pour les Petits. La piste depuis Morondava prend sept à huit heures."
-  - q: "Quel budget prévoir ?"
-    a: "Comptez environ 90 à 170 € par jour et par personne sur place, à deux, 4x4 et carburant compris. Le 4x4 avec chauffeur représente l'essentiel du coût, à cause de la longueur des pistes."
-  - q: "Que faire d'autre autour des Tsingy ?"
-    a: "Descendre les gorges de la Manambolo en pirogue, entre les falaises, avec des grottes et des tombeaux. Et s'arrêter dans la forêt de Kirindy, sur la route de Morondava, l'un des meilleurs endroits pour voir le fossa."
+- q: Peut-on visiter les Tsingy en avril ou en novembre ?
+  a: 'C''est parfois possible, mais risqué : tout dépend de l''état de la piste après les pluies. Le parc n''ouvre qu''en saison sèche, en général de mai à mi-novembre. Demandez l''avis de l''agence juste avant le départ.'
+- q: Faut-il avoir le vertige pour faire les Grands Tsingy ?
+  a: Le circuit comporte des passerelles, des échelles et des passages équipés de câbles, avec un harnais. Il n'est pas technique, mais il est déconseillé en cas de fort vertige. Les Petits Tsingy sont une bonne alternative, plus faciles.
+- q: Combien de jours prévoir ?
+  a: Quatre à cinq jours aller-retour depuis Morondava, dont deux nuits à Bekopaka. La piste prend à elle seule sept à huit heures dans chaque sens.
+- q: Quel budget prévoir ?
+  a: Environ 90 à 170 € par jour et par personne sur place, à deux, 4x4 et carburant compris. Le 4x4 avec chauffeur pèse le plus lourd, car les pistes sont longues.
+- q: Que faire d'autre autour des Tsingy ?
+  a: La descente des gorges de la Manambolo en pirogue, entre falaises, grottes et tombeaux. Sur la route de Morondava, la forêt de Kirindy est l'un des meilleurs endroits pour voir le fossa.

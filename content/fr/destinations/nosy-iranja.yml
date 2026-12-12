@@ -1,65 +1,65 @@
-template: "destination"
-name: "Nosy Iranja"
-title: "Nosy Iranja : l'île aux tortues et son banc de sable | MadaTrust"
-description: "Guide pratique de Nosy Iranja : deux îlots reliés par un banc de sable, tortues marines, excursion en bateau depuis Nosy Be."
+template: destination
+name: Nosy Iranja
+title: 'Nosy Iranja : l''île aux tortues et son banc de sable | MadaTrust'
+description: 'Guide pratique de Nosy Iranja : deux îlots reliés par un banc de sable, tortues marines, excursion en bateau depuis Nosy Be.'
 favourite: false
-photo_note: "Photo réelle à fournir : banc de sable de Nosy Iranja"
+photo_note: 'Photo réelle à fournir : banc de sable de Nosy Iranja'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "Le Nord"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Nosy Iranja au meilleur prix"
-verdict: "Deux îlots au sud-ouest de Nosy Be, reliés à marée basse par un banc de sable de près de 2 km. Les tortues marines viennent y pondre. On y va pour la journée en bateau, pour marcher entre deux mers et nager dans une eau très claire. La plupart des visiteurs viennent pour la journée depuis Nosy Be, avec déjeuner sur la plage. Un lodge permet de dormir sur l'île, au calme une fois les bateaux repartis. La mer est la plus calme de mai à novembre."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Nosy Iranja au meilleur prix
+verdict: 'Deux îlots au sud-ouest de Nosy Be, reliés à marée basse par un banc de sable de près de 2 km, où les tortues marines viennent pondre. La plupart des visiteurs viennent en bateau pour la journée depuis Nosy Be : marche entre deux mers, baignade dans une eau très claire, déjeuner sur la plage. Un lodge permet de dormir sur l''île, au calme une fois les bateaux repartis. La mer est la plus calme de mai à novembre.'
 likes:
-- "La marche sur le banc de sable à marée basse"
-- "L'eau limpide pour nager et faire du snorkeling"
+- La marche sur le banc de sable à marée basse
+- L'eau limpide pour nager et faire du snorkeling
 dislikes:
-- "Une journée longue, avec beaucoup de bateau"
-- "Du monde aux heures de pointe en haute saison"
+- Une journée longue, avec beaucoup de bateau
+- Du monde aux heures de pointe en haute saison
 sights:
-- name: "Le banc de sable"
+- name: Le banc de sable
   must: true
-  text: "Il relie Nosy Iranja Be et Nosy Iranja Kely à marée basse. Surveillez la marée qui remonte."
-- name: "Le village et le phare"
-  text: "Un village de pêcheurs sur la grande île, et un vieux phare avec vue sur l'archipel."
-- name: "Les tortues"
-  text: "Tortues vertes et imbriquées viennent pondre sur les plages. Restez à distance des nids."
+  text: Il relie Nosy Iranja Be et Nosy Iranja Kely à marée basse. Surveillez la marée qui remonte.
+- name: Le village et le phare
+  text: Un village de pêcheurs sur la grande île, et un vieux phare avec vue sur l'archipel.
+- name: Les tortues
+  text: Tortues vertes et imbriquées viennent pondre sur les plages. Restez à distance des nids.
 tips:
-- kind: "bonplan"
-  text: "Choisissez une date où la marée basse tombe en milieu de journée pour profiter du banc de sable."
-- kind: "avoid"
-  text: "Monter dans un bateau sans gilets ou trop chargé, ou partir par mer forte."
+- kind: bonplan
+  text: Choisissez une date où la marée basse tombe en milieu de journée pour profiter du banc de sable.
+- kind: avoid
+  text: Monter dans un bateau sans gilets ou trop chargé, ou partir par mer forte.
 getting_there:
-- how: "Depuis Nosy Be"
-  text: "en bateau rapide depuis Ambatoloaka ou Hell-Ville, environ 1 heure à 1 h 30."
-- how: "Formule"
-  text: "excursion à la journée, ou une nuit dans le lodge de l'île."
+- how: Depuis Nosy Be
+  text: en bateau rapide depuis Ambatoloaka ou Hell-Ville, environ 1 heure à 1 h 30.
+- how: Formule
+  text: excursion à la journée, ou une nuit dans le lodge de l'île.
 facts:
-- label: "Combien de jours"
-  value: "Une journée, ou 1 nuit"
-- label: "Meilleure période"
-  value: "Mai à octobre"
-- label: "Excursion"
-  value: "Fourchette indicative : 50 à 200 € par personne selon le bateau"
+- label: Combien de jours
+  value: Une journée, ou 1 nuit
+- label: Meilleure période
+  value: Mai à octobre
+- label: Excursion
+  value: 'Fourchette indicative : 50 à 200 € par personne selon le bateau'
 related:
-- "destinations/nosy-be"
+- destinations/nosy-be
 faq:
-- q: "Peut-on dormir sur Nosy Iranja ?"
-  a: "Oui, l'île compte un lodge. La plupart des visiteurs viennent pour la journée depuis Nosy Be, avec déjeuner sur la plage. Dormir sur place permet de profiter du calme une fois les bateaux repartis."
-- q: "Voit-on les tortues pondre ?"
-  a: "Parfois, le soir, en saison de ponte. Pendant une excursion à la journée, c'est rare. Si vous en voyez, restez à distance des nids et éteignez votre lampe."
-- q: "Quand traverser le banc de sable ?"
-  a: "À marée basse. Choisissez une date où la marée basse tombe en milieu de journée pour en profiter. Surveillez la marée qui remonte : le banc de sable disparaît vite."
-- q: "Combien coûte l'excursion ?"
-  a: "Comptez environ 50 à 200 € par personne selon le bateau. Le trajet depuis Nosy Be prend une heure à une heure et demie en bateau rapide. Vérifiez qu'il y a des gilets pour tout le monde et que le bateau n'est pas trop chargé."
-- q: "Quelle est la meilleure période ?"
-  a: "De mai à octobre, quand la mer est la plus calme. Par mer forte, mieux vaut reporter la sortie que de partir dans de mauvaises conditions."
+- q: Peut-on dormir sur Nosy Iranja ?
+  a: Oui, l'île compte un lodge. Le soir, une fois les bateaux de la journée repartis, l'île est calme.
+- q: Voit-on les tortues pondre ?
+  a: Parfois, le soir, en saison de ponte. Pendant une excursion à la journée, c'est rare. Si vous en voyez, restez à distance des nids et éteignez votre lampe.
+- q: Quand traverser le banc de sable ?
+  a: 'À marée basse, de préférence quand elle tombe en milieu de journée. Surveillez la marée qui remonte : le banc de sable disparaît vite.'
+- q: Combien coûte l'excursion ?
+  a: Comptez environ 50 à 200 € par personne selon le bateau. Le trajet depuis Nosy Be prend une heure à une heure et demie en bateau rapide. Vérifiez qu'il y a des gilets pour tout le monde et que le bateau n'est pas trop chargé.
+- q: Quelle est la meilleure période ?
+  a: De mai à octobre, quand la mer est la plus calme. Par mer forte, reportez la sortie.
 sources:
-- name: "Routard : île de Nosy Iranja"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja"
-- name: "FairMoove : Nosy Iranja (durée, prix de l'excursion)"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja"
+- name: 'Routard : île de Nosy Iranja'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja
+- name: 'FairMoove : Nosy Iranja (durée, prix de l''excursion)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja

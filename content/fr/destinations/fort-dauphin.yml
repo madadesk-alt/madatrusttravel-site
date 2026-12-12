@@ -1,69 +1,69 @@
-template: "destination"
-name: "Fort-Dauphin"
-title: "Fort-Dauphin (Taolagnaro) : Lokaro, Nahampoana, Berenty"
-description: "Guide pratique de Fort-Dauphin : baie de Lokaro, réserves de Nahampoana et Berenty, parc d'Andohahela, accès en avion depuis Antananarivo."
+template: destination
+name: Fort-Dauphin
+title: 'Fort-Dauphin (Taolagnaro) : Lokaro, Nahampoana, Berenty'
+description: 'Guide pratique de Fort-Dauphin : baie de Lokaro, réserves de Nahampoana et Berenty, parc d''Andohahela, accès en avion depuis Antananarivo.'
 favourite: false
-photo_note: "Photo réelle à fournir : baie de Lokaro"
+photo_note: 'Photo réelle à fournir : baie de Lokaro'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "Le Sud"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Fort-Dauphin au meilleur prix"
-verdict: "Une ville du Sud-Est entre montagnes et océan, presque coupée du reste de l'île par de mauvaises routes. Vous y arrivez en avion. Autour, vous trouvez des plages sauvages, des forêts humides et, plus à l'ouest, les makis et les propithèques de Berenty. Prévoyez au moins trois jours sur place, vols compris, car les liaisons aériennes ne sont pas quotidiennes. Une partie de la région Anosy fait l'objet d'avertissements de sécurité : passez par une agence et vérifiez les consignes avant de partir."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Sud
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Fort-Dauphin au meilleur prix
+verdict: 'Une ville du Sud-Est entre montagnes et océan, presque coupée du reste de l''île par de mauvaises routes. Vous y arrivez en avion. Autour, vous trouvez des plages sauvages, des forêts humides et, plus à l''ouest, les makis et les propithèques de Berenty. Prévoyez au moins trois jours sur place, vols compris, car les liaisons aériennes ne sont pas quotidiennes. Une partie de la région Anosy fait l''objet d''avertissements de sécurité : passez par une agence et vérifiez les consignes avant de partir.'
 likes:
-- "La baie de Lokaro, en bateau ou en 4x4"
-- "Les makis et les propithèques de Berenty"
+- La baie de Lokaro, en bateau ou en 4x4
+- Les makis et les propithèques de Berenty
 dislikes:
-- "Des routes très mauvaises vers le reste du pays"
-- "Des vols parfois annulés ou décalés"
+- Des routes très mauvaises vers le reste du pays
+- Des vols parfois annulés ou décalés
 sights:
-- name: "La baie de Lokaro"
+- name: La baie de Lokaro
   must: true
-  text: "Plages, dunes et eaux turquoise au nord de la ville, rejointes en bateau ou en 4x4. Une journée complète, souvent avec déjeuner sur place."
-- name: "La réserve de Nahampoana"
-  text: "Près de la ville : lémuriens, caméléons, tortues et jardin botanique, sur des sentiers faciles."
-- name: "La réserve de Berenty"
+  text: Plages, dunes et eaux turquoise au nord de la ville, rejointes en bateau ou en 4x4. Une journée complète, souvent avec déjeuner sur place.
+- name: La réserve de Nahampoana
+  text: 'Près de la ville : lémuriens, caméléons, tortues et jardin botanique, sur des sentiers faciles.'
+- name: La réserve de Berenty
   must: true
-  text: "Réserve privée connue pour ses makis et ses propithèques qui se déplacent en sautant au sol. Elle se trouve à plusieurs heures de piste à l'ouest : prévoyez une nuit sur place."
-- name: "Le parc d'Andohahela"
-  text: "À 40 km au nord-ouest, forêt humide et forêt épineuse dans le même parc."
+  text: 'Réserve privée connue pour ses makis et ses propithèques qui se déplacent en sautant au sol. Elle se trouve à plusieurs heures de piste à l''ouest : prévoyez une nuit sur place.'
+- name: Le parc d'Andohahela
+  text: À 40 km au nord-ouest, forêt humide et forêt épineuse dans le même parc.
 tips:
-- kind: "bonplan"
-  text: "Gardez une journée libre avant votre vol retour, au cas où il serait décalé."
-- kind: "avoid"
-  text: "Prévoir d'arriver par la route depuis Tuléar sans 4x4 ni marge de temps."
+- kind: bonplan
+  text: Gardez une journée libre avant votre vol retour, au cas où il serait décalé.
+- kind: avoid
+  text: Prévoir d'arriver par la route depuis Tuléar sans 4x4 ni marge de temps.
 getting_there:
-- how: "En avion"
-  text: "vols depuis Antananarivo, environ 2 heures, et liaisons depuis Tuléar."
-- how: "Par la route"
-  text: "les pistes vers Tuléar et le reste du pays sont longues et en mauvais état."
+- how: En avion
+  text: vols depuis Antananarivo, environ 2 heures, et liaisons depuis Tuléar.
+- how: Par la route
+  text: les pistes vers Tuléar et le reste du pays sont longues et en mauvais état.
 facts:
-- label: "Combien de jours"
-  value: "3 à 4 nuits avec Berenty"
-- label: "Meilleure période"
-  value: "Hors saison des cyclones (janvier à mars)"
-- label: "Accès"
-  value: "En avion"
+- label: Combien de jours
+  value: 3 à 4 nuits avec Berenty
+- label: Meilleure période
+  value: Hors saison des cyclones (janvier à mars)
+- label: Accès
+  value: En avion
 related:
-- "destinations/tulear-ifaty"
-- "destinations/isalo"
+- destinations/tulear-ifaty
+- destinations/isalo
 faq:
-- q: "Berenty se visite-t-il en une journée ?"
-  a: "C'est long : la piste prend plusieurs heures dans chaque sens. Une nuit dans la réserve vous laisse le temps de voir les lémuriens le soir et le matin, quand ils sont les plus actifs. C'est aussi plus reposant."
-- q: "Fort-Dauphin se combine-t-il avec la RN7 ?"
-  a: "Oui, en avion. Par exemple, vous descendez la RN7 jusqu'à Tuléar, puis vous prenez un vol vers Fort-Dauphin. La route entre les deux existe, mais elle est longue et en mauvais état : elle demande un 4x4 et beaucoup de marge."
-- q: "Combien de jours prévoir ?"
-  a: "Au moins trois nuits sur place, vols compris, quatre avec Berenty. Les liaisons aériennes ne sont pas quotidiennes. Gardez une journée libre avant votre vol retour, au cas où il serait décalé."
-- q: "La région est-elle sûre ?"
-  a: "Une partie de la région Anosy fait l'objet d'avertissements de sécurité. Passez par une agence pour vos déplacements hors de la ville, et vérifiez les consignes en vigueur avant de partir. En ville et vers Lokaro, les sorties se font en général sans difficulté avec un guide."
-- q: "Que faire autour de Fort-Dauphin ?"
-  a: "La baie de Lokaro, avec ses plages et ses eaux turquoise, pour une journée complète. La réserve de Nahampoana, près de la ville, pour une balade facile. Le parc d'Andohahela, qui réunit forêt humide et forêt épineuse. Et Berenty, pour les makis et les propithèques."
+- q: Berenty se visite-t-il en une journée ?
+  a: 'C''est long : la piste prend plusieurs heures dans chaque sens. Une nuit dans la réserve vous laisse le temps de voir les lémuriens le soir et le matin, quand ils sont les plus actifs.'
+- q: Fort-Dauphin se combine-t-il avec la RN7 ?
+  a: 'Oui, en avion. Par exemple, vous descendez la RN7 jusqu''à Tuléar, puis vous prenez un vol vers Fort-Dauphin. La route entre les deux existe, mais elle est longue et en mauvais état : elle demande un 4x4 et beaucoup de marge.'
+- q: Combien de jours prévoir ?
+  a: Au moins trois nuits sur place, vols compris, quatre avec Berenty, car les liaisons aériennes ne sont pas quotidiennes.
+- q: La région est-elle sûre ?
+  a: Une partie de la région Anosy fait l'objet d'avertissements de sécurité. Passez par une agence pour vos déplacements hors de la ville, et vérifiez les consignes en vigueur avant de partir. En ville et vers Lokaro, les sorties se font en général sans difficulté avec un guide.
+- q: Que faire autour de Fort-Dauphin ?
+  a: La baie de Lokaro, avec ses plages et ses eaux turquoise, pour une journée complète. La réserve de Nahampoana, près de la ville, pour une balade facile. Le parc d'Andohahela, qui réunit forêt humide et forêt épineuse. Et Berenty, pour les makis et les propithèques.
 sources:
-- name: "Madagascar Airlines : Taolagnaro (vols, Berenty, Nahampoana)"
-  url: "https://madagascarairlines.com/en/our-destinations/discover-our-madagascar-destinations/taolagnaro-fort-dauphin"
-- name: "Wikipedia : Fort-Dauphin (Andohahela à 40 km)"
-  url: "https://en.wikipedia.org/wiki/Tolanaro"
+- name: 'Madagascar Airlines : Taolagnaro (vols, Berenty, Nahampoana)'
+  url: https://madagascarairlines.com/en/our-destinations/discover-our-madagascar-destinations/taolagnaro-fort-dauphin
+- name: 'Wikipedia : Fort-Dauphin (Andohahela à 40 km)'
+  url: https://en.wikipedia.org/wiki/Tolanaro

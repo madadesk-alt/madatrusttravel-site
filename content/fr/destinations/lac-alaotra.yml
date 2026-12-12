@@ -1,66 +1,66 @@
-template: "destination"
-name: "Lac Alaotra"
-title: "Lac Alaotra : le bandro, les rizières et les pirogues | MadaTrust"
-description: "Guide pratique du lac Alaotra : plus grand lac de Madagascar, hapalémur bandro, balades en pirogue dans les roseaux, accès par Ambatondrazaka."
+template: destination
+name: Lac Alaotra
+title: 'Lac Alaotra : le bandro, les rizières et les pirogues | MadaTrust'
+description: 'Guide pratique du lac Alaotra : plus grand lac de Madagascar, hapalémur bandro, balades en pirogue dans les roseaux, accès par Ambatondrazaka.'
 favourite: false
-photo_note: "Photo réelle à fournir : pirogue dans les roseaux du lac Alaotra"
+photo_note: 'Photo réelle à fournir : pirogue dans les roseaux du lac Alaotra'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "L'Est"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Le lac Alaotra au meilleur prix"
-verdict: "Le plus grand lac de Madagascar, entouré de rizières, au nord-est de Tana. Ses marais abritent le bandro, un lémurien qu'on ne trouve nulle part ailleurs. On le cherche en pirogue, entre les roseaux, avec des pêcheurs du lac. Une destination hors des circuits classiques. La région vit du riz et de la pêche : on y voit peu de touristes. Les hébergements sont simples, autour d'Ambatondrazaka et d'Andreba. Le voyage se combine bien avec Andasibe, sur la même route."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Le lac Alaotra au meilleur prix
+verdict: Le plus grand lac de Madagascar, entouré de rizières, au nord-est de Tana. Ses marais abritent le bandro, un lémurien qu'on ne trouve nulle part ailleurs, que l'on cherche en pirogue entre les roseaux avec des pêcheurs du lac. La région vit du riz et de la pêche et voit peu de touristes. Les hébergements sont simples, autour d'Ambatondrazaka et d'Andreba. Andasibe est sur la même route, ce qui permet de combiner les deux.
 likes:
-- "La pirogue dans les roseaux au lever du jour"
-- "Un lémurien qui n'existe qu'ici"
+- La pirogue dans les roseaux au lever du jour
+- Un lémurien qui n'existe qu'ici
 dislikes:
-- "Une longue route depuis Tana"
-- "Peu d'hébergements, très simples"
+- Une longue route depuis Tana
+- Peu d'hébergements, très simples
 sights:
-- name: "Le parc Bandro"
+- name: Le parc Bandro
   must: true
-  text: "Près d'Andreba, des marais protégés où vit le bandro. Un camp simple accueille les visiteurs."
-- name: "La pirogue sur le lac"
-  text: "Le lac est peu profond. Les pêcheurs vous guident entre roseaux, nénuphars et oiseaux d'eau."
-- name: "Ambatondrazaka"
-  text: "La ville principale, avec son marché de poissons et de produits du riz."
+  text: Près d'Andreba, des marais protégés où vit le bandro. Un camp simple accueille les visiteurs.
+- name: La pirogue sur le lac
+  text: Le lac est peu profond. Les pêcheurs vous guident entre roseaux, nénuphars et oiseaux d'eau.
+- name: Ambatondrazaka
+  text: La ville principale, avec son marché de poissons et de produits du riz.
 tips:
-- kind: "bonplan"
-  text: "Sortez en pirogue tôt le matin : les bandros sont actifs et la lumière est belle."
-- kind: "avoid"
-  text: "Y aller en pleine saison des pluies : les pistes autour du lac deviennent difficiles."
+- kind: bonplan
+  text: Sortez en pirogue tôt le matin, quand les bandros sont actifs.
+- kind: avoid
+  text: 'Y aller en pleine saison des pluies : les pistes autour du lac deviennent difficiles.'
 getting_there:
-- how: "Depuis Antananarivo"
-  text: "par la RN2 jusqu'à Moramanga, puis la RN44 vers le nord, environ 160 km de plus jusqu'à Ambatondrazaka."
-- how: "Vers le parc Bandro"
-  text: "environ 45 minutes de route depuis Ambatondrazaka."
+- how: Depuis Antananarivo
+  text: par la RN2 jusqu'à Moramanga, puis la RN44 vers le nord, environ 160 km de plus jusqu'à Ambatondrazaka.
+- how: Vers le parc Bandro
+  text: environ 45 minutes de route depuis Ambatondrazaka.
 facts:
-- label: "Combien de jours"
-  value: "2 nuits"
-- label: "Meilleure période"
-  value: "Mai à novembre"
-- label: "Statut"
-  value: "Zone humide d'importance internationale (Ramsar)"
+- label: Combien de jours
+  value: 2 nuits
+- label: Meilleure période
+  value: Mai à novembre
+- label: Statut
+  value: Zone humide d'importance internationale (Ramsar)
 related:
-- "destinations/andasibe"
-- "destinations/tamatave"
+- destinations/andasibe
+- destinations/tamatave
 faq:
-- q: "Qu'est-ce que le bandro ?"
-  a: "Un petit hapalémur gris qui vit dans les roseaux du lac Alaotra, et nulle part ailleurs. C'est la seule espèce de lémurien qui vit dans un marais. On le cherche en pirogue, entre les roseaux, avec des pêcheurs du lac."
-- q: "Peut-on combiner avec Andasibe ?"
-  a: "Oui, les deux sont sur la route de Moramanga. Comptez une journée de route entre Andasibe et le lac. C'est une belle façon de prolonger un séjour dans l'Est, loin des circuits classiques."
-- q: "Combien de nuits prévoir ?"
-  a: "Deux nuits. Vous avez le temps d'une sortie en pirogue tôt le matin, quand les bandros sont actifs, et d'une visite d'Ambatondrazaka et de son marché."
-- q: "Les hébergements sont-ils confortables ?"
-  a: "Ils sont simples, autour d'Ambatondrazaka et d'Andreba. Un camp accueille les visiteurs près du parc Bandro. La région voit peu de touristes : l'accueil est simple et chaleureux, le confort basique."
-- q: "Quand y aller ?"
-  a: "De mai à novembre. En pleine saison des pluies, les pistes autour du lac deviennent difficiles. La sortie en pirogue est plus belle tôt le matin, avec une lumière douce sur les roseaux."
+- q: Qu'est-ce que le bandro ?
+  a: Un petit hapalémur gris qui vit dans les roseaux du lac Alaotra, et nulle part ailleurs. C'est le seul lémurien qui vive dans un marais.
+- q: Peut-on combiner avec Andasibe ?
+  a: Oui, les deux sont sur la route de Moramanga. Comptez une journée de route entre Andasibe et le lac.
+- q: Combien de nuits prévoir ?
+  a: 'Deux nuits : une sortie en pirogue au petit matin, puis une visite d''Ambatondrazaka et de son marché.'
+- q: Les hébergements sont-ils confortables ?
+  a: Simples, autour d'Ambatondrazaka et d'Andreba, avec un camp près du parc Bandro. Le confort reste basique.
+- q: Quand y aller ?
+  a: De mai à novembre. Pendant les grosses pluies, les pistes autour du lac deviennent difficiles.
 sources:
-- name: "Routard : Ambatondrazaka et le lac Alaotra"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka"
-- name: "Ramsar : le lac Alaotra"
-  url: "https://rsis.ramsar.org/ris/1312"
+- name: 'Routard : Ambatondrazaka et le lac Alaotra'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka
+- name: 'Ramsar : le lac Alaotra'
+  url: https://rsis.ramsar.org/ris/1312

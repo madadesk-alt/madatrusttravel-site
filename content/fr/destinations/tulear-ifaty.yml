@@ -1,72 +1,72 @@
-template: "destination"
-name: "Tuléar et Ifaty"
-title: "Tuléar et Ifaty : forêt épineuse, lagon et Anakao | MadaTrust"
-description: "Guide pratique de Tuléar et Ifaty : forêt épineuse de Reniala, lagon, plongée, excursion à Anakao et Nosy Ve, au bout de la RN7."
+template: destination
+name: Tuléar et Ifaty
+title: 'Tuléar et Ifaty : forêt épineuse, lagon et Anakao | MadaTrust'
+description: 'Guide pratique de Tuléar et Ifaty : forêt épineuse de Reniala, lagon, plongée, excursion à Anakao et Nosy Ve, au bout de la RN7.'
 favourite: false
-photo_note: "Photo réelle à fournir : baobabs de la forêt épineuse de Reniala"
+photo_note: 'Photo réelle à fournir : baobabs de la forêt épineuse de Reniala'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "Le Sud"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Tuléar et Ifaty au meilleur prix"
-verdict: "La RN7 s'arrête à Tuléar, au bord du canal du Mozambique. La plupart des voyageurs filent vers Ifaty, à une demi-heure au nord, pour la plage, le lagon et la forêt épineuse. Vous finissez là un voyage sur la RN7, au soleil. Deux à trois nuits suffisent à Ifaty pour le lagon et la forêt de Reniala. Si vous voulez plus de calme, poursuivez en bateau vers Anakao. La ville de Tuléar sert surtout d'étape, avec son aéroport et ses vols vers Tana."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Sud
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Tuléar et Ifaty au meilleur prix
+verdict: La RN7 s'arrête à Tuléar, au bord du canal du Mozambique. La plupart des voyageurs filent vers Ifaty, à une demi-heure au nord, pour la plage, le lagon et la forêt épineuse. Deux à trois nuits y suffisent pour le lagon et la forêt de Reniala. Pour plus de calme, poursuivez en bateau vers Anakao. Tuléar sert surtout d'étape, avec son aéroport et ses vols vers Tana.
 likes:
-- "Les baobabs et les plantes épineuses de Reniala"
-- "Le snorkeling dans le lagon"
-- "Un climat sec"
+- Les baobabs et les plantes épineuses de Reniala
+- Le snorkeling dans le lagon
+- Un climat sec
 dislikes:
-- "Tuléar elle-même, peu agréable à visiter"
-- "Une forêt épineuse menacée et réduite à quelques parcelles"
+- Tuléar elle-même, peu agréable à visiter
+- Une forêt épineuse menacée et réduite à quelques parcelles
 sights:
-- name: "La réserve de Reniala"
+- name: La réserve de Reniala
   must: true
-  text: "Forêt épineuse protégée près d'Ifaty, avec de très vieux baobabs. Deux circuits, d'environ une heure et de près de deux heures. Tôt le matin, vous y voyez des oiseaux rares."
-- name: "Le lagon d'Ifaty"
-  text: "Récif proche de la plage, snorkeling, plongée et sorties en pirogue avec les pêcheurs vezo."
-- name: "Anakao et Nosy Ve"
+  text: Forêt épineuse protégée près d'Ifaty, avec de très vieux baobabs. Deux circuits, d'environ une heure et de près de deux heures. Tôt le matin, vous y voyez des oiseaux rares.
+- name: Le lagon d'Ifaty
+  text: Récif proche de la plage, snorkeling, plongée et sorties en pirogue avec les pêcheurs vezo.
+- name: Anakao et Nosy Ve
   must: true
-  text: "Village de pêcheurs vezo à une cinquantaine de kilomètres au sud de Tuléar, rejoint en bateau. En face, l'îlot de Nosy Ve abrite des colonies d'oiseaux marins."
+  text: Village de pêcheurs vezo à une cinquantaine de kilomètres au sud de Tuléar, rejoint en bateau. En face, l'îlot de Nosy Ve abrite des colonies d'oiseaux marins.
 tips:
-- kind: "bonplan"
-  text: "Visitez Reniala au lever du jour : il fait frais et les oiseaux sont actifs."
-- kind: "avoid"
-  text: "Prévoir Anakao par la route : la piste est mauvaise, le bateau va plus vite."
+- kind: bonplan
+  text: 'Visitez Reniala au lever du jour : il fait frais et les oiseaux sont actifs.'
+- kind: avoid
+  text: 'Prévoir Anakao par la route : la piste est mauvaise, le bateau va plus vite.'
 getting_there:
-- how: "Depuis l'Isalo"
-  text: "par la RN7 vers le sud, environ 240 km et 5 à 6 heures de route jusqu'à Tuléar."
-- how: "De Tuléar à Ifaty"
-  text: "27 km de route goudronnée vers le nord, une demi-heure."
-- how: "En avion"
-  text: "vols depuis Antananarivo vers Tuléar."
+- how: Depuis l'Isalo
+  text: par la RN7 vers le sud, environ 240 km et 5 à 6 heures de route jusqu'à Tuléar.
+- how: De Tuléar à Ifaty
+  text: 27 km de route goudronnée vers le nord, une demi-heure.
+- how: En avion
+  text: vols depuis Antananarivo vers Tuléar.
 facts:
-- label: "Combien de jours"
-  value: "2 à 3 nuits"
-- label: "Meilleure période"
-  value: "Avril à novembre ; climat sec toute l'année"
-- label: "Pour qui"
-  value: "Fin de voyage sur la RN7, plage et nature"
+- label: Combien de jours
+  value: 2 à 3 nuits
+- label: Meilleure période
+  value: Avril à novembre ; climat sec toute l'année
+- label: Pour qui
+  value: Fin de voyage sur la RN7, plage et nature
 related:
-- "destinations/isalo"
-- "itineraires/10-jours"
+- destinations/isalo
+- itineraires/10-jours
 faq:
-- q: "Ifaty ou Anakao ?"
-  a: "Ifaty se rejoint en voiture, en une demi-heure depuis Tuléar, et propose plus d'hôtels. Anakao, accessible en bateau, est plus calme et plus isolée. Si vous voulez finir la RN7 loin de tout, choisissez Anakao."
-- q: "Combien de temps pour Reniala ?"
-  a: "Une à deux heures selon le circuit choisi, avec un guide de la réserve. Allez-y au lever du jour : il fait frais et les oiseaux rares sont les plus actifs. Les très vieux baobabs de la forêt épineuse valent à eux seuls la visite."
-- q: "Combien de nuits prévoir à Ifaty ?"
-  a: "Deux à trois nuits pour le lagon, une sortie en pirogue avec les pêcheurs vezo et la forêt de Reniala. C'est une bonne fin de voyage après la route."
-- q: "Faut-il dormir à Tuléar ?"
-  a: "Pas forcément. La ville sert surtout d'étape, avec son aéroport et ses vols vers Tana. La plupart des voyageurs filent directement vers Ifaty, ou prennent le bateau pour Anakao."
-- q: "Quel temps fait-il ?"
-  a: "Sec toute l'année, avec la meilleure période d'avril à novembre. Il fait chaud : prévoyez chapeau et crème solaire pour les sorties sur le lagon."
+- q: Ifaty ou Anakao ?
+  a: Ifaty se rejoint en voiture, en une demi-heure depuis Tuléar, et propose plus d'hôtels. Anakao, accessible en bateau, est plus calme et plus isolée. Si vous voulez finir la RN7 loin de tout, choisissez Anakao.
+- q: Combien de temps pour Reniala ?
+  a: Une à deux heures selon le circuit, avec un guide de la réserve. Au lever du jour, il fait frais et les oiseaux rares sont les plus actifs. La forêt épineuse compte aussi de très vieux baobabs.
+- q: Combien de nuits prévoir à Ifaty ?
+  a: Deux à trois nuits pour le lagon, une sortie en pirogue avec les pêcheurs vezo et la forêt de Reniala.
+- q: Faut-il dormir à Tuléar ?
+  a: 'Pas forcément : la ville sert surtout d''étape, pour son aéroport. La plupart des voyageurs filent vers Ifaty ou prennent le bateau pour Anakao.'
+- q: Quel temps fait-il ?
+  a: 'Sec toute l''année, avec la meilleure période d''avril à novembre. Il fait chaud : prévoyez chapeau et crème solaire pour les sorties sur le lagon.'
 sources:
-- name: "Lonely Planet : réserve de Reniala (circuits)"
-  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404"
-- name: "Audley Travel : Anakao"
-  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
-- name: "Road Trip Africa : Tuléar, Ifaty (distances)"
-  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"
+- name: 'Lonely Planet : réserve de Reniala (circuits)'
+  url: https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404
+- name: 'Audley Travel : Anakao'
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao
+- name: 'Road Trip Africa : Tuléar, Ifaty (distances)'
+  url: https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/
