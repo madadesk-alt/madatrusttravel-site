@@ -1,0 +1,75 @@
+template: article
+name: Sailing
+title: 'Sailing in Madagascar: where to go and on which boat'
+description: 'Sailing in Madagascar: winds and season around Nosy Be, yacht or catamaran charter, the dhows of Belo-sur-Mer and the sailing pirogues of the Vezo fishermen.'
+kicker: Plan your trip
+breadcrumb:
+  - name: Madagascar
+    page: index
+  - name: Plan
+    page: preparer
+intro: 'Around Nosy Be, the sea stays flat and the wind moderate: good ground for sailing a catamaran or a yacht. On the west coast, sails are still working tools, on the coastal dhows and the outrigger pirogues of the Vezo fishermen. You can take the helm yourself, or go on board with people who make their living at sea.'
+facts_title: Key points
+facts:
+  - label: Main area
+    value: Nosy Be and its archipelagos
+  - label: Wind
+    value: 6 to 8 knots on average, rarely over 15
+  - label: Best season
+    value: May to October
+  - label: Cyclone risk
+    value: November to mid-May
+  - label: Water
+    value: 26 to 29 °C all year
+sections:
+  - heading: Sailing around Nosy Be
+    photo: destinations/nosy-sakatia
+    caption: Nosy Sakatia seen from the sea, west of Nosy Be.
+    paragraphs:
+      - The waters of Nosy Be are well sheltered from swell, except during tropical storms. The prevailing wind is light, 6 to 8 knots on average and rarely over 15, from the north-east or the west-south-west. In the afternoon, the sea breeze gives some fine sailing hours.
+      - The most favourable season runs from May to October. August and September are the coolest months, January the wettest. From November to mid-May, the cyclone risk is high.
+      - A typical week leaves Nosy Be for Nosy Tanikely, Russian Bay and Nosy Iranja, then heads on to the Radama islands, with anchorages that are often deserted.
+  - heading: Chartering a yacht, with or without a skipper
+    paragraphs:
+      - 'Nosy Be charter companies mainly offer cruising catamarans of 38 to 47 feet. Most leave with a skipper, often with a cook too. A few boats are available bareboat: you then need a licence and real experience as a skipper.'
+      - 'Sailing on your own here calls for caution. The charts of the region are inaccurate: one crew found up to a mile and a half of difference between their GPS position and the charts. Anchorages have no services, so fill up with water and diesel before you leave.'
+      - For an organised cruise with cabins and meals, see our guide "Sailing cruise".
+  - heading: Dhows, the working sailboats
+    photo: destinations/kirindy-mitea
+    caption: A finished dhow at anchor in Belo-sur-Mer.
+    paragraphs:
+      - Boutres are wooden sailboats with a lateen sail, close to Arab dhows. They still carry goods along the coast, and you pass dozens of them near Hell-Ville, in Nosy Be.
+      - 'Belo-sur-Mer, south of Morondava, is the historic centre of their construction: the hulls are built of wood, right on the beach.'
+      - 'Travelling on a dhow as a passenger is nothing like a cruise: departures depend on cargo and wind, with no fixed timetable. Keep the idea for a trip where you have time to spare.'
+  - heading: The Vezo sailing pirogue
+    photo: destinations/tulear-ifaty
+    caption: A fishermen's pirogue in the Ifaty lagoon.
+    paragraphs:
+      - On the south-west coast, Vezo fishermen sail lakana, outrigger pirogues carved from wood and often rigged with a sail. With no engine or instruments, they read the wind and the colour of the water.
+      - 'In Anakao and Ifaty, local initiatives take travellers out to sea with them: you learn to paddle, raise the sail and follow the lagoon. Agree the price with the boatman before leaving, and bring water and a hat.'
+tips:
+  - kind: bonplan
+    text: If you have never sailed in the tropics, start with a day on a skippered catamaran before chartering a boat for a week.
+  - kind: avoid
+    text: Sailing without a skipper between November and mid-May, or without watching the cyclone forecasts closely.
+faq:
+  - q: What is the best season for sailing in Madagascar?
+    a: May to October around Nosy Be. From November to mid-May, the cyclone risk is high.
+  - q: Can I charter a yacht without a skipper in Nosy Be?
+    a: Yes, a few catamarans are available bareboat, with a licence and skipper experience. Most leave with a skipper.
+  - q: Is the wind strong around Nosy Be?
+    a: 'Rather light: 6 to 8 knots on average, rarely over 15, with a sea breeze in the afternoon.'
+  - q: Can I sail on a Vezo pirogue?
+    a: Yes, in Anakao or Ifaty, fishermen take travellers out on sailing pirogues. Agree the price before you leave.
+sources:
+  - name: 'Multihulls World: Madagascar, discover the last sailing paradise'
+    url: https://www.multihulls-world.com/destinations-charter/indian-ocean/-madagascar-discover-the-last-sailing-paradise
+  - name: 'Cruising World: Sailing Madagascar, Land of Crescent Sails'
+    url: https://www.cruisingworld.com/destinations/sailing-madagascar-land-crescent-sails/
+  - name: 'Le Figaro Nautisme: meeting the Vezo fishermen of Madagascar (in French)'
+    url: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-04-29/77554-a-la-rencontre-des-pecheurs-vezo-de-madagascar
+related:
+  - preparer/croisiere-voilier
+  - preparer/kitesurf-surf
+  - destinations/kirindy-mitea
+  - destinations/anakao
