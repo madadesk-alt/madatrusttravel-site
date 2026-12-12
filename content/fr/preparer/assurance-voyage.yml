@@ -1,0 +1,71 @@
+template: article
+name: Assurance voyage
+title: 'Assurance voyage pour Madagascar : ce qu''elle doit vraiment couvrir'
+description: Pourquoi une assurance voyage est indispensable à Madagascar, ce qu'elle doit couvrir (soins, évacuation, activités) et les pièges à vérifier avant de partir.
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+intro: À Madagascar, les hôpitaux bien équipés sont rares hors des grandes villes, et un problème de santé sérieux se soigne souvent ailleurs, à La Réunion, à Maurice ou en Afrique du Sud. Une évacuation sanitaire coûte très cher. C'est pour cela que les ministères des Affaires étrangères jugent l'assurance voyage indispensable pour ce pays.
+warning: Nous ne vendons pas d'assurance et ne recommandons aucun assureur. Ce guide vous aide à poser les bonnes questions.
+facts_title: L'essentiel
+facts:
+- label: Indispensable
+  value: Soins médicaux et évacuation sanitaire
+- label: Évacuation vers
+  value: La Réunion, Maurice, l'Afrique du Sud ou l'Europe
+- label: À vérifier
+  value: Plafonds, activités couvertes, durée du séjour
+- label: À garder sur soi
+  value: Numéro de contrat et numéro d'assistance
+sections:
+- heading: Pourquoi c'est indispensable ici
+  paragraphs:
+  - Les cliniques d'Antananarivo offrent les soins les plus complets du pays. Pour un cas grave, une évacuation vers La Réunion ou Maurice est souvent nécessaire, parfois plus loin. Sans assurance, un avion médicalisé peut coûter plusieurs dizaines de milliers d'euros.
+  - Le ministère belge des Affaires étrangères, par exemple, juge indispensable une assurance avec une couverture suffisante des soins médicaux et des frais d'évacuation.
+- heading: Ce que le contrat doit couvrir
+  paragraphs:
+  - 'Lisez les conditions avant de payer. Les points qui comptent le plus à Madagascar :'
+  bullets:
+  - Les frais médicaux sur place, avec un plafond élevé
+  - L'évacuation sanitaire et le rapatriement
+  - 'Les activités prévues : plongée, randonnée, kitesurf, moto'
+  - Toute la durée du séjour, sans trou entre deux contrats
+  - Si possible, l'annulation et l'interruption du voyage
+- heading: Carte bancaire ou contrat à part ?
+  paragraphs:
+  - Certaines cartes bancaires incluent une assistance, mais souvent avec des plafonds bas, une durée limitée et à condition d'avoir payé le voyage avec la carte. Appelez votre banque et demandez les montants précis pour les frais médicaux et l'évacuation. Si les chiffres sont faibles, un contrat dédié reste plus sûr.
+- heading: Sur place, avoir les bons réflexes
+  paragraphs:
+  - 'En cas de problème, appelez d''abord le numéro d''assistance : c''est lui qui organise et paie l''évacuation. Gardez toutes les factures et ordonnances pour le remboursement.'
+  bullets:
+  - Notez le numéro d'assistance dans votre téléphone et sur papier
+  - Gardez une copie du contrat hors ligne
+  - Donnez le numéro à votre chauffeur-guide
+  - Ajoutez vos traitements habituels à votre trousse
+tips:
+- kind: bonplan
+  text: 'Avant de signer, posez une question précise à l''assureur : « Couvrez-vous une évacuation depuis un parc isolé de Madagascar vers La Réunion ? » La réponse dit beaucoup sur le contrat.'
+- kind: avoid
+  text: Partir en comptant sur une carte bancaire sans connaître ses plafonds. Pour une évacuation, ils sont souvent trop bas.
+faq:
+- q: L'assurance voyage est-elle obligatoire pour Madagascar ?
+  a: Les ministères des Affaires étrangères la jugent indispensable, en particulier pour les soins médicaux et l'évacuation sanitaire. Vérifiez aussi les conditions du visa au moment de votre départ.
+- q: Où est-on évacué en cas de problème grave ?
+  a: Souvent vers La Réunion ou Maurice, parfois vers l'Afrique du Sud ou l'Europe. C'est l'assisteur qui décide et organise le transport.
+- q: Ma carte bancaire suffit-elle ?
+  a: Parfois, mais les plafonds sont souvent bas et la couverture limitée dans le temps. Demandez les montants exacts à votre banque avant de partir.
+- q: Que faire en cas d'urgence sur place ?
+  a: Appelez d'abord le numéro d'assistance de votre contrat. Il organise les soins et l'évacuation. Gardez toutes les factures et ordonnances.
+sources:
+- name: 'Diplomatie belge : santé et hygiène à Madagascar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/sante-et-hygiene-madagascar
+- name: 'April International : l''assurance santé à Madagascar'
+  url: https://www.april-international.com/fr/destinations/afrique/lassurance-sante-a-madagascar
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/papiers-sur-soi
+- preparer/visa
