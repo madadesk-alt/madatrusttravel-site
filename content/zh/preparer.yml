@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "八十五篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "八十六篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -264,3 +264,6 @@ items:
 - name: "公共假日与营业时间"
   page: preparer/jours-feries
   text: "6月26日、公共假日以及银行和商店的营业时间。"
+- name: "旅行保险"
+  page: preparer/assurance-voyage
+  text: "应涵盖的内容:医疗、转运、活动。"
