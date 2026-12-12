@@ -1,86 +1,81 @@
 template: article
-name: "Lemuren"
-title: "Die Lemuren Madagaskars: Arten, beste Orte und Regeln für die Beobachtung"
-description: "Indri, Sifaka, Katta, Fingertier, Mausmaki: die wichtigsten Lemuren, ihre Geschichte, die besten Parks zur Beobachtung, die beste Jahreszeit und die Regeln, um sie nicht zu stören."
-kicker: "Tier- und Pflanzenwelt"
+name: Lemuren
+title: 'Die Lemuren Madagaskars: Arten, beste Orte und Regeln für die Beobachtung'
+description: 'Indri, Sifaka, Katta, Fingertier, Mausmaki: die wichtigsten Lemuren, ihre Geschichte, die besten Parks zur Beobachtung, die beste Jahreszeit und die Regeln, um sie nicht zu stören.'
+kicker: Tier- und Pflanzenwelt
 breadcrumb:
-  - name: "Madagaskar"
-    page: index
-  - name: "Tier- und Pflanzenwelt"
-intro: "Lemuren leben nur auf Madagaskar. Bekannt sind über hundert Arten, vom Mausmaki, der in eine Handfläche passt, bis zum Indri, der im Morgengrauen in den Wäldern des Ostens singt. Laut IUCN sind 94 % von ihnen vom Aussterben bedroht. Für viele Reisende ist es der Höhepunkt der Reise, sie in freier Natur zu erleben, ob man frühmorgens den Indri hört oder einen Sifaka in seitlichen Sprüngen über eine Lichtung hüpfen sieht."
-facts_title: "Das Wichtigste"
+- name: Madagaskar
+  page: index
+- name: Tier- und Pflanzenwelt
+intro: Lemuren leben nur auf Madagaskar. Bekannt sind über hundert Arten, vom Mausmaki, der in eine Handfläche passt, bis zum Indri, der im Morgengrauen in den Wäldern des Ostens singt. Laut IUCN sind 94 % von ihnen vom Aussterben bedroht. Für viele Reisende ist es der Höhepunkt der Reise, sie in freier Natur zu erleben, ob man frühmorgens den Indri hört oder einen Sifaka in seitlichen Sprüngen über eine Lichtung hüpfen sieht.
+facts_title: Das Wichtigste
 facts:
-  - label: "Arten"
-    value: "112 bekannte Arten laut IUCN, alle endemisch"
-  - label: "Status"
-    value: "94 % der Arten vom Aussterben bedroht"
-  - label: "Der größte"
-    value: "Der Indri, etwa 6 bis 9 kg"
-  - label: "Der kleinste"
-    value: "Der Berthe-Mausmaki, rund dreißig Gramm"
-  - label: "Führer"
-    value: "Pflicht in den Nationalparks"
-
+- label: Arten
+  value: 112 bekannte Arten laut IUCN, alle endemisch
+- label: Status
+  value: 94 % der Arten vom Aussterben bedroht
+- label: Der größte
+  value: Der Indri, etwa 6 bis 9 kg
+- label: Der kleinste
+  value: Der Berthe-Mausmaki, rund dreißig Gramm
+- label: Führer
+  value: Pflicht in den Nationalparks
 sections:
-  - heading: "Warum sie nur hier leben"
-    paragraphs:
-      - "Die Vorfahren der Lemuren erreichten Madagaskar vor mehreren zehn Millionen Jahren, wahrscheinlich auf Flößen aus Pflanzen, die vom afrikanischen Festland abgetrieben waren. Auf einer Insel ohne Affen und mit wenigen Raubtieren entwickelten sie eine Vielzahl von Formen, jede an ihren Lebensraum angepasst: die Regenwälder des Ostens, die Trockenwälder des Westens, den Dornenwald des Südens."
-      - "Vor einigen tausend Jahren gab es sogar Riesenlemuren, so groß wie Gorillas. Sie verschwanden, nachdem die Menschen kamen. Die heutigen Lemuren sind die letzten Vertreter einer weltweit einzigartigen Linie, und genau deshalb ist ihr Schutz so wichtig."
-      - "Ihr Name kommt vom lateinischen lemures, den Geistern der Toten. Die ersten europäischen Naturforscher waren von ihren großen Augen und nächtlichen Rufen beeindruckt. Auf Madagaskar sind viele Arten übrigens durch Fady geschützt, Tabus, die verbieten, sie zu jagen oder zu essen."
-  - heading: "Die wichtigsten Arten"
-    photo: "destinations/andasibe"
-    caption: "Ein Indri mit seinem Jungen im Wald von Andasibe."
-    bullets:
-      - "Der Indri, der größte, schwarz-weiß und ohne Schwanz. Sein Gesang, eine Art langes, moduliertes Klagen, trägt morgens mehrere Kilometer weit. In Gefangenschaft überlebt er nicht. Zu sehen in Andasibe."
-      - "Die Sifakas, die mit erhobenen Armen in seitlichen Sprüngen über Lichtungen hüpfen, als würden sie tanzen. Der Larvensifaka, weiß mit brauner Kappe, ist in Berenty und im Westen zu sehen. Der Diademsifaka mit orangefarbenen Tönen lebt in den Wäldern des Ostens."
-      - "Der Katta mit seinem schwarz-weiß geringelten Schwanz, der im Süden in Gruppen lebt und viel Zeit am Boden verbringt. Man sieht ihn im Isalo, in Anja bei Ambalavao und in Berenty. Morgens wärmt er sich mit ausgebreiteten Armen in der Sonne."
-      - "Braune Makis und Varis, in den Wäldern des Ostens und Nordens häufig und oft die ersten, die man in einem Park entdeckt."
-      - "Das Fingertier oder Aye-Aye, nachtaktiv und selten zu sehen, mit seinem langen, dünnen Finger, mit dem es auf Holz klopft, um Larven zu finden. In manchen Regionen galt es lange als Unglücksbringer."
-      - "Die Mausmakis, winzig und nachtaktiv, mit großen Augen, die im Lampenlicht leuchten. Der Berthe-Mausmaki, der bei Morondava lebt, ist einer der kleinsten Primaten der Welt."
-  - heading: "Wo man sie beobachtet"
-    paragraphs:
-      - "Andasibe, drei bis vier Fahrstunden von Tana entfernt, ist die einfachste Adresse. Man hört den Indri schon frühmorgens und sieht im Lauf des Tages meist mehrere weitere Arten. Ranomafana im südlichen Hochland bietet wilderen Wald und mehrere seltene Arten, darunter den Großen Bambuslemur."
-      - "Im Süden sind das Isalo, das Gemeindereservat Anja und Berenty für Kattas und Sifakas bekannt. In Anja leben die Kattas am Fuß großer Granitblöcke und lassen sich bis auf wenige Meter nähern, ohne gefüttert zu werden. Im Westen ist der Kirindy-Wald bei Morondava die beste Adresse für nachtaktive Arten."
-      - "Im Norden ergänzen die Montagne d'Ambre und das Ankarana die Liste mit eigenen Arten. Und am Alaotra-See lebt der Bandro, ein Bambuslemur im Schilf, den es nirgendwo sonst gibt."
-      - "Planen Sie mindestens eine Nachtwanderung ein. Viele Arten kommen erst nach Sonnenuntergang heraus, und die Führer entdecken sie mit der Lampe am Widerschein ihrer Augen."
-  - heading: "Die beste Jahreszeit"
-    paragraphs:
-      - "Lemuren sieht man das ganze Jahr. Von September bis November haben viele Arten Junge, die die Mütter am Bauch oder auf dem Rücken tragen: eine wunderschöne Zeit. In der Regenzeit sind die Wege rutschiger, aber der Wald ist lebendiger. Im Westen halten manche nachtaktive Arten in der Trockenzeit teilweise Winterschlaf, was sie schwerer zu sehen macht."
-  - heading: "Regeln für die Beobachtung"
-    paragraphs:
-      - "Lemuren sind Wildtiere und oft empfindlich. Ein paar einfache Regeln ermöglichen es, sie zu beobachten, ohne sie zu stören, und mit schönen Erinnerungen ohne Reue heimzukehren."
-    bullets:
-      - "Füttern Sie sie nicht, auch nicht in Privatreservaten, wo andere es tun."
-      - "Berühren Sie sie nicht und halten Sie Abstand, vor allem zu Müttern mit Jungen."
-      - "Sprechen Sie leise und verzichten Sie auf Blitz, besonders nachts."
-      - "Bleiben Sie auf den Wegen und folgen Sie den Anweisungen des Führers."
-      - "Lehnen Sie Fotos mit einem Lemur auf der Schulter in Hotels oder am Straßenrand ab: Diese Tiere werden oft illegal gefangen."
-
+- heading: Warum sie nur hier leben
+  paragraphs:
+  - 'Die Vorfahren der Lemuren erreichten Madagaskar vor mehreren zehn Millionen Jahren, wahrscheinlich auf Flößen aus Pflanzen, die vom afrikanischen Festland abgetrieben waren. Auf einer Insel ohne Affen und mit wenigen Raubtieren entwickelten sie eine Vielzahl von Formen, jede an ihren Lebensraum angepasst: die Regenwälder des Ostens, die Trockenwälder des Westens, den Dornenwald des Südens.'
+  - Vor einigen tausend Jahren gab es sogar Riesenlemuren, so groß wie Gorillas. Sie verschwanden nach der Ankunft des Menschen. Die heutigen Arten gibt es nirgendwo sonst, was ihren Schutz umso wichtiger macht.
+  - Ihr Name kommt vom lateinischen lemures, den Geistern der Toten. Die ersten europäischen Naturforscher waren von ihren großen Augen und nächtlichen Rufen beeindruckt. Auf Madagaskar sind viele Arten übrigens durch Fady geschützt, Tabus, die verbieten, sie zu jagen oder zu essen.
+- heading: Die wichtigsten Arten
+  photo: destinations/andasibe
+  caption: Ein Indri mit seinem Jungen im Wald von Andasibe.
+  bullets:
+  - Der Indri, der größte, schwarz-weiß und ohne Schwanz. Sein Gesang, eine Art langes, moduliertes Klagen, trägt morgens mehrere Kilometer weit. In Gefangenschaft überlebt er nicht. Zu sehen in Andasibe.
+  - Die Sifakas, die mit erhobenen Armen in seitlichen Sprüngen über Lichtungen hüpfen, als würden sie tanzen. Der Larvensifaka, weiß mit brauner Kappe, ist in Berenty und im Westen zu sehen. Der Diademsifaka mit orangefarbenen Tönen lebt in den Wäldern des Ostens.
+  - Der Katta mit seinem schwarz-weiß geringelten Schwanz, der im Süden in Gruppen lebt und viel Zeit am Boden verbringt. Man sieht ihn im Isalo, in Anja bei Ambalavao und in Berenty. Morgens wärmt er sich mit ausgebreiteten Armen in der Sonne.
+  - Braune Makis und Varis, in den Wäldern des Ostens und Nordens häufig und oft die ersten, die man in einem Park entdeckt.
+  - Das Fingertier oder Aye-Aye, nachtaktiv und selten zu sehen, mit seinem langen, dünnen Finger, mit dem es auf Holz klopft, um Larven zu finden. In manchen Regionen galt es lange als Unglücksbringer.
+  - Die Mausmakis, winzig und nachtaktiv, mit großen Augen, die im Lampenlicht leuchten. Der Berthe-Mausmaki, der bei Morondava lebt, ist einer der kleinsten Primaten der Welt.
+- heading: Wo man sie beobachtet
+  paragraphs:
+  - Andasibe, drei bis vier Fahrstunden von Tana entfernt, ist die einfachste Adresse. Man hört den Indri schon frühmorgens und sieht im Lauf des Tages meist mehrere weitere Arten. Ranomafana im südlichen Hochland bietet wilderen Wald und mehrere seltene Arten, darunter den Großen Bambuslemur.
+  - Im Süden sind das Isalo, das Gemeindereservat Anja und Berenty für Kattas und Sifakas bekannt. In Anja leben die Kattas am Fuß großer Granitblöcke und lassen sich bis auf wenige Meter nähern, ohne gefüttert zu werden. Im Westen ist der Kirindy-Wald bei Morondava die beste Adresse für nachtaktive Arten.
+  - Im Norden ergänzen die Montagne d'Ambre und das Ankarana die Liste mit eigenen Arten. Und am Alaotra-See lebt der Bandro, ein Bambuslemur im Schilf, den es nirgendwo sonst gibt.
+  - Planen Sie mindestens eine Nachtwanderung ein. Viele Arten kommen erst nach Sonnenuntergang heraus, und die Führer entdecken sie mit der Lampe am Widerschein ihrer Augen.
+- heading: Die beste Jahreszeit
+  paragraphs:
+  - 'Lemuren sieht man das ganze Jahr. Von September bis November haben viele Arten Junge, die die Mütter am Bauch oder auf dem Rücken tragen: eine wunderschöne Zeit. In der Regenzeit sind die Wege rutschiger, aber der Wald ist lebendiger. Im Westen halten manche nachtaktive Arten in der Trockenzeit teilweise Winterschlaf, was sie schwerer zu sehen macht.'
+- heading: Regeln für die Beobachtung
+  paragraphs:
+  - Lemuren sind Wildtiere und oft empfindlich. Ein paar einfache Regeln ermöglichen es, sie zu beobachten, ohne sie zu stören, und mit schönen Erinnerungen ohne Reue heimzukehren.
+  bullets:
+  - Füttern Sie sie nicht, auch nicht in Privatreservaten, wo andere es tun.
+  - Berühren Sie sie nicht und halten Sie Abstand, vor allem zu Müttern mit Jungen.
+  - Sprechen Sie leise und verzichten Sie auf Blitz, besonders nachts.
+  - Bleiben Sie auf den Wegen und folgen Sie den Anweisungen des Führers.
+  - 'Lehnen Sie Fotos mit einem Lemur auf der Schulter in Hotels oder am Straßenrand ab: Diese Tiere werden oft illegal gefangen.'
 tips:
-  - kind: bonplan
-    text: "Um die Indris zu hören, seien Sie zur Öffnung im Park von Andasibe. Sie singen morgens häufiger, und das Licht ist schöner für Fotos. Buchen Sie vor Ort auch eine Nachtwanderung: Dann sieht man oft Chamäleons und Mausmakis."
-  - kind: avoid
-    text: "Dafür bezahlen, einen Lemur zu halten oder sich mit ihm fotografieren zu lassen. Damit fördert man am sichersten den Handel mit Wildtieren, der die Wälder leert."
-
+- kind: bonplan
+  text: 'Um die Indris zu hören, seien Sie zur Öffnung im Park von Andasibe. Sie singen morgens häufiger, und das Licht ist schöner für Fotos. Buchen Sie vor Ort auch eine Nachtwanderung: Dann sieht man oft Chamäleons und Mausmakis.'
+- kind: avoid
+  text: Dafür bezahlen, einen Lemur zu halten oder sich mit ihm fotografieren zu lassen. Damit fördert man am sichersten den Handel mit Wildtieren, der die Wälder leert.
 faq:
-  - q: "Wo sieht man in kurzer Zeit die meisten Lemuren?"
-    a: "In Andasibe, drei bis vier Fahrstunden von Tana. An einem Tag sieht man dort oft mehrere Arten und hört den Indri schon frühmorgens. Wenn Sie mehr Zeit haben, sind auch Ranomafana und Berenty sehr artenreich, jeweils mit eigenen Arten. Planen Sie eine Nachtwanderung für die nachtaktiven Arten ein."
-  - q: "Sind Lemuren gefährlich?"
-    a: "Nein, aber es sind Wildtiere. Sie können beißen oder kratzen, wenn sie sich bedroht fühlen, vor allem solche, die an Fütterung durch Besucher gewöhnt sind. Halten Sie Abstand, reichen Sie ihnen nichts zu essen, dann geht alles gut."
-  - q: "Kann man ein Fingertier sehen?"
-    a: "In freier Natur ist das selten, weil es nachtaktiv und scheu ist. An einigen Orten, etwa auf der Aye-Aye-Insel bei Mananara oder in manchen Reservaten im Osten, kann man nachts mit einem Führer manchmal eines sehen. Dafür braucht es Geduld und etwas Glück."
-  - q: "Welche Jahreszeit ist am besten für Lemuren?"
-    a: "Man sieht sie das ganze Jahr. Von September bis November haben viele Arten Junge, die die Mütter auf dem Rücken oder am Bauch tragen, was diese Zeit besonders rührend macht. In der Regenzeit ist der Wald lebendiger, die Wege aber rutschiger. Richten Sie sich vor allem nach dem Rest Ihrer Reise."
-  - q: "Braucht man einen Führer, um Lemuren zu sehen?"
-    a: "Ja, in den Nationalparks ist er Pflicht. Und das ist gut so: Die Führer wissen, wo die Gruppen sind, hören die Rufe vor Ihnen und entdecken nachtaktive Arten mit der Lampe. Ohne sie würden Sie die Hälfte der Tiere verpassen."
-
+- q: Wo sieht man in kurzer Zeit die meisten Lemuren?
+  a: In Andasibe, drei bis vier Fahrstunden von Tana. An einem Tag sieht man dort oft mehrere Arten und hört den Indri schon frühmorgens. Wenn Sie mehr Zeit haben, sind auch Ranomafana und Berenty sehr artenreich, jeweils mit eigenen Arten. Planen Sie eine Nachtwanderung für die nachtaktiven Arten ein.
+- q: Sind Lemuren gefährlich?
+  a: Nein, aber es sind Wildtiere. Sie können beißen oder kratzen, wenn sie sich bedroht fühlen, vor allem solche, die an Fütterung durch Besucher gewöhnt sind. Halten Sie Abstand, reichen Sie ihnen nichts zu essen, dann geht alles gut.
+- q: Kann man ein Fingertier sehen?
+  a: In freier Natur ist das selten, weil es nachtaktiv und scheu ist. An einigen Orten, etwa auf der Aye-Aye-Insel bei Mananara oder in manchen Reservaten im Osten, kann man nachts mit einem Führer manchmal eines sehen. Dafür braucht es Geduld und etwas Glück.
+- q: Welche Jahreszeit ist am besten für Lemuren?
+  a: Man sieht sie das ganze Jahr. Von September bis November haben viele Arten Junge, die die Mütter auf dem Rücken oder am Bauch tragen, was diese Zeit besonders rührend macht. In der Regenzeit ist der Wald lebendiger, die Wege aber rutschiger. Richten Sie sich vor allem nach dem Rest Ihrer Reise.
+- q: Braucht man einen Führer, um Lemuren zu sehen?
+  a: 'Ja, in den Nationalparks ist er Pflicht. Und das ist gut so: Die Führer wissen, wo die Gruppen sind, hören die Rufe vor Ihnen und entdecken nachtaktive Arten mit der Lampe. Ohne sie würden Sie die Hälfte der Tiere verpassen.'
 related:
-  - destinations/andasibe
-  - destinations/ranomafana
-  - destinations/berenty
-  - destinations/ambalavao
-  - nature/fossa
-
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/berenty
+- destinations/ambalavao
+- nature/fossa
 sources:
-  - name: "IUCN Save Our Species: Broschüre SOS Lemuren (94 % der 112 Arten bedroht, auf Französisch)"
-    url: "https://www.iucnsos.org/wp-content/uploads/2025/02/FRENCH-brochure-V2-digital.pdf"
+- name: 'IUCN Save Our Species: Broschüre SOS Lemuren (94 % der 112 Arten bedroht, auf Französisch)'
+  url: https://www.iucnsos.org/wp-content/uploads/2025/02/FRENCH-brochure-V2-digital.pdf
