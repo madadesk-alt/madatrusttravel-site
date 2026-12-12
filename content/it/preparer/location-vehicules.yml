@@ -1,0 +1,78 @@
+template: article
+name: Noleggio di veicoli
+title: Noleggiare auto, moto, minibus o quad in Madagascar
+description: 'Auto con autista, 4x4, minibus per i gruppi, moto, scooter o quad: quale veicolo noleggiare in Madagascar, dove, a che prezzo e che cosa controllare prima di firmare.'
+kicker: Preparare il viaggio
+breadcrumb:
+  - name: Madagascar
+    page: index
+  - name: Preparare
+    page: preparer
+intro: 'In Madagascar si noleggia di solito il veicolo con il suo autista: un''auto o un 4x4 per una coppia o una famiglia, un minibus per un gruppo. Moto, scooter e quad si noleggiano senza autista, per qualche ora o qualche giorno, dove le distanze sono brevi.'
+warning: France Diplomatie sconsiglia di circolare di notte sulle strade nazionali e segnala che gli incidenti in due ruote sono gravi e frequenti.
+facts_title: L'essenziale
+facts:
+  - label: Auto o 4x4 con autista
+    value: Da 60 a 120 € al giorno
+  - label: Senza autista
+    value: Raro, soprattutto ad Antananarivo
+  - label: Minibus
+    value: Con autista, per i gruppi
+  - label: Moto, scooter, quad
+    value: Soprattutto a Nosy Be, Diego-Suarez e Tana
+  - label: Patente
+    value: Consigliata la patente internazionale
+sections:
+  - heading: 'Auto o 4x4: quasi sempre con autista'
+    photo: destinations/morondava
+    caption: Un 4x4 sulla pista del viale dei Baobab, vicino a Morondava.
+    paragraphs:
+      - 'Un''auto o un 4x4 con autista costa da 60 a 120 € al giorno secondo il veicolo, la stagione e l''itinerario. Il carburante spesso si paga a parte: fatelo indicare nel preventivo, insieme ai pasti e all''alloggio dell''autista.'
+      - Sulle strade asfaltate come la RN7 basta una berlina. Appena lasciate le città, e per l'Ovest o gli Tsingy, vi serve un 4x4. In tre o quattro nello stesso veicolo, il prezzo a persona scende in fretta.
+      - Noleggiare senza autista resta possibile presso alcune agenzie, soprattutto a Tana. La nostra guida «Noleggiare un'auto senza autista» spiega rischi e precauzioni.
+  - heading: Minibus e autobus per i gruppi
+    paragraphs:
+      - Da sei o sette viaggiatori in su, un minibus con autista può costare meno di due 4x4. I modelli più diffusi vanno dal Mercedes Sprinter, con 7-10 posti passeggeri, al Toyota Coaster per i gruppi più numerosi.
+      - Il minibus va bene sull'asfalto ma fatica sulle piste. Se il vostro itinerario ne prevede, mettete in conto dei 4x4 per quelle tappe, o un volo interno. In alta stagione prenotate presto i veicoli grandi.
+  - heading: Moto e scooter
+    paragraphs:
+      - Moto e scooter si noleggiano soprattutto a Nosy Be, Diego-Suarez e Antananarivo. A Nosy Be, dove le distanze sono brevi, uno scooter vi permette di passare da una spiaggia all'altra con i vostri tempi.
+      - 'Il noleggiatore chiede di solito una cauzione, in contanti o con carta. Portate una patente internazionale oltre alla vostra: evita discussioni ai posti di controllo. E mettete il casco, anche per dieci minuti di strada.'
+  - heading: Quad
+    paragraphs:
+      - Il quad si pratica soprattutto a Nosy Be, spesso in escursioni guidate di mezza giornata o di una giornata, sulle piste dell'interno fino al monte Passot o alle cascate. La guida conosce piste senza un solo cartello.
+      - Prima di partire controllate pneumatici e freni, e chiedete casco e guanti.
+  - heading: Prima di firmare
+    bullets:
+      - Fotografate il veicolo da ogni lato alla consegna.
+      - Annotate l'importo della cauzione e come vi sarà restituita.
+      - Chiedete che cosa copre l'assicurazione e che cosa resta a vostro carico.
+      - Controllate ruota di scorta, freni e fari.
+      - Tenete il numero del noleggiatore e dei contanti per il carburante.
+      - Organizzate le tappe per arrivare prima di sera.
+tips:
+  - kind: bonplan
+    text: 'Chiedete due preventivi per lo stesso itinerario, uno con il carburante compreso e uno senza: vedrete subito dove sta la differenza.'
+  - kind: avoid
+    text: Noleggiare uno scooter senza casco, o partire in quad senza aver controllato i freni.
+faq:
+  - q: Quanto costa un'auto con autista in Madagascar?
+    a: Di solito da 60 a 120 € al giorno, secondo il veicolo, la stagione e l'itinerario. Il carburante spesso è a parte.
+  - q: Si può noleggiare un'auto senza autista?
+    a: Sì, presso alcune agenzie, soprattutto ad Antananarivo. L'offerta è scarsa, e France Diplomatie consiglia piuttosto il noleggio con autista.
+  - q: Serve la patente internazionale?
+    a: Secondo France Diplomatie, la patente francese basta per un breve soggiorno. La patente internazionale resta consigliata, e alcuni noleggiatori la richiedono.
+  - q: Dove noleggiare uno scooter o un quad?
+    a: Soprattutto a Nosy Be, ma anche a Diego-Suarez e Antananarivo. Altrove l'offerta è rara.
+  - q: Quale veicolo per un gruppo di dieci persone?
+    a: Un minibus con autista per le strade asfaltate. Per le piste servono più 4x4.
+sources:
+  - name: 'France Diplomatie: Madagascar, consigli ai viaggiatori (patente, strade, due ruote; in francese)'
+    url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+  - name: 'Fairmoove: il budget di un viaggio in Madagascar (prezzo del 4x4 con autista; in francese)'
+    url: https://www.fairmoove.fr/guide-voyage/madagascar/guide-pratique/preparer-voyage/budget-voyage-ariary
+related:
+  - preparer/location-voiture
+  - preparer/moto-velo
+  - preparer/chauffeur-guide
+  - preparer/taxi-brousse

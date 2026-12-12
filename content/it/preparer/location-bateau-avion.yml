@@ -1,0 +1,75 @@
+template: article
+name: Noleggio di barca o aereo
+title: Noleggiare una barca o un aereo privato in Madagascar
+description: 'Barca a giornata, catamarano, motoscafo, aereo privato o elicottero: che cosa si può noleggiare in Madagascar, dove, a che prezzo e le domande da fare prima di prenotare.'
+kicker: Preparare il viaggio
+breadcrumb:
+  - name: Madagascar
+    page: index
+  - name: Preparare
+    page: preparer
+intro: 'Il Madagascar è grande e le sue strade sono lente: una barca o un piccolo aereo fanno risparmiare ore, a volte giorni. La barca si noleggia quasi sempre con l''equipaggio, soprattutto a Nosy Be. L''aereo privato si prenota presso piccole compagnie charter, su preventivo.'
+facts_title: L'essenziale
+facts:
+  - label: Barca a giornata
+    value: Da circa 120 € a Nosy Be
+  - label: Prezzo medio
+    value: Circa 620 € al giorno a Nosy Be
+  - label: Senza skipper
+    value: Raro, e serve una patente nautica
+  - label: Aereo privato
+    value: Piccole compagnie charter, su preventivo
+  - label: Elicottero
+    value: Sorvoli e trasferimenti da Nosy Be
+sections:
+  - heading: Noleggiare una barca per la giornata
+    photo: destinations/nosy-iranja
+    caption: La lingua di sabbia di Nosy Iranja con la bassa marea, un'escursione classica da Nosy Be.
+    paragraphs:
+      - 'Nosy Be concentra l''offerta: motoscafi, barche da pesca, catamarani. Secondo SamBoat, i prezzi partono da circa 120 € al giorno e la media è sui 620 €. Il prezzo è per la barca intera.'
+      - Quasi tutte le barche partono con un pilota o uno skipper. Le uscite classiche vanno a Nosy Tanikely per lo snorkeling, a Nosy Komba per i lemuri o a Nosy Iranja per la sua lingua di sabbia. Il periodo migliore va da aprile a novembre.
+      - Per noleggiare senza skipper serve una patente nautica adatta al tipo e alla potenza della barca. Pochi noleggiatori lo accettano.
+  - heading: Altrove sulle coste
+    paragraphs:
+      - A Sainte-Marie, a Diego-Suarez o nelle lagune di Ifaty e Anakao si noleggia soprattutto una barca a motore con il suo pilota, o una piroga con il suo proprietario, per lo snorkeling o la traversata verso un'isola. Il prezzo si tratta sul posto e si fissa prima di partire.
+      - Per più giorni in mare, con cabine e pasti, leggete la nostra guida «Crociera in barca a vela».
+  - heading: Noleggiare un piccolo aereo
+    paragraphs:
+      - I voli di linea collegano le città principali. Per il resto, diverse compagnie charter noleggiano piccoli aerei che atterrano anche su piste in terra. MadaCamp ne elenca diverse, tra cui Trans Ocean Airways, Insolite Travel Fly a Nosy Be e Henri Fraise Fils.
+      - Un aereo privato serve soprattutto a raggiungere un lodge isolato o una costa senza strada praticabile, o a evitare due giorni di pista. Il prezzo dipende dall'aereo, dalla distanza e dall'attesa dell'equipaggio. Chiedete un preventivo, e riempite l'aereo in più persone per dividere il conto.
+      - 'Alcune piste isolate richiedono autorizzazioni: prenotate con diversi giorni di anticipo.'
+  - heading: L'elicottero
+    paragraphs:
+      - Dall'aeroporto di Fascene, a Nosy Be, alcuni operatori propongono sorvoli dell'isola e del suo arcipelago, oltre a trasferimenti verso le isole vicine. Qualche lodge di lusso del Nord ha anche elicotteri propri per i clienti.
+  - heading: Le domande da fare
+    bullets:
+      - Che esperienza ha il pilota o lo skipper nella zona?
+      - Ci sono giubbotti di salvataggio e una radio a bordo?
+      - 'Che cosa comprende il prezzo: carburante, pasti, tasse del parco, attesa?'
+      - Quanti chili di bagaglio accetta il piccolo aereo?
+      - Che cosa succede in caso di maltempo?
+      - Come sono assicurati i passeggeri?
+tips:
+  - kind: bonplan
+    text: 'Per un''uscita in barca, unitevi ad altri viaggiatori del vostro hotel: il prezzo è per la barca intera.'
+  - kind: avoid
+    text: Salire su un'imbarcazione sovraccarica o senza giubbotti di salvataggio.
+faq:
+  - q: Quanto costa noleggiare una barca a Nosy Be?
+    a: Secondo SamBoat, da circa 120 € al giorno, con una media sui 620 €. Il prezzo è per la barca intera, di solito con equipaggio.
+  - q: Si può noleggiare una barca senza skipper in Madagascar?
+    a: È raro. Serve una patente nautica adatta alla barca, e la maggior parte dei noleggiatori impone il proprio equipaggio.
+  - q: Come si noleggia un aereo privato in Madagascar?
+    a: Contattate una compagnia charter con le date, il numero di passeggeri e il peso dei bagagli. Vi manderà un preventivo.
+  - q: Si può sorvolare Nosy Be in elicottero?
+    a: Sì, i sorvoli partono dall'aeroporto di Fascene, a Nosy Be. Prenotate in anticipo.
+sources:
+  - name: 'SamBoat: noleggio barche a Nosy Be (prezzi, patente, stagione; in francese)'
+    url: https://www.samboat.fr/location-bateau/nosy-be
+  - name: 'MadaCamp: voli charter privati in Madagascar (in inglese)'
+    url: https://www.madacamp.com/Private_Charter_Flights
+related:
+  - preparer/croisiere-voilier
+  - preparer/vols-interieurs
+  - preparer/bateaux-traversees
+  - destinations/nosy-be
