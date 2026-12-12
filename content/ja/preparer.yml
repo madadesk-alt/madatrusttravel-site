@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを86のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを90のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -201,6 +201,18 @@ items:
 - name: "スポーツフィッシング"
   page: preparer/peche-sportive
   text: "ノシベ周辺のトローリング：ポイント、魚種、季節、キャッチアンドリリース。"
+- name: "ビッグゲームフィッシング：釣り方と予算"
+  page: preparer/peche-au-gros
+  text: "トローリング、ジギング、ポッパー。魚種カレンダーと料金。"
+- name: "車、バイク、バス、バギーのレンタル"
+  page: preparer/location-vehicules
+  text: "何をどこで借りるか、料金、確認すべきこと。"
+- name: "船や飛行機のチャーター"
+  page: preparer/location-bateau-avion
+  text: "日帰りボート、プライベート機、ヘリコプター：料金と注意点。"
+- name: "セーリング"
+  page: preparer/voile
+  text: "風と季節、ヨットのチャーター、ダウ船、ヴェズのピローグ。"
 - name: "国立公園：料金とルール"
   page: preparer/parcs-nationaux-tarifs
   text: "入園料、ガイド同行義務、支払い方法、知っておくべきルール。"
