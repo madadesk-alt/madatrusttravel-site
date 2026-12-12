@@ -1,57 +1,68 @@
-template: "destination"
-name: "安卡拉纳"
-title: "安卡拉纳国家公园：钦吉、洞穴和狐猴 | MadaTrust"
-description: "安卡拉纳实用指南：钦吉、吊桥、洞穴、狐猴、最佳季节，以及如何从迪耶戈-苏亚雷斯沿6号国道前往。"
+template: destination
+name: 安卡拉纳
+title: 安卡拉纳国家公园：钦吉、洞穴和狐猴 | MadaTrust
+description: 安卡拉纳实用指南：钦吉、吊桥、洞穴、狐猴、最佳季节，以及如何从迪耶戈-苏亚雷斯沿6号国道前往。
 favourite: false
-photo_note: "实拍照片即将上线：安卡拉纳的灰色钦吉"
+photo_note: 实拍照片即将上线：安卡拉纳的灰色钦吉
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "北部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游安卡拉纳"
-verdict: "北部的一座石灰岩山体，距迪耶戈-苏亚雷斯两到三小时车程。您在灰色钦吉、洞穴和干燥森林间行走，很有机会遇到狐猴。安卡拉纳的钦吉比贝马拉哈的更容易到达，6号国道直通这里。请至少安排一整天，如果洞穴和钦吉都想看，就安排两天。东入口马哈马西纳的旅舍能让您省去早上的车程。公园很容易与迪耶戈-苏亚雷斯和通往诺西贝的路线结合。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游安卡拉纳
+verdict: 北部的一座石灰岩山体，距迪耶戈-苏亚雷斯两到三小时车程。您在灰色钦吉、洞穴和干燥森林间行走，很有机会遇到狐猴。安卡拉纳的钦吉比贝马拉哈的更容易到达，6号国道直通这里。请至少安排一整天，如果洞穴和钦吉都想看，就安排两天。东入口马哈马西纳的旅舍能让您省去早上的车程。公园很容易与迪耶戈-苏亚雷斯和通往诺西贝的路线结合。
 likes:
-- "钦吉上方的吊桥"
-- "干燥森林里的狐猴"
-- "从迪耶戈过来是铺装公路"
+- 钦吉上方的吊桥
+- 干燥森林里的狐猴
+- 从迪耶戈过来是铺装公路
 dislikes:
-- "3月和4月的炎热"
-- "雨季部分园区关闭"
+- 3月和4月的炎热
+- 雨季部分园区关闭
 sights:
-- name: "钦吉和吊桥"
+- name: 钦吉和吊桥
   must: true
-  text: "灰色石灰岩尖峰、栈道和俯瞰山体的观景点。随向导游览需半天。"
-- name: "洞穴"
-  text: "山体内藏着庞大的洞穴和地下河网络。有些对安塔卡拉纳人来说是圣地：请听从向导的指示。"
-- name: "干燥森林"
+  text: 灰色石灰岩尖峰、栈道和俯瞰山体的观景点。随向导游览需半天。
+- name: 洞穴
+  text: 山体内藏着庞大的洞穴和地下河网络。有些对安塔卡拉纳人来说是圣地：请听从向导的指示。
+- name: 干燥森林
   must: true
-  text: "通往钦吉的步道沿途有冠狐猴、变色龙和鸟类。"
+  text: 通往钦吉的步道沿途有冠狐猴、变色龙和鸟类。
 tips:
-- kind: "bonplan"
-  text: "住在马哈马西纳入口附近，以便趁热起来之前早早出发。"
-- kind: "avoid"
-  text: "雨季前来却不先确认哪些步道开放。"
+- kind: bonplan
+  text: 住在马哈马西纳入口附近，以便趁热起来之前早早出发。
+- kind: avoid
+  text: 雨季前来却不先确认哪些步道开放。
 getting_there:
-- how: "从迪耶戈-苏亚雷斯出发"
-  text: "沿6号国道向南。到马哈马西纳入口约108公里，2至3小时。"
-- how: "从安比洛贝出发"
-  text: "沿6号国道向北约30公里。"
+- how: 从迪耶戈-苏亚雷斯出发
+  text: 沿6号国道向南。到马哈马西纳入口约108公里，2至3小时。
+- how: 从安比洛贝出发
+  text: 沿6号国道向北约30公里。
 facts:
-- label: "停留时间"
-  value: "1至2晚"
-- label: "最佳季节"
-  value: "4月底至11月（旱季）"
-- label: "向导"
-  value: "公园内必须有向导"
+- label: 停留时间
+  value: 1至2晚
+- label: 最佳季节
+  value: 4月底至11月（旱季）
+- label: 向导
+  value: 公园内必须有向导
 related:
-- "destinations/diego-suarez"
-- "destinations/tsingy-de-bemaraha"
+- destinations/diego-suarez
+- destinations/tsingy-de-bemaraha
 sources:
-- name: "WildMadagascar：安卡拉纳（距离、季节）（英语）"
-  url: "https://www.wildmadagascar.org/conservation/parks/Ankarana.html"
-- name: "维基百科：安卡拉纳特别保护区（马哈马西纳入口、6号国道）（英语）"
-  url: "https://en.wikipedia.org/wiki/Ankarana_Reserve"
+- name: WildMadagascar：安卡拉纳（距离、季节）（英语）
+  url: https://www.wildmadagascar.org/conservation/parks/Ankarana.html
+- name: 维基百科：安卡拉纳特别保护区（马哈马西纳入口、6号国道）（英语）
+  url: https://en.wikipedia.org/wiki/Ankarana_Reserve
+faq:
+- q: 能从迭戈一日游安卡拉纳吗?
+  a: 可以,但往返要在路上花四到六个小时。在东入口的马哈马西纳住一晚,就有时间走两条路线,还能在天热前一早出发。
+- q: 安卡拉纳还是贝马拉哈石林?
+  a: 安卡拉纳有柏油路可达,很容易与迭戈和诺西贝一起安排。贝马拉哈的大石林更高、更壮观,但要走长长的土路,而且只在旱季开放。如果行程经过北部,安卡拉纳是对的选择。
+- q: 需要安排多长时间?
+  a: 至少一整天,石林和洞穴都想看就要两天。光是石林线路,跟向导走就要半天。
+- q: 可以参观洞穴吗?
+  a: 可以,要跟向导。有些洞穴对安塔卡拉纳人来说是神圣的:听从向导的安排,遵守当地的禁忌(fady)。
+- q: 什么时候去安卡拉纳?
+  a: 4月底至11月的旱季。雨季时部分线路关闭:出发前确认哪些开放。

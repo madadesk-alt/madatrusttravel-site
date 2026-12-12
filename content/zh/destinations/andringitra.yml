@@ -1,56 +1,67 @@
-template: "destination"
-name: "安德林吉特拉和察拉诺罗"
-title: "安德林吉特拉和察拉诺罗：博比峰和徒步 | MadaTrust"
-description: "安德林吉特拉实用指南：攀登博比峰、察拉诺罗山谷和山体、从安巴拉瓦出发的交通、季节和难度。"
+template: destination
+name: 安德林吉特拉和察拉诺罗
+title: 安德林吉特拉和察拉诺罗：博比峰和徒步 | MadaTrust
+description: 安德林吉特拉实用指南：攀登博比峰、察拉诺罗山谷和山体、从安巴拉瓦出发的交通、季节和难度。
 favourite: false
-photo_note: "实拍照片即将上线：察拉诺罗山体"
+photo_note: 实拍照片即将上线：察拉诺罗山体
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "高原"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游安德林吉特拉"
-verdict: "安巴拉瓦以南的一座花岗岩山体，博比峰海拔2658米，是岛上可攀登的最高峰。山下的察拉诺罗山谷有悬崖和土墙村庄。这里是马达加斯加山地徒步的最佳去处。高海拔夜晚寒冷：需要好睡袋和抓绒衣。公园内必须有向导，攀登博比峰通常会雇挑夫。不想登顶的人也可以选择察拉诺罗山谷。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 高原
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游安德林吉特拉
+verdict: 安巴拉瓦以南的一座花岗岩山体，博比峰海拔2658米，是岛上可攀登的最高峰。山下的察拉诺罗山谷有悬崖和土墙村庄。这里是马达加斯加山地徒步的最佳去处。高海拔夜晚寒冷：需要好睡袋和抓绒衣。公园内必须有向导，攀登博比峰通常会雇挑夫。不想登顶的人也可以选择察拉诺罗山谷。
 likes:
-- "在博比峰顶看日出"
-- "山谷上方察拉诺罗的悬崖"
+- 在博比峰顶看日出
+- 山谷上方察拉诺罗的悬崖
 dislikes:
-- "高海拔夜晚寒冷，有时低于零度"
-- "进山的土路又长又颠簸"
+- 高海拔夜晚寒冷，有时低于零度
+- 进山的土路又长又颠簸
 sights:
-- name: "攀登博比峰"
+- name: 攀登博比峰
   must: true
-  text: "在伊马里沃拉尼特拉环线上徒步两到三天，登顶前在营地过夜。"
-- name: "察拉诺罗山谷"
+  text: 在伊马里沃拉尼特拉环线上徒步两到三天，登顶前在营地过夜。
+- name: 察拉诺罗山谷
   must: true
-  text: "被花岗岩悬崖环绕的山谷，有山间旅舍和一日徒步，包括环绕山体的环线。"
-- name: "神圣瀑布"
-  text: "里安达希和里安巴维瀑布，在前往纳莫利山谷的路上。请遵守向导讲解的法迪。"
+  text: 被花岗岩悬崖环绕的山谷，有山间旅舍和一日徒步，包括环绕山体的环线。
+- name: 神圣瀑布
+  text: 里安达希和里安巴维瀑布，在前往纳莫利山谷的路上。请遵守向导讲解的法迪。
 tips:
-- kind: "bonplan"
-  text: "登山前在察拉诺罗山谷住一晚：走得更轻松，还能欣赏悬崖上的日落。"
-- kind: "avoid"
-  text: "不带保暖睡袋就攀登博比峰：营地的夜晚很冷。"
+- kind: bonplan
+  text: 登山前在察拉诺罗山谷住一晚：走得更轻松，还能欣赏悬崖上的日落。
+- kind: avoid
+  text: 不带保暖睡袋就攀登博比峰：营地的夜晚很冷。
 getting_there:
-- how: "前往察拉诺罗山谷"
-  text: "沿7号国道到安巴拉瓦以南，再乘四驱车走约二十公里土路。"
-- how: "前往纳莫利入口"
-  text: "从安巴拉瓦乘四驱车走约47公里土路，3至4小时。"
+- how: 前往察拉诺罗山谷
+  text: 沿7号国道到安巴拉瓦以南，再乘四驱车走约二十公里土路。
+- how: 前往纳莫利入口
+  text: 从安巴拉瓦乘四驱车走约47公里土路，3至4小时。
 facts:
-- label: "停留时间"
-  value: "2至4晚"
-- label: "最佳季节"
-  value: "4月至11月"
-- label: "向导"
-  value: "公园内必须有向导"
+- label: 停留时间
+  value: 2至4晚
+- label: 最佳季节
+  value: 4月至11月
+- label: 向导
+  value: 公园内必须有向导
 related:
-- "destinations/ambalavao"
-- "destinations/isalo"
+- destinations/ambalavao
+- destinations/isalo
 sources:
-- name: "Routard：博比峰（2658米，从安巴拉瓦出发）（法语）"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/plateau-de-diavolana"
-- name: "Routard：察拉诺罗山谷（法语）"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"
+- name: Routard：博比峰（2658米，从安巴拉瓦出发）（法语）
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/plateau-de-diavolana
+- name: Routard：察拉诺罗山谷（法语）
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro
+faq:
+- q: 博比峰难爬吗?
+  a: 需要好体力,但不需要攀登技术。至少安排两天,三天更从容,登顶前在营地住一晚。必须有向导,也可以请背夫随行。
+- q: 住察拉诺罗还是纳莫利?
+  a: 察拉诺罗旅舍更多,也有更多一日徒步路线,傍晚的悬崖日落很美。纳莫利是去博比峰最直接的入口。很多旅行者先住察拉诺罗,再上山。
+- q: 要带什么?
+  a: 一个好睡袋和一件抓绒衣:高海拔的夜晚很冷,登顶前的营地尤其冷。再带上好的登山鞋、头灯和白天防晒用品。
+- q: 不登顶也能玩安德林吉特拉吗?
+  a: 能。察拉诺罗山谷有一日徒步路线,包括环山一圈,穿行在花岗岩峭壁和土房村庄之间。去纳莫利圣瀑布的小路也很值得一走。
+- q: 什么时候去最好?
+  a: 4月至11月的旱季。土路可以通行,步道也更安全。南半球隆冬时,高海拔的夜晚可能非常冷,请做好准备。

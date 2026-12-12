@@ -1,59 +1,70 @@
-template: "destination"
-name: "拉努马法纳"
-title: "拉努马法纳国家公园：雨林和狐猴 | MadaTrust"
-description: "拉努马法纳实用指南：列入联合国教科文组织名录的雨林、金竹狐猴、夜间徒步、温泉，距菲亚纳兰楚阿65公里。"
+template: destination
+name: 拉努马法纳
+title: 拉努马法纳国家公园：雨林和狐猴 | MadaTrust
+description: 拉努马法纳实用指南：列入联合国教科文组织名录的雨林、金竹狐猴、夜间徒步、温泉，距菲亚纳兰楚阿65公里。
 favourite: false
-photo_note: "实拍照片即将上线：拉努马法纳的森林和河流"
+photo_note: 实拍照片即将上线：拉努马法纳的森林和河流
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "高原"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游拉努马法纳"
-verdict: "7号国道上的一片山地雨林，介于高原和东海岸之间。公园建于1991年，起因是1986年发现了金竹狐猴。这里生活着约十二种狐猴。步道陡峭，常常泥泞，野生动物不会让人失望。两晚可以在公园里待一天，再从容地参加一次夜间徒步。这里雨很多：请带外套和防滑的鞋。村子和温泉离入口只有几分钟。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 高原
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游拉努马法纳
+verdict: 7号国道上的一片山地雨林，介于高原和东海岸之间。公园建于1991年，起因是1986年发现了金竹狐猴。这里生活着约十二种狐猴。步道陡峭，常常泥泞，野生动物不会让人失望。两晚可以在公园里待一天，再从容地参加一次夜间徒步。这里雨很多：请带外套和防滑的鞋。村子和温泉离入口只有几分钟。
 likes:
-- "竹林里的竹狐猴"
-- "寻找变色龙的夜间徒步"
-- "在村里的温泉泡一泡"
+- 竹林里的竹狐猴
+- 寻找变色龙的夜间徒步
+- 在村里的温泉泡一泡
 dislikes:
-- "全年经常下雨"
-- "陡峭湿滑的步道"
+- 全年经常下雨
+- 陡峭湿滑的步道
 sights:
-- name: "拉努马法纳森林"
+- name: 拉努马法纳森林
   must: true
-  text: "几小时到一整天的步道上有狐猴、鸟类、青蛙和兰花。公园属于2007年列入联合国教科文组织名录的阿齐纳纳纳雨林。"
-- name: "竹狐猴"
+  text: 几小时到一整天的步道上有狐猴、鸟类、青蛙和兰花。公园属于2007年列入联合国教科文组织名录的阿齐纳纳纳雨林。
+- name: 竹狐猴
   must: true
-  text: "这里生活着三种竹狐猴，包括在拉努马法纳发现的金竹狐猴。"
-- name: "夜间徒步"
-  text: "随向导打着手电看变色龙、鼠狐猴和青蛙。"
-- name: "温泉"
-  text: "拉努马法纳意为「热水」。村里有一个由温泉供水的泳池。"
+  text: 这里生活着三种竹狐猴，包括在拉努马法纳发现的金竹狐猴。
+- name: 夜间徒步
+  text: 随向导打着手电看变色龙、鼠狐猴和青蛙。
+- name: 温泉
+  text: 拉努马法纳意为「热水」。村里有一个由温泉供水的泳池。
 tips:
-- kind: "bonplan"
-  text: "住两晚：可以在森林里待一整个上午，再参加一次夜间徒步。"
-- kind: "avoid"
-  text: "不带徒步鞋或雨具就来。"
+- kind: bonplan
+  text: 住两晚：可以在森林里待一整个上午，再参加一次夜间徒步。
+- kind: avoid
+  text: 不带徒步鞋或雨具就来。
 getting_there:
-- how: "从菲亚纳兰楚阿出发"
-  text: "向东北65公里，约2小时。"
-- how: "从安齐拉贝出发"
-  text: "沿7号国道再转拉努马法纳公路，约7小时。"
+- how: 从菲亚纳兰楚阿出发
+  text: 向东北65公里，约2小时。
+- how: 从安齐拉贝出发
+  text: 沿7号国道再转拉努马法纳公路，约7小时。
 facts:
-- label: "停留时间"
-  value: "2晚"
-- label: "最佳季节"
-  value: "全年皆宜；经常下雨"
-- label: "向导"
-  value: "公园内必须有向导"
+- label: 停留时间
+  value: 2晚
+- label: 最佳季节
+  value: 全年皆宜；经常下雨
+- label: 向导
+  value: 公园内必须有向导
 related:
-- "destinations/antsirabe"
-- "destinations/ambalavao"
+- destinations/antsirabe
+- destinations/ambalavao
 sources:
-- name: "维基百科：拉努马法纳国家公园（1991年、联合国教科文组织、65公里）（英语）"
-  url: "https://en.wikipedia.org/wiki/Ranomafana_National_Park"
-- name: "石溪大学ValBio中心：拉努马法纳国家公园（英语）"
-  url: "https://www.stonybrook.edu/commcms/centre-valbio/visitcvb/visitingcvb/rnfPark.php"
+- name: 维基百科：拉努马法纳国家公园（1991年、联合国教科文组织、65公里）（英语）
+  url: https://en.wikipedia.org/wiki/Ranomafana_National_Park
+- name: 石溪大学ValBio中心：拉努马法纳国家公园（英语）
+  url: https://www.stonybrook.edu/commcms/centre-valbio/visitcvb/visitingcvb/rnfPark.php
+faq:
+- q: 拉努马法纳还是安达西贝?
+  a: 两处都是雨林。安达西贝离塔那那利佛近,以大狐猴闻名。拉努马法纳在RN7沿线,有竹狐猴,包括金竹狐猴。走RN7线路的话,选拉努马法纳。
+- q: 一定能看到金竹狐猴吗?
+  a: 不一定。向导知道去哪里找,机会是有的,但这个物种依然稀少。不过公园里有十几种狐猴,你几乎总能看到其中好几种。
+- q: 住几晚?
+  a: 两晚。可以在森林里待一整个上午,再参加一次夜游,看变色龙、鼠狐猴和青蛙。只住一晚就得赶。
+- q: 可以泡温泉吗?
+  a: 可以。拉努马法纳的意思是"热水",村里有一个引温泉水的泳池,离公园入口几分钟。在雨里走了一天后泡一泡很舒服。
+- q: 要带什么?
+  a: 防滑耐泥的徒步鞋和雨具:这里全年多雨。步道陡峭。夜游时头灯很有用。

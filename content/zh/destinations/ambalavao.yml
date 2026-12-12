@@ -1,59 +1,70 @@
-template: "destination"
-name: "安巴拉瓦"
-title: "安巴拉瓦：瘤牛市场、安特莫罗纸和安加保护区"
-description: "安巴拉瓦实用指南：瘤牛市场、安特莫罗纸、安加社区保护区和那里的环尾狐猴，位于菲亚纳兰楚阿以南的7号国道上。"
+template: destination
+name: 安巴拉瓦
+title: 安巴拉瓦：瘤牛市场、安特莫罗纸和安加保护区
+description: 安巴拉瓦实用指南：瘤牛市场、安特莫罗纸、安加社区保护区和那里的环尾狐猴，位于菲亚纳兰楚阿以南的7号国道上。
 favourite: false
-photo_note: "实拍照片即将上线：安巴拉瓦瘤牛市场"
+photo_note: 实拍照片即将上线：安巴拉瓦瘤牛市场
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "高原"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游安巴拉瓦"
-verdict: "7号国道上的一座贝齐寮小城，位于菲亚纳兰楚阿以南56公里。来这里是为了看全国最大的瘤牛市场之一和安特莫罗纸作坊。13公里外的安加保护区里，环尾狐猴就在您几米之外，头顶是巨大的花岗岩石块。请留宿一晚，这样清晨可以逛市场，随后直接去安加。小城也是前往察拉诺罗山谷和安德林吉特拉的据点，走土路一到两小时。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 高原
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游安巴拉瓦
+verdict: 7号国道上的一座贝齐寮小城，位于菲亚纳兰楚阿以南56公里。来这里是为了看全国最大的瘤牛市场之一和安特莫罗纸作坊。13公里外的安加保护区里，环尾狐猴就在您几米之外，头顶是巨大的花岗岩石块。请留宿一晚，这样清晨可以逛市场，随后直接去安加。小城也是前往察拉诺罗山谷和安德林吉特拉的据点，走土路一到两小时。
 likes:
-- "安加的环尾狐猴"
-- "瘤牛市场"
-- "现场制作的安特莫罗纸"
+- 安加的环尾狐猴
+- 瘤牛市场
+- 现场制作的安特莫罗纸
 dislikes:
-- "市场只在特定日子开放"
-- "南半球冬季夜晚凉"
+- 市场只在特定日子开放
+- 南半球冬季夜晚凉
 sights:
-- name: "瘤牛市场"
+- name: 瘤牛市场
   must: true
-  text: "数百头瘤牛从周边地区步行而来。市场在一周中间的上午举行：请让旅行社确认具体日子。"
-- name: "安特莫罗纸作坊"
-  text: "用树皮手工制作、饰以干花的纸。作坊在市中心，可以参观。"
-- name: "安加保护区"
+  text: 数百头瘤牛从周边地区步行而来。市场在一周中间的上午举行：请让旅行社确认具体日子。
+- name: 安特莫罗纸作坊
+  text: 用树皮手工制作、饰以干花的纸。作坊在市中心，可以参观。
+- name: 安加保护区
   must: true
-  text: "自1990年代末由村民管理。环尾狐猴生活在三块巨石下的森林里。收入用于村里的项目。"
+  text: 自1990年代末由村民管理。环尾狐猴生活在三块巨石下的森林里。收入用于村里的项目。
 tips:
-- kind: "bonplan"
-  text: "赶在市场日经过，下午再去安加。"
-- kind: "avoid"
-  text: "未经询问就拍摄瘤牛商贩。"
+- kind: bonplan
+  text: 赶在市场日经过，下午再去安加。
+- kind: avoid
+  text: 未经询问就拍摄瘤牛商贩。
 getting_there:
-- how: "从菲亚纳兰楚阿出发"
-  text: "沿7号国道向南56公里，1.5至2小时。"
-- how: "前往伊萨卢"
-  text: "7号国道继续通往伊霍西和拉努伊拉。安德林吉特拉山和察拉诺罗山谷也在附近。"
+- how: 从菲亚纳兰楚阿出发
+  text: 沿7号国道向南56公里，1.5至2小时。
+- how: 前往伊萨卢
+  text: 7号国道继续通往伊霍西和拉努伊拉。安德林吉特拉山和察拉诺罗山谷也在附近。
 facts:
-- label: "停留时间"
-  value: "短暂停留或1晚"
-- label: "最佳季节"
-  value: "4月至11月"
-- label: "安加"
-  value: "城南13公里"
+- label: 停留时间
+  value: 短暂停留或1晚
+- label: 最佳季节
+  value: 4月至11月
+- label: 安加
+  value: 城南13公里
 related:
-- "destinations/ranomafana"
-- "destinations/isalo"
+- destinations/ranomafana
+- destinations/isalo
 sources:
-- name: "维基百科：安巴拉瓦（市场、纸、13公里外的安加）（英语）"
-  url: "https://en.wikipedia.org/wiki/Ambalavao"
-- name: "Routard：安加生态旅游点（法语）"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja"
-- name: "Fairmoove：安巴拉瓦瘤牛市场（法语）"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus"
+- name: 维基百科：安巴拉瓦（市场、纸、13公里外的安加）（英语）
+  url: https://en.wikipedia.org/wiki/Ambalavao
+- name: Routard：安加生态旅游点（法语）
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja
+- name: Fairmoove：安巴拉瓦瘤牛市场（法语）
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus
+faq:
+- q: 瘤牛市场在哪天?
+  a: 资料显示是周三,有时周四上午也有。由于习惯会变,确定行程前请让旅行社确认日期。早点到:牛群在上午到达,讨价还价也最热闹。
+- q: 安贾值得一去吗?
+  a: 值得,尤其是如果你不去贝伦提的话。这是RN7沿线近距离看环尾狐猴最方便的地方,就在三块巨大花岗岩脚下。保护区由村民管理,你的门票用于资助村里的项目。
+- q: 在安巴拉瓦待多久?
+  a: 通常一晚就够。可以清早看市场,参观安特莫罗纸作坊,然后顺路去安贾。如果之后要去安德林吉特拉或察拉诺罗山谷徒步,安巴拉瓦是很好的落脚点。
+- q: 可以拍瘤牛市场吗?
+  a: 可以,但拍摊主之前先问一下。他们是在做生意,不是临时演员。一个微笑、指指相机、对方点头,通常就够了。如果对方拒绝,就收起相机。
+- q: 什么时候去最好?
+  a: 4月至11月的旱季。公路和土路更好走,去安德林吉特拉徒步也更舒服。瘤牛市场全年开放。

@@ -1,55 +1,66 @@
-template: "destination"
-name: "马凯"
-title: "马凯山：峡谷、徒步和探险 | MadaTrust"
-description: "马凯实用指南：峡谷、天然水池、在野外营地过夜的多日徒步、四驱车交通和旱季。"
+template: destination
+name: 马凯
+title: 马凯山：峡谷、徒步和探险 | MadaTrust
+description: 马凯实用指南：峡谷、天然水池、在野外营地过夜的多日徒步、四驱车交通和旱季。
 favourite: false
-photo_note: "实拍照片即将上线：马凯的一条峡谷"
+photo_note: 实拍照片即将上线：马凯的一条峡谷
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "西部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格参加马凯探险"
-verdict: "西南部一座近4000平方公里的砂岩山体，被切割成数百条峡谷。您和挑夫、厨师一起徒步数日，穿行在悬崖、河流和与世隔绝的森林之间。马凯正慢慢向旅游开放：这是一趟要走好几天的探险，当天来回不可能。出发时要有完整的团队：向导、挑夫和厨师。塔那的几家旅行社组织五到十天的山中徒步。马凯需要良好的体能，但不需要攀岩技能。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 西部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格参加马凯探险
+verdict: 西南部一座近4000平方公里的砂岩山体，被切割成数百条峡谷。您和挑夫、厨师一起徒步数日，穿行在悬崖、河流和与世隔绝的森林之间。马凯正慢慢向旅游开放：这是一趟要走好几天的探险，当天来回不可能。出发时要有完整的团队：向导、挑夫和厨师。塔那的几家旅行社组织五到十天的山中徒步。马凯需要良好的体能，但不需要攀岩技能。
 likes:
-- "几乎遇不到人的峡谷"
-- "在河流和天然水池里游泳"
+- 几乎遇不到人的峡谷
+- 在河流和天然水池里游泳
 dislikes:
-- "从塔那出发要走两到三天四驱车土路"
-- "需要相当好的体能：要涉水过河、要爬行通过"
+- 从塔那出发要走两到三天四驱车土路
+- 需要相当好的体能：要涉水过河、要爬行通过
 sights:
-- name: "北部峡谷"
+- name: 北部峡谷
   must: true
-  text: "长满露兜树的幽深潮湿峡谷。专业向导熟悉峡谷之间的通道。"
-- name: "河流和天然水池"
-  text: "您常常要涉水而行。长途步行后，清澈的水池是游泳歇脚的好地方。"
-- name: "野外营地之夜"
-  text: "在沙洲上搭帐篷，当地团队用柴火做饭。"
+  text: 长满露兜树的幽深潮湿峡谷。专业向导熟悉峡谷之间的通道。
+- name: 河流和天然水池
+  text: 您常常要涉水而行。长途步行后，清澈的水池是游泳歇脚的好地方。
+- name: 野外营地之夜
+  text: 在沙洲上搭帐篷，当地团队用柴火做饭。
 tips:
-- kind: "bonplan"
-  text: "选择与经过多年培训的马凯向导合作的旅行社：他们熟悉路线和村庄。"
-- kind: "avoid"
-  text: "雨季前往：土路和河流都无法通行。"
+- kind: bonplan
+  text: 选择与经过多年培训的马凯向导合作的旅行社：他们熟悉路线和村庄。
+- kind: avoid
+  text: 雨季前往：土路和河流都无法通行。
 getting_there:
-- how: "从塔那那利佛出发"
-  text: "沿7号国道到安齐拉贝，再向西前往马莱姆班迪。最后一段土路通往齐亚佐兰博等出发村。路上需要两到三天。"
-- how: "从南部进入"
-  text: "有些行程从伊萨卢附近的拉努伊拉进入，之后要在土路上走很长时间。"
+- how: 从塔那那利佛出发
+  text: 沿7号国道到安齐拉贝，再向西前往马莱姆班迪。最后一段土路通往齐亚佐兰博等出发村。路上需要两到三天。
+- how: 从南部进入
+  text: 有些行程从伊萨卢附近的拉努伊拉进入，之后要在土路上走很长时间。
 facts:
-- label: "停留时间"
-  value: "8至15天，其中徒步4至10天"
-- label: "最佳季节"
-  value: "4月至11月（旱季）"
-- label: "难度"
-  value: "体能好、不怕水的徒步者"
+- label: 停留时间
+  value: 8至15天，其中徒步4至10天
+- label: 最佳季节
+  value: 4月至11月（旱季）
+- label: 难度
+  value: 体能好、不怕水的徒步者
 related:
-- "destinations/isalo"
-- "destinations/tsingy-de-bemaraha"
+- destinations/isalo
+- destinations/tsingy-de-bemaraha
 sources:
-- name: "L'Express de Madagascar（经AllAfrica）：马凯吸引更多游客（法语）"
-  url: "https://fr.allafrica.com/stories/202411170195.html"
-- name: "Nomade Aventure：马凯徒步，经齐亚佐兰博进入（法语）"
-  url: "https://www.nomade-aventure.com/voyage-aventure/madagascar/trek-makay-tsingy-madagascar/mdg71"
+- name: L'Express de Madagascar（经AllAfrica）：马凯吸引更多游客（法语）
+  url: https://fr.allafrica.com/stories/202411170195.html
+- name: Nomade Aventure：马凯徒步，经齐亚佐兰博进入（法语）
+  url: https://www.nomade-aventure.com/voyage-aventure/madagascar/trek-makay-tsingy-madagascar/mdg71
+faq:
+- q: 不通过旅行社能去马凯吗?
+  a: 不建议。需要四驱车、熟悉峡谷的向导、背夫以及全套露营装备。塔那那利佛有几家旅行社组织五到十天的徒步,配有多年经验的马凯向导。
+- q: 需要体能很好吗?
+  a: 每天要走好几个小时,要蹚河,有时还得手脚并用。体能好就够了,不需要攀岩技术。熟悉水性会很有帮助。
+- q: 安排几天?
+  a: 总共八到十五天,其中徒步四到十天。光是从塔那那利佛过去就要两三天车程:要按远征来准备。
+- q: 晚上怎么过?
+  a: 露营,住帐篷,常常扎在河边的沙洲上。当地团队用柴火做饭。夜晚很安静,满天星斗。
+- q: 什么时候出发?
+  a: 4月至11月的旱季。雨季时土路和河流无法通行,徒步也会停止。

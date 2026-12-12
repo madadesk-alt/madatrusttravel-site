@@ -1,55 +1,66 @@
-template: "destination"
-name: "宗比采-沃希巴西亚"
-title: "宗比采-沃希巴西亚国家公园：鸟类和干燥森林"
-description: "宗比采-沃希巴西亚实用指南：7号国道上的过渡型森林、阿氏马岛鹎、狐猴，以及伊萨卢和图莱亚尔之间的短步道。"
+template: destination
+name: 宗比采-沃希巴西亚
+title: 宗比采-沃希巴西亚国家公园：鸟类和干燥森林
+description: 宗比采-沃希巴西亚实用指南：7号国道上的过渡型森林、阿氏马岛鹎、狐猴，以及伊萨卢和图莱亚尔之间的短步道。
 favourite: false
-photo_note: "实拍照片即将上线：宗比采森林"
+photo_note: 实拍照片即将上线：宗比采森林
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "南部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游宗比采"
-verdict: "一片被7号国道穿过的森林，位于伊萨卢和图莱亚尔之间，西部和南部的物种在这里交汇。这里是看阿氏马岛鹎的最佳地点，这种鸟只生活在这一带。停留一到两小时，很容易安排进当天的车程。观鸟者常常清晨在这里待上几个小时。对其他人来说，一小时就是7号国道上不错的休息。公园向导会帮您发现鸟类和狐猴。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 南部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游宗比采
+verdict: 一片被7号国道穿过的森林，位于伊萨卢和图莱亚尔之间，西部和南部的物种在这里交汇。这里是看阿氏马岛鹎的最佳地点，这种鸟只生活在这一带。停留一到两小时，很容易安排进当天的车程。观鸟者常常清晨在这里待上几个小时。对其他人来说，一小时就是7号国道上不错的休息。公园向导会帮您发现鸟类和狐猴。
 likes:
-- "就在7号国道边，停留方便"
-- "珍稀鸟类和狐猴"
+- 就在7号国道边，停留方便
+- 珍稀鸟类和狐猴
 dislikes:
-- "步道较短，主要适合热衷观鸟的人"
-- "公园内没有住宿"
+- 步道较短，主要适合热衷观鸟的人
+- 公园内没有住宿
 sights:
-- name: "里蒂卡拉步道"
+- name: 里蒂卡拉步道
   must: true
-  text: "步行约1小时，可以看到爬行动物和鸟类，包括阿氏马岛鹎。"
-- name: "洛博步道"
-  text: "穿过森林的2.5小时环线，遇到狐猴的机会更大。"
-- name: "过渡型森林"
-  text: "一片干燥森林，栖息着岛屿东部、西部和南部的物种。"
+  text: 步行约1小时，可以看到爬行动物和鸟类，包括阿氏马岛鹎。
+- name: 洛博步道
+  text: 穿过森林的2.5小时环线，遇到狐猴的机会更大。
+- name: 过渡型森林
+  text: 一片干燥森林，栖息着岛屿东部、西部和南部的物种。
 tips:
-- kind: "bonplan"
-  text: "从拉努伊拉过来的路上清晨停留：鸟类更活跃。"
-- kind: "avoid"
-  text: "开车经过却不停下：停留并不花多少时间。"
+- kind: bonplan
+  text: 从拉努伊拉过来的路上清晨停留：鸟类更活跃。
+- kind: avoid
+  text: 开车经过却不停下：停留并不花多少时间。
 getting_there:
-- how: "从伊萨卢出发"
-  text: "沿7号国道向西约90公里，在去图莱亚尔的路上。"
-- how: "从图莱亚尔出发"
-  text: "沿7号国道向东北约150公里。"
+- how: 从伊萨卢出发
+  text: 沿7号国道向西约90公里，在去图莱亚尔的路上。
+- how: 从图莱亚尔出发
+  text: 沿7号国道向东北约150公里。
 facts:
-- label: "停留时间"
-  value: "停留1至3小时"
-- label: "最佳季节"
-  value: "全年皆宜；观鸟10月至4月"
-- label: "向导"
-  value: "公园内必须有向导"
+- label: 停留时间
+  value: 停留1至3小时
+- label: 最佳季节
+  value: 全年皆宜；观鸟10月至4月
+- label: 向导
+  value: 公园内必须有向导
 related:
-- "destinations/isalo"
-- "destinations/tulear-ifaty"
+- destinations/isalo
+- destinations/tulear-ifaty
 sources:
-- name: "维基百科：宗比采-沃希巴西亚国家公园（英语）"
-  url: "https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park"
-- name: "Parcs de Madagascar：宗比采-沃希巴西亚（步道）（英语）"
-  url: "https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/"
+- name: 维基百科：宗比采-沃希巴西亚国家公园（英语）
+  url: https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park
+- name: Parcs de Madagascar：宗比采-沃希巴西亚（步道）（英语）
+  url: https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/
+faq:
+- q: 不喜欢鸟也值得停留吗?
+  a: 值得,短线路也能看到狐猴和爬行动物。在伊萨鲁和图利亚尔之间,一小时就够活动一下腿脚。停一停花不了多少时间,还能打断漫长的车程。
+- q: 住在哪里?
+  a: 公园里没有住宿。住在伊萨鲁附近的拉诺希拉或图利亚尔。从拉诺希拉早点出发,赶在鸟最活跃时到达公园。
+- q: 选哪条线路?
+  a: 里蒂卡拉线路约一小时,适合看爬行动物和阿氏马岛鹛。洛博线路是两个半小时的环线,遇到狐猴的机会更大。
+- q: 阿氏马岛鹛是什么?
+  a: 一种只生活在这一地区的小鸟。宗比策是看它的最佳地点。观鸟者从世界各地专程来看它,通常在清晨。
+- q: 什么时候去最好?
+  a: 公园全年开放。观鸟的最佳时间是10月至4月。必须有向导,他会帮你找到鸟。
