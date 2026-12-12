@@ -1,0 +1,64 @@
+template: destination
+name: 卡采皮
+title: 卡采皮:马哈赞加对岸的渔村 | MadaTrust
+description: 卡采皮实用指南:从马哈赞加乘渡轮过海、渔村、1901年的灯塔和海岸漫步,半天或一天即可。
+favourite: false
+photo_note: 实景照片待补:开往卡采皮的渡轮
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 西北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 卡采皮最优价格
+verdict: 一座位于贝齐博卡河口的渔村,隔着邦贝托卡湾与马哈赞加隔水相望。人们来这里主要是为了乘渡轮或快艇过海,也为了离开城市换换心情:海滩、独木舟、村庄生活,以及一座建于1901年的灯塔。这里也是通往索阿拉拉和纳莫罗卡石林的土路起点。半天就够,想去灯塔就留一整天。
+likes:
+- 在独木舟之间穿越海湾
+- 离开热闹的马哈赞加后村庄的宁静
+dislikes:
+- 渡轮每天只有一个往返
+- 假期时船常常满员
+sights:
+- name: 穿越邦贝托卡湾
+  must: true
+  text: 乘早班渡轮或快艇,过海本身就是一趟出游,可以眺望马哈赞加和阿拉伯三角帆船。
+- name: 渔村
+  text: 独木舟、晾晒的渔网和当天的渔获,步行游览最好。
+- name: 卡采皮灯塔
+  text: 建于1901年,从村里乘车前往,可以俯瞰海岸。
+tips:
+- kind: bonplan
+  text: 去程坐早班渡轮,回程坐快艇,就能按自己的时间返回。
+- kind: avoid
+  text: 不穿救生衣就上船。出发前一定要一件。
+getting_there:
+- how: 从马哈赞加出发
+  text: 从马罗拉卡码头乘渡轮,约早上8点出发,或乘快艇。过海约需一小时。
+- how: 向南
+  text: 卡采皮是RN19土路的起点,通往米钦朱、索阿拉拉和纳莫罗卡石林。
+facts:
+- label: 游玩时长
+  value: 半天到一天
+- label: 最佳时间
+  value: 4月至11月
+- label: 适合人群
+  value: 好奇的旅行者、家庭、南下的旅行者
+related:
+- destinations/mahajanga
+- destinations/tsingy-de-namoroka
+- destinations/mahavavy-kinkony
+- preparer/bateaux-traversees
+faq:
+- q: 怎样从马哈赞加去卡采皮?
+  a: 乘渡轮,约早上8点从马罗拉卡码头出发,每天一个往返;或乘快艇。过海约一小时。
+- q: 卡采皮可以一日往返吗?
+  a: 可以。看村庄和海滩半天就够。如果想去灯塔,请留出一整天。
+- q: 过海安全吗?
+  a: 2025年港口当局重申必须穿救生衣。一定要求提供救生衣,避开超载的船。
+sources:
+- name: Evaneos:卡采皮
+  url: https://www.evaneos.fr/madagascar/voyage/etape/91-katsepy/
+- name: L'Express de Madagascar:卡采皮航线的海上安全(2025年)
+  url: https://www.lexpress.mg/2025/08/katsepy-rappel-des-mesures-de-securite.html
