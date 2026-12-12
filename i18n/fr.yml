@@ -117,6 +117,8 @@ footer_cols:
       page: a-propos
     - label: Contact
       page: contact
+    - label: Pro et collaboration
+      page: pro
     - label: Mentions légales
       page: mentions-legales
     - label: Confidentialité
@@ -139,3 +141,4 @@ hero_service: "Devis gratuit : nous comparons les agences locales agréées et n
 cta_dest: "Recevoir un devis pour {name}"
 updated_text: "Mise à jour : décembre 2026"
 owner_tip_title: "Le conseil de notre équipe"
+pro_link: "Pro et collab"

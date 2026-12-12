@@ -159,6 +159,8 @@ footer_cols:
       page: a-propos
     - label: Контакты
       page: contact
+    - label: Профессионалам и партнёрам
+      page: pro
     - label: Правовая информация
       page: mentions-legales
     - label: Конфиденциальность
@@ -181,3 +183,4 @@ hero_service: "Бесплатный расчёт: мы сравниваем ли
 cta_dest: "Получить расчёт: {name}"
 updated_text: "Обновлено в декабре 2026"
 owner_tip_title: "Совет команды"
+pro_link: "Партнёрам"

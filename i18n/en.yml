@@ -117,6 +117,8 @@ footer_cols:
       page: a-propos
     - label: Contact
       page: contact
+    - label: Pro and partnerships
+      page: pro
     - label: Legal notice
       page: mentions-legales
     - label: Privacy
@@ -139,3 +141,4 @@ hero_service: "Free quote: we compare licensed local agencies and negotiate for 
 cta_dest: "Get a quote for {name}"
 updated_text: "Updated: December 2026"
 owner_tip_title: "Our team's tip"
+pro_link: "Pro and collab"

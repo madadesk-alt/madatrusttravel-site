@@ -159,6 +159,8 @@ footer_cols:
       page: a-propos
     - label: 联系我们
       page: contact
+    - label: 商务与合作
+      page: pro
     - label: 法律声明
       page: mentions-legales
     - label: 隐私
@@ -181,3 +183,4 @@ hero_service: "免费报价：我们比较持证的当地旅行社，替您议�
 cta_dest: "获取{name}的报价"
 updated_text: "更新于2026年12月"
 owner_tip_title: "团队小贴士"
+pro_link: "商务合作"

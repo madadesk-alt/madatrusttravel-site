@@ -117,6 +117,8 @@ footer_cols:
       page: a-propos
     - label: Contacto
       page: contact
+    - label: Pro y colaboración
+      page: pro
     - label: Aviso legal
       page: mentions-legales
     - label: Privacidad
@@ -139,3 +141,4 @@ hero_service: "Presupuesto gratis: comparamos agencias locales autorizadas y neg
 cta_dest: "Recibir un presupuesto para {name}"
 updated_text: "Actualizado: diciembre de 2026"
 owner_tip_title: "El consejo de nuestro equipo"
+pro_link: "Pro y colab"

@@ -159,6 +159,8 @@ footer_cols:
       page: a-propos
     - label: Kontakt
       page: contact
+    - label: Pro und Kooperation
+      page: pro
     - label: Impressum
       page: mentions-legales
     - label: Datenschutz
@@ -181,3 +183,4 @@ hero_service: "Kostenloses Angebot: Wir vergleichen lizenzierte lokale Agenturen
 cta_dest: "Angebot für {name} erhalten"
 updated_text: "Aktualisiert: Dezember 2026"
 owner_tip_title: "Der Tipp unseres Teams"
+pro_link: "Pro und Koop"

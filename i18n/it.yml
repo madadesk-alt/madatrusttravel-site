@@ -117,6 +117,8 @@ footer_cols:
       page: a-propos
     - label: Contatti
       page: contact
+    - label: Pro e collaborazioni
+      page: pro
     - label: Note legali
       page: mentions-legales
     - label: Privacy
@@ -139,3 +141,4 @@ hero_service: "Preventivo gratuito: confrontiamo le agenzie locali autorizzate e
 cta_dest: "Ricevi un preventivo per {name}"
 updated_text: "Aggiornato: dicembre 2026"
 owner_tip_title: "Il consiglio del nostro team"
+pro_link: "Pro e collab"
