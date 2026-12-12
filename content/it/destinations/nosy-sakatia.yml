@@ -1,0 +1,66 @@
+template: destination
+name: Nosy Sakatia
+title: 'Nosy Sakatia: nuotare con le tartarughe vicino a Nosy Be | MadaTrust'
+description: 'Guida pratica a Nosy Sakatia: tartarughe verdi nelle praterie marine, snorkeling e immersioni, un''isola tranquilla a pochi minuti di barca a ovest di Nosy Be.'
+favourite: false
+photo_note: 'Foto reale da fornire: tartaruga verde a Nosy Sakatia'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATE]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Nosy Sakatia al miglior prezzo
+verdict: 'Una piccola isola tranquilla a ovest di Nosy Be, a cinque-quindici minuti di barca dalla spiaggia di Chanty Beach. Si viene soprattutto per nuotare con le tartarughe verdi, che brucano le praterie marine vicino alla riva. Più tranquilla di Nosy Tanikely, l''isola non ha strade: solo sentieri, villaggi e alberi di mango. Mezza giornata basta per le tartarughe, una notte in un lodge per godersi la calma.'
+likes:
+- Le tartarughe verdi, facili da vedere con una maschera
+- La calma, lontano dal movimento di Nosy Be
+dislikes:
+- Mare più mosso da dicembre ad aprile
+- Uscite di gruppo che possono disturbare le tartarughe
+sights:
+- name: Le tartarughe delle praterie
+  must: true
+  text: Nella baia di Ambohibe le tartarughe verdi brucano le praterie poco profonde. Con maschera e boccaglio le si vede spesso senza allontanarsi.
+- name: Le immersioni intorno all'isola
+  text: Giardini di corallo poco profondi per principianti e siti più profondi per sub esperti, con i centri di Nosy Be o dell'isola.
+- name: I sentieri e i villaggi
+  text: Una passeggiata attraverso l'isola, tra spiagge, alberi di mango e villaggi di pescatori.
+tips:
+- kind: bonplan
+  text: 'Partite presto la mattina: il mare è più calmo e condividete le tartarughe con meno barche.'
+- kind: avoid
+  text: Toccare o inseguire le tartarughe. Mantenete le distanze e lasciatele risalire a respirare.
+getting_there:
+- how: Da Nosy Be
+  text: in barca da Chanty Beach, sulla costa ovest, in cinque-quindici minuti.
+- how: In escursione
+  text: la maggior parte degli hotel e dei centri immersioni di Nosy Be propone l'uscita di mezza giornata.
+facts:
+- label: Quanto tempo
+  value: Mezza giornata o una notte sull'isola
+- label: Periodo migliore
+  value: Da aprile a novembre, mare più calmo
+- label: Per chi
+  value: Appassionati di snorkeling, sub, famiglie
+related:
+- destinations/nosy-be
+- destinations/nosy-tanikely
+- destinations/nosy-komba
+- preparer/plongee-snorkeling
+faq:
+- q: Si è sicuri di vedere le tartarughe a Nosy Sakatia?
+  a: Con gli animali selvatici non c'è mai garanzia, ma le tartarughe verdi sono spesso nelle praterie della baia. Le probabilità aumentano con una guida locale.
+- q: Bisogna saper fare immersioni?
+  a: No. Le tartarughe si vedono di solito con maschera e boccaglio, vicino alla superficie. Le immersioni con bombole permettono di scoprire i siti più profondi intorno all'isola.
+- q: Si può dormire sull'isola?
+  a: Sì, alcuni lodge accolgono ospiti. Una notte permette di godersi la calma quando le escursioni sono ripartite.
+- q: Nosy Sakatia o Nosy Tanikely?
+  a: Tanikely è un parco marino molto frequentato, famoso per i pesci. Sakatia è più tranquilla e nota per le tartarughe. Molti viaggiatori fanno entrambe.
+sources:
+- name: 'Fairmoove: Nosy Sakatia e le sue tartarughe'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-sakatia
+- name: 'Evaneos: Nosy Sakatia'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/7315-nosy-sakatia/
