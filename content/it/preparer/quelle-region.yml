@@ -1,90 +1,94 @@
 template: article
-name: "Quale regione per un primo viaggio?"
-title: "Nord, sud, ovest o est: quale regione del Madagascar per un primo viaggio"
-description: "Gli Altopiani e la RN7, l'ovest dei baobab e degli Tsingy, le foreste dell'est, il nord e le sue isole: cosa offre ogni regione, la stagione giusta e per chi è adatta."
-kicker: "Preparare il viaggio"
+name: Quale regione per un primo viaggio?
+title: 'Nord, sud, ovest o est: quale regione del Madagascar per un primo viaggio'
+description: 'Gli Altopiani e la RN7, l''ovest dei baobab e degli Tsingy, le foreste dell''est, il nord e le sue isole: cosa offre ogni regione, la stagione giusta e per chi è adatta.'
+kicker: Preparare il viaggio
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparare"
-    page: preparer
-intro: "Il Madagascar non si visita in una volta sola. Ogni regione ha i suoi paesaggi, la sua stagione e il suo ritmo. Per un primo viaggio, la cosa più importante è scegliere una o due regioni che vi somigliano, invece di cercare di vedere tutto."
-warning: "France Diplomatie sconsiglia gli spostamenti nella regione di Anosy, intorno a Betroka, e invita alla prudenza ad Anjozorobe. Consultate i suoi consigli aggiornati prima di fissare l'itinerario."
-
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: Il Madagascar non si visita in una volta sola. Ogni regione ha i suoi paesaggi, la sua stagione e il suo ritmo. Per un primo viaggio, la cosa più importante è scegliere una o due regioni che vi somigliano, invece di cercare di vedere tutto.
+warning: France Diplomatie sconsiglia gli spostamenti nella regione di Anosy, intorno a Betroka, e invita alla prudenza ad Anjozorobe. Consultate i suoi consigli aggiornati prima di fissare l'itinerario.
+facts_title: L'essenziale
 facts:
-  - label: "Il più classico"
-    value: "La RN7, dagli Altopiani all'Isalo"
-  - label: "Il più spettacolare"
-    value: "L'ovest: baobab e Tsingy, nella stagione secca"
-  - label: "Per i lemuri"
-    value: "Le foreste dell'est, come Andasibe o Ranomafana"
-  - label: "Per il mare"
-    value: "Nosy Be, Sainte-Marie o il sud-ovest"
-
+- label: Il più classico
+  value: La RN7, dagli Altopiani all'Isalo
+- label: Il più spettacolare
+  value: 'L''ovest: baobab e Tsingy, nella stagione secca'
+- label: Per i lemuri
+  value: Le foreste dell'est, come Andasibe o Ranomafana
+- label: Per il mare
+  value: Nosy Be, Sainte-Marie o il sud-ovest
 sections:
-  - heading: "Gli Altopiani e la RN7"
-    photo: "img/rizieres-collines"
-    caption: "Risaie a terrazze sugli Altopiani. La RN7 attraversa questi paesaggi per diversi giorni."
-    paragraphs:
-      - "È il tour più conosciuto, e a ragione. La strada scende da Tana verso sud attraversando risaie, villaggi di mattoni, la foresta pluviale di Ranomafana, altopiani immensi e i canyon dell'Isalo, fino al mare a Ifaty o Anakao. Lungo il percorso si incontrano l'artigianato di Antsirabe, Ambositra e Ambalavao, e la vita delle campagne."
-      - "La strada è asfaltata, le tappe sono collaudate e gli hotel numerosi. È la scelta migliore se volete un po' di tutto, senza troppa avventura. A luglio e agosto sugli Altopiani fa fresco: portate un maglione."
-
-  - heading: "L'ovest: baobab, Tsingy e piste"
-    paragraphs:
-      - "Il viale dei Baobab vicino a Morondava, la foresta di Kirindy e gli Tsingy di Bemaraha sono tra i paesaggi più famosi dell'isola. Ci si arriva soprattutto in aereo fino a Morondava, poi in 4x4 su lunghe piste. Si può anche arrivare dalla Tsiribihina, scendendo il fiume in barca."
-      - "Questa regione è riservata alla stagione secca. Gli Tsingy chiudono di solito durante la stagione delle piogge, quando le piste diventano impraticabili. È adatta ai viaggiatori che accettano giornate di pista e un comfort più semplice."
-
-  - heading: "L'est: foreste pluviali e canale dei Pangalanes"
-    paragraphs:
-      - "A tre o quattro ore di strada da Tana, Andasibe è il parco più facile da raggiungere per vedere i lemuri, tra cui l'indri e il suo canto. Più lontano, il canale dei Pangalanes e la costa di Tamatave offrono un'altra atmosfera, più tropicale. L'est è verde perché piove molto, in tutte le stagioni: portate una giacca impermeabile."
-
-  - heading: "Il nord e le isole"
-    paragraphs:
-      - "Il nord riunisce paesaggi molto diversi in pochi chilometri: la baia di Diego-Suarez e il mare di Smeraldo, la foresta della Montagna d'Ambra, gli tsingy dell'Ankarana, le piantagioni di cacao vicino ad Ambanja, poi l'arcipelago di Nosy Be. È una buona regione per combinare natura e spiaggia senza troppa strada."
-      - "Sainte-Marie, sulla costa orientale, è un'altra opzione per il mare, più tranquilla di Nosy Be, con le balene a luglio, agosto e settembre. Ci si arriva soprattutto in aereo."
-
-  - heading: "Il profondo sud e le regioni isolate"
-    paragraphs:
-      - "Fort-Dauphin e Berenty, il Makay, Masoala o Marojejy sono magnifici, ma più difficili da raggiungere, più cari e spesso più faticosi. Si addicono meglio a un secondo viaggio, o a viaggiatori che hanno tempo e l'abitudine ai viaggi d'avventura."
-
-  - heading: "Le regioni a confronto"
-    table:
-      head: ["Regione", "Per chi", "Stagione migliore"]
-      rows:
-        - ["Altopiani e RN7", "Primo viaggio, cultura, paesaggi vari", "Da maggio a settembre, fino a novembre per il sud della strada"]
-        - ["Ovest, baobab e Tsingy", "Paesaggi spettacolari, gusto dell'avventura", "Da maggio a ottobre"]
-        - ["Est, Andasibe", "Lemuri, foresta, soggiorno breve", "Da settembre a novembre, ma può piovere tutto l'anno"]
-        - ["Nord e Nosy Be", "Natura e spiaggia, poca strada", "Da maggio a novembre"]
-        - ["Sainte-Marie", "Spiaggia tranquilla, balene", "Da luglio a settembre per le balene"]
-        - ["Profondo sud e regioni isolate", "Secondo viaggio, viaggiatori esperti", "Stagione secca"]
-
+- heading: Gli Altopiani e la RN7
+  photo: img/rizieres-collines
+  caption: Risaie a terrazze sugli Altopiani. La RN7 attraversa questi paesaggi per diversi giorni.
+  paragraphs:
+  - È il tour più conosciuto, e a ragione. La strada scende da Tana verso sud attraversando risaie, villaggi di mattoni, la foresta pluviale di Ranomafana, altopiani immensi e i canyon dell'Isalo, fino al mare a Ifaty o Anakao. Lungo il percorso si incontrano l'artigianato di Antsirabe, Ambositra e Ambalavao, e la vita delle campagne.
+  - 'La strada è asfaltata, le tappe sono collaudate e gli hotel numerosi. È la scelta migliore se volete un po'' di tutto, senza troppa avventura. A luglio e agosto sugli Altopiani fa fresco: portate un maglione.'
+- heading: 'L''ovest: baobab, Tsingy e piste'
+  paragraphs:
+  - Il viale dei Baobab vicino a Morondava, la foresta di Kirindy e gli Tsingy di Bemaraha sono tra i paesaggi più famosi dell'isola. Ci si arriva soprattutto in aereo fino a Morondava, poi in 4x4 su lunghe piste. Si può anche arrivare dalla Tsiribihina, scendendo il fiume in barca.
+  - Questa regione è riservata alla stagione secca. Gli Tsingy chiudono di solito durante la stagione delle piogge, quando le piste diventano impraticabili. È adatta ai viaggiatori che accettano giornate di pista e un comfort più semplice.
+- heading: 'L''est: foreste pluviali e canale dei Pangalanes'
+  paragraphs:
+  - 'A tre o quattro ore di strada da Tana, Andasibe è il parco più facile da raggiungere per vedere i lemuri, tra cui l''indri e il suo canto. Più lontano, il canale dei Pangalanes e la costa di Tamatave offrono un''altra atmosfera, più tropicale. L''est è verde perché piove molto, in tutte le stagioni: portate una giacca impermeabile.'
+- heading: Il nord e le isole
+  paragraphs:
+  - 'Il nord riunisce paesaggi molto diversi in pochi chilometri: la baia di Diego-Suarez e il mare di Smeraldo, la foresta della Montagna d''Ambra, gli tsingy dell''Ankarana, le piantagioni di cacao vicino ad Ambanja, poi l''arcipelago di Nosy Be. È una buona regione per combinare natura e spiaggia senza troppa strada.'
+  - Sainte-Marie, sulla costa orientale, è un'altra opzione per il mare, più tranquilla di Nosy Be, con le balene a luglio, agosto e settembre. Ci si arriva soprattutto in aereo.
+- heading: Il profondo sud e le regioni isolate
+  paragraphs:
+  - Fort-Dauphin e Berenty, il Makay, Masoala o Marojejy sono più difficili da raggiungere, più cari e spesso più faticosi. Sono più adatti a un secondo viaggio, o a viaggiatori con tempo ed esperienza di viaggi d'avventura.
+- heading: Le regioni a confronto
+  table:
+    head:
+    - Regione
+    - Per chi
+    - Stagione migliore
+    rows:
+    - - Altopiani e RN7
+      - Primo viaggio, cultura, paesaggi vari
+      - Da maggio a settembre, fino a novembre per il sud della strada
+    - - Ovest, baobab e Tsingy
+      - Paesaggi spettacolari, gusto dell'avventura
+      - Da maggio a ottobre
+    - - Est, Andasibe
+      - Lemuri, foresta, soggiorno breve
+      - Da settembre a novembre, ma può piovere tutto l'anno
+    - - Nord e Nosy Be
+      - Natura e spiaggia, poca strada
+      - Da maggio a novembre
+    - - Sainte-Marie
+      - Spiaggia tranquilla, balene
+      - Da luglio a settembre per le balene
+    - - Profondo sud e regioni isolate
+      - Secondo viaggio, viaggiatori esperti
+      - Stagione secca
 tips:
-  - kind: bonplan
-    text: "Per un primo viaggio di due settimane, la combinazione più equilibrata resta una regione da scoprire, come la RN7 o l'ovest, poi qualche giorno di mare."
-  - kind: avoid
-    text: "Mescolare il nord, l'ovest e la RN7 in quindici giorni. Passereste più tempo in aereo e in auto che nei luoghi."
-
+- kind: bonplan
+  text: Per un primo viaggio di due settimane, la combinazione più equilibrata resta una regione da scoprire, come la RN7 o l'ovest, poi qualche giorno di mare.
+- kind: avoid
+  text: Mescolare il nord, l'ovest e la RN7 in quindici giorni. Passereste più tempo in aereo e in auto che nei luoghi.
 faq:
-  - q: "Qual è la regione migliore per un primo viaggio?"
-    a: "La RN7 è la scelta più semplice e completa: strada asfaltata, tappe collaudate, paesaggi vari, artigianato e parchi. Se viaggiate nella stagione secca e amate l'avventura, anche l'ovest dei baobab e degli Tsingy è un'ottima scelta."
-  - q: "Dove vedere i lemuri facilmente?"
-    a: "Andasibe, a poche ore di strada da Tana, è la cosa più semplice. Ranomafana, sulla RN7, è un'altra ottima opzione. Se ne vedono anche al nord e all'ovest."
-  - q: "Quale regione scegliere per la spiaggia?"
-    a: "Nosy Be per il mare caldo e le escursioni in barca, Sainte-Marie per la calma e le balene in stagione, Ifaty e Anakao sulla costa sud-occidentale per concludere un tour sulla RN7."
-  - q: "Si può visitare l'ovest nella stagione delle piogge?"
-    a: "È sconsigliato. Le piste diventano impraticabili e gli Tsingy chiudono di solito durante la stagione delle piogge. Tenete l'ovest per la stagione secca."
-  - q: "Ci sono regioni da evitare?"
-    a: "France Diplomatie sconsiglia gli spostamenti nella regione di Anosy, intorno a Betroka, e invita alla prudenza ad Anjozorobe. Consultate i suoi consigli aggiornati, e quelli del vostro paese, prima di partire."
-
+- q: Qual è la regione migliore per un primo viaggio?
+  a: 'La RN7 è la scelta più semplice e completa: strada asfaltata, tappe collaudate, paesaggi vari, artigianato e parchi. Se viaggiate nella stagione secca e amate l''avventura, anche l''ovest dei baobab e degli Tsingy è un''ottima scelta.'
+- q: Dove vedere i lemuri facilmente?
+  a: Andasibe, a poche ore di strada da Tana, è la cosa più semplice. Ranomafana, sulla RN7, è un'altra ottima opzione. Se ne vedono anche al nord e all'ovest.
+- q: Quale regione scegliere per la spiaggia?
+  a: Nosy Be per il mare caldo e le escursioni in barca, Sainte-Marie per la calma e le balene in stagione, Ifaty e Anakao sulla costa sud-occidentale per concludere un tour sulla RN7.
+- q: Si può visitare l'ovest nella stagione delle piogge?
+  a: È sconsigliato. Le piste diventano impraticabili e gli Tsingy chiudono di solito durante la stagione delle piogge. Tenete l'ovest per la stagione secca.
+- q: Ci sono regioni da evitare?
+  a: France Diplomatie sconsiglia gli spostamenti nella regione di Anosy, intorno a Betroka, e invita alla prudenza ad Anjozorobe. Consultate i suoi consigli aggiornati, e quelli del vostro paese, prima di partire.
 sources:
-  - name: "France Diplomatie: consigli ai viaggiatori per il Madagascar (sicurezza per regione; in francese)"
-    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
-  - name: "Le Routard: quando andare in Madagascar (in francese)"
-    url: "https://www.routard.com/guide/madagascar/945/meteo.htm"
-
+- name: 'France Diplomatie: consigli ai viaggiatori per il Madagascar (sicurezza per regione; in francese)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'Le Routard: quando andare in Madagascar (in francese)'
+  url: https://www.routard.com/guide/madagascar/945/meteo.htm
 related:
-  - preparer/combien-de-jours
-  - preparer/meilleure-saison
-  - destinations
-  - itineraires
+- preparer/combien-de-jours
+- preparer/meilleure-saison
+- destinations
+- itineraires

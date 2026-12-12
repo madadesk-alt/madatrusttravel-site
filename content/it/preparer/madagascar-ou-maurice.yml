@@ -1,90 +1,97 @@
 template: article
-name: "Madagascar o Mauritius?"
-title: "Madagascar o Mauritius: due viaggi molto diversi nell'oceano Indiano"
-description: "Dimensioni, paesaggi, fauna, spiagge, comfort, strade, budget e stagione: cosa separa un viaggio in Madagascar da un soggiorno a Mauritius, per scegliere quello che fa per voi."
-kicker: "Preparare il viaggio"
+name: Madagascar o Mauritius?
+title: 'Madagascar o Mauritius: due viaggi molto diversi nell''oceano Indiano'
+description: 'Dimensioni, paesaggi, fauna, spiagge, comfort, strade, budget e stagione: cosa separa un viaggio in Madagascar da un soggiorno a Mauritius, per scegliere quello che fa per voi.'
+kicker: Preparare il viaggio
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparare"
-    page: preparer
-intro: "Le due isole sono vicine, a circa due ore di volo l'una dall'altra, e vengono spesso confrontate. Eppure offrono due viaggi che non hanno quasi nulla in comune. Mauritius è una piccola isola fatta per riposarsi in riva a una laguna. Il Madagascar è un paese-continente che si percorre, con le sue strade, le sue foreste e i suoi villaggi."
-warning: "Questo confronto resta generale. Prezzi, voli e condizioni d'ingresso cambiano: verificateli per le vostre date prima di prenotare."
-
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: Le due isole sono vicine, a circa due ore di volo l'una dall'altra, e vengono spesso confrontate. Eppure offrono due viaggi che non hanno quasi nulla in comune. Mauritius è una piccola isola fatta per riposarsi in riva a una laguna. Il Madagascar è un paese-continente che si percorre, con le sue strade, le sue foreste e i suoi villaggi.
+warning: 'Questo confronto resta generale. Prezzi, voli e condizioni d''ingresso cambiano: verificateli per le vostre date prima di prenotare.'
+facts_title: L'essenziale
 facts:
-  - label: "Dimensioni"
-    value: "Il Madagascar è quasi 300 volte più grande di Mauritius"
-  - label: "Per riposarsi"
-    value: "Mauritius"
-  - label: "Per scoprire"
-    value: "Il Madagascar"
-  - label: "Entrambi"
-    value: "Un tour in Madagascar, poi qualche giorno a Mauritius"
-
+- label: Dimensioni
+  value: Il Madagascar è quasi 300 volte più grande di Mauritius
+- label: Per riposarsi
+  value: Mauritius
+- label: Per scoprire
+  value: Il Madagascar
+- label: Entrambi
+  value: Un tour in Madagascar, poi qualche giorno a Mauritius
 sections:
-  - heading: "Due scale che non hanno nulla in comune"
-    photo: "destinations/nosy-be"
-    caption: "L'arcipelago di Nosy Be. Anche in Madagascar ci sono spiagge, ma spesso ci si arriva dopo giorni di strada."
-    paragraphs:
-      - "Il Madagascar copre circa 587.000 km², più della Francia. Mauritius supera di poco i 2.000 km²: se ne fa il giro in auto in una giornata. A Mauritius si sceglie un hotel e si fanno escursioni da lì. In Madagascar si cambia hotel quasi ogni sera, si passano ore in strada e si prendono spesso uno o due voli interni."
-
-  - heading: "Cosa si viene a cercare"
-    table:
-      head: ["", "Madagascar", "Mauritius"]
-      rows:
-        - ["Paesaggi", "Foreste pluviali, baobab, tsingy, canyon, risaie, spiagge", "Lagune, spiagge, montagne vulcaniche, campi di canna"]
-        - ["Fauna", "Lemuri, camaleonti, balene: una fauna unica al mondo", "Fauna più limitata, belle immersioni e delfini"]
-        - ["Ritmo", "Tour, giornate di strada, diverse tappe", "Soggiorno in un luogo, escursioni in giornata"]
-        - ["Comfort", "Molto variabile: dal lodge di charme all'hotel molto semplice", "Alberghi di buon livello quasi ovunque"]
-        - ["Strade", "Lente, spesso rovinate, mai di notte", "Buone, distanze brevi"]
-        - ["Salute", "Malaria in gran parte dell'isola, cure limitate fuori da Tana", "Niente malaria"]
-        - ["Formalità per i francesi", "Visto obbligatorio, online o all'arrivo", "Nessun visto per un soggiorno turistico di meno di tre mesi"]
-
-  - heading: "Il budget"
-    paragraphs:
-      - "Nella vita di tutti i giorni il Madagascar costa meno: pasti, piccoli hotel, artigianato. Ma il prezzo di un tour sale in fretta con l'auto e l'autista, i voli interni e i lodge dei parchi. Mauritius, al contrario, costa di più a notte, soprattutto nei grandi hotel sul mare, ma si spende poco in trasporti."
-      - "Due settimane su ciascuna delle isole possono costare un prezzo simile. La differenza dipende soprattutto dal livello di comfort scelto e dal numero di voli interni."
-
-  - heading: "Quale isola per chi"
-    bullets:
-      - "Mauritius se volete soprattutto riposarvi, viaggiare con bambini piccoli senza vincoli o fare un viaggio di nozze tutto comfort."
-      - "Il Madagascar se volete scoprire, vedere animali che non esistono altrove, incontrare persone e accettare un po' di imprevisti."
-      - "Il Madagascar con un finale a Nosy Be o Sainte-Marie se volete entrambe le cose senza cambiare paese."
-      - "Una combinazione Madagascar e poi Mauritius se volete un vero tour e una vera pausa, con un hotel di gran comfort alla fine."
-
-  - heading: "E la stagione?"
-    paragraphs:
-      - "Le due isole seguono lo stesso ritmo generale: una stagione più secca e fresca da maggio a ottobre, e una stagione calda e umida da novembre ad aprile, con rischio di cicloni, soprattutto da gennaio a marzo. In Madagascar la stagione decide cosa si può vedere, perché alcune piste diventano impraticabili sotto la pioggia. A Mauritius cambia soprattutto la temperatura dell'acqua e il numero di giornate di sole."
-
+- heading: Due scale che non hanno nulla in comune
+  photo: destinations/nosy-be
+  caption: L'arcipelago di Nosy Be. Anche in Madagascar ci sono spiagge, ma spesso ci si arriva dopo giorni di strada.
+  paragraphs:
+  - 'Il Madagascar copre circa 587.000 km², più della Francia. Mauritius supera di poco i 2.000 km²: se ne fa il giro in auto in una giornata. A Mauritius si sceglie un hotel e si fanno escursioni da lì. In Madagascar si cambia hotel quasi ogni sera, si passano ore in strada e si prendono spesso uno o due voli interni.'
+- heading: Cosa si viene a cercare
+  table:
+    head:
+    - ''
+    - Madagascar
+    - Mauritius
+    rows:
+    - - Paesaggi
+      - Foreste pluviali, baobab, tsingy, canyon, risaie, spiagge
+      - Lagune, spiagge, montagne vulcaniche, campi di canna
+    - - Fauna
+      - 'Lemuri, camaleonti, balene: una fauna unica al mondo'
+      - Fauna più limitata, belle immersioni e delfini
+    - - Ritmo
+      - Tour, giornate di strada, diverse tappe
+      - Soggiorno in un luogo, escursioni in giornata
+    - - Comfort
+      - 'Molto variabile: dal lodge di charme all''hotel molto semplice'
+      - Alberghi di buon livello quasi ovunque
+    - - Strade
+      - Lente, spesso rovinate, mai di notte
+      - Buone, distanze brevi
+    - - Salute
+      - Malaria in gran parte dell'isola, cure limitate fuori da Tana
+      - Niente malaria
+    - - Formalità per i francesi
+      - Visto obbligatorio, online o all'arrivo
+      - Nessun visto per un soggiorno turistico di meno di tre mesi
+- heading: Il budget
+  paragraphs:
+  - 'Nella vita di tutti i giorni il Madagascar costa meno: pasti, piccoli hotel, artigianato. Ma il prezzo di un tour sale in fretta con l''auto e l''autista, i voli interni e i lodge dei parchi. Mauritius, al contrario, costa di più a notte, soprattutto nei grandi hotel sul mare, ma si spende poco in trasporti.'
+  - Due settimane su ciascuna delle isole possono costare un prezzo simile. La differenza dipende soprattutto dal livello di comfort scelto e dal numero di voli interni.
+- heading: Quale isola per chi
+  bullets:
+  - Mauritius se volete soprattutto riposarvi, viaggiare con bambini piccoli senza vincoli o fare un viaggio di nozze tutto comfort.
+  - Il Madagascar se volete scoprire, vedere animali che non esistono altrove, incontrare persone e accettare un po' di imprevisti.
+  - Il Madagascar con un finale a Nosy Be o Sainte-Marie se volete entrambe le cose senza cambiare paese.
+  - Un combinato Madagascar poi Mauritius se volete sia un circuito sia qualche giorno di riposo in un hotel di grande comfort.
+- heading: E la stagione?
+  paragraphs:
+  - 'Le due isole seguono lo stesso ritmo generale: una stagione più secca e fresca da maggio a ottobre, e una stagione calda e umida da novembre ad aprile, con rischio di cicloni, soprattutto da gennaio a marzo. In Madagascar la stagione decide cosa si può vedere, perché alcune piste diventano impraticabili sotto la pioggia. A Mauritius cambia soprattutto la temperatura dell''acqua e il numero di giornate di sole.'
 tips:
-  - kind: bonplan
-    text: "Siete indecisi? Fate entrambi. Air Mauritius collega Mauritius ad Antananarivo: un tour di due settimane in Madagascar seguito da quattro giorni a Mauritius è una combinazione classica."
-  - kind: avoid
-    text: "Scegliere il Madagascar pensando di trovarvi il comfort e la facilità di Mauritius. Il viaggio sarà magnifico, ma richiede pazienza."
-
+- kind: bonplan
+  text: 'Siete indecisi? Fate entrambi. Air Mauritius collega Mauritius ad Antananarivo: un tour di due settimane in Madagascar seguito da quattro giorni a Mauritius è una combinazione classica.'
+- kind: avoid
+  text: 'Scegliere il Madagascar aspettandosi il comfort e la facilità di Mauritius: lì il viaggio richiede più pazienza.'
 faq:
-  - q: "Madagascar o Mauritius per un viaggio di nozze?"
-    a: "Mauritius per un soggiorno tutto comfort in riva a una laguna. Il Madagascar per un viaggio più avventuroso, con un finale a Nosy Be o Sainte-Marie. Molte coppie combinano le due."
-  - q: "Quale costa meno?"
-    a: "La vita quotidiana costa meno in Madagascar, ma un tour con autista e voli interni diventa presto caro. Mauritius costa di più a notte, ma poco in trasporti. Su due settimane, i budget possono essere vicini."
-  - q: "Si possono vedere lemuri a Mauritius?"
-    a: "No. Allo stato selvatico, i lemuri vivono solo in Madagascar e nell'arcipelago delle Comore, Mayotte compresa, dove li ha introdotti l'uomo. È uno dei grandi motivi per scegliere il Madagascar."
-  - q: "Serve il visto per entrambe?"
-    a: "Per il Madagascar sì: si ottiene online o all'arrivo. Per Mauritius, i cittadini francesi non hanno bisogno di visto per un soggiorno turistico di meno di tre mesi. Verificate le regole per la vostra nazionalità."
-  - q: "Quanto dura il volo tra le due isole?"
-    a: "Circa due ore tra Antananarivo e Mauritius, con Air Mauritius."
-
+- q: Madagascar o Mauritius per un viaggio di nozze?
+  a: Mauritius per un soggiorno tutto comfort in riva a una laguna. Il Madagascar per un viaggio più avventuroso, con un finale a Nosy Be o Sainte-Marie. Molte coppie combinano le due.
+- q: Quale costa meno?
+  a: La vita quotidiana costa meno in Madagascar, ma un tour con autista e voli interni diventa presto caro. Mauritius costa di più a notte, ma poco in trasporti. Su due settimane, i budget possono essere vicini.
+- q: Si possono vedere lemuri a Mauritius?
+  a: No. Allo stato selvatico, i lemuri vivono solo in Madagascar e nell'arcipelago delle Comore, Mayotte compresa, dove li ha introdotti l'uomo. È uno dei grandi motivi per scegliere il Madagascar.
+- q: Serve il visto per entrambe?
+  a: 'Per il Madagascar sì: si ottiene online o all''arrivo. Per Mauritius, i cittadini francesi non hanno bisogno di visto per un soggiorno turistico di meno di tre mesi. Verificate le regole per la vostra nazionalità.'
+- q: Quanto dura il volo tra le due isole?
+  a: Circa due ore tra Antananarivo e Mauritius, con Air Mauritius.
 sources:
-  - name: "France Diplomatie: consigli ai viaggiatori per Mauritius (ingresso e soggiorno; in francese)"
-    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice"
-  - name: "France Diplomatie: consigli ai viaggiatori per il Madagascar (in francese)"
-    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
-  - name: "Air Mauritius: voli da Antananarivo"
-    url: "https://www.airmauritius.com/flights/fr/vols-de-antananarivo"
-
+- name: 'France Diplomatie: consigli ai viaggiatori per Mauritius (ingresso e soggiorno; in francese)'
+  url: https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice
+- name: 'France Diplomatie: consigli ai viaggiatori per il Madagascar (in francese)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'Air Mauritius: voli da Antananarivo'
+  url: https://www.airmauritius.com/flights/fr/vols-de-antananarivo
 related:
-  - preparer/combiner-iles
-  - preparer/voyage-de-noces
-  - preparer/quelle-region
-  - destinations/nosy-be
+- preparer/combiner-iles
+- preparer/voyage-de-noces
+- preparer/quelle-region
+- destinations/nosy-be
