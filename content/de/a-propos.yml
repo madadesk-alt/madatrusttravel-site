@@ -4,43 +4,48 @@ title: 'Über uns: ein Madagaskar-Reiseführer, vor Ort gemacht'
 description: Hinter MadaTrust Travel steht ein kleines madagassisches Team mit Sitz in Madagaskar. Wie wir Informationen prüfen, unsere Partneragenturen und wie das Angebot funktioniert.
 kicker: Über uns
 breadcrumb:
-- name: Madagaskar
-  page: index
+  - name: Madagaskar
+    page: index
 intro: MadaTrust Travel ist ein praktischer Reiseführer für Madagaskar, geschrieben in Madagaskar von einem kleinen madagassischen Team.
 facts_title: Kurz gesagt
 facts:
-- label: Gründer
-  value: T. Ramp
-- label: Sitz
-  value: Madagaskar
-- label: Partneragenturen
-  value: Rund zehn, lizenziert
-- label: Kosten für Reisende
-  value: Kostenlos
-- label: Kontakt
-  value: contact@madatrusttravel.com
+  - label: Gründer
+    value: T. Ramp
+  - label: Sitz
+    value: Madagaskar
+  - label: Partneragenturen
+    value: Rund zehn, lizenziert
+  - label: Kosten für Reisende
+    value: Kostenlos
+  - label: Kontakt
+    value: contact@madatrusttravel.com
 sections:
-- heading: Wer wir sind
-  paragraphs:
-  - 'Wir sind Madagassen und leben in Madagaskar. Wir haben diese Website aus einem einfachen Grund gebaut: Reisenden zu helfen, ihren Aufenthalt mit korrekten Informationen zu planen und eine seriöse lokale Agentur zu finden, ohne tagelang zu vergleichen.'
-- heading: Wie wir Informationen prüfen
-  paragraphs:
-  - 'Wir fahren hin. In den Regionen verlassen wir uns auch auf Freunde und auf die Agenturen, mit denen wir arbeiten: Sie melden uns, was sich ändert, eine beschädigte Straße, ein Park, der schließt, ein neuer Preis.'
-  - Für Visum, Gesundheit und Sicherheit nennt jeder Ratgeber unten auf der Seite seine offiziellen Quellen. Prüfen Sie diese Punkte vor der Abreise immer dort nach.
-- heading: Unsere Partneragenturen
-  paragraphs:
-  - Heute arbeiten wir mit rund zehn lokalen Agenturen zusammen, die vom Tourismusministerium zugelassen sind. Weitere kommen hinzu.
-- heading: So funktioniert das Angebot
-  paragraphs:
-  - Sie beschreiben Ihr Vorhaben. Wir holen Angebote bei mehreren Partneragenturen ein, vergleichen und verhandeln und schicken Ihnen das beste Angebot. Sie wählen frei und unverbindlich.
-  - 'MadaTrust Travel vermittelt. Wir sind nicht der Reiseveranstalter: Die Reise wird von der gewählten Agentur verkauft, berechnet und durchgeführt.'
-- heading: Wie sich die Website finanziert
-  paragraphs:
-  - 'Der Service ist für Sie kostenlos. Im Moment verdienen wir nichts: Wir machen diese Website aus Leidenschaft für Madagaskar.'
-- heading: Schreiben Sie uns
-  paragraphs:
-  - Eine Frage, eine Korrektur, ein Tipp zum Teilen? Schreiben Sie an contact@madatrusttravel.com.
+  - heading: Wer wir sind
+    paragraphs:
+      - 'Wir sind Madagassen und leben in Madagaskar. Wir haben diese Website aus einem einfachen Grund gebaut: Reisenden zu helfen, ihren Aufenthalt mit korrekten Informationen zu planen und eine seriöse lokale Agentur zu finden, ohne tagelang zu vergleichen.'
+  - heading: Wie wir Informationen prüfen
+    paragraphs:
+      - 'Wir fahren hin. In den Regionen verlassen wir uns auch auf Freunde und auf die Agenturen, mit denen wir arbeiten: Sie melden uns, was sich ändert, eine beschädigte Straße, ein Park, der schließt, ein neuer Preis.'
+      - Für Visum, Gesundheit und Sicherheit nennt jeder Ratgeber unten auf der Seite seine offiziellen Quellen. Prüfen Sie diese Punkte vor der Abreise immer dort nach.
+  - heading: Unsere Partneragenturen
+    paragraphs:
+      - Heute arbeiten wir mit rund zehn lokalen Agenturen zusammen, die vom Tourismusministerium zugelassen sind. Weitere kommen hinzu.
+  - heading: So funktioniert das Angebot
+    paragraphs:
+      - Sie beschreiben Ihr Vorhaben. Wir holen Angebote bei mehreren Partneragenturen ein, vergleichen und verhandeln und schicken Ihnen das beste Angebot. Sie wählen frei und unverbindlich.
+      - 'MadaTrust Travel vermittelt. Wir sind nicht der Reiseveranstalter: Die Reise wird von der gewählten Agentur verkauft, berechnet und durchgeführt.'
+  - heading: Wie sich die Website finanziert
+    paragraphs:
+      - 'Der Service ist für Sie kostenlos. Im Moment verdienen wir nichts: Wir machen diese Website aus Leidenschaft für Madagaskar.'
+  - heading: Schreiben Sie uns
+    paragraphs:
+      - Eine Frage, eine Korrektur, ein Tipp zum Teilen? Schreiben Sie an contact@madatrusttravel.com.
+      - 'Sie arbeiten in der Reisebranche oder möchten mit uns zusammenarbeiten? Nutzen Sie die Seite Pro und Kooperation: Kreuzen Sie Ihr Anliegen an, die Nachricht schreibt sich von selbst.'
+    cta:
+      label: Pro und Kooperation
+      page: pro
 related:
-- devis
-- preparer
-- destinations
+  - pro
+  - devis
+  - preparer
+  - destinations

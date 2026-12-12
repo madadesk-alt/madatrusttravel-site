@@ -1,0 +1,102 @@
+template: pro
+name: Pro und Kooperation
+title: Pro-Bereich und Kooperation | MadaTrust Travel
+description: 'Agentur, Hotel, Guide, Presse, Fotograf oder Verein: Schreiben Sie dem Team von MadaTrust Travel. Kreuzen Sie Ihr Anliegen an, die Nachricht schreibt sich von selbst.'
+kicker: Profis und Partner
+breadcrumb:
+  - name: Madagaskar
+    page: index
+intro: 'Diese Seite ist für alle Anfragen, die kein Reiseangebot sind: mit uns arbeiten, uns einen Service anbieten, uns einen Fehler melden. Kreuzen Sie an, was auf Sie zutrifft, die Nachricht füllt sich von selbst, und ergänzen Sie sie bei Bedarf.'
+about_title: Was ist MadaTrust Travel?
+about:
+  - MadaTrust Travel ist ein Reiseführer über Madagaskar, geschrieben von einem kleinen madagassischen Team und veröffentlicht in 9 Sprachen.
+  - Für Reisende, die das möchten, holen wir Angebote bei mehreren lizenzierten Agenturen vor Ort ein, vergleichen sie und schicken ihnen das beste. Dieser Service ist für sie kostenlos.
+who_title: Für wen ist diese Seite?
+who:
+  - Lokale Agenturen, Hotels, Lodges und Gästehäuser
+  - Guides, Fahrer, Pirogenführer und Aktivitätsanbieter
+  - Agenturen, Plattformen und Reisedesigner, die Reisen verkaufen
+  - Gruppen, Unternehmen, Schulen und Universitäten
+  - Journalisten, Blogger und Content-Creator
+  - Fotografen, Übersetzer und Texter
+  - Kunsthandwerker, Produzenten, Vereine und lokale Projekte
+  - Tourismusämter, Transportunternehmen und Reisende, die ihre Erfahrung teilen möchten
+how_title: So funktioniert es
+how:
+  - 'Kreuzen Sie ein oder mehrere Kästchen an: Der passende Text wird der Nachricht hinzugefügt.'
+  - 'Ergänzen Sie Ihre Angaben: Name des Betriebs, Ort, Lizenz, Links.'
+  - Unser Team liest Ihre Anfrage und antwortet per E-Mail.
+note: 'Agenturen müssen vom Tourismusministerium lizenziert sein: Bitte geben Sie Ihre Lizenznummer in der Nachricht an.'
+form_title: Ihre Anfrage
+form:
+  name: Vor- und Nachname
+  org: Betrieb oder Organisation
+  email: E-Mail
+  phone: Telefon oder WhatsApp
+  country: Land und Ort
+  website: Website oder Seite
+  topics: Ihr Anliegen (ein oder mehrere Kästchen ankreuzen)
+  message: Nachricht
+  message_ph: 'Kreuzen Sie oben ein Kästchen an: Der Text erscheint hier. Danach können Sie ihn ändern.'
+  clear_label: Nachricht löschen und Häkchen entfernen
+  required_note: Pflichtfelder sind nur Name, E-Mail und Nachricht.
+  consent: Ich bin einverstanden, dass das Team von MadaTrust Travel diese Angaben zur Bearbeitung meiner Anfrage verwendet.
+  submit: Anfrage senden
+topics:
+  - id: agence
+    label: Reiseagentur in Madagaskar
+    text: 'Wir sind eine lizenzierte Reiseagentur in Madagaskar und möchten über MadaTrust Travel Angebotsanfragen von Reisenden erhalten. Unsere Lizenznummer: [ergänzen]. Unsere Schwerpunkte und Regionen: [ergänzen].'
+  - id: hebergement
+    label: Hotel, Lodge oder Gästehaus
+    text: 'Wir betreiben eine Unterkunft in Madagaskar und möchten, dass Ihr Team sie kennt und Reisenden vorschlägt, wenn sie zu ihren Plänen passt. Name und Ort: [ergänzen]. Zimmerzahl und Preisklasse: [ergänzen].'
+  - id: revendeur
+    label: Agentur oder Plattform, die Reisen verkauft
+    text: 'Wir verkaufen Reisen (Agentur, Online-Plattform oder Vertriebsnetz) und möchten unseren Kunden Madagaskar mit Unterstützung Ihres Teams und lizenzierter Agenturen vor Ort anbieten. Name und Land: [ergänzen]. Art der Kundschaft: [ergänzen].'
+  - id: concepteur
+    label: Designer für maßgeschneiderte Reisen
+    text: 'Ich gestalte maßgeschneiderte Reisen (Travel Designer oder unabhängige Reiseberatung) und suche zuverlässige Partner in Madagaskar für meine Kunden. Land: [ergänzen]. Reisestil: [ergänzen].'
+  - id: guide
+    label: Guide, Fahrer oder Aktivitätsanbieter
+    text: 'Ich bin [Guide / Fahrer / Pirogenführer / Aktivitätsanbieter] in Madagaskar und möchte meine Dienste anbieten. Region: [ergänzen]. Sprachen: [ergänzen]. Erfahrung: [ergänzen].'
+  - id: to-etranger
+    label: Reiseveranstalter im Ausland
+    text: 'Wir sind ein Reiseunternehmen mit Sitz im Ausland und suchen zuverlässige Partner in Madagaskar für unsere Kunden. Land: [ergänzen]. Zahl der Reisenden pro Jahr nach Madagaskar: [ergänzen].'
+  - id: groupe
+    label: Gruppenreise, Betriebsrat oder Reiseverein
+    text: 'Wir organisieren eine Gruppenreise nach Madagaskar (Unternehmen, Club oder Verein) und möchten mit lizenzierten Agenturen vor Ort in Kontakt kommen. Zahl der Personen und Zeitraum: [ergänzen].'
+  - id: evenement
+    label: Seminar, Incentive oder Event
+    text: 'Wir planen ein Seminar, eine Incentive-Reise oder ein Event in Madagaskar. Teilnehmerzahl, Daten und gewünschter Ort: [ergänzen].'
+  - id: scolaire
+    label: Schulreise, Universität oder Forschung
+    text: 'Wir planen einen Schul- oder Universitätsaufenthalt oder eine Forschungsreise in Madagaskar. Einrichtung, Teilnehmerzahl und Zeitraum: [ergänzen].'
+  - id: transport
+    label: Fluggesellschaft, Transport oder Vermietung
+    text: 'Wir bieten einen Transportdienst (Flüge, Boote, Fahrzeuge) in Madagaskar an und möchten, dass Ihr Team ihn kennt. Name, Strecken oder Gebiete: [ergänzen].'
+  - id: presse
+    label: Presse, Blog oder Content-Creator
+    text: 'Ich bereite einen Artikel, eine Reportage oder ein Video über Madagaskar vor und möchte mit Ihrem Team sprechen. Medium oder Kanal: [ergänzen]. Thema und geplanter Erscheinungstermin: [ergänzen].'
+  - id: photo
+    label: Fotograf
+    text: 'Ich bin Fotograf und biete Fotos von Madagaskar zur Bebilderung der Website an, mit Namensnennung und unter einer zu vereinbarenden Lizenz. Link zu meinem Portfolio: [ergänzen].'
+  - id: traduction
+    label: Übersetzung oder Texte
+    text: 'Ich bin [Übersetzer / Texter] und möchte meine Dienste für den Reiseführer anbieten. Arbeitssprachen: [ergänzen]. Arbeitsproben: [ergänzen].'
+  - id: artisan
+    label: Kunsthandwerker oder Produzent vor Ort
+    text: 'Ich bin Kunsthandwerker oder Produzent in Madagaskar (Kunsthandwerk, Vanille, Gewürze, lokale Produkte) und möchte meine Arbeit Reisenden bekannt machen. Name, Ort und Produkte: [ergänzen].'
+  - id: institution
+    label: Tourismusamt oder Institution
+    text: 'Wir vertreten ein Tourismusamt, eine Gebietskörperschaft oder eine Institution und möchten mit Ihrem Team sprechen. Organisation und Anliegen: [ergänzen].'
+  - id: temoignage
+    label: Meine Reiseerfahrung teilen
+    text: 'Ich war in Madagaskar und möchte meine Erfahrung oder eine nützliche Information für den Reiseführer teilen. Region und Reisedaten: [ergänzen]. Was ich teilen möchte: [ergänzen].'
+  - id: association
+    label: Verein, NGO oder lokales Projekt
+    text: 'Wir betreiben ein Projekt in Madagaskar (Verein, NGO oder lokale Initiative) und möchten es Reisenden bekannt machen oder mit Ihrem Team sprechen. Name und Ort des Projekts: [ergänzen].'
+  - id: erreur
+    label: Einen Fehler auf der Website melden
+    text: 'Mir ist eine Information aufgefallen, die korrigiert werden muss. Betroffene Seite: [Link]. Was falsch ist und die richtige Information: [ergänzen].'
+  - id: autre
+    label: Andere Anfrage
+    text: 'Meine Anfrage betrifft: [ergänzen].'
