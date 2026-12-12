@@ -1,76 +1,71 @@
 template: article
-name: "Bosque espinoso"
-title: "El bosque espinoso del sur de Madagascar: didiereáceas, pachypodiums y dónde verlo"
-description: "En el Suroeste, el bosque espinoso reúne plantas que no se ven en ningún otro lugar: didiereáceas, pachypodiums, euforbias y baobabs. Cómo es, qué vive allí y los mejores lugares."
-kicker: "Fauna y flora"
+name: Bosque espinoso
+title: 'El bosque espinoso del sur de Madagascar: didiereáceas, pachypodiums y dónde verlo'
+description: 'En el Suroeste, el bosque espinoso reúne plantas que no se ven en ningún otro lugar: didiereáceas, pachypodiums, euforbias y baobabs. Cómo es, qué vive allí y los mejores lugares.'
+kicker: Fauna y flora
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Fauna y flora"
-intro: "Uno piensa en un desierto mexicano, pero ninguna de estas plantas es un cactus. En el suroeste de Madagascar, el bosque espinoso alinea troncos cubiertos de espinas que superan los diez metros, arbustos con forma de botella y baobabs barrigudos. Llueve poco y de forma irregular. Alrededor del 95 % de las especies vegetales de esta región no crece en ningún otro lugar."
-facts_title: "Lo esencial"
+- name: Madagascar
+  page: index
+- name: Fauna y flora
+intro: Uno piensa en un desierto mexicano, pero ninguna de estas plantas es un cactus. En el suroeste de Madagascar, el bosque espinoso alinea troncos cubiertos de espinas que superan los diez metros, arbustos con forma de botella y baobabs barrigudos. Llueve poco y de forma irregular. Alrededor del 95 % de las especies vegetales de esta región no crece en ningún otro lugar.
+facts_title: Lo esencial
 facts:
-  - label: "Dónde"
-    value: "El Sur y el Suroeste, de Tuléar a Fort-Dauphin"
-  - label: "Plantas típicas"
-    value: "Didiereáceas, pachypodiums, euforbias, baobabs"
-  - label: "Endemismo"
-    value: "Alrededor del 95 % de las especies vegetales son exclusivas de la región"
-  - label: "Dónde verlo"
-    value: "Ifaty, Berenty, Tsimanampetsotsa, Andohahela"
-  - label: "Protección"
-    value: "Menos del 10 % de la zona está protegida"
-
+- label: Dónde
+  value: El Sur y el Suroeste, de Tuléar a Fort-Dauphin
+- label: Plantas típicas
+  value: Didiereáceas, pachypodiums, euforbias, baobabs
+- label: Endemismo
+  value: Alrededor del 95 % de las especies vegetales son exclusivas de la región
+- label: Dónde verlo
+  value: Ifaty, Berenty, Tsimanampetsotsa, Andohahela
+- label: Protección
+  value: Menos del 10 % de la zona está protegida
 sections:
-  - heading: "Las didiereáceas, falsos cactus"
-    paragraphs:
-      - "Las didiereáceas forman una familia exclusiva de Madagascar. Sus once especies parecen cactus, con hojas pequeñas y espinas largas, pero sus tallos son leñosos y no carnosos. La Alluaudia procera levanta tallos grises cubiertos de espinas y pequeñas hojas redondas, a veces a más de diez metros de altura."
-      - "Los lémures trepan por ellas sin hacerse daño, sobre todo los sifakas de Verreaux, que saltan de un tronco espinoso a otro. Puede verlos hacerlo en Berenty."
-  - heading: "Pachypodiums, euforbias y baobabs"
-    paragraphs:
-      - "Los pachypodiums son plantas de tronco hinchado que almacena agua. Algunos parecen botellas, otros patas de elefante. Sus flores amarillas o blancas aparecen al final de la estación seca, cuando el arbusto a veces ya no tiene ni una hoja. También se ven en las rocas del Isalo."
-      - "Las euforbias arborescentes, de látex blanco, y varias especies de baobabs completan el paisaje. Cerca de Ifaty, algunos baobabs tienen troncos enormes para su modesta altura, lo que les da silueta de tetera."
-  - heading: "Una fauna adaptada"
-    paragraphs:
-      - "El bosque espinoso alberga la tortuga estrellada, varias especies de aves que solo viven aquí, como el mesito monias, y lémures adaptados a la sequía, entre ellos el sifaka de Verreaux y el lémur de cola anillada. Los reptiles abundan, sobre todo iguanas y serpientes que toman el sol."
-      - "Los animales están activos sobre todo a primera hora de la mañana y al final del día. A mediodía el calor es fuerte y el bosque parece vacío."
-  - heading: "Dónde verlo"
-    photo: "destinations/berenty"
-    caption: "Berenty, cerca de Fort-Dauphin. La reserva combina bosque espinoso y bosque de galería, con lémures de cola anillada y sifakas."
-    paragraphs:
-      - "Cerca de Tuléar, la zona de Ifaty y Mangily tiene varias pequeñas reservas de bosque espinoso, fáciles de visitar a pie a primera hora. Más al sur, el parque de Tsimanampetsotsa combina bosque espinoso, un lago salado y cuevas."
-      - "Cerca de Fort-Dauphin, la reserva de Berenty y la parcela 3 del parque de Andohahela se visitan fácilmente. La carretera de Fort-Dauphin a Amboasary bordea largos tramos de didiereáceas."
-  - heading: "Un bosque amenazado"
-    paragraphs:
-      - "Menos del 10 % del bosque espinoso está protegido. El resto retrocede por el carbón vegetal, la tala para cultivos y la ganadería. Las plantas crecen muy despacio, y un bosque talado tarda décadas en volver, si es que vuelve."
-      - "Al visitar reservas gestionadas por asociaciones locales, contribuye directamente a su protección. Evite comprar objetos de madera de didiereácea o de baobab."
-
+- heading: Las didiereáceas, falsos cactus
+  paragraphs:
+  - Las didiereáceas forman una familia exclusiva de Madagascar. Sus once especies parecen cactus, con hojas pequeñas y espinas largas, pero sus tallos son leñosos y no carnosos. La Alluaudia procera levanta tallos grises cubiertos de espinas y pequeñas hojas redondas, a veces a más de diez metros de altura.
+  - Los lémures trepan por ellas sin hacerse daño, sobre todo los sifakas de Verreaux, que saltan de un tronco espinoso a otro. Puede verlos hacerlo en Berenty.
+- heading: Pachypodiums, euforbias y baobabs
+  paragraphs:
+  - Los pachypodiums son plantas de tronco hinchado que almacena agua. Algunos parecen botellas, otros patas de elefante. Sus flores amarillas o blancas aparecen al final de la estación seca, cuando el arbusto a veces ya no tiene ni una hoja. También se ven en las rocas del Isalo.
+  - Las euforbias arborescentes, de látex blanco, y varias especies de baobabs completan el paisaje. Cerca de Ifaty, algunos baobabs tienen troncos enormes para su modesta altura, lo que les da silueta de tetera.
+- heading: Una fauna adaptada
+  paragraphs:
+  - El bosque espinoso alberga la tortuga estrellada, varias especies de aves que solo viven aquí, como el mesito monias, y lémures adaptados a la sequía, entre ellos el sifaka de Verreaux y el lémur de cola anillada. Los reptiles abundan, sobre todo iguanas y serpientes que toman el sol.
+  - Los animales están activos sobre todo a primera hora de la mañana y al final del día. A mediodía el calor es fuerte y el bosque parece vacío.
+- heading: Dónde verlo
+  photo: destinations/berenty
+  caption: Berenty, cerca de Fort-Dauphin. La reserva combina bosque espinoso y bosque de galería, con lémures de cola anillada y sifakas.
+  paragraphs:
+  - Cerca de Tuléar, la zona de Ifaty y Mangily tiene varias pequeñas reservas de bosque espinoso, fáciles de visitar a pie a primera hora. Más al sur, el parque de Tsimanampetsotsa combina bosque espinoso, un lago salado y cuevas.
+  - Cerca de Fort-Dauphin, la reserva de Berenty y la parcela 3 del parque de Andohahela se visitan fácilmente. La carretera de Fort-Dauphin a Amboasary bordea largos tramos de didiereáceas.
+- heading: Un bosque amenazado
+  paragraphs:
+  - Menos del 10 % del bosque espinoso está protegido. El resto retrocede por el carbón vegetal, la tala para cultivos y la ganadería. Las plantas crecen muy despacio, y un bosque talado tarda décadas en volver, si es que vuelve.
+  - Al visitar reservas gestionadas por asociaciones locales, contribuye directamente a su protección. Evite comprar objetos de madera de didiereácea o de baobab.
 tips:
-  - kind: bonplan
-    text: "Visite el bosque espinoso al amanecer. La luz rasante resalta las espinas y los troncos, los animales están activos y el calor todavía es soportable."
-  - kind: avoid
-    text: "Tocar las euforbias. Su látex blanco irrita la piel y puede quemar los ojos. Lávese las manos si toca una por descuido."
-
+- kind: bonplan
+  text: Visite el bosque espinoso al amanecer. La luz rasante resalta las espinas y los troncos, los animales están activos y el calor todavía es soportable.
+- kind: avoid
+  text: Tocar las euforbias. Su látex blanco irrita la piel y puede quemar los ojos. Lávese las manos si toca una por descuido.
 faq:
-  - q: "¿Las plantas del bosque espinoso son cactus?"
-    a: "No. Las didiereáceas se parecen a los cactus, pero forman una familia exclusiva de Madagascar, de tallos leñosos. Los cactus son originarios de América."
-  - q: "¿Dónde ver fácilmente el bosque espinoso?"
-    a: "Alrededor de Ifaty, al norte de Tuléar, o en la reserva de Berenty, cerca de Fort-Dauphin. Ambos se visitan a pie en unas horas."
-  - q: "¿Cuál es la mejor época?"
-    a: "La estación seca, de abril a noviembre, con temperaturas más suaves de junio a agosto. Los pachypodiums florecen al final de la estación seca."
-  - q: "¿Está protegido el bosque espinoso?"
-    a: "Solo en parte: menos del 10 % de la zona está en áreas protegidas, como Tsimanampetsotsa, Berenty o Andohahela."
-
+- q: ¿Las plantas del bosque espinoso son cactus?
+  a: No. Las didiereáceas se parecen a los cactus, originarios de América, pero forman una familia exclusiva de Madagascar, de tallos leñosos.
+- q: ¿Dónde ver fácilmente el bosque espinoso?
+  a: Alrededor de Ifaty, al norte de Tuléar, o en la reserva de Berenty, cerca de Fort-Dauphin. Ambos se visitan a pie en unas horas.
+- q: ¿Cuál es la mejor época?
+  a: La estación seca, de abril a noviembre, con temperaturas más suaves de junio a agosto. Los pachypodiums florecen al final de la estación seca.
+- q: ¿Está protegido el bosque espinoso?
+  a: 'Solo en parte: menos del 10 % de la zona está en áreas protegidas, como Tsimanampetsotsa, Berenty o Andohahela.'
 sources:
-  - name: "WWF, Madagascar spiny thickets (en inglés)"
-    url: "https://ecoregions.worldwildlife.org/ecoregions/at1311"
-  - name: "Madagascar Conservation & Development, «Desert Trees of Madagascar», 2018 (en inglés)"
-    url: "https://journalmcd.com/index.php/mcd/article/view/572"
-
+- name: WWF, Madagascar spiny thickets (en inglés)
+  url: https://ecoregions.worldwildlife.org/ecoregions/at1311
+- name: Madagascar Conservation & Development, «Desert Trees of Madagascar», 2018 (en inglés)
+  url: https://journalmcd.com/index.php/mcd/article/view/572
 related:
-  - destinations/tulear-ifaty
-  - destinations/berenty
-  - destinations/fort-dauphin
-  - nature/baobabs
-  - nature/tortues
-  - nature/lemuriens
+- destinations/tulear-ifaty
+- destinations/berenty
+- destinations/fort-dauphin
+- nature/baobabs
+- nature/tortues
+- nature/lemuriens

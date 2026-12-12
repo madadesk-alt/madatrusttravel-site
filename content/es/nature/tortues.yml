@@ -1,72 +1,67 @@
 template: article
-name: "Tortugas"
-title: "Las tortugas de Madagascar: tortuga estrellada, angonoka y dónde verlas"
-description: "Madagascar alberga algunas de las tortugas más amenazadas del mundo, como la tortuga estrellada y la angonoka. Las especies, las amenazas, dónde observarlas y lo que nunca hay que comprar."
-kicker: "Fauna y flora"
+name: Tortugas
+title: 'Las tortugas de Madagascar: tortuga estrellada, angonoka y dónde verlas'
+description: Madagascar alberga algunas de las tortugas más amenazadas del mundo, como la tortuga estrellada y la angonoka. Las especies, las amenazas, dónde observarlas y lo que nunca hay que comprar.
+kicker: Fauna y flora
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Fauna y flora"
-intro: "La tortuga estrellada lleva en el caparazón estrellas amarillas sobre fondo negro. Todavía se la encuentra en el bosque espinoso del Sur, al borde de las pistas. La angonoka, en cambio, solo vive en una pequeña zona del Noroeste, y quedarían apenas unas decenas de adultos en libertad. Estas dos especies y otras tres tortugas de la isla están clasificadas en peligro crítico de extinción. La principal amenaza es el tráfico de mascotas."
-facts_title: "Lo esencial"
+- name: Madagascar
+  page: index
+- name: Fauna y flora
+intro: La tortuga estrellada lleva en el caparazón estrellas amarillas sobre fondo negro. Todavía se la encuentra en el bosque espinoso del Sur, al borde de las pistas. La angonoka, en cambio, solo vive en una pequeña zona del Noroeste, y quedarían apenas unas decenas de adultos en libertad. Estas dos especies y otras tres tortugas de la isla están clasificadas en peligro crítico de extinción. La principal amenaza es el tráfico de mascotas.
+facts_title: Lo esencial
 facts:
-  - label: "Especies terrestres"
-    value: "Tortuga estrellada, angonoka, tortuga araña, tortuga de cola plana"
-  - label: "Estado"
-    value: "Todas en peligro crítico (UICN)"
-  - label: "Dónde verlas"
-    value: "Bosque espinoso del Sur, Pueblo de las Tortugas cerca de Ifaty, centro de Ampijoroa en Ankarafantsika"
-  - label: "Protección"
-    value: "Apéndice I de la CITES, comercio internacional prohibido"
-  - label: "Nunca"
-    value: "Comprar una, ni siquiera joven, ni siquiera en un mercado"
-
+- label: Especies terrestres
+  value: Tortuga estrellada, angonoka, tortuga araña, tortuga de cola plana
+- label: Estado
+  value: Todas en peligro crítico (UICN)
+- label: Dónde verlas
+  value: Bosque espinoso del Sur, Pueblo de las Tortugas cerca de Ifaty, centro de Ampijoroa en Ankarafantsika
+- label: Protección
+  value: Apéndice I de la CITES, comercio internacional prohibido
+- label: Nunca
+  value: Comprar una, ni siquiera joven, ni siquiera en un mercado
 sections:
-  - heading: "La tortuga estrellada, sokake"
-    paragraphs:
-      - "La tortuga estrellada vive en el extremo sur y el suroeste de la isla, en el bosque espinoso y los matorrales secos. Los malgaches la llaman sokake. Puede vivir mucho: Tu'i Malila, una tortuga estrellada regalada al rey de Tonga, habría muerto con unos 188 años."
-      - "En algunas regiones, matarla o comerla es fady, lo que la ha protegido durante mucho tiempo. Pero los adultos se venden por su carne en los mercados de Tuléar y Fort-Dauphin, y los jóvenes salen de contrabando hacia Asia, donde acaban como mascotas."
-  - heading: "La angonoka, la más rara"
-    paragraphs:
-      - "La angonoka, también llamada tortuga de reja de arado, vive solo en la zona de la bahía de Baly, en el noroeste. Debe su nombre a una placa del plastrón que recuerda la reja de un arado. Un informe de 2025 estima que probablemente solo quedan unas decenas de adultos en libertad."
-      - "El parque nacional de la bahía de Baly se creó en 1997 para protegerla. El centro de Ampijoroa, en el parque de Ankarafantsika, cría angonokas en cautividad para liberarlas. Se puede visitar y ver tortugas jóvenes de las dos grandes especies."
-  - heading: "Las tortugas pequeñas"
-    paragraphs:
-      - "La tortuga araña, Pyxis arachnoides, cabe en la palma de la mano. Vive en la costa suroeste, en la arena del bosque espinoso. La tortuga de cola plana, o kapidolo, solo vive en el Menabe, alrededor de Morondava. Ambas son buscadas por los coleccionistas y están en peligro crítico."
-      - "Madagascar tiene también una tortuga de agua dulce amenazada, la rere, o tortuga cabezona de Madagascar, y tortugas marinas que desovan en algunas playas del Norte y del Oeste."
-  - heading: "Dónde observarlas"
-    photo: "destinations/tulear-ifaty"
-    caption: "La costa de Ifaty, al norte de Tuléar. El bosque espinoso vecino todavía alberga tortugas estrelladas."
-    paragraphs:
-      - "Cerca de Ifaty, al norte de Tuléar, el Pueblo de las Tortugas acoge tortugas estrelladas y tortugas araña decomisadas a los traficantes. La visita explica su biología y el trabajo para liberarlas. En el parque de Tsimanampetsotsa, más al sur, se pueden ver tortugas estrelladas en libertad."
-      - "En el Noroeste, el centro de Ampijoroa, a la entrada del parque de Ankarafantsika, muestra los programas de cría de la angonoka. No cuente con ver una angonoka salvaje: sus lugares se mantienen en secreto para protegerla de los furtivos."
-
+- heading: La tortuga estrellada, sokake
+  paragraphs:
+  - 'La tortuga estrellada vive en el extremo sur y el suroeste de la isla, en el bosque espinoso y los matorrales secos. Los malgaches la llaman sokake. Puede vivir mucho: Tu''i Malila, una tortuga estrellada regalada al rey de Tonga, habría muerto con unos 188 años.'
+  - En algunas regiones, matarla o comerla es fady, lo que la ha protegido durante mucho tiempo. Pero los adultos se venden por su carne en los mercados de Tuléar y Fort-Dauphin, y los jóvenes salen de contrabando hacia Asia, donde acaban como mascotas.
+- heading: La angonoka, la más rara
+  paragraphs:
+  - La angonoka, también llamada tortuga de reja de arado, vive solo en la zona de la bahía de Baly, en el noroeste. Debe su nombre a una placa del plastrón que recuerda la reja de un arado. Un informe de 2025 estima que probablemente solo quedan unas decenas de adultos en libertad.
+  - El parque nacional de la bahía de Baly se creó en 1997 para protegerla. El centro de Ampijoroa, en el parque de Ankarafantsika, cría angonokas en cautividad para liberarlas. Se puede visitar y ver tortugas jóvenes de las dos grandes especies.
+- heading: Las tortugas pequeñas
+  paragraphs:
+  - La tortuga araña, Pyxis arachnoides, cabe en la palma de la mano y vive en la costa suroeste, en la arena del bosque espinoso. La tortuga de cola plana, o kapidolo, solo vive en el Menabe, alrededor de Morondava. Ambas son buscadas por los coleccionistas y están en peligro crítico.
+  - Madagascar tiene también una tortuga de agua dulce amenazada, la rere, o tortuga cabezona de Madagascar, y tortugas marinas que desovan en algunas playas del Norte y del Oeste.
+- heading: Dónde observarlas
+  photo: destinations/tulear-ifaty
+  caption: La costa de Ifaty, al norte de Tuléar. El bosque espinoso vecino todavía alberga tortugas estrelladas.
+  paragraphs:
+  - Cerca de Ifaty, al norte de Tuléar, el Pueblo de las Tortugas acoge tortugas estrelladas y tortugas araña decomisadas a los traficantes. La visita explica su biología y el trabajo para liberarlas. En el parque de Tsimanampetsotsa, más al sur, se pueden ver tortugas estrelladas en libertad.
+  - 'En el Noroeste, el centro de Ampijoroa, a la entrada del parque de Ankarafantsika, muestra los programas de cría de la angonoka. No cuente con ver una angonoka salvaje: sus lugares se mantienen en secreto para protegerla de los furtivos.'
 tips:
-  - kind: bonplan
-    text: "Si pasa por Ifaty, reserve una hora para el Pueblo de las Tortugas. La entrada financia el cuidado de los animales decomisados, y los guías explican muy bien el tráfico."
-  - kind: avoid
-    text: "Comprar una tortuga o un caparazón, aunque le digan que es de cría en cautividad. Es ilegal, le detendrán en el aeropuerto y cada compra fomenta la caza furtiva."
-
+- kind: bonplan
+  text: Si pasa por Ifaty, reserve una hora para el Pueblo de las Tortugas. La entrada financia el cuidado de los animales decomisados, y los guías explican muy bien el tráfico.
+- kind: avoid
+  text: Comprar una tortuga o un caparazón, aunque le digan que es de cría en cautividad. Es ilegal, le detendrán en el aeropuerto y cada compra fomenta la caza furtiva.
 faq:
-  - q: "¿Están protegidas las tortugas de Madagascar?"
-    a: "Sí. Las tortugas terrestres de la isla figuran en el apéndice I de la CITES, que prohíbe su comercio internacional, y las protege la ley malgache. Todas están en peligro crítico."
-  - q: "¿Cuántas angonokas quedan?"
-    a: "Muy pocas. Un informe de 2025 estima que probablemente solo quedan unas decenas de adultos en libertad, en la zona de la bahía de Baly."
-  - q: "¿Dónde ver tortugas estrelladas?"
-    a: "En el Pueblo de las Tortugas cerca de Ifaty, que acoge animales decomisados, y en libertad en el bosque espinoso del Sur, por ejemplo en el parque de Tsimanampetsotsa."
-  - q: "¿Qué hago si me ofrecen una tortuga a la venta?"
-    a: "Diga que no y, si puede, avise a su guía o a las autoridades del parque más cercano. No la compre para «salvarla»: así paga al traficante."
-
+- q: ¿Están protegidas las tortugas de Madagascar?
+  a: Sí. Las tortugas terrestres de la isla figuran en el apéndice I de la CITES, que prohíbe su comercio internacional, y las protege la ley malgache. Todas están en peligro crítico.
+- q: ¿Cuántas angonokas quedan?
+  a: Muy pocas. Un informe de 2025 estima que probablemente solo quedan unas decenas de adultos en libertad, en la zona de la bahía de Baly.
+- q: ¿Dónde ver tortugas estrelladas?
+  a: En el Pueblo de las Tortugas cerca de Ifaty, que acoge animales decomisados, y en libertad en el bosque espinoso del Sur, por ejemplo en el parque de Tsimanampetsotsa.
+- q: ¿Qué hago si me ofrecen una tortuga a la venta?
+  a: 'Diga que no y, si puede, avise a su guía o a las autoridades del parque más cercano. No la compre para «salvarla»: así paga al traficante.'
 sources:
-  - name: "Wildlife Conservation Society, «A Slow and Steady Decline» (en inglés)"
-    url: "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/4626/A-Slow-and-Steady-Decline.aspx"
-  - name: "Mongabay, «New report warns 54% of turtles and tortoises are at risk of extinction», agosto de 2025 (en inglés)"
-    url: "https://news.mongabay.com/2025/08/new-report-warns-54-of-turtles-and-tortoises-are-at-risk-of-extinction/"
-
+- name: Wildlife Conservation Society, «A Slow and Steady Decline» (en inglés)
+  url: https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/4626/A-Slow-and-Steady-Decline.aspx
+- name: Mongabay, «New report warns 54% of turtles and tortoises are at risk of extinction», agosto de 2025 (en inglés)
+  url: https://news.mongabay.com/2025/08/new-report-warns-54-of-turtles-and-tortoises-are-at-risk-of-extinction/
 related:
-  - destinations/tulear-ifaty
-  - destinations/ankarafantsika
-  - nature/foret-epineuse
-  - nature/especes-disparues
-  - culture/fady
-  - destinations/morondava
+- destinations/tulear-ifaty
+- destinations/ankarafantsika
+- nature/foret-epineuse
+- nature/especes-disparues
+- culture/fady
+- destinations/morondava

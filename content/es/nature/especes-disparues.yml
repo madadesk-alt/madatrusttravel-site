@@ -1,74 +1,69 @@
 template: article
-name: "Especies extintas"
-title: "Los gigantes desaparecidos de Madagascar: aepyornis, hipopótamos enanos y lémures gigantes"
-description: "Hace mil años, Madagascar albergaba el ave más pesada de la historia, hipopótamos enanos y lémures del tamaño de un gorila. Quiénes eran estos gigantes, por qué desaparecieron y dónde ver sus restos."
-kicker: "Fauna y flora"
+name: Especies extintas
+title: 'Los gigantes desaparecidos de Madagascar: aepyornis, hipopótamos enanos y lémures gigantes'
+description: Hace mil años, Madagascar albergaba el ave más pesada de la historia, hipopótamos enanos y lémures del tamaño de un gorila. Quiénes eran estos gigantes, por qué desaparecieron y dónde ver sus restos.
+kicker: Fauna y flora
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Fauna y flora"
-intro: "Hace poco más de mil años, en Madagascar todavía se cruzaban aves de tres metros, hipopótamos apenas más altos que un cebú y lémures tan pesados como un gorila. Los científicos llaman a esta fauna megafauna subfósil, porque sus huesos no han tenido tiempo de fosilizarse. Los primeros habitantes de la isla convivieron con ella durante siglos. En el Sur y el Oeste, algunos relatos guardan el recuerdo del hipopótamo, llamado lalomena."
-facts_title: "Lo esencial"
+- name: Madagascar
+  page: index
+- name: Fauna y flora
+intro: Hace poco más de mil años, en Madagascar todavía se cruzaban aves de tres metros, hipopótamos apenas más altos que un cebú y lémures tan pesados como un gorila. Los científicos llaman a esta fauna megafauna subfósil, porque sus huesos no han tenido tiempo de fosilizarse. Los primeros habitantes de la isla convivieron con ella durante siglos. En el Sur y el Oeste, algunos relatos guardan el recuerdo del hipopótamo, llamado lalomena.
+facts_title: Lo esencial
 facts:
-  - label: "Extinción"
-    value: "Sobre todo entre los años 800 y 1200, según las dataciones"
-  - label: "Los más conocidos"
-    value: "Aepyornis, hipopótamos enanos, al menos diecisiete especies de lémures gigantes"
-  - label: "Causas"
-    value: "Caza, pérdida de bosques, ganadería y cambios del clima, en proporciones aún discutidas"
-  - label: "Dónde ver sus restos"
-    value: "Museo del parque de Tsimbazaza, en Tana"
-  - label: "Bueno saber"
-    value: "Sacar fósiles o cáscaras de huevo del país sin autorización está prohibido"
-
+- label: Extinción
+  value: Sobre todo entre los años 800 y 1200, según las dataciones
+- label: Los más conocidos
+  value: Aepyornis, hipopótamos enanos, al menos diecisiete especies de lémures gigantes
+- label: Causas
+  value: Caza, pérdida de bosques, ganadería y cambios del clima, en proporciones aún discutidas
+- label: Dónde ver sus restos
+  value: Museo del parque de Tsimbazaza, en Tana
+- label: Bueno saber
+  value: Sacar fósiles o cáscaras de huevo del país sin autorización está prohibido
 sections:
-  - heading: "El aepyornis, el ave elefante"
-    paragraphs:
-      - "El aepyornis no volaba. Medía unos tres metros y pesaba alrededor de 400 kilos, lo que lo convierte probablemente en el ave más pesada que haya existido. Sus huevos podían pesar unos diez kilos, el volumen de unos 160 huevos de gallina. A menudo se le ha relacionado con el roc, el ave gigante de los cuentos árabes."
-      - "Huesos de aepyornis con marcas de corte, datados en más de 10.500 años, muestran que los humanos ya lo cazaban o lo descuartizaban. Aun así, la especie sobrevivió mucho tiempo junto a ellos y se extinguió hace unos mil años. Todavía aparecen fragmentos de cáscara en la arena del Sur, alrededor de Tuléar y Fort-Dauphin."
-  - heading: "Los hipopótamos enanos, o lalomena"
-    paragraphs:
-      - "En la isla vivían dos especies de hipopótamos. Medían alrededor de un metro a la cruz, mucho menos que el hipopótamo africano. Uno pasaba la vida en el agua y el otro se movía más por tierra firme. Huesos cortados, datados en más de 4.000 años, muestran que también se les cazaba."
-      - "Sus restos datados más recientes tienen unos mil años. Pero hasta el siglo pasado, algunos habitantes del Sur y del Oeste describieron un animal que gruñe de noche cerca de los ríos y al que llaman lalomena o kilopilopitsofy. Ningún hueso reciente prueba que sobreviviera hasta tan tarde, y los investigadores son prudentes."
-  - heading: "Los lémures gigantes"
-    paragraphs:
-      - "Al menos diecisiete especies de lémures han desaparecido, y todas eran más grandes que los lémures actuales. Archaeoindris, el mayor, tenía el tamaño de un gorila macho. Los lémures perezosos, como Palaeopropithecus, colgaban de las ramas como los perezosos de América. Los lémures koala, o Megaladapis, llegaban a los 85 kilos."
-      - "Un primo gigante del aye-aye, Daubentonia robusta, también se extinguió. Como estos grandes lémures vivían en el suelo o se movían despacio entre los árboles, probablemente eran más fáciles de cazar que las especies pequeñas y ágiles que sobrevivieron."
-  - heading: "¿Por qué desaparecieron?"
-    paragraphs:
-      - "Las dataciones muestran que estos animales convivieron con los humanos al menos mil años, a veces más. Su desaparición no fue, por tanto, repentina. La mayoría de las últimas fechas caen entre los años 800 y 1200, un periodo en que se extiende la cría de cebúes y cambia el paisaje."
-      - "Los investigadores ven varias causas mezcladas: la caza, los incendios y la pérdida de bosques, la competencia con el ganado y un periodo más seco. El peso de cada una sigue en debate. Las mismas presiones afectan hoy a la fauna viva."
-  - heading: "Dónde ver sus restos"
-    paragraphs:
-      - "En Tana, el museo del parque botánico y zoológico de Tsimbazaza expone esqueletos subfósiles, entre ellos el de un aepyornis, y algunos huevos. Algunos hoteles y tiendas del Sur también exhiben huevos reconstruidos."
-      - "En las playas del Sur quizá le ofrezcan trozos de cáscara, o incluso huevos enteros. No los compre: estos restos están protegidos y sacarlos del país sin autorización está prohibido. La aduana los decomisa, y su comercio alimenta el saqueo de los yacimientos."
-
+- heading: El aepyornis, el ave elefante
+  paragraphs:
+  - El aepyornis no volaba. Medía unos tres metros y pesaba alrededor de 400 kilos, lo que lo convierte probablemente en el ave más pesada que haya existido. Sus huevos podían pesar unos diez kilos, el volumen de unos 160 huevos de gallina. A menudo se le ha relacionado con el roc, el ave gigante de los cuentos árabes.
+  - Huesos de aepyornis con marcas de corte, datados en más de 10.500 años, muestran que los humanos ya lo cazaban o lo descuartizaban. Aun así, la especie sobrevivió mucho tiempo junto a ellos y se extinguió hace unos mil años. Todavía aparecen fragmentos de cáscara en la arena del Sur, alrededor de Tuléar y Fort-Dauphin.
+- heading: Los hipopótamos enanos, o lalomena
+  paragraphs:
+  - En la isla vivían dos especies de hipopótamos. Medían alrededor de un metro a la cruz, mucho menos que el hipopótamo africano. Uno pasaba la vida en el agua y el otro se movía más por tierra firme. Huesos cortados, datados en más de 4.000 años, muestran que también se les cazaba.
+  - Sus restos datados más recientes tienen unos mil años. Pero hasta el siglo pasado, algunos habitantes del Sur y del Oeste describieron un animal que gruñe de noche cerca de los ríos y al que llaman lalomena o kilopilopitsofy. Ningún hueso reciente prueba que sobreviviera hasta tan tarde, y los investigadores son prudentes.
+- heading: Los lémures gigantes
+  paragraphs:
+  - Al menos diecisiete especies de lémures han desaparecido, y todas eran más grandes que los lémures actuales. Archaeoindris, el mayor, tenía el tamaño de un gorila macho. Los lémures perezosos, como Palaeopropithecus, colgaban de las ramas como los perezosos de América. Los lémures koala, o Megaladapis, llegaban a los 85 kilos.
+  - Un primo gigante del aye-aye, Daubentonia robusta, también se extinguió. Como estos grandes lémures vivían en el suelo o se movían despacio entre los árboles, probablemente eran más fáciles de cazar que las especies pequeñas y ágiles que sobrevivieron.
+- heading: ¿Por qué desaparecieron?
+  paragraphs:
+  - Las dataciones muestran que estos animales convivieron con los humanos al menos mil años, a veces más. Su desaparición no fue, por tanto, repentina. La mayoría de las últimas fechas caen entre los años 800 y 1200, un periodo en que se extiende la cría de cebúes y cambia el paisaje.
+  - 'Los investigadores ven varias causas mezcladas: la caza, los incendios y la pérdida de bosques, la competencia con el ganado y un periodo más seco. El peso de cada una sigue en debate. Las mismas presiones afectan hoy a la fauna viva.'
+- heading: Dónde ver sus restos
+  paragraphs:
+  - En Tana, el museo del parque botánico y zoológico de Tsimbazaza expone esqueletos subfósiles, entre ellos el de un aepyornis, y algunos huevos. Algunos hoteles y tiendas del Sur también exhiben huevos reconstruidos.
+  - 'En las playas del Sur quizá le ofrezcan trozos de cáscara, o incluso huevos enteros. No los compre: estos restos están protegidos y sacarlos del país sin autorización está prohibido. La aduana los decomisa, y su comercio alimenta el saqueo de los yacimientos.'
 tips:
-  - kind: bonplan
-    text: "Combine el museo de Tsimbazaza con el zoológico de al lado: verá lémures vivos a pocos metros de los esqueletos de sus primos gigantes."
-  - kind: avoid
-    text: "Comprar un fragmento de huevo de aepyornis como recuerdo, aunque sea pequeño y aunque se lo presenten como «autorizado». Se arriesga al decomiso en el aeropuerto y a una multa."
-
+- kind: bonplan
+  text: 'Combine el museo de Tsimbazaza con el zoológico de al lado: verá lémures vivos a pocos metros de los esqueletos de sus primos gigantes.'
+- kind: avoid
+  text: Comprar un fragmento de huevo de aepyornis como recuerdo, aunque sea pequeño y aunque se lo presenten como «autorizado». Se arriesga al decomiso en el aeropuerto y a una multa.
 faq:
-  - q: "¿El aepyornis era de verdad el ave más grande del mundo?"
-    a: "Es el ave más pesada conocida: unos tres metros de altura y alrededor de 400 kilos. Sus huevos podían pesar unos diez kilos. Algunas moas de Nueva Zelanda eran más altas, pero más ligeras."
-  - q: "¿Qué significa lalomena?"
-    a: "Es uno de los nombres malgaches del hipopótamo en los relatos del Sur y del Oeste. Los hipopótamos enanos de Madagascar se extinguieron hace unos mil años, aunque algunos habitantes describieron animales parecidos hasta el siglo XX."
-  - q: "¿Cuándo desaparecieron estos animales?"
-    a: "La mayoría de las últimas dataciones se sitúan entre los años 800 y 1200. Vivieron, por tanto, al menos mil años junto a los primeros habitantes de la isla."
-  - q: "¿Puedo llevarme un trozo de huevo de aepyornis?"
-    a: "No. Estos restos están protegidos y su salida del país está prohibida sin autorización oficial. La aduana los decomisa con frecuencia."
-
+- q: ¿El aepyornis era de verdad el ave más grande del mundo?
+  a: 'Es el ave más pesada conocida: unos tres metros de altura y alrededor de 400 kilos. Sus huevos podían pesar unos diez kilos. Algunas moas de Nueva Zelanda eran más altas, pero más ligeras.'
+- q: ¿Qué significa lalomena?
+  a: Es uno de los nombres malgaches del hipopótamo en los relatos del Sur y del Oeste. Los hipopótamos enanos de Madagascar se extinguieron hace unos mil años, aunque algunos habitantes describieron animales parecidos hasta el siglo XX.
+- q: ¿Cuándo desaparecieron estos animales?
+  a: La mayoría de las últimas dataciones se sitúan entre los años 800 y 1200. Vivieron, por tanto, al menos mil años junto a los primeros habitantes de la isla.
+- q: ¿Puedo llevarme un trozo de huevo de aepyornis?
+  a: No. Estos restos están protegidos, su salida del país está prohibida sin autorización oficial, y la aduana los decomisa con frecuencia.
 sources:
-  - name: "Hansford et al., «Early Holocene human presence in Madagascar evidenced by exploitation of avian megafauna», Science Advances, 2018 (en inglés)"
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541"
-  - name: "Crowley, «A refined chronology of prehistoric Madagascar and the demise of the megafauna», Quaternary Science Reviews, 2010 (en inglés)"
-    url: "https://core.ac.uk/download/357589386.pdf"
-
+- name: Hansford et al., «Early Holocene human presence in Madagascar evidenced by exploitation of avian megafauna», Science Advances, 2018 (en inglés)
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541
+- name: Crowley, «A refined chronology of prehistoric Madagascar and the demise of the megafauna», Quaternary Science Reviews, 2010 (en inglés)
+  url: https://core.ac.uk/download/357589386.pdf
 related:
-  - nature/lemuriens
-  - nature/tortues
-  - nature/aye-aye
-  - destinations/antananarivo
-  - destinations/tulear-ifaty
-  - culture/zebu
+- nature/lemuriens
+- nature/tortues
+- nature/aye-aye
+- destinations/antananarivo
+- destinations/tulear-ifaty
+- culture/zebu
