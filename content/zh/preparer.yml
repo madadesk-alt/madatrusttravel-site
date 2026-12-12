@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "八十六篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "九十篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -201,6 +201,18 @@ items:
 - name: "运动钓鱼"
   page: preparer/peche-sportive
   text: "贝岛周边海钓：钓点、鱼种、季节和钓后放生。"
+- name: "深海大物钓：钓法与预算"
+  page: preparer/peche-au-gros
+  text: "拖钓、铁板或波扒，鱼种月历和出海价格。"
+- name: "租汽车、摩托、大巴或沙滩车"
+  page: preparer/location-vehicules
+  text: "租什么车、在哪里租、多少钱、要检查什么。"
+- name: "包船与包机"
+  page: preparer/location-bateau-avion
+  text: "一日游船、私人飞机和直升机：价格与注意事项。"
+- name: "帆船"
+  page: preparer/voile
+  text: "风、季节、租帆船、三角帆船和维佐独木舟。"
 - name: "国家公园：费用和规定"
   page: preparer/parcs-nationaux-tarifs
   text: "门票价格、必须请向导、付款方式和需要了解的规定。"
