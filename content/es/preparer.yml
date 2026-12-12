@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Noventa guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Noventa y una guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -48,6 +48,9 @@ items:
 - name: Seguridad
   page: preparer/securite
   text: Las precauciones que conviene tomar en las ciudades, en la carretera y en las regiones sensibles.
+- name: "Drogas y ley"
+  page: preparer/drogue-loi
+  text: "Cannabis, drogas duras, khat, medicamentos: qué dice la ley y qué se arriesga."
 - name: La maleta
   page: preparer/valise
   text: 'Ropa, salud, equipo y documentos: la lista para no olvidar nada.'
