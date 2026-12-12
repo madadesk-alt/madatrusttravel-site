@@ -1,0 +1,75 @@
+template: article
+name: Boot oder Flugzeug mieten
+title: Boot oder Privatflugzeug mieten in Madagaskar
+description: 'Boot für einen Tag, Katamaran, Schnellboot, Privatflugzeug oder Hubschrauber: was man in Madagaskar mieten kann, wo, zu welchem Preis und welche Fragen Sie vor der Buchung stellen.'
+kicker: Reise vorbereiten
+breadcrumb:
+  - name: Madagaskar
+    page: index
+  - name: Vorbereiten
+    page: preparer
+intro: 'Madagaskar ist groß und seine Straßen sind langsam: Ein Boot oder ein kleines Flugzeug spart Stunden, manchmal Tage. Boote mietet man fast immer mit Crew, vor allem auf Nosy Be. Privatflugzeuge bucht man bei kleinen Charterfirmen, auf Angebot.'
+facts_title: Das Wichtigste
+facts:
+  - label: Boot für einen Tag
+    value: Ab etwa 120 € auf Nosy Be
+  - label: Durchschnittspreis
+    value: Etwa 620 € pro Tag auf Nosy Be
+  - label: Ohne Skipper
+    value: Selten, und ein Bootsführerschein wird verlangt
+  - label: Privatflugzeug
+    value: Kleine Charterfirmen, auf Angebot
+  - label: Hubschrauber
+    value: Rundflüge und Transfers ab Nosy Be
+sections:
+  - heading: Ein Boot für einen Tag mieten
+    photo: destinations/nosy-iranja
+    caption: Die Sandzunge von Nosy Iranja bei Ebbe, ein klassischer Ausflug ab Nosy Be.
+    paragraphs:
+      - 'Nosy Be bündelt das Angebot: Schnellboote, Angelboote, Katamarane. Laut SamBoat beginnen die Preise bei etwa 120 € pro Tag, der Durchschnitt liegt bei rund 620 €. Der Preis gilt für das ganze Boot.'
+      - Fast alle Boote fahren mit Bootsführer oder Skipper. Klassische Ausflüge führen nach Nosy Tanikely zum Schnorcheln, nach Nosy Komba zu den Lemuren oder nach Nosy Iranja mit seiner Sandzunge. Die beste Zeit ist April bis November.
+      - Wer ohne Skipper mieten will, braucht einen Bootsführerschein, der zu Typ und Motorleistung des Bootes passt. Nur wenige Vermieter lassen das zu.
+  - heading: An anderen Küsten
+    paragraphs:
+      - In Sainte-Marie, Diego-Suarez oder in den Lagunen von Ifaty und Anakao mietet man vor allem ein Motorboot mit Bootsführer oder eine Piroge mit ihrem Besitzer, zum Schnorcheln oder für die Überfahrt zu einer Insel. Der Preis wird vor Ort ausgehandelt und vor der Abfahrt festgelegt.
+      - Für mehrere Tage auf See, mit Kabinen und Mahlzeiten, lesen Sie unseren Ratgeber „Segeltörn“.
+  - heading: Ein kleines Flugzeug chartern
+    paragraphs:
+      - Linienflüge verbinden die großen Städte. Für alles andere vermieten mehrere Charterfirmen kleine Flugzeuge, die auch auf Buschpisten landen. MadaCamp nennt mehrere davon, darunter Trans Ocean Airways, Insolite Travel Fly auf Nosy Be und Henri Fraise Fils.
+      - Ein Privatflugzeug dient vor allem dazu, eine abgelegene Lodge oder eine Küste ohne befahrbare Straße zu erreichen, oder zwei Tage Piste zu sparen. Der Preis hängt vom Flugzeug, der Entfernung und der Wartezeit der Crew ab. Holen Sie ein Angebot ein und füllen Sie das Flugzeug mit mehreren Personen, um die Rechnung zu teilen.
+      - 'Manche abgelegenen Pisten brauchen Genehmigungen: Buchen Sie mehrere Tage im Voraus.'
+  - heading: Der Hubschrauber
+    paragraphs:
+      - Vom Flughafen Fascene auf Nosy Be bieten Anbieter Rundflüge über die Insel und ihren Archipel an, dazu Transfers zu den Nachbarinseln. Einige Luxuslodges im Norden haben eigene Hubschrauber für ihre Gäste.
+  - heading: Fragen, die Sie stellen sollten
+    bullets:
+      - Wie viel Erfahrung hat der Pilot oder Skipper in der Region?
+      - Gibt es Rettungswesten und ein Funkgerät an Bord?
+      - 'Was ist im Preis enthalten: Treibstoff, Mahlzeiten, Parkgebühren, Wartezeit?'
+      - Wie viel Gepäck darf ins kleine Flugzeug?
+      - Was passiert bei schlechtem Wetter?
+      - Wie sind die Passagiere versichert?
+tips:
+  - kind: bonplan
+    text: 'Schließen Sie sich für einen Bootsausflug mit anderen Gästen Ihres Hotels zusammen: Der Preis gilt für das ganze Boot.'
+  - kind: avoid
+    text: In ein überladenes Boot steigen oder in eines ohne Rettungswesten.
+faq:
+  - q: Was kostet ein Mietboot auf Nosy Be?
+    a: Laut SamBoat ab etwa 120 € pro Tag, im Durchschnitt rund 620 €. Der Preis gilt für das ganze Boot, meist mit Crew.
+  - q: Kann man in Madagaskar ein Boot ohne Skipper mieten?
+    a: Selten. Sie brauchen einen passenden Bootsführerschein, und die meisten Vermieter bestehen auf ihrer eigenen Crew.
+  - q: Wie mietet man ein Privatflugzeug in Madagaskar?
+    a: Schicken Sie einer Charterfirma Ihre Daten, die Zahl der Passagiere und das Gepäckgewicht. Sie bekommen ein Angebot.
+  - q: Kann man Nosy Be mit dem Hubschrauber überfliegen?
+    a: Ja, Rundflüge starten am Flughafen Fascene auf Nosy Be. Buchen Sie im Voraus.
+sources:
+  - name: 'SamBoat: Bootsvermietung auf Nosy Be (Preise, Führerschein, Saison; auf Französisch)'
+    url: https://www.samboat.fr/location-bateau/nosy-be
+  - name: 'MadaCamp: private Charterflüge in Madagaskar (auf Englisch)'
+    url: https://www.madacamp.com/Private_Charter_Flights
+related:
+  - preparer/croisiere-voilier
+  - preparer/vols-interieurs
+  - preparer/bateaux-traversees
+  - destinations/nosy-be

@@ -1,0 +1,75 @@
+template: article
+name: Segeln
+title: 'Segeln in Madagaskar: wo und mit welchem Boot'
+description: 'Segeln in Madagaskar: Wind und Saison rund um Nosy Be, Yacht oder Katamaran chartern, die Dhaus von Belo-sur-Mer und die Segelpirogen der Vezo-Fischer.'
+kicker: Reise vorbereiten
+breadcrumb:
+  - name: Madagaskar
+    page: index
+  - name: Vorbereiten
+    page: preparer
+intro: 'Rund um Nosy Be bleibt das Meer ruhig und der Wind mäßig: gutes Revier für Katamaran oder Segelyacht. An der Westküste ist das Segel noch Arbeitsgerät, auf den Küstendhaus und den Auslegerpirogen der Vezo-Fischer. Sie können selbst ans Ruder gehen oder mit denen an Bord steigen, die vom Meer leben.'
+facts_title: Das Wichtigste
+facts:
+  - label: Hauptrevier
+    value: Nosy Be und seine Archipele
+  - label: Wind
+    value: Im Schnitt 6 bis 8 Knoten, selten über 15
+  - label: Beste Zeit
+    value: Mai bis Oktober
+  - label: Zyklonrisiko
+    value: November bis Mitte Mai
+  - label: Wasser
+    value: 26 bis 29 °C das ganze Jahr
+sections:
+  - heading: Segeln rund um Nosy Be
+    photo: destinations/nosy-sakatia
+    caption: Nosy Sakatia vom Meer aus gesehen, westlich von Nosy Be.
+    paragraphs:
+      - Die Gewässer um Nosy Be sind gut vor Dünung geschützt, außer bei tropischen Stürmen. Der allgemeine Wind ist schwach, im Schnitt 6 bis 8 Knoten und selten über 15, aus Nordost oder West-Südwest. Am Nachmittag sorgt die Seebrise für schöne Segelstunden.
+      - Die günstigste Zeit ist Mai bis Oktober. August und September sind die kühlsten Monate, der Januar der regenreichste. Von November bis Mitte Mai ist das Zyklonrisiko hoch.
+      - Eine typische Woche führt von Nosy Be nach Nosy Tanikely, in die Russenbucht und nach Nosy Iranja, dann weiter zu den Radama-Inseln, mit oft menschenleeren Ankerplätzen.
+  - heading: Eine Yacht chartern, mit oder ohne Skipper
+    paragraphs:
+      - 'Die Vercharterer auf Nosy Be bieten vor allem Fahrten-Katamarane von 38 bis 47 Fuß an, also etwa 11 bis 14 Meter. Die meisten fahren mit Skipper, oft auch mit Koch. Einige Boote gibt es als Bareboat: Dann brauchen Sie einen Segelschein und echte Erfahrung als Skipper.'
+      - 'Auf eigene Faust zu segeln verlangt hier Vorsicht. Die Seekarten der Region sind ungenau: Eine Crew hat bis zu anderthalb Seemeilen Abweichung zwischen ihrer GPS-Position und den Karten gemessen. Die Ankerplätze haben keinerlei Versorgung, also bunkern Sie Wasser und Diesel vor der Abfahrt.'
+      - Für einen organisierten Törn mit Kabinen und Mahlzeiten lesen Sie unseren Ratgeber „Segeltörn“.
+  - heading: Die Dhaus, Segelschiffe zum Arbeiten
+    photo: destinations/kirindy-mitea
+    caption: Eine fertige Dhau vor Anker in Belo-sur-Mer.
+    paragraphs:
+      - Die Boutres sind hölzerne Segelschiffe mit Lateinersegel, ähnlich den arabischen Dhaus. Sie transportieren noch heute Waren entlang der Küste, und bei Hell-Ville auf Nosy Be begegnet man Dutzenden von ihnen.
+      - 'Belo-sur-Mer, südlich von Morondava, ist das traditionelle Zentrum ihres Baus: Die Rümpfe entstehen dort aus Holz, direkt am Strand.'
+      - 'Als Passagier auf einer Dhau mitzufahren hat nichts von einer Kreuzfahrt: Abfahrten hängen von Fracht und Wind ab, ohne festen Fahrplan. Heben Sie sich die Idee für eine Reise mit viel Zeit auf.'
+  - heading: Die Segelpiroge der Vezo
+    photo: destinations/tulear-ifaty
+    caption: Eine Fischerpiroge in der Lagune von Ifaty.
+    paragraphs:
+      - An der Südwestküste segeln die Vezo-Fischer mit der Lakana, einer aus Holz geschnitzten Auslegerpiroge, oft mit Segel. Ohne Motor und Instrumente lesen sie Wind und Wasserfarbe.
+      - 'In Anakao und Ifaty nehmen lokale Initiativen Reisende mit aufs Meer: Man lernt paddeln, das Segel setzen und der Lagune folgen. Vereinbaren Sie den Preis vor der Abfahrt mit dem Pirogenführer, und nehmen Sie Wasser und einen Hut mit.'
+tips:
+  - kind: bonplan
+    text: Wenn Sie noch nie in den Tropen gesegelt sind, beginnen Sie mit einem Tag auf einem Katamaran mit Skipper, bevor Sie ein Boot für eine Woche chartern.
+  - kind: avoid
+    text: Zwischen November und Mitte Mai ohne Skipper loszusegeln oder ohne die Zyklonvorhersage genau zu verfolgen.
+faq:
+  - q: Wann ist die beste Zeit zum Segeln in Madagaskar?
+    a: Mai bis Oktober rund um Nosy Be. Von November bis Mitte Mai ist das Zyklonrisiko hoch.
+  - q: Kann man auf Nosy Be eine Yacht ohne Skipper chartern?
+    a: Ja, einige Katamarane gibt es als Bareboat, mit Segelschein und Skippererfahrung. Die meisten fahren mit Skipper.
+  - q: Ist der Wind rund um Nosy Be stark?
+    a: 'Eher leicht: im Schnitt 6 bis 8 Knoten, selten über 15, mit einer Seebrise am Nachmittag.'
+  - q: Kann man mit einer Vezo-Piroge segeln?
+    a: Ja, in Anakao oder Ifaty nehmen Fischer Reisende in der Segelpiroge mit. Vereinbaren Sie den Preis vor der Abfahrt.
+sources:
+  - name: 'Multihulls World: Madagaskar, mit dem Katamaran rund um Nosy Be (auf Englisch)'
+    url: https://www.multihulls-world.com/destinations-charter/indian-ocean/-madagascar-discover-the-last-sailing-paradise
+  - name: 'Cruising World: Sailing Madagascar, Land of Crescent Sails (auf Englisch)'
+    url: https://www.cruisingworld.com/destinations/sailing-madagascar-land-crescent-sails/
+  - name: 'Le Figaro Nautisme: bei den Vezo-Fischern Madagaskars (auf Französisch)'
+    url: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-04-29/77554-a-la-rencontre-des-pecheurs-vezo-de-madagascar
+related:
+  - preparer/croisiere-voilier
+  - preparer/kitesurf-surf
+  - destinations/kirindy-mitea
+  - destinations/anakao
