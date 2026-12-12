@@ -1,52 +1,52 @@
-template: "itineraries"
-name: "推荐路线"
-title: "马达加斯加路线：7至21天 | MadaTrust"
-description: "七条按日安排的马达加斯加路线，7至21天：7号国道、狂野西部、北部、齐里比希纳河之旅、马凯探险和环岛大线。"
-kicker: "规划您的旅行"
+template: itineraries
+name: 推荐路线
+title: 马达加斯加路线：7至21天 | MadaTrust
+description: 七条按日安排的马达加斯加路线，7至21天：7号国道、狂野西部、北部、齐里比希纳河之旅、马凯探险和环岛大线。
+kicker: 规划您的旅行
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-intro: "马达加斯加很大，道路很慢：少看一点，但看得好更值得。这里有七条经过验证的路线，从最短到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。"
+- name: 马达加斯加
+  page: index
+intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面七条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
 items:
-- name: "狐猴与猴面包树"
-  page: "itineraires/7-jours"
-  length: "7天"
-  photo: "destinations/andasibe"
-  route: "塔那 · 安达西贝 · 穆龙达瓦 · 基林迪"
-  text: "初次体验：大狐猴的森林，然后是西部和猴面包树大道。"
-- name: "7号国道到伊萨卢"
-  page: "itineraires/10-jours"
-  length: "10天"
-  photo: "destinations/isalo"
-  route: "塔那 · 安齐拉贝 · 拉努马法纳 · 安巴拉瓦 · 伊萨卢 · 伊法蒂"
-  text: "经典公路之旅：高原、雨林、峡谷和大海。"
-- name: "齐里比希纳河与钦吉"
-  page: "itineraires/tsiribihina-10-jours"
-  length: "10天"
-  photo: "destinations/tsingy-de-bemaraha"
-  route: "塔那 · 安齐拉贝 · 米安德里瓦祖 · 齐里比希纳 · 钦吉 · 穆龙达瓦"
-  text: "乘独木舟游河，徒步钦吉，最后以猴面包树收尾。"
-- name: "北部12天"
-  page: "itineraires/nord-12-jours"
-  length: "12天"
-  photo: "destinations/diego-suarez"
-  route: "迪耶戈 · 琥珀山 · 安卡拉纳 · 安班贾 · 诺西贝"
-  text: "翡翠海、森林、灰色钦吉、可可，然后是海岛。"
-- name: "马凯探险"
-  page: "itineraires/makay-12-jours"
-  length: "12天"
-  photo: "destinations/isalo"
-  route: "塔那 · 安齐拉贝 · 马莱姆班迪 · 马凯 · 安齐拉贝 · 塔那"
-  text: "在马凯峡谷中徒步露营五天。"
-- name: "狂野西部与诺西贝"
-  page: "itineraires/15-jours"
-  length: "15天"
-  photo: "destinations/tsingy-de-bemaraha"
-  route: "塔那 · 安达西贝 · 穆龙达瓦 · 钦吉 · 诺西贝"
-  text: "完整之旅：狐猴、猴面包树、贝马拉哈钦吉，然后是海岛。"
-- name: "环岛大线"
-  page: "itineraires/21-jours"
-  length: "21天"
-  photo: "destinations/morondava"
-  route: "安达西贝 · 7号国道 · 伊萨卢 · 伊法蒂 · 穆龙达瓦 · 钦吉 · 诺西贝"
-  text: "三周时间游览森林、南部、西部和海岛。"
+- name: 狐猴与猴面包树
+  page: itineraires/7-jours
+  length: 7天
+  photo: destinations/andasibe
+  route: 塔那 · 安达西贝 · 穆龙达瓦 · 基林迪
+  text: 初次体验：大狐猴的森林，然后是西部和猴面包树大道。
+- name: 7号国道到伊萨卢
+  page: itineraires/10-jours
+  length: 10天
+  photo: destinations/isalo
+  route: 塔那 · 安齐拉贝 · 拉努马法纳 · 安巴拉瓦 · 伊萨卢 · 伊法蒂
+  text: 经典公路之旅：高原、雨林、峡谷和大海。
+- name: 齐里比希纳河与钦吉
+  page: itineraires/tsiribihina-10-jours
+  length: 10天
+  photo: destinations/tsingy-de-bemaraha
+  route: 塔那 · 安齐拉贝 · 米安德里瓦祖 · 齐里比希纳 · 钦吉 · 穆龙达瓦
+  text: 乘独木舟游河，徒步钦吉，最后以猴面包树收尾。
+- name: 北部12天
+  page: itineraires/nord-12-jours
+  length: 12天
+  photo: destinations/diego-suarez
+  route: 迪耶戈 · 琥珀山 · 安卡拉纳 · 安班贾 · 诺西贝
+  text: 翡翠海、森林、灰色钦吉、可可，然后是海岛。
+- name: 马凯探险
+  page: itineraires/makay-12-jours
+  length: 12天
+  photo: destinations/isalo
+  route: 塔那 · 安齐拉贝 · 马莱姆班迪 · 马凯 · 安齐拉贝 · 塔那
+  text: 在马凯峡谷中徒步露营五天。
+- name: 狂野西部与诺西贝
+  page: itineraires/15-jours
+  length: 15天
+  photo: destinations/tsingy-de-bemaraha
+  route: 塔那 · 安达西贝 · 穆龙达瓦 · 钦吉 · 诺西贝
+  text: 完整之旅：狐猴、猴面包树、贝马拉哈钦吉，然后是海岛。
+- name: 环岛大线
+  page: itineraires/21-jours
+  length: 21天
+  photo: destinations/morondava
+  route: 安达西贝 · 7号国道 · 伊萨卢 · 伊法蒂 · 穆龙达瓦 · 钦吉 · 诺西贝
+  text: 三周时间游览森林、南部、西部和海岛。
