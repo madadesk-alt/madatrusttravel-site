@@ -1,35 +1,35 @@
 template: article
-name: "联系我们"
-title: "联系我们：电子邮件与报价请求"
-description: "给MadaTrust Travel团队写信：关于马达加斯加旅行的问题、需要更正的内容、报价请求。我们在48小时内回复。"
-kicker: "联系"
+name: 联系我们
+title: 联系我们：电子邮件与报价请求
+description: 给MadaTrust Travel团队写信：关于马达加斯加旅行的问题、需要更正的内容、报价请求。我们在48小时内回复。
+kicker: 联系
 breadcrumb:
-- name: "马达加斯加"
+- name: 马达加斯加
   page: index
-intro: "关于旅行的问题、需要更正的内容、想分享的地方？请写信给我们。我们在48小时内回复。"
-facts_title: "一览"
+intro: 关于旅行的问题、需要更正的内容、想分享的地方？请写信给我们。我们在48小时内回复。
+facts_title: 一览
 facts:
-- label: "电子邮箱"
-  value: "contact@madatrusttravel.com"
-- label: "电话"
-  value: "+261 32 05 706 03"
-- label: "回复时间"
-  value: "48小时"
-- label: "语言"
-  value: "法语、英语"
+- label: 电子邮箱
+  value: contact@madatrusttravel.com
+- label: 电话
+  value: +261 32 05 706 03
+- label: 回复时间
+  value: 48小时
+- label: 语言
+  value: 网站的全部9种语言
 sections:
-- heading: "通过电子邮件"
+- heading: 通过电子邮件
   paragraphs:
-  - "请写信至 contact@madatrusttravel.com。告诉我们您希望用哪种语言回复。"
-- heading: "通过电话"
+  - 请用您选择的语言写信至 contact@madatrusttravel.com，我们会用同一种语言回复。
+- heading: 通过电话
   paragraphs:
-  - "拨打 +261 32 05 706 03。注意时差：马达加斯加为UTC+3。"
-- heading: "申请报价"
+  - 拨打 +261 32 05 706 03（电话使用法语或英语）。注意时差：马达加斯加为UTC+3。
+- heading: 申请报价
   paragraphs:
-  - "最简单的方式是填写报价表：您的日期、人数和想做的事。我们咨询多家持证当地旅行社，把最优方案发给您。免费，无任何义务。"
-- heading: "由谁回复"
+  - 最简单的方式是填写报价表：您的日期、人数和想做的事。我们咨询多家持证当地旅行社，把最优方案发给您。免费，无任何义务。
+- heading: 由谁回复
   paragraphs:
-  - "一个驻马达加斯加的马达加斯加小团队。我们用法语和英语回复。"
+  - 一个驻马达加斯加的马达加斯加小团队。书面联系时，我们会用您的语言回复，支持网站的全部9种语言。
 related:
 - devis
 - a-propos
