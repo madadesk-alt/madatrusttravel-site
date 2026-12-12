@@ -1,67 +1,67 @@
 template: article
-name: "Les hôtels : à quoi s'attendre"
-title: "Les hôtels à Madagascar : eau chaude, électricité, moustiquaire, à quoi s'attendre selon le budget"
-description: "Petits hôtels, hôtels de confort et lodges : ce qu'on trouve dans les chambres à Madagascar, eau chaude, coupures de courant, moustiquaire, wifi, et comment réserver."
-kicker: "Préparer son voyage"
+name: 'Les hôtels : à quoi s''attendre'
+title: 'Les hôtels à Madagascar : eau chaude, électricité, moustiquaire, à quoi s''attendre selon le budget'
+description: 'Petits hôtels, hôtels de confort et lodges : ce qu''on trouve dans les chambres à Madagascar, eau chaude, coupures de courant, moustiquaire, wifi, et comment réserver.'
+kicker: Préparer son voyage
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Préparer"
-    page: preparer
-intro: "Une chambre à 20 € à Antsirabe et un lodge à 150 € au bord d'un parc n'ont pas grand-chose en commun. Les deux peuvent pourtant manquer d'électricité le soir."
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+intro: Une chambre à 20 € à Antsirabe et un lodge à 150 € au bord d'un parc n'ont pas grand-chose en commun. Les deux peuvent pourtant manquer d'électricité le soir.
+facts_title: L'essentiel
 facts:
-  - label: "Chambre simple"
-    value: "15 à 35 € la nuit"
-  - label: "Hôtel de confort"
-    value: "50 à 150 € la nuit"
-  - label: "Électricité"
-    value: "Coupures fréquentes, même en ville"
-  - label: "À emporter"
-    value: "Lampe frontale, batterie externe, une couche chaude pour les Hautes Terres"
+- label: Chambre simple
+  value: 15 à 35 € la nuit
+- label: Hôtel de confort
+  value: 50 à 150 € la nuit
+- label: Électricité
+  value: Coupures fréquentes, même en ville
+- label: À emporter
+  value: Lampe frontale, batterie externe, une couche chaude pour les Hautes Terres
 sections:
-  - heading: "Les petits hôtels"
-    photo: "preparer/sante"
-    caption: "Une chambre simple avec sa moustiquaire, la norme dans la plupart des hôtels."
-    paragraphs:
-      - "Entre 15 et 35 € la chambre, vous dormez dans un hôtel tenu le plus souvent par une famille. La chambre est propre dans la plupart des cas, avec une moustiquaire, un ventilateur sur la côte et parfois une douche chaude grâce à un petit chauffe-eau électrique. Quand le courant saute, l'eau chaude s'arrête avec lui."
-      - "Le wifi existe souvent à la réception, lent hors des villes. Le petit déjeuner, café, pain, beurre et confiture, est rarement compris : demandez au moment de réserver."
-  - heading: "Les hôtels de confort et les lodges"
-    paragraphs:
-      - "Entre 50 et 150 € la nuit, on trouve la climatisation sur la côte, une vraie eau chaude, un restaurant et souvent une piscine. Les lodges des parcs, comme à Andasibe, Ranomafana ou l'Isalo, misent sur le cadre : bungalows en bois ou en pierre, terrasse sur la forêt."
-      - "Plus le lodge est isolé, plus l'électricité devient précieuse. Elle vient souvent d'un groupe électrogène ou de panneaux solaires, et seulement à certaines heures, en général le soir. Rechargez vos appareils dès que le courant revient."
-  - heading: "Coupures, froid et moustiques"
-    paragraphs:
-      - "La compagnie nationale Jirama procède régulièrement à des délestages, des coupures tournantes, dans les grandes villes, y compris à Antananarivo, Tamatave et Diego-Suarez. Les bons hôtels ont un groupe électrogène, les petits pas toujours."
-      - "Sur les Hautes Terres, à Antsirabe ou Fianarantsoa, les nuits de juin à août sont froides et les chambres ne sont presque jamais chauffées. Demandez une couverture en plus. Sur la côte, vérifiez la moustiquaire en arrivant et signalez les trous : un bout de ruban adhésif fait l'affaire."
-    bullets:
-      - "Une lampe frontale pour les coupures du soir."
-      - "Une batterie externe chargée à chaque occasion."
-      - "Un pull et des chaussettes chaudes pour les Hautes Terres."
-      - "Des bouchons d'oreilles : coqs, chiens et églises se réveillent tôt."
-  - heading: "Réserver et payer"
-    paragraphs:
-      - "Les hôtels de confort se réservent sur les grandes plateformes. Les petits hôtels répondent plutôt par téléphone, par WhatsApp ou par email. En haute saison, de juillet à septembre et autour de Noël, réservez les étapes clés à l'avance, surtout près des parcs."
-      - "Dans les petits hôtels, on paie souvent en ariary et en espèces. Les hôtels plus chers acceptent la carte, parfois avec des frais. Demandez avant de vous installer."
+- heading: Les petits hôtels
+  photo: preparer/sante
+  caption: Une chambre simple avec sa moustiquaire, la norme dans la plupart des hôtels.
+  paragraphs:
+  - Entre 15 et 35 € la chambre, vous dormez dans un hôtel tenu le plus souvent par une famille. La chambre est propre dans la plupart des cas, avec une moustiquaire, un ventilateur sur la côte et parfois une douche chaude grâce à un petit chauffe-eau électrique. Quand le courant saute, l'eau chaude s'arrête avec lui.
+  - 'Le wifi existe souvent à la réception, lent hors des villes. Le petit déjeuner, café, pain, beurre et confiture, est rarement compris : demandez au moment de réserver.'
+- heading: Les hôtels de confort et les lodges
+  paragraphs:
+  - 'Entre 50 et 150 € la nuit, on trouve la climatisation sur la côte, une vraie eau chaude, un restaurant et souvent une piscine. Les lodges des parcs, comme à Andasibe, Ranomafana ou l''Isalo, misent sur le cadre : bungalows en bois ou en pierre, terrasse sur la forêt.'
+  - Plus le lodge est isolé, plus l'électricité devient précieuse. Elle vient souvent d'un groupe électrogène ou de panneaux solaires, et seulement à certaines heures, en général le soir. Rechargez vos appareils dès que le courant revient.
+- heading: Coupures, froid et moustiques
+  paragraphs:
+  - La compagnie nationale Jirama procède régulièrement à des délestages, des coupures tournantes, dans les grandes villes, y compris à Antananarivo, Tamatave et Diego-Suarez. Les bons hôtels ont un groupe électrogène, les petits pas toujours.
+  - 'Sur les Hautes Terres, à Antsirabe ou Fianarantsoa, les nuits de juin à août sont froides et les chambres ne sont presque jamais chauffées. Demandez une couverture en plus. Sur la côte, vérifiez la moustiquaire en arrivant et signalez les trous : un bout de ruban adhésif fait l''affaire.'
+  bullets:
+  - Une lampe frontale pour les coupures du soir.
+  - Une batterie externe chargée à chaque occasion.
+  - Un pull et des chaussettes chaudes pour les Hautes Terres.
+  - 'Des bouchons d''oreilles : coqs, chiens et églises se réveillent tôt.'
+- heading: Réserver et payer
+  paragraphs:
+  - Les hôtels de confort se réservent sur les grandes plateformes. Les petits hôtels répondent plutôt par téléphone, par WhatsApp ou par email. En haute saison, de juillet à septembre et autour de Noël, réservez les étapes clés à l'avance, surtout près des parcs.
+  - 'Dans les petits hôtels, on paie souvent en ariary et en espèces. Les hôtels plus chers acceptent la carte, parfois avec des frais : demandez avant de vous installer.'
 tips:
-  - kind: bonplan
-    text: "Demandez à voir la chambre avant de payer. C'est normal à Madagascar, et deux chambres d'un même hôtel peuvent être très différentes."
-  - kind: avoid
-    text: "Compter sur la carte bancaire dans les hôtels de brousse. Gardez toujours de quoi payer une nuit en espèces."
+- kind: bonplan
+  text: Demandez à voir la chambre avant de payer. C'est normal à Madagascar, et deux chambres d'un même hôtel peuvent être très différentes.
+- kind: avoid
+  text: Compter sur la carte bancaire dans les hôtels de brousse. Gardez toujours de quoi payer une nuit en espèces.
 faq:
-  - q: "Y a-t-il de l'eau chaude dans les hôtels à Madagascar ?"
-    a: "Dans la plupart des hôtels de confort, oui. Dans les petits hôtels, elle vient d'un chauffe-eau électrique et s'arrête pendant les coupures de courant. Dans certains lodges isolés, elle dépend des heures où le groupe électrogène tourne."
-  - q: "Faut-il emporter une moustiquaire ?"
-    a: "Ce n'est pas indispensable : la plupart des hôtels en installent une. Une moustiquaire imprégnée reste utile si vous dormez chez l'habitant ou en bivouac."
-  - q: "Les hôtels sont-ils chauffés sur les Hautes Terres ?"
-    a: "Presque jamais. De juin à août, les nuits sont froides à Antsirabe ou Fianarantsoa : demandez une couverture supplémentaire et emportez une couche chaude."
+- q: Y a-t-il de l'eau chaude dans les hôtels à Madagascar ?
+  a: Oui, dans la plupart des hôtels de confort. Les petits hôtels ont un chauffe-eau électrique, qui s'arrête pendant les coupures de courant, et certains lodges isolés n'en ont qu'aux heures où tourne le groupe électrogène.
+- q: Faut-il emporter une moustiquaire ?
+  a: 'Ce n''est pas indispensable : la plupart des hôtels en installent une. Une moustiquaire imprégnée reste utile si vous dormez chez l''habitant ou en bivouac.'
+- q: Les hôtels sont-ils chauffés sur les Hautes Terres ?
+  a: 'Presque jamais. De juin à août, les nuits sont froides à Antsirabe ou Fianarantsoa : demandez une couverture supplémentaire et emportez une couche chaude.'
 sources:
-  - name: "L'Express de Madagascar via AllAfrica : des délestages tournants touchent plusieurs villes (juillet 2026)"
-    url: "https://fr.allafrica.com/stories/202607020180.html"
-  - name: "L'Express de Madagascar : la Jirama cherche une issue (octobre 2026)"
-    url: "https://www.lexpress.mg/2026/10/energie-la-jirama-cherche-une-issue.html"
+- name: 'L''Express de Madagascar via AllAfrica : des délestages tournants touchent plusieurs villes (juillet 2026)'
+  url: https://fr.allafrica.com/stories/202607020180.html
+- name: 'L''Express de Madagascar : la Jirama cherche une issue (octobre 2026)'
+  url: https://www.lexpress.mg/2026/10/energie-la-jirama-cherche-une-issue.html
 related:
-  - preparer/chez-l-habitant
-  - preparer/budget
-  - preparer/valise
-  - preparer/quand-reserver
+- preparer/chez-l-habitant
+- preparer/budget
+- preparer/valise
+- preparer/quand-reserver

@@ -1,67 +1,67 @@
 template: article
-kicker: "Préparer son voyage"
+kicker: Préparer son voyage
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Préparer"
-    page: preparer
-name: "Manger dans une gargote"
-title: "Les gargotes (hotely) à Madagascar : mode d'emploi pour bien manger sans être malade"
-description: "Comment choisir une hotely, quoi commander, combien payer, et les règles simples pour manger dans les gargotes malgaches sans tomber malade."
-intro: "La hotely, c'est la gargote malgache : quelques tables, une cuisine ouverte, une ardoise et des marmites qui fument dès le matin. On y mange un plat de riz copieux pour quelques euros, au milieu des chauffeurs, des employés et des familles. C'est la meilleure façon de goûter la vraie cuisine du pays, à condition de choisir la bonne."
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Manger dans une gargote
+title: 'Les gargotes (hotely) à Madagascar : mode d''emploi pour bien manger sans être malade'
+description: Comment choisir une hotely, quoi commander, combien payer, et les règles simples pour manger dans les gargotes malgaches sans tomber malade.
+intro: 'La hotely, c''est la gargote malgache : quelques tables, une cuisine ouverte, une ardoise et des marmites qui fument dès le matin. On y mange un plat de riz copieux pour quelques euros, au milieu des chauffeurs, des employés et des familles. C''est la meilleure façon de goûter la vraie cuisine du pays, à condition de choisir la bonne.'
+facts_title: L'essentiel
 facts:
-  - label: "Prix d'un repas"
-    value: "3 à 8 € environ"
-  - label: "Le bon signe"
-    value: "Une salle pleine de Malgaches"
-  - label: "À boire"
-    value: "Eau en bouteille capsulée, ou ranovola bien chaude"
-  - label: "Paiement"
-    value: "En ariary, en petites coupures"
+- label: Prix d'un repas
+  value: 3 à 8 € environ
+- label: Le bon signe
+  value: Une salle pleine de Malgaches
+- label: À boire
+  value: Eau en bouteille capsulée, ou ranovola bien chaude
+- label: Paiement
+  value: En ariary, en petites coupures
 sections:
-  - heading: "Choisir sa hotely"
-    photo: "destinations/ambositra"
-    caption: "Le marché d'Ambositra. Les hotely se tiennent souvent tout près des marchés."
-    paragraphs:
-      - "Le meilleur indice, c'est la foule. Une salle pleine à midi veut dire une cuisine qui tourne vite, des plats frais et des prix honnêtes. Regardez aussi la cuisine : les marmites doivent être sur le feu, couvertes, et la vaisselle propre."
-      - "Arrivez à l'heure des repas, vers midi ou au début de la soirée. En milieu d'après-midi, les plats ont attendu des heures."
-  - heading: "Que commander"
-    paragraphs:
-      - "On mange du riz, vary, avec un laoka, l'accompagnement. Les classiques : le romazava, bouillon de brèdes et de zébu, le henakisoa, porc aux brèdes, l'akoho, poulet en sauce, ou le ravitoto, feuilles de manioc pilées au porc. Les plats d'inspiration chinoise, mi sao, nouilles sautées, et soupe chinoise, sont partout."
-      - "Le matin, on boit le kafe gasy avec des mofo gasy, petites galettes de riz, ou des beignets. Le soir, les brochettes de zébu, masikita, grillent au coin des rues."
-  - heading: "Manger sans être malade"
-    paragraphs:
-      - "Les règles sont celles de tout pays chaud. Mangez chaud et bien cuit, ce qui sort de la marmite ou du gril. Évitez les crudités, les salades, les jus de fruits mélangés avec de l'eau et les glaçons. Les fruits qu'on épluche soi-même ne posent pas de problème."
-      - "On vous servira souvent le ranovola, l'eau de riz : de l'eau bouillie avec le fond de riz grillé de la marmite. Servie très chaude, elle est bouillie, donc sûre. Sinon, demandez de l'eau en bouteille capsulée."
-    bullets:
-      - "Plats chauds, cuits devant vous ou sortis du feu."
-      - "Pas de crudités ni de glaçons."
-      - "De l'eau capsulée ou du ranovola bien chaud."
-      - "Du gel hydroalcoolique avant de manger."
-  - heading: "Payer et se comporter"
-    paragraphs:
-      - "On paie à la fin, en ariary, souvent au comptoir. Prévoyez des petites coupures : la monnaie manque souvent. Le prix est le même pour tout le monde, et l'on ne laisse pas de pourboire, sauf pour remercier d'un service particulier."
-      - "Partager une table avec des inconnus est normal. Un « salama », bonjour, en entrant, et un « misaotra », merci, en sortant, ouvrent souvent la conversation."
+- heading: Choisir sa hotely
+  photo: destinations/ambositra
+  caption: Le marché d'Ambositra. Les hotely se tiennent souvent tout près des marchés.
+  paragraphs:
+  - 'Le meilleur indice, c''est la foule. Une salle pleine à midi veut dire une cuisine qui tourne vite, des plats frais et des prix honnêtes. Regardez aussi la cuisine : les marmites doivent être sur le feu, couvertes, et la vaisselle propre.'
+  - Arrivez à l'heure des repas, vers midi ou au début de la soirée. En milieu d'après-midi, les plats ont attendu des heures.
+- heading: Que commander
+  paragraphs:
+  - 'On mange du riz, vary, avec un laoka, l''accompagnement. Les classiques : le romazava, bouillon de brèdes et de zébu, le henakisoa, porc aux brèdes, l''akoho, poulet en sauce, ou le ravitoto, feuilles de manioc pilées au porc. Les plats d''inspiration chinoise, mi sao, nouilles sautées, et soupe chinoise, sont partout.'
+  - Le matin, on boit le kafe gasy avec des mofo gasy, petites galettes de riz, ou des beignets. Le soir, les brochettes de zébu, masikita, grillent au coin des rues.
+- heading: Manger sans être malade
+  paragraphs:
+  - Les règles sont celles de tout pays chaud. Mangez chaud et bien cuit, ce qui sort de la marmite ou du gril. Évitez les crudités, les salades, les jus de fruits mélangés avec de l'eau et les glaçons ; les fruits qu'on épluche soi-même, eux, ne posent pas de problème.
+  - 'On vous servira souvent le ranovola, l''eau de riz : de l''eau bouillie avec le fond de riz grillé de la marmite. Servie très chaude, elle est bouillie, donc sûre. Sinon, demandez de l''eau en bouteille capsulée.'
+  bullets:
+  - Plats chauds, cuits devant vous ou sortis du feu.
+  - Pas de crudités ni de glaçons.
+  - De l'eau capsulée ou du ranovola bien chaud.
+  - Du gel hydroalcoolique avant de manger.
+- heading: Payer et se comporter
+  paragraphs:
+  - 'On paie à la fin, en ariary, souvent au comptoir. Prévoyez des petites coupures : la monnaie manque souvent. Le prix est le même pour tout le monde, et l''on ne laisse pas de pourboire, sauf pour remercier d''un service particulier.'
+  - Partager une table avec des inconnus est normal. Un « salama », bonjour, en entrant, et un « misaotra », merci, en sortant, ouvrent souvent la conversation.
 tips:
-  - kind: bonplan
-    text: "Demandez au chauffeur où il mange : c'est presque toujours une bonne hotely, et il sera ravi de vous y emmener."
-  - kind: avoid
-    text: "Commander une salade composée ou un jus pressé avec des glaçons dans une gargote de bord de route."
+- kind: bonplan
+  text: 'Demandez au chauffeur où il mange : c''est presque toujours une bonne hotely, et il sera ravi de vous y emmener.'
+- kind: avoid
+  text: Commander une salade composée ou un jus pressé avec des glaçons dans une gargote de bord de route.
 faq:
-  - q: "Peut-on manger dans les gargotes à Madagascar ?"
-    a: "Oui. Choisissez une hotely fréquentée, mangez chaud et bien cuit, évitez les crudités et les glaçons, et buvez de l'eau capsulée ou du ranovola bien chaud."
-  - q: "Combien coûte un repas dans une hotely ?"
-    a: "Environ 3 à 8 € pour un plat de riz avec son accompagnement, une boisson et un café. Les prix varient selon la ville et le plat."
-  - q: "Qu'est-ce que le ranovola ?"
-    a: "L'eau de riz : de l'eau bouillie avec le riz grillé du fond de la marmite. Servie très chaude, elle est sûre à boire."
+- q: Peut-on manger dans les gargotes à Madagascar ?
+  a: Oui. Choisissez une hotely fréquentée, mangez chaud et bien cuit, évitez les crudités et les glaçons, et buvez de l'eau capsulée ou du ranovola bien chaud.
+- q: Combien coûte un repas dans une hotely ?
+  a: Environ 3 à 8 € pour un plat de riz avec son accompagnement, une boisson et un café. Les prix varient selon la ville et le plat.
+- q: Qu'est-ce que le ranovola ?
+  a: 'L''eau de riz : de l''eau bouillie avec le riz grillé du fond de la marmite. Servie très chaude, elle est sûre à boire.'
 sources:
-  - name: "Wikipédia : la cuisine malgache"
-    url: "https://fr.wikipedia.org/wiki/Cuisine_malgache"
-  - name: "CDC : manger et boire en sécurité en voyage"
-    url: "https://wwwnc.cdc.gov/travel/page/food-water-safety"
+- name: 'Wikipédia : la cuisine malgache'
+  url: https://fr.wikipedia.org/wiki/Cuisine_malgache
+- name: 'CDC : manger et boire en sécurité en voyage'
+  url: https://wwwnc.cdc.gov/travel/page/food-water-safety
 related:
-  - culture/cuisine
-  - preparer/vegetarien-allergies
-  - preparer/budget
-  - preparer/sante
+- culture/cuisine
+- preparer/vegetarien-allergies
+- preparer/budget
+- preparer/sante

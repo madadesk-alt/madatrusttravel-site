@@ -1,64 +1,64 @@
 template: article
-kicker: "Préparer son voyage"
+kicker: Préparer son voyage
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Préparer"
-    page: preparer
-name: "Quelle langue parler ?"
-title: "Quelle langue parler à Madagascar : malgache, français, anglais"
-description: "Le malgache est parlé partout, le français en ville et dans le tourisme, l'anglais surtout à Nosy Be et avec les guides : ce qu'il faut savoir pour se faire comprendre à Madagascar."
-intro: "Tous les Malgaches parlent la même langue, le malgache, d'un bout à l'autre de l'île, avec des accents et des mots régionaux. Le français reste très présent, héritage de la colonisation et de l'école, mais beaucoup moins à la campagne qu'en ville. L'anglais progresse dans le tourisme."
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Quelle langue parler ?
+title: 'Quelle langue parler à Madagascar : malgache, français, anglais'
+description: 'Le malgache est parlé partout, le français en ville et dans le tourisme, l''anglais surtout à Nosy Be et avec les guides : ce qu''il faut savoir pour se faire comprendre à Madagascar.'
+intro: Tous les Malgaches parlent la même langue, le malgache, d'un bout à l'autre de l'île, avec des accents et des mots régionaux. Le français reste très présent, héritage de la colonisation et de l'école, mais beaucoup moins à la campagne qu'en ville, et l'anglais progresse dans le tourisme.
+facts_title: L'essentiel
 facts:
-  - label: "Langue nationale"
-    value: "Le malgache, parlé par tous"
-  - label: "Langues officielles"
-    value: "Le malgache et le français"
-  - label: "Français"
-    value: "Courant en ville, dans les hôtels et chez les guides"
-  - label: "Anglais"
-    value: "Surtout à Nosy Be, dans les grands hôtels et avec certains guides"
+- label: Langue nationale
+  value: Le malgache, parlé par tous
+- label: Langues officielles
+  value: Le malgache et le français
+- label: Français
+  value: Courant en ville, dans les hôtels et chez les guides
+- label: Anglais
+  value: Surtout à Nosy Be, dans les grands hôtels et avec certains guides
 sections:
-  - heading: "Le malgache, langue de tous"
-    photo: "culture/kabary"
-    caption: "Un orateur pendant un spectacle de kabary, l'art du discours en malgache."
-    paragraphs:
-      - "Le malgache appartient à la famille des langues austronésiennes, comme l'indonésien ou le tagalog : un souvenir des premiers habitants venus d'Asie du Sud-Est il y a plus de mille ans. Il s'écrit en alphabet latin depuis le début du XIXe siècle, et se prononce à peu près comme il s'écrit, à part quelques voyelles finales qu'on avale."
-      - "La langue standard vient du parler merina des Hautes Terres. Sur la côte, les dialectes changent beaucoup, mais tout le monde se comprend."
-  - heading: "Le français, en ville surtout"
-    paragraphs:
-      - "Le français est langue officielle avec le malgache. On l'entend dans les administrations, les journaux, les hôtels, les restaurants et chez les guides. À Antananarivo, beaucoup de gens le parlent bien. À la campagne, les adultes qui ont peu été à l'école le comprennent à peine : un geste, un sourire et quelques mots de malgache font alors l'affaire."
-      - "Parlez lentement, avec des phrases simples, et sans hausser la voix. Les Malgaches sont souvent trop polis pour dire qu'ils n'ont pas compris : vérifiez en reformulant."
-  - heading: "Et l'anglais ?"
-    paragraphs:
-      - "L'anglais a été langue officielle de 2007 à 2010, mais reste peu répandu. On le parle dans les grands hôtels, à Nosy Be, et avec de nombreux guides de parcs, qui travaillent avec des voyageurs du monde entier. Si vous ne parlez pas français, demandez un guide anglophone à la réservation."
-  - heading: "Les mots qui ouvrent les portes"
-    bullets:
-      - "Salama : bonjour."
-      - "Manao ahoana : bonjour, comment ça va."
-      - "Misaotra : merci. Misaotra betsaka : merci beaucoup."
-      - "Azafady : s'il vous plaît, pardon."
-      - "Tsara be : très bien, très bon."
-      - "Veloma : au revoir."
+- heading: Le malgache, langue de tous
+  photo: culture/kabary
+  caption: Un orateur pendant un spectacle de kabary, l'art du discours en malgache.
+  paragraphs:
+  - 'Le malgache appartient à la famille des langues austronésiennes, comme l''indonésien ou le tagalog : un souvenir des premiers habitants venus d''Asie du Sud-Est il y a plus de mille ans. Il s''écrit en alphabet latin depuis le début du XIXe siècle, et se prononce à peu près comme il s''écrit, à part quelques voyelles finales qu''on avale.'
+  - La langue standard vient du parler merina des Hautes Terres. Sur la côte, les dialectes changent beaucoup, mais tout le monde se comprend.
+- heading: Le français, en ville surtout
+  paragraphs:
+  - 'Le français est langue officielle avec le malgache. On l''entend dans les administrations, les journaux, les hôtels, les restaurants et chez les guides. À Antananarivo, beaucoup de gens le parlent bien. À la campagne, les adultes qui ont peu été à l''école le comprennent à peine : un geste, un sourire et quelques mots de malgache font alors l''affaire.'
+  - 'Parlez lentement, avec des phrases simples, et sans hausser la voix. Les Malgaches sont souvent trop polis pour dire qu''ils n''ont pas compris : vérifiez en reformulant.'
+- heading: Et l'anglais ?
+  paragraphs:
+  - L'anglais a été langue officielle de 2007 à 2010, mais reste peu répandu. On le parle dans les grands hôtels, à Nosy Be, et avec de nombreux guides de parcs, qui travaillent avec des voyageurs du monde entier. Si vous ne parlez pas français, demandez un guide anglophone à la réservation.
+- heading: Les mots qui ouvrent les portes
+  bullets:
+  - 'Salama : bonjour.'
+  - 'Manao ahoana : bonjour, comment ça va.'
+  - 'Misaotra : merci. Misaotra betsaka : merci beaucoup.'
+  - 'Azafady : s''il vous plaît, pardon.'
+  - 'Tsara be : très bien, très bon.'
+  - 'Veloma : au revoir.'
 tips:
-  - kind: bonplan
-    text: "Apprenez à dire « misaotra » et « azafady » avant d'arriver. Dits avec un sourire, ils transforment l'accueil."
-  - kind: avoid
-    text: "Prendre un silence pour un accord. Si votre interlocuteur hoche la tête sans répondre, reformulez votre question autrement."
+- kind: bonplan
+  text: Apprenez à dire « misaotra » et « azafady » avant d'arriver. Dits avec un sourire, ils transforment l'accueil.
+- kind: avoid
+  text: Prendre un silence pour un accord. Si votre interlocuteur hoche la tête sans répondre, reformulez votre question autrement.
 faq:
-  - q: "Parle-t-on français à Madagascar ?"
-    a: "Oui, en ville, dans les hôtels, les restaurants et chez les guides. À la campagne, beaucoup moins. Le français est langue officielle avec le malgache."
-  - q: "Peut-on voyager à Madagascar en parlant anglais ?"
-    a: "Oui, avec un guide anglophone et dans les hôtels touristiques. Dans la vie de tous les jours, l'anglais reste peu parlé."
-  - q: "Comment dit-on merci en malgache ?"
-    a: "« Misaotra », prononcé à peu près « missaoutr ». « Misaotra betsaka » veut dire merci beaucoup."
+- q: Parle-t-on français à Madagascar ?
+  a: Oui, en ville, dans les hôtels, les restaurants et chez les guides. À la campagne, beaucoup moins. Le français est langue officielle avec le malgache.
+- q: Peut-on voyager à Madagascar en parlant anglais ?
+  a: Oui, avec un guide anglophone et dans les hôtels touristiques. Dans la vie de tous les jours, l'anglais reste peu parlé.
+- q: Comment dit-on merci en malgache ?
+  a: « Misaotra », prononcé à peu près « missaoutr ». « Misaotra betsaka » veut dire merci beaucoup.
 sources:
-  - name: "Wikipédia : le malgache"
-    url: "https://fr.wikipedia.org/wiki/Malgache"
-  - name: "Wikipédia : les langues à Madagascar"
-    url: "https://fr.wikipedia.org/wiki/Langues_%C3%A0_Madagascar"
+- name: 'Wikipédia : le malgache'
+  url: https://fr.wikipedia.org/wiki/Malgache
+- name: 'Wikipédia : les langues à Madagascar'
+  url: https://fr.wikipedia.org/wiki/Langues_%C3%A0_Madagascar
 related:
-  - preparer/mots-malgaches
-  - preparer/chauffeur-guide
-  - culture/peuples
+- preparer/mots-malgaches
+- preparer/chauffeur-guide
+- culture/peuples

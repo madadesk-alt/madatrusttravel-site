@@ -1,61 +1,61 @@
 template: article
-kicker: "Préparer son voyage"
+kicker: Préparer son voyage
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Préparer"
-    page: preparer
-name: "Se baigner sans danger"
-title: "Se baigner à Madagascar : plages sûres, requins, courants et oursins"
-description: "Où se baigner sans risque à Madagascar, pourquoi éviter la côte Est hors des lagons, et comment se protéger des courants, des oursins, des poissons-pierres et de la bilharziose."
-intro: "Madagascar a plus de 5 000 kilomètres de côtes, mais toutes ne se prêtent pas à la baignade. Sur la côte Est, l'océan est puissant et les requins fréquentent les eaux. Ailleurs, des lagons protégés par le récif offrent une eau calme et chaude. Le tout est de savoir où l'on met les pieds, et sur quoi."
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Se baigner sans danger
+title: 'Se baigner à Madagascar : plages sûres, requins, courants et oursins'
+description: Où se baigner sans risque à Madagascar, pourquoi éviter la côte Est hors des lagons, et comment se protéger des courants, des oursins, des poissons-pierres et de la bilharziose.
+intro: Madagascar a plus de 5 000 kilomètres de côtes, mais toutes ne se prêtent pas à la baignade. Sur la côte Est, l'océan est puissant et les requins fréquentent les eaux, alors qu'ailleurs des lagons protégés par le récif offrent une eau calme et chaude. Le tout est de savoir où l'on met les pieds, et sur quoi.
+facts_title: L'essentiel
 facts:
-  - label: "Où se baigner"
-    value: "Dans les lagons protégés par un récif : Nosy Be, Ifaty, Anakao, Sainte-Marie, Foulpointe"
-  - label: "À éviter"
-    value: "L'océan ouvert de la côte Est, dont la plage de Tamatave"
-  - label: "Eau douce"
-    value: "Pas de baignade dans les lacs et rivières : risque de bilharziose"
-  - label: "À emporter"
-    value: "Des chaussures d'eau"
+- label: Où se baigner
+  value: 'Dans les lagons protégés par un récif : Nosy Be, Ifaty, Anakao, Sainte-Marie, Foulpointe'
+- label: À éviter
+  value: L'océan ouvert de la côte Est, dont la plage de Tamatave
+- label: Eau douce
+  value: 'Pas de baignade dans les lacs et rivières : risque de bilharziose'
+- label: À emporter
+  value: Des chaussures d'eau
 sections:
-  - heading: "Lagons oui, océan ouvert non"
-    photo: "destinations/anakao"
-    caption: "Le lagon d'Anakao, protégé par le récif : une eau calme pour nager."
-    paragraphs:
-      - "Les plus belles baignades se font là où un récif corallien casse la houle : autour de Nosy Be et de ses îlots, dans les lagons d'Ifaty et d'Anakao au sud-ouest, à Sainte-Marie côté lagon, ou à Foulpointe, au nord de Tamatave. L'eau y est calme, claire et chaude presque toute l'année."
-      - "Sur la côte Est, en dehors de ces lagons, l'océan arrive sans obstacle. Les vagues sont fortes, les courants entraînent vers le large et les requins sont présents. À Tamatave, la plage de la ville n'est pas faite pour nager : des noyades y sont signalées chaque année. Si les gens du coin ne se baignent pas, ne vous baignez pas."
-  - heading: "Courants et marées"
-    paragraphs:
-      - "Sur la côte Ouest, à Morondava ou Majunga, les marées sont fortes et la mer peut se retirer de plusieurs centaines de mètres. Renseignez-vous sur les horaires avant une sortie à pied ou en pirogue."
-      - "Si un courant vous emporte, ne nagez pas contre lui. Nagez parallèlement à la plage jusqu'à en sortir, puis revenez vers le bord. Peu de plages sont surveillées : ne nagez jamais seul, et jamais après avoir bu."
-  - heading: "Oursins, poissons-pierres et coraux"
-    paragraphs:
-      - "Les fonds des lagons abritent des oursins et, plus rarement, des poissons-pierres, posés sur le sable et presque invisibles. Leur piqûre est très douloureuse. Marchez avec des chaussures d'eau et évitez de poser les pieds sur les rochers et les coraux, que vous abîmeriez aussi."
-      - "En cas de piqûre de poisson-pierre, plongez le pied dans de l'eau aussi chaude que possible sans vous brûler, et consultez. Pour un oursin, retirez les épines visibles et désinfectez."
-  - heading: "Lacs et rivières : prudence"
-    paragraphs:
-      - "La bilharziose, une maladie due à un petit ver qui traverse la peau, est présente dans l'eau douce à Madagascar. Évitez de vous baigner ou de marcher pieds nus dans les lacs, les rivières et les rizières. Les piscines d'hôtel, l'eau de mer et les cascades à fort débit des parcs, quand le guide le permet, ne posent pas ce problème."
+- heading: Lagons oui, océan ouvert non
+  photo: destinations/anakao
+  caption: 'Le lagon d''Anakao, protégé par le récif : une eau calme pour nager.'
+  paragraphs:
+  - 'Les plus belles baignades se font là où un récif corallien casse la houle : autour de Nosy Be et de ses îlots, dans les lagons d''Ifaty et d''Anakao au sud-ouest, à Sainte-Marie côté lagon, ou à Foulpointe, au nord de Tamatave. L''eau y est calme, claire et chaude presque toute l''année.'
+  - 'Sur la côte Est, en dehors de ces lagons, l''océan arrive sans obstacle : vagues fortes, courants qui entraînent vers le large, requins. À Tamatave, la plage de la ville n''est pas faite pour nager : des noyades y sont signalées chaque année. Si les gens du coin ne se baignent pas, ne vous baignez pas.'
+- heading: Courants et marées
+  paragraphs:
+  - Sur la côte Ouest, à Morondava ou Majunga, les marées sont fortes et la mer peut se retirer de plusieurs centaines de mètres. Renseignez-vous sur les horaires avant une sortie à pied ou en pirogue.
+  - 'Si un courant vous emporte, ne nagez pas contre lui. Nagez parallèlement à la plage jusqu''à en sortir, puis revenez vers le bord. Peu de plages sont surveillées : ne nagez jamais seul, et jamais après avoir bu.'
+- heading: Oursins, poissons-pierres et coraux
+  paragraphs:
+  - Les fonds des lagons abritent des oursins et, plus rarement, des poissons-pierres, posés sur le sable et presque invisibles. Leur piqûre est très douloureuse. Marchez avec des chaussures d'eau et évitez de poser les pieds sur les rochers et les coraux, que vous abîmeriez aussi.
+  - En cas de piqûre de poisson-pierre, plongez le pied dans de l'eau aussi chaude que possible sans vous brûler, et consultez. Pour un oursin, retirez les épines visibles et désinfectez.
+- heading: 'Lacs et rivières : prudence'
+  paragraphs:
+  - La bilharziose, une maladie due à un petit ver qui traverse la peau, est présente dans l'eau douce à Madagascar. Évitez de vous baigner ou de marcher pieds nus dans les lacs, les rivières et les rizières. Les piscines d'hôtel, l'eau de mer et les cascades à fort débit des parcs, quand le guide le permet, ne posent pas ce problème.
 tips:
-  - kind: bonplan
-    text: "Demandez au gérant de l'hôtel où et quand se baigner : il connaît les courants, les marées et les coins où les familles vont nager."
-  - kind: avoid
-    text: "Se baigner dans l'océan à Tamatave ou sur les plages ouvertes de la côte Est."
+- kind: bonplan
+  text: 'Demandez au gérant de l''hôtel où et quand se baigner : il connaît les courants, les marées et les coins où les familles vont nager.'
+- kind: avoid
+  text: Se baigner dans l'océan à Tamatave ou sur les plages ouvertes de la côte Est.
 faq:
-  - q: "Y a-t-il des requins à Madagascar ?"
-    a: "Oui, surtout sur la côte Est, où l'océan n'est pas protégé par un récif. Les lagons fermés de Nosy Be, d'Ifaty, d'Anakao ou de Sainte-Marie restent les endroits où l'on se baigne sans crainte."
-  - q: "Peut-on se baigner à Tamatave ?"
-    a: "Mieux vaut éviter. La plage de la ville est exposée aux courants, aux vagues et aux requins. Allez plutôt à Foulpointe ou Mahambo, au nord, où un récif protège le lagon."
-  - q: "Peut-on se baigner dans les lacs ?"
-    a: "C'est déconseillé. La bilharziose est présente dans l'eau douce. Préférez la mer, les piscines et les sites que votre guide connaît."
+- q: Y a-t-il des requins à Madagascar ?
+  a: Oui, surtout sur la côte Est, où l'océan n'est pas protégé par un récif. Les lagons fermés de Nosy Be, d'Ifaty, d'Anakao ou de Sainte-Marie restent les endroits où l'on se baigne sans crainte.
+- q: Peut-on se baigner à Tamatave ?
+  a: Mieux vaut éviter. La plage de la ville est exposée aux courants, aux vagues et aux requins. Allez plutôt à Foulpointe ou Mahambo, au nord, où un récif protège le lagon.
+- q: Peut-on se baigner dans les lacs ?
+  a: C'est déconseillé. La bilharziose est présente dans l'eau douce. Préférez la mer, les piscines et les sites que votre guide connaît.
 sources:
-  - name: "Organisation mondiale de la santé : la schistosomiase (bilharziose)"
-    url: "https://www.who.int/fr/news-room/fact-sheets/detail/schistosomiasis"
-  - name: "Jean-Michel Dewailly, Géographie et cultures : une plage urbaine sans bains, Toamasina"
-    url: "https://journals.openedition.org/gc/1062"
+- name: 'Organisation mondiale de la santé : la schistosomiase (bilharziose)'
+  url: https://www.who.int/fr/news-room/fact-sheets/detail/schistosomiasis
+- name: 'Jean-Michel Dewailly, Géographie et cultures : une plage urbaine sans bains, Toamasina'
+  url: https://journals.openedition.org/gc/1062
 related:
-  - destinations/nosy-be
-  - destinations/tulear-ifaty
-  - destinations/foulpointe-mahambo
-  - preparer/sante
+- destinations/nosy-be
+- destinations/tulear-ifaty
+- destinations/foulpointe-mahambo
+- preparer/sante

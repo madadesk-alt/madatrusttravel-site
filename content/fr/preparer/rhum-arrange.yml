@@ -1,62 +1,62 @@
 template: article
-kicker: "Préparer son voyage"
+kicker: Préparer son voyage
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Préparer"
-    page: preparer
-name: "Rhum arrangé, THB, toaka gasy"
-title: "Rhum arrangé, THB et toaka gasy : ce qu'il faut goûter à Madagascar et ce qu'il faut éviter"
-description: "Le rhum arrangé de Nosy Be, la bière THB, le vin des Hautes Terres et le toaka gasy, l'alcool artisanal : ce qu'on boit à Madagascar, et pourquoi éviter les bouteilles sans étiquette."
-intro: "On ne quitte pas Madagascar sans avoir goûté un rhum arrangé, ce rhum où macèrent vanille, fruits ou épices. La bière nationale, la THB, accompagne tous les repas, et les Hautes Terres produisent même du vin. Une boisson demande en revanche de la prudence : le toaka gasy, l'alcool de canne distillé à la maison, parfois dangereux."
-warning: "Ne buvez jamais d'alcool vendu sans étiquette, en bouteille plastique ou au verre au bord de la route. Une distillation mal faite peut contenir du méthanol, un poison qui rend aveugle et peut tuer."
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Rhum arrangé, THB, toaka gasy
+title: 'Rhum arrangé, THB et toaka gasy : ce qu''il faut goûter à Madagascar et ce qu''il faut éviter'
+description: 'Le rhum arrangé de Nosy Be, la bière THB, le vin des Hautes Terres et le toaka gasy, l''alcool artisanal : ce qu''on boit à Madagascar, et pourquoi éviter les bouteilles sans étiquette.'
+intro: 'On ne quitte pas Madagascar sans avoir goûté un rhum arrangé, ce rhum où macèrent vanille, fruits ou épices. La bière nationale, la THB, accompagne tous les repas, et les Hautes Terres produisent même du vin. Une boisson demande en revanche de la prudence : le toaka gasy, l''alcool de canne distillé à la maison, parfois dangereux.'
+warning: Ne buvez jamais d'alcool vendu sans étiquette, en bouteille plastique ou au verre au bord de la route. Une distillation mal faite peut contenir du méthanol, un poison qui rend aveugle et peut tuer.
+facts_title: L'essentiel
 facts:
-  - label: "Le classique"
-    value: "Le rhum arrangé, en bouteille étiquetée"
-  - label: "La bière"
-    value: "THB, la Three Horses Beer"
-  - label: "À éviter"
-    value: "Le toaka gasy sans étiquette"
-  - label: "Au retour en Europe"
-    value: "1 litre d'alcool fort par adulte sans droits de douane"
+- label: Le classique
+  value: Le rhum arrangé, en bouteille étiquetée
+- label: La bière
+  value: THB, la Three Horses Beer
+- label: À éviter
+  value: Le toaka gasy sans étiquette
+- label: Au retour en Europe
+  value: 1 litre d'alcool fort par adulte sans droits de douane
 sections:
-  - heading: "Le rhum arrangé"
-    photo: "destinations/nosy-be"
-    caption: "Nosy Be, au pays de la canne et du rhum arrangé."
-    paragraphs:
-      - "Le rhum arrangé est un rhum blanc dans lequel on laisse macérer pendant des semaines des fruits, des épices ou des plantes : vanille, gingembre, litchi, ananas, combava, baies roses. Chaque hôtel, chaque bar de Nosy Be ou de Diego-Suarez a ses bocaux alignés sur le comptoir, et on vous fera goûter volontiers."
-      - "Le rhum vient surtout des distilleries du nord, autour de Nosy Be et d'Ambanja, où pousse la canne. Achetez vos bouteilles dans les boutiques, les supermarchés ou chez les producteurs, avec une étiquette et un bouchon scellé. C'est un très bon souvenir, à mettre en soute bien emballé."
-  - heading: "THB, vin et autres boissons"
-    paragraphs:
-      - "La THB, pour Three Horses Beer, est la bière que tout le monde boit, en grande bouteille de 65 cl à partager. On trouve aussi d'autres bières locales et importées. Dans les Hautes Terres, autour de Fianarantsoa et d'Ambalavao, des domaines produisent du vin, rouge, rosé ou gris : une curiosité à goûter sur place."
-      - "Sur la côte Est, le betsabetsa est un jus de canne fermenté, servi dans les villages lors des fêtes. Il se boit avec mesure, et seulement si l'on vous l'offre dans un cadre où vous avez confiance."
-  - heading: "Le toaka gasy, à éviter"
-    paragraphs:
-      - "Le toaka gasy, littéralement « alcool malgache », est un rhum de canne distillé de façon artisanale, souvent sans autorisation. Il circule en bouteilles de récupération, très fort et bon marché. Le problème vient de la distillation : la première partie qui coule contient beaucoup de méthanol. Mal séparée, elle rend l'alcool toxique."
-      - "En 1998, une intoxication au méthanol a fait environ 200 morts dans le pays, et les médecins malgaches signalent encore des hospitalisations liées à cet alcool. Si l'on vous en propose dans un village, un refus poli passe très bien : dites que vous ne buvez pas d'alcool fort."
-  - heading: "Rapporter de l'alcool"
-    paragraphs:
-      - "Pour un retour dans l'Union européenne, chaque voyageur adulte peut rapporter sans droits 1 litre d'alcool de plus de 22 degrés, ou 2 litres de moins de 22 degrés. Les liquides vont en soute : protégez les bouteilles dans des vêtements ou un sac à bouteille."
+- heading: Le rhum arrangé
+  photo: destinations/nosy-be
+  caption: Nosy Be, au pays de la canne et du rhum arrangé.
+  paragraphs:
+  - 'Le rhum arrangé est un rhum blanc dans lequel on laisse macérer pendant des semaines des fruits, des épices ou des plantes : vanille, gingembre, litchi, ananas, combava, baies roses. Chaque hôtel, chaque bar de Nosy Be ou de Diego-Suarez a ses bocaux alignés sur le comptoir, et on vous fera goûter volontiers.'
+  - Le rhum vient surtout des distilleries du nord, autour de Nosy Be et d'Ambanja, où pousse la canne. Achetez vos bouteilles dans les boutiques, les supermarchés ou chez les producteurs, avec une étiquette et un bouchon scellé. C'est un très bon souvenir, à mettre en soute bien emballé.
+- heading: THB, vin et autres boissons
+  paragraphs:
+  - 'La THB, pour Three Horses Beer, est la bière que tout le monde boit, en grande bouteille de 65 cl à partager. On trouve aussi d''autres bières locales et importées. Dans les Hautes Terres, autour de Fianarantsoa et d''Ambalavao, des domaines produisent du vin, rouge, rosé ou gris : une curiosité à goûter sur place.'
+  - Sur la côte Est, le betsabetsa est un jus de canne fermenté, servi dans les villages lors des fêtes. Il se boit avec mesure, et seulement si l'on vous l'offre dans un cadre où vous avez confiance.
+- heading: Le toaka gasy, à éviter
+  paragraphs:
+  - 'Le toaka gasy, littéralement « alcool malgache », est un rhum de canne distillé de façon artisanale, souvent sans autorisation. Il circule en bouteilles de récupération, très fort et bon marché. Le problème vient de la distillation : la première partie qui coule contient beaucoup de méthanol et, mal séparée, rend l''alcool toxique.'
+  - 'En 1998, une intoxication au méthanol a fait environ 200 morts dans le pays, et les médecins malgaches signalent encore des hospitalisations liées à cet alcool. Si l''on vous en propose dans un village, un refus poli passe très bien : dites que vous ne buvez pas d''alcool fort.'
+- heading: Rapporter de l'alcool
+  paragraphs:
+  - 'Pour un retour dans l''Union européenne, chaque voyageur adulte peut rapporter sans droits 1 litre d''alcool de plus de 22 degrés, ou 2 litres de moins de 22 degrés. Les liquides vont en soute : protégez les bouteilles dans des vêtements ou un sac à bouteille.'
 tips:
-  - kind: bonplan
-    text: "Demandez à goûter plusieurs rhums arrangés avant d'acheter. Les versions à la vanille et au gingembre voyagent bien et plaisent presque à tout le monde."
-  - kind: avoid
-    text: "Acheter de l'alcool en bouteille plastique au marché ou au bord de la route."
+- kind: bonplan
+  text: Demandez à goûter plusieurs rhums arrangés avant d'acheter. Les versions à la vanille et au gingembre voyagent bien et plaisent presque à tout le monde.
+- kind: avoid
+  text: Acheter de l'alcool en bouteille plastique au marché ou au bord de la route.
 faq:
-  - q: "Le rhum arrangé est-il sans danger ?"
-    a: "Oui, s'il vient d'une bouteille étiquetée, achetée en boutique, au bar d'un hôtel ou chez un producteur. Le danger vient des alcools artisanaux vendus sans étiquette."
-  - q: "Qu'est-ce que le toaka gasy ?"
-    a: "Un alcool de canne distillé de façon artisanale, souvent sans contrôle. Mal distillé, il peut contenir du méthanol, toxique. Mieux vaut le refuser poliment."
-  - q: "Combien de rhum peut-on rapporter en France ?"
-    a: "Un litre d'alcool de plus de 22 degrés par adulte, sans droits de douane, pour un retour dans l'Union européenne. Au-delà, il faut déclarer et payer des droits."
+- q: Le rhum arrangé est-il sans danger ?
+  a: Oui, s'il vient d'une bouteille étiquetée, achetée en boutique, au bar d'un hôtel ou chez un producteur. Le danger vient des alcools artisanaux vendus sans étiquette.
+- q: Qu'est-ce que le toaka gasy ?
+  a: Un alcool de canne distillé de façon artisanale, souvent sans contrôle, qui peut contenir du méthanol toxique s'il est mal distillé. Mieux vaut le refuser poliment.
+- q: Combien de rhum peut-on rapporter en France ?
+  a: Un litre d'alcool de plus de 22 degrés par adulte, sans droits de douane, pour un retour dans l'Union européenne. Au-delà, il faut déclarer et payer des droits.
 sources:
-  - name: "Newsmada : les problèmes liés à l'alcool artisanal sont en hausse (juin 2026)"
-    url: "https://newsmada.com/2026/06/16/sante-publique-les-problemes-lies-a-lalcool-sont-en-hausse/"
-  - name: "Wikipédia : intoxications collectives au méthanol, dont Madagascar en 1998"
-    url: "https://en.wikipedia.org/wiki/List_of_methanol_poisoning_incidents"
+- name: 'Newsmada : les problèmes liés à l''alcool artisanal sont en hausse (juin 2026)'
+  url: https://newsmada.com/2026/06/16/sante-publique-les-problemes-lies-a-lalcool-sont-en-hausse/
+- name: 'Wikipédia : intoxications collectives au méthanol, dont Madagascar en 1998'
+  url: https://en.wikipedia.org/wiki/List_of_methanol_poisoning_incidents
 related:
-  - culture/cuisine
-  - preparer/rapporter-douane
-  - preparer/souvenirs
-  - destinations/nosy-be
+- culture/cuisine
+- preparer/rapporter-douane
+- preparer/souvenirs
+- destinations/nosy-be

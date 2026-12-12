@@ -1,78 +1,84 @@
 template: article
-name: "Pourboires et marchandage"
-title: "Pourboires et marchandage à Madagascar : combien donner, quand négocier"
-description: "Combien laisser au chauffeur-guide, au guide de parc ou au restaurant à Madagascar, et comment marchander au marché sans vexer personne."
-kicker: "Préparer son voyage"
+name: Pourboires et marchandage
+title: 'Pourboires et marchandage à Madagascar : combien donner, quand négocier'
+description: Combien laisser au chauffeur-guide, au guide de parc ou au restaurant à Madagascar, et comment marchander au marché sans vexer personne.
+kicker: Préparer son voyage
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Préparer"
-    page: preparer
-intro: "Le pourboire n'est pas obligatoire à Madagascar, mais il est devenu une habitude dans le tourisme. Pour un guide ou un chauffeur, il représente une vraie part du revenu. Le marchandage, lui, fait partie de la vie quotidienne au marché, à condition de rester souriant et de savoir s'arrêter."
-
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+intro: Le pourboire n'est pas obligatoire à Madagascar, mais il est devenu une habitude dans le tourisme et représente une vraie part du revenu d'un guide ou d'un chauffeur. Le marchandage, lui, fait partie de la vie quotidienne au marché, à condition de rester souriant et de savoir s'arrêter.
+facts_title: L'essentiel
 facts:
-  - label: "Restaurant"
-    value: "Arrondir, ou environ 5 à 10 % de l'addition"
-  - label: "Bagagiste, porteur"
-    value: "L'équivalent de 1 à 2 € en ariary"
-  - label: "Chauffeur-guide"
-    value: "À la fin du voyage, selon la durée et le service"
-  - label: "Où marchander"
-    value: "Marchés, artisanat, taxis sans compteur"
-  - label: "Où ne pas marchander"
-    value: "Boutiques à prix affichés, gargotes, entrées des parcs"
-
+- label: Restaurant
+  value: Arrondir, ou environ 5 à 10 % de l'addition
+- label: Bagagiste, porteur
+  value: L'équivalent de 1 à 2 € en ariary
+- label: Chauffeur-guide
+  value: À la fin du voyage, selon la durée et le service
+- label: Où marchander
+  value: Marchés, artisanat, taxis sans compteur
+- label: Où ne pas marchander
+  value: Boutiques à prix affichés, gargotes, entrées des parcs
 sections:
-  - heading: "Les pourboires, au cas par cas"
-    paragraphs:
-      - "Les montants qui suivent sont ceux que conseillent souvent les agences, à prendre comme des repères. Donnez en fonction du service, et de préférence en ariary : une petite coupure en euros est difficile à changer pour quelqu'un qui vit à la campagne."
-    table:
-      head: ["Pour qui", "Repère courant", "Quand"]
-      rows:
-        - ["Serveur au restaurant", "Arrondir, ou 5 à 10 % de l'addition", "En payant"]
-        - ["Bagagiste, porteur", "1 à 2 € en ariary", "Au moment du service"]
-        - ["Guide local d'un parc", "Quelques euros par personne pour une visite", "À la fin de la visite"]
-        - ["Chauffeur-guide", "Un montant par jour, donné en une fois", "Le dernier jour"]
-        - ["Piroguier, pêcheur, petit service", "Quelques milliers d'ariary", "À la fin de la sortie"]
-    bullets:
-      - "Pour le chauffeur-guide, les conseils varient beaucoup selon les agences et les voyageurs. Demandez à votre agence ce qui se pratique, et regardez aussi s'il est salarié ou indépendant : un salarié dépend davantage des pourboires."
-      - "Mettez la somme dans une enveloppe, avec un mot de remerciement. C'est plus discret et c'est apprécié."
-      - "Un merci sincère et un bon avis en ligne comptent aussi beaucoup pour un guide."
-
-  - heading: "Marchander au marché"
-    photo: "preparer/ariary-franc-malgache"
-    caption: "Une vendeuse devant son étal de tissus. Au marché, le premier prix annoncé n'est qu'un point de départ."
-    paragraphs:
-      - "Sur les marchés d'artisanat, comme la Digue à Tana, ou devant les étals de lambas, de vannerie et de bois sculpté, le premier prix est souvent gonflé pour les étrangers. Proposer un prix plus bas fait partie de l'échange, tant que la discussion reste détendue."
-    bullets:
-      - "Saluez d'abord. Un salama souriant change le ton de la discussion."
-      - "Demandez le prix avec ohatrinona ? (combien ?), et faites répéter en ariary."
-      - "Méfiez-vous des prix annoncés en francs malgaches : un franc vaut un cinquième d'ariary, et la confusion coûte cher."
-      - "Proposez un prix raisonnable, puis rapprochez-vous doucement. Si vous dites un prix et qu'il est accepté, achetez."
-      - "Ne marchandez pas quelques centaines d'ariary : pour vous c'est une poignée de centimes, pour le vendeur c'est parfois un repas."
-      - "Vous pouvez partir poliment si le prix ne vous convient pas. Il arrive qu'on vous rappelle."
-
-  - heading: "Là où on ne marchande pas"
-    photo: "artisanat/papier-antemoro"
-    caption: "Papier antemoro décoré de fleurs séchées, à Ambalavao. En atelier, les prix sont souvent affichés."
-    paragraphs:
-      - "On ne négocie pas dans les boutiques à prix fixes, dans les supermarchés, ni dans les gargotes où l'on mange le riz du midi. Les droits d'entrée des parcs nationaux et les tarifs des guides agréés sont fixés par les parcs. Pour les taxis en ville, qui n'ont pas de compteur, on se met d'accord sur le prix avant de monter."
-
-  - heading: "Ce qu'il vaut mieux éviter"
-    bullets:
-      - "Donner de l'argent ou des bonbons aux enfants qui le demandent. Cela les pousse à quitter l'école pour solliciter les touristes."
-      - "Sortir une grosse liasse de billets pour payer. Gardez de la petite monnaie à part pour les pourboires."
-      - "Faire un pourboire énorme pour se faire plaisir. Il fait monter les attentes pour les voyageurs suivants, et crée parfois des tensions entre guides."
-
+- heading: Les pourboires, au cas par cas
+  paragraphs:
+  - 'Les montants qui suivent sont ceux que conseillent souvent les agences, à prendre comme des repères. Donnez en fonction du service, et de préférence en ariary : une petite coupure en euros est difficile à changer pour quelqu''un qui vit à la campagne.'
+  table:
+    head:
+    - Pour qui
+    - Repère courant
+    - Quand
+    rows:
+    - - Serveur au restaurant
+      - Arrondir, ou 5 à 10 % de l'addition
+      - En payant
+    - - Bagagiste, porteur
+      - 1 à 2 € en ariary
+      - Au moment du service
+    - - Guide local d'un parc
+      - Quelques euros par personne pour une visite
+      - À la fin de la visite
+    - - Chauffeur-guide
+      - Un montant par jour, donné en une fois
+      - Le dernier jour
+    - - Piroguier, pêcheur, petit service
+      - Quelques milliers d'ariary
+      - À la fin de la sortie
+  bullets:
+  - 'Pour le chauffeur-guide, les conseils varient beaucoup selon les agences et les voyageurs. Demandez à votre agence ce qui se pratique, et regardez aussi s''il est salarié ou indépendant : un salarié dépend davantage des pourboires.'
+  - Mettez la somme dans une enveloppe, avec un mot de remerciement. C'est plus discret et c'est apprécié.
+  - Un merci sincère et un bon avis en ligne comptent aussi beaucoup pour un guide.
+- heading: Marchander au marché
+  photo: preparer/ariary-franc-malgache
+  caption: Une vendeuse devant son étal de tissus. Au marché, le premier prix annoncé n'est qu'un point de départ.
+  paragraphs:
+  - Sur les marchés d'artisanat, comme la Digue à Tana, ou devant les étals de lambas, de vannerie et de bois sculpté, le premier prix est souvent gonflé pour les étrangers. Proposer un prix plus bas fait partie de l'échange, tant que la discussion reste détendue.
+  bullets:
+  - Saluez d'abord. Un salama souriant change le ton de la discussion.
+  - Demandez le prix avec ohatrinona ? (combien ?), et faites répéter en ariary.
+  - 'Méfiez-vous des prix annoncés en francs malgaches : un franc vaut un cinquième d''ariary, et la confusion coûte cher.'
+  - Proposez un prix raisonnable, puis rapprochez-vous doucement. Si vous dites un prix et qu'il est accepté, achetez.
+  - 'Ne marchandez pas quelques centaines d''ariary : pour vous c''est une poignée de centimes, pour le vendeur c''est parfois un repas.'
+  - Vous pouvez partir poliment si le prix ne vous convient pas. Il arrive qu'on vous rappelle.
+- heading: Là où on ne marchande pas
+  photo: artisanat/papier-antemoro
+  caption: Papier antemoro décoré de fleurs séchées, à Ambalavao. En atelier, les prix sont souvent affichés.
+  paragraphs:
+  - On ne négocie pas dans les boutiques à prix fixes, dans les supermarchés, ni dans les gargotes où l'on mange le riz du midi. Les droits d'entrée des parcs nationaux et les tarifs des guides agréés sont fixés par les parcs. Pour les taxis en ville, qui n'ont pas de compteur, on se met d'accord sur le prix avant de monter.
+- heading: Ce qu'il vaut mieux éviter
+  bullets:
+  - Donner de l'argent ou des bonbons aux enfants qui le demandent. Cela les pousse à quitter l'école pour solliciter les touristes.
+  - Sortir une grosse liasse de billets pour payer. Gardez de la petite monnaie à part pour les pourboires.
+  - Faire un pourboire énorme pour se faire plaisir. Il fait monter les attentes pour les voyageurs suivants, et crée parfois des tensions entre guides.
 sources:
-  - name: "Voyageurs du Monde : à savoir avant de partir à Madagascar"
-    url: "https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/"
-  - name: "Evaneos : le pourboire à Madagascar"
-    url: "https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/"
-
+- name: 'Voyageurs du Monde : à savoir avant de partir à Madagascar'
+  url: https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/
+- name: 'Evaneos : le pourboire à Madagascar'
+  url: https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/
 related:
-  - preparer/argent
-  - preparer/ariary-franc-malgache
-  - preparer/budget
-  - preparer/mots-malgaches
+- preparer/argent
+- preparer/ariary-franc-malgache
+- preparer/budget
+- preparer/mots-malgaches
