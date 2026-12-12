@@ -1,0 +1,64 @@
+template: destination
+name: Katsepy
+title: 'Katsepy: das Fischerdorf gegenüber von Mahajanga | MadaTrust'
+description: 'Praktischer Reiseführer für Katsepy: Fährüberfahrt ab Mahajanga, Fischerdorf, Leuchtturm von 1901 und Spaziergänge an der Küste, für einen halben oder ganzen Tag.'
+favourite: false
+photo_note: 'Echtes Foto folgt: die Fähre nach Katsepy'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Nordwesten
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Katsepy zum besten Preis
+verdict: 'Ein Fischerdorf an der Mündung des Betsiboka, direkt gegenüber von Mahajanga auf der anderen Seite der Bucht von Bombetoka. Man kommt vor allem wegen der Überfahrt mit Fähre oder Schnellboot und um nach der Stadt durchzuatmen: Strand, Pirogen, Dorfleben und ein 1901 gebauter Leuchtturm. Hier beginnt auch die Piste nach Soalala und zu den Tsingy von Namoroka. Ein halber Tag reicht, ein ganzer, wenn Sie zum Leuchtturm fahren.'
+likes:
+- Die Überfahrt durch die Bucht zwischen den Pirogen
+- Die Ruhe im Dorf nach dem Trubel in Mahajanga
+dislikes:
+- Nur eine Fährverbindung hin und zurück pro Tag
+- In den Ferien oft volle Boote
+sights:
+- name: Die Überfahrt durch die Bucht von Bombetoka
+  must: true
+  text: Mit der Morgenfähre oder dem Schnellboot, schon für sich ein Ausflug, mit Blick auf Mahajanga und die Dhaus.
+- name: Das Fischerdorf
+  text: Pirogen, trocknende Netze und Fang des Tages, am besten zu Fuß zu entdecken.
+- name: Der Leuchtturm von Katsepy
+  text: 1901 erbaut, vom Dorf aus mit dem Auto zu erreichen, mit Blick über die Küste.
+tips:
+- kind: bonplan
+  text: Nehmen Sie die Morgenfähre und für die Rückfahrt das Schnellboot, wenn Sie selbst entscheiden wollen, wann Sie zurückfahren.
+- kind: avoid
+  text: Ohne Rettungsweste an Bord gehen. Verlangen Sie vor der Abfahrt eine.
+getting_there:
+- how: Ab Mahajanga
+  text: mit der Fähre ab dem Kai von Marolaka, Abfahrt gegen 8 Uhr, oder mit dem Schnellboot. Rechnen Sie mit etwa einer Stunde Überfahrt.
+- how: Richtung Süden
+  text: In Katsepy beginnt die Piste RN19 nach Mitsinjo, Soalala und zu den Tsingy von Namoroka.
+facts:
+- label: Wie lange
+  value: Ein halber bis ganzer Tag
+- label: Beste Reisezeit
+  value: April bis November
+- label: Für wen
+  value: Neugierige, Familien, Reisende auf dem Weg nach Süden
+related:
+- destinations/mahajanga
+- destinations/tsingy-de-namoroka
+- destinations/mahavavy-kinkony
+- preparer/bateaux-traversees
+faq:
+- q: Wie kommt man von Mahajanga nach Katsepy?
+  a: Mit der Fähre, die gegen 8 Uhr am Kai von Marolaka ablegt und einmal täglich hin und zurück fährt, oder mit dem Schnellboot. Die Überfahrt dauert etwa eine Stunde.
+- q: Kann man Katsepy an einem Tag besuchen?
+  a: Ja. Für Dorf und Strand reicht ein halber Tag. Planen Sie einen ganzen Tag ein, wenn Sie bis zum Leuchtturm wollen.
+- q: Ist die Überfahrt sicher?
+  a: 2025 haben die Hafenbehörden an die Pflicht zum Tragen von Rettungswesten erinnert. Bestehen Sie auf einer und meiden Sie überladene Boote.
+sources:
+- name: 'Evaneos: Katsepy'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/91-katsepy/
+- name: 'L''Express de Madagascar: Sicherheit auf der Überfahrt nach Katsepy (2025)'
+  url: https://www.lexpress.mg/2025/08/katsepy-rappel-des-mesures-de-securite.html

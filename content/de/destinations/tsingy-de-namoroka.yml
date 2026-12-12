@@ -1,0 +1,66 @@
+template: destination
+name: Tsingy von Namoroka
+title: 'Tsingy von Namoroka: die verborgenen Tsingy des Nordwestens | MadaTrust'
+description: 'Praktischer Reiseführer für den Nationalpark Tsingy von Namoroka: Tsingy, Schluchten und Seilbrücken, Lemuren und heiliger See, Anreise über Soalala von Mai bis November, dazu die benachbarte Baly-Bucht.'
+favourite: false
+photo_note: 'Echtes Foto folgt: die Tsingy von Namoroka'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Nordwesten
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Tsingy von Namoroka zum besten Preis
+verdict: 'Tsingy, diese Wälder aus Kalksteinnadeln mit tiefen Schluchten, aber fast ohne Besucher. Der Park liegt rund fünfzig Kilometer südlich von Soalala in einer sehr abgelegenen Gegend. Man geht zwischen den Felsen, über Seilbrücken und durch bewaldete Schluchten, begleitet von Sifakas und Roten Makis. Die Anreise bleibt eine Expedition: lange Piste auf dem Landweg oder ein Flug nach Soalala. Für alle, die Tsingy ohne den Andrang von Bemaraha erleben wollen.'
+likes:
+- Tsingy fast für sich allein
+- Seltene Tiere, darunter der Decken-Sifaka
+dislikes:
+- Lange und teure Anreise
+- Wenige Unterkünfte, nur in der Trockenzeit geöffnet
+sights:
+- name: Die Rundwege in den Tsingy
+  must: true
+  text: Drei Rundwege zwischen den Kalksteinnadeln, mit Stegen und Seilbrücken über den Schluchten.
+- name: Der Wald und seine Lemuren
+  text: Trockenwaldstücke, in denen Decken-Sifaka und Roter Maki leben, am besten morgens oder bei einer Nachtwanderung.
+- name: Der Blaue See von Mandevy
+  text: Ein heiliger See, dessen Farbe sich mit der Jahreszeit ändert. Fragen Sie Ihren Führer nach den geltenden Regeln.
+tips:
+- kind: bonplan
+  text: Verbinden Sie Namoroka mit der Baly-Bucht, dem anderen Nationalpark bei Soalala.
+- kind: avoid
+  text: In der Regenzeit fahren. Von Dezember bis April ist die Piste unpassierbar.
+getting_there:
+- how: Auf dem Landweg
+  text: ab Mahajanga mit der Fähre nach Katsepy, dann etwa 150 km Piste mit dem 4x4 bis Soalala (ein Tag) und noch rund fünfzig Kilometer bis zum Park. Rechnen Sie mit mindestens vier Tagen hin und zurück.
+- how: Per Flugzeug
+  text: Ein 2024 eröffnetes Zeltcamp beim Park bietet Charterflüge nach Soalala an, danach geht es einige Stunden auf der Straße weiter.
+facts:
+- label: Wie viele Tage
+  value: 3 bis 5 Tage ab Mahajanga
+- label: Beste Reisezeit
+  value: Mai bis November
+- label: Status
+  value: Nationalpark seit 2002
+related:
+- destinations/tsingy-de-bemaraha
+- destinations/katsepy
+- destinations/mahajanga
+- nature/tortues
+faq:
+- q: Wo liegen die Tsingy von Namoroka?
+  a: In der Region Boeny, etwa 55 km südlich von Soalala, im Nordwesten Madagaskars.
+- q: Namoroka oder Bemaraha?
+  a: Bemaraha ist größer, bekannter und leichter erreichbar. Namoroka bietet ähnliche Landschaften mit sehr wenigen Besuchern, verlangt aber eine echte Expedition.
+- q: Wann besucht man Namoroka?
+  a: In der Trockenzeit von Mai bis November. In der Regenzeit sind die Pisten unpassierbar.
+- q: Was ist die Baly-Bucht?
+  a: Der andere Nationalpark bei Soalala, der zusammen mit Namoroka verwaltet wird. Er schützt vor allem die Angonoka-Schildkröte, eine der am stärksten bedrohten der Welt.
+sources:
+- name: 'Madagascar National Parks: Tsingy de Namoroka'
+  url: https://parcs-madagascar.com/en/parc/tsingy-de-namoroka-2/
+- name: 'Lonely Planet: Baie de Baly und Tsingy de Namoroka'
+  url: https://www.lonelyplanet.com/points-of-interest/parcs-nationaux-baie-de-baly-et-tsingy-de-namoroka/1525314

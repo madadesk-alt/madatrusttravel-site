@@ -1,0 +1,66 @@
+template: destination
+name: Mahavavy-Kinkony
+title: 'Mahavavy-Kinkony: der Kinkony-See und seine Vögel | MadaTrust'
+description: 'Praktischer Reiseführer für das Schutzgebiet Mahavavy-Kinkony: der Kinkony-See, zweitgrößter See Madagaskars, Wasservögel, Delta, Mangroven und Trockenwald rund um Mitsinjo im Nordwesten.'
+favourite: false
+photo_note: 'Echtes Foto folgt: der Kinkony-See'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Nordwesten
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Mahavavy-Kinkony zum besten Preis
+verdict: Ein großes Feuchtgebiet unter Schutz, südwestlich von Mahajanga rund um die Kleinstadt Mitsinjo. Sein Herz ist der Kinkony-See, nach dem Alaotra der zweitgrößte See Madagaskars und ein Ramsar-Gebiet. Rundherum liegen das Mahavavy-Delta, die Bucht von Marambitsy, Mangroven und der Wald von Tsiombikibo. Vor allem ein Ziel für begeisterte Vogelbeobachter, weit weg von den üblichen Routen. Die Dörfer leben von Fischfang, Reis und Meer.
+likes:
+- Wasservögel in sehr großer Zahl
+- Eine Gegend, die fast nie besucht wird
+dislikes:
+- Anreise über lange Pisten
+- Sehr wenige touristische Unterkünfte
+sights:
+- name: Der Kinkony-See
+  must: true
+  text: Der zweitgrößte See des Landes, gesäumt von Schilf, in dem Wasservögel Schutz finden. Hier lebt auch eine stark bedrohte endemische Süßwasserschildkröte.
+- name: Das Mahavavy-Delta und die Mangroven
+  text: Kanäle, Mangroven und die Bucht von Marambitsy, am besten mit Fischern im Einbaum zu entdecken.
+- name: Der Wald von Tsiombikibo
+  text: Ein Trockenwald in der Mitte des Gebiets, für Lemuren und Waldvögel.
+tips:
+- kind: bonplan
+  text: 'Reisen Sie mit einem ornithologischen Führer oder über den Verein, der das Gebiet verwaltet: Dort weiß man, wo die Vögel je nach Jahreszeit sind.'
+- kind: avoid
+  text: Ohne Planung anreisen. Außerhalb von Mitsinjo gibt es fast keine Versorgung.
+getting_there:
+- how: Ab Mahajanga
+  text: mit der Fähre nach Katsepy, dann über die Piste RN19 nach Mitsinjo, der Kleinstadt im Herzen des Gebiets.
+- how: Vor Ort
+  text: Von Mitsinjo führen zwei Pisten zum Kinkony-See, jeweils etwa drei Stunden.
+facts:
+- label: Wie viele Tage
+  value: 2 bis 4 Tage ab Mahajanga
+- label: Beste Reisezeit
+  value: Die Trockenzeit, April bis November
+- label: Für wen
+  value: Vogelbeobachter, Reisende abseits der üblichen Wege
+related:
+- destinations/katsepy
+- destinations/mahajanga
+- destinations/lac-alaotra
+- nature/oiseaux
+faq:
+- q: Wo liegt der Kinkony-See?
+  a: In der Region Boeny, südlich der Kleinstadt Mitsinjo, im Nordwesten Madagaskars. Er ist der zweitgrößte See des Landes.
+- q: Was ist das Schutzgebiet Mahavavy-Kinkony?
+  a: Ein 2015 geschaffenes Feuchtgebiet unter Schutz, verwaltet vom Verein Asity Madagascar. Es umfasst den Kinkony-See, das Mahavavy-Delta, die Bucht von Marambitsy und den Wald von Tsiombikibo.
+- q: Ist das Gebiet für Einsteiger geeignet?
+  a: Eher für Reisende, die Pisten und einfachen Komfort gewohnt sind. Mit Führer und guter Planung bleibt es machbar.
+- q: Was ist die beste Jahreszeit?
+  a: Die Trockenzeit, wenn die Pisten befahrbar sind. Fragen Sie Ihren Führer nach der besten Zeit für die Vögel, die Sie sehen möchten.
+sources:
+- name: 'Ramsar: der Kinkony-See'
+  url: https://rsis.ramsar.org/ris/2048
+- name: 'BirdLife International: Feuchtgebiete von Mahavavy-Kinkony'
+  url: https://datazone.birdlife.org/site/factsheet/mahavavy--kinkony-wetlands-npa-iba-madagascar/text
