@@ -1,54 +1,54 @@
-template: "destination"
-name: "伊兰贾岛"
-title: "伊兰贾岛：海龟岛和它的沙洲 | MadaTrust"
-description: "伊兰贾岛实用指南：由沙洲相连的两座小岛、海龟，从诺西贝乘船一日游。"
+template: destination
+name: 伊兰贾岛
+title: 伊兰贾岛：海龟岛和它的沙洲 | MadaTrust
+description: 伊兰贾岛实用指南：由沙洲相连的两座小岛、海龟，从诺西贝乘船一日游。
 favourite: false
-photo_note: "实拍照片即将上线：伊兰贾岛的沙洲"
+photo_note: 实拍照片即将上线：伊兰贾岛的沙洲
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "北部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游伊兰贾岛"
-verdict: "诺西贝西南方的两座小岛，退潮时由一条近2公里长的沙洲相连。海龟来这里产卵。乘船去玩一天，在两片海之间散步，在非常清澈的水里游泳。大多数游客从诺西贝过来一日游，在海滩上吃午饭。岛上有一家旅舍可以过夜，船都走了以后非常安静。5月至11月海面最平静。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游伊兰贾岛
+verdict: 诺西贝西南方的两座小岛,退潮时由一条近2公里长的沙洲相连,海龟会来这里产卵。多数游客从诺西贝坐船来一日游:在两片海之间漫步,在清澈的海水里游泳,在沙滩上吃午饭。岛上有一家旅舍可以过夜,船走后岛上很安静。5月至11月海面最平静。
 likes:
-- "退潮时在沙洲上散步"
-- "清澈见底的海水，适合游泳和浮潜"
+- 退潮时在沙洲上散步
+- 清澈见底的海水，适合游泳和浮潜
 dislikes:
-- "一整天，坐船时间很长"
-- "旺季高峰时段人多"
+- 一整天，坐船时间很长
+- 旺季高峰时段人多
 sights:
-- name: "沙洲"
+- name: 沙洲
   must: true
-  text: "退潮时连接伊兰贾贝岛和伊兰贾凯利岛。注意涨潮。"
-- name: "村庄和灯塔"
-  text: "大岛上的一座渔村和一座旧灯塔，可以俯瞰群岛。"
-- name: "海龟"
-  text: "绿海龟和玳瑁在海滩上筑巢。请与巢穴保持距离。"
+  text: 退潮时连接伊兰贾贝岛和伊兰贾凯利岛。注意涨潮。
+- name: 村庄和灯塔
+  text: 大岛上的一座渔村和一座旧灯塔，可以俯瞰群岛。
+- name: 海龟
+  text: 绿海龟和玳瑁在海滩上筑巢。请与巢穴保持距离。
 tips:
-- kind: "bonplan"
-  text: "选一个中午前后退潮的日子，好好享受沙洲。"
-- kind: "avoid"
-  text: "登上超载或没有救生衣的船，或在风浪大时出海。"
+- kind: bonplan
+  text: 选一个中午前后退潮的日子，好好享受沙洲。
+- kind: avoid
+  text: 登上超载或没有救生衣的船，或在风浪大时出海。
 getting_there:
-- how: "从诺西贝出发"
-  text: "从安巴托洛阿卡或地狱城乘快艇，约1至1.5小时。"
-- how: "方式"
-  text: "一日游，或在岛上旅舍住一晚。"
+- how: 从诺西贝出发
+  text: 从安巴托洛阿卡或地狱城乘快艇，约1至1.5小时。
+- how: 方式
+  text: 一日游，或在岛上旅舍住一晚。
 facts:
-- label: "停留时间"
-  value: "一天或1晚"
-- label: "最佳季节"
-  value: "5月至10月"
-- label: "出游"
-  value: "参考范围：视船只每人55至220美元"
+- label: 停留时间
+  value: 一天或1晚
+- label: 最佳季节
+  value: 5月至10月
+- label: 出游
+  value: 参考范围：视船只每人55至220美元
 related:
-- "destinations/nosy-be"
+- destinations/nosy-be
 sources:
-- name: "Routard：伊兰贾岛（法语）"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja"
-- name: "FairMoove：伊兰贾岛，行程时长和价格（法语）"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja"
+- name: Routard：伊兰贾岛（法语）
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja
+- name: FairMoove：伊兰贾岛，行程时长和价格（法语）
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja

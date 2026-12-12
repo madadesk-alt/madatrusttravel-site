@@ -1,55 +1,55 @@
-template: "destination"
-name: "阿劳特拉湖"
-title: "阿劳特拉湖：班德罗、稻田和独木舟 | MadaTrust"
-description: "阿劳特拉湖实用指南：马达加斯加最大的湖泊、班德罗竹狐猴、乘独木舟穿行芦苇丛，经安巴通德拉扎卡前往。"
+template: destination
+name: 阿劳特拉湖
+title: 阿劳特拉湖：班德罗、稻田和独木舟 | MadaTrust
+description: 阿劳特拉湖实用指南：马达加斯加最大的湖泊、班德罗竹狐猴、乘独木舟穿行芦苇丛，经安巴通德拉扎卡前往。
 favourite: false
-photo_note: "实拍照片即将上线：阿劳特拉湖芦苇丛中的独木舟"
+photo_note: 实拍照片即将上线：阿劳特拉湖芦苇丛中的独木舟
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "东部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游阿劳特拉湖"
-verdict: "马达加斯加最大的湖泊，四周是稻田，位于塔那东北。湖边沼泽里生活着班德罗，一种别处没有的狐猴。您和湖上渔民一起乘独木舟穿过芦苇丛寻找它。这是经典路线之外的目的地。当地靠稻米和捕鱼为生，游客很少。住宿简朴，集中在安巴通德拉扎卡和安德雷巴周边。这趟行程很适合和同一条路上的安达西贝结合。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 东部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游阿劳特拉湖
+verdict: 马达加斯加最大的湖,四周是稻田,位于塔那那利佛东北。湖边沼泽里生活着别处没有的狐猴"班德罗",要跟湖上的渔民乘独木舟在芦苇间寻找。当地靠种稻和捕鱼为生,游客很少。住宿简朴,集中在安巴通德拉扎卡和安德雷巴一带。安达西贝在同一条路上,可以一起安排。
 likes:
-- "黎明时乘独木舟穿行芦苇丛"
-- "只生活在这里的狐猴"
+- 黎明时乘独木舟穿行芦苇丛
+- 只生活在这里的狐猴
 dislikes:
-- "从塔那出发车程很长"
-- "住处少，而且都很简朴"
+- 从塔那出发车程很长
+- 住处少，而且都很简朴
 sights:
-- name: "班德罗公园"
+- name: 班德罗公园
   must: true
-  text: "安德雷巴附近受保护的沼泽，班德罗就生活在这里。一个简朴的营地接待访客。"
-- name: "湖上独木舟游"
-  text: "湖水很浅。渔民带您穿行于芦苇、睡莲和水鸟之间。"
-- name: "安巴通德拉扎卡"
-  text: "主要城镇，有鱼和稻米市场。"
+  text: 安德雷巴附近受保护的沼泽，班德罗就生活在这里。一个简朴的营地接待访客。
+- name: 湖上独木舟游
+  text: 湖水很浅。渔民带您穿行于芦苇、睡莲和水鸟之间。
+- name: 安巴通德拉扎卡
+  text: 主要城镇，有鱼和稻米市场。
 tips:
-- kind: "bonplan"
-  text: "清晨乘独木舟出发：班德罗很活跃，光线也美。"
-- kind: "avoid"
-  text: "在雨季最盛时前往：湖周边的土路会很难走。"
+- kind: bonplan
+  text: 清晨乘独木舟出发,那时班德罗最活跃。
+- kind: avoid
+  text: 在雨季最盛时前往：湖周边的土路会很难走。
 getting_there:
-- how: "从塔那那利佛出发"
-  text: "沿2号国道到穆拉曼加，再沿44号国道向北，到安巴通德拉扎卡还要约160公里。"
-- how: "前往班德罗公园"
-  text: "从安巴通德拉扎卡走公路约45分钟。"
+- how: 从塔那那利佛出发
+  text: 沿2号国道到穆拉曼加，再沿44号国道向北，到安巴通德拉扎卡还要约160公里。
+- how: 前往班德罗公园
+  text: 从安巴通德拉扎卡走公路约45分钟。
 facts:
-- label: "停留时间"
-  value: "2晚"
-- label: "最佳季节"
-  value: "5月至11月"
-- label: "性质"
-  value: "国际重要湿地（拉姆萨尔）"
+- label: 停留时间
+  value: 2晚
+- label: 最佳季节
+  value: 5月至11月
+- label: 性质
+  value: 国际重要湿地（拉姆萨尔）
 related:
-- "destinations/andasibe"
-- "destinations/tamatave"
+- destinations/andasibe
+- destinations/tamatave
 sources:
-- name: "Routard：安巴通德拉扎卡和阿劳特拉湖（法语）"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka"
-- name: "拉姆萨尔：阿劳特拉湖（英语）"
-  url: "https://rsis.ramsar.org/ris/1312"
+- name: Routard：安巴通德拉扎卡和阿劳特拉湖（法语）
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka
+- name: 拉姆萨尔：阿劳特拉湖（英语）
+  url: https://rsis.ramsar.org/ris/1312

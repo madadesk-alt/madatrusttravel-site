@@ -1,58 +1,58 @@
-template: "destination"
-name: "多凡堡"
-title: "多凡堡（陶拉尼亚罗）：洛卡罗、纳汉普阿纳、贝伦蒂"
-description: "多凡堡实用指南：洛卡罗湾、纳汉普阿纳和贝伦蒂保护区、安多哈赫拉公园，从塔那那利佛起飞的航班。"
+template: destination
+name: 多凡堡
+title: 多凡堡（陶拉尼亚罗）：洛卡罗、纳汉普阿纳、贝伦蒂
+description: 多凡堡实用指南：洛卡罗湾、纳汉普阿纳和贝伦蒂保护区、安多哈赫拉公园，从塔那那利佛起飞的航班。
 favourite: false
-photo_note: "实拍照片即将上线：洛卡罗湾"
+photo_note: 实拍照片即将上线：洛卡罗湾
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "南部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游多凡堡"
-verdict: "东南部一座介于山与海之间的城市，因路况差几乎与岛上其他地方隔绝。要乘飞机过来。周边有原始海滩、雨林，再往西是贝伦蒂的环尾狐猴和冕狐猴。算上航班，请在当地至少安排三天，因为航班不是每天都有。阿诺西地区部分区域有安全提示：请随旅行社出行，出发前查看相关建议。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 南部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游多凡堡
+verdict: 东南部一座介于山与海之间的城市，因路况差几乎与岛上其他地方隔绝。要乘飞机过来。周边有原始海滩、雨林，再往西是贝伦蒂的环尾狐猴和冕狐猴。算上航班，请在当地至少安排三天，因为航班不是每天都有。阿诺西地区部分区域有安全提示：请随旅行社出行，出发前查看相关建议。
 likes:
-- "洛卡罗湾，乘船或四驱车前往"
-- "贝伦蒂的环尾狐猴和冕狐猴"
+- 洛卡罗湾，乘船或四驱车前往
+- 贝伦蒂的环尾狐猴和冕狐猴
 dislikes:
-- "通往全国其他地方的路况极差"
-- "航班有时取消或改期"
+- 通往全国其他地方的路况极差
+- 航班有时取消或改期
 sights:
-- name: "洛卡罗湾"
+- name: 洛卡罗湾
   must: true
-  text: "城北的海滩、沙丘和碧绿海水，乘船或四驱车前往。需要一整天，常在当地吃午饭。"
-- name: "纳汉普阿纳保护区"
-  text: "离城很近：轻松的步道上有狐猴、变色龙、陆龟和植物园。"
-- name: "贝伦蒂保护区"
+  text: 城北的海滩、沙丘和碧绿海水，乘船或四驱车前往。需要一整天，常在当地吃午饭。
+- name: 纳汉普阿纳保护区
+  text: 离城很近：轻松的步道上有狐猴、变色龙、陆龟和植物园。
+- name: 贝伦蒂保护区
   must: true
-  text: "以环尾狐猴和在地上跳跃的冕狐猴闻名的私人保护区。它在西边，走土路要几个小时：请在那里住一晚。"
-- name: "安多哈赫拉公园"
-  text: "西北40公里，同一座公园里既有雨林也有多刺森林。"
+  text: 以环尾狐猴和在地上跳跃的冕狐猴闻名的私人保护区。它在西边，走土路要几个小时：请在那里住一晚。
+- name: 安多哈赫拉公园
+  text: 西北40公里，同一座公园里既有雨林也有多刺森林。
 tips:
-- kind: "bonplan"
-  text: "在回程航班前留一天空闲，以防改期。"
-- kind: "avoid"
-  text: "计划从图莱亚尔走公路过来，却没有四驱车也没有富余时间。"
+- kind: bonplan
+  text: 在回程航班前留一天空闲，以防改期。
+- kind: avoid
+  text: 计划从图莱亚尔走公路过来，却没有四驱车也没有富余时间。
 getting_there:
-- how: "乘飞机"
-  text: "从塔那那利佛起飞约2小时，也有从图莱亚尔出发的航班。"
-- how: "走公路"
-  text: "通往图莱亚尔和全国其他地方的土路又长又差。"
+- how: 乘飞机
+  text: 从塔那那利佛起飞约2小时，也有从图莱亚尔出发的航班。
+- how: 走公路
+  text: 通往图莱亚尔和全国其他地方的土路又长又差。
 facts:
-- label: "停留时间"
-  value: "含贝伦蒂3至4晚"
-- label: "最佳季节"
-  value: "避开气旋季（1月至3月）"
-- label: "交通"
-  value: "乘飞机"
+- label: 停留时间
+  value: 含贝伦蒂3至4晚
+- label: 最佳季节
+  value: 避开气旋季（1月至3月）
+- label: 交通
+  value: 乘飞机
 related:
-- "destinations/tulear-ifaty"
-- "destinations/isalo"
+- destinations/tulear-ifaty
+- destinations/isalo
 sources:
-- name: "马达加斯加航空：陶拉尼亚罗（航班、贝伦蒂、纳汉普阿纳）（英语）"
-  url: "https://madagascarairlines.com/en/our-destinations/discover-our-madagascar-destinations/taolagnaro-fort-dauphin"
-- name: "维基百科：多凡堡（安多哈赫拉距离40公里）（英语）"
-  url: "https://en.wikipedia.org/wiki/Tolanaro"
+- name: 马达加斯加航空：陶拉尼亚罗（航班、贝伦蒂、纳汉普阿纳）（英语）
+  url: https://madagascarairlines.com/en/our-destinations/discover-our-madagascar-destinations/taolagnaro-fort-dauphin
+- name: 维基百科：多凡堡（安多哈赫拉距离40公里）（英语）
+  url: https://en.wikipedia.org/wiki/Tolanaro

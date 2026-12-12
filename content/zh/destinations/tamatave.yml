@@ -1,56 +1,56 @@
-template: "destination"
-name: "塔马塔夫"
-title: "塔马塔夫（图阿马西纳）：港口、海滨和伊沃卢伊纳 | MadaTrust"
-description: "塔马塔夫实用指南：海滨大道、巴扎里贝市场、伊沃卢伊纳公园，以及前往富尔普安特、圣玛丽岛和潘加拉内斯的门户。"
+template: destination
+name: 塔马塔夫
+title: 塔马塔夫（图阿马西纳）：港口、海滨和伊沃卢伊纳 | MadaTrust
+description: 塔马塔夫实用指南：海滨大道、巴扎里贝市场、伊沃卢伊纳公园，以及前往富尔普安特、圣玛丽岛和潘加拉内斯的门户。
 favourite: false
-photo_note: "实拍照片即将上线：塔马塔夫的海滨大道"
+photo_note: 实拍照片即将上线：塔马塔夫的海滨大道
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "东部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游塔马塔夫"
-verdict: "马达加斯加的主要港口，也是东海岸的大城市。旅行者常在这里住一晚，介于安达西贝和圣玛丽岛或潘加拉内斯之间。海滨大道晚上很热闹，附近的伊沃卢伊纳公园里有自由活动的狐猴。城市炎热、潮湿、繁忙，带着港口城市的节奏。通常住一晚就够，多半安排在去圣玛丽岛和潘加拉内斯之前或之后。喜欢狐猴的话，伊沃卢伊纳公园值得花半天。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 东部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游塔马塔夫
+verdict: 马达加斯加第一大港,也是东海岸的大城市。旅行者常在这里住一晚,前后是安达西贝和圣玛丽岛或潘加拉内运河。傍晚海滨大道热闹起来。附近的伊沃洛伊纳公园有半放养的狐猴,喜欢狐猴的话值得花半天。城市炎热潮湿、热闹,跟着港口的节奏运转。
 likes:
-- "伊沃卢伊纳公园和那里的狐猴"
-- "巴扎里贝市场的香料和鲜花"
+- 伊沃卢伊纳公园和那里的狐猴
+- 巴扎里贝市场的香料和鲜花
 dislikes:
-- "海滩不建议游泳"
-- "全年炎热潮湿"
+- 海滩不建议游泳
+- 全年炎热潮湿
 sights:
-- name: "伊沃卢伊纳公园"
+- name: 伊沃卢伊纳公园
   must: true
-  text: "城北约十二公里：湖边的动物园和森林公园，有十几种狐猴。"
-- name: "巴扎里贝市场"
-  text: "市中心的水果、香料、编织品和鲜花。"
-- name: "海滨大道"
-  text: "当地人傍晚散步的大道，两旁是古老的克里奥尔房屋。"
+  text: 城北约十二公里：湖边的动物园和森林公园，有十几种狐猴。
+- name: 巴扎里贝市场
+  text: 市中心的水果、香料、编织品和鲜花。
+- name: 海滨大道
+  text: 当地人傍晚散步的大道，两旁是古老的克里奥尔房屋。
 tips:
-- kind: "bonplan"
-  text: "预订伊沃卢伊纳的夜间游览，去看夜行狐猴。"
-- kind: "avoid"
-  text: "在城里的海滩游泳：海浪大，水也被污染。"
+- kind: bonplan
+  text: 预订伊沃卢伊纳的夜间游览，去看夜行狐猴。
+- kind: avoid
+  text: 在城里的海滩游泳：海浪大，水也被污染。
 getting_there:
-- how: "从塔那那利佛出发"
-  text: "沿2号国道约350公里，开车要漫长的一天，可在安达西贝停留。"
-- how: "乘飞机"
-  text: "从塔那有国内航班。"
+- how: 从塔那那利佛出发
+  text: 沿2号国道约350公里，开车要漫长的一天，可在安达西贝停留。
+- how: 乘飞机
+  text: 从塔那有国内航班。
 facts:
-- label: "停留时间"
-  value: "1晚，作为中转"
-- label: "最佳季节"
-  value: "9月至12月，雨较少"
-- label: "气候"
-  value: "全年炎热潮湿"
+- label: 停留时间
+  value: 1晚，作为中转
+- label: 最佳季节
+  value: 9月至12月，雨较少
+- label: 气候
+  value: 全年炎热潮湿
 related:
-- "destinations/foulpointe-mahambo"
-- "destinations/canal-des-pangalanes"
-- "destinations/sainte-marie"
+- destinations/foulpointe-mahambo
+- destinations/canal-des-pangalanes
+- destinations/sainte-marie
 sources:
-- name: "Routard：塔马塔夫及周边，伊沃卢伊纳（法语）"
-  url: "https://www.routard.com/guide_voyage_lieu/1604-tamatave_(toamasina)_et_sa_region.htm"
-- name: "Lonely Planet：伊沃卢伊纳动物园（英语）"
-  url: "https://www.lonelyplanet.com/madagascar/parc-zoologique-ivoloina/attractions/parc-zoologique-ivoloina/a/poi-sig/1316617/1331392"
+- name: Routard：塔马塔夫及周边，伊沃卢伊纳（法语）
+  url: https://www.routard.com/guide_voyage_lieu/1604-tamatave_(toamasina)_et_sa_region.htm
+- name: Lonely Planet：伊沃卢伊纳动物园（英语）
+  url: https://www.lonelyplanet.com/madagascar/parc-zoologique-ivoloina/attractions/parc-zoologique-ivoloina/a/poi-sig/1316617/1331392

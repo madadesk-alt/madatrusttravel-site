@@ -1,58 +1,52 @@
 template: destination
-name: "安达西贝"
-title: "安达西贝-曼塔迪亚：大狐猴和雨林 | MadaTrust"
-description: "安达西贝实用指南：观看大狐猴、夜间徒步、曼塔迪亚国家公园，距塔那那利佛几小时车程。"
+name: 安达西贝
+title: 安达西贝-曼塔迪亚：大狐猴和雨林 | MadaTrust
+description: 安达西贝实用指南：观看大狐猴、夜间徒步、曼塔迪亚国家公园，距塔那那利佛几小时车程。
 favourite: false
-photo_note: "实拍照片即将上线：树冠中的大狐猴"
+photo_note: 实拍照片即将上线：树冠中的大狐猴
 breadcrumb:
-  - name: "马达加斯加"
-    page: index
-  - name: "目的地"
-    page: destinations
-  - name: "东部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游安达西贝"
-
-verdict: "从首都出发最容易到达的雨林。人们为大狐猴而来，它是最大的狐猴，清晨它的歌声在森林中回荡。这里是旅程开始或结束时的理想一站。两晚的时间可以安排一个上午去阿纳拉马佐特拉，一整天去曼塔迪亚，外加一次夜间徒步。公园距塔那约150公里，走2号国道，车程三到四小时。请带外套：这里常下雨，夜晚凉。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 东部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游安达西贝
+verdict: 从首都最容易到达的雨林。人们为大狐猴而来,它是体型最大的狐猴,清晨歌声回荡在森林里。通常安排在行程开头或结尾。住两晚,可以一个上午去阿纳拉马扎奥特拉,一整天去曼塔迪亚,再走一次夜游。公园距塔那那利佛约150公里,走RN2国道三到四小时。带件外套:这里常下雨,夜晚凉爽。
 likes:
-  - "清晨大狐猴的歌声"
-  - "寻找变色龙的夜间徒步"
-  - "离塔那近"
+- 清晨大狐猴的歌声
+- 寻找变色龙的夜间徒步
+- 离塔那近
 dislikes:
-  - "全年都可能下雨"
-  - "旺季阿纳拉马佐特拉的步道可能非常拥挤"
-
+- 全年都可能下雨
+- 旺季阿纳拉马佐特拉的步道可能非常拥挤
 sights:
-  - name: "阿纳拉马佐特拉保护区"
-    must: true
-    text: "公园里游客最多的部分，有习惯了人的大狐猴家族。"
-  - name: "曼塔迪亚国家公园"
-    text: "更靠北，更原始，游客更少。"
-  - name: "夜间徒步"
-    must: true
-    text: "在当地向导陪同下看变色龙、青蛙和小型夜行狐猴。国家公园内不允许夜间徒步：活动在邻近的社区保护区（米钦朱、VOIMMA）、一些私人保护区或沿公路进行。"
-
+- name: 阿纳拉马佐特拉保护区
+  must: true
+  text: 公园里游客最多的部分，有习惯了人的大狐猴家族。
+- name: 曼塔迪亚国家公园
+  text: 更靠北，更原始，游客更少。
+- name: 夜间徒步
+  must: true
+  text: 在当地向导陪同下看变色龙、青蛙和小型夜行狐猴。国家公园内不允许夜间徒步：活动在邻近的社区保护区（米钦朱、VOIMMA）、一些私人保护区或沿公路进行。
 tips:
-  - kind: bonplan
-    text: "清晨开始参观：那正是大狐猴唱歌的时候。"
-  - kind: avoid
-    text: "不带雨衣或包脚鞋就来：步道可能很泥泞。"
-
+- kind: bonplan
+  text: 清晨开始参观：那正是大狐猴唱歌的时候。
+- kind: avoid
+  text: 不带雨衣或包脚鞋就来：步道可能很泥泞。
 getting_there:
-  - how: "从塔那出发"
-    text: "沿2号国道向东。约150公里，视路况车程3.5至4小时。"
-
+- how: 从塔那出发
+  text: 沿2号国道向东。约150公里，视路况车程3.5至4小时。
 facts:
-  - label: "停留时间"
-    value: "1至2晚"
-  - label: "最佳季节"
-    value: "全年皆宜；9月至11月雨较少"
-  - label: "向导"
-    value: "公园内必须有向导"
-  - label: "预算"
-    value: "参考范围：两人同行时每人每天当地花费约65至130美元，不含机票"
-
+- label: 停留时间
+  value: 1至2晚
+- label: 最佳季节
+  value: 全年皆宜；9月至11月雨较少
+- label: 向导
+  value: 公园内必须有向导
+- label: 预算
+  value: 参考范围：两人同行时每人每天当地花费约65至130美元，不含机票
 related:
-  - destinations/sainte-marie
-  - preparer/meilleure-saison
+- destinations/sainte-marie
+- preparer/meilleure-saison

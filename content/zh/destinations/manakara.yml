@@ -1,55 +1,55 @@
-template: "destination"
-name: "马纳卡拉和FCE火车"
-title: "马纳卡拉和FCE火车：东南海岸 | MadaTrust"
-description: "马纳卡拉实用指南：菲亚纳兰楚阿-东海岸铁路、潘加拉内斯运河、东南海岸的海滩和独木舟。"
+template: destination
+name: 马纳卡拉和FCE火车
+title: 马纳卡拉和FCE火车：东南海岸 | MadaTrust
+description: 马纳卡拉实用指南：菲亚纳兰楚阿-东海岸铁路、潘加拉内斯运河、东南海岸的海滩和独木舟。
 favourite: false
-photo_note: "实拍照片即将上线：车站里的FCE火车"
+photo_note: 实拍照片即将上线：车站里的FCE火车
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "东部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游马纳卡拉"
-verdict: "东南部的一座海滨城市，是从菲亚纳兰楚阿出发的铁路的终点。乘火车要一天或更久，穿过48条隧道、森林和村庄。到了之后，乘独木舟游览南段潘加拉内斯运河。城市位于12号国道尽头，远离主要线路。两晚可以游运河、划一次独木舟。火车让马纳卡拉出了名，但在围绕它安排行程之前，请先确认它在运行。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 东部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游马纳卡拉
+verdict: 东南部的一座海滨小城,是从菲亚纳兰楚阿南下的火车的终点站,火车要穿过48条隧道、森林和村庄,走一天甚至更久。到了以后,可以乘独木舟游览潘加拉内运河南段。城市位于RN12国道尽头,远离主要线路,住两晚就够。在把火车作为行程核心之前,先确认它是否在运行。
 likes:
-- "从火车上看村庄生活"
-- "在运河上划独木舟"
+- 从火车上看村庄生活
+- 在运河上划独木舟
 dislikes:
-- "火车很慢，经常停运"
-- "海太危险，不能游泳"
+- 火车很慢，经常停运
+- 海太危险，不能游泳
 sights:
-- name: "FCE火车"
+- name: FCE火车
   must: true
-  text: "菲亚纳兰楚阿和马纳卡拉之间163公里铁路，48条隧道，67座桥。全程常常要十小时或更久。"
-- name: "潘加拉内斯运河"
-  text: "在渔村和水边森林之间划独木舟。"
-- name: "海滨"
-  text: "一片被海浪拍打的长海滩，适合散步，不适合游泳。"
+  text: 菲亚纳兰楚阿和马纳卡拉之间163公里铁路，48条隧道，67座桥。全程常常要十小时或更久。
+- name: 潘加拉内斯运河
+  text: 在渔村和水边森林之间划独木舟。
+- name: 海滨
+  text: 一片被浪拍打的长海滩,适合散步,不适合游泳。
 tips:
-- kind: "bonplan"
-  text: "从菲亚纳兰楚阿乘火车去马纳卡拉：最美的一段在白天经过。"
-- kind: "avoid"
-  text: "在海里游泳：水流很急，还有鲨鱼。"
+- kind: bonplan
+  text: 从菲亚纳兰楚阿乘火车去马纳卡拉：最美的一段在白天经过。
+- kind: avoid
+  text: 在海里游泳：水流很急，还有鲨鱼。
 getting_there:
-- how: "从菲亚纳兰楚阿乘火车"
-  text: "原则上周二和周六出发，周三和周日返回。请在当地确认：线路经常停运。"
-- how: "走公路"
-  text: "从拉努马法纳沿25号国道再转12号国道，需要几个小时。"
+- how: 从菲亚纳兰楚阿乘火车
+  text: 原则上周二和周六出发，周三和周日返回。请在当地确认：线路经常停运。
+- how: 走公路
+  text: 从拉努马法纳沿25号国道再转12号国道，需要几个小时。
 facts:
-- label: "停留时间"
-  value: "2晚"
-- label: "最佳季节"
-  value: "9月至12月，较干燥"
-- label: "火车"
-  value: "时刻请在当地确认"
+- label: 停留时间
+  value: 2晚
+- label: 最佳季节
+  value: 9月至12月，较干燥
+- label: 火车
+  value: 时刻请在当地确认
 related:
-- "destinations/fianarantsoa"
-- "destinations/canal-des-pangalanes"
+- destinations/fianarantsoa
+- destinations/canal-des-pangalanes
 sources:
-- name: "Lonely Planet：乘坐马达加斯加的慢火车（英语）"
-  url: "https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train"
-- name: "L'Express de Madagascar：铁路开始复兴（2026年10月）（法语）"
-  url: "https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html"
+- name: Lonely Planet：乘坐马达加斯加的慢火车（英语）
+  url: https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train
+- name: L'Express de Madagascar：铁路开始复兴（2026年10月）（法语）
+  url: https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html

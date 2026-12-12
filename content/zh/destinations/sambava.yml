@@ -1,55 +1,55 @@
-template: "destination"
-name: "桑巴瓦和香草海岸"
-title: "桑巴瓦和SAVA地区：香草海岸 | MadaTrust"
-description: "桑巴瓦和SAVA地区实用指南：香草种植园和加工、椰子种植园，前往马罗杰吉国家公园的门户。"
+template: destination
+name: 桑巴瓦和香草海岸
+title: 桑巴瓦和SAVA地区：香草海岸 | MadaTrust
+description: 桑巴瓦和SAVA地区实用指南：香草种植园和加工、椰子种植园，前往马罗杰吉国家公园的门户。
 favourite: false
-photo_note: "实拍照片即将上线：正在晾晒的香草荚"
+photo_note: 实拍照片即将上线：正在晾晒的香草荚
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "北部"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游SAVA"
-verdict: "桑巴瓦是SAVA地区的首府，这个地区与安塔拉哈、沃海马尔和安达帕一起，出产世界上大部分的香草。您可以参观种植园和作坊，看香草在阳光下晾晒。这座城市也是前往马罗杰吉国家公园的门户。SAVA地区游客很少，节奏安静。桑巴瓦的住宿简朴但还不错。香草加工季会让整个地区热闹起来。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游SAVA
+verdict: 桑巴瓦是SAVA大区的首府,这个地区与安塔拉哈、沃埃马尔和安达帕一起出产世界上大部分香草。可以参观种植园和在阳光下晾晒香草的作坊。这里也是前往马罗杰吉国家公园的门户。游客很少,桑巴瓦的住宿简朴但还不错。
 likes:
-- "全面了解香草，从花到豆荚"
-- "游客极少的地区"
+- 全面了解香草，从花到豆荚
+- 游客极少的地区
 dislikes:
-- "几乎只能乘飞机到达"
-- "12月至3月大雨"
+- 几乎只能乘飞机到达
+- 12月至3月大雨
 sights:
-- name: "香草种植园和作坊"
+- name: 香草种植园和作坊
   must: true
-  text: "香草靠人工授粉，再在阳光下晾晒数周。加工者会展示每一个步骤。"
-- name: "索阿沃阿尼奥椰子种植园"
-  text: "世界上最大的椰子种植园之一，在桑巴瓦附近。"
-- name: "安塔拉哈"
-  text: "邻近的一座城市，20世纪初随香草而兴起。"
+  text: 香草靠人工授粉，再在阳光下晾晒数周。加工者会展示每一个步骤。
+- name: 索阿沃阿尼奥椰子种植园
+  text: 世界上最大的椰子种植园之一，在桑巴瓦附近。
+- name: 安塔拉哈
+  text: 邻近的一座城市，20世纪初随香草而兴起。
 tips:
-- kind: "bonplan"
-  text: "把桑巴瓦和马罗杰吉连在一起：两地相隔65公里铺装公路。"
-- kind: "avoid"
-  text: "不知道怎么携带就买香草：请保持干燥并密封包装。"
+- kind: bonplan
+  text: 把桑巴瓦和马罗杰吉连在一起：两地相隔65公里铺装公路。
+- kind: avoid
+  text: 不知道怎么携带就买香草：请保持干燥并密封包装。
 getting_there:
-- how: "乘飞机"
-  text: "从塔那有国内航班飞往桑巴瓦，有时经停北部其他城市。"
-- how: "走公路"
-  text: "北部的公路很长，路况差。乘飞机才是实际可行的选择。"
+- how: 乘飞机
+  text: 从塔那有国内航班飞往桑巴瓦，有时经停北部其他城市。
+- how: 走公路
+  text: 北部的公路很长，路况差。乘飞机才是实际可行的选择。
 facts:
-- label: "停留时间"
-  value: "2晚，加上马罗杰吉则更长"
-- label: "最佳季节"
-  value: "5月至11月"
-- label: "特产"
-  value: "香草"
+- label: 停留时间
+  value: 2晚，加上马罗杰吉则更长
+- label: 最佳季节
+  value: 5月至11月
+- label: 特产
+  value: 香草
 related:
-- "destinations/marojejy"
-- "destinations/masoala"
+- destinations/marojejy
+- destinations/masoala
 sources:
-- name: "Lonely Planet：香草海岸（法语）"
-  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"
-- name: "MadaCamp：桑巴瓦（香草、椰子种植园、航班）（英语）"
-  url: "https://madacamp.com/Sambava"
+- name: Lonely Planet：香草海岸（法语）
+  url: https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille
+- name: MadaCamp：桑巴瓦（香草、椰子种植园、航班）（英语）
+  url: https://madacamp.com/Sambava

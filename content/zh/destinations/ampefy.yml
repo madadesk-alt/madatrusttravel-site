@@ -1,55 +1,55 @@
-template: "destination"
-name: "安佩菲和伊塔西湖"
-title: "安佩菲和伊塔西湖：百合瀑布和间歇泉 | MadaTrust"
-description: "安佩菲实用指南：伊塔西湖、百合瀑布、阿纳拉沃里间歇泉和火山徒步，位于塔那那利佛以西约120公里。"
+template: destination
+name: 安佩菲和伊塔西湖
+title: 安佩菲和伊塔西湖：百合瀑布和间歇泉 | MadaTrust
+description: 安佩菲实用指南：伊塔西湖、百合瀑布、阿纳拉沃里间歇泉和火山徒步，位于塔那那利佛以西约120公里。
 favourite: false
-photo_note: "实拍照片即将上线：从安佩菲看伊塔西湖"
+photo_note: 实拍照片即将上线：从安佩菲看伊塔西湖
 breadcrumb:
-- name: "马达加斯加"
-  page: "index"
-- name: "目的地"
-  page: "destinations"
-- name: "高原"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "以最优价格游安佩菲"
-verdict: "伊塔西湖畔的一座小镇，位于塔那以西约120公里。火山地貌带来瀑布、间歇泉和轻松的步道。这里适合休息一两晚，或作为前往米安德里瓦祖途中的一站。安佩菲很受塔那人欢迎，他们周末会来。工作日则安静，酒店也更空。步道轻松，适合家庭。"
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 高原
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 以最优价格游安佩菲
+verdict: 伊塔西湖畔的小城,位于塔那那利佛以西约120公里。周边是火山地貌,有瀑布、间歇泉和适合全家走的轻松步道。来玩一两天,或作为前往米安德里瓦祖途中的一站。塔那那利佛人周末常来;平日更安静,酒店也不那么满。
 likes:
-- "百合瀑布，从村里步行即可到达"
-- "离开喧闹的塔那后湖边的宁静"
+- 百合瀑布，从村里步行即可到达
+- 离开喧闹的塔那后湖边的宁静
 dislikes:
-- "超过两天就没什么可做了"
-- "周末塔那人到来时比较拥挤"
+- 超过两天就没什么可做了
+- 周末塔那人到来时比较拥挤
 sights:
-- name: "百合瀑布"
+- name: 百合瀑布
   must: true
-  text: "百合河上两道高逾二十米的瀑布，沿一条穿过稻田和村庄的小路即可到达。"
-- name: "阿纳拉沃里间歇泉"
-  text: "从橙色矿物丘中喷出的冷泉。是从塔那过来路上的一站。"
-- name: "伊塔西湖和圣母小岛"
-  text: "乘独木舟游湖，然后在圣母山上看风景。"
+  text: 百合河上两道高逾二十米的瀑布，沿一条穿过稻田和村庄的小路即可到达。
+- name: 阿纳拉沃里间歇泉
+  text: 从橙色矿物丘中喷出的冷泉。是从塔那过来路上的一站。
+- name: 伊塔西湖和圣母小岛
+  text: 乘独木舟游湖，然后在圣母山上看风景。
 tips:
-- kind: "bonplan"
-  text: "工作日来：步道和湖几乎都属于您。"
-- kind: "avoid"
-  text: "天黑后开车回塔那：请在傍晚前出发。"
+- kind: bonplan
+  text: 工作日来：步道和湖几乎都属于您。
+- kind: avoid
+  text: 天黑后开车回塔那：请在傍晚前出发。
 getting_there:
-- how: "从塔那那利佛出发"
-  text: "沿1号国道向西，约120公里，车程2.5至3小时。"
-- how: "继续西行"
-  text: "安佩菲位于通往齐鲁阿诺曼迪迪的路上，可作为前往米安德里瓦祖的一站。"
+- how: 从塔那那利佛出发
+  text: 沿1号国道向西，约120公里，车程2.5至3小时。
+- how: 继续西行
+  text: 安佩菲位于通往齐鲁阿诺曼迪迪的路上，可作为前往米安德里瓦祖的一站。
 facts:
-- label: "停留时间"
-  value: "1至2晚"
-- label: "最佳季节"
-  value: "全年皆宜；4月至10月较干燥"
-- label: "海拔"
-  value: "约1200米"
+- label: 停留时间
+  value: 1至2晚
+- label: 最佳季节
+  value: 全年皆宜；4月至10月较干燥
+- label: 海拔
+  value: 约1200米
 related:
-- "destinations/antananarivo"
-- "destinations/antsirabe"
+- destinations/antananarivo
+- destinations/antsirabe
 sources:
-- name: "Routard：安佩菲、百合瀑布和间歇泉（法语）"
-  url: "https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm"
-- name: "维基百科：伊塔西区（湖泊、瀑布、间歇泉）（英语）"
-  url: "https://en.wikipedia.org/wiki/Itasy_Region"
+- name: Routard：安佩菲、百合瀑布和间歇泉（法语）
+  url: https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm
+- name: 维基百科：伊塔西区（湖泊、瀑布、间歇泉）（英语）
+  url: https://en.wikipedia.org/wiki/Itasy_Region
