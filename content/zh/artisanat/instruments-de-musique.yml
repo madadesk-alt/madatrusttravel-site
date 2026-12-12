@@ -1,0 +1,58 @@
+template: article
+name: 乐器
+title: 瓦利哈与卡博西:马达加斯加的乐器
+description: 竹制的瓦利哈、卡博西、马罗瓦尼:马达加斯加的传统乐器、它们的历史,以及如何顺利带一件回家。
+kicker: 手工艺
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 手工艺
+intro: 傍晚的村庄、路边或塔那那利佛的歌舞厅里,马达加斯加音乐常常来自手工制作的乐器。瓦利哈是一根四周缠着琴弦的竹管,被视为国乐器。卡博西是一种小木吉他,伴随着日常的歌声。两者都很容易买到,也便于携带。
+facts_title: 要点
+facts:
+- label: 国乐器
+  value: 瓦利哈,竹制管状齐特琴
+- label: 本地吉他
+  value: 卡博西,4到6根弦
+- label: 另一种齐特琴
+  value: 马罗瓦尼,箱形
+- label: 注意
+  value: 避免购买禁止出口的花梨木(黄檀)制品
+sections:
+- heading: 来自大洋彼岸的瓦利哈
+  paragraphs:
+  - 瓦利哈是一种齐特琴,由一根竹管制成,琴弦绕管一周张开。它与印度尼西亚和菲律宾的乐器非常相似,据认为是随最早的南岛航海者传入的。它最初是祭祀乐器,后来成为宫廷乐器,如今是全国演奏最多的乐器之一。
+  - 在高原的梅里纳人中,它是乐器之王。往南的贝齐寮人则更常弹奏马罗瓦尼,一种箱形木制齐特琴。
+- heading: 卡博西,乡村的吉他
+  paragraphs:
+  - 卡博西是一种小木吉他,常为箱形,有四到六根弦。它的品位错开排列,有的不贯穿整个琴颈,因此音色很有辨识度。通常调成开放和弦,初学者也容易上手。
+- heading: 购买乐器
+  paragraphs:
+  - 在塔那那利佛的手工艺市场、乐器店和制琴师那里都能买到瓦利哈和卡博西。请卖家弹几个音:好乐器音准,而且不容易跑调。
+  bullets:
+  - 检查竹子或木头有没有裂缝
+  - 转动弦轴:应能固定不打滑
+  - 问清用的是什么木头
+  - 保留发票以备海关查验
+tips:
+- kind: bonplan
+  text: 买一把小瓦利哈或旅行用卡博西:可以放进随身行李,是一件真正会被弹奏的礼物。
+- kind: avoid
+  text: 购买花梨木或黄檀制作的乐器。这些木材受到保护,禁止出口。
+faq:
+- q: 马达加斯加的国乐器是什么?
+  a: 瓦利哈,一种竹制管状齐特琴。据认为它随最早来自东南亚的航海者传到马达加斯加。
+- q: 可以带瓦利哈上飞机吗?
+  a: 可以。小的能随身带上飞机。大的请卖家包装结实,并保留发票。
+- q: 卡博西是什么?
+  a: 一种马达加斯加小木吉他,有四到六根弦,常为箱形。在乡村随处可以听到。
+sources:
+- name: Wikipedia:瓦利哈
+  url: https://en.wikipedia.org/wiki/Valiha
+- name: Wikipedia:卡博西
+  url: https://en.wikipedia.org/wiki/Kabosy
+related:
+- culture/musique
+- culture/hira-gasy
+- preparer/souvenirs
+- preparer/rapporter-douane
