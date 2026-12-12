@@ -1,0 +1,58 @@
+template: article
+name: Instrumentos musicales
+title: 'Valiha y kabosy: los instrumentos musicales de Madagascar'
+description: 'La valiha de bambú, la kabosy, la marovany: los instrumentos tradicionales malgaches, su historia y cómo llevarse uno sin problemas.'
+kicker: Artesanía
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Artesanía
+intro: Por la noche en un pueblo, al borde de la carretera o en un cabaret de Tana, la música malgache sale a menudo de instrumentos hechos a mano. La valiha, un tubo de bambú rodeado de cuerdas, se considera el instrumento nacional. La kabosy, una pequeña guitarra de madera, acompaña las canciones de cada día. Las dos se encuentran fácilmente y viajan bien.
+facts_title: Lo esencial
+facts:
+- label: El instrumento nacional
+  value: La valiha, cítara tubular de bambú
+- label: La guitarra local
+  value: La kabosy, de 4 a 6 cuerdas
+- label: Otra cítara
+  value: La marovany, en forma de caja
+- label: Atención
+  value: Evite el palisandro, prohibido para la exportación
+sections:
+- heading: La valiha, llegada del otro lado del océano
+  paragraphs:
+  - 'La valiha es una cítara hecha con un tubo de bambú y cuerdas tensadas a su alrededor. Se parece mucho a instrumentos de Indonesia y Filipinas: habría llegado con los primeros navegantes austronesios. Primero instrumento de culto y luego de la corte real, hoy es uno de los más tocados del país.'
+  - En las Tierras Altas, entre los merina, es el instrumento rey. Más al sur, entre los betsileo, se toca más la marovany, una cítara de madera en forma de caja.
+- heading: La kabosy, la guitarra del campo
+  paragraphs:
+  - La kabosy es una pequeña guitarra de madera, a menudo en forma de caja, con cuatro a seis cuerdas. Sus trastes están desplazados y no siempre cruzan todo el mástil, lo que le da un sonido reconocible. Suele afinarse en un acorde abierto, fácil para un principiante.
+- heading: Comprar un instrumento
+  paragraphs:
+  - 'Se encuentran valihas y kabosys en los mercados artesanales de Tana, en tiendas de música y en talleres de luthiers. Pida al vendedor que toque unas notas: un buen instrumento suena afinado y mantiene la afinación.'
+  bullets:
+  - Compruebe que el bambú o la madera no tengan grietas
+  - 'Gire las clavijas: deben sujetar sin resbalar'
+  - Pregunte de qué madera está hecho
+  - Guarde la factura para la aduana
+tips:
+- kind: bonplan
+  text: 'Compre una valiha pequeña o una kabosy de viaje: caben en el equipaje de mano y son un regalo que de verdad se toca.'
+- kind: avoid
+  text: Comprar un instrumento de palisandro o palo de rosa. Estas maderas están protegidas y su exportación está prohibida.
+faq:
+- q: ¿Cuál es el instrumento nacional de Madagascar?
+  a: La valiha, una cítara tubular de bambú. Habría llegado a Madagascar con los primeros navegantes procedentes del Sudeste Asiático.
+- q: ¿Se puede llevar una valiha en el avión?
+  a: Sí. Las pequeñas caben en cabina. Para las grandes, pida un embalaje sólido y guarde la factura del vendedor.
+- q: ¿Qué es una kabosy?
+  a: Una pequeña guitarra malgache de madera, de cuatro a seis cuerdas, a menudo en forma de caja. Se oye en todo el campo.
+sources:
+- name: 'Wikipedia: la valiha'
+  url: https://en.wikipedia.org/wiki/Valiha
+- name: 'Wikipedia: la kabosy'
+  url: https://en.wikipedia.org/wiki/Kabosy
+related:
+- culture/musique
+- culture/hira-gasy
+- preparer/souvenirs
+- preparer/rapporter-douane
