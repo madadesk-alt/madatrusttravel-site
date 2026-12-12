@@ -1,61 +1,67 @@
-template: "destination"
-name: "Ambositra e il paese zafimaniry"
-title: "Ambositra e i villaggi zafimaniry: legno scolpito | MadaTrust"
-description: "Guida pratica ad Ambositra: laboratori d'intarsio, saper fare zafimaniry iscritto all'UNESCO, trekking verso Antoetra e i villaggi."
+template: destination
+name: Ambositra e il paese zafimaniry
+title: 'Ambositra e i villaggi zafimaniry: legno scolpito | MadaTrust'
+description: 'Guida pratica ad Ambositra: laboratori d''intarsio, saper fare zafimaniry iscritto all''UNESCO, trekking verso Antoetra e i villaggi.'
 favourite: false
-photo_note: "Foto reale in arrivo: casa zafimaniry scolpita"
+photo_note: 'Foto reale in arrivo: casa zafimaniry scolpita'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Gli Altopiani"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Ambositra al miglior prezzo"
-verdict: "Sulla RN7, circa 90 km a sud di Antsirabe, Ambositra è la capitale malgascia della lavorazione del legno. I laboratori d'intarsio costeggiano la strada. A una quarantina di chilometri, i villaggi zafimaniry conservano case assemblate senza chiodi, un saper fare riconosciuto dall'UNESCO. La maggior parte dei viaggiatori si ferma qui un'ora tra Antsirabe e Ranomafana. Se amate camminare e incontrare gli abitanti, prendetevi due o tre giorni per il paese zafimaniry. Le notti sono fresche e si dorme presso le famiglie."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Gli Altopiani
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Ambositra al miglior prezzo
+verdict: Sulla RN7, circa 90 km a sud di Antsirabe, Ambositra è la capitale malgascia della lavorazione del legno. I laboratori d'intarsio costeggiano la strada. A una quarantina di chilometri, i villaggi zafimaniry conservano case assemblate senza chiodi, un saper fare riconosciuto dall'UNESCO. La maggior parte dei viaggiatori si ferma qui un'ora tra Antsirabe e Ranomafana. Se amate camminare e incontrare gli abitanti, prendetevi due o tre giorni per il paese zafimaniry. Le notti sono fresche e si dorme presso le famiglie.
 likes:
-- "I laboratori dove si vedono lavorare gli artigiani"
-- "Il trekking nei villaggi zafimaniry"
+- I laboratori dove si vedono lavorare gli artigiani
+- Il trekking nei villaggi zafimaniry
 dislikes:
-- "Una città dove spesso ci si ferma solo un'ora"
-- "Una pista difficile verso Antoetra nella stagione delle piogge"
+- Una città dove spesso ci si ferma solo un'ora
+- Una pista difficile verso Antoetra nella stagione delle piogge
 sights:
-- name: "I laboratori d'intarsio"
+- name: I laboratori d'intarsio
   must: true
-  text: "Scatole, quadri e oggetti in legni pregiati, fatti davanti a voi nei laboratori del centro."
-- name: "Antoetra e i villaggi zafimaniry"
+  text: Scatole, quadri e oggetti in legni pregiati, fatti davanti a voi nei laboratori del centro.
+- name: Antoetra e i villaggi zafimaniry
   must: true
-  text: "Antoetra è l'unico villaggio zafimaniry raggiungibile in auto. Da lì partono trekking di uno o più giorni verso i villaggi della foresta."
-- name: "La città alta"
-  text: "Una collina con vista sulla città e sulle risaie intorno."
+  text: Antoetra è l'unico villaggio zafimaniry raggiungibile in auto. Da lì partono trekking di uno o più giorni verso i villaggi della foresta.
+- name: La città alta
+  text: Una collina con vista sulla città e sulle risaie intorno.
 tips:
-- kind: "bonplan"
-  text: "Dormite una notte in un villaggio zafimaniry presso una famiglia: è lì che si capisce questo saper fare."
-- kind: "avoid"
-  text: "Comprare palissandro o ebano: il commercio e l'esportazione sono vietati."
+- kind: bonplan
+  text: 'Dormite una notte in un villaggio zafimaniry presso una famiglia: è lì che si capisce questo saper fare.'
+- kind: avoid
+  text: 'Comprare palissandro o ebano: il commercio e l''esportazione sono vietati.'
 getting_there:
-- how: "Da Antsirabe"
-  text: "circa 90 km a sud sulla RN7, 2 ore di strada."
-- how: "Verso Antoetra"
-  text: "circa 40 km a sud-est di Ambositra, in parte su pista."
+- how: Da Antsirabe
+  text: circa 90 km a sud sulla RN7, 2 ore di strada.
+- how: Verso Antoetra
+  text: circa 40 km a sud-est di Ambositra, in parte su pista.
 facts:
-- label: "Quanti giorni"
-  value: "Una tappa, o 2-3 giorni con il trekking"
-- label: "Periodo migliore"
-  value: "Da aprile a novembre"
-- label: "Altitudine"
-  value: "Circa 1.300 m"
+- label: Quanti giorni
+  value: Una tappa, o 2-3 giorni con il trekking
+- label: Periodo migliore
+  value: Da aprile a novembre
+- label: Altitudine
+  value: Circa 1.300 m
 related:
-- "destinations/antsirabe"
-- "destinations/ranomafana"
+- destinations/antsirabe
+- destinations/ranomafana
 faq:
-- q: "Il saper fare zafimaniry è tutelato?"
-  a: "Sì. L'UNESCO lo ha iscritto nel patrimonio culturale immateriale dell'umanità."
-- q: "Serve una guida per i villaggi?"
-  a: "Sì. Una guida locale organizza il trekking, presenta le famiglie e aiuta a rispettare gli usi."
+- q: Il saper fare zafimaniry è tutelato?
+  a: Sì. L'UNESCO lo ha iscritto nel patrimonio culturale immateriale dell'umanità.
+- q: Serve una guida per i villaggi?
+  a: Sì. Una guida locale organizza il trekking, presenta le famiglie e aiuta a rispettare gli usi.
+- q: Quanto tempo bisogna prevedere?
+  a: Un'ora basta per i laboratori di intarsio se siete di passaggio sulla RN7. Per il paese zafimaniry, contate due o tre giorni, con una notte presso una famiglia. È lì che si capisce davvero questo saper fare.
+- q: Si possono comprare oggetti in legno?
+  a: 'Sì, e li vedrete fabbricare davanti a voi. Evitate solo il palissandro e l''ebano: il loro commercio e la loro esportazione sono vietati. Conservate la fattura degli acquisti per l''aeroporto.'
+- q: Fa freddo ad Ambositra?
+  a: Le notti sono fresche, soprattutto nei villaggi zafimaniry. La città è a circa 1.300 metri di altitudine. Portate un pile o una giacca calda, anche nella stagione secca.
 sources:
-- name: "Wikipedia: Antoetra (42 km da Ambositra, in inglese)"
-  url: "https://en.wikipedia.org/wiki/Antoetra"
-- name: "Routard: Antoetra e i villaggi zafimaniry (in francese)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry/antoetra"
+- name: 'Wikipedia: Antoetra (42 km da Ambositra, in inglese)'
+  url: https://en.wikipedia.org/wiki/Antoetra
+- name: 'Routard: Antoetra e i villaggi zafimaniry (in francese)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry/antoetra

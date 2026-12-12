@@ -1,64 +1,70 @@
-template: "destination"
-name: "Ambalavao"
-title: "Ambalavao: mercato degli zebù, carta antemoro, riserva di Anja"
-description: "Guida pratica di Ambalavao: mercato degli zebù, carta antemoro, riserva comunitaria di Anja e i suoi lemuri catta, sulla RN7 a sud di Fianarantsoa."
+template: destination
+name: Ambalavao
+title: 'Ambalavao: mercato degli zebù, carta antemoro, riserva di Anja'
+description: 'Guida pratica di Ambalavao: mercato degli zebù, carta antemoro, riserva comunitaria di Anja e i suoi lemuri catta, sulla RN7 a sud di Fianarantsoa.'
 favourite: false
-photo_note: "Foto reale in arrivo: mercato degli zebù di Ambalavao"
+photo_note: 'Foto reale in arrivo: mercato degli zebù di Ambalavao'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Gli Altopiani"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Ambalavao al miglior prezzo"
-verdict: "Una piccola città betsileo sulla RN7, 56 km a sud di Fianarantsoa. Ci venite per il mercato degli zebù, uno dei più grandi del paese, e per il laboratorio della carta antemoro. A 13 km, la riserva di Anja vi mette i lemuri catta a pochi metri, ai piedi di grandi massi di granito. Contate una notte per vedere il mercato di prima mattina e subito dopo la riserva di Anja. La cittadina fa anche da base per la valle dello Tsaranoro e l'Andringitra, a una o due ore di pista."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Gli Altopiani
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Ambalavao al miglior prezzo
+verdict: Una piccola città betsileo sulla RN7, 56 km a sud di Fianarantsoa. Ci venite per il mercato degli zebù, uno dei più grandi del paese, e per il laboratorio della carta antemoro. A 13 km, la riserva di Anja vi mette i lemuri catta a pochi metri, ai piedi di grandi massi di granito. Contate una notte per vedere il mercato di prima mattina e subito dopo la riserva di Anja. La cittadina fa anche da base per la valle dello Tsaranoro e l'Andringitra, a una o due ore di pista.
 likes:
-- "I lemuri catta di Anja"
-- "Il mercato degli zebù"
-- "La carta antemoro fatta davanti a voi"
+- I lemuri catta di Anja
+- Il mercato degli zebù
+- La carta antemoro fatta davanti a voi
 dislikes:
-- "Il mercato si tiene solo in certi giorni"
-- "Le notti fresche nell'inverno australe"
+- Il mercato si tiene solo in certi giorni
+- Le notti fresche nell'inverno australe
 sights:
-- name: "Il mercato degli zebù"
+- name: Il mercato degli zebù
   must: true
-  text: "Centinaia di zebù arrivano a piedi dalle regioni vicine. Il mercato si tiene a metà settimana, la mattina: fate confermare il giorno dalla vostra agenzia."
-- name: "Il laboratorio della carta antemoro"
-  text: "Carta fatta a mano con la corteccia, decorata con fiori secchi. Il laboratorio si visita in centro."
-- name: "La riserva di Anja"
+  text: 'Centinaia di zebù arrivano a piedi dalle regioni vicine. Il mercato si tiene a metà settimana, la mattina: fate confermare il giorno dalla vostra agenzia.'
+- name: Il laboratorio della carta antemoro
+  text: Carta fatta a mano con la corteccia, decorata con fiori secchi. Il laboratorio si visita in centro.
+- name: La riserva di Anja
   must: true
-  text: "Gestita dagli abitanti dalla fine degli anni '90. I lemuri catta vivono nella foresta ai piedi di tre grandi rocce. Gli incassi finanziano progetti del villaggio."
+  text: Gestita dagli abitanti dalla fine degli anni '90. I lemuri catta vivono nella foresta ai piedi di tre grandi rocce. Gli incassi finanziano progetti del villaggio.
 tips:
-- kind: "bonplan"
-  text: "Passate in un giorno di mercato, poi andate ad Anja nel pomeriggio."
-- kind: "avoid"
-  text: "Fotografare i venditori di zebù senza chiedere."
+- kind: bonplan
+  text: Passate in un giorno di mercato, poi andate ad Anja nel pomeriggio.
+- kind: avoid
+  text: Fotografare i venditori di zebù senza chiedere.
 getting_there:
-- how: "Da Fianarantsoa"
-  text: "sulla RN7 verso sud, 56 km, da 1 ora e mezza a 2 ore."
-- how: "Verso l'Isalo"
-  text: "la RN7 prosegue verso Ihosy e Ranohira. Il massiccio dell'Andringitra e la valle dello Tsaranoro sono vicini."
+- how: Da Fianarantsoa
+  text: sulla RN7 verso sud, 56 km, da 1 ora e mezza a 2 ore.
+- how: Verso l'Isalo
+  text: la RN7 prosegue verso Ihosy e Ranohira. Il massiccio dell'Andringitra e la valle dello Tsaranoro sono vicini.
 facts:
-- label: "Quanti giorni"
-  value: "Una tappa o 1 notte"
-- label: "Periodo migliore"
-  value: "Da aprile a novembre"
-- label: "Anja"
-  value: "13 km a sud della città"
+- label: Quanti giorni
+  value: Una tappa o 1 notte
+- label: Periodo migliore
+  value: Da aprile a novembre
+- label: Anja
+  value: 13 km a sud della città
 related:
-- "destinations/ranomafana"
-- "destinations/isalo"
+- destinations/ranomafana
+- destinations/isalo
 faq:
-- q: "Che giorno c'è il mercato degli zebù?"
-  a: "Le fonti citano il mercoledì, e a volte anche il giovedì mattina. Fate confermare dalla vostra agenzia prima di fissare il programma."
-- q: "Anja vale la deviazione?"
-  a: "Sì, se non andate a Berenty: è il posto più semplice della RN7 per vedere i lemuri catta da vicino."
+- q: Che giorno c'è il mercato degli zebù?
+  a: Le fonti citano il mercoledì, e a volte anche il giovedì mattina. Fate confermare dalla vostra agenzia prima di fissare il programma.
+- q: Anja vale la deviazione?
+  a: 'Sì, se non andate a Berenty: è il posto più semplice della RN7 per vedere i lemuri catta da vicino.'
+- q: Quanto tempo restare ad Ambalavao?
+  a: Di solito basta una notte. Permette di vedere il mercato la mattina presto, visitare il laboratorio della carta antemoro e andare subito dopo ad Anja. Se poi partite per un trekking nell'Andringitra o nella valle dello Tsaranoro, Ambalavao è una buona base.
+- q: Si può fotografare il mercato degli zebù?
+  a: Sì, ma chiedete prima di fotografare i venditori. Sono uomini che fanno affari, non comparse. Un sorriso, un gesto verso la macchina fotografica e un cenno di assenso spesso bastano. Se vi dicono di no, mettete via la macchina.
+- q: Qual è il periodo migliore per venire?
+  a: Da aprile a novembre, nella stagione secca. Strade e piste sono più facili e i trekking verso l'Andringitra più piacevoli. Il mercato degli zebù si tiene tutto l'anno.
 sources:
-- name: "Wikipedia: Ambalavao (mercato, carta, Anja a 13 km)"
-  url: "https://en.wikipedia.org/wiki/Ambalavao"
-- name: "Routard: sito ecoturistico di Anja"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja"
-- name: "Fairmoove: mercato degli zebù di Ambalavao"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus"
+- name: 'Wikipedia: Ambalavao (mercato, carta, Anja a 13 km)'
+  url: https://en.wikipedia.org/wiki/Ambalavao
+- name: 'Routard: sito ecoturistico di Anja'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja
+- name: 'Fairmoove: mercato degli zebù di Ambalavao'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus

@@ -1,59 +1,65 @@
-template: "destination"
-name: "Berenty"
-title: "Riserva di Berenty: sifaka e lemuri catta del Sud | MadaTrust"
-description: "Guida pratica alla riserva di Berenty: sifaka di Verreaux che saltellano a terra, lemuri catta, foresta a galleria e foresta spinosa, accesso da Fort-Dauphin."
+template: destination
+name: Berenty
+title: 'Riserva di Berenty: sifaka e lemuri catta del Sud | MadaTrust'
+description: 'Guida pratica alla riserva di Berenty: sifaka di Verreaux che saltellano a terra, lemuri catta, foresta a galleria e foresta spinosa, accesso da Fort-Dauphin.'
 favourite: false
-photo_note: "Foto reale in arrivo: sifaka di Verreaux a Berenty"
+photo_note: 'Foto reale in arrivo: sifaka di Verreaux a Berenty'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Il Sud"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Berenty al miglior prezzo"
-verdict: "Una riserva privata creata nel 1936 sul fiume Mandrare, a ovest di Fort-Dauphin. I lemuri catta e i sifaka di Verreaux sono abituati ai visitatori. La mattina i sifaka attraversano le radure a balzi laterali, come se ballassero. La riserva accoglie ricercatori da tutto il mondo da decenni, e gli animali sono molto abituati all'uomo. Un lodge permette di dormire sul posto. La strada da Fort-Dauphin attraversa campi di sisal e la foresta spinosa."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Berenty al miglior prezzo
+verdict: Una riserva privata creata nel 1936 sul fiume Mandrare, a ovest di Fort-Dauphin. I lemuri catta e i sifaka di Verreaux sono abituati ai visitatori. La mattina i sifaka attraversano le radure a balzi laterali, come se ballassero. La riserva accoglie ricercatori da tutto il mondo da decenni, e gli animali sono molto abituati all'uomo. Un lodge permette di dormire sul posto. La strada da Fort-Dauphin attraversa campi di sisal e la foresta spinosa.
 likes:
-- "I sifaka che «ballano» a terra"
-- "Lemuri catta facili da osservare"
+- I sifaka che «ballano» a terra
+- Lemuri catta facili da osservare
 dislikes:
-- "Una strada lunga e a volte brutta da Fort-Dauphin"
-- "Campi di sisal intorno alla riserva"
+- Una strada lunga e a volte brutta da Fort-Dauphin
+- Campi di sisal intorno alla riserva
 sights:
-- name: "La foresta a galleria di tamarindi"
+- name: La foresta a galleria di tamarindi
   must: true
-  text: "Lungo il Mandrare la foresta ospita lemuri catta, sifaka e lemuri bruni."
-- name: "La foresta spinosa"
-  text: "Un lotto di didieracee e piante del Sud, dal paesaggio strano."
-- name: "La passeggiata notturna"
-  text: "Lepilemuri, microcebi e camaleonti, con una guida della riserva."
+  text: Lungo il Mandrare la foresta ospita lemuri catta, sifaka e lemuri bruni.
+- name: La foresta spinosa
+  text: Un lotto di didieracee e piante del Sud, dal paesaggio strano.
+- name: La passeggiata notturna
+  text: Lepilemuri, microcebi e camaleonti, con una guida della riserva.
 tips:
-- kind: "bonplan"
-  text: "Osservate i sifaka la mattina presto: è allora che attraversano gli spazi aperti."
-- kind: "avoid"
-  text: "Mettersi in strada senza controllare gli avvisi di sicurezza: parte della regione Anosy è sconsigliata, viaggiate con un'agenzia."
+- kind: bonplan
+  text: 'Osservate i sifaka la mattina presto: è allora che attraversano gli spazi aperti.'
+- kind: avoid
+  text: 'Mettersi in strada senza controllare gli avvisi di sicurezza: parte della regione Anosy è sconsigliata, viaggiate con un''agenzia.'
 getting_there:
-- how: "Da Fort-Dauphin"
-  text: "circa 90 km a ovest, 3-4 ore di strada secondo lo stato della carreggiata."
-- how: "In aereo"
-  text: "volo fino a Fort-Dauphin da Tana, poi la strada."
+- how: Da Fort-Dauphin
+  text: circa 90 km a ovest, 3-4 ore di strada secondo lo stato della carreggiata.
+- how: In aereo
+  text: volo fino a Fort-Dauphin da Tana, poi la strada.
 facts:
-- label: "Quanti giorni"
-  value: "1-2 notti"
-- label: "Periodo migliore"
-  value: "Da aprile a novembre"
-- label: "Status"
-  value: "Riserva privata"
+- label: Quanti giorni
+  value: 1-2 notti
+- label: Periodo migliore
+  value: Da aprile a novembre
+- label: Status
+  value: Riserva privata
 related:
-- "destinations/fort-dauphin"
+- destinations/fort-dauphin
 faq:
-- q: "Berenty in giornata da Fort-Dauphin?"
-  a: "È possibile ma lungo. Una notte sul posto permette la passeggiata notturna e l'osservazione all'alba."
-- q: "La regione è sicura?"
-  a: "France Diplomatie sconsiglia una parte della regione Anosy a causa di bande armate. Il viaggio verso Berenty si fa di solito con un'agenzia: verificate gli avvisi in vigore prima di partire."
+- q: Berenty in giornata da Fort-Dauphin?
+  a: È possibile ma lungo. Una notte sul posto permette la passeggiata notturna e l'osservazione all'alba.
+- q: La regione è sicura?
+  a: 'France Diplomatie sconsiglia una parte della regione Anosy a causa di bande armate. Il viaggio verso Berenty si fa di solito con un''agenzia: verificate gli avvisi in vigore prima di partire.'
+- q: Quali animali si vedono a Berenty?
+  a: Lemuri catta, sifaka di Verreaux e lemuri bruni, molto abituati ai visitatori. Di notte, con una guida della riserva, si vedono lepilemuri, microcebi e camaleonti. La vicina foresta spinosa offre un paesaggio sorprendente.
+- q: Si può dormire sul posto?
+  a: Sì, un lodge accoglie i visitatori nella riserva. È la soluzione migliore per sfruttare i momenti in cui gli animali sono più attivi, la mattina presto e al tramonto.
+- q: Qual è il periodo migliore?
+  a: Da aprile a novembre. La strada è più praticabile e il caldo sopportabile. La mattina resta il momento migliore per osservare i sifaka negli spazi aperti.
 sources:
-- name: "Lonely Planet: Réserve Privée de Berenty (in inglese)"
-  url: "https://www.lonelyplanet.com/madagascar/attractions/reserve-privee-de-berenty/a/poi-sig/1436200/1331347"
-- name: "Routard: Amboasary, Berenty e sicurezza (in francese)"
-  url: "https://www.routard.com/guide_voyage_lieu/11016-amboasary.htm"
+- name: 'Lonely Planet: Réserve Privée de Berenty (in inglese)'
+  url: https://www.lonelyplanet.com/madagascar/attractions/reserve-privee-de-berenty/a/poi-sig/1436200/1331347
+- name: 'Routard: Amboasary, Berenty e sicurezza (in francese)'
+  url: https://www.routard.com/guide_voyage_lieu/11016-amboasary.htm

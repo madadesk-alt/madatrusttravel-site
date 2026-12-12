@@ -1,64 +1,70 @@
-template: "destination"
-name: "Ranomafana"
-title: "Parco nazionale di Ranomafana: foresta pluviale e lemuri"
-description: "Guida pratica di Ranomafana: foresta pluviale patrimonio UNESCO, apalemure dorato, passeggiate notturne, sorgenti calde, a 65 km da Fianarantsoa."
+template: destination
+name: Ranomafana
+title: 'Parco nazionale di Ranomafana: foresta pluviale e lemuri'
+description: 'Guida pratica di Ranomafana: foresta pluviale patrimonio UNESCO, apalemure dorato, passeggiate notturne, sorgenti calde, a 65 km da Fianarantsoa.'
 favourite: false
-photo_note: "Foto reale in arrivo: foresta e fiume di Ranomafana"
+photo_note: 'Foto reale in arrivo: foresta e fiume di Ranomafana'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Gli Altopiani"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Ranomafana al miglior prezzo"
-verdict: "Una foresta pluviale di montagna sulla RN7, tra gli Altopiani e la costa Est. Il parco esiste dal 1991, dopo la scoperta dell'apalemure dorato nel 1986. Vi vivono una dozzina di specie di lemuri. I sentieri sono ripidi e spesso fangosi, e la fauna non delude. Due notti vi permettono una giornata nel parco e una passeggiata notturna senza fretta. Piove molto: portate una giacca e scarpe che tengano bene sul fango. Il villaggio e le sue sorgenti calde sono a pochi minuti dall'ingresso."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Gli Altopiani
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Ranomafana al miglior prezzo
+verdict: 'Una foresta pluviale di montagna sulla RN7, tra gli Altopiani e la costa Est. Il parco esiste dal 1991, dopo la scoperta dell''apalemure dorato nel 1986. Vi vivono una dozzina di specie di lemuri. I sentieri sono ripidi e spesso fangosi, e la fauna non delude. Due notti vi permettono una giornata nel parco e una passeggiata notturna senza fretta. Piove molto: portate una giacca e scarpe che tengano bene sul fango. Il villaggio e le sue sorgenti calde sono a pochi minuti dall''ingresso.'
 likes:
-- "Gli apalemuri tra i bambù"
-- "La passeggiata notturna alla ricerca dei camaleonti"
-- "Il bagno nelle sorgenti calde del villaggio"
+- Gli apalemuri tra i bambù
+- La passeggiata notturna alla ricerca dei camaleonti
+- Il bagno nelle sorgenti calde del villaggio
 dislikes:
-- "La pioggia, frequente tutto l'anno"
-- "Sentieri in pendenza e scivolosi"
+- La pioggia, frequente tutto l'anno
+- Sentieri in pendenza e scivolosi
 sights:
-- name: "La foresta di Ranomafana"
+- name: La foresta di Ranomafana
   must: true
-  text: "Lemuri, uccelli, rane e orchidee, su percorsi da qualche ora a una giornata. Il parco fa parte delle Foreste pluviali dell'Atsinanana, patrimonio UNESCO dal 2007."
-- name: "Gli apalemuri"
+  text: Lemuri, uccelli, rane e orchidee, su percorsi da qualche ora a una giornata. Il parco fa parte delle Foreste pluviali dell'Atsinanana, patrimonio UNESCO dal 2007.
+- name: Gli apalemuri
   must: true
-  text: "Qui vivono tre specie di lemuri del bambù, tra cui l'apalemure dorato, scoperto a Ranomafana."
-- name: "La passeggiata notturna"
-  text: "Camaleonti, microcebi e rane alla luce della torcia, con una guida."
-- name: "Le sorgenti calde"
-  text: "Ranomafana significa «acqua calda». Il villaggio ha una piscina alimentata dalle sorgenti."
+  text: Qui vivono tre specie di lemuri del bambù, tra cui l'apalemure dorato, scoperto a Ranomafana.
+- name: La passeggiata notturna
+  text: Camaleonti, microcebi e rane alla luce della torcia, con una guida.
+- name: Le sorgenti calde
+  text: Ranomafana significa «acqua calda». Il villaggio ha una piscina alimentata dalle sorgenti.
 tips:
-- kind: "bonplan"
-  text: "Restate due notti: avete una mattinata intera nella foresta e una passeggiata notturna."
-- kind: "avoid"
-  text: "Venire senza scarpe da trekking né abbigliamento antipioggia."
+- kind: bonplan
+  text: 'Restate due notti: avete una mattinata intera nella foresta e una passeggiata notturna.'
+- kind: avoid
+  text: Venire senza scarpe da trekking né abbigliamento antipioggia.
 getting_there:
-- how: "Da Fianarantsoa"
-  text: "65 km verso nord-est, circa 2 ore di strada."
-- how: "Da Antsirabe"
-  text: "sulla RN7 e poi la strada di Ranomafana, circa 7 ore."
+- how: Da Fianarantsoa
+  text: 65 km verso nord-est, circa 2 ore di strada.
+- how: Da Antsirabe
+  text: sulla RN7 e poi la strada di Ranomafana, circa 7 ore.
 facts:
-- label: "Quanti giorni"
-  value: "2 notti"
-- label: "Periodo migliore"
-  value: "Tutto l'anno; pioggia frequente"
-- label: "Guida"
-  value: "Obbligatoria nel parco"
+- label: Quanti giorni
+  value: 2 notti
+- label: Periodo migliore
+  value: Tutto l'anno; pioggia frequente
+- label: Guida
+  value: Obbligatoria nel parco
 related:
-- "destinations/antsirabe"
-- "destinations/ambalavao"
+- destinations/antsirabe
+- destinations/ambalavao
 faq:
-- q: "Ranomafana o Andasibe?"
-  a: "Sono entrambe foreste pluviali. Andasibe è vicina a Tana e famosa per l'indri. Ranomafana si trova sulla RN7 e ospita gli apalemuri. In un circuito sulla RN7, scegliete Ranomafana."
-- q: "Si vede di sicuro l'apalemure dorato?"
-  a: "No. Le guide sanno dove cercare e le possibilità sono reali, ma la specie resta rara."
+- q: Ranomafana o Andasibe?
+  a: Sono entrambe foreste pluviali. Andasibe è vicina a Tana e famosa per l'indri. Ranomafana si trova sulla RN7 e ospita gli apalemuri. In un circuito sulla RN7, scegliete Ranomafana.
+- q: Si vede di sicuro l'apalemure dorato?
+  a: No. Le guide sanno dove cercare e le possibilità sono reali, ma la specie resta rara.
+- q: Quante notti prevedere?
+  a: Due notti. Avete una mattinata intera nella foresta e una passeggiata notturna per camaleonti, microcebi e rane. Con una sola notte bisogna correre.
+- q: Si può fare il bagno nelle sorgenti calde?
+  a: Sì. Ranomafana significa «acqua calda», e il villaggio ha una piscina alimentata dalle sorgenti, a pochi minuti dall'ingresso del parco. Fa molto piacere dopo una giornata di cammino sotto la pioggia.
+- q: Cosa bisogna portare?
+  a: 'Scarpe da trekking che tengano sul fango e abbigliamento antipioggia: piove molto, tutto l''anno. I sentieri sono ripidi. Una frontale è utile per la passeggiata notturna.'
 sources:
-- name: "Wikipedia: Ranomafana National Park (1991, UNESCO, 65 km)"
-  url: "https://en.wikipedia.org/wiki/Ranomafana_National_Park"
-- name: "Stony Brook University, Centre ValBio: il parco di Ranomafana"
-  url: "https://www.stonybrook.edu/commcms/centre-valbio/visitcvb/visitingcvb/rnfPark.php"
+- name: 'Wikipedia: Ranomafana National Park (1991, UNESCO, 65 km)'
+  url: https://en.wikipedia.org/wiki/Ranomafana_National_Park
+- name: 'Stony Brook University, Centre ValBio: il parco di Ranomafana'
+  url: https://www.stonybrook.edu/commcms/centre-valbio/visitcvb/visitingcvb/rnfPark.php

@@ -1,126 +1,168 @@
 template: destination
-name: "Nosy Be"
-title: "Nosy Be: cosa vedere, quanti giorni, dove dormire | MadaTrust"
-description: "Guida pratica di Nosy Be: cosa vedere, quando andare, come arrivare, indirizzi provati. Informazioni verificate sul posto."
+name: Nosy Be
+title: 'Nosy Be: cosa vedere, quanti giorni, dove dormire | MadaTrust'
+description: 'Guida pratica di Nosy Be: cosa vedere, quando andare, come arrivare, indirizzi provati. Informazioni verificate sul posto.'
 favourite: true
-photo_note: "Foto reale in arrivo: spiaggia di Andilana o vista dal Mont Passot"
+photo_note: 'Foto reale in arrivo: spiaggia di Andilana o vista dal Mont Passot'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinazioni"
-    page: destinations
-  - name: "Il Nord"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Nosy Be al miglior prezzo"
-
-verdict: "La grande isola del nord-ovest e il suo arcipelago: spiagge, barriere coralline, isolette con i lemuri. Il posto giusto per chiudere un tour con i piedi nell'acqua. Contate da quattro a sei notti per l'isola, Lokobe e due o tre escursioni in barca. La costa ovest concentra gli alberghi, intorno ad Ambatoloaka. Il mare è più calmo da maggio a novembre, la stagione ideale per uscite e snorkeling."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Nosy Be al miglior prezzo
+verdict: 'La grande isola del nord-ovest e il suo arcipelago: spiagge, barriere coralline, isolette con i lemuri. Il posto giusto per chiudere un tour con i piedi nell''acqua. Contate da quattro a sei notti per l''isola, Lokobe e due o tre escursioni in barca. La costa ovest concentra gli alberghi, intorno ad Ambatoloaka. Il mare è più calmo da maggio a novembre, la stagione ideale per uscite e snorkeling.'
 likes:
-  - "Le escursioni alle isole vicine"
-  - "Immersioni e snorkeling"
-  - "Il tramonto dal Mont Passot"
+- Le escursioni alle isole vicine
+- Immersioni e snorkeling
+- Il tramonto dal Mont Passot
 dislikes:
-  - "Il luogo più turistico del paese, con prezzi più alti che altrove"
-  - "I venditori insistenti su alcune spiagge"
-
+- Il luogo più turistico del paese, con prezzi più alti che altrove
+- I venditori insistenti su alcune spiagge
 sights:
-  - name: "Riserva di Lokobe"
-    must: true
-    text: "L'ultima foresta primaria dell'isola: lemuri, camaleonti, accesso in piroga."
-  - name: "Nosy Komba"
-    must: true
-    text: "L'isola dei lemuri, ricami e artigianato."
-  - name: "Nosy Tanikely"
-    must: true
-    text: "Riserva marina: tartarughe e snorkeling."
-  - name: "Mont Passot"
-    text: "Il punto più alto, con vista sui laghi vulcanici al tramonto."
-  - name: "Nosy Iranja"
-    text: "Due isolotti uniti da una lingua di sabbia con la bassa marea."
-  - name: "Nosy Sakatia"
-    text: "Tartarughe marine e barriera corallina, sulla costa ovest."
-  - name: "Hell-Ville (Andoany)"
-    text: "Mercato, porto e case coloniali."
-  - name: "Spiaggia di Andilana"
-    text: "Grande spiaggia a nord-ovest, bagno facile."
-
+- name: Riserva di Lokobe
+  must: true
+  text: 'L''ultima foresta primaria dell''isola: lemuri, camaleonti, accesso in piroga.'
+- name: Nosy Komba
+  must: true
+  text: L'isola dei lemuri, ricami e artigianato.
+- name: Nosy Tanikely
+  must: true
+  text: 'Riserva marina: tartarughe e snorkeling.'
+- name: Mont Passot
+  text: Il punto più alto, con vista sui laghi vulcanici al tramonto.
+- name: Nosy Iranja
+  text: Due isolotti uniti da una lingua di sabbia con la bassa marea.
+- name: Nosy Sakatia
+  text: Tartarughe marine e barriera corallina, sulla costa ovest.
+- name: Hell-Ville (Andoany)
+  text: Mercato, porto e case coloniali.
+- name: Spiaggia di Andilana
+  text: Grande spiaggia a nord-ovest, bagno facile.
 tips:
-  - kind: bonplan
-    text: "Per le escursioni a Nosy Komba, Tanikely o Iranja, confrontate più operatori e unitevi ad altri viaggiatori: il prezzo della barca si divide. Chiedete se giubbotti di salvataggio, attrezzatura da snorkeling e pranzo sono inclusi."
-  - kind: avoid
-    text: "Comprare un'escursione dal primo venditore in spiaggia senza vedere la barca né sapere cosa è incluso (pasti, ingressi alle riserve, attrezzatura). Fatevi confermare programma e prezzo totale prima di pagare."
-
-# Calendario: 0 = poco favorevole, 1 = possibile, 2 = ideale, da gennaio a dicembre
+- kind: bonplan
+  text: 'Per le escursioni a Nosy Komba, Tanikely o Iranja, confrontate più operatori e unitevi ad altri viaggiatori: il prezzo della barca si divide. Chiedete se giubbotti di salvataggio, attrezzatura da snorkeling e pranzo sono inclusi.'
+- kind: avoid
+  text: Comprare un'escursione dal primo venditore in spiaggia senza vedere la barca né sapere cosa è incluso (pasti, ingressi alle riserve, attrezzatura). Fatevi confermare programma e prezzo totale prima di pagare.
 calendar:
-  - label: "Stagione secca"
-    months: [0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0]
-  - label: "Megattere"
-    months: [0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 0]
-  - label: "Squali balena"
-    months: [0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 1]
-  - label: "Immersioni"
-    months: [1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1]
-calendar_note: "Rischio di cicloni da novembre ad aprile."
-
+- label: Stagione secca
+  months:
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 1
+  - 0
+- label: Megattere
+  months:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 1
+  - 0
+- label: Squali balena
+  months:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 1
+- label: Immersioni
+  months:
+  - 1
+  - 1
+  - 1
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 1
+calendar_note: Rischio di cicloni da novembre ad aprile.
 addresses:
-  - category: "Dove dormire"
-    items:
-      - price: "€"
-        name: "[Nome dell'indirizzo]"
-        zone: "Ambatoloaka"
-        text: "[Il nostro parere in una riga, provato il [DATA].]"
-      - price: "€€"
-        name: "[Nome dell'indirizzo]"
-        zone: "Madirokely"
-        text: "[Il nostro parere in una riga.]"
-      - price: "€€€"
-        name: "[Nome dell'indirizzo]"
-        zone: "Andilana"
-        text: "[Il nostro parere in una riga.]"
-  - category: "Dove mangiare"
-    items:
-      - price: "€"
-        name: "[Nome dell'indirizzo]"
-        zone: "Hell-Ville"
-        text: "[Il nostro parere in una riga.]"
-      - price: "€€"
-        name: "[Nome dell'indirizzo]"
-        zone: "Ambatoloaka"
-        text: "[Il nostro parere in una riga.]"
-
+- category: Dove dormire
+  items:
+  - price: €
+    name: '[Nome dell''indirizzo]'
+    zone: Ambatoloaka
+    text: '[Il nostro parere in una riga, provato il [DATA].]'
+  - price: €€
+    name: '[Nome dell''indirizzo]'
+    zone: Madirokely
+    text: '[Il nostro parere in una riga.]'
+  - price: €€€
+    name: '[Nome dell''indirizzo]'
+    zone: Andilana
+    text: '[Il nostro parere in una riga.]'
+- category: Dove mangiare
+  items:
+  - price: €
+    name: '[Nome dell''indirizzo]'
+    zone: Hell-Ville
+    text: '[Il nostro parere in una riga.]'
+  - price: €€
+    name: '[Nome dell''indirizzo]'
+    zone: Ambatoloaka
+    text: '[Il nostro parere in una riga.]'
 getting_there:
-  - how: "In aereo da Tana"
-    text: "voli per l'aeroporto di Fascene (NOS), circa 1 h 45 con Air Madagascar, di norma tutti i giorni."
-  - how: "Dall'Europa"
-    text: "Nosy Be ha un aeroporto internazionale. Voli diretti da Addis Abeba (Ethiopian), dalla Riunione (Air Austral), da Johannesburg (Airlink), da Mayotte (Ewa Air) e, in stagione, dall'Italia (Neos). Nessun volo diretto dalla Francia."
-  - how: "Strada e barca"
-    text: "fino ad Ankify, poi traversata. 30-45 minuti in motoscafo veloce; partite al mattino, perché il mare spesso si alza nel pomeriggio."
-
+- how: In aereo da Tana
+  text: voli per l'aeroporto di Fascene (NOS), circa 1 h 45 con Air Madagascar, di norma tutti i giorni.
+- how: Dall'Europa
+  text: Nosy Be ha un aeroporto internazionale. Voli diretti da Addis Abeba (Ethiopian), dalla Riunione (Air Austral), da Johannesburg (Airlink), da Mayotte (Ewa Air) e, in stagione, dall'Italia (Neos). Nessun volo diretto dalla Francia.
+- how: Strada e barca
+  text: fino ad Ankify, poi traversata. 30-45 minuti in motoscafo veloce; partite al mattino, perché il mare spesso si alza nel pomeriggio.
 facts:
-  - label: "Quanti giorni"
-    value: "Da 4 a 7 giorni"
-  - label: "Accesso"
-    value: "Circa 1 h 45 di volo da Tana"
-  - label: "Periodo migliore"
-    value: "Da maggio a ottobre (stagione secca)"
-  - label: "Budget"
-    value: "Fascia indicativa: circa 70-150 € al giorno a persona sul posto, in due, voli esclusi"
-  - label: "Spostarsi"
-    value: "Tuk-tuk e taxi (prezzo da concordare prima di salire), taxi collettivi tra Hell-Ville e Ambatoloaka di giorno, scooter a noleggio (circa 40.000-70.000 Ar al giorno), barca per le isole"
-  - label: "Salute"
-    value: "Malaria presente: protezione dalle zanzare e parere medico prima della partenza (vedi la nostra pagina Salute)"
-
+- label: Quanti giorni
+  value: Da 4 a 7 giorni
+- label: Accesso
+  value: Circa 1 h 45 di volo da Tana
+- label: Periodo migliore
+  value: Da maggio a ottobre (stagione secca)
+- label: Budget
+  value: 'Fascia indicativa: circa 70-150 € al giorno a persona sul posto, in due, voli esclusi'
+- label: Spostarsi
+  value: Tuk-tuk e taxi (prezzo da concordare prima di salire), taxi collettivi tra Hell-Ville e Ambatoloaka di giorno, scooter a noleggio (circa 40.000-70.000 Ar al giorno), barca per le isole
+- label: Salute
+  value: 'Malaria presente: protezione dalle zanzare e parere medico prima della partenza (vedi la nostra pagina Salute)'
 faq:
-  - q: "Nosy Be basta per scoprire il Madagascar?"
-    a: "No, se volete vedere il Madagascar oltre le spiagge. Nosy Be offre il mare, le isole e la foresta di Lokobe. Per i grandi paesaggi e altri lemuri, aggiungete Diego-Suarez e l'Ankarana su strada, oppure un'altra regione in aereo via Tana."
-  - q: "Serve la profilassi antimalarica a Nosy Be?"
-    a: "La malaria è presente a Nosy Be, come su tutte le coste. Spesso si prescrive un trattamento preventivo: solo il vostro medico può sceglierlo. Proteggetevi dalle zanzare dal tramonto in poi."
-  - q: "Si può abbinare Nosy Be a Diego-Suarez?"
-    a: "Sì. Barca da Nosy Be ad Ankify (30-45 minuti), poi circa 250 km di strada verso Diego, con l'Ankarana lungo il percorso. Prevedete almeno una settimana per entrambe."
-  - q: "Che budget prevedere per una settimana?"
-    a: "Calcolate circa 70-150 € al giorno a persona sul posto, in due, in alloggi di fascia media, più 40-100 € a persona per ogni escursione in barca. Aggiungete il volo Tana-Nosy Be, circa 300-400 € andata e ritorno."
-
+- q: Nosy Be basta per scoprire il Madagascar?
+  a: No, se volete vedere il Madagascar oltre le spiagge. Nosy Be offre il mare, le isole e la foresta di Lokobe. Per i grandi paesaggi e altri lemuri, aggiungete Diego-Suarez e l'Ankarana su strada, oppure un'altra regione in aereo via Tana.
+- q: Serve la profilassi antimalarica a Nosy Be?
+  a: 'La malaria è presente a Nosy Be, come su tutte le coste. Spesso si prescrive un trattamento preventivo: solo il vostro medico può sceglierlo. Proteggetevi dalle zanzare dal tramonto in poi.'
+- q: Si può abbinare Nosy Be a Diego-Suarez?
+  a: Sì. Barca da Nosy Be ad Ankify (30-45 minuti), poi circa 250 km di strada verso Diego, con l'Ankarana lungo il percorso. Prevedete almeno una settimana per entrambe.
+- q: Che budget prevedere per una settimana?
+  a: Calcolate circa 70-150 € al giorno a persona sul posto, in due, in alloggi di fascia media, più 40-100 € a persona per ogni escursione in barca. Aggiungete il volo Tana-Nosy Be, circa 300-400 € andata e ritorno.
+- q: Come scegliere bene un'escursione in barca?
+  a: 'Confrontate diversi operatori e unitevi ad altri viaggiatori: il prezzo della barca si divide. Chiedete di vedere la barca e fatevi precisare cosa è incluso: giubbotti, attrezzatura da snorkeling, pranzo, ingressi alle riserve. Non pagate prima di conoscere il prezzo totale.'
+- q: Come spostarsi sull'isola?
+  a: In tuk-tuk o taxi, fissando il prezzo prima di salire. Di giorno, taxi collettivi collegano Hell-Ville e Ambatoloaka. Potete anche noleggiare uno scooter per circa 40.000-70.000 ariary al giorno. Per le isole, la barca.
 related:
-  - destinations/diego-suarez
-  - preparer/meilleure-saison
-  - preparer/sante
+- destinations/diego-suarez
+- preparer/meilleure-saison
+- preparer/sante

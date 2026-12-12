@@ -1,60 +1,66 @@
-template: "destination"
-name: "Zombitse-Vohibasia"
-title: "Parco nazionale di Zombitse-Vohibasia: uccelli e foresta secca"
-description: "Guida pratica a Zombitse-Vohibasia: foresta di transizione sulla RN7, tetraka di Appert, lemuri, brevi circuiti tra l'Isalo e Tuléar."
+template: destination
+name: Zombitse-Vohibasia
+title: 'Parco nazionale di Zombitse-Vohibasia: uccelli e foresta secca'
+description: 'Guida pratica a Zombitse-Vohibasia: foresta di transizione sulla RN7, tetraka di Appert, lemuri, brevi circuiti tra l''Isalo e Tuléar.'
 favourite: false
-photo_note: "Foto reale in arrivo: foresta di Zombitse"
+photo_note: 'Foto reale in arrivo: foresta di Zombitse'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Il Sud"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Zombitse al miglior prezzo"
-verdict: "Una foresta attraversata dalla RN7, tra l'Isalo e Tuléar, dove si mescolano specie dell'Ovest e del Sud. È il posto migliore per vedere il tetraka di Appert, un uccello che vive solo in questa zona. Una sosta di una o due ore, facile da inserire nella giornata di strada. Gli appassionati di uccelli restano spesso qui diverse ore, di primo mattino. Per gli altri basta un'ora per una bella pausa sulla RN7. La guida del parco vi aiuta a individuare uccelli e lemuri."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Zombitse al miglior prezzo
+verdict: Una foresta attraversata dalla RN7, tra l'Isalo e Tuléar, dove si mescolano specie dell'Ovest e del Sud. È il posto migliore per vedere il tetraka di Appert, un uccello che vive solo in questa zona. Una sosta di una o due ore, facile da inserire nella giornata di strada. Gli appassionati di uccelli restano spesso qui diverse ore, di primo mattino. Per gli altri basta un'ora per una bella pausa sulla RN7. La guida del parco vi aiuta a individuare uccelli e lemuri.
 likes:
-- "Una sosta facile, direttamente sulla RN7"
-- "Uccelli rari e lemuri"
+- Una sosta facile, direttamente sulla RN7
+- Uccelli rari e lemuri
 dislikes:
-- "Circuiti brevi, soprattutto per appassionati di uccelli"
-- "Nessun alloggio nel parco"
+- Circuiti brevi, soprattutto per appassionati di uccelli
+- Nessun alloggio nel parco
 sights:
-- name: "Il circuito Ritikala"
+- name: Il circuito Ritikala
   must: true
-  text: "Circa 1 ora di cammino per vedere rettili e uccelli, tra cui il tetraka di Appert."
-- name: "Il circuito Lobo"
-  text: "Un anello di 2 ore e mezza nella foresta, con più possibilità di incontrare lemuri."
-- name: "La foresta di transizione"
-  text: "Una foresta secca dove vivono specie dell'est, dell'ovest e del sud dell'isola."
+  text: Circa 1 ora di cammino per vedere rettili e uccelli, tra cui il tetraka di Appert.
+- name: Il circuito Lobo
+  text: Un anello di 2 ore e mezza nella foresta, con più possibilità di incontrare lemuri.
+- name: La foresta di transizione
+  text: Una foresta secca dove vivono specie dell'est, dell'ovest e del sud dell'isola.
 tips:
-- kind: "bonplan"
-  text: "Fermatevi la mattina presto venendo da Ranohira: gli uccelli sono più attivi."
-- kind: "avoid"
-  text: "Passare senza fermarsi: la sosta richiede poco tempo."
+- kind: bonplan
+  text: 'Fermatevi la mattina presto venendo da Ranohira: gli uccelli sono più attivi.'
+- kind: avoid
+  text: 'Passare senza fermarsi: la sosta richiede poco tempo.'
 getting_there:
-- how: "Dall'Isalo"
-  text: "circa 90 km a ovest sulla RN7, sulla strada per Tuléar."
-- how: "Da Tuléar"
-  text: "circa 150 km a nord-est sulla RN7."
+- how: Dall'Isalo
+  text: circa 90 km a ovest sulla RN7, sulla strada per Tuléar.
+- how: Da Tuléar
+  text: circa 150 km a nord-est sulla RN7.
 facts:
-- label: "Quanti giorni"
-  value: "Una sosta di 1-3 ore"
-- label: "Periodo migliore"
-  value: "Tutto l'anno; uccelli da ottobre ad aprile"
-- label: "Guida"
-  value: "Obbligatoria nel parco"
+- label: Quanti giorni
+  value: Una sosta di 1-3 ore
+- label: Periodo migliore
+  value: Tutto l'anno; uccelli da ottobre ad aprile
+- label: Guida
+  value: Obbligatoria nel parco
 related:
-- "destinations/isalo"
-- "destinations/tulear-ifaty"
+- destinations/isalo
+- destinations/tulear-ifaty
 faq:
-- q: "Vale la pena fermarsi se non si amano gli uccelli?"
-  a: "Il circuito breve mostra anche lemuri e rettili. Un'ora basta per sgranchirsi le gambe tra l'Isalo e Tuléar."
-- q: "Dove dormire?"
-  a: "Nel parco non c'è alloggio. Si dorme a Ranohira o a Tuléar."
+- q: Vale la pena fermarsi se non si amano gli uccelli?
+  a: Il circuito breve mostra anche lemuri e rettili. Un'ora basta per sgranchirsi le gambe tra l'Isalo e Tuléar.
+- q: Dove dormire?
+  a: Nel parco non c'è alloggio. Si dorme a Ranohira o a Tuléar.
+- q: Quale percorso scegliere?
+  a: Il percorso Ritikala, di circa un'ora, per i rettili e il tetraka di Appert. Il percorso Lobo, un anello di due ore e mezza, dà più possibilità di incontrare lemuri.
+- q: Cos'è il tetraka di Appert?
+  a: Un piccolo uccello che vive solo in questa regione. Zombitse è il posto migliore per vederlo. Gli ornitologi vengono da tutto il mondo per lui, spesso la mattina presto.
+- q: Qual è il periodo migliore?
+  a: Il parco si visita tutto l'anno. Per gli uccelli, da ottobre ad aprile è il periodo migliore. La guida, obbligatoria, vi aiuta a individuarli.
 sources:
-- name: "Wikipedia: Zombitse-Vohibasia National Park (in inglese)"
-  url: "https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park"
-- name: "Parcs de Madagascar: Zombitse-Vohibasia, circuiti (in inglese)"
-  url: "https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/"
+- name: 'Wikipedia: Zombitse-Vohibasia National Park (in inglese)'
+  url: https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park
+- name: 'Parcs de Madagascar: Zombitse-Vohibasia, circuiti (in inglese)'
+  url: https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/
