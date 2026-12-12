@@ -1,0 +1,75 @@
+template: article
+name: 包船与包机
+title: 在马达加斯加包船或包私人飞机
+description: 一日游船、双体船、快艇、私人飞机或直升机：在马达加斯加能租什么，在哪里租，多少钱，预订前要问哪些问题。
+kicker: 行前准备
+breadcrumb:
+  - name: 马达加斯加
+    page: index
+  - name: 行前准备
+    page: preparer
+intro: 马达加斯加很大，路又慢：坐船或小飞机能省下几个小时，有时是几天。船几乎都是连船员一起租，主要在贝岛。私人飞机要向小型包机公司询价预订。
+facts_title: 要点
+facts:
+  - label: 一日租船
+    value: 贝岛约130美元起
+  - label: 平均价格
+    value: 贝岛每天约680美元
+  - label: 不带船长
+    value: 很少，而且要驾驶执照
+  - label: 私人飞机
+    value: 小型包机公司，按报价
+  - label: 直升机
+    value: 贝岛出发的观光飞行和接送
+sections:
+  - heading: 租一天船
+    photo: destinations/nosy-iranja
+    caption: 退潮时伊兰贾岛的沙嘴，是从贝岛出发的经典一日游。
+    paragraphs:
+      - 船主要集中在贝岛：快艇、钓鱼船、双体船都有。据SamBoat，价格每天约130美元起，平均约680美元。价格按整条船算。
+      - 几乎所有船都配驾驶员或船长。经典路线是去诺西塔尼凯利岛浮潜、去诺西孔巴岛看狐猴，或去伊兰贾岛看沙嘴。最佳时间是4月至11月。
+      - 不带船长租船，需要与船型和功率相符的驾驶执照，而且接受的公司很少。
+  - heading: 其他海岸
+    paragraphs:
+      - 在圣玛丽岛、迪耶戈-苏亚雷斯，或伊法蒂和阿纳考的潟湖，通常租带驾驶员的机动船，或请船主划独木舟，去浮潜或去附近小岛。价格在当地谈，出发前讲定。
+      - 如果想在海上待几天，带船舱和餐食，请看我们的《帆船游》指南。
+  - heading: 包一架小飞机
+    paragraphs:
+      - 定期航班连接主要城市。其他地方，有几家包机公司出租小飞机，能在土跑道上起降。MadaCamp列出了其中几家，包括Trans Ocean Airways、贝岛的Insolite Travel Fly和Henri Fraise Fils。
+      - 私人飞机主要用来去偏远的度假屋、没有可通行道路的海岸，或省掉两天土路。价格取决于机型、距离和机组等待时间。先要报价，几个人一起坐，分摊费用。
+      - 有些偏远跑道需要审批，请提前几天预订。
+  - heading: 直升机
+    paragraphs:
+      - 贝岛的法斯塞内机场有经营者提供全岛及周边群岛的观光飞行，也有去邻近小岛的接送。北部有几家高端度假屋还有自己的直升机供住客使用。
+  - heading: 要问的问题
+    bullets:
+      - 飞行员或船长在这一带有多少经验？
+      - 船上有救生衣和无线电吗？
+      - 价格包括燃油、餐食、公园门票和等待时间吗？
+      - 小飞机能带多重的行李？
+      - 天气不好怎么办？
+      - 乘客有什么保险？
+tips:
+  - kind: bonplan
+    text: 出海时，和同酒店的其他游客一起包船：价格按整条船算。
+  - kind: avoid
+    text: 登上超载或没有救生衣的船。
+faq:
+  - q: 在贝岛租船要多少钱？
+    a: 据SamBoat，每天约130美元起，平均约680美元。价格按整条船算，通常含船员。
+  - q: 在马达加斯加能租不带船长的船吗？
+    a: 很少。需要与船相符的驾驶执照，大多数公司要求用他们的船员。
+  - q: 在马达加斯加怎么包私人飞机？
+    a: 把日期、乘客人数和行李重量发给包机公司，对方会给您报价。
+  - q: 可以坐直升机俯瞰贝岛吗？
+    a: 可以，观光飞行从贝岛的法斯塞内机场出发。请提前预订。
+sources:
+  - name: SamBoat：贝岛租船（价格、执照、季节；法语）
+    url: https://www.samboat.fr/location-bateau/nosy-be
+  - name: MadaCamp：马达加斯加私人包机（英语）
+    url: https://www.madacamp.com/Private_Charter_Flights
+related:
+  - preparer/croisiere-voilier
+  - preparer/vols-interieurs
+  - preparer/bateaux-traversees
+  - destinations/nosy-be

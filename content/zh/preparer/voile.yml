@@ -1,0 +1,75 @@
+template: article
+name: 帆船
+title: 在马达加斯加玩帆船：去哪里，坐什么船
+description: 在马达加斯加驾帆：贝岛周边的风和季节，租帆船或双体船，贝洛滨海的三角帆船，以及维佐渔民的帆独木舟。
+kicker: 行前准备
+breadcrumb:
+  - name: 马达加斯加
+    page: index
+  - name: 行前准备
+    page: preparer
+intro: 贝岛周边海面平静，风力适中，很适合驾驶双体船或帆船。在西海岸，帆仍然是谋生的工具，挂在沿海运货的三角帆船和维佐渔民的边架独木舟上。您可以自己掌舵，也可以上那些靠海为生的人的船。
+facts_title: 要点
+facts:
+  - label: 主要海域
+    value: 贝岛及周边群岛
+  - label: 风
+    value: 平均6至8节，很少超过15节
+  - label: 最佳季节
+    value: 5月至10月
+  - label: 气旋风险
+    value: 11月至5月中旬
+  - label: 水温
+    value: 全年26至29°C
+sections:
+  - heading: 在贝岛周边航行
+    photo: destinations/nosy-sakatia
+    caption: 从海上看萨卡蒂亚岛，位于贝岛西边。
+    paragraphs:
+      - 贝岛海域很少受涌浪影响，热带风暴时除外。主风较弱，平均6至8节，很少超过15节，吹东北风或西南偏西风。下午海风起来，航行很舒服。
+      - 最适合的季节是5月至10月。8月和9月最凉爽，1月雨最多。11月至5月中旬，气旋风险很高。
+      - 典型的一周航线从贝岛出发，经诺西塔尼凯利岛、俄罗斯湾和伊兰贾岛，再到拉达马群岛，锚地常常空无一人。
+  - heading: 租帆船：带不带船长
+    paragraphs:
+      - 贝岛的租船公司主要提供38至47英尺（约11至14米）的巡航双体船。大多配船长，常常还有厨师。少数船可以光船租赁，这时需要驾驶执照和真正的船长经验。
+      - 在这里自己航行要格外小心。这一带的海图不准：有船员测到GPS位置与海图相差最多一海里半。锚地没有任何服务设施，出发前请加满淡水和柴油。
+      - 如果想要带船舱和餐食的有组织航行，请看我们的《帆船游》指南。
+  - heading: 三角帆船：干活的帆船
+    photo: destinations/kirindy-mitea
+    caption: 贝洛滨海锚地里一艘造好的三角帆船。
+    paragraphs:
+      - 当地人叫它boutre，是挂三角帆的木帆船，和阿拉伯的单桅帆船很像。它们至今仍沿海岸运货，在贝岛的地狱城附近能看到几十艘。
+      - 穆龙达瓦以南的贝洛滨海历来是造这种船的中心：木船体就在沙滩上搭建。
+      - 以乘客身份搭三角帆船和邮轮完全是两回事：开船看货物和风，没有固定时刻。留给时间宽裕的旅行吧。
+  - heading: 维佐人的帆独木舟
+    photo: destinations/tulear-ifaty
+    caption: 伊法蒂潟湖里的一条渔民独木舟。
+    paragraphs:
+      - 在西南海岸，维佐渔民驾驶lakana，一种用木头凿成的边架独木舟，常常挂帆。没有发动机，也没有仪器，他们靠读风和水色航行。
+      - 在阿纳考和伊法蒂，当地有些项目会带游客跟他们出海：学划桨、升帆、在潟湖里行船。出发前和船主讲好价格，带上水和帽子。
+tips:
+  - kind: bonplan
+    text: 如果从没在热带驾过帆，先坐一天带船长的双体船，再考虑租船一周。
+  - kind: avoid
+    text: 11月至5月中旬不带船长出海，或者不密切关注气旋预报。
+faq:
+  - q: 马达加斯加玩帆船最好的季节是什么时候？
+    a: 贝岛周边是5月至10月。11月至5月中旬气旋风险很高。
+  - q: 在贝岛能租不带船长的帆船吗？
+    a: 可以，少数双体船可以光船租赁，需要驾驶执照和船长经验。大多数配船长。
+  - q: 贝岛周边风大吗？
+    a: 偏小：平均6至8节，很少超过15节，下午有海风。
+  - q: 可以坐维佐人的独木舟航行吗？
+    a: 可以，在阿纳考或伊法蒂，有渔民带游客坐帆独木舟。出发前讲好价格。
+sources:
+  - name: Multihulls World：马达加斯加，贝岛周边双体船航行（英语）
+    url: https://www.multihulls-world.com/destinations-charter/indian-ocean/-madagascar-discover-the-last-sailing-paradise
+  - name: Cruising World：Sailing Madagascar, Land of Crescent Sails（英语）
+    url: https://www.cruisingworld.com/destinations/sailing-madagascar-land-crescent-sails/
+  - name: Le Figaro Nautisme：走近马达加斯加的维佐渔民（法语）
+    url: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-04-29/77554-a-la-rencontre-des-pecheurs-vezo-de-madagascar
+related:
+  - preparer/croisiere-voilier
+  - preparer/kitesurf-surf
+  - destinations/kirindy-mitea
+  - destinations/anakao

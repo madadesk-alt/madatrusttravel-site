@@ -1,0 +1,78 @@
+template: article
+name: 租车
+title: 在马达加斯加租汽车、摩托、小巴或沙滩车
+description: 带司机的汽车、四驱车、团体小巴、摩托车、踏板车或沙滩车：在马达加斯加租什么、在哪里租、多少钱，签约前要检查什么。
+kicker: 行前准备
+breadcrumb:
+  - name: 马达加斯加
+    page: index
+  - name: 行前准备
+    page: preparer
+intro: 在马达加斯加，租车通常连司机一起租：两人或一家人租轿车或四驱车，团体租小巴。摩托车、踏板车和沙滩车不带司机，一般只租几个小时或几天，用在距离短的地方。
+warning: 法国外交部建议不要在夜间行驶国道，并提醒两轮车事故严重且频繁。
+facts_title: 要点
+facts:
+  - label: 带司机的汽车或四驱车
+    value: 每天约65至130美元
+  - label: 不带司机
+    value: 很少，主要在塔那那利佛
+  - label: 小巴
+    value: 带司机，适合团体
+  - label: 摩托车、踏板车、沙滩车
+    value: 主要在贝岛、迪耶戈-苏亚雷斯和塔那
+  - label: 驾照
+    value: 建议携带国际驾照
+sections:
+  - heading: 汽车和四驱车：大多带司机
+    photo: destinations/morondava
+    caption: 穆龙达瓦附近，猴面包树大道土路上的一辆四驱车。
+    paragraphs:
+      - 带司机的汽车或四驱车，根据车型、季节和路线，每天约65至130美元。燃油常常另算，请在报价里写清楚，连同司机的吃住费用。
+      - 在RN7这样的柏油路上，普通轿车就够了。一旦离开城市，或去西部和钦吉，就需要四驱车。三四个人合坐一辆车，人均费用很快就降下来。
+      - 不带司机的租车也有，主要是塔那的几家公司。风险和注意事项见我们的指南《不带司机租车》。
+  - heading: 团体用的小巴和大巴
+    paragraphs:
+      - 六七个人以上，一辆带司机的小巴可能比两辆四驱车便宜。常见车型从有7至10个乘客座位的奔驰Sprinter，到适合更大团体的丰田考斯特。
+      - 小巴在柏油路上跑得好，在土路上就吃力了。如果路线里有土路段，这几段请安排四驱车或国内航班。旺季请尽早预订大车。
+  - heading: 摩托车和踏板车
+    paragraphs:
+      - 摩托车和踏板车主要在贝岛、迪耶戈-苏亚雷斯和塔那那利佛出租。贝岛距离短，骑踏板车可以按自己的节奏一个海滩接一个海滩地逛。
+      - 车行通常要押金，现金或刷卡。除了本国驾照，再带上国际驾照，路检时少些麻烦。哪怕只骑十分钟，也请戴头盔。
+  - heading: 沙滩车
+    paragraphs:
+      - 沙滩车主要在贝岛，多为半天或一天的向导带队行程，走岛内的土路去帕索山或瀑布。很多路没有任何路标，有向导就不会迷路。
+      - 出发前检查轮胎和刹车，并要求提供头盔和手套。
+  - heading: 签约之前
+    bullets:
+      - 取车时从各个角度给车拍照。
+      - 记下押金金额和退还方式。
+      - 问清保险保什么，哪些要自己承担。
+      - 检查备胎、刹车和车灯。
+      - 存好车行电话，准备加油用的现金。
+      - 安排行程，在天黑前到达。
+tips:
+  - kind: bonplan
+    text: 同一条路线要两份报价，一份含燃油，一份不含：差价在哪里一目了然。
+  - kind: avoid
+    text: 不戴头盔租踏板车，或者没检查刹车就骑沙滩车出发。
+faq:
+  - q: 在马达加斯加租带司机的车多少钱？
+    a: 一般每天约65至130美元，取决于车型、季节和路线。燃油通常另算。
+  - q: 可以租不带司机的车吗？
+    a: 可以，塔那那利佛有几家公司提供。但选择很少，法国外交部更建议租带司机的车。
+  - q: 需要国际驾照吗？
+    a: 据法国外交部，短期停留持法国驾照即可。国际驾照仍然建议带上，有些车行会要求。
+  - q: 在哪里租踏板车或沙滩车？
+    a: 主要在贝岛，迪耶戈-苏亚雷斯和塔那那利佛也有。其他地方很少。
+  - q: 十个人的团体租什么车？
+    a: 柏油路用带司机的小巴。走土路需要几辆四驱车。
+sources:
+  - name: 法国外交部（France Diplomatie）：马达加斯加旅行建议（驾照、道路、两轮车；法语）
+    url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+  - name: Fairmoove：马达加斯加旅行预算（带司机四驱车价格；法语）
+    url: https://www.fairmoove.fr/guide-voyage/madagascar/guide-pratique/preparer-voyage/budget-voyage-ariary
+related:
+  - preparer/location-voiture
+  - preparer/moto-velo
+  - preparer/chauffeur-guide
+  - preparer/taxi-brousse
