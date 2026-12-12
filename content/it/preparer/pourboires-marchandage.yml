@@ -1,78 +1,84 @@
 template: article
-name: "Mance e contrattazione"
-title: "Mance e contrattazione in Madagascar: quanto dare, quando trattare"
-description: "Quanto lasciare all'autista-guida, alla guida del parco o al ristorante in Madagascar, e come contrattare al mercato senza offendere nessuno."
-kicker: "Preparare il viaggio"
+name: Mance e contrattazione
+title: 'Mance e contrattazione in Madagascar: quanto dare, quando trattare'
+description: Quanto lasciare all'autista-guida, alla guida del parco o al ristorante in Madagascar, e come contrattare al mercato senza offendere nessuno.
+kicker: Preparare il viaggio
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparare"
-    page: preparer
-intro: "La mancia non è obbligatoria in Madagascar, ma nel turismo è diventata un'abitudine. Per una guida o un autista è una parte reale del reddito. La contrattazione, invece, fa parte della vita quotidiana al mercato, a patto di restare sorridenti e di sapersi fermare."
-
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+intro: La mancia non è obbligatoria in Madagascar, ma nel turismo è diventata un'abitudine e rappresenta una parte reale del reddito di una guida o di un autista. La contrattazione, invece, fa parte della vita quotidiana al mercato, a patto di restare sorridenti e di sapersi fermare.
+facts_title: L'essenziale
 facts:
-  - label: "Ristorante"
-    value: "Arrotondare, o circa il 5-10 % del conto"
-  - label: "Facchino, portatore"
-    value: "L'equivalente di 1-2 € in ariary"
-  - label: "Autista-guida"
-    value: "A fine viaggio, secondo la durata e il servizio"
-  - label: "Dove contrattare"
-    value: "Mercati, artigianato, taxi senza tassametro"
-  - label: "Dove non contrattare"
-    value: "Negozi con prezzi esposti, trattorie, ingressi ai parchi"
-
+- label: Ristorante
+  value: Arrotondare, o circa il 5-10 % del conto
+- label: Facchino, portatore
+  value: L'equivalente di 1-2 € in ariary
+- label: Autista-guida
+  value: A fine viaggio, secondo la durata e il servizio
+- label: Dove contrattare
+  value: Mercati, artigianato, taxi senza tassametro
+- label: Dove non contrattare
+  value: Negozi con prezzi esposti, trattorie, ingressi ai parchi
 sections:
-  - heading: "Le mance, caso per caso"
-    paragraphs:
-      - "Gli importi che seguono sono quelli che le agenzie consigliano spesso, da prendere come riferimento. Date in base al servizio e preferibilmente in ariary: una piccola banconota in euro è difficile da cambiare per chi vive in campagna."
-    table:
-      head: ["Per chi", "Riferimento abituale", "Quando"]
-      rows:
-        - ["Cameriere al ristorante", "Arrotondare, o 5-10 % del conto", "Al momento di pagare"]
-        - ["Facchino, portatore", "1-2 € in ariary", "Al momento del servizio"]
-        - ["Guida locale di un parco", "Qualche euro a persona per una visita", "A fine visita"]
-        - ["Autista-guida", "Una cifra al giorno, data in una volta", "L'ultimo giorno"]
-        - ["Piroghiere, pescatore, piccolo servizio", "Qualche migliaio di ariary", "A fine uscita"]
-    bullets:
-      - "Per l'autista-guida, i consigli variano molto tra agenzie e viaggiatori. Chiedete alla vostra agenzia cosa si usa e verificate anche se è dipendente o indipendente: un dipendente dipende di più dalle mance."
-      - "Mettete la somma in una busta, con un biglietto di ringraziamento. È più discreto ed è apprezzato."
-      - "Un grazie sincero e una buona recensione online contano molto anche per una guida."
-
-  - heading: "Contrattare al mercato"
-    photo: "preparer/ariary-franc-malgache"
-    caption: "Una venditrice davanti alla sua bancarella di tessuti. Al mercato, il primo prezzo è solo un punto di partenza."
-    paragraphs:
-      - "Nei mercati d'artigianato, come la Digue a Tana, o davanti alle bancarelle di lamba, cesteria e legno intagliato, il primo prezzo è spesso gonfiato per gli stranieri. Proporre un prezzo più basso fa parte dello scambio, finché la conversazione resta distesa."
-    bullets:
-      - "Salutate prima. Un salama sorridente cambia il tono della discussione."
-      - "Chiedete il prezzo con ohatrinona? (quanto?) e fatevelo ripetere in ariary."
-      - "Diffidate dei prezzi in franchi malgasci: un franco vale un quinto di ariary e la confusione costa cara."
-      - "Proponete un prezzo ragionevole, poi avvicinatevi piano piano. Se dite un prezzo e viene accettato, comprate."
-      - "Non contrattate per qualche centinaio di ariary: per voi sono pochi centesimi, per il venditore a volte è un pasto."
-      - "Potete andarvene educatamente se il prezzo non vi va. Capita che vi richiamino."
-
-  - heading: "Dove non si contratta"
-    photo: "artisanat/papier-antemoro"
-    caption: "Carta antemoro decorata con fiori secchi, ad Ambalavao. Nei laboratori i prezzi sono spesso esposti."
-    paragraphs:
-      - "Non si tratta nei negozi a prezzo fisso, nei supermercati né nelle trattorie dove si mangia il riso di mezzogiorno. Gli ingressi ai parchi nazionali e le tariffe delle guide autorizzate sono fissati dai parchi. Per i taxi in città, che non hanno il tassametro, ci si accorda sul prezzo prima di salire."
-
-  - heading: "Cosa conviene evitare"
-    bullets:
-      - "Dare soldi o caramelle ai bambini che li chiedono. Li spinge a lasciare la scuola per avvicinare i turisti."
-      - "Tirare fuori una grossa mazzetta di banconote per pagare. Tenete a parte gli spiccioli per le mance."
-      - "Dare una mancia enorme per fare bella figura. Alza le aspettative per i viaggiatori successivi e a volte crea tensioni tra le guide."
-
+- heading: Le mance, caso per caso
+  paragraphs:
+  - 'Gli importi che seguono sono quelli che le agenzie consigliano spesso, da prendere come riferimento. Date in base al servizio e preferibilmente in ariary: una piccola banconota in euro è difficile da cambiare per chi vive in campagna.'
+  table:
+    head:
+    - Per chi
+    - Riferimento abituale
+    - Quando
+    rows:
+    - - Cameriere al ristorante
+      - Arrotondare, o 5-10 % del conto
+      - Al momento di pagare
+    - - Facchino, portatore
+      - 1-2 € in ariary
+      - Al momento del servizio
+    - - Guida locale di un parco
+      - Qualche euro a persona per una visita
+      - A fine visita
+    - - Autista-guida
+      - Una cifra al giorno, data in una volta
+      - L'ultimo giorno
+    - - Piroghiere, pescatore, piccolo servizio
+      - Qualche migliaio di ariary
+      - A fine uscita
+  bullets:
+  - 'Per l''autista-guida, i consigli variano molto tra agenzie e viaggiatori. Chiedete alla vostra agenzia cosa si usa e verificate anche se è dipendente o indipendente: un dipendente dipende di più dalle mance.'
+  - Mettete la somma in una busta, con un biglietto di ringraziamento. È più discreto ed è apprezzato.
+  - Un grazie sincero e una buona recensione online contano molto anche per una guida.
+- heading: Contrattare al mercato
+  photo: preparer/ariary-franc-malgache
+  caption: Una venditrice davanti alla sua bancarella di tessuti. Al mercato, il primo prezzo è solo un punto di partenza.
+  paragraphs:
+  - Nei mercati d'artigianato, come la Digue a Tana, o davanti alle bancarelle di lamba, cesteria e legno intagliato, il primo prezzo è spesso gonfiato per gli stranieri. Proporre un prezzo più basso fa parte dello scambio, finché la conversazione resta distesa.
+  bullets:
+  - Salutate prima. Un salama sorridente cambia il tono della discussione.
+  - Chiedete il prezzo con ohatrinona? (quanto?) e fatevelo ripetere in ariary.
+  - 'Diffidate dei prezzi in franchi malgasci: un franco vale un quinto di ariary e la confusione costa cara.'
+  - Proponete un prezzo ragionevole, poi avvicinatevi piano piano. Se dite un prezzo e viene accettato, comprate.
+  - 'Non contrattate per qualche centinaio di ariary: per voi sono pochi centesimi, per il venditore a volte è un pasto.'
+  - Potete andarvene educatamente se il prezzo non vi va. Capita che vi richiamino.
+- heading: Dove non si contratta
+  photo: artisanat/papier-antemoro
+  caption: Carta antemoro decorata con fiori secchi, ad Ambalavao. Nei laboratori i prezzi sono spesso esposti.
+  paragraphs:
+  - Non si tratta nei negozi a prezzo fisso, nei supermercati né nelle trattorie dove si mangia il riso di mezzogiorno. Gli ingressi ai parchi nazionali e le tariffe delle guide autorizzate sono fissati dai parchi. Per i taxi in città, che non hanno il tassametro, ci si accorda sul prezzo prima di salire.
+- heading: Cosa conviene evitare
+  bullets:
+  - Dare soldi o caramelle ai bambini che li chiedono. Li spinge a lasciare la scuola per avvicinare i turisti.
+  - Tirare fuori una grossa mazzetta di banconote per pagare. Tenete a parte gli spiccioli per le mance.
+  - Dare una mancia enorme per fare bella figura. Alza le aspettative per i viaggiatori successivi e a volte crea tensioni tra le guide.
 sources:
-  - name: "Voyageurs du Monde: cosa sapere prima di partire per il Madagascar (in francese)"
-    url: "https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/"
-  - name: "Evaneos: la mancia in Madagascar (in inglese)"
-    url: "https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/"
-
+- name: 'Voyageurs du Monde: cosa sapere prima di partire per il Madagascar (in francese)'
+  url: https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/
+- name: 'Evaneos: la mancia in Madagascar (in inglese)'
+  url: https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/
 related:
-  - preparer/argent
-  - preparer/ariary-franc-malgache
-  - preparer/budget
-  - preparer/mots-malgaches
+- preparer/argent
+- preparer/ariary-franc-malgache
+- preparer/budget
+- preparer/mots-malgaches
