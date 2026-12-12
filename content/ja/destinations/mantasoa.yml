@@ -1,0 +1,65 @@
+template: destination
+name: マンタソア
+title: マンタソア:湖とジャン・ラボルドの遺産 | MadaTrust
+description: マンタソアの実用ガイド。大きな湖、ジャン・ラボルドの家と旧工業施設、散策や水上アクティビティ。アンタナナリボから車で2時間。
+favourite: false
+photo_note: 実際の写真は後日:マンタソア湖
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 中央高地
+verified_on: '[DATE]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: マンタソアをお得な料金で
+verdict: タナから東へ車で1時間半から2時間、大きな人造湖のほとりにある週末の行楽地です。19世紀、フランス人のジャン・ラボルドがラナヴァルナ1世女王のために、当時としては驚くべき工業施設をここに築きました。博物館になった彼の家と作業場の跡が残っています。今は新鮮な空気、松林と田んぼのあいだの散策、湖でのアクティビティを楽しみに訪れる人がほとんどです。1泊で十分、ゆっくり休みたいなら2泊。
+likes:
+- タナのすぐ近くにある静かな湖
+- ジャン・ラボルドの意外な物語
+dislikes:
+- タナからの行楽客で週末はとても混む
+- 2日以上はすることが少ない
+sights:
+- name: ジャン・ラボルドの家
+  must: true
+  text: 博物館になったフランス人実業家の邸宅で、彼がここで女王のために道具や武器など多くの品を作った様子がわかります。
+- name: 工業施設の跡
+  text: 村のあちこちに残る炉や作業場の跡。地元のガイドと回るのがおすすめです。
+- name: 湖
+  text: ホテルによってボート、足こぎボート、水上スキーが楽しめ、湖岸には標識のある遊歩道があります。
+tips:
+- kind: bonplan
+  text: 平日に来れば、湖も遊歩道もほぼ貸し切りです。
+- kind: avoid
+  text: 暗くなってからタナへ戻ること。夕方前には出発しましょう。
+getting_there:
+- how: アンタナナリボから
+  text: 東へ、車で約1時間半から2時間。
+- how: 日帰りツアー
+  text: タナ発の日帰りを扱う旅行会社は多いですが、1泊したほうがのんびりできます。
+facts:
+- label: 日数の目安
+  value: 1〜2泊
+- label: ベストシーズン
+  value: 通年、4月から10月はより乾燥
+- label: 雰囲気
+  value: タナの人々の行楽地
+related:
+- destinations/antananarivo
+- destinations/andasibe
+- destinations/ambohimanga
+faq:
+- q: マンタソアは日帰りできますか?
+  a: はい、タナ発の日帰りを扱う旅行会社は多いです。往復で3〜4時間の運転になります。1泊すれば、急がずに湖を楽しめます。
+- q: ジャン・ラボルドとは誰ですか?
+  a: 19世紀のフランス人冒険家で実業家です。ラナヴァルナ1世女王のために、マンタソアに国内初期の工業施設のひとつを築きました。彼の家は現在博物館になっています。
+- q: マンタソアは家族連れに向いていますか?
+  a: はい。散策は楽で、湖は子どもを飽きさせず、タナからの道のりも短いです。
+- q: マンタソアは寒いですか?
+  a: 特に6月から9月は夜が冷えます。フリースを持っていきましょう。
+sources:
+- name: Routard:マンタソア(湖、ジャン・ラボルド)
+  url: https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/mantasoa
+- name: Détours Madagascar:マンタソア、ジャン・ラボルドの遺産
+  url: https://madagascartravel.com/guide-madagascar/destination/mantasoa
