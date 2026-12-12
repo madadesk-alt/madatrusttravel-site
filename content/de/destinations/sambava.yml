@@ -1,60 +1,60 @@
-template: "destination"
-name: "Sambava und die Vanilleküste"
-title: "Sambava und die Region SAVA: die Vanilleküste | MadaTrust"
-description: "Praktischer Reiseführer zu Sambava und der Region SAVA: Vanilleplantagen und -verarbeitung, Kokoshain, Tor zum Marojejy-Park."
+template: destination
+name: Sambava und die Vanilleküste
+title: 'Sambava und die Region SAVA: die Vanilleküste | MadaTrust'
+description: 'Praktischer Reiseführer zu Sambava und der Region SAVA: Vanilleplantagen und -verarbeitung, Kokoshain, Tor zum Marojejy-Park.'
 favourite: false
-photo_note: "Echtes Foto folgt: Vanilleschoten beim Trocknen"
+photo_note: 'Echtes Foto folgt: Vanilleschoten beim Trocknen'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Der Norden"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Die SAVA zum besten Preis"
-verdict: "Sambava ist die Hauptstadt der SAVA, der Region, die mit Antalaha, Vohémar und Andapa den Großteil der Weltvanille liefert. Sie besuchen Plantagen und Betriebe, in denen die Vanille in der Sonne trocknet. Die Stadt ist auch das Tor zum Marojejy-Park. Die Region SAVA sieht wenige Touristen und behält ein ruhiges Tempo. Die Unterkünfte in Sambava sind einfach, aber ordentlich. Die Zeit der Vanilleaufbereitung belebt die ganze Region."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Die SAVA zum besten Preis
+verdict: Sambava ist die Hauptstadt der SAVA, der Region, die zusammen mit Antalaha, Vohémar und Andapa den Großteil der Weltvanille erzeugt. Man besucht Plantagen und Werkstätten, in denen die Vanille in der Sonne trocknet. Die Stadt ist auch das Tor zum Marojejy-Park. Die Region sieht wenige Touristen, und die Unterkünfte in Sambava sind einfach, aber ordentlich.
 likes:
-- "Alles über Vanille lernen, von der Blüte bis zur Schote"
-- "Eine Region fast ohne Touristen"
+- Alles über Vanille lernen, von der Blüte bis zur Schote
+- Eine Region fast ohne Touristen
 dislikes:
-- "Anreise fast nur per Flugzeug"
-- "Viel Regen von Dezember bis März"
+- Anreise fast nur per Flugzeug
+- Viel Regen von Dezember bis März
 sights:
-- name: "Vanilleplantagen und -betriebe"
+- name: Vanilleplantagen und -betriebe
   must: true
-  text: "Die Vanille wird von Hand bestäubt und trocknet dann wochenlang in der Sonne. Die Aufbereiter zeigen jeden Schritt."
-- name: "Der Kokoshain von Soavoanio"
-  text: "Eine der größten Kokosplantagen der Welt, nahe Sambava."
-- name: "Antalaha"
-  text: "Eine Nachbarstadt, die Anfang des 20. Jahrhunderts mit der Vanille wuchs."
+  text: Die Vanille wird von Hand bestäubt und trocknet dann wochenlang in der Sonne. Die Aufbereiter zeigen jeden Schritt.
+- name: Der Kokoshain von Soavoanio
+  text: Eine der größten Kokosplantagen der Welt, nahe Sambava.
+- name: Antalaha
+  text: Eine Nachbarstadt, die Anfang des 20. Jahrhunderts mit der Vanille wuchs.
 tips:
-- kind: "bonplan"
-  text: "Verbinden Sie Sambava mit Marojejy: Dazwischen liegen 65 km Asphaltstraße."
-- kind: "avoid"
-  text: "Vanille kaufen, ohne zu wissen, wie Sie sie transportieren: Sie muss trocken und luftdicht verpackt reisen."
+- kind: bonplan
+  text: 'Verbinden Sie Sambava mit Marojejy: Dazwischen liegen 65 km Asphaltstraße.'
+- kind: avoid
+  text: 'Vanille kaufen, ohne zu wissen, wie Sie sie transportieren: Sie muss trocken und luftdicht verpackt reisen.'
 getting_there:
-- how: "Mit dem Flugzeug"
-  text: "Inlandsflüge nach Sambava ab Tana, manchmal über andere Städte im Norden."
-- how: "Über die Straße"
-  text: "die Nordstraße ist lang und in schlechtem Zustand. Das Flugzeug bleibt die praktische Lösung."
+- how: Mit dem Flugzeug
+  text: Inlandsflüge nach Sambava ab Tana, manchmal über andere Städte im Norden.
+- how: Über die Straße
+  text: die Nordstraße ist lang und in schlechtem Zustand. Das Flugzeug bleibt die praktische Lösung.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "2 Nächte, länger mit Marojejy"
-- label: "Beste Reisezeit"
-  value: "Mai bis November"
-- label: "Spezialität"
-  value: "Vanille"
+- label: Aufenthaltsdauer
+  value: 2 Nächte, länger mit Marojejy
+- label: Beste Reisezeit
+  value: Mai bis November
+- label: Spezialität
+  value: Vanille
 related:
-- "destinations/marojejy"
-- "destinations/masoala"
+- destinations/marojejy
+- destinations/masoala
 faq:
-- q: "Wann sehe ich Vanille?"
-  a: "Trocknung und Aufbereitung sehen Sie einen Großteil des Jahres. Die Ernte beginnt meist zum Südwinter hin, je nach Jahr."
-- q: "Darf ich Vanille mitnehmen?"
-  a: "Ja, in vernünftiger Menge für den Eigenbedarf. Prüfen Sie die Einfuhrregeln Ihres Landes."
+- q: Wann sehe ich Vanille?
+  a: Man sieht sie einen Großteil des Jahres trocknen und verarbeiten. Die Ernte beginnt meist um den Südwinter, je nach Jahr.
+- q: Darf ich Vanille mitnehmen?
+  a: Ja, in vernünftiger Menge für den Eigenbedarf. Prüfen Sie die Einfuhrregeln Ihres Landes.
 sources:
-- name: "Lonely Planet: die Vanilleküste (Französisch)"
-  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"
-- name: "MadaCamp: Sambava (Vanille, Kokoshain, Flüge, Englisch)"
-  url: "https://madacamp.com/Sambava"
+- name: 'Lonely Planet: die Vanilleküste (Französisch)'
+  url: https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille
+- name: 'MadaCamp: Sambava (Vanille, Kokoshain, Flüge, Englisch)'
+  url: https://madacamp.com/Sambava

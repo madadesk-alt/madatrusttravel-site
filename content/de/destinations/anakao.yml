@@ -1,60 +1,60 @@
-template: "destination"
-name: "Anakao und Nosy Ve"
-title: "Anakao und Nosy Ve: Strand, Vezo-Fischer und Seevögel | MadaTrust"
-description: "Praktischer Reiseführer zu Anakao: Fischerdorf der Vezo, Strand, die Insel Nosy Ve mit ihren Seevögeln, Anreise per Boot ab Tuléar."
+template: destination
+name: Anakao und Nosy Ve
+title: 'Anakao und Nosy Ve: Strand, Vezo-Fischer und Seevögel | MadaTrust'
+description: 'Praktischer Reiseführer zu Anakao: Fischerdorf der Vezo, Strand, die Insel Nosy Ve mit ihren Seevögeln, Anreise per Boot ab Tuléar.'
 favourite: false
-photo_note: "Echtes Foto folgt: Vezo-Einbäume in Anakao"
+photo_note: 'Echtes Foto folgt: Vezo-Einbäume in Anakao'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Der Süden"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Anakao zum besten Preis"
-verdict: "Ein Fischerdorf der Vezo rund 50 km südlich von Tuléar, das Sie per Boot erreichen. Der Strand ist lang und ruhig, und auf der Insel Nosy Ve gegenüber nisten Seevögel. Anakao liegt abgeschiedener als Ifaty und passt, wenn Sie die RN7 in Ruhe ausklingen lassen wollen. Das Dorf lebt vom Fischfang, im Rhythmus der Segelkanus der Vezo. Die Hotels verteilen sich am Strand, meist ohne Luxus. Anakao passt zu allen, die die RN7 in Ruhe ausklingen lassen wollen, fern der Straße."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Süden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Anakao zum besten Preis
+verdict: Ein Fischerdorf der Vezo etwa 50 km südlich von Tulear, das man per Boot erreicht. Der Strand ist lang und ruhig, und auf der vorgelagerten Insel Nosy Ve leben Seevogelkolonien. Das Dorf lebt vom Fischfang, im Rhythmus der Segelpirogen der Vezo. Abgelegener als Ifaty, passt Anakao zu allen, die die RN7 in Ruhe ausklingen lassen wollen. Die meist einfachen Hotels reihen sich am Strand auf.
 likes:
-- "Die Auslegerkanus der Vezo-Fischer"
-- "Nosy Ve und seine Vögel, darunter der Tropikvogel"
+- Die Auslegerkanus der Vezo-Fischer
+- Nosy Ve und seine Vögel, darunter der Tropikvogel
 dislikes:
-- "Die Anreise hängt vom Seegang ab"
-- "Wenig Angebot außerhalb der Hotels"
+- Die Anreise hängt vom Seegang ab
+- Wenig Angebot außerhalb der Hotels
 sights:
-- name: "Nosy Ve"
+- name: Nosy Ve
   must: true
-  text: "Eine flache Insel vor dem Dorf mit Tropikvogel-Kolonien und einem Riff zum Schnorcheln."
-- name: "Das Vezo-Dorf"
-  text: "Die Fischer segeln im Morgengrauen mit dem Einbaum hinaus und kehren mittags zurück."
-- name: "Nosy Satrana"
-  text: "Eine Halbinsel im Süden mit Riff und guten Schnorchelplätzen."
+  text: Eine flache Insel vor dem Dorf mit Tropikvogel-Kolonien und einem Riff zum Schnorcheln.
+- name: Das Vezo-Dorf
+  text: Die Fischer segeln im Morgengrauen mit dem Einbaum hinaus und kehren mittags zurück.
+- name: Nosy Satrana
+  text: Eine Halbinsel im Süden mit Riff und guten Schnorchelplätzen.
 tips:
-- kind: "bonplan"
-  text: "Starten Sie morgens in Tuléar: Das Meer ist ruhiger und die Überfahrt angenehmer."
-- kind: "avoid"
-  text: "Über die Piste ab Tuléar anreisen: Sie ist lang und schlecht, das Boot ist schneller."
+- kind: bonplan
+  text: 'Starten Sie morgens in Tuléar: Das Meer ist ruhiger und die Überfahrt angenehmer.'
+- kind: avoid
+  text: 'Über die Piste ab Tuléar anreisen: Sie ist lang und schlecht, das Boot ist schneller.'
 getting_there:
-- how: "Ab Tuléar"
-  text: "per Boot, etwa 1 Stunde je nach Seegang. Die Hotels organisieren den Transfer."
-- how: "Ab dem Isalo"
-  text: "über die RN7 nach Tuléar, dann mit dem Boot."
+- how: Ab Tuléar
+  text: per Boot, etwa 1 Stunde je nach Seegang. Die Hotels organisieren den Transfer.
+- how: Ab dem Isalo
+  text: über die RN7 nach Tuléar, dann mit dem Boot.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "2 bis 3 Nächte"
-- label: "Beste Reisezeit"
-  value: "April bis November"
-- label: "Anreise"
-  value: "Praktisch nur per Boot"
+- label: Aufenthaltsdauer
+  value: 2 bis 3 Nächte
+- label: Beste Reisezeit
+  value: April bis November
+- label: Anreise
+  value: Praktisch nur per Boot
 related:
-- "destinations/tulear-ifaty"
-- "destinations/isalo"
+- destinations/tulear-ifaty
+- destinations/isalo
 faq:
-- q: "Anakao oder Ifaty?"
-  a: "Ifaty erreichen Sie mit dem Auto, dort gibt es mehr Hotels. Anakao liegt per Boot ruhiger und abgeschiedener."
-- q: "Brauche ich eine Genehmigung für Nosy Ve?"
-  a: "Sie zahlen eine kleine Zugangsgebühr. Das übernimmt das Hotel oder der Bootsführer."
+- q: Anakao oder Ifaty?
+  a: Ifaty erreichen Sie mit dem Auto, dort gibt es mehr Hotels. Anakao liegt per Boot ruhiger und abgeschiedener.
+- q: Brauche ich eine Genehmigung für Nosy Ve?
+  a: Sie zahlen eine kleine Zugangsgebühr. Das übernimmt das Hotel oder der Bootsführer.
 sources:
-- name: "Audley Travel: Anakao (Englisch)"
-  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
-- name: "Road Trip Africa: Tuléar, Ifaty (Entfernungen, Englisch)"
-  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"
+- name: 'Audley Travel: Anakao (Englisch)'
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao
+- name: 'Road Trip Africa: Tuléar, Ifaty (Entfernungen, Englisch)'
+  url: https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/

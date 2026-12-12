@@ -1,66 +1,66 @@
-template: "destination"
-name: "Tuléar und Ifaty"
-title: "Tuléar und Ifaty: Dornwald, Lagune und Anakao | MadaTrust"
-description: "Praktischer Reiseführer für Tuléar und Ifaty: Dornwald von Reniala, Lagune, Tauchen, Ausflug nach Anakao und Nosy Ve, am Ende der RN7."
+template: destination
+name: Tuléar und Ifaty
+title: 'Tuléar und Ifaty: Dornwald, Lagune und Anakao | MadaTrust'
+description: 'Praktischer Reiseführer für Tuléar und Ifaty: Dornwald von Reniala, Lagune, Tauchen, Ausflug nach Anakao und Nosy Ve, am Ende der RN7.'
 favourite: false
-photo_note: "Echtes Foto folgt: Baobabs im Dornwald von Reniala"
+photo_note: 'Echtes Foto folgt: Baobabs im Dornwald von Reniala'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Der Süden"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Tuléar und Ifaty zum besten Preis"
-verdict: "Die RN7 endet in Tuléar am Kanal von Mosambik. Die meisten Reisenden fahren weiter nach Ifaty, eine halbe Stunde nördlich, wegen des Strands, der Lagune und des Dornwalds. Hier beenden Sie eine Reise auf der RN7, in der Sonne. Zwei bis drei Nächte in Ifaty reichen für die Lagune und den Reniala-Wald. Wer mehr Ruhe sucht, fährt per Boot weiter nach Anakao. Tuléar selbst ist vor allem Durchgangsstation, mit Flughafen und Flügen nach Tana."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Süden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Tuléar und Ifaty zum besten Preis
+verdict: Die RN7 endet in Tulear am Kanal von Mosambik. Die meisten Reisenden fahren gleich weiter nach Ifaty, eine halbe Stunde nördlich, wegen Strand, Lagune und Dornwald. Zwei bis drei Nächte reichen dort für die Lagune und den Reniala-Wald. Wer mehr Ruhe sucht, fährt mit dem Boot weiter nach Anakao. Tulear selbst ist vor allem Zwischenstation, mit Flughafen und Flügen nach Tana.
 likes:
-- "Die Baobabs und Dornpflanzen von Reniala"
-- "Schnorcheln in der Lagune"
-- "Ein trockenes Klima"
+- Die Baobabs und Dornpflanzen von Reniala
+- Schnorcheln in der Lagune
+- Ein trockenes Klima
 dislikes:
-- "Tuléar selbst, wenig reizvoll"
-- "Ein bedrohter Dornwald, auf wenige Parzellen geschrumpft"
+- Tuléar selbst, wenig reizvoll
+- Ein bedrohter Dornwald, auf wenige Parzellen geschrumpft
 sights:
-- name: "Das Reniala-Reservat"
+- name: Das Reniala-Reservat
   must: true
-  text: "Geschützter Dornwald bei Ifaty, mit sehr alten Baobabs. Zwei Rundwege von etwa einer Stunde und knapp zwei Stunden. Früh am Morgen sehen Sie seltene Vögel."
-- name: "Die Lagune von Ifaty"
-  text: "Riff nah am Strand, Schnorcheln, Tauchen und Einbaumfahrten mit Vezo-Fischern."
-- name: "Anakao und Nosy Ve"
+  text: Geschützter Dornwald bei Ifaty, mit sehr alten Baobabs. Zwei Rundwege von etwa einer Stunde und knapp zwei Stunden. Früh am Morgen sehen Sie seltene Vögel.
+- name: Die Lagune von Ifaty
+  text: Riff nah am Strand, Schnorcheln, Tauchen und Einbaumfahrten mit Vezo-Fischern.
+- name: Anakao und Nosy Ve
   must: true
-  text: "Fischerdorf der Vezo etwa 50 km südlich von Tuléar, per Boot erreichbar. Gegenüber beherbergt das Inselchen Nosy Ve Kolonien von Seevögeln."
+  text: Fischerdorf der Vezo etwa 50 km südlich von Tuléar, per Boot erreichbar. Gegenüber beherbergt das Inselchen Nosy Ve Kolonien von Seevögeln.
 tips:
-- kind: "bonplan"
-  text: "Besuchen Sie Reniala bei Sonnenaufgang, wenn es kühl ist und die Vögel aktiv sind."
-- kind: "avoid"
-  text: "Anakao auf der Straße planen: Die Piste ist schlecht, das Boot ist schneller."
+- kind: bonplan
+  text: Besuchen Sie Reniala bei Sonnenaufgang, wenn es kühl ist und die Vögel aktiv sind.
+- kind: avoid
+  text: 'Anakao auf der Straße planen: Die Piste ist schlecht, das Boot ist schneller.'
 getting_there:
-- how: "Von Isalo"
-  text: "auf der RN7 nach Süden, etwa 240 km und 5 bis 6 Stunden bis Tuléar."
-- how: "Von Tuléar nach Ifaty"
-  text: "27 km asphaltierte Straße nach Norden, eine halbe Stunde."
-- how: "Mit dem Flugzeug"
-  text: "Flüge ab Antananarivo nach Tuléar."
+- how: Von Isalo
+  text: auf der RN7 nach Süden, etwa 240 km und 5 bis 6 Stunden bis Tuléar.
+- how: Von Tuléar nach Ifaty
+  text: 27 km asphaltierte Straße nach Norden, eine halbe Stunde.
+- how: Mit dem Flugzeug
+  text: Flüge ab Antananarivo nach Tuléar.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "2 bis 3 Nächte"
-- label: "Beste Reisezeit"
-  value: "April bis November; ganzjährig trockenes Klima"
-- label: "Für wen"
-  value: "Abschluss einer RN7-Reise, Strand und Natur"
+- label: Aufenthaltsdauer
+  value: 2 bis 3 Nächte
+- label: Beste Reisezeit
+  value: April bis November; ganzjährig trockenes Klima
+- label: Für wen
+  value: Abschluss einer RN7-Reise, Strand und Natur
 related:
-- "destinations/isalo"
-- "itineraires/10-jours"
+- destinations/isalo
+- itineraires/10-jours
 faq:
-- q: "Ifaty oder Anakao?"
-  a: "Ifaty erreichen Sie mit dem Auto, dort gibt es mehr Hotels. Anakao, nur per Boot erreichbar, ist ruhiger und abgeschiedener."
-- q: "Wie viel Zeit braucht Reniala?"
-  a: "Je nach Rundweg ein bis zwei Stunden, mit einem Führer des Reservats."
+- q: Ifaty oder Anakao?
+  a: Ifaty erreichen Sie mit dem Auto, dort gibt es mehr Hotels. Anakao, nur per Boot erreichbar, ist ruhiger und abgeschiedener.
+- q: Wie viel Zeit braucht Reniala?
+  a: Ein bis zwei Stunden je nach Rundweg, mit einem Führer des Reservats. Bei Sonnenaufgang ist es kühl und die seltenen Vögel sind am aktivsten. Im Dornwald stehen auch sehr alte Baobabs.
 sources:
-- name: "Lonely Planet: Reniala Nature Reserve (Rundwege)"
-  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404"
-- name: "Audley Travel: Anakao"
-  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
-- name: "Road Trip Africa: Tuléar, Ifaty (Entfernungen)"
-  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"
+- name: 'Lonely Planet: Reniala Nature Reserve (Rundwege)'
+  url: https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404
+- name: 'Audley Travel: Anakao'
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao
+- name: 'Road Trip Africa: Tuléar, Ifaty (Entfernungen)'
+  url: https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/

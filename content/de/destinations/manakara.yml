@@ -1,60 +1,60 @@
-template: "destination"
-name: "Manakara und der FCE-Zug"
-title: "Manakara und der FCE-Zug: die Südostküste | MadaTrust"
-description: "Praktischer Reiseführer zu Manakara: Zug Fianarantsoa-Côte Est, Pangalanes-Kanal, Strand und Einbäume an der Südostküste."
+template: destination
+name: Manakara und der FCE-Zug
+title: 'Manakara und der FCE-Zug: die Südostküste | MadaTrust'
+description: 'Praktischer Reiseführer zu Manakara: Zug Fianarantsoa-Côte Est, Pangalanes-Kanal, Strand und Einbäume an der Südostküste.'
 favourite: false
-photo_note: "Echtes Foto folgt: der FCE-Zug am Bahnhof"
+photo_note: 'Echtes Foto folgt: der FCE-Zug am Bahnhof'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Der Osten"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Manakara zum besten Preis"
-verdict: "Eine Küstenstadt im Südosten, Endstation der Bahn, die von Fianarantsoa herunterkommt. Die Zugfahrt dauert einen Tag oder länger, durch 48 Tunnel, Wälder und Dörfer. Vor Ort erkunden Sie im Einbaum den Süden des Pangalanes-Kanals. Die Stadt liegt am Ende der RN12, abseits der großen Routen. Zwei Nächte geben Ihnen Zeit für den Kanal und eine Einbaumfahrt. Der Zug hat Manakara bekannt gemacht, aber prüfen Sie, ob er fährt, bevor Sie Ihre Reise darum planen."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Osten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Manakara zum besten Preis
+verdict: Eine Küstenstadt im Südosten, Endstation des Zuges aus Fianarantsoa, der einen Tag oder länger durch 48 Tunnel, Wälder und Dörfer fährt. Vor Ort erkundet man im Einbaum den Süden des Pangalanes-Kanals. Die Stadt liegt am Ende der RN12, abseits der großen Routen, und zwei Nächte reichen. Prüfen Sie, ob der Zug fährt, bevor Sie Ihre Reise darum herum planen.
 likes:
-- "Dorfleben aus dem Zugfenster"
-- "Einbaumfahrten auf dem Kanal"
+- Dorfleben aus dem Zugfenster
+- Einbaumfahrten auf dem Kanal
 dislikes:
-- "Ein langsamer, oft eingestellter Zug"
-- "Ein Meer, das zum Baden zu gefährlich ist"
+- Ein langsamer, oft eingestellter Zug
+- Ein Meer, das zum Baden zu gefährlich ist
 sights:
-- name: "Der FCE-Zug"
+- name: Der FCE-Zug
   must: true
-  text: "163 km Gleis, 48 Tunnel und 67 Brücken zwischen Fianarantsoa und Manakara. Die Fahrt dauert oft zehn Stunden oder mehr."
-- name: "Der Pangalanes-Kanal"
-  text: "Einbaumfahrten zwischen Fischerdörfern und Wäldern am Wasser."
-- name: "Die Strandpromenade"
-  text: "Ein langer, brandungsreicher Strand, schön zum Spazieren, nicht zum Schwimmen."
+  text: 163 km Gleis, 48 Tunnel und 67 Brücken zwischen Fianarantsoa und Manakara. Die Fahrt dauert oft zehn Stunden oder mehr.
+- name: Der Pangalanes-Kanal
+  text: Einbaumfahrten zwischen Fischerdörfern und Wäldern am Wasser.
+- name: Die Strandpromenade
+  text: Ein langer, von Wellen gepeitschter Strand zum Spazieren, nicht zum Schwimmen.
 tips:
-- kind: "bonplan"
-  text: "Fahren Sie von Fianarantsoa nach Manakara: So erleben Sie den schönsten Abschnitt bei Tageslicht."
-- kind: "avoid"
-  text: "Im Ozean baden: Die Strömungen sind stark, und es gibt Haie."
+- kind: bonplan
+  text: 'Fahren Sie von Fianarantsoa nach Manakara: So erleben Sie den schönsten Abschnitt bei Tageslicht.'
+- kind: avoid
+  text: 'Im Ozean baden: Die Strömungen sind stark, und es gibt Haie.'
 getting_there:
-- how: "Mit dem Zug ab Fianarantsoa"
-  text: "laut Plan dienstags und samstags, zurück mittwochs und sonntags. Fragen Sie vor Ort nach: Die Strecke steht oft still."
-- how: "Über die Straße"
-  text: "ab Ranomafana über die RN25, dann die RN12, mehrere Stunden Fahrt."
+- how: Mit dem Zug ab Fianarantsoa
+  text: 'laut Plan dienstags und samstags, zurück mittwochs und sonntags. Fragen Sie vor Ort nach: Die Strecke steht oft still.'
+- how: Über die Straße
+  text: ab Ranomafana über die RN25, dann die RN12, mehrere Stunden Fahrt.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "2 Nächte"
-- label: "Beste Reisezeit"
-  value: "September bis Dezember, trockener"
-- label: "Zug"
-  value: "Fahrzeiten vor Ort prüfen"
+- label: Aufenthaltsdauer
+  value: 2 Nächte
+- label: Beste Reisezeit
+  value: September bis Dezember, trockener
+- label: Zug
+  value: Fahrzeiten vor Ort prüfen
 related:
-- "destinations/fianarantsoa"
-- "destinations/canal-des-pangalanes"
+- destinations/fianarantsoa
+- destinations/canal-des-pangalanes
 faq:
-- q: "Fährt der FCE-Zug derzeit?"
-  a: "Die Strecke stand lange still, und der Staat kündigt einen Neustart an. Bitten Sie Ihre Agentur, das kurz vor der Abreise zu prüfen."
-- q: "Wie lange dauert die Fahrt?"
-  a: "Rechnen Sie mit mindestens zehn Stunden. Pannen können sie deutlich verlängern."
+- q: Fährt der FCE-Zug derzeit?
+  a: Die Strecke stand lange still, und der Staat kündigt einen Neustart an. Bitten Sie Ihre Agentur, das kurz vor der Abreise zu prüfen.
+- q: Wie lange dauert die Fahrt?
+  a: Rechnen Sie mit mindestens zehn Stunden für 163 km, 48 Tunnel und 67 Brücken. Pannen können die Fahrt stark verlängern. Nehmen Sie Wasser, Snacks und Geduld mit.
 sources:
-- name: "Lonely Planet: mit Madagaskars langsamem Zug unterwegs (Englisch)"
-  url: "https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train"
-- name: "L'Express de Madagascar: Der Zug beginnt seine Wiederbelebung (Oktober 2026, Französisch)"
-  url: "https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html"
+- name: 'Lonely Planet: mit Madagaskars langsamem Zug unterwegs (Englisch)'
+  url: https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train
+- name: 'L''Express de Madagascar: Der Zug beginnt seine Wiederbelebung (Oktober 2026, Französisch)'
+  url: https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html

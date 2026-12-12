@@ -1,59 +1,59 @@
-template: "destination"
-name: "Nosy Iranja"
-title: "Nosy Iranja: Schildkröteninsel und Sandbank | MadaTrust"
-description: "Praktischer Reiseführer zu Nosy Iranja: zwei Inselchen mit verbindender Sandbank, Meeresschildkröten, Bootsausflug ab Nosy Be."
+template: destination
+name: Nosy Iranja
+title: 'Nosy Iranja: Schildkröteninsel und Sandbank | MadaTrust'
+description: 'Praktischer Reiseführer zu Nosy Iranja: zwei Inselchen mit verbindender Sandbank, Meeresschildkröten, Bootsausflug ab Nosy Be.'
 favourite: false
-photo_note: "Echtes Foto folgt: die Sandbank von Nosy Iranja"
+photo_note: 'Echtes Foto folgt: die Sandbank von Nosy Iranja'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Der Norden"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Nosy Iranja zum besten Preis"
-verdict: "Zwei Inselchen südwestlich von Nosy Be, bei Ebbe durch eine fast 2 km lange Sandbank verbunden. Meeresschildkröten legen hier ihre Eier ab. Sie kommen für einen Tag mit dem Boot, laufen zwischen zwei Meeren und schwimmen in klarem Wasser. Die meisten Besucher kommen für einen Tag von Nosy Be, mit Mittagessen am Strand. In einer Lodge können Sie auf der Insel übernachten, in Ruhe, sobald die Boote abgefahren sind. Das Meer ist von Mai bis November am ruhigsten."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Nosy Iranja zum besten Preis
+verdict: 'Zwei Inselchen südwestlich von Nosy Be, bei Ebbe durch eine fast 2 km lange Sandbank verbunden, an der Meeresschildkröten ihre Eier ablegen. Die meisten Besucher kommen per Boot als Tagesausflug von Nosy Be: ein Spaziergang zwischen zwei Meeren, Baden in sehr klarem Wasser, Mittagessen am Strand. In einer Lodge kann man auf der Insel übernachten, die ruhig wird, sobald die Boote fort sind. Am ruhigsten ist das Meer von Mai bis November.'
 likes:
-- "Der Spaziergang über die Sandbank bei Ebbe"
-- "Klares Wasser zum Schwimmen und Schnorcheln"
+- Der Spaziergang über die Sandbank bei Ebbe
+- Klares Wasser zum Schwimmen und Schnorcheln
 dislikes:
-- "Ein langer Tag mit viel Bootsfahrt"
-- "Betrieb zu Spitzenzeiten in der Hochsaison"
+- Ein langer Tag mit viel Bootsfahrt
+- Betrieb zu Spitzenzeiten in der Hochsaison
 sights:
-- name: "Die Sandbank"
+- name: Die Sandbank
   must: true
-  text: "Sie verbindet Nosy Iranja Be und Nosy Iranja Kely bei Ebbe. Achten Sie auf die steigende Flut."
-- name: "Das Dorf und der Leuchtturm"
-  text: "Ein Fischerdorf auf der großen Insel und ein alter Leuchtturm mit Blick über den Archipel."
-- name: "Die Schildkröten"
-  text: "Suppen- und Echte Karettschildkröten legen an den Stränden Eier. Halten Sie Abstand zu den Nestern."
+  text: Sie verbindet Nosy Iranja Be und Nosy Iranja Kely bei Ebbe. Achten Sie auf die steigende Flut.
+- name: Das Dorf und der Leuchtturm
+  text: Ein Fischerdorf auf der großen Insel und ein alter Leuchtturm mit Blick über den Archipel.
+- name: Die Schildkröten
+  text: Suppen- und Echte Karettschildkröten legen an den Stränden Eier. Halten Sie Abstand zu den Nestern.
 tips:
-- kind: "bonplan"
-  text: "Wählen Sie einen Tag, an dem die Ebbe mittags liegt: Dann genießen Sie die Sandbank in Ruhe."
-- kind: "avoid"
-  text: "In ein überladenes Boot ohne Schwimmwesten steigen oder bei rauer See fahren."
+- kind: bonplan
+  text: 'Wählen Sie einen Tag, an dem die Ebbe mittags liegt: Dann genießen Sie die Sandbank in Ruhe.'
+- kind: avoid
+  text: In ein überladenes Boot ohne Schwimmwesten steigen oder bei rauer See fahren.
 getting_there:
-- how: "Ab Nosy Be"
-  text: "im Schnellboot ab Ambatoloaka oder Hell-Ville, 1 bis 1,5 Stunden."
-- how: "Formel"
-  text: "Tagesausflug oder eine Nacht in der Lodge auf der Insel."
+- how: Ab Nosy Be
+  text: im Schnellboot ab Ambatoloaka oder Hell-Ville, 1 bis 1,5 Stunden.
+- how: Formel
+  text: Tagesausflug oder eine Nacht in der Lodge auf der Insel.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "Ein Tag, oder 1 Nacht"
-- label: "Beste Reisezeit"
-  value: "Mai bis Oktober"
-- label: "Ausflug"
-  value: "Richtwert-Spanne: 50 bis 200 € pro Person je nach Boot"
+- label: Aufenthaltsdauer
+  value: Ein Tag, oder 1 Nacht
+- label: Beste Reisezeit
+  value: Mai bis Oktober
+- label: Ausflug
+  value: 'Richtwert-Spanne: 50 bis 200 € pro Person je nach Boot'
 related:
-- "destinations/nosy-be"
+- destinations/nosy-be
 faq:
-- q: "Kann ich auf Nosy Iranja übernachten?"
-  a: "Ja, auf der Insel gibt es eine Lodge. Die meisten Besucher kommen für einen Tag von Nosy Be."
-- q: "Sehe ich Schildkröten bei der Eiablage?"
-  a: "Manchmal, abends in der Legezeit. Bei einem Tagesausflug ist das selten."
+- q: Kann ich auf Nosy Iranja übernachten?
+  a: Ja, auf der Insel gibt es eine Lodge. Abends, wenn die Tagesboote abgefahren sind, ist es ruhig.
+- q: Sehe ich Schildkröten bei der Eiablage?
+  a: Manchmal, abends in der Legezeit. Bei einem Tagesausflug ist das selten.
 sources:
-- name: "Routard: Insel Nosy Iranja (Französisch)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja"
-- name: "FairMoove: Nosy Iranja, Dauer und Preis (Französisch)"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja"
+- name: 'Routard: Insel Nosy Iranja (Französisch)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja
+- name: 'FairMoove: Nosy Iranja, Dauer und Preis (Französisch)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja

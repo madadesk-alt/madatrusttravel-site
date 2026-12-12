@@ -1,61 +1,61 @@
-template: "destination"
-name: "Pangalanes-Kanal"
-title: "Pangalanes-Kanal: Seen, Einbäume und das Palmarium | MadaTrust"
-description: "Praktischer Reiseführer für den Pangalanes-Kanal: Bootsfahrten südlich von Tamatave, das Palmarium-Reservat, Fischerdörfer, Anreise über Manambato."
+template: destination
+name: Pangalanes-Kanal
+title: 'Pangalanes-Kanal: Seen, Einbäume und das Palmarium | MadaTrust'
+description: 'Praktischer Reiseführer für den Pangalanes-Kanal: Bootsfahrten südlich von Tamatave, das Palmarium-Reservat, Fischerdörfer, Anreise über Manambato.'
 favourite: false
-photo_note: "Echtes Foto folgt: Einbaum auf dem Pangalanes-Kanal"
+photo_note: 'Echtes Foto folgt: Einbaum auf dem Pangalanes-Kanal'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Der Osten"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Die Pangalanes zum besten Preis"
-verdict: "Eine Kette aus Seen, Lagunen und Flüssen, durch Kanäle verbunden, entlang der Ostküste südlich von Tamatave. Sie fahren mit dem Boot zwischen Fischerdörfern und Seestränden. Eine ruhige Pause, leicht im Anschluss an Andasibe einzuplanen. Planen Sie ein bis zwei Nächte in einer Lodge am See ein, die Sie nur per Boot erreichen. Hier geht es um Ruhe, nicht um Action: Baden in den Seen, Einbaum, Lesen. Meiden Sie das Meer, das an dieser Küste oft gefährlich ist."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Osten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Die Pangalanes zum besten Preis
+verdict: Eine Kette aus Seen, Lagunen und Flüssen, durch Kanäle verbunden, entlang der Ostküste südlich von Tamatave. Man fährt mit dem Boot zwischen Fischerdörfern und Seestränden. Nach Andasibe ist das eine leicht einzuplanende Pause. Rechnen Sie ein oder zwei Nächte in einer Lodge am See, die nur per Boot erreichbar ist, zum Baden, für Einbaumfahrten oder zum Lesen. Meiden Sie das Meer, das an dieser Küste oft gefährlich ist.
 likes:
-- "Die Lemuren des Palmarium am Wasser"
-- "Der Alltag der Fischer vom Boot aus"
+- Die Lemuren des Palmarium am Wasser
+- Der Alltag der Fischer vom Boot aus
 dislikes:
-- "Häufiger Regen an der Ostküste"
-- "Eine Nacht reicht nicht: Planen Sie zwei ein"
+- Häufiger Regen an der Ostküste
+- 'Eine Nacht reicht nicht: Planen Sie zwei ein'
 sights:
-- name: "Das Palmarium (Ankanin'ny Nofy)"
+- name: Das Palmarium (Ankanin'ny Nofy)
   must: true
-  text: "Privatreservat am Ampitabe-See. An Besucher gewöhnte Lemuren leben dort frei zwischen Palmen, Orchideen und fleischfressenden Pflanzen."
-- name: "Bootsfahrt auf dem Kanal"
+  text: Privatreservat am Ampitabe-See. An Besucher gewöhnte Lemuren leben dort frei zwischen Palmen, Orchideen und fleischfressenden Pflanzen.
+- name: Bootsfahrt auf dem Kanal
   must: true
-  text: "Die Fahrt gehört zum Erlebnis: Einbäume, Fischernetze, Dörfer und Wald an den Ufern."
-- name: "Rasoabe- und Ampitabe-See"
-  text: "Große Seen mit Sandstränden zwischen Ozean und Wald, zum Baden und Ausruhen."
+  text: 'Die Fahrt gehört zum Erlebnis: Einbäume, Fischernetze, Dörfer und Wald an den Ufern.'
+- name: Rasoabe- und Ampitabe-See
+  text: Große Seen mit Sandstränden zwischen Ozean und Wald, zum Baden und Ausruhen.
 tips:
-- kind: "bonplan"
-  text: "Kombinieren Sie Andasibe und die Pangalanes: Die RN2 verbindet beide."
-- kind: "avoid"
-  text: "Spät in Manambato ankommen: Das letzte Boot zu den Hotels fährt oft vor Einbruch der Dunkelheit."
+- kind: bonplan
+  text: 'Kombinieren Sie Andasibe und die Pangalanes: Die RN2 verbindet beide.'
+- kind: avoid
+  text: 'Spät in Manambato ankommen: Das letzte Boot zu den Hotels fährt oft vor Einbruch der Dunkelheit.'
 getting_there:
-- how: "Von Andasibe oder Tamatave"
-  text: "auf der Straße bis zum Dorf Manambato, dann etwa eine Stunde mit dem Boot zu den Hotels am Ampitabe-See."
-- how: "Von Tamatave"
-  text: "Boote fahren auch vom Flusshafen der Stadt ab. Das Palmarium liegt etwa 60 km weiter südlich."
+- how: Von Andasibe oder Tamatave
+  text: auf der Straße bis zum Dorf Manambato, dann etwa eine Stunde mit dem Boot zu den Hotels am Ampitabe-See.
+- how: Von Tamatave
+  text: Boote fahren auch vom Flusshafen der Stadt ab. Das Palmarium liegt etwa 60 km weiter südlich.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "2 Nächte"
-- label: "Beste Reisezeit"
-  value: "April bis November, außerhalb starker Regenfälle"
-- label: "Anreise"
-  value: "Letzte Etappe nur per Boot"
+- label: Aufenthaltsdauer
+  value: 2 Nächte
+- label: Beste Reisezeit
+  value: April bis November, außerhalb starker Regenfälle
+- label: Anreise
+  value: Letzte Etappe nur per Boot
 related:
-- "destinations/andasibe"
-- "destinations/sainte-marie"
+- destinations/andasibe
+- destinations/sainte-marie
 faq:
-- q: "Ist das Palmarium ein Zoo?"
-  a: "Nein. Es ist ein Privatreservat, in dem sich die Lemuren frei bewegen. Manche sind sehr an Besucher gewöhnt."
-- q: "Muss ich das Boot reservieren?"
-  a: "Ja. Hotels und Agenturen organisieren den Transfer ab Manambato oder Tamatave."
+- q: Ist das Palmarium ein Zoo?
+  a: Nein. Es ist ein Privatreservat, in dem sich die Lemuren frei bewegen. Manche sind sehr an Besucher gewöhnt.
+- q: Muss ich das Boot reservieren?
+  a: Ja. Hotels und Agenturen organisieren den Transfer ab Manambato oder Tamatave.
 sources:
-- name: "Routard: Le Palmarium (Ankanin'ny Nofy)"
-  url: "https://www.routard.com/guide_voyage_lieu/8951-le_palmarium_(ankanin_ny_nofy).htm"
-- name: "Fairmoove: der Pangalanes-Kanal"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/est-mada/canal-pangalanes"
+- name: 'Routard: Le Palmarium (Ankanin''ny Nofy)'
+  url: https://www.routard.com/guide_voyage_lieu/8951-le_palmarium_(ankanin_ny_nofy).htm
+- name: 'Fairmoove: der Pangalanes-Kanal'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/est-mada/canal-pangalanes

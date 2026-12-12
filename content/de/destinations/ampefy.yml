@@ -1,60 +1,60 @@
-template: "destination"
-name: "Ampefy und der Itasy-See"
-title: "Ampefy und der Itasy-See: Lily-Wasserfälle und Geysire"
-description: "Praktischer Reiseführer zu Ampefy: Itasy-See, Lily-Wasserfälle, Geysire von Analavory, Wanderungen an Vulkanen, rund 120 km westlich von Antananarivo."
+template: destination
+name: Ampefy und der Itasy-See
+title: 'Ampefy und der Itasy-See: Lily-Wasserfälle und Geysire'
+description: 'Praktischer Reiseführer zu Ampefy: Itasy-See, Lily-Wasserfälle, Geysire von Analavory, Wanderungen an Vulkanen, rund 120 km westlich von Antananarivo.'
 favourite: false
-photo_note: "Echtes Foto folgt: der Itasy-See von Ampefy aus"
+photo_note: 'Echtes Foto folgt: der Itasy-See von Ampefy aus'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Das Hochland"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Ampefy zum besten Preis"
-verdict: "Ein Städtchen am Ufer des Itasy-Sees, rund 120 km westlich von Tana. Die Vulkanlandschaft bietet Wasserfälle, Geysire und leichte Wege. Ideal für eine oder zwei Nächte Pause oder als Etappe auf dem Weg nach Miandrivazo. Ampefy ist bei den Leuten aus Tana beliebt, die am Wochenende kommen. Unter der Woche finden Sie Ruhe und weniger volle Hotels. Die Wege sind leicht und familientauglich."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Das Hochland
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Ampefy zum besten Preis
+verdict: Eine kleine Stadt am Itasy-See, etwa 120 km westlich von Tana. Rundherum eine Vulkanlandschaft mit Wasserfällen, Geysiren und leichten, familientauglichen Wegen. Man kommt für ein oder zwei Tage oder hält auf dem Weg nach Miandrivazo. Die Leute aus Tana verbringen hier das Wochenende; unter der Woche ist es ruhiger und die Hotels sind weniger voll.
 likes:
-- "Die Lily-Wasserfälle, zu Fuß vom Dorf aus"
-- "Die Ruhe am See nach dem Trubel in Tana"
+- Die Lily-Wasserfälle, zu Fuß vom Dorf aus
+- Die Ruhe am See nach dem Trubel in Tana
 dislikes:
-- "Nach zwei Tagen gibt es wenig zu tun"
-- "Volle Wochenenden, wenn die Leute aus Tana kommen"
+- Nach zwei Tagen gibt es wenig zu tun
+- Volle Wochenenden, wenn die Leute aus Tana kommen
 sights:
-- name: "Die Lily-Wasserfälle"
+- name: Die Lily-Wasserfälle
   must: true
-  text: "Zwei über zwanzig Meter hohe Fälle am Fluss Lily. Ein Pfad führt durch Reisfelder und Dörfer dorthin."
-- name: "Die Geysire von Analavory"
-  text: "Kalte Quellen sprudeln zwischen orangefarbenen Mineralkuppeln. Ein Stopp auf dem Weg von Tana."
-- name: "Der Itasy-See und die Marieninsel"
-  text: "Einbaumfahrt auf dem See, dann der Blick vom Marienhügel."
+  text: Zwei über zwanzig Meter hohe Fälle am Fluss Lily. Ein Pfad führt durch Reisfelder und Dörfer dorthin.
+- name: Die Geysire von Analavory
+  text: Kalte Quellen sprudeln zwischen orangefarbenen Mineralkuppeln. Ein Stopp auf dem Weg von Tana.
+- name: Der Itasy-See und die Marieninsel
+  text: Einbaumfahrt auf dem See, dann der Blick vom Marienhügel.
 tips:
-- kind: "bonplan"
-  text: "Kommen Sie unter der Woche: Dann haben Sie Wege und See fast für sich."
-- kind: "avoid"
-  text: "Nachts nach Tana zurückfahren: Brechen Sie vor dem späten Nachmittag auf."
+- kind: bonplan
+  text: 'Kommen Sie unter der Woche: Dann haben Sie Wege und See fast für sich.'
+- kind: avoid
+  text: 'Nachts nach Tana zurückfahren: Brechen Sie vor dem späten Nachmittag auf.'
 getting_there:
-- how: "Ab Antananarivo"
-  text: "über die RN1 nach Westen, rund 120 km und 2,5 bis 3 Stunden Fahrt."
-- how: "Richtung Westen"
-  text: "Ampefy liegt an der Straße nach Tsiroanomandidy und eignet sich als Etappe Richtung Miandrivazo."
+- how: Ab Antananarivo
+  text: über die RN1 nach Westen, rund 120 km und 2,5 bis 3 Stunden Fahrt.
+- how: Richtung Westen
+  text: Ampefy liegt an der Straße nach Tsiroanomandidy und eignet sich als Etappe Richtung Miandrivazo.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "1 bis 2 Nächte"
-- label: "Beste Reisezeit"
-  value: "Ganzjährig, trockener von April bis Oktober"
-- label: "Höhe"
-  value: "Rund 1.200 m"
+- label: Aufenthaltsdauer
+  value: 1 bis 2 Nächte
+- label: Beste Reisezeit
+  value: Ganzjährig, trockener von April bis Oktober
+- label: Höhe
+  value: Rund 1.200 m
 related:
-- "destinations/antananarivo"
-- "destinations/antsirabe"
+- destinations/antananarivo
+- destinations/antsirabe
 faq:
-- q: "Schaffe ich Ampefy als Tagesausflug ab Tana?"
-  a: "Ja, aber Sie sitzen fünf bis sechs Stunden im Auto. Eine Nacht am See macht den Besuch viel angenehmer."
-- q: "Sind die Geysire heiß?"
-  a: "Nein, aus ihnen sprudelt kaltes, kohlensäurehaltiges Wasser. Die Mineralablagerungen geben ihnen die Farben."
+- q: Schaffe ich Ampefy als Tagesausflug ab Tana?
+  a: Ja, aber Sie sind hin und zurück fünf bis sechs Stunden unterwegs. Mit einer Nacht am See sehen Sie Wasserfälle und Geysire und machen ohne Eile eine Einbaumfahrt.
+- q: Sind die Geysire heiß?
+  a: Nein, aus ihnen sprudelt kaltes, kohlensäurehaltiges Wasser. Die Mineralablagerungen geben ihnen die Farben.
 sources:
-- name: "Routard: Ampefy, Lily-Wasserfälle und Geysire (Französisch)"
-  url: "https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm"
-- name: "Wikipedia: Region Itasy (See, Wasserfälle, Geysire, Englisch)"
-  url: "https://en.wikipedia.org/wiki/Itasy_Region"
+- name: 'Routard: Ampefy, Lily-Wasserfälle und Geysire (Französisch)'
+  url: https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm
+- name: 'Wikipedia: Region Itasy (See, Wasserfälle, Geysire, Englisch)'
+  url: https://en.wikipedia.org/wiki/Itasy_Region
