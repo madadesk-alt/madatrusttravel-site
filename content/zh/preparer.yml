@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "九十篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "九十一篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -48,6 +48,9 @@ items:
 - name: "安全"
   page: preparer/securite
   text: "在城市、公路和敏感地区需要采取的预防措施。"
+- name: "毒品与法律"
+  page: preparer/drogue-loi
+  text: "大麻、硬性毒品、阿拉伯茶、药品：法律规定与刑罚。"
 - name: "行李清单"
   page: preparer/valise
   text: "衣物、药品、装备和证件：一份不遗漏的清单。"
