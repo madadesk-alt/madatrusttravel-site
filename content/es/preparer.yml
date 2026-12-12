@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ochenta y cinco guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Ochenta y seis guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -264,3 +264,6 @@ items:
 - name: "Días festivos y horarios"
   page: preparer/jours-feries
   text: "El 26 de junio, los festivos y los horarios de bancos y tiendas."
+- name: "Seguro de viaje"
+  page: preparer/assurance-voyage
+  text: "Lo que debe cubrir: atención, evacuación, actividades."
