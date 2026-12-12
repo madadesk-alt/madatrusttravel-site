@@ -1,62 +1,68 @@
-template: "destination"
-name: "Ankarana"
-title: "Ankarana-Nationalpark: Tsingy, Höhlen und Lemuren | MadaTrust"
-description: "Praktischer Reiseführer für Ankarana: Tsingy, Hängebrücken, Höhlen, Lemuren, beste Reisezeit und Anfahrt von Diego-Suarez über die RN6."
+template: destination
+name: Ankarana
+title: 'Ankarana-Nationalpark: Tsingy, Höhlen und Lemuren | MadaTrust'
+description: 'Praktischer Reiseführer für Ankarana: Tsingy, Hängebrücken, Höhlen, Lemuren, beste Reisezeit und Anfahrt von Diego-Suarez über die RN6.'
 favourite: false
-photo_note: "Echtes Foto folgt: graue Tsingy von Ankarana"
+photo_note: 'Echtes Foto folgt: graue Tsingy von Ankarana'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Der Norden"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Ankarana zum besten Preis"
-verdict: "Ein Kalkmassiv im Norden, zwei bis drei Autostunden von Diego-Suarez. Sie wandern zwischen grauen Tsingy, Höhlen und Trockenwald und haben gute Chancen, Lemuren zu begegnen. Die Tsingy von Ankarana sind leichter zu erreichen als die von Bemaraha, die RN6 führt bis hin. Planen Sie mindestens einen ganzen Tag ein, zwei, wenn Sie Höhlen und Tsingy sehen wollen. Die Lodges in Mahamasina am Osteingang ersparen Ihnen die Fahrt am Morgen. Der Park lässt sich gut mit Diego-Suarez und der Straße nach Nosy Be verbinden."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Ankarana zum besten Preis
+verdict: Ein Kalkmassiv im Norden, zwei bis drei Autostunden von Diego-Suarez. Sie wandern zwischen grauen Tsingy, Höhlen und Trockenwald und haben gute Chancen, Lemuren zu begegnen. Die Tsingy von Ankarana sind leichter zu erreichen als die von Bemaraha, die RN6 führt bis hin. Planen Sie mindestens einen ganzen Tag ein, zwei, wenn Sie Höhlen und Tsingy sehen wollen. Die Lodges in Mahamasina am Osteingang ersparen Ihnen die Fahrt am Morgen. Der Park lässt sich gut mit Diego-Suarez und der Straße nach Nosy Be verbinden.
 likes:
-- "Die Hängebrücken über den Tsingy"
-- "Lemuren im Trockenwald"
-- "Eine asphaltierte Straße ab Diego"
+- Die Hängebrücken über den Tsingy
+- Lemuren im Trockenwald
+- Eine asphaltierte Straße ab Diego
 dislikes:
-- "Die Hitze im März und April"
-- "Teile des Parks sind in der Regenzeit gesperrt"
+- Die Hitze im März und April
+- Teile des Parks sind in der Regenzeit gesperrt
 sights:
-- name: "Die Tsingy und die Hängebrücken"
+- name: Die Tsingy und die Hängebrücken
   must: true
-  text: "Graue Kalknadeln, Stege und Aussichtspunkte über das Massiv. Rechnen Sie mit einem halben Tag mit Führer."
-- name: "Die Höhlen"
-  text: "Das Massiv birgt ein großes Netz aus Höhlen und unterirdischen Flüssen. Einige sind den Antakarana heilig: Folgen Sie den Hinweisen Ihres Führers."
-- name: "Der Trockenwald"
+  text: Graue Kalknadeln, Stege und Aussichtspunkte über das Massiv. Rechnen Sie mit einem halben Tag mit Führer.
+- name: Die Höhlen
+  text: 'Das Massiv birgt ein großes Netz aus Höhlen und unterirdischen Flüssen. Einige sind den Antakarana heilig: Folgen Sie den Hinweisen Ihres Führers.'
+- name: Der Trockenwald
   must: true
-  text: "Kronenmakis, Chamäleons und Vögel an den Wegen, die zu den Tsingy führen."
+  text: Kronenmakis, Chamäleons und Vögel an den Wegen, die zu den Tsingy führen.
 tips:
-- kind: "bonplan"
-  text: "Übernachten Sie beim Eingang Mahamasina, um früh vor der Hitze aufzubrechen."
-- kind: "avoid"
-  text: "In der Regenzeit kommen, ohne zu prüfen, welche Wege offen sind."
+- kind: bonplan
+  text: Übernachten Sie beim Eingang Mahamasina, um früh vor der Hitze aufzubrechen.
+- kind: avoid
+  text: In der Regenzeit kommen, ohne zu prüfen, welche Wege offen sind.
 getting_there:
-- how: "Von Diego-Suarez"
-  text: "über die RN6 nach Süden. Etwa 108 km und 2 bis 3 Stunden bis zum Eingang Mahamasina."
-- how: "Von Ambilobe"
-  text: "etwa 30 km nach Norden über die RN6."
+- how: Von Diego-Suarez
+  text: über die RN6 nach Süden. Etwa 108 km und 2 bis 3 Stunden bis zum Eingang Mahamasina.
+- how: Von Ambilobe
+  text: etwa 30 km nach Norden über die RN6.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "1 bis 2 Nächte"
-- label: "Beste Reisezeit"
-  value: "Ende April bis November (Trockenzeit)"
-- label: "Führer"
-  value: "Im Park Pflicht"
+- label: Aufenthaltsdauer
+  value: 1 bis 2 Nächte
+- label: Beste Reisezeit
+  value: Ende April bis November (Trockenzeit)
+- label: Führer
+  value: Im Park Pflicht
 related:
-- "destinations/diego-suarez"
-- "destinations/tsingy-de-bemaraha"
+- destinations/diego-suarez
+- destinations/tsingy-de-bemaraha
 faq:
-- q: "Lässt sich Ankarana als Tagesausflug von Diego besuchen?"
-  a: "Ja, aber Sie verbringen hin und zurück 4 bis 6 Stunden auf der Straße. Mit einer Nacht in Mahamasina bleibt Zeit für zwei Rundwege."
-- q: "Ankarana oder Tsingy de Bemaraha?"
-  a: "Ankarana erreichen Sie auf asphaltierter Straße und können es mit Diego und Nosy Be kombinieren. Die Großen Tsingy von Bemaraha sind höher und eindrucksvoller, verlangen aber lange Pisten und sind nur in der Trockenzeit zugänglich."
+- q: Lässt sich Ankarana als Tagesausflug von Diego besuchen?
+  a: Ja, aber Sie verbringen hin und zurück 4 bis 6 Stunden auf der Straße. Mit einer Nacht in Mahamasina bleibt Zeit für zwei Rundwege.
+- q: Ankarana oder Tsingy de Bemaraha?
+  a: Ankarana erreichen Sie auf asphaltierter Straße und können es mit Diego und Nosy Be kombinieren. Die Großen Tsingy von Bemaraha sind höher und eindrucksvoller, verlangen aber lange Pisten und sind nur in der Trockenzeit zugänglich.
+- q: Wie viel Zeit sollte man einplanen?
+  a: Mindestens einen ganzen Tag, zwei für Tsingy und Höhlen zusammen. Der Tsingy-Rundweg allein dauert mit Führer einen halben Tag.
+- q: Kann man die Höhlen besichtigen?
+  a: 'Ja, mit dem Führer. Manche Höhlen sind den Antakarana heilig: Folgen Sie seinen Anweisungen und respektieren Sie die örtlichen Fady.'
+- q: Wann fährt man ins Ankarana?
+  a: 'Von Ende April bis November, in der Trockenzeit. In der Regenzeit schließen einige Rundwege: Prüfen Sie vor der Abfahrt, welche offen sind.'
 sources:
-- name: "WildMadagascar: Ankarana (Entfernung, Reisezeit)"
-  url: "https://www.wildmadagascar.org/conservation/parks/Ankarana.html"
-- name: "Wikipedia: Ankarana Special Reserve (Eingang Mahamasina, RN6)"
-  url: "https://en.wikipedia.org/wiki/Ankarana_Reserve"
+- name: 'WildMadagascar: Ankarana (Entfernung, Reisezeit)'
+  url: https://www.wildmadagascar.org/conservation/parks/Ankarana.html
+- name: 'Wikipedia: Ankarana Special Reserve (Eingang Mahamasina, RN6)'
+  url: https://en.wikipedia.org/wiki/Ankarana_Reserve

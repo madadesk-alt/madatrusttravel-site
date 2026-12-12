@@ -1,61 +1,67 @@
-template: "destination"
-name: "Ambositra und das Zafimaniry-Land"
-title: "Ambositra und die Zafimaniry-Dörfer: Holzschnitzkunst | MadaTrust"
-description: "Praktischer Reiseführer zu Ambositra: Intarsienwerkstätten, Holzhandwerk der Zafimaniry auf der UNESCO-Liste, Trekking nach Antoetra und in die Dörfer."
+template: destination
+name: Ambositra und das Zafimaniry-Land
+title: 'Ambositra und die Zafimaniry-Dörfer: Holzschnitzkunst | MadaTrust'
+description: 'Praktischer Reiseführer zu Ambositra: Intarsienwerkstätten, Holzhandwerk der Zafimaniry auf der UNESCO-Liste, Trekking nach Antoetra und in die Dörfer.'
 favourite: false
-photo_note: "Echtes Foto folgt: geschnitztes Zafimaniry-Haus"
+photo_note: 'Echtes Foto folgt: geschnitztes Zafimaniry-Haus'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Das Hochland"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Ambositra zum besten Preis"
-verdict: "An der RN7, rund 90 km südlich von Antsirabe, liegt Ambositra, Madagaskars Hauptstadt der Holzbearbeitung. Intarsienwerkstätten säumen die Straße. Rund vierzig Kilometer entfernt bewahren die Zafimaniry-Dörfer Häuser, die ohne Nägel gebaut sind. Die UNESCO hat dieses Handwerk anerkannt. Die meisten Reisenden halten hier eine Stunde zwischen Antsirabe und Ranomafana. Wenn Sie gern wandern und Dorfbewohner kennenlernen, nehmen Sie sich zwei oder drei Tage für das Zafimaniry-Land. Die Nächte sind kühl, und Sie übernachten bei Familien."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Das Hochland
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Ambositra zum besten Preis
+verdict: An der RN7, rund 90 km südlich von Antsirabe, liegt Ambositra, Madagaskars Hauptstadt der Holzbearbeitung. Intarsienwerkstätten säumen die Straße. Rund vierzig Kilometer entfernt bewahren die Zafimaniry-Dörfer Häuser, die ohne Nägel gebaut sind. Die UNESCO hat dieses Handwerk anerkannt. Die meisten Reisenden halten hier eine Stunde zwischen Antsirabe und Ranomafana. Wenn Sie gern wandern und Dorfbewohner kennenlernen, nehmen Sie sich zwei oder drei Tage für das Zafimaniry-Land. Die Nächte sind kühl, und Sie übernachten bei Familien.
 likes:
-- "Werkstätten, in denen Sie den Handwerkern zusehen"
-- "Das Trekking durch die Zafimaniry-Dörfer"
+- Werkstätten, in denen Sie den Handwerkern zusehen
+- Das Trekking durch die Zafimaniry-Dörfer
 dislikes:
-- "Viele Reisende halten hier nur eine Stunde"
-- "Eine schwierige Piste nach Antoetra in der Regenzeit"
+- Viele Reisende halten hier nur eine Stunde
+- Eine schwierige Piste nach Antoetra in der Regenzeit
 sights:
-- name: "Die Intarsienwerkstätten"
+- name: Die Intarsienwerkstätten
   must: true
-  text: "Kästchen, Bilder und Gegenstände aus Edelhölzern, vor Ihren Augen gefertigt, in den Werkstätten im Zentrum."
-- name: "Antoetra und die Zafimaniry-Dörfer"
+  text: Kästchen, Bilder und Gegenstände aus Edelhölzern, vor Ihren Augen gefertigt, in den Werkstätten im Zentrum.
+- name: Antoetra und die Zafimaniry-Dörfer
   must: true
-  text: "Antoetra ist das einzige Zafimaniry-Dorf, das Sie mit dem Auto erreichen. Von dort führen ein- oder mehrtägige Treks zu den Walddörfern."
-- name: "Die Oberstadt"
-  text: "Ein Hügel mit Blick auf die Stadt und die Reisfelder ringsum."
+  text: Antoetra ist das einzige Zafimaniry-Dorf, das Sie mit dem Auto erreichen. Von dort führen ein- oder mehrtägige Treks zu den Walddörfern.
+- name: Die Oberstadt
+  text: Ein Hügel mit Blick auf die Stadt und die Reisfelder ringsum.
 tips:
-- kind: "bonplan"
-  text: "Übernachten Sie bei einer Familie in einem Zafimaniry-Dorf: Dort verstehen Sie dieses Handwerk."
-- kind: "avoid"
-  text: "Palisander oder Ebenholz kaufen: Handel und Ausfuhr sind verboten."
+- kind: bonplan
+  text: 'Übernachten Sie bei einer Familie in einem Zafimaniry-Dorf: Dort verstehen Sie dieses Handwerk.'
+- kind: avoid
+  text: 'Palisander oder Ebenholz kaufen: Handel und Ausfuhr sind verboten.'
 getting_there:
-- how: "Ab Antsirabe"
-  text: "rund 90 km nach Süden über die RN7, 2 Stunden Fahrt."
-- how: "Nach Antoetra"
-  text: "rund 40 km südöstlich von Ambositra, teils auf Piste."
+- how: Ab Antsirabe
+  text: rund 90 km nach Süden über die RN7, 2 Stunden Fahrt.
+- how: Nach Antoetra
+  text: rund 40 km südöstlich von Ambositra, teils auf Piste.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "Ein Halt, oder 2 bis 3 Tage mit Trekking"
-- label: "Beste Reisezeit"
-  value: "April bis November"
-- label: "Höhe"
-  value: "Rund 1.300 m"
+- label: Aufenthaltsdauer
+  value: Ein Halt, oder 2 bis 3 Tage mit Trekking
+- label: Beste Reisezeit
+  value: April bis November
+- label: Höhe
+  value: Rund 1.300 m
 related:
-- "destinations/antsirabe"
-- "destinations/ranomafana"
+- destinations/antsirabe
+- destinations/ranomafana
 faq:
-- q: "Ist das Handwerk der Zafimaniry geschützt?"
-  a: "Ja. Die UNESCO hat es in die Liste des immateriellen Kulturerbes der Menschheit aufgenommen."
-- q: "Brauche ich einen Führer für die Dörfer?"
-  a: "Ja. Ein lokaler Führer organisiert den Trek, stellt Sie den Familien vor und hilft Ihnen, die Bräuche zu achten."
+- q: Ist das Handwerk der Zafimaniry geschützt?
+  a: Ja. Die UNESCO hat es in die Liste des immateriellen Kulturerbes der Menschheit aufgenommen.
+- q: Brauche ich einen Führer für die Dörfer?
+  a: Ja. Ein lokaler Führer organisiert den Trek, stellt Sie den Familien vor und hilft Ihnen, die Bräuche zu achten.
+- q: Wie viel Zeit sollte man einplanen?
+  a: Für die Intarsienwerkstätten reicht eine Stunde, wenn Sie auf der RN7 durchfahren. Für das Zafimaniry-Land nehmen Sie sich zwei oder drei Tage mit einer Nacht bei einer Familie. Erst dort versteht man dieses Handwerk wirklich.
+- q: Kann man Holzgegenstände kaufen?
+  a: 'Ja, und Sie sehen, wie sie vor Ihren Augen entstehen. Meiden Sie nur Rosenholz und Ebenholz: Handel und Ausfuhr sind verboten. Bewahren Sie die Rechnung für den Flughafen auf.'
+- q: Ist es kalt in Ambositra?
+  a: Die Nächte sind kühl, besonders in den Zafimaniry-Dörfern. Die Stadt liegt auf etwa 1.300 Metern. Nehmen Sie einen Fleece oder eine warme Jacke mit, auch in der Trockenzeit.
 sources:
-- name: "Wikipedia: Antoetra (42 km von Ambositra, Englisch)"
-  url: "https://en.wikipedia.org/wiki/Antoetra"
-- name: "Routard: Antoetra und die Zafimaniry-Dörfer (Französisch)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry/antoetra"
+- name: 'Wikipedia: Antoetra (42 km von Ambositra, Englisch)'
+  url: https://en.wikipedia.org/wiki/Antoetra
+- name: 'Routard: Antoetra und die Zafimaniry-Dörfer (Französisch)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry/antoetra

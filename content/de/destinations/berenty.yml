@@ -1,59 +1,65 @@
-template: "destination"
-name: "Berenty"
-title: "Reservat Berenty: Sifakas und Kattas im Süden | MadaTrust"
-description: "Praktischer Reiseführer zum Reservat Berenty: Larvensifakas, die über den Boden hüpfen, Kattas, Galeriewald und Dornenwald, Anfahrt ab Fort-Dauphin."
+template: destination
+name: Berenty
+title: 'Reservat Berenty: Sifakas und Kattas im Süden | MadaTrust'
+description: 'Praktischer Reiseführer zum Reservat Berenty: Larvensifakas, die über den Boden hüpfen, Kattas, Galeriewald und Dornenwald, Anfahrt ab Fort-Dauphin.'
 favourite: false
-photo_note: "Echtes Foto folgt: Larvensifaka in Berenty"
+photo_note: 'Echtes Foto folgt: Larvensifaka in Berenty'
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Reiseziele"
-  page: "destinations"
-- name: "Der Süden"
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-quote_title: "Berenty zum besten Preis"
-verdict: "Ein Privatreservat, 1936 am Fluss Mandrare westlich von Fort-Dauphin gegründet. Kattas und Larvensifakas sind an Besucher gewöhnt. Morgens überqueren die Sifakas die Lichtungen in seitlichen Sprüngen, als würden sie tanzen. Das Reservat empfängt seit Jahrzehnten Forscher aus aller Welt, und die Tiere sind sehr an Menschen gewöhnt. In einer Lodge können Sie vor Ort übernachten. Die Straße ab Fort-Dauphin führt durch Sisalfelder und Dornenwald."
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Süden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Berenty zum besten Preis
+verdict: Ein Privatreservat, 1936 am Fluss Mandrare westlich von Fort-Dauphin gegründet. Kattas und Larvensifakas sind an Besucher gewöhnt. Morgens überqueren die Sifakas die Lichtungen in seitlichen Sprüngen, als würden sie tanzen. Das Reservat empfängt seit Jahrzehnten Forscher aus aller Welt, und die Tiere sind sehr an Menschen gewöhnt. In einer Lodge können Sie vor Ort übernachten. Die Straße ab Fort-Dauphin führt durch Sisalfelder und Dornenwald.
 likes:
-- "Sifakas, die über den Boden „tanzen“"
-- "Kattas, die Sie leicht beobachten"
+- Sifakas, die über den Boden „tanzen“
+- Kattas, die Sie leicht beobachten
 dislikes:
-- "Eine lange, teils schlechte Straße ab Fort-Dauphin"
-- "Sisalfelder rund um das Reservat"
+- Eine lange, teils schlechte Straße ab Fort-Dauphin
+- Sisalfelder rund um das Reservat
 sights:
-- name: "Der Tamarinden-Galeriewald"
+- name: Der Tamarinden-Galeriewald
   must: true
-  text: "Entlang des Mandrare leben Kattas, Sifakas und Braune Makis im Wald."
-- name: "Der Dornenwald"
-  text: "Eine Parzelle mit Didiereaceen und Pflanzen des Südens, eine seltsame Landschaft."
-- name: "Die Nachtwanderung"
-  text: "Wieselmakis, Mausmakis und Chamäleons, mit einem Führer des Reservats."
+  text: Entlang des Mandrare leben Kattas, Sifakas und Braune Makis im Wald.
+- name: Der Dornenwald
+  text: Eine Parzelle mit Didiereaceen und Pflanzen des Südens, eine seltsame Landschaft.
+- name: Die Nachtwanderung
+  text: Wieselmakis, Mausmakis und Chamäleons, mit einem Führer des Reservats.
 tips:
-- kind: "bonplan"
-  text: "Beobachten Sie die Sifakas früh am Morgen: Dann queren sie die offenen Flächen."
-- kind: "avoid"
-  text: "Losfahren, ohne die Sicherheitshinweise zu prüfen: Für Teile der Region Anosy gibt es Warnungen, reisen Sie mit einer Agentur."
+- kind: bonplan
+  text: 'Beobachten Sie die Sifakas früh am Morgen: Dann queren sie die offenen Flächen.'
+- kind: avoid
+  text: 'Losfahren, ohne die Sicherheitshinweise zu prüfen: Für Teile der Region Anosy gibt es Warnungen, reisen Sie mit einer Agentur.'
 getting_there:
-- how: "Ab Fort-Dauphin"
-  text: "rund 90 km nach Westen, 3 bis 4 Stunden je nach Straßenzustand."
-- how: "Mit dem Flugzeug"
-  text: "Flug nach Fort-Dauphin ab Tana, dann die Straße."
+- how: Ab Fort-Dauphin
+  text: rund 90 km nach Westen, 3 bis 4 Stunden je nach Straßenzustand.
+- how: Mit dem Flugzeug
+  text: Flug nach Fort-Dauphin ab Tana, dann die Straße.
 facts:
-- label: "Aufenthaltsdauer"
-  value: "1 bis 2 Nächte"
-- label: "Beste Reisezeit"
-  value: "April bis November"
-- label: "Status"
-  value: "Privatreservat"
+- label: Aufenthaltsdauer
+  value: 1 bis 2 Nächte
+- label: Beste Reisezeit
+  value: April bis November
+- label: Status
+  value: Privatreservat
 related:
-- "destinations/fort-dauphin"
+- destinations/fort-dauphin
 faq:
-- q: "Berenty als Tagesausflug ab Fort-Dauphin?"
-  a: "Möglich, aber lang. Mit einer Nacht vor Ort erleben Sie die Nachtwanderung und die Beobachtung im Morgengrauen."
-- q: "Ist die Region sicher?"
-  a: "France Diplomatie rät wegen bewaffneter Banden von Teilen der Region Anosy ab. Die Fahrt nach Berenty läuft meist über eine Agentur: Prüfen Sie die aktuellen Hinweise vor der Abreise."
+- q: Berenty als Tagesausflug ab Fort-Dauphin?
+  a: Möglich, aber lang. Mit einer Nacht vor Ort erleben Sie die Nachtwanderung und die Beobachtung im Morgengrauen.
+- q: Ist die Region sicher?
+  a: 'France Diplomatie rät wegen bewaffneter Banden von Teilen der Region Anosy ab. Die Fahrt nach Berenty läuft meist über eine Agentur: Prüfen Sie die aktuellen Hinweise vor der Abreise.'
+- q: Welche Tiere sieht man in Berenty?
+  a: Kattas, Larvensifakas und Braune Makis, alle sehr an Besucher gewöhnt. Nachts sieht man mit einem Führer des Reservats Wieselmakis, Mausmakis und Chamäleons. Der nahe Dornwald ist eine verblüffende Landschaft.
+- q: Kann man vor Ort übernachten?
+  a: 'Ja, eine Lodge nimmt Gäste im Reservat auf. So erleben Sie am besten die Zeiten, in denen die Tiere am aktivsten sind: früh am Morgen und in der Dämmerung.'
+- q: Wann ist die beste Reisezeit?
+  a: Von April bis November. Die Straße ist besser befahrbar und die Hitze erträglich. Der Morgen bleibt die beste Zeit, um die Sifakas auf offenen Flächen zu beobachten.
 sources:
-- name: "Lonely Planet: Réserve Privée de Berenty (Englisch)"
-  url: "https://www.lonelyplanet.com/madagascar/attractions/reserve-privee-de-berenty/a/poi-sig/1436200/1331347"
-- name: "Routard: Amboasary, Berenty und Sicherheit (Französisch)"
-  url: "https://www.routard.com/guide_voyage_lieu/11016-amboasary.htm"
+- name: 'Lonely Planet: Réserve Privée de Berenty (Englisch)'
+  url: https://www.lonelyplanet.com/madagascar/attractions/reserve-privee-de-berenty/a/poi-sig/1436200/1331347
+- name: 'Routard: Amboasary, Berenty und Sicherheit (Französisch)'
+  url: https://www.routard.com/guide_voyage_lieu/11016-amboasary.htm
