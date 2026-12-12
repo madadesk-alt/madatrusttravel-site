@@ -1,0 +1,64 @@
+template: destination
+name: Katsepy
+title: 'Katsepy: el pueblo de pescadores frente a Mahajanga | MadaTrust'
+description: 'Guía práctica de Katsepy: travesía en transbordador desde Mahajanga, pueblo de pescadores, faro de 1901 y paseos por la costa, para media jornada o un día.'
+favourite: false
+photo_note: 'Foto real pendiente: el transbordador a Katsepy'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Noroeste
+verified_on: '[DATE]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Katsepy al mejor precio
+verdict: 'Un pueblo de pescadores en la desembocadura del Betsiboka, justo enfrente de Mahajanga, al otro lado de la bahía de Bombetoka. Se va sobre todo por la travesía, en transbordador o lancha, y para cambiar de aires tras la ciudad: playa, piraguas, vida del pueblo y un faro construido en 1901. También es el punto de partida de la pista hacia Soalala y los tsingy de Namoroka. Media jornada basta; un día entero si sube al faro.'
+likes:
+- La travesía de la bahía entre piraguas
+- La calma del pueblo tras el bullicio de Mahajanga
+dislikes:
+- Un solo trayecto de ida y vuelta en transbordador al día
+- Barcos a menudo llenos en vacaciones
+sights:
+- name: La travesía de la bahía de Bombetoka
+  must: true
+  text: En el transbordador de la mañana o en lancha rápida, una excursión en sí misma, con vistas a Mahajanga y a los dhows.
+- name: El pueblo de pescadores
+  text: Piraguas, redes secándose y pescado del día, para descubrir a pie.
+- name: El faro de Katsepy
+  text: Construido en 1901, se llega en vehículo desde el pueblo, por las vistas a la costa.
+tips:
+- kind: bonplan
+  text: Tome el transbordador de la mañana y deje la lancha para la vuelta si quiere regresar a su hora.
+- kind: avoid
+  text: Subir a un barco sin chaleco salvavidas. Pida uno antes de salir.
+getting_there:
+- how: Desde Mahajanga
+  text: en transbordador desde el muelle de Marolaka, salida hacia las 8 h, o en lancha rápida. Cuente una hora de travesía.
+- how: Hacia el sur
+  text: Katsepy es el inicio de la pista RN19 hacia Mitsinjo, Soalala y los tsingy de Namoroka.
+facts:
+- label: Cuánto tiempo
+  value: De media jornada a un día
+- label: Mejor época
+  value: De abril a noviembre
+- label: Para quién
+  value: Curiosos, familias, viajeros rumbo al sur
+related:
+- destinations/mahajanga
+- destinations/tsingy-de-namoroka
+- destinations/mahavavy-kinkony
+- preparer/bateaux-traversees
+faq:
+- q: ¿Cómo ir a Katsepy desde Mahajanga?
+  a: En transbordador, que sale hacia las 8 h del muelle de Marolaka y hace un trayecto de ida y vuelta al día, o en lancha rápida. La travesía dura alrededor de una hora.
+- q: ¿Se puede visitar Katsepy en un día?
+  a: Sí. Media jornada basta para el pueblo y la playa. Prevea el día entero si quiere ir hasta el faro.
+- q: ¿Es segura la travesía?
+  a: En 2025 las autoridades portuarias recordaron que el chaleco salvavidas es obligatorio. Exija uno y evite los barcos sobrecargados.
+sources:
+- name: 'Evaneos: Katsepy'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/91-katsepy/
+- name: 'L''Express de Madagascar: seguridad marítima hacia Katsepy (2025)'
+  url: https://www.lexpress.mg/2025/08/katsepy-rappel-des-mesures-de-securite.html

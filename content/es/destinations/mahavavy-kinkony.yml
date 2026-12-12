@@ -1,0 +1,66 @@
+template: destination
+name: Mahavavy-Kinkony
+title: 'Mahavavy-Kinkony: el lago Kinkony y sus aves | MadaTrust'
+description: 'Guía práctica del complejo Mahavavy-Kinkony: el lago Kinkony, segundo lago de Madagascar, aves acuáticas, delta, manglares y bosque seco alrededor de Mitsinjo, en el Noroeste.'
+favourite: false
+photo_note: 'Foto real pendiente: el lago Kinkony'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Noroeste
+verified_on: '[DATE]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Mahavavy-Kinkony al mejor precio
+verdict: Una gran área protegida de humedales al suroeste de Mahajanga, alrededor de la ciudad de Mitsinjo. Su corazón es el lago Kinkony, el segundo lago más grande de Madagascar después del Alaotra, sitio Ramsar. A su alrededor se extienden el delta del Mahavavy, la bahía de Marambitsy, manglares y el bosque de Tsiombikibo. Es ante todo un destino para apasionados de las aves, muy lejos de los circuitos clásicos. Los pueblos viven de la pesca, el arroz y el mar.
+likes:
+- Aves acuáticas en gran número
+- Una región casi nunca visitada
+dislikes:
+- Acceso por pistas largas
+- Muy pocos alojamientos turísticos
+sights:
+- name: El lago Kinkony
+  must: true
+  text: El segundo lago del país, bordeado de cañaverales que sirven de refugio a las aves acuáticas. También vive allí una tortuga de agua dulce endémica muy amenazada.
+- name: El delta del Mahavavy y los manglares
+  text: Canales, manglares y la bahía de Marambitsy, para descubrir en piragua con pescadores.
+- name: El bosque de Tsiombikibo
+  text: Un bosque seco en el centro del sitio, para los lémures y las aves forestales.
+tips:
+- kind: bonplan
+  text: 'Vaya con un guía ornitólogo o a través de la asociación que gestiona el sitio: saben dónde están las aves según la estación.'
+- kind: avoid
+  text: Llegar sin organización. Fuera de Mitsinjo casi no hay servicios.
+getting_there:
+- how: Desde Mahajanga
+  text: transbordador hasta Katsepy y luego la pista RN19 hacia Mitsinjo, la pequeña ciudad en el corazón del sitio.
+- how: En el lugar
+  text: desde Mitsinjo, dos pistas llevan al lago Kinkony, unas tres horas cada una.
+facts:
+- label: Cuántos días
+  value: De 2 a 4 días desde Mahajanga
+- label: Mejor época
+  value: La estación seca, de abril a noviembre
+- label: Para quién
+  value: Ornitólogos, viajeros fuera de los caminos trillados
+related:
+- destinations/katsepy
+- destinations/mahajanga
+- destinations/lac-alaotra
+- nature/oiseaux
+faq:
+- q: ¿Dónde está el lago Kinkony?
+  a: En la región de Boeny, al sur de la ciudad de Mitsinjo, en el noroeste de Madagascar. Es el segundo lago más grande del país.
+- q: ¿Qué es el complejo Mahavavy-Kinkony?
+  a: Un área protegida de humedales creada en 2015 y gestionada por la asociación Asity Madagascar. Reúne el lago Kinkony, el delta del Mahavavy, la bahía de Marambitsy y el bosque de Tsiombikibo.
+- q: ¿Es adecuado para principiantes?
+  a: Más bien para viajeros acostumbrados a las pistas y a un confort sencillo. Con guía y buena organización, la visita sigue siendo accesible.
+- q: ¿Cuál es la mejor estación?
+  a: La estación seca, cuando las pistas son practicables. Pregunte al guía la mejor época para las aves que quiere ver.
+sources:
+- name: 'Ramsar: el lago Kinkony'
+  url: https://rsis.ramsar.org/ris/2048
+- name: 'BirdLife International: humedales de Mahavavy-Kinkony'
+  url: https://datazone.birdlife.org/site/factsheet/mahavavy--kinkony-wetlands-npa-iba-madagascar/text
