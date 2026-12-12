@@ -1,0 +1,71 @@
+template: article
+name: 旅行保险
+title: 马达加斯加旅行保险:真正需要保障的内容
+description: 为什么去马达加斯加必须买旅行保险,保险应涵盖哪些内容(医疗、紧急转运、活动),以及出发前要检查的陷阱。
+kicker: 行前准备
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+intro: 在马达加斯加,大城市以外设备完善的医院很少,严重的健康问题往往要到别处治疗,比如留尼汪、毛里求斯或南非。医疗转运费用非常高。因此各国外交部都认为前往该国必须购买旅行保险。
+warning: 我们不销售保险,也不推荐任何保险公司。本指南帮助你提出正确的问题。
+facts_title: 要点
+facts:
+- label: 必须
+  value: 医疗费用与紧急医疗转运
+- label: 转运目的地
+  value: 留尼汪、毛里求斯、南非或欧洲
+- label: 需要核对
+  value: 保额上限、承保活动、停留时长
+- label: 随身携带
+  value: 保单号和救援电话
+sections:
+- heading: 为什么在这里必不可少
+  paragraphs:
+  - 塔那那利佛的诊所提供全国最完善的医疗。遇到重症,往往需要转运到留尼汪或毛里求斯,有时更远。没有保险,一架医疗专机就可能花费数万美元。
+  - 例如,比利时外交部认为必须购买对医疗和转运费用有足够保障的保险。
+- heading: 保单应涵盖的内容
+  paragraphs:
+  - '付款前请阅读条款。在马达加斯加最重要的几点:'
+  bullets:
+  - 当地医疗费用,保额要高
+  - 紧急医疗转运和送返回国
+  - 计划中的活动:潜水、徒步、风筝冲浪、摩托车
+  - 整个停留期间,两份保单之间不留空档
+  - 如有可能,包括行程取消和中断
+- heading: 信用卡附带保险还是单独投保?
+  paragraphs:
+  - 有些信用卡附带救援服务,但常常保额低、期限短,而且只有用该卡支付旅费时才有效。请致电银行,问清医疗和转运的具体金额。如果金额偏低,单独投保更稳妥。
+- heading: 在当地的正确做法
+  paragraphs:
+  - 出了问题,先打救援电话:由救援公司安排并支付转运费用。保留所有发票和处方以便报销。
+  bullets:
+  - 把救援电话存在手机里,也写在纸上
+  - 离线保存一份保单
+  - 把电话告诉你的司机导游
+  - 把常用药物放进急救包
+tips:
+- kind: bonplan
+  text: 签约前向保险公司问一个具体问题:"你们是否承保从马达加斯加偏远公园转运到留尼汪?"答案能说明很多问题。
+- kind: avoid
+  text: 只靠一张信用卡出发却不了解保额上限。用于紧急转运时,往往远远不够。
+faq:
+- q: 去马达加斯加必须买旅行保险吗?
+  a: 各国外交部认为必不可少,尤其是医疗和紧急转运。出发时也请核对签证条件。
+- q: 严重情况下会被转运到哪里?
+  a: 通常是留尼汪或毛里求斯,有时是南非或欧洲。由救援公司决定并安排转运。
+- q: 我的信用卡保险够用吗?
+  a: 有时够,但保额往往偏低,保障期限也有限。出发前请向银行问清具体金额。
+- q: 在当地遇到紧急情况怎么办?
+  a: 先拨打保单上的救援电话。他们会安排治疗和转运。保留所有发票和处方。
+sources:
+- name: 比利时外交部:马达加斯加的健康与卫生
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/sante-et-hygiene-madagascar
+- name: April International:马达加斯加的医疗保险
+  url: https://www.april-international.com/fr/destinations/afrique/lassurance-sante-a-madagascar
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/papiers-sur-soi
+- preparer/visa
