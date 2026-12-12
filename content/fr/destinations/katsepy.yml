@@ -1,0 +1,64 @@
+template: destination
+name: Katsepy
+title: 'Katsepy : le village de pêcheurs en face de Mahajanga | MadaTrust'
+description: 'Guide pratique de Katsepy : traversée en bac depuis Mahajanga, village de pêcheurs, phare de 1901 et balades sur la côte, à faire en une demi-journée ou une journée.'
+favourite: false
+photo_note: 'Photo réelle à fournir : le bac pour Katsepy'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord-Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Katsepy au meilleur prix
+verdict: 'Un village de pêcheurs posé à l''embouchure de la Betsiboka, juste en face de Mahajanga, de l''autre côté de la baie de Bombetoka. On y va surtout pour la traversée elle-même, en bac ou en vedette, et pour changer d''air après la ville : plage, pirogues, vie du village et phare construit en 1901. C''est aussi le point de départ de la piste vers Soalala et les tsingy de Namoroka. Une demi-journée suffit, une journée si vous montez au phare.'
+likes:
+- La traversée de la baie, au milieu des pirogues
+- Le calme du village après l'animation de Mahajanga
+dislikes:
+- Un seul aller-retour en bac par jour
+- Des bateaux souvent pleins en période de vacances
+sights:
+- name: La traversée de la baie de Bombetoka
+  must: true
+  text: En bac le matin ou en vedette rapide, une sortie en soi, avec la vue sur Mahajanga et les boutres.
+- name: Le village de pêcheurs
+  text: Pirogues, filets qui sèchent et poisson du jour, à découvrir à pied.
+- name: Le phare de Katsepy
+  text: Construit en 1901, à rejoindre en véhicule depuis le village, pour la vue sur la côte.
+tips:
+- kind: bonplan
+  text: Prenez le bac du matin et gardez la vedette pour le retour si vous voulez rentrer à l'heure qui vous arrange.
+- kind: avoid
+  text: Monter dans un bateau sans gilet de sauvetage. Demandez-en un avant le départ.
+getting_there:
+- how: Depuis Mahajanga
+  text: en bac depuis le quai de Marolaka, départ vers 8 h, ou en vedette rapide. Comptez environ une heure de traversée.
+- how: Vers le sud
+  text: Katsepy est le départ de la piste RN19 vers Mitsinjo, Soalala et les tsingy de Namoroka.
+facts:
+- label: Combien de temps
+  value: Une demi-journée à une journée
+- label: Meilleure période
+  value: D'avril à novembre
+- label: Pour qui
+  value: Curieux, familles, voyageurs en route vers le sud
+related:
+- destinations/mahajanga
+- destinations/tsingy-de-namoroka
+- destinations/mahavavy-kinkony
+- preparer/bateaux-traversees
+faq:
+- q: Comment aller à Katsepy depuis Mahajanga ?
+  a: En bac, qui part le matin vers 8 h du quai de Marolaka et fait un aller-retour par jour, ou en vedette rapide. La traversée prend environ une heure.
+- q: Peut-on faire Katsepy dans la journée ?
+  a: Oui. Une demi-journée suffit pour le village et la plage. Prévoyez la journée si vous voulez aller jusqu'au phare.
+- q: La traversée est-elle sûre ?
+  a: Les autorités portuaires ont rappelé en 2025 l'obligation de porter un gilet de sauvetage. Exigez-en un et évitez les bateaux surchargés.
+sources:
+- name: 'Evaneos : Katsepy'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/91-katsepy/
+- name: 'L''Express de Madagascar : sécurité maritime vers Katsepy (2025)'
+  url: https://www.lexpress.mg/2025/08/katsepy-rappel-des-mesures-de-securite.html

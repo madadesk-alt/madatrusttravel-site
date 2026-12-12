@@ -1,0 +1,66 @@
+template: destination
+name: Grottes d'Anjohibe
+title: 'Grottes d''Anjohibe : le grand réseau de grottes près de Mahajanga | MadaTrust'
+description: 'Guide pratique des grottes d''Anjohibe : salles et concrétions, chauves-souris, piscine naturelle et cascade, piste en 4x4 d''avril à novembre depuis Mahajanga.'
+favourite: false
+photo_note: 'Photo réelle à fournir : une salle des grottes d''Anjohibe'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord-Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Grottes d'Anjohibe au meilleur prix
+verdict: L'un des plus grands réseaux de grottes de Madagascar, à environ 80 km de Mahajanga, au bout d'une piste à travers la savane et les anacardiers. On y suit un guide dans un dédale de salles parfois immenses, entre stalactites, stalagmites et colonies de chauves-souris. Le site est aussi un lieu sacré pour les Sakalava. Après la visite, une piscine naturelle alimentée par une cascade permet de se rafraîchir. Comptez une longue journée depuis Mahajanga, ou une nuit en camping sur place.
+likes:
+- Des salles souterraines spectaculaires
+- La piscine naturelle et sa cascade
+dislikes:
+- Une piste accessible seulement en saison sèche et en 4x4
+- Peu d'équipements sur place
+sights:
+- name: Les salles et les concrétions
+  must: true
+  text: Un labyrinthe de salles et de couloirs, avec de grandes concrétions calcaires, à visiter avec un guide.
+- name: Les chauves-souris
+  text: Plusieurs colonies vivent dans les grottes. Parlez bas et n'éclairez pas directement les animaux.
+- name: La piscine naturelle
+  text: Un grand bassin alimenté par une cascade d'une vingtaine de mètres, idéal après la visite.
+tips:
+- kind: bonplan
+  text: 'Partez très tôt de Mahajanga : la piste est longue et la visite prend du temps.'
+- kind: avoid
+  text: Entrer sans guide. Le réseau est vaste, et certaines parties sont sacrées pour les habitants.
+getting_there:
+- how: Depuis Mahajanga
+  text: environ 20 km de route goudronnée par la RN4, puis une soixantaine de kilomètres de piste en 4x4.
+- how: Quand
+  text: la piste n'est praticable qu'en saison sèche, d'avril à octobre ou novembre selon les pluies.
+facts:
+- label: Combien de temps
+  value: Une longue journée, ou une nuit en camping
+- label: Meilleure période
+  value: D'avril à octobre
+- label: Pour qui
+  value: Amateurs de nature et de grottes, voyageurs en 4x4
+related:
+- destinations/mahajanga
+- destinations/ankarafantsika
+- destinations/katsepy
+- preparer/location-voiture
+faq:
+- q: Où sont les grottes d'Anjohibe ?
+  a: À environ 80 km de Mahajanga, dans la région Boeny, au bout d'une piste qui traverse la savane.
+- q: Faut-il un 4x4 ?
+  a: Oui. Après une vingtaine de kilomètres de route, il reste une soixantaine de kilomètres de piste, praticable seulement en saison sèche.
+- q: Faut-il un guide ?
+  a: Oui. Le réseau est très étendu, certaines parties sont sacrées, et un guide local vous montre les salles accessibles.
+- q: Peut-on se baigner ?
+  a: Oui, dans la piscine naturelle alimentée par une cascade, près des grottes.
+sources:
+- name: 'Routard : les grottes d''Anjohibe'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/majunga-mahajanga-et-sa-region/grottes-d-anjohibe
+- name: 'Lonely Planet : Grottes d''Anjohibe'
+  url: https://www.lonelyplanet.com/points-of-interest/grottes-danjohibe/1616839

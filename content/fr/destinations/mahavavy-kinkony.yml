@@ -1,0 +1,66 @@
+template: destination
+name: Mahavavy-Kinkony
+title: 'Mahavavy-Kinkony : le lac Kinkony et ses oiseaux | MadaTrust'
+description: 'Guide pratique du complexe Mahavavy-Kinkony : le lac Kinkony, deuxième lac de Madagascar, oiseaux d''eau, delta, mangroves et forêt sèche autour de Mitsinjo, dans le Nord-Ouest.'
+favourite: false
+photo_note: 'Photo réelle à fournir : le lac Kinkony'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord-Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Mahavavy-Kinkony au meilleur prix
+verdict: Une grande aire protégée de zones humides au sud-ouest de Mahajanga, autour de la ville de Mitsinjo. Son cœur est le lac Kinkony, le deuxième plus grand lac de Madagascar après l'Alaotra, classé site Ramsar. Autour s'étendent le delta de la Mahavavy, la baie de Marambitsy, des mangroves et la forêt de Tsiombikibo. C'est d'abord une destination pour les passionnés d'oiseaux, très loin des circuits classiques. Les villages vivent de la pêche, du riz et de la mer.
+likes:
+- Les oiseaux d'eau, en très grand nombre
+- Une région presque jamais visitée
+dislikes:
+- Un accès par des pistes longues
+- Très peu d'hébergements touristiques
+sights:
+- name: Le lac Kinkony
+  must: true
+  text: Le deuxième lac du pays, bordé de roselières qui servent de refuge aux oiseaux d'eau. On y trouve aussi une tortue d'eau douce endémique très menacée.
+- name: Le delta de la Mahavavy et les mangroves
+  text: Des chenaux, des mangroves et la baie de Marambitsy, à découvrir en pirogue avec des pêcheurs.
+- name: La forêt de Tsiombikibo
+  text: Une forêt sèche au centre du site, pour les lémuriens et les oiseaux forestiers.
+tips:
+- kind: bonplan
+  text: 'Partez avec un guide ornithologue ou passez par l''association qui gère le site : ils savent où sont les oiseaux selon la saison.'
+- kind: avoid
+  text: Arriver sans organisation. Hors de Mitsinjo, il n'y a presque pas de services.
+getting_there:
+- how: Depuis Mahajanga
+  text: bac jusqu'à Katsepy, puis la piste RN19 vers Mitsinjo, la petite ville au cœur du site.
+- how: Sur place
+  text: depuis Mitsinjo, deux pistes mènent au lac Kinkony, environ trois heures chacune.
+facts:
+- label: Combien de jours
+  value: 2 à 4 jours depuis Mahajanga
+- label: Meilleure période
+  value: La saison sèche, d'avril à novembre
+- label: Pour qui
+  value: Ornithologues, voyageurs hors des sentiers battus
+related:
+- destinations/katsepy
+- destinations/mahajanga
+- destinations/lac-alaotra
+- nature/oiseaux
+faq:
+- q: Où se trouve le lac Kinkony ?
+  a: Dans la région Boeny, au sud de la ville de Mitsinjo, dans le Nord-Ouest de Madagascar. C'est le deuxième plus grand lac du pays.
+- q: Qu'est-ce que le complexe Mahavavy-Kinkony ?
+  a: Une aire protégée de zones humides créée en 2015 et gérée par l'association Asity Madagascar. Elle réunit le lac Kinkony, le delta de la Mahavavy, la baie de Marambitsy et la forêt de Tsiombikibo.
+- q: Le site convient-il aux débutants ?
+  a: Plutôt aux voyageurs habitués aux pistes et au confort simple. Avec un guide et une bonne organisation, la découverte reste accessible.
+- q: Quelle est la meilleure saison ?
+  a: La saison sèche, quand les pistes sont praticables. Demandez au guide la meilleure période pour les oiseaux que vous voulez voir.
+sources:
+- name: 'Ramsar : le lac Kinkony'
+  url: https://rsis.ramsar.org/ris/2048
+- name: 'BirdLife International : zones humides de Mahavavy-Kinkony'
+  url: https://datazone.birdlife.org/site/factsheet/mahavavy--kinkony-wetlands-npa-iba-madagascar/text
