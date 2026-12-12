@@ -1,0 +1,102 @@
+template: pro
+name: Pro y colaboración
+title: Espacio pro y colaboración | MadaTrust Travel
+description: 'Agencia, hotel, guía, prensa, fotógrafo o asociación: escriba al equipo de MadaTrust Travel. Marque su solicitud y el mensaje se redacta solo.'
+kicker: Profesionales y socios
+breadcrumb:
+  - name: Madagascar
+    page: index
+intro: 'Esta página sirve para todas las solicitudes que no son un presupuesto de viaje: trabajar con nosotros, ofrecernos un servicio, avisarnos de un error. Marque lo que le corresponda, el mensaje se rellena solo y luego puede completarlo.'
+about_title: ¿Qué es MadaTrust Travel?
+about:
+  - MadaTrust Travel es una guía de viaje sobre Madagascar, escrita por un pequeño equipo malgache y publicada en 9 idiomas.
+  - Para los viajeros que lo desean, pedimos presupuestos a varias agencias locales autorizadas, comparamos las ofertas y les enviamos la mejor. Este servicio es gratuito para ellos.
+who_title: ¿Para quién es esta página?
+who:
+  - Agencias locales, hoteles, lodges y casas de huéspedes
+  - Guías, conductores, piragüeros y proveedores de actividades
+  - Agencias, plataformas y diseñadores que venden viajes
+  - Grupos, empresas, colegios y universidades
+  - Periodistas, blogueros y creadores de contenido
+  - Fotógrafos, traductores y redactores
+  - Artesanos, productores, asociaciones y proyectos locales
+  - Oficinas de turismo, transportistas y viajeros que quieren compartir su experiencia
+how_title: Cómo funciona
+how:
+  - 'Marque una o varias casillas: el texto correspondiente se añade al mensaje.'
+  - 'Complételo con sus datos: nombre del establecimiento, ciudad, licencia, enlaces.'
+  - Nuestro equipo lee su solicitud y le responde por correo electrónico.
+note: 'Las agencias deben estar autorizadas por el Ministerio de Turismo: indique su número de licencia en el mensaje.'
+form_title: Su solicitud
+form:
+  name: Nombre y apellidos
+  org: Establecimiento u organización
+  email: Correo electrónico
+  phone: Teléfono o WhatsApp
+  country: País y ciudad
+  website: Sitio web o página
+  topics: Su solicitud (marque una o varias casillas)
+  message: Mensaje
+  message_ph: 'Marque una casilla arriba: el texto aparece aquí. Después puede modificarlo.'
+  clear_label: Borrar el mensaje y desmarcar las casillas
+  required_note: Solo el nombre, el correo y el mensaje son obligatorios.
+  consent: Acepto que el equipo de MadaTrust Travel utilice estos datos para tramitar mi solicitud.
+  submit: Enviar mi solicitud
+topics:
+  - id: agence
+    label: Agencia de viajes en Madagascar
+    text: 'Somos una agencia de viajes autorizada en Madagascar y queremos recibir solicitudes de presupuesto de viajeros a través de MadaTrust Travel. Nuestro número de licencia: [por completar]. Nuestras especialidades y regiones: [por completar].'
+  - id: hebergement
+    label: Hotel, lodge o casa de huéspedes
+    text: 'Gestionamos un alojamiento en Madagascar y nos gustaría que su equipo lo conociera y lo propusiera a los viajeros cuando encaje con su proyecto. Nombre y lugar: [por completar]. Número de habitaciones y gama de precios: [por completar].'
+  - id: revendeur
+    label: Agencia o plataforma que vende viajes
+    text: 'Vendemos viajes (agencia, plataforma en línea o red de revendedores) y queremos ofrecer Madagascar a nuestros clientes con el apoyo de su equipo y de agencias locales autorizadas. Nombre y país: [por completar]. Tipo de clientela: [por completar].'
+  - id: concepteur
+    label: Diseñador de viajes a medida
+    text: 'Diseño viajes a medida (travel designer o asesor de viajes independiente) y busco socios fiables en Madagascar para mis clientes. País: [por completar]. Estilo de viajes: [por completar].'
+  - id: guide
+    label: Guía, conductor o proveedor de actividades
+    text: 'Soy [guía / conductor / piragüero / proveedor de actividades] en Madagascar y quiero ofrecer mis servicios. Región: [por completar]. Idiomas: [por completar]. Experiencia: [por completar].'
+  - id: to-etranger
+    label: Turoperador en el extranjero
+    text: 'Somos una empresa de viajes con sede en el extranjero y buscamos socios fiables en Madagascar para nuestros clientes. País: [por completar]. Número de viajeros al año hacia Madagascar: [por completar].'
+  - id: groupe
+    label: Viaje de grupo, comité de empresa o club
+    text: 'Organizamos un viaje de grupo a Madagascar (empresa, club o asociación) y queremos que nos pongan en contacto con agencias locales autorizadas. Número de personas y fechas: [por completar].'
+  - id: evenement
+    label: Seminario, incentivo o evento
+    text: 'Preparamos un seminario, un viaje de incentivo o un evento en Madagascar. Número de participantes, fechas y lugar deseado: [por completar].'
+  - id: scolaire
+    label: Viaje escolar, universidad o investigación
+    text: 'Preparamos una estancia escolar o universitaria, o una misión de investigación, en Madagascar. Centro, número de participantes y fechas: [por completar].'
+  - id: transport
+    label: Aerolínea, transporte o alquiler
+    text: 'Ofrecemos un servicio de transporte (vuelos, barcos, vehículos) en Madagascar y nos gustaría que su equipo lo conociera. Nombre, rutas o zonas cubiertas: [por completar].'
+  - id: presse
+    label: Prensa, blog o creador de contenido
+    text: 'Preparo un artículo, un reportaje o un vídeo sobre Madagascar y me gustaría hablar con su equipo. Medio o canal: [por completar]. Tema y fecha de publicación prevista: [por completar].'
+  - id: photo
+    label: Fotógrafo
+    text: 'Soy fotógrafo y ofrezco fotos de Madagascar para ilustrar el sitio, con mención de mi nombre y bajo una licencia por acordar. Enlace a mi portafolio: [por completar].'
+  - id: traduction
+    label: Traducción o redacción
+    text: 'Soy [traductor / redactor] y quiero ofrecer mis servicios para la guía. Idiomas de trabajo: [por completar]. Ejemplos de trabajos: [por completar].'
+  - id: artisan
+    label: Artesano o productor local
+    text: 'Soy artesano o productor en Madagascar (artesanía, vainilla, especias, productos locales) y me gustaría dar a conocer mi trabajo a los viajeros. Nombre, lugar y productos: [por completar].'
+  - id: institution
+    label: Oficina de turismo o institución
+    text: 'Representamos una oficina de turismo, una administración local o una institución y queremos hablar con su equipo. Organismo y objeto de la solicitud: [por completar].'
+  - id: temoignage
+    label: Compartir mi experiencia de viajero
+    text: 'Viajé a Madagascar y quiero compartir mi experiencia o una información útil para la guía. Región y fechas del viaje: [por completar]. Lo que quiero compartir: [por completar].'
+  - id: association
+    label: Asociación, ONG o proyecto local
+    text: 'Llevamos un proyecto en Madagascar (asociación, ONG o iniciativa local) y nos gustaría darlo a conocer a los viajeros o hablar con su equipo. Nombre y lugar del proyecto: [por completar].'
+  - id: erreur
+    label: Señalar un error en el sitio
+    text: 'He visto una información que hay que corregir en el sitio. Página: [enlace]. Lo que es inexacto y la información correcta: [por completar].'
+  - id: autre
+    label: Otra solicitud
+    text: 'Mi solicitud trata de: [por completar].'

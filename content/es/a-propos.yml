@@ -4,43 +4,48 @@ title: 'Quiénes somos: una guía de Madagascar hecha sobre el terreno'
 description: MadaTrust Travel lo lleva un pequeño equipo malgache que vive en Madagascar. Cómo verificamos la información, nuestras agencias asociadas y cómo funciona el presupuesto.
 kicker: Quiénes somos
 breadcrumb:
-- name: Madagascar
-  page: index
+  - name: Madagascar
+    page: index
 intro: MadaTrust Travel es una guía práctica de Madagascar, escrita desde Madagascar por un pequeño equipo malgache.
 facts_title: En resumen
 facts:
-- label: Fundador
-  value: T. Ramp
-- label: Con sede en
-  value: Madagascar
-- label: Agencias asociadas
-  value: Una decena, autorizadas
-- label: Precio para el viajero
-  value: Gratis
-- label: Contacto
-  value: contact@madatrusttravel.com
+  - label: Fundador
+    value: T. Ramp
+  - label: Con sede en
+    value: Madagascar
+  - label: Agencias asociadas
+    value: Una decena, autorizadas
+  - label: Precio para el viajero
+    value: Gratis
+  - label: Contacto
+    value: contact@madatrusttravel.com
 sections:
-- heading: Quiénes somos
-  paragraphs:
-  - 'Somos malgaches y vivimos en Madagascar. Creamos este sitio por una razón sencilla: ayudar a los viajeros a preparar su estancia con información correcta y a encontrar una agencia local seria sin pasar días comparando.'
-- heading: Cómo verificamos la información
-  paragraphs:
-  - 'Vamos sobre el terreno. En las regiones también contamos con amigos y con las agencias con las que trabajamos: nos avisan de lo que cambia, una carretera dañada, un parque que cierra, una tarifa nueva.'
-  - Para el visado, la salud y la seguridad, cada guía cita sus fuentes oficiales al final de la página. Compruebe siempre estos puntos con ellas antes de salir.
-- heading: Nuestras agencias asociadas
-  paragraphs:
-  - Hoy trabajamos con una decena de agencias locales autorizadas por el Ministerio de Turismo. Se unirán otras.
-- heading: Cómo funciona el presupuesto
-  paragraphs:
-  - Usted describe su proyecto. Pedimos presupuestos a varias agencias asociadas, comparamos y negociamos, y le enviamos la mejor oferta. Usted elige libremente, sin compromiso.
-  - 'MadaTrust Travel pone en contacto. No somos el organizador del viaje: lo vende, factura y realiza la agencia que usted elija.'
-- heading: Cómo se financia el sitio
-  paragraphs:
-  - 'El servicio es gratuito para usted. Por ahora no ganamos nada: hacemos este sitio por pasión por Madagascar.'
-- heading: Escríbanos
-  paragraphs:
-  - ¿Una pregunta, un dato que corregir, un lugar que compartir? Escriba a contact@madatrusttravel.com.
+  - heading: Quiénes somos
+    paragraphs:
+      - 'Somos malgaches y vivimos en Madagascar. Creamos este sitio por una razón sencilla: ayudar a los viajeros a preparar su estancia con información correcta y a encontrar una agencia local seria sin pasar días comparando.'
+  - heading: Cómo verificamos la información
+    paragraphs:
+      - 'Vamos sobre el terreno. En las regiones también contamos con amigos y con las agencias con las que trabajamos: nos avisan de lo que cambia, una carretera dañada, un parque que cierra, una tarifa nueva.'
+      - Para el visado, la salud y la seguridad, cada guía cita sus fuentes oficiales al final de la página. Compruebe siempre estos puntos con ellas antes de salir.
+  - heading: Nuestras agencias asociadas
+    paragraphs:
+      - Hoy trabajamos con una decena de agencias locales autorizadas por el Ministerio de Turismo. Se unirán otras.
+  - heading: Cómo funciona el presupuesto
+    paragraphs:
+      - Usted describe su proyecto. Pedimos presupuestos a varias agencias asociadas, comparamos y negociamos, y le enviamos la mejor oferta. Usted elige libremente, sin compromiso.
+      - 'MadaTrust Travel pone en contacto. No somos el organizador del viaje: lo vende, factura y realiza la agencia que usted elija.'
+  - heading: Cómo se financia el sitio
+    paragraphs:
+      - 'El servicio es gratuito para usted. Por ahora no ganamos nada: hacemos este sitio por pasión por Madagascar.'
+  - heading: Escríbanos
+    paragraphs:
+      - ¿Una pregunta, un dato que corregir, un lugar que compartir? Escriba a contact@madatrusttravel.com.
+      - '¿Es usted un profesional del viaje o quiere colaborar con nosotros? Use la página Pro y colaboración: marque su solicitud y el mensaje se redacta solo.'
+    cta:
+      label: Pro y colaboración
+      page: pro
 related:
-- devis
-- preparer
-- destinations
+  - pro
+  - devis
+  - preparer
+  - destinations
