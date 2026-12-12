@@ -1,0 +1,64 @@
+template: destination
+name: Katsepy
+title: 'Katsepy: the fishing village across from Mahajanga | MadaTrust'
+description: 'Practical guide to Katsepy: ferry crossing from Mahajanga, fishing village, 1901 lighthouse and coastal walks, for half a day or a full day.'
+favourite: false
+photo_note: 'Real photo to come: the ferry to Katsepy'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North-West
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Katsepy at the best price
+verdict: 'A fishing village at the mouth of the Betsiboka, right across from Mahajanga on the other side of Bombetoka Bay. People come mostly for the crossing itself, by ferry or speedboat, and for a change of air after the city: beach, pirogues, village life and a lighthouse built in 1901. It is also the start of the track to Soalala and the Namoroka tsingy. Half a day is enough, a full day if you go up to the lighthouse.'
+likes:
+- Crossing the bay among the pirogues
+- The calm of the village after busy Mahajanga
+dislikes:
+- Only one ferry round trip a day
+- Boats often full during the holidays
+sights:
+- name: Crossing Bombetoka Bay
+  must: true
+  text: By the morning ferry or by speedboat, an outing in itself, with views of Mahajanga and the dhows.
+- name: The fishing village
+  text: Pirogues, nets drying and the catch of the day, best explored on foot.
+- name: Katsepy lighthouse
+  text: Built in 1901, reached by vehicle from the village, for the view over the coast.
+tips:
+- kind: bonplan
+  text: Take the morning ferry and keep the speedboat for the way back if you want to return at your own time.
+- kind: avoid
+  text: Boarding a boat without a life jacket. Ask for one before departure.
+getting_there:
+- how: From Mahajanga
+  text: by ferry from Marolaka quay, leaving around 8 am, or by speedboat. Allow about an hour for the crossing.
+- how: Heading south
+  text: Katsepy is the start of the RN19 track to Mitsinjo, Soalala and the Namoroka tsingy.
+facts:
+- label: How long
+  value: Half a day to a full day
+- label: Best time
+  value: April to November
+- label: For whom
+  value: Curious travellers, families, travellers heading south
+related:
+- destinations/mahajanga
+- destinations/tsingy-de-namoroka
+- destinations/mahavavy-kinkony
+- preparer/bateaux-traversees
+faq:
+- q: How do I get to Katsepy from Mahajanga?
+  a: By ferry, which leaves Marolaka quay around 8 am and makes one round trip a day, or by speedboat. The crossing takes about an hour.
+- q: Can I do Katsepy as a day trip?
+  a: Yes. Half a day is enough for the village and the beach. Plan a full day if you want to go to the lighthouse.
+- q: Is the crossing safe?
+  a: In 2025 the port authorities reminded operators that life jackets are compulsory. Insist on one and avoid overloaded boats.
+sources:
+- name: 'Evaneos: Katsepy'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/91-katsepy/
+- name: 'L''Express de Madagascar: maritime safety on the Katsepy crossing (2025)'
+  url: https://www.lexpress.mg/2025/08/katsepy-rappel-des-mesures-de-securite.html
