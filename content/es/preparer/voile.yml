@@ -1,0 +1,75 @@
+template: article
+name: La vela
+title: 'Navegar a vela en Madagascar: dónde y en qué barco'
+description: 'Navegar en Madagascar: vientos y temporada en Nosy Be, alquiler de velero o catamarán, los dhows de Belo-sur-Mer y las piraguas de vela de los pescadores vezo.'
+kicker: Preparar el viaje
+breadcrumb:
+  - name: Madagascar
+    page: index
+  - name: Preparar
+    page: preparer
+intro: 'Alrededor de Nosy Be, el mar está en calma y el viento es moderado: buen terreno para navegar en catamarán o en velero. En la costa oeste, la vela sigue siendo una herramienta de trabajo, en los dhows de cabotaje y en las piraguas con balancín de los pescadores vezo. Puede llevar el timón usted mismo, o subir a bordo con quienes viven del mar.'
+facts_title: Lo esencial
+facts:
+  - label: Zona principal
+    value: Nosy Be y sus archipiélagos
+  - label: Viento
+    value: De 6 a 8 nudos de media, rara vez más de 15
+  - label: Mejor época
+    value: De mayo a octubre
+  - label: Riesgo de ciclones
+    value: De noviembre a mediados de mayo
+  - label: Agua
+    value: De 26 a 29 °C todo el año
+sections:
+  - heading: Navegar alrededor de Nosy Be
+    photo: destinations/nosy-sakatia
+    caption: Nosy Sakatia vista desde el mar, al oeste de Nosy Be.
+    paragraphs:
+      - Las aguas de Nosy Be están bien protegidas del mar de fondo, salvo durante las tormentas tropicales. El viento general es flojo, de 6 a 8 nudos de media y rara vez más de 15, del nordeste o del oeste-suroeste. Por la tarde, la brisa marina da buenas horas de navegación.
+      - La época más favorable va de mayo a octubre. Agosto y septiembre son los meses más frescos, enero el más lluvioso. De noviembre a mediados de mayo, el riesgo de ciclón es alto.
+      - Una semana típica sale de Nosy Be hacia Nosy Tanikely, la bahía de los Rusos y Nosy Iranja, y sigue hasta las Radama, con fondeaderos a menudo desiertos.
+  - heading: Alquilar un velero, con o sin patrón
+    paragraphs:
+      - 'Las empresas de Nosy Be ofrecen sobre todo catamaranes de crucero de 38 a 47 pies, unos 11 a 14 metros. La mayoría salen con patrón, a menudo con cocinero. Algunos barcos se alquilan sin tripulación: hace falta entonces una titulación y verdadera experiencia como patrón.'
+      - 'Navegar por su cuenta aquí exige prudencia. Las cartas náuticas de la zona son imprecisas: una tripulación midió hasta milla y media de diferencia entre su posición GPS y las cartas. Los fondeaderos no tienen ningún servicio, así que cargue agua y gasóleo antes de salir.'
+      - Para un crucero organizado, con camarotes y comidas, consulte nuestra guía «Crucero en velero».
+  - heading: Los dhows, veleros de trabajo
+    photo: destinations/kirindy-mitea
+    caption: Un dhow terminado, fondeado en Belo-sur-Mer.
+    paragraphs:
+      - Los boutres son veleros de madera con vela latina, parecidos a los dhows árabes. Todavía transportan mercancías a lo largo de la costa, y se cruzan decenas cerca de Hell-Ville, en Nosy Be.
+      - 'Belo-sur-Mer, al sur de Morondava, es el centro histórico de su construcción: los cascos se montan en madera, en la misma playa.'
+      - 'Embarcar en un dhow como pasajero no se parece en nada a un crucero: las salidas dependen de la carga y del viento, sin horario fijo. Guarde la idea para un viaje en el que tenga tiempo.'
+  - heading: La piragua de vela de los vezo
+    photo: destinations/tulear-ifaty
+    caption: Una piragua de pescadores en la laguna de Ifaty.
+    paragraphs:
+      - En la costa suroeste, los pescadores vezo navegan en lakana, una piragua con balancín tallada en madera, a menudo con vela. Sin motor ni instrumentos, leen el viento y el color del agua.
+      - 'En Anakao y en Ifaty, iniciativas locales llevan a los viajeros al mar con ellos: se aprende a remar, a izar la vela y a seguir la laguna. Acuerde el precio con el piraguero antes de salir y lleve agua y sombrero.'
+tips:
+  - kind: bonplan
+    text: Si nunca ha navegado en el trópico, empiece por un día en catamarán con patrón antes de alquilar un barco para una semana.
+  - kind: avoid
+    text: Salir sin patrón entre noviembre y mediados de mayo, o sin seguir de cerca la previsión de ciclones.
+faq:
+  - q: ¿Cuál es la mejor época para navegar a vela en Madagascar?
+    a: De mayo a octubre alrededor de Nosy Be. De noviembre a mediados de mayo, el riesgo de ciclón es alto.
+  - q: ¿Se puede alquilar un velero sin patrón en Nosy Be?
+    a: Sí, algunos catamaranes se alquilan sin tripulación, con titulación y experiencia como patrón. La mayoría salen con patrón.
+  - q: ¿Sopla fuerte el viento en Nosy Be?
+    a: 'Más bien flojo: de 6 a 8 nudos de media, rara vez más de 15, con brisa marina por la tarde.'
+  - q: ¿Se puede navegar en una piragua vezo?
+    a: Sí, en Anakao o en Ifaty, algunos pescadores llevan viajeros en piragua de vela. Acuerde el precio antes de salir.
+sources:
+  - name: 'Multihulls World: Madagascar, navegar en catamarán alrededor de Nosy Be (en inglés)'
+    url: https://www.multihulls-world.com/destinations-charter/indian-ocean/-madagascar-discover-the-last-sailing-paradise
+  - name: 'Cruising World: Sailing Madagascar, Land of Crescent Sails (en inglés)'
+    url: https://www.cruisingworld.com/destinations/sailing-madagascar-land-crescent-sails/
+  - name: 'Le Figaro Nautisme: los pescadores vezo de Madagascar (en francés)'
+    url: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-04-29/77554-a-la-rencontre-des-pecheurs-vezo-de-madagascar
+related:
+  - preparer/croisiere-voilier
+  - preparer/kitesurf-surf
+  - destinations/kirindy-mitea
+  - destinations/anakao

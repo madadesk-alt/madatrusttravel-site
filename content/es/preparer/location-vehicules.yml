@@ -1,0 +1,78 @@
+template: article
+name: Alquiler de vehículos
+title: Alquilar coche, moto, minibús o quad en Madagascar
+description: 'Coche con chófer, 4x4, minibús para grupos, moto, scooter o quad: qué vehículo alquilar en Madagascar, dónde, a qué precio y qué comprobar antes de firmar.'
+kicker: Preparar el viaje
+breadcrumb:
+  - name: Madagascar
+    page: index
+  - name: Preparar
+    page: preparer
+intro: 'En Madagascar, lo habitual es alquilar el vehículo con su chófer: un coche o un 4x4 para una pareja o una familia, un minibús para un grupo. La moto, el scooter y el quad se alquilan sin chófer, por unas horas o unos días, donde las distancias son cortas.'
+warning: France Diplomatie desaconseja circular de noche por las carreteras nacionales y advierte de que los accidentes de dos ruedas son graves y frecuentes.
+facts_title: Lo esencial
+facts:
+  - label: Coche o 4x4 con chófer
+    value: De 60 a 120 € al día
+  - label: Sin chófer
+    value: Poco habitual, sobre todo en Antananarivo
+  - label: Minibús
+    value: Con chófer, para grupos
+  - label: Moto, scooter, quad
+    value: Sobre todo en Nosy Be, Diego-Suarez y Tana
+  - label: Permiso
+    value: Se recomienda el permiso internacional
+sections:
+  - heading: 'Coche o 4x4: con chófer casi siempre'
+    photo: destinations/morondava
+    caption: Un 4x4 en la pista de la avenida de los Baobabs, cerca de Morondava.
+    paragraphs:
+      - 'Un coche o un 4x4 con chófer cuesta de 60 a 120 € al día según el vehículo, la temporada y el itinerario. El combustible se cobra a menudo aparte: pida que figure en el presupuesto, junto con las comidas y el alojamiento del chófer.'
+      - En carreteras asfaltadas como la RN7 basta con un turismo. En cuanto sale de las ciudades, y para el oeste o los Tsingy, necesita un 4x4. Entre tres o cuatro en el mismo vehículo, el precio por persona baja enseguida.
+      - Alquilar sin chófer sigue siendo posible con algunas empresas, sobre todo en Tana. Nuestra guía «Alquilar un coche sin chófer» explica los riesgos y las precauciones.
+  - heading: Minibús y autobús para grupos
+    paragraphs:
+      - A partir de seis o siete viajeros, un minibús con chófer puede salir más barato que dos 4x4. Los modelos habituales van del Mercedes Sprinter, con 7 a 10 asientos para pasajeros, al Toyota Coaster para grupos más grandes.
+      - El minibús rueda bien sobre asfalto pero pasa mal por las pistas. Si su ruta las incluye, prevea 4x4 para esas etapas, o un vuelo interior. En temporada alta, reserve pronto los vehículos grandes.
+  - heading: Moto y scooter
+    paragraphs:
+      - Motos y scooters se alquilan sobre todo en Nosy Be, Diego-Suarez y Antananarivo. En Nosy Be, donde las distancias son cortas, un scooter le permite ir de una playa a otra a su ritmo.
+      - 'La empresa suele pedir una fianza, en efectivo o con tarjeta. Lleve un permiso internacional además del suyo: evita discusiones en los controles. Y póngase el casco, aunque el trayecto sea de diez minutos.'
+  - heading: Quad
+    paragraphs:
+      - El quad se practica sobre todo en Nosy Be, a menudo en paseos guiados de media jornada o de un día, por las pistas del interior hasta el monte Passot o las cascadas. El guía conoce pistas sin una sola señal.
+      - Antes de salir, revise los neumáticos y los frenos, y pida casco y guantes.
+  - heading: Antes de firmar
+    bullets:
+      - Fotografíe el vehículo desde todos los ángulos al recogerlo.
+      - Anote el importe de la fianza y cómo se la devolverán.
+      - Pregunte qué cubre el seguro y qué queda a su cargo.
+      - Compruebe la rueda de repuesto, los frenos y los faros.
+      - Guarde el teléfono de la empresa y efectivo para el combustible.
+      - Organice las etapas para llegar antes de que anochezca.
+tips:
+  - kind: bonplan
+    text: 'Pida dos presupuestos para el mismo itinerario, uno con combustible incluido y otro sin él: verá enseguida dónde está la diferencia.'
+  - kind: avoid
+    text: Alquilar un scooter sin casco, o salir en quad sin haber revisado los frenos.
+faq:
+  - q: ¿Cuánto cuesta un coche con chófer en Madagascar?
+    a: En general de 60 a 120 € al día, según el vehículo, la temporada y el itinerario. El combustible suele ir aparte.
+  - q: ¿Se puede alquilar un coche sin chófer?
+    a: Sí, con algunas empresas, sobre todo en Antananarivo. La oferta es reducida, y France Diplomatie recomienda más bien el alquiler con chófer.
+  - q: ¿Hace falta el permiso internacional?
+    a: Según France Diplomatie, el permiso francés basta para una estancia corta. El permiso internacional sigue siendo recomendable, y algunas empresas lo exigen.
+  - q: ¿Dónde alquilar un scooter o un quad?
+    a: Sobre todo en Nosy Be, y también en Diego-Suarez y Antananarivo. En otros lugares la oferta es escasa.
+  - q: ¿Qué vehículo para un grupo de diez personas?
+    a: Un minibús con chófer para las carreteras asfaltadas. Para las pistas hacen falta varios 4x4.
+sources:
+  - name: 'France Diplomatie: Madagascar, consejos para viajeros (permiso, carreteras, dos ruedas; en francés)'
+    url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+  - name: 'Fairmoove: presupuesto de un viaje a Madagascar (precio del 4x4 con chófer; en francés)'
+    url: https://www.fairmoove.fr/guide-voyage/madagascar/guide-pratique/preparer-voyage/budget-voyage-ariary
+related:
+  - preparer/location-voiture
+  - preparer/moto-velo
+  - preparer/chauffeur-guide
+  - preparer/taxi-brousse
