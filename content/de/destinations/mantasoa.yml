@@ -1,0 +1,65 @@
+template: destination
+name: Mantasoa
+title: 'Mantasoa: der See und das Erbe von Jean Laborde | MadaTrust'
+description: 'Praktischer Reiseführer für Mantasoa: der große See, Haus und ehemaliger Industriekomplex von Jean Laborde, Wanderungen und Wassersport, zwei Autostunden von Antananarivo.'
+favourite: false
+photo_note: 'Echtes Foto folgt: der See von Mantasoa'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Das Hochland
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Mantasoa zum besten Preis
+verdict: Ein Wochenendziel am Ufer eines großen Stausees, eineinhalb bis zwei Autostunden östlich von Tana. Im 19. Jahrhundert baute der Franzose Jean Laborde hier für Königin Ranavalona I. einen für seine Zeit erstaunlichen Industriekomplex. Sein Haus, heute ein Museum, und Reste der Werkstätten sind erhalten. Heute kommt man vor allem wegen der frischen Luft, der Spaziergänge zwischen Kiefern und Reisfeldern und der Aktivitäten auf dem See. Eine Nacht reicht, zwei, wenn Sie sich wirklich erholen wollen.
+likes:
+- Die Ruhe des Sees, so nah an Tana
+- Die erstaunliche Geschichte von Jean Laborde
+dislikes:
+- Sehr volle Wochenenden mit Ausflüglern aus Tana
+- Wenig zu tun über zwei Tage hinaus
+sights:
+- name: Das Haus von Jean Laborde
+  must: true
+  text: Das Wohnhaus des französischen Industriellen, heute ein Museum, erzählt, wie er hier Werkzeuge, Waffen und viele andere Güter für die Königin herstellte.
+- name: Reste des Industriekomplexes
+  text: Alte Öfen und Werkstätten rund um das Dorf, am besten mit einem einheimischen Guide zu entdecken.
+- name: Der See
+  text: Bootsfahrten, Tretboot oder Wasserski je nach Hotel, dazu markierte Wege am Ufer.
+tips:
+- kind: bonplan
+  text: 'Kommen Sie unter der Woche: Dann haben Sie See und Wege fast für sich allein.'
+- kind: avoid
+  text: Nachts nach Tana zurückfahren. Brechen Sie vor dem späten Nachmittag auf.
+getting_there:
+- how: Ab Antananarivo
+  text: Richtung Osten, etwa eineinhalb bis zwei Stunden Fahrt.
+- how: Als Tagesausflug
+  text: viele Agenturen bieten den Tag ab Tana an, eine Nacht vor Ort ist aber erholsamer.
+facts:
+- label: Wie viele Tage
+  value: 1 bis 2 Nächte
+- label: Beste Reisezeit
+  value: Ganzjährig, trockener von April bis Oktober
+- label: Atmosphäre
+  value: Ausflugsziel der Einwohner von Tana
+related:
+- destinations/antananarivo
+- destinations/andasibe
+- destinations/ambohimanga
+faq:
+- q: Kann man Mantasoa an einem Tag besuchen?
+  a: Ja, viele Agenturen bieten das ab Tana an. Rechnen Sie mit drei bis vier Stunden Fahrt hin und zurück. Eine Nacht vor Ort lässt Zeit, den See ohne Hektik zu genießen.
+- q: Wer war Jean Laborde?
+  a: Ein französischer Abenteurer und Industrieller des 19. Jahrhunderts. Für Königin Ranavalona I. baute er in Mantasoa einen der ersten Industriekomplexe des Landes. Sein Haus ist heute ein Museum.
+- q: Ist Mantasoa familienfreundlich?
+  a: Ja. Die Spaziergänge sind leicht, der See beschäftigt die Kinder, und die Fahrt ab Tana ist kurz.
+- q: Ist es in Mantasoa kalt?
+  a: Die Abende sind kühl, vor allem von Juni bis September. Nehmen Sie eine Fleecejacke mit.
+sources:
+- name: 'Routard: Mantasoa (See, Jean Laborde)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/mantasoa
+- name: 'Détours Madagascar: Mantasoa, das Erbe von Jean Laborde'
+  url: https://madagascartravel.com/guide-madagascar/destination/mantasoa

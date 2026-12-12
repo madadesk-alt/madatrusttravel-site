@@ -1,0 +1,66 @@
+template: destination
+name: Nosy Sakatia
+title: 'Nosy Sakatia: Schwimmen mit Schildkröten bei Nosy Be | MadaTrust'
+description: 'Praktischer Reiseführer für Nosy Sakatia: Grüne Meeresschildkröten im Seegras, Schnorcheln und Tauchen, eine ruhige Insel wenige Bootsminuten westlich von Nosy Be.'
+favourite: false
+photo_note: 'Echtes Foto folgt: Grüne Meeresschildkröte bei Nosy Sakatia'
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Nosy Sakatia zum besten Preis
+verdict: 'Eine kleine, ruhige Insel westlich von Nosy Be, fünf bis fünfzehn Bootsminuten vom Strand Chanty Beach entfernt. Man kommt vor allem, um mit Grünen Meeresschildkröten zu schwimmen, die in Ufernähe das Seegras abweiden. Ruhiger als Nosy Tanikely, hat die Insel keine Straßen: nur Pfade, Dörfer und Mangobäume. Ein halber Tag reicht für die Schildkröten, eine Nacht in einer Lodge, um die Ruhe zu genießen.'
+likes:
+- Grüne Meeresschildkröten, mit Maske leicht zu sehen
+- Die Ruhe, fern vom Trubel auf Nosy Be
+dislikes:
+- Rauere See von Dezember bis April
+- Gruppenausflüge, die die Schildkröten stören können
+sights:
+- name: Die Schildkröten im Seegras
+  must: true
+  text: In der Bucht von Ambohibe weiden Grüne Meeresschildkröten das flache Seegras ab. Mit Maske und Schnorchel sieht man sie oft, ohne weit hinauszuschwimmen.
+- name: Tauchen rund um die Insel
+  text: Flache Korallengärten für Anfänger und tiefere Plätze für erfahrene Taucher, mit Tauchzentren auf Nosy Be oder der Insel.
+- name: Pfade und Dörfer
+  text: Ein Spaziergang quer über die Insel, zwischen Stränden, Mangobäumen und Fischerdörfern.
+tips:
+- kind: bonplan
+  text: 'Fahren Sie früh am Morgen: Das Meer ist ruhiger und Sie teilen die Schildkröten mit weniger Booten.'
+- kind: avoid
+  text: Die Schildkröten berühren oder verfolgen. Halten Sie Abstand und lassen Sie sie zum Atmen auftauchen.
+getting_there:
+- how: Ab Nosy Be
+  text: mit dem Boot ab Chanty Beach an der Westküste, in fünf bis fünfzehn Minuten.
+- how: Als Ausflug
+  text: die meisten Hotels und Tauchzentren auf Nosy Be bieten den Halbtagesausflug an.
+facts:
+- label: Wie lange
+  value: Ein halber Tag oder eine Nacht auf der Insel
+- label: Beste Reisezeit
+  value: April bis November, ruhigere See
+- label: Für wen
+  value: Schnorchler, Taucher, Familien
+related:
+- destinations/nosy-be
+- destinations/nosy-tanikely
+- destinations/nosy-komba
+- preparer/plongee-snorkeling
+faq:
+- q: Sieht man auf Nosy Sakatia sicher Schildkröten?
+  a: Bei Wildtieren gibt es nie eine Garantie, aber Grüne Meeresschildkröten sind oft im Seegras der Bucht. Mit einem einheimischen Guide steigen die Chancen.
+- q: Muss man tauchen können?
+  a: Nein. Die Schildkröten sieht man meist mit Maske und Schnorchel nahe der Oberfläche. Mit Flasche entdeckt man die tieferen Plätze rund um die Insel.
+- q: Kann man auf der Insel übernachten?
+  a: Ja, einige Lodges nehmen Gäste auf. Eine Nacht lässt Sie die Ruhe genießen, wenn die Tagesausflügler weg sind.
+- q: Nosy Sakatia oder Nosy Tanikely?
+  a: Tanikely ist ein sehr besuchter Meerespark, bekannt für seine Fische. Sakatia ist ruhiger und bekannt für seine Schildkröten. Viele Reisende machen beides.
+sources:
+- name: 'Fairmoove: Nosy Sakatia und seine Schildkröten'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-sakatia
+- name: 'Evaneos: Nosy Sakatia'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/7315-nosy-sakatia/
