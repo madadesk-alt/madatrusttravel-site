@@ -1,59 +1,65 @@
-template: "destination"
-name: "Berenty"
-title: "Berenty Reserve: sifakas and ring-tailed lemurs of the South"
-description: "Practical guide to Berenty Reserve: Verreaux's sifakas hopping across the ground, ring-tailed lemurs, gallery and spiny forest, access from Fort-Dauphin."
+template: destination
+name: Berenty
+title: 'Berenty Reserve: sifakas and ring-tailed lemurs of the South'
+description: 'Practical guide to Berenty Reserve: Verreaux''s sifakas hopping across the ground, ring-tailed lemurs, gallery and spiny forest, access from Fort-Dauphin.'
 favourite: false
-photo_note: "Real photo to come: Verreaux's sifaka at Berenty"
+photo_note: 'Real photo to come: Verreaux''s sifaka at Berenty'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The South"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Berenty at the best price"
-verdict: "A private reserve created in 1936 on the Mandrare River, west of Fort-Dauphin. Ring-tailed lemurs and Verreaux's sifakas are used to visitors. In the morning the sifakas cross the clearings in sideways bounds, as if dancing. The reserve has hosted researchers from around the world for decades, and the animals are very used to people. A lodge lets you sleep on site. The road from Fort-Dauphin crosses sisal fields and spiny forest."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Berenty at the best price
+verdict: A private reserve created in 1936 on the Mandrare River, west of Fort-Dauphin. Ring-tailed lemurs and Verreaux's sifakas are used to visitors. In the morning the sifakas cross the clearings in sideways bounds, as if dancing. The reserve has hosted researchers from around the world for decades, and the animals are very used to people. A lodge lets you sleep on site. The road from Fort-Dauphin crosses sisal fields and spiny forest.
 likes:
-- "Sifakas \"dancing\" across the ground"
-- "Ring-tailed lemurs that are easy to watch"
+- Sifakas "dancing" across the ground
+- Ring-tailed lemurs that are easy to watch
 dislikes:
-- "A long, sometimes poor road from Fort-Dauphin"
-- "Sisal fields around the reserve"
+- A long, sometimes poor road from Fort-Dauphin
+- Sisal fields around the reserve
 sights:
-- name: "The tamarind gallery forest"
+- name: The tamarind gallery forest
   must: true
-  text: "Along the Mandrare, the forest shelters ring-tailed lemurs, sifakas and brown lemurs."
-- name: "The spiny forest"
-  text: "A plot of Didiereaceae and southern plants, in a strange landscape."
-- name: "The night walk"
-  text: "Sportive lemurs, mouse lemurs and chameleons, with a reserve guide."
+  text: Along the Mandrare, the forest shelters ring-tailed lemurs, sifakas and brown lemurs.
+- name: The spiny forest
+  text: A plot of Didiereaceae and southern plants, in a strange landscape.
+- name: The night walk
+  text: Sportive lemurs, mouse lemurs and chameleons, with a reserve guide.
 tips:
-- kind: "bonplan"
-  text: "Watch the sifakas early in the morning: that is when they cross open ground."
-- kind: "avoid"
-  text: "Taking the road without checking safety advice: part of the Anosy region is advised against, so travel with an agency."
+- kind: bonplan
+  text: 'Watch the sifakas early in the morning: that is when they cross open ground.'
+- kind: avoid
+  text: 'Taking the road without checking safety advice: part of the Anosy region is advised against, so travel with an agency.'
 getting_there:
-- how: "From Fort-Dauphin"
-  text: "about 90 km west, 3 to 4 hours depending on the road."
-- how: "By air"
-  text: "fly to Fort-Dauphin from Tana, then the road."
+- how: From Fort-Dauphin
+  text: about 90 km west, 3 to 4 hours depending on the road.
+- how: By air
+  text: fly to Fort-Dauphin from Tana, then the road.
 facts:
-- label: "How long to stay"
-  value: "1 to 2 nights"
-- label: "Best time"
-  value: "April to November"
-- label: "Status"
-  value: "Private reserve"
+- label: How long to stay
+  value: 1 to 2 nights
+- label: Best time
+  value: April to November
+- label: Status
+  value: Private reserve
 related:
-- "destinations/fort-dauphin"
+- destinations/fort-dauphin
 faq:
-- q: "Berenty as a day trip from Fort-Dauphin?"
-  a: "Possible but long. A night there allows the night walk and watching at dawn."
-- q: "Is the region safe?"
-  a: "France Diplomatie advises against part of the Anosy region because of armed gangs. The trip to Berenty is usually made with an agency: check current advice before you go."
+- q: Berenty as a day trip from Fort-Dauphin?
+  a: Possible but long. A night there allows the night walk and watching at dawn.
+- q: Is the region safe?
+  a: 'France Diplomatie advises against part of the Anosy region because of armed gangs. The trip to Berenty is usually made with an agency: check current advice before you go.'
+- q: What animals can I see at Berenty?
+  a: Ring-tailed lemurs, Verreaux's sifakas and brown lemurs, all well used to visitors. At night, with a reserve guide, you see sportive lemurs, mouse lemurs and chameleons. The nearby spiny forest is a striking landscape.
+- q: Can I stay overnight?
+  a: Yes, a lodge takes visitors inside the reserve. It is the best way to enjoy the times when the animals are most active, early in the morning and at dusk.
+- q: What is the best time?
+  a: From April to November. The road is easier and the heat bearable. Morning remains the best time to watch the sifakas in open areas.
 sources:
-- name: "Lonely Planet: Réserve Privée de Berenty"
-  url: "https://www.lonelyplanet.com/madagascar/attractions/reserve-privee-de-berenty/a/poi-sig/1436200/1331347"
-- name: "Routard: Amboasary, Berenty and safety (in French)"
-  url: "https://www.routard.com/guide_voyage_lieu/11016-amboasary.htm"
+- name: 'Lonely Planet: Réserve Privée de Berenty'
+  url: https://www.lonelyplanet.com/madagascar/attractions/reserve-privee-de-berenty/a/poi-sig/1436200/1331347
+- name: 'Routard: Amboasary, Berenty and safety (in French)'
+  url: https://www.routard.com/guide_voyage_lieu/11016-amboasary.htm

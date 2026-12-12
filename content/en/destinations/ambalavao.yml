@@ -1,64 +1,70 @@
-template: "destination"
-name: "Ambalavao"
-title: "Ambalavao: zebu market, Antemoro paper and Anja reserve"
-description: "Practical guide to Ambalavao: zebu market, Antemoro paper, the Anja community reserve and its ring-tailed lemurs, on the RN7 south of Fianarantsoa."
+template: destination
+name: Ambalavao
+title: 'Ambalavao: zebu market, Antemoro paper and Anja reserve'
+description: 'Practical guide to Ambalavao: zebu market, Antemoro paper, the Anja community reserve and its ring-tailed lemurs, on the RN7 south of Fianarantsoa.'
 favourite: false
-photo_note: "Real photo to come: Ambalavao zebu market"
+photo_note: 'Real photo to come: Ambalavao zebu market'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The Highlands"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Ambalavao at the best price"
-verdict: "A small Betsileo town on the RN7, 56 km south of Fianarantsoa. You come for the zebu market, one of the largest in the country, and the Antemoro paper workshop. 13 km away, the Anja reserve puts ring-tailed lemurs a few metres from you, below huge granite boulders. Allow one night so you can see the market early in the morning and the Anja reserve straight after. The town is also a base for the Tsaranoro valley and Andringitra, one or two hours away on dirt roads."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The Highlands
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Ambalavao at the best price
+verdict: A small Betsileo town on the RN7, 56 km south of Fianarantsoa. You come for the zebu market, one of the largest in the country, and the Antemoro paper workshop. 13 km away, the Anja reserve puts ring-tailed lemurs a few metres from you, below huge granite boulders. Allow one night so you can see the market early in the morning and the Anja reserve straight after. The town is also a base for the Tsaranoro valley and Andringitra, one or two hours away on dirt roads.
 likes:
-- "Anja's ring-tailed lemurs"
-- "The zebu market"
-- "Antemoro paper made in front of you"
+- Anja's ring-tailed lemurs
+- The zebu market
+- Antemoro paper made in front of you
 dislikes:
-- "The market runs only on certain days"
-- "Cool nights in the austral winter"
+- The market runs only on certain days
+- Cool nights in the austral winter
 sights:
-- name: "The zebu market"
+- name: The zebu market
   must: true
-  text: "Hundreds of zebus arrive on foot from nearby regions. The market takes place midweek, in the morning: ask your agency to confirm the day."
-- name: "The Antemoro paper workshop"
-  text: "Handmade paper from bark, decorated with dried flowers. You can visit the workshop in the town centre."
-- name: "Anja reserve"
+  text: 'Hundreds of zebus arrive on foot from nearby regions. The market takes place midweek, in the morning: ask your agency to confirm the day.'
+- name: The Antemoro paper workshop
+  text: Handmade paper from bark, decorated with dried flowers. You can visit the workshop in the town centre.
+- name: Anja reserve
   must: true
-  text: "Run by villagers since the late 1990s. Ring-tailed lemurs live in the forest below three huge rocks. Income funds village projects."
+  text: Run by villagers since the late 1990s. Ring-tailed lemurs live in the forest below three huge rocks. Income funds village projects.
 tips:
-- kind: "bonplan"
-  text: "Pass through on a market day, then visit Anja in the afternoon."
-- kind: "avoid"
-  text: "Photographing zebu traders without asking."
+- kind: bonplan
+  text: Pass through on a market day, then visit Anja in the afternoon.
+- kind: avoid
+  text: Photographing zebu traders without asking.
 getting_there:
-- how: "From Fianarantsoa"
-  text: "south on the RN7, 56 km, 1.5 to 2 hours."
-- how: "Towards Isalo"
-  text: "the RN7 continues to Ihosy and Ranohira. The Andringitra massif and the Tsaranoro valley are also nearby."
+- how: From Fianarantsoa
+  text: south on the RN7, 56 km, 1.5 to 2 hours.
+- how: Towards Isalo
+  text: the RN7 continues to Ihosy and Ranohira. The Andringitra massif and the Tsaranoro valley are also nearby.
 facts:
-- label: "How long to stay"
-  value: "A stop or 1 night"
-- label: "Best time"
-  value: "April to November"
-- label: "Anja"
-  value: "13 km south of town"
+- label: How long to stay
+  value: A stop or 1 night
+- label: Best time
+  value: April to November
+- label: Anja
+  value: 13 km south of town
 related:
-- "destinations/ranomafana"
-- "destinations/isalo"
+- destinations/ranomafana
+- destinations/isalo
 faq:
-- q: "Which day is the zebu market?"
-  a: "Sources mention Wednesday, and sometimes Thursday morning too. Ask your agency to confirm before you set the programme."
-- q: "Is Anja worth the stop?"
-  a: "Yes, if you are not going to Berenty: it is the easiest place on the RN7 to see ring-tailed lemurs up close."
+- q: Which day is the zebu market?
+  a: Sources mention Wednesday, and sometimes Thursday morning too. Ask your agency to confirm before you set the programme.
+- q: Is Anja worth the stop?
+  a: 'Yes, if you are not going to Berenty: it is the easiest place on the RN7 to see ring-tailed lemurs up close.'
+- q: How long should I stay in Ambalavao?
+  a: One night is usually enough. It lets you see the market early in the morning, visit the Antemoro paper workshop and go on to Anja. If you then head off trekking in the Andringitra or the Tsaranoro valley, Ambalavao makes a good base.
+- q: Can I photograph the zebu market?
+  a: Yes, but ask before photographing the sellers. These are men doing business, not extras. A smile, a gesture towards the camera and a nod are often enough. If they say no, put the camera away.
+- q: What is the best time to come?
+  a: From April to November, in the dry season. Roads and tracks are easier, and treks to the Andringitra are more pleasant. The zebu market runs all year.
 sources:
-- name: "Wikipedia: Ambalavao (market, paper, Anja 13 km away)"
-  url: "https://en.wikipedia.org/wiki/Ambalavao"
-- name: "Routard: Anja ecotourism site"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja"
-- name: "Fairmoove: Ambalavao zebu market"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus"
+- name: 'Wikipedia: Ambalavao (market, paper, Anja 13 km away)'
+  url: https://en.wikipedia.org/wiki/Ambalavao
+- name: 'Routard: Anja ecotourism site'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja
+- name: 'Fairmoove: Ambalavao zebu market'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus

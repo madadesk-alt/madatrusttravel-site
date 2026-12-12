@@ -1,62 +1,68 @@
-template: "destination"
-name: "Ankarana"
-title: "Ankarana National Park: tsingy, caves and lemurs | MadaTrust"
-description: "Practical guide to Ankarana: tsingy, suspension bridges, caves, lemurs, best season and how to get there from Diego-Suarez on the RN6."
+template: destination
+name: Ankarana
+title: 'Ankarana National Park: tsingy, caves and lemurs | MadaTrust'
+description: 'Practical guide to Ankarana: tsingy, suspension bridges, caves, lemurs, best season and how to get there from Diego-Suarez on the RN6.'
 favourite: false
-photo_note: "Real photo to come: grey tsingy of Ankarana"
+photo_note: 'Real photo to come: grey tsingy of Ankarana'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The North"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Ankarana at the best price"
-verdict: "A limestone massif in the north, two to three hours' drive from Diego-Suarez. You walk among grey tsingy, caves and dry forest, with a good chance of meeting lemurs. Ankarana's tsingy are easier to reach than Bemaraha's, and the RN6 takes you there. Plan at least one full day, two if you want both the caves and the tsingy. The lodges at Mahamasina, the eastern entrance, save you the morning drive. The park fits easily with Diego-Suarez and the road to Nosy Be."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Ankarana at the best price
+verdict: A limestone massif in the north, two to three hours' drive from Diego-Suarez. You walk among grey tsingy, caves and dry forest, with a good chance of meeting lemurs. Ankarana's tsingy are easier to reach than Bemaraha's, and the RN6 takes you there. Plan at least one full day, two if you want both the caves and the tsingy. The lodges at Mahamasina, the eastern entrance, save you the morning drive. The park fits easily with Diego-Suarez and the road to Nosy Be.
 likes:
-- "The suspension bridges above the tsingy"
-- "Lemurs in the dry forest"
-- "A paved road from Diego"
+- The suspension bridges above the tsingy
+- Lemurs in the dry forest
+- A paved road from Diego
 dislikes:
-- "The heat in March and April"
-- "Part of the park closed in the rainy season"
+- The heat in March and April
+- Part of the park closed in the rainy season
 sights:
-- name: "The tsingy and suspension bridges"
+- name: The tsingy and suspension bridges
   must: true
-  text: "Grey limestone pinnacles, walkways and viewpoints over the massif. Allow half a day with the guide."
-- name: "The caves"
-  text: "The massif hides a large network of caves and underground rivers. Some are sacred to the Antakarana people: follow your guide's instructions."
-- name: "The dry forest"
+  text: Grey limestone pinnacles, walkways and viewpoints over the massif. Allow half a day with the guide.
+- name: The caves
+  text: 'The massif hides a large network of caves and underground rivers. Some are sacred to the Antakarana people: follow your guide''s instructions.'
+- name: The dry forest
   must: true
-  text: "Crowned lemurs, chameleons and birds along the trails that lead to the tsingy."
+  text: Crowned lemurs, chameleons and birds along the trails that lead to the tsingy.
 tips:
-- kind: "bonplan"
-  text: "Sleep near the Mahamasina entrance so you can start early, before the heat."
-- kind: "avoid"
-  text: "Coming in the rainy season without checking which trails are open."
+- kind: bonplan
+  text: Sleep near the Mahamasina entrance so you can start early, before the heat.
+- kind: avoid
+  text: Coming in the rainy season without checking which trails are open.
 getting_there:
-- how: "From Diego-Suarez"
-  text: "south on the RN6. About 108 km and 2 to 3 hours to the Mahamasina entrance."
-- how: "From Ambilobe"
-  text: "about 30 km north on the RN6."
+- how: From Diego-Suarez
+  text: south on the RN6. About 108 km and 2 to 3 hours to the Mahamasina entrance.
+- how: From Ambilobe
+  text: about 30 km north on the RN6.
 facts:
-- label: "How long to stay"
-  value: "1 to 2 nights"
-- label: "Best time"
-  value: "Late April to November (dry season)"
-- label: "Guide"
-  value: "Compulsory in the park"
+- label: How long to stay
+  value: 1 to 2 nights
+- label: Best time
+  value: Late April to November (dry season)
+- label: Guide
+  value: Compulsory in the park
 related:
-- "destinations/diego-suarez"
-- "destinations/tsingy-de-bemaraha"
+- destinations/diego-suarez
+- destinations/tsingy-de-bemaraha
 faq:
-- q: "Can you visit Ankarana as a day trip from Diego?"
-  a: "Yes, but you spend 4 to 6 hours on the road there and back. A night in Mahamasina gives you time for two trails."
-- q: "Ankarana or Tsingy de Bemaraha?"
-  a: "Ankarana is reached by paved road and combines with Diego and Nosy Be. The Grands Tsingy of Bemaraha are taller and more striking, but need long dirt tracks and open only in the dry season."
+- q: Can you visit Ankarana as a day trip from Diego?
+  a: Yes, but you spend 4 to 6 hours on the road there and back. A night in Mahamasina gives you time for two trails.
+- q: Ankarana or Tsingy de Bemaraha?
+  a: Ankarana is reached by paved road and combines with Diego and Nosy Be. The Grands Tsingy of Bemaraha are taller and more striking, but need long dirt tracks and open only in the dry season.
+- q: How much time should I allow?
+  a: At least one full day, two to do both the tsingy and the caves. The tsingy circuit alone takes half a day with the guide.
+- q: Can I visit the caves?
+  a: 'Yes, with the guide. Some caves are sacred to the Antakarana: follow the guide''s instructions and respect the local fady.'
+- q: When should I go to the Ankarana?
+  a: 'From late April to November, in the dry season. In the rainy season some circuits close: check which ones are open before you go.'
 sources:
-- name: "WildMadagascar: Ankarana (distance, season)"
-  url: "https://www.wildmadagascar.org/conservation/parks/Ankarana.html"
-- name: "Wikipedia: Ankarana Special Reserve (Mahamasina entrance, RN6)"
-  url: "https://en.wikipedia.org/wiki/Ankarana_Reserve"
+- name: 'WildMadagascar: Ankarana (distance, season)'
+  url: https://www.wildmadagascar.org/conservation/parks/Ankarana.html
+- name: 'Wikipedia: Ankarana Special Reserve (Mahamasina entrance, RN6)'
+  url: https://en.wikipedia.org/wiki/Ankarana_Reserve

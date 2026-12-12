@@ -1,64 +1,70 @@
-template: "destination"
-name: "Ranomafana"
-title: "Ranomafana National Park: rainforest and lemurs | MadaTrust"
-description: "Practical guide to Ranomafana: UNESCO-listed rainforest, golden bamboo lemurs, night walks, hot springs, 65 km from Fianarantsoa."
+template: destination
+name: Ranomafana
+title: 'Ranomafana National Park: rainforest and lemurs | MadaTrust'
+description: 'Practical guide to Ranomafana: UNESCO-listed rainforest, golden bamboo lemurs, night walks, hot springs, 65 km from Fianarantsoa.'
 favourite: false
-photo_note: "Real photo to come: Ranomafana forest and river"
+photo_note: 'Real photo to come: Ranomafana forest and river'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The Highlands"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Ranomafana at the best price"
-verdict: "A mountain rainforest on the RN7, between the highlands and the east coast. The park dates from 1991, after the discovery of the golden bamboo lemur in 1986. About twelve lemur species live here. Trails are steep and often muddy, and the wildlife delivers. Two nights let you spend a day in the park and do a night walk without rushing. It rains a lot: bring a jacket and shoes with good grip on mud. The village and its hot springs are a few minutes from the entrance."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The Highlands
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Ranomafana at the best price
+verdict: 'A mountain rainforest on the RN7, between the highlands and the east coast. The park dates from 1991, after the discovery of the golden bamboo lemur in 1986. About twelve lemur species live here. Trails are steep and often muddy, and the wildlife delivers. Two nights let you spend a day in the park and do a night walk without rushing. It rains a lot: bring a jacket and shoes with good grip on mud. The village and its hot springs are a few minutes from the entrance.'
 likes:
-- "Bamboo lemurs in the bamboo"
-- "The night walk looking for chameleons"
-- "A dip in the village hot springs"
+- Bamboo lemurs in the bamboo
+- The night walk looking for chameleons
+- A dip in the village hot springs
 dislikes:
-- "Frequent rain all year"
-- "Steep, slippery trails"
+- Frequent rain all year
+- Steep, slippery trails
 sights:
-- name: "Ranomafana forest"
+- name: Ranomafana forest
   must: true
-  text: "Lemurs, birds, frogs and orchids on trails from a few hours to a full day. The park belongs to the Rainforests of the Atsinanana, listed by UNESCO in 2007."
-- name: "Bamboo lemurs"
+  text: Lemurs, birds, frogs and orchids on trails from a few hours to a full day. The park belongs to the Rainforests of the Atsinanana, listed by UNESCO in 2007.
+- name: Bamboo lemurs
   must: true
-  text: "Three species of bamboo lemur live here, including the golden bamboo lemur, discovered in Ranomafana."
-- name: "The night walk"
-  text: "Chameleons, mouse lemurs and frogs by torchlight, with a guide."
-- name: "The hot springs"
-  text: "Ranomafana means \"hot water\". The village has a pool fed by the springs."
+  text: Three species of bamboo lemur live here, including the golden bamboo lemur, discovered in Ranomafana.
+- name: The night walk
+  text: Chameleons, mouse lemurs and frogs by torchlight, with a guide.
+- name: The hot springs
+  text: Ranomafana means "hot water". The village has a pool fed by the springs.
 tips:
-- kind: "bonplan"
-  text: "Stay two nights: you get a full morning in the forest and a night walk."
-- kind: "avoid"
-  text: "Coming without walking shoes or rain gear."
+- kind: bonplan
+  text: 'Stay two nights: you get a full morning in the forest and a night walk.'
+- kind: avoid
+  text: Coming without walking shoes or rain gear.
 getting_there:
-- how: "From Fianarantsoa"
-  text: "65 km north-east, about 2 hours."
-- how: "From Antsirabe"
-  text: "on the RN7 then the Ranomafana road, about 7 hours."
+- how: From Fianarantsoa
+  text: 65 km north-east, about 2 hours.
+- how: From Antsirabe
+  text: on the RN7 then the Ranomafana road, about 7 hours.
 facts:
-- label: "How long to stay"
-  value: "2 nights"
-- label: "Best time"
-  value: "All year; frequent rain"
-- label: "Guide"
-  value: "Compulsory in the park"
+- label: How long to stay
+  value: 2 nights
+- label: Best time
+  value: All year; frequent rain
+- label: Guide
+  value: Compulsory in the park
 related:
-- "destinations/antsirabe"
-- "destinations/ambalavao"
+- destinations/antsirabe
+- destinations/ambalavao
 faq:
-- q: "Ranomafana or Andasibe?"
-  a: "Both are rainforests. Andasibe is close to Tana and known for the indri. Ranomafana lies on the RN7 and is home to bamboo lemurs. On an RN7 trip, choose Ranomafana."
-- q: "Are you sure to see the golden bamboo lemur?"
-  a: "No. Guides know where to look and the chances are real, but the species stays rare."
+- q: Ranomafana or Andasibe?
+  a: Both are rainforests. Andasibe is close to Tana and known for the indri. Ranomafana lies on the RN7 and is home to bamboo lemurs. On an RN7 trip, choose Ranomafana.
+- q: Are you sure to see the golden bamboo lemur?
+  a: No. Guides know where to look and the chances are real, but the species stays rare.
+- q: How many nights should I plan?
+  a: Two nights. You get a full morning in the forest and a night walk for chameleons, mouse lemurs and frogs. With only one night you have to rush.
+- q: Can I bathe in the hot springs?
+  a: Yes. Ranomafana means "hot water", and the village has a pool fed by the springs, a few minutes from the park entrance. It is very welcome after a day of walking in the rain.
+- q: What should I bring?
+  a: 'Walking shoes that grip in mud and rain gear: it rains a lot, all year round. The trails are steep. A head torch is useful for the night walk.'
 sources:
-- name: "Wikipedia: Ranomafana National Park (1991, UNESCO, 65 km)"
-  url: "https://en.wikipedia.org/wiki/Ranomafana_National_Park"
-- name: "Stony Brook University, Centre ValBio: Ranomafana National Park"
-  url: "https://www.stonybrook.edu/commcms/centre-valbio/visitcvb/visitingcvb/rnfPark.php"
+- name: 'Wikipedia: Ranomafana National Park (1991, UNESCO, 65 km)'
+  url: https://en.wikipedia.org/wiki/Ranomafana_National_Park
+- name: 'Stony Brook University, Centre ValBio: Ranomafana National Park'
+  url: https://www.stonybrook.edu/commcms/centre-valbio/visitcvb/visitingcvb/rnfPark.php

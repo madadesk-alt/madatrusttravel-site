@@ -1,60 +1,66 @@
-template: "destination"
-name: "Zombitse-Vohibasia"
-title: "Zombitse-Vohibasia National Park: birds and dry forest"
-description: "Practical guide to Zombitse-Vohibasia: transitional forest on the RN7, Appert's tetraka, lemurs, short trails between Isalo and Tuléar."
+template: destination
+name: Zombitse-Vohibasia
+title: 'Zombitse-Vohibasia National Park: birds and dry forest'
+description: 'Practical guide to Zombitse-Vohibasia: transitional forest on the RN7, Appert''s tetraka, lemurs, short trails between Isalo and Tuléar.'
 favourite: false
-photo_note: "Real photo to come: Zombitse forest"
+photo_note: 'Real photo to come: Zombitse forest'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The South"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Zombitse at the best price"
-verdict: "A forest crossed by the RN7, between Isalo and Tuléar, where western and southern species meet. It is the best place to see Appert's tetraka, a bird found only in this area. A one to two-hour stop that fits easily into the day's drive. Birders often spend several hours here, early in the morning. For everyone else, an hour makes a good break on the RN7. The park guide helps you spot birds and lemurs."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Zombitse at the best price
+verdict: A forest crossed by the RN7, between Isalo and Tuléar, where western and southern species meet. It is the best place to see Appert's tetraka, a bird found only in this area. A one to two-hour stop that fits easily into the day's drive. Birders often spend several hours here, early in the morning. For everyone else, an hour makes a good break on the RN7. The park guide helps you spot birds and lemurs.
 likes:
-- "An easy stop right on the RN7"
-- "Rare birds and lemurs"
+- An easy stop right on the RN7
+- Rare birds and lemurs
 dislikes:
-- "Short trails, mainly for keen birders"
-- "No accommodation in the park"
+- Short trails, mainly for keen birders
+- No accommodation in the park
 sights:
-- name: "The Ritikala trail"
+- name: The Ritikala trail
   must: true
-  text: "About 1 hour's walk to see reptiles and birds, including Appert's tetraka."
-- name: "The Lobo trail"
-  text: "A 2.5-hour loop through the forest, with a better chance of meeting lemurs."
-- name: "The transitional forest"
-  text: "A dry forest home to species from the east, west and south of the island."
+  text: About 1 hour's walk to see reptiles and birds, including Appert's tetraka.
+- name: The Lobo trail
+  text: A 2.5-hour loop through the forest, with a better chance of meeting lemurs.
+- name: The transitional forest
+  text: A dry forest home to species from the east, west and south of the island.
 tips:
-- kind: "bonplan"
-  text: "Stop early in the morning on the way from Ranohira: the birds are more active."
-- kind: "avoid"
-  text: "Driving past without stopping: the stop takes little time."
+- kind: bonplan
+  text: 'Stop early in the morning on the way from Ranohira: the birds are more active.'
+- kind: avoid
+  text: 'Driving past without stopping: the stop takes little time.'
 getting_there:
-- how: "From Isalo"
-  text: "about 90 km west on the RN7, on the road to Tuléar."
-- how: "From Tuléar"
-  text: "about 150 km north-east on the RN7."
+- how: From Isalo
+  text: about 90 km west on the RN7, on the road to Tuléar.
+- how: From Tuléar
+  text: about 150 km north-east on the RN7.
 facts:
-- label: "How long to stay"
-  value: "A 1 to 3-hour stop"
-- label: "Best time"
-  value: "All year; birds from October to April"
-- label: "Guide"
-  value: "Compulsory in the park"
+- label: How long to stay
+  value: A 1 to 3-hour stop
+- label: Best time
+  value: All year; birds from October to April
+- label: Guide
+  value: Compulsory in the park
 related:
-- "destinations/isalo"
-- "destinations/tulear-ifaty"
+- destinations/isalo
+- destinations/tulear-ifaty
 faq:
-- q: "Should you stop if you don't care for birds?"
-  a: "The short trail also shows lemurs and reptiles. An hour is enough to stretch your legs between Isalo and Tuléar."
-- q: "Where to stay?"
-  a: "There is no accommodation in the park. Stay in Ranohira or Tuléar."
+- q: Should you stop if you don't care for birds?
+  a: The short trail also shows lemurs and reptiles. An hour is enough to stretch your legs between Isalo and Tuléar.
+- q: Where to stay?
+  a: There is no accommodation in the park. Stay in Ranohira or Tuléar.
+- q: Which circuit should I choose?
+  a: The Ritikala circuit, about an hour, for reptiles and Appert's tetraka. The Lobo circuit, a two-and-a-half-hour loop, gives a better chance of meeting lemurs.
+- q: What is Appert's tetraka?
+  a: A small bird found only in this region. Zombitse is the best place to see it. Birdwatchers come from all over the world for it, often early in the morning.
+- q: What is the best time?
+  a: The park can be visited all year. For birds, October to April is the best period. The guide, who is compulsory, helps you spot them.
 sources:
-- name: "Wikipedia: Zombitse-Vohibasia National Park"
-  url: "https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park"
-- name: "Parcs de Madagascar: Zombitse-Vohibasia (trails)"
-  url: "https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/"
+- name: 'Wikipedia: Zombitse-Vohibasia National Park'
+  url: https://en.wikipedia.org/wiki/Zombitse-Vohibasia_National_Park
+- name: 'Parcs de Madagascar: Zombitse-Vohibasia (trails)'
+  url: https://parcs-madagascar.com/en/parc/zombitse-vohibasia-2/
