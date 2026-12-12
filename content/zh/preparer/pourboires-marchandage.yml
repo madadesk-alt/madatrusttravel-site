@@ -1,78 +1,84 @@
 template: article
-name: "小费与讲价"
-title: "马达加斯加的小费与讲价：给多少、什么时候讲价"
-description: "在马达加斯加给司机兼向导、公园向导或餐厅多少小费，以及如何在市场讲价而不冒犯人。"
-kicker: "行前准备"
+name: 小费与讲价
+title: 马达加斯加的小费与讲价：给多少、什么时候讲价
+description: 在马达加斯加给司机兼向导、公园向导或餐厅多少小费，以及如何在市场讲价而不冒犯人。
+kicker: 行前准备
 breadcrumb:
-  - name: "马达加斯加"
-    page: index
-  - name: "行前准备"
-    page: preparer
-intro: "在马达加斯加，小费不是义务，但在旅游业中已成为习惯。对向导或司机来说，这是收入的重要组成部分。讲价是市场上的日常，只要保持友好、知道适可而止就没问题。"
-
-facts_title: "要点"
+- name: 马达加斯加
+  page: index
+- name: 行前准备
+  page: preparer
+intro: 在马达加斯加，小费不是义务，但在旅游业中已成为习惯，是向导或司机收入的重要组成部分。讲价是市场上的日常，只要保持友好、知道适可而止就没问题。
+facts_title: 要点
 facts:
-  - label: "餐厅"
-    value: "凑整或账单的5%至10%左右"
-  - label: "搬运工、挑夫"
-    value: "相当于1至2美元的阿里亚里"
-  - label: "司机兼向导"
-    value: "在行程结束时，根据天数和服务"
-  - label: "讲价的地方"
-    value: "市场、手工艺品、没有计价器的出租车"
-  - label: "不讲价的地方"
-    value: "明码标价的商店、小饭馆、公园门票"
-
+- label: 餐厅
+  value: 凑整或账单的5%至10%左右
+- label: 搬运工、挑夫
+  value: 相当于1至2美元的阿里亚里
+- label: 司机兼向导
+  value: 在行程结束时，根据天数和服务
+- label: 讲价的地方
+  value: 市场、手工艺品、没有计价器的出租车
+- label: 不讲价的地方
+  value: 明码标价的商店、小饭馆、公园门票
 sections:
-  - heading: "分对象的小费"
-    paragraphs:
-      - "以下是旅行社常推荐的参考金额。请根据服务给，最好用阿里亚里：对乡下人来说，小面额美元很难兑换。"
-    table:
-      head: ["对象", "常见参考", "时间"]
-      rows:
-        - ["餐厅服务员", "凑整或账单的5%至10%", "付款时"]
-        - ["搬运工、挑夫", "相当于1至2美元的阿里亚里", "服务时"]
-        - ["当地公园向导", "每人每次几美元", "参观结束时"]
-        - ["司机兼向导", "按天计算，一次性给", "最后一天"]
-        - ["独木舟船夫、渔民、小帮忙", "几千阿里亚里", "出游结束时"]
-    bullets:
-      - "给司机兼向导的小费，各旅行社和旅行者的建议差别很大。问问旅行社惯常的数额，也要了解他是受雇的还是自雇的：受雇者更依赖小费。"
-      - "把钱放进信封，附上一句感谢。这样更含蓄，也更受欢迎。"
-      - "真诚的感谢和网上的好评对向导也很重要。"
-
-  - heading: "在市场讲价"
-    photo: "preparer/ariary-franc-malgache"
-    caption: "一位女商贩站在布料摊前。在市场上，第一个价格只是起点。"
-    paragraphs:
-      - "在塔那的拉迪格等手工艺品市场，或在卖兰巴布、编织品和木雕的摊位，给外国人的第一个价格常常偏高。只要气氛轻松，提出更低的价格就是交易的一部分。"
-    bullets:
-      - "先打招呼。一句带着微笑的salama会改变对话的气氛。"
-      - "用ohatrinona?（多少钱？）问价，并请对方用阿里亚里再说一遍。"
-      - "注意用马达加斯加法郎报的价：1法郎只值五分之一阿里亚里，搞混了会很贵。"
-      - "出一个合理的价格，慢慢靠拢。如果您报了价而对方接受了，就要买。"
-      - "不要为几百阿里亚里纠缠：对您来说是几分钱，对卖家有时是一顿饭。"
-      - "价格不合适，可以礼貌地离开。有时对方会叫您回来。"
-
-  - heading: "不讲价的地方"
-    photo: "artisanat/papier-antemoro"
-    caption: "安巴拉瓦的干花安特莫罗纸。作坊里的价格常常是标明的。"
-    paragraphs:
-      - "在定价商店、超市和中午吃米饭的小饭馆里不讲价。国家公园门票和官方向导的费用由公园规定。城里没有计价器的出租车，上车前要谈好价格。"
-
-  - heading: "最好避免的"
-    bullets:
-      - "给讨要的孩子钱或糖果。这会促使他们逃学去找游客。"
-      - "付钱时掏出一大叠钞票。请把给小费用的零钱分开放。"
-      - "为了自己心里舒服而给巨额小费。这会抬高对下一批旅行者的期望，有时还会在向导之间引起矛盾。"
-
+- heading: 分对象的小费
+  paragraphs:
+  - 以下是旅行社常推荐的参考金额。请根据服务给，最好用阿里亚里：对乡下人来说，小面额美元很难兑换。
+  table:
+    head:
+    - 对象
+    - 常见参考
+    - 时间
+    rows:
+    - - 餐厅服务员
+      - 凑整或账单的5%至10%
+      - 付款时
+    - - 搬运工、挑夫
+      - 相当于1至2美元的阿里亚里
+      - 服务时
+    - - 当地公园向导
+      - 每人每次几美元
+      - 参观结束时
+    - - 司机兼向导
+      - 按天计算，一次性给
+      - 最后一天
+    - - 独木舟船夫、渔民、小帮忙
+      - 几千阿里亚里
+      - 出游结束时
+  bullets:
+  - 给司机兼向导的小费，各旅行社和旅行者的建议差别很大。问问旅行社惯常的数额，也要了解他是受雇的还是自雇的：受雇者更依赖小费。
+  - 把钱放进信封，附上一句感谢。这样更含蓄，也更受欢迎。
+  - 真诚的感谢和网上的好评对向导也很重要。
+- heading: 在市场讲价
+  photo: preparer/ariary-franc-malgache
+  caption: 一位女商贩站在布料摊前。在市场上，第一个价格只是起点。
+  paragraphs:
+  - 在塔那的拉迪格等手工艺品市场，或在卖兰巴布、编织品和木雕的摊位，给外国人的第一个价格常常偏高。只要气氛轻松，提出更低的价格就是交易的一部分。
+  bullets:
+  - 先打招呼。一句带着微笑的salama会改变对话的气氛。
+  - 用ohatrinona?（多少钱？）问价，并请对方用阿里亚里再说一遍。
+  - 注意用马达加斯加法郎报的价：1法郎只值五分之一阿里亚里，搞混了会很贵。
+  - 出一个合理的价格，慢慢靠拢。如果您报了价而对方接受了，就要买。
+  - 不要为几百阿里亚里纠缠：对您来说是几分钱，对卖家有时是一顿饭。
+  - 价格不合适，可以礼貌地离开。有时对方会叫您回来。
+- heading: 不讲价的地方
+  photo: artisanat/papier-antemoro
+  caption: 安巴拉瓦的干花安特莫罗纸。作坊里的价格常常是标明的。
+  paragraphs:
+  - 在定价商店、超市和中午吃米饭的小饭馆里不讲价。国家公园门票和官方向导的费用由公园规定。城里没有计价器的出租车，上车前要谈好价格。
+- heading: 最好避免的
+  bullets:
+  - 给讨要的孩子钱或糖果。这会促使他们逃学去找游客。
+  - 付钱时掏出一大叠钞票。请把给小费用的零钱分开放。
+  - 为了自己心里舒服而给巨额小费。这会抬高对下一批旅行者的期望，有时还会在向导之间引起矛盾。
 sources:
-  - name: "Voyageurs du Monde：去马达加斯加前要知道的事（法语）"
-    url: "https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/"
-  - name: "Evaneos：马达加斯加的小费（英语）"
-    url: "https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/"
-
+- name: Voyageurs du Monde：去马达加斯加前要知道的事（法语）
+  url: https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/a-savoir-avant-de-partir/
+- name: Evaneos：马达加斯加的小费（英语）
+  url: https://www.evaneos.com/madagascar/holidays/essential-information/1378-tipping-in-madagascar/
 related:
-  - preparer/argent
-  - preparer/ariary-franc-malgache
-  - preparer/budget
-  - preparer/mots-malgaches
+- preparer/argent
+- preparer/ariary-franc-malgache
+- preparer/budget
+- preparer/mots-malgaches
