@@ -1,0 +1,66 @@
+template: destination
+name: Nosy Sakatia
+title: 'Nosy Sakatia: nadar con tortugas cerca de Nosy Be | MadaTrust'
+description: 'Guía práctica de Nosy Sakatia: tortugas verdes en las praderas marinas, esnórquel y buceo, una isla tranquila a pocos minutos en barco al oeste de Nosy Be.'
+favourite: false
+photo_note: 'Foto real pendiente: tortuga verde en Nosy Sakatia'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[DATE]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Nosy Sakatia al mejor precio
+verdict: 'Una pequeña isla tranquila al oeste de Nosy Be, a cinco o quince minutos en barco desde la playa de Chanty Beach. Se viene sobre todo a nadar con las tortugas verdes, que pastan en las praderas marinas cerca de la orilla. Más tranquila que Nosy Tanikely, la isla no tiene carreteras: solo senderos, pueblos y mangos. Media jornada basta para las tortugas; una noche en un lodge, para disfrutar de la calma.'
+likes:
+- Las tortugas verdes, fáciles de ver con una máscara
+- La calma, lejos del bullicio de Nosy Be
+dislikes:
+- Mar más agitado de diciembre a abril
+- Salidas en grupo que pueden molestar a las tortugas
+sights:
+- name: Las tortugas de las praderas
+  must: true
+  text: En la bahía de Ambohibe, las tortugas verdes pastan en las praderas poco profundas. Con máscara y tubo se ven a menudo sin alejarse.
+- name: El buceo alrededor de la isla
+  text: Jardines de coral poco profundos para iniciarse y sitios más profundos para buceadores con experiencia, con los centros de Nosy Be o de la isla.
+- name: Los senderos y los pueblos
+  text: Un paseo a pie por la isla, entre playas, mangos y pueblos de pescadores.
+tips:
+- kind: bonplan
+  text: 'Salga temprano por la mañana: el mar está más tranquilo y comparte las tortugas con menos barcos.'
+- kind: avoid
+  text: Tocar o perseguir a las tortugas. Mantenga la distancia y déjelas subir a respirar.
+getting_there:
+- how: Desde Nosy Be
+  text: en barco desde Chanty Beach, en la costa oeste, en cinco a quince minutos.
+- how: En excursión
+  text: la mayoría de los hoteles y centros de buceo de Nosy Be proponen la salida de media jornada.
+facts:
+- label: Cuánto tiempo
+  value: Media jornada o una noche en la isla
+- label: Mejor época
+  value: De abril a noviembre, mar más tranquilo
+- label: Para quién
+  value: Aficionados al esnórquel, buceadores, familias
+related:
+- destinations/nosy-be
+- destinations/nosy-tanikely
+- destinations/nosy-komba
+- preparer/plongee-snorkeling
+faq:
+- q: ¿Es seguro ver tortugas en Nosy Sakatia?
+  a: Nunca hay garantía con animales salvajes, pero las tortugas verdes suelen estar en las praderas de la bahía. Las posibilidades son mayores con un guía local.
+- q: ¿Hace falta saber bucear?
+  a: No. Las tortugas se ven en general con máscara y tubo, cerca de la superficie. El buceo con botella permite descubrir los sitios más profundos de la isla.
+- q: ¿Se puede dormir en la isla?
+  a: Sí, algunos lodges reciben huéspedes. Una noche permite disfrutar de la calma cuando se han ido las excursiones.
+- q: ¿Nosy Sakatia o Nosy Tanikely?
+  a: Tanikely es un parque marino muy concurrido, famoso por sus peces. Sakatia es más tranquila y conocida por sus tortugas. Muchos viajeros hacen las dos.
+sources:
+- name: 'Fairmoove: Nosy Sakatia y sus tortugas'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-sakatia
+- name: 'Evaneos: Nosy Sakatia'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/7315-nosy-sakatia/
