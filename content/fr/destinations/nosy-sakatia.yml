@@ -1,0 +1,66 @@
+template: destination
+name: Nosy Sakatia
+title: 'Nosy Sakatia : nager avec les tortues près de Nosy Be | MadaTrust'
+description: 'Guide pratique de Nosy Sakatia : tortues vertes dans les herbiers, snorkeling et plongée, île calme à quelques minutes de bateau à l''ouest de Nosy Be.'
+favourite: false
+photo_note: 'Photo réelle à fournir : tortue verte à Nosy Sakatia'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Nosy Sakatia au meilleur prix
+verdict: 'Une petite île calme à l''ouest de Nosy Be, à cinq ou quinze minutes de bateau depuis la plage de Chanty Beach. On y vient surtout pour nager avec les tortues vertes, qui broutent les herbiers marins près du rivage. Plus tranquille que Nosy Tanikely, l''île n''a pas de route : des sentiers, des villages et des manguiers. Une demi-journée suffit pour les tortues, une nuit dans un lodge pour profiter du calme.'
+likes:
+- Les tortues vertes, faciles à voir avec un masque
+- L'ambiance calme, loin de l'animation de Nosy Be
+dislikes:
+- Une mer plus agitée de décembre à avril
+- Des sorties en groupe qui peuvent déranger les tortues
+sights:
+- name: Les tortues des herbiers
+  must: true
+  text: Dans la baie d'Ambohibe, les tortues vertes broutent les herbiers peu profonds. Au masque et tuba, on les voit souvent sans aller loin.
+- name: La plongée autour de l'île
+  text: Jardins de corail peu profonds pour débuter et sites plus profonds pour les plongeurs confirmés, avec les centres de Nosy Be ou de l'île.
+- name: Les sentiers et les villages
+  text: Une balade à pied à travers l'île, entre plages, manguiers et villages de pêcheurs.
+tips:
+- kind: bonplan
+  text: 'Partez tôt le matin : la mer est plus calme et vous partagez les tortues avec moins de bateaux.'
+- kind: avoid
+  text: Toucher ou poursuivre les tortues. Gardez vos distances et laissez-les remonter respirer.
+getting_there:
+- how: Depuis Nosy Be
+  text: en bateau depuis Chanty Beach, sur la côte ouest, en cinq à quinze minutes.
+- how: En excursion
+  text: la plupart des hôtels et centres de plongée de Nosy Be proposent la sortie à la demi-journée.
+facts:
+- label: Combien de temps
+  value: Une demi-journée, ou une nuit sur place
+- label: Meilleure période
+  value: D'avril à novembre, mer plus calme
+- label: Pour qui
+  value: Snorkeleurs, plongeurs, familles
+related:
+- destinations/nosy-be
+- destinations/nosy-tanikely
+- destinations/nosy-komba
+- preparer/plongee-snorkeling
+faq:
+- q: Est-on sûr de voir des tortues à Nosy Sakatia ?
+  a: Il n'y a jamais de garantie avec des animaux sauvages, mais les tortues vertes sont souvent présentes dans les herbiers de la baie. Les chances sont meilleures avec un guide local.
+- q: Faut-il savoir plonger ?
+  a: Non. Les tortues se voient en général au masque et tuba, près de la surface. La plongée bouteille permet de découvrir les sites plus profonds autour de l'île.
+- q: Peut-on dormir sur l'île ?
+  a: Oui, quelques lodges accueillent les visiteurs. Une nuit permet de profiter du calme une fois les excursions reparties.
+- q: Nosy Sakatia ou Nosy Tanikely ?
+  a: Tanikely est un parc marin très fréquenté, réputé pour ses poissons. Sakatia est plus calme et connue pour ses tortues. Beaucoup de voyageurs font les deux.
+sources:
+- name: 'Fairmoove : Nosy Sakatia et ses tortues'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-sakatia
+- name: 'Evaneos : Nosy Sakatia'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/7315-nosy-sakatia/

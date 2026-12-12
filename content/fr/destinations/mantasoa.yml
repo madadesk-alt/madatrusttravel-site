@@ -1,0 +1,65 @@
+template: destination
+name: Mantasoa
+title: 'Mantasoa : le lac et l''héritage de Jean Laborde | MadaTrust'
+description: 'Guide pratique de Mantasoa : le grand lac, la maison et l''ancien complexe industriel de Jean Laborde, balades et activités nautiques, à deux heures de route d''Antananarivo.'
+favourite: false
+photo_note: 'Photo réelle à fournir : le lac de Mantasoa'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Les Hautes Terres
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Mantasoa au meilleur prix
+verdict: Un lieu de week-end au bord d'un grand lac artificiel, à une heure et demie ou deux heures de route à l'est de Tana. Au XIXe siècle, le Français Jean Laborde y a bâti pour la reine Ranavalona Ire un complexe industriel étonnant pour l'époque. Il en reste sa maison, devenue musée, et des vestiges des ateliers. Aujourd'hui, on y vient surtout pour l'air frais, les balades entre pins et rizières et les activités sur le lac. Une nuit suffit, deux si vous voulez vraiment vous reposer.
+likes:
+- Le calme du lac, si près de Tana
+- L'histoire surprenante de Jean Laborde
+dislikes:
+- Des week-ends très fréquentés par les habitants de Tana
+- Peu à faire au-delà de deux jours
+sights:
+- name: La maison de Jean Laborde
+  must: true
+  text: La demeure de l'industriel français, transformée en musée, raconte comment il a fabriqué ici outils, armes et bien d'autres produits pour la reine.
+- name: Les vestiges du complexe industriel
+  text: Restes de fours et d'ateliers, éparpillés autour du village, à découvrir avec un guide local.
+- name: Le lac
+  text: Balades en bateau, pédalo ou ski nautique selon les hôtels, et sentiers balisés autour des rives.
+tips:
+- kind: bonplan
+  text: 'Venez en semaine : vous aurez le lac et les sentiers presque pour vous.'
+- kind: avoid
+  text: Rentrer de nuit vers Tana. Prévoyez de repartir avant la fin de l'après-midi.
+getting_there:
+- how: Depuis Antananarivo
+  text: vers l'est, environ une heure et demie à deux heures de route.
+- how: En excursion
+  text: beaucoup d'agences proposent la journée au départ de Tana, mais une nuit sur place est plus reposante.
+facts:
+- label: Combien de jours
+  value: 1 à 2 nuits
+- label: Meilleure période
+  value: Toute l'année, plus sec d'avril à octobre
+- label: Ambiance
+  value: Lieu de villégiature des habitants de Tana
+related:
+- destinations/antananarivo
+- destinations/andasibe
+- destinations/ambohimanga
+faq:
+- q: Peut-on faire Mantasoa dans la journée ?
+  a: Oui, beaucoup d'agences le proposent au départ de Tana. Comptez trois à quatre heures de route aller-retour. Une nuit sur place laisse le temps de profiter du lac sans courir.
+- q: Qui était Jean Laborde ?
+  a: Un aventurier et industriel français du XIXe siècle. Pour la reine Ranavalona Ire, il a bâti à Mantasoa l'un des premiers complexes industriels du pays. Sa maison est aujourd'hui un musée.
+- q: Mantasoa convient-il aux familles ?
+  a: Oui. Les balades sont faciles, le lac occupe les enfants et la route depuis Tana reste courte.
+- q: Fait-il froid à Mantasoa ?
+  a: Les soirées sont fraîches, surtout de juin à septembre. Prévoyez une polaire.
+sources:
+- name: 'Routard : Mantasoa (lac, Jean Laborde)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/mantasoa
+- name: 'Détours Madagascar : Mantasoa, l''héritage de Jean Laborde'
+  url: https://madagascartravel.com/guide-madagascar/destination/mantasoa
