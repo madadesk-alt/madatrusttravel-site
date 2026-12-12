@@ -1,65 +1,61 @@
 template: article
-name: "Recyclingmetall"
-title: "Miniaturen aus Recyclingmetall von Madagaskar: Rikschas, Autos und Fahrräder"
-description: "Konservendosen, Getränkedosen und Schläuche werden zu Miniatur-Rikschas, Autos und Fahrrädern. Die Geschichte dieses Handwerks aus Einfallsreichtum, wo man die Werkstätten in Antsirabe sieht und was man kaufen kann."
-kicker: "Kunsthandwerk"
+name: Recyclingmetall
+title: 'Miniaturen aus Recyclingmetall von Madagaskar: Rikschas, Autos und Fahrräder'
+description: Konservendosen, Getränkedosen und Schläuche werden zu Miniatur-Rikschas, Autos und Fahrrädern. Die Geschichte dieses Handwerks aus Einfallsreichtum, wo man die Werkstätten in Antsirabe sieht und was man kaufen kann.
+kicker: Kunsthandwerk
 breadcrumb:
-  - name: "Madagaskar"
-    page: index
-  - name: "Kunsthandwerk"
-intro: "Auf Madagaskar wird nichts weggeworfen. Konservendosen, Getränkedosen, abgenutzte Flipflops und Fahrradschläuche werden zu Miniatur-Rikschas, Buschtaxis, Fahrrädern, Flugzeugen oder Autos, manchmal unglaublich detailreich. Was einst nur Spielzeug war, das Kinder aus allem bastelten, was sie fanden, ist zu einem echten Kunsthandwerk geworden. Antsirabe, die Stadt der Rikschas, ist der beste Ort, um diesen Handwerkern bei der Arbeit zuzusehen."
-facts_title: "Das Wichtigste"
+- name: Madagaskar
+  page: index
+- name: Kunsthandwerk
+intro: In Madagaskar wird nichts weggeworfen. Konservendosen, Getränkedosen, abgetragene Flipflops und Fahrradschläuche werden zu Miniatur-Rikschas, Buschtaxis, Fahrrädern, Flugzeugen oder Autos, manchmal sehr detailreich. Anfangs waren es Spielzeuge, die Kinder aus Gefundenem bastelten; heute ist es ein eigenständiges Kunsthandwerk. Antsirabe, die Stadt der Rikschas, ist der beste Ort, um diesen Handwerkern bei der Arbeit zuzusehen.
+facts_title: Das Wichtigste
 facts:
-  - label: "Wo man die Werkstätten sieht"
-    value: "Antsirabe, außerdem die Märkte in Tana"
-  - label: "Materialien"
-    value: "Konservendosen, Getränkedosen, Draht, Gummi, Stoff"
-  - label: "Der Klassiker"
-    value: "Die Pousse-pousse-Rikscha und das Buschtaxi mit Gepäck auf dem Dach"
-  - label: "Herstellungsdauer"
-    value: "Von einigen Stunden bis zu mehreren Tagen, je nach Stück"
-  - label: "Vorteil"
-    value: "Leicht und gut zu transportieren"
-
+- label: Wo man die Werkstätten sieht
+  value: Antsirabe, außerdem die Märkte in Tana
+- label: Materialien
+  value: Konservendosen, Getränkedosen, Draht, Gummi, Stoff
+- label: Der Klassiker
+  value: Die Pousse-pousse-Rikscha und das Buschtaxi mit Gepäck auf dem Dach
+- label: Herstellungsdauer
+  value: Von einigen Stunden bis zu mehreren Tagen, je nach Stück
+- label: Vorteil
+  value: Leicht und gut zu transportieren
 sections:
-  - heading: "Ein Handwerk aus Einfallsreichtum"
-    paragraphs:
-      - "In Dörfern und einfachen Stadtvierteln haben madagassische Kinder ihr Spielzeug schon immer selbst gebaut. Aus einer Konservendose wird ein Auto, aus Draht ein Fahrrad, aus einem zerschnittenen Flipflop werden Räder. Man sieht sie noch heute, wie sie ihre kleinen Lastwagen an einem Stock durch die Straßen schieben."
-      - "Handwerker haben diese Tradition aufgegriffen und viel weiter entwickelt. Ihre Miniaturen bilden die Fahrzeuge des Alltags genau nach: die Pousse-pousse von Antsirabe mit ihrem Zieher, das überladene Buschtaxi, den alten 2CV oder Renault 4 der Taxis in Tana, den Lastwagen. Sie bauen auch Flugzeuge, Boote, Motorräder und Tiere."
-      - "Dieses Handwerk sagt viel über Madagaskar: Erfindungsgeist, die Kunst des Reparierens und Wiederverwendens und auch Humor. Die Logos der Dosen bleiben oft auf der Karosserie sichtbar und gehören zum Charme dazu."
-  - heading: "Von der Dose zur Rikscha"
-    paragraphs:
-      - "Die Handwerker sammeln das Metall bei Familien, Restaurants und auf Müllkippen. Sie reinigen es, klopfen es flach, schneiden es mit der Blechschere zu und formen es mit Zange und Hammer. Die Teile werden durch Falzen, Nieten oder Löten mit Zinn verbunden."
-      - "Räder werden manchmal aus Flipflops oder Reifengummi geschnitten, Sitze mit Stoff bezogen, und das Gepäck wird wie auf der Straße aufs Dach geschnürt. Die aufwendigsten Stücke zeigen ein Buschtaxi mit Fahrgästen, Hühnern und Bündeln oder eine Rikscha mit faltbarem Verdeck. Für ein einziges Stück braucht es manchmal mehrere Tage."
-  - heading: "Wo und wie man kauft"
-    paragraphs:
-      - "In Antsirabe zeigen mehrere kleine Werkstätten ihre Arbeit und verkaufen vor Ort. Die Rikschafahrer kennen die Adressen und bringen Sie gern hin. In Tana findet man die Miniaturen auf dem Kunsthandwerksmarkt La Digue und in Läden im Zentrum."
-    bullets:
-      - "Prüfen Sie Lötstellen und Ränder: Ein guter Handwerker biegt sie um, damit sie nicht schneiden."
-      - "Achten Sie auf Details: Räder, die sich drehen, Türen, Lenkrad, bemalte Oberflächen."
-      - "Wickeln Sie die Stücke in Kleidung und legen Sie sie unten in den Koffer."
-      - "Bei kleinen Stücken gibt es kaum Verhandlungsspielraum: Schon das ist viel Arbeit."
-
+- heading: Ein Handwerk aus Einfallsreichtum
+  paragraphs:
+  - In Dörfern und einfachen Stadtvierteln haben madagassische Kinder ihr Spielzeug schon immer selbst gebaut. Aus einer Konservendose wird ein Auto, aus Draht ein Fahrrad, aus einem zerschnittenen Flipflop werden Räder. Man sieht sie noch heute, wie sie ihre kleinen Lastwagen an einem Stock durch die Straßen schieben.
+  - 'Handwerker haben diese Tradition aufgegriffen und viel weiter entwickelt. Ihre Miniaturen bilden die Fahrzeuge des Alltags genau nach: die Pousse-pousse von Antsirabe mit ihrem Zieher, das überladene Buschtaxi, den alten 2CV oder Renault 4 der Taxis in Tana, den Lastwagen. Sie bauen auch Flugzeuge, Boote, Motorräder und Tiere.'
+  - Dieses Handwerk zeigt Einfallsreichtum, die Kunst des Reparierens und Wiederverwendens und auch Humor. Die Logos der Dosen bleiben oft auf der Karosserie sichtbar.
+- heading: Von der Dose zur Rikscha
+  paragraphs:
+  - Die Handwerker sammeln das Metall bei Familien, Restaurants und auf Müllkippen. Sie reinigen es, klopfen es flach, schneiden es mit der Blechschere zu und formen es mit Zange und Hammer. Die Teile werden durch Falzen, Nieten oder Löten mit Zinn verbunden.
+  - Räder werden manchmal aus Flipflops oder Reifengummi geschnitten, Sitze mit Stoff bezogen, und das Gepäck wird wie auf der Straße aufs Dach geschnürt. Die aufwendigsten Stücke zeigen ein Buschtaxi mit Fahrgästen, Hühnern und Bündeln oder eine Rikscha mit faltbarem Verdeck. Für ein einziges Stück braucht es manchmal mehrere Tage.
+- heading: Wo und wie man kauft
+  paragraphs:
+  - In Antsirabe zeigen mehrere kleine Werkstätten ihre Arbeit und verkaufen vor Ort. Die Rikschafahrer kennen die Adressen und bringen Sie gern hin. In Tana findet man die Miniaturen auf dem Kunsthandwerksmarkt La Digue und in Läden im Zentrum.
+  bullets:
+  - 'Prüfen Sie Lötstellen und Ränder: Ein guter Handwerker biegt sie um, damit sie nicht schneiden.'
+  - 'Achten Sie auf Details: Räder, die sich drehen, Türen, Lenkrad, bemalte Oberflächen.'
+  - Wickeln Sie die Stücke in Kleidung und legen Sie sie unten in den Koffer.
+  - 'Bei kleinen Stücken gibt es kaum Verhandlungsspielraum: Schon das ist viel Arbeit.'
 tips:
-  - kind: bonplan
-    text: "Bestellen Sie zu Beginn der Reise ein Stück nach Maß, zum Beispiel ein Buschtaxi in den Farben Ihrer Reise, und holen Sie es ab, wenn Sie wieder durch Antsirabe oder Tana kommen. Die Handwerker mögen solche Herausforderungen."
-  - kind: avoid
-    text: "Diese Miniaturen sehr kleinen Kindern schenken. Die Metallkanten können scharf bleiben: Es sind Dekorationsobjekte, kein Spielzeug."
-
+- kind: bonplan
+  text: Bestellen Sie zu Beginn der Reise ein Stück nach Maß, zum Beispiel ein Buschtaxi in den Farben Ihrer Reise, und holen Sie es ab, wenn Sie wieder durch Antsirabe oder Tana kommen. Die Handwerker mögen solche Herausforderungen.
+- kind: avoid
+  text: 'Diese Miniaturen sehr kleinen Kindern schenken. Die Metallkanten können scharf bleiben: Es sind Dekorationsobjekte, kein Spielzeug.'
 faq:
-  - q: "Lassen sich die Metallminiaturen gut transportieren?"
-    a: "Ja, sie sind leicht. Schützen Sie sie im Koffer gut, in Kleidung eingewickelt, damit kleine Teile wie Spiegel oder Räder nicht verbiegen. Die größten Stücke reisen besser im Handgepäck."
-  - q: "Wo findet man die schönsten Stücke?"
-    a: "In den Werkstätten von Antsirabe, wo Sie die Arbeit sehen und Stücke nach Maß bestellen können. Die Rikschafahrer kennen die Adressen. In Tana hat auch der Kunsthandwerksmarkt La Digue eine gute Auswahl."
-  - q: "Kann man ein Stück nach Maß bestellen?"
-    a: "Ja, und die Handwerker mögen solche Herausforderungen. Bestellen Sie zu Beginn der Reise, zum Beispiel ein Buschtaxi in den Farben Ihrer Reise, und holen Sie es ab, wenn Sie wieder durch Antsirabe oder Tana kommen. Rechnen Sie je nach Aufwand mit einigen Tagen."
-  - q: "Sind diese Miniaturen für Kinder geeignet?"
-    a: "Nicht für sehr kleine. Die Metallkanten können scharf bleiben, auch wenn der Handwerker sie umgebogen hat. Es sind Dekorationsobjekte für das Regal, kein Spielzeug."
-  - q: "Sollte man über den Preis verhandeln?"
-    a: "Bei großen Stücken ein wenig, mit einem Lächeln. Bei kleinen gibt es kaum Spielraum: Die Arbeit ist aufwendig und der Preis schon niedrig. Denken Sie an die Zeit, die das Schneiden, Biegen und Zusammensetzen jedes Details gekostet hat."
-
+- q: Lassen sich die Metallminiaturen gut transportieren?
+  a: Ja, sie sind leicht. Schützen Sie sie im Koffer gut, in Kleidung eingewickelt, damit kleine Teile wie Spiegel oder Räder nicht verbiegen. Die größten Stücke reisen besser im Handgepäck.
+- q: Wo findet man die schönsten Stücke?
+  a: In den Werkstätten von Antsirabe, wo Sie die Arbeit sehen und Stücke nach Maß bestellen können. Die Rikschafahrer kennen die Adressen. In Tana hat auch der Kunsthandwerksmarkt La Digue eine gute Auswahl.
+- q: Kann man ein Stück nach Maß bestellen?
+  a: Ja, und die Handwerker mögen solche Herausforderungen. Bestellen Sie zu Beginn der Reise, zum Beispiel ein Buschtaxi in den Farben Ihrer Reise, und holen Sie es ab, wenn Sie wieder durch Antsirabe oder Tana kommen. Rechnen Sie je nach Aufwand mit einigen Tagen.
+- q: Sind diese Miniaturen für Kinder geeignet?
+  a: Nicht für sehr kleine. Die Metallkanten können scharf bleiben, auch wenn der Handwerker sie umgebogen hat. Es sind Dekorationsobjekte für das Regal, kein Spielzeug.
+- q: Sollte man über den Preis verhandeln?
+  a: 'Bei großen Stücken ein wenig, mit einem Lächeln. Bei kleinen gibt es kaum Spielraum: Die Arbeit ist aufwendig und der Preis schon niedrig. Denken Sie an die Zeit, die das Schneiden, Biegen und Zusammensetzen jedes Details gekostet hat.'
 related:
-  - destinations/antsirabe
-  - artisanat/corne-de-zebu
-  - artisanat/raphia
-  - destinations/antananarivo
+- destinations/antsirabe
+- artisanat/corne-de-zebu
+- artisanat/raphia
+- destinations/antananarivo
