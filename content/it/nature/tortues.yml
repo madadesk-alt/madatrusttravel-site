@@ -1,72 +1,67 @@
 template: article
-name: "Tartarughe"
-title: "Le tartarughe del Madagascar: testuggine raggiata, angonoka e dove vederle"
-description: "Il Madagascar ospita alcune delle tartarughe più minacciate al mondo, tra cui la testuggine raggiata e l'angonoka. Le specie, le minacce, dove osservarle e cosa non comprare mai."
-kicker: "Fauna e flora"
+name: Tartarughe
+title: 'Le tartarughe del Madagascar: testuggine raggiata, angonoka e dove vederle'
+description: Il Madagascar ospita alcune delle tartarughe più minacciate al mondo, tra cui la testuggine raggiata e l'angonoka. Le specie, le minacce, dove osservarle e cosa non comprare mai.
+kicker: Fauna e flora
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Fauna e flora"
-intro: "La testuggine raggiata ha sul carapace stelle gialle su fondo nero. La si incontra ancora nella foresta spinosa del Sud, ai bordi delle piste. L'angonoka, invece, vive solo in una piccola zona del Nord-Ovest, e in natura ne resterebbero poche decine di adulti. Queste due specie e altre tre tartarughe dell'isola sono classificate in pericolo critico di estinzione. La minaccia principale è il traffico di animali da compagnia."
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Fauna e flora
+intro: La testuggine raggiata ha sul carapace stelle gialle su fondo nero. La si incontra ancora nella foresta spinosa del Sud, ai bordi delle piste. L'angonoka, invece, vive solo in una piccola zona del Nord-Ovest, e in natura ne resterebbero poche decine di adulti. Queste due specie e altre tre tartarughe dell'isola sono classificate in pericolo critico di estinzione. La minaccia principale è il traffico di animali da compagnia.
+facts_title: L'essenziale
 facts:
-  - label: "Specie terrestri"
-    value: "Testuggine raggiata, angonoka, testuggine ragno, testuggine a coda piatta"
-  - label: "Stato"
-    value: "Tutte in pericolo critico (IUCN)"
-  - label: "Dove vederle"
-    value: "Foresta spinosa del Sud, Villaggio delle Tartarughe vicino a Ifaty, centro di Ampijoroa ad Ankarafantsika"
-  - label: "Protezione"
-    value: "Appendice I della CITES, commercio internazionale vietato"
-  - label: "Da non fare mai"
-    value: "Comprarne una, anche giovane, anche al mercato"
-
+- label: Specie terrestri
+  value: Testuggine raggiata, angonoka, testuggine ragno, testuggine a coda piatta
+- label: Stato
+  value: Tutte in pericolo critico (IUCN)
+- label: Dove vederle
+  value: Foresta spinosa del Sud, Villaggio delle Tartarughe vicino a Ifaty, centro di Ampijoroa ad Ankarafantsika
+- label: Protezione
+  value: Appendice I della CITES, commercio internazionale vietato
+- label: Da non fare mai
+  value: Comprarne una, anche giovane, anche al mercato
 sections:
-  - heading: "La testuggine raggiata, sokake"
-    paragraphs:
-      - "La testuggine raggiata vive nell'estremo sud e nel sud-ovest dell'isola, nella foresta spinosa e nella boscaglia secca. I malgasci la chiamano sokake. Può vivere a lungo: Tu'i Malila, una testuggine raggiata regalata al re di Tonga, sarebbe morta a circa 188 anni."
-      - "In alcune regioni ucciderla o mangiarla è fady, e questo l'ha protetta a lungo. Ma gli adulti vengono venduti per la carne nei mercati di Tuléar e Fort-Dauphin, e i piccoli partono di contrabbando verso l'Asia, dove diventano animali da compagnia."
-  - heading: "L'angonoka, la più rara"
-    paragraphs:
-      - "L'angonoka, detta anche testuggine vomere, vive solo nella zona della baia di Baly, a nord-ovest. Deve il nome a una placca del piastrone che ricorda il vomere di un aratro. Un rapporto del 2025 stima che in natura restino probabilmente solo poche decine di adulti."
-      - "Il parco nazionale della baia di Baly è stato creato nel 1997 per proteggerla. Il centro di Ampijoroa, nel parco di Ankarafantsika, alleva angonoka in cattività per poi liberarle. Si può visitare e vedere giovani tartarughe delle due grandi specie."
-  - heading: "Le piccole tartarughe"
-    paragraphs:
-      - "La testuggine ragno, Pyxis arachnoides, sta nel palmo di una mano. Vive sulla costa sud-occidentale, nella sabbia della foresta spinosa. La testuggine a coda piatta, o kapidolo, vive solo nel Menabe, intorno a Morondava. Entrambe sono ricercate dai collezionisti e classificate in pericolo critico."
-      - "Il Madagascar ha anche una tartaruga d'acqua dolce minacciata, la rere, o podocnemide del Madagascar, e tartarughe marine che depongono le uova su alcune spiagge del Nord e dell'Ovest."
-  - heading: "Dove osservarle"
-    photo: "destinations/tulear-ifaty"
-    caption: "La costa di Ifaty, a nord di Tuléar. La vicina foresta spinosa ospita ancora testuggini raggiate."
-    paragraphs:
-      - "Vicino a Ifaty, a nord di Tuléar, il Villaggio delle Tartarughe accoglie testuggini raggiate e testuggini ragno sequestrate ai trafficanti. La visita spiega la loro biologia e il lavoro per liberarle. Nel parco di Tsimanampetsotsa, più a sud, si possono vedere testuggini raggiate in libertà."
-      - "Nel Nord-Ovest, il centro di Ampijoroa, all'ingresso del parco di Ankarafantsika, mostra i programmi di allevamento dell'angonoka. Non contate di vedere un'angonoka selvatica: i suoi siti sono tenuti segreti per proteggerla dai bracconieri."
-
+- heading: La testuggine raggiata, sokake
+  paragraphs:
+  - 'La testuggine raggiata vive nell''estremo sud e nel sud-ovest dell''isola, nella foresta spinosa e nella boscaglia secca. I malgasci la chiamano sokake. Può vivere a lungo: Tu''i Malila, una testuggine raggiata regalata al re di Tonga, sarebbe morta a circa 188 anni.'
+  - In alcune regioni ucciderla o mangiarla è fady, e questo l'ha protetta a lungo. Ma gli adulti vengono venduti per la carne nei mercati di Tuléar e Fort-Dauphin, e i piccoli partono di contrabbando verso l'Asia, dove diventano animali da compagnia.
+- heading: L'angonoka, la più rara
+  paragraphs:
+  - L'angonoka, detta anche testuggine vomere, vive solo nella zona della baia di Baly, a nord-ovest. Deve il nome a una placca del piastrone che ricorda il vomere di un aratro. Un rapporto del 2025 stima che in natura restino probabilmente solo poche decine di adulti.
+  - Il parco nazionale della baia di Baly è stato creato nel 1997 per proteggerla. Il centro di Ampijoroa, nel parco di Ankarafantsika, alleva angonoka in cattività per poi liberarle. Si può visitare e vedere giovani tartarughe delle due grandi specie.
+- heading: Le piccole tartarughe
+  paragraphs:
+  - La testuggine ragno, Pyxis arachnoides, sta nel palmo di una mano e vive sulla costa sud-occidentale, nella sabbia della foresta spinosa. La testuggine a coda piatta, o kapidolo, vive solo nel Menabe, intorno a Morondava. Entrambe sono ricercate dai collezionisti e classificate in pericolo critico.
+  - Il Madagascar ha anche una tartaruga d'acqua dolce minacciata, la rere, o podocnemide del Madagascar, e tartarughe marine che depongono le uova su alcune spiagge del Nord e dell'Ovest.
+- heading: Dove osservarle
+  photo: destinations/tulear-ifaty
+  caption: La costa di Ifaty, a nord di Tuléar. La vicina foresta spinosa ospita ancora testuggini raggiate.
+  paragraphs:
+  - Vicino a Ifaty, a nord di Tuléar, il Villaggio delle Tartarughe accoglie testuggini raggiate e testuggini ragno sequestrate ai trafficanti. La visita spiega la loro biologia e il lavoro per liberarle. Nel parco di Tsimanampetsotsa, più a sud, si possono vedere testuggini raggiate in libertà.
+  - 'Nel Nord-Ovest, il centro di Ampijoroa, all''ingresso del parco di Ankarafantsika, mostra i programmi di allevamento dell''angonoka. Non contate di vedere un''angonoka selvatica: i suoi siti sono tenuti segreti per proteggerla dai bracconieri.'
 tips:
-  - kind: bonplan
-    text: "Se passate da Ifaty, riservate un'ora al Villaggio delle Tartarughe. Il biglietto finanzia le cure agli animali sequestrati, e le guide spiegano molto bene il traffico."
-  - kind: avoid
-    text: "Comprare una tartaruga o un carapace, anche se ve lo presentano come allevato in cattività. È illegale, sarete fermati in aeroporto e ogni acquisto incoraggia il bracconaggio."
-
+- kind: bonplan
+  text: Se passate da Ifaty, riservate un'ora al Villaggio delle Tartarughe. Il biglietto finanzia le cure agli animali sequestrati, e le guide spiegano molto bene il traffico.
+- kind: avoid
+  text: Comprare una tartaruga o un carapace, anche se ve lo presentano come allevato in cattività. È illegale, sarete fermati in aeroporto e ogni acquisto incoraggia il bracconaggio.
 faq:
-  - q: "Le tartarughe del Madagascar sono protette?"
-    a: "Sì. Le tartarughe terrestri dell'isola sono iscritte all'appendice I della CITES, che ne vieta il commercio internazionale, e sono protette dalla legge malgascia. Sono tutte in pericolo critico."
-  - q: "Quante angonoka restano?"
-    a: "Pochissime. Un rapporto del 2025 stima che in natura restino probabilmente solo poche decine di adulti, nella zona della baia di Baly."
-  - q: "Dove vedere le testuggini raggiate?"
-    a: "Al Villaggio delle Tartarughe vicino a Ifaty, che accoglie animali sequestrati, e in libertà nella foresta spinosa del Sud, per esempio nel parco di Tsimanampetsotsa."
-  - q: "Cosa fare se mi offrono una tartaruga in vendita?"
-    a: "Rifiutate e, se potete, segnalatelo alla guida o alle autorità del parco più vicino. Non comprate per «salvare» l'animale: pagate il trafficante."
-
+- q: Le tartarughe del Madagascar sono protette?
+  a: Sì. Le tartarughe terrestri dell'isola sono iscritte all'appendice I della CITES, che ne vieta il commercio internazionale, e sono protette dalla legge malgascia. Sono tutte in pericolo critico.
+- q: Quante angonoka restano?
+  a: Pochissime. Un rapporto del 2025 stima che in natura restino probabilmente solo poche decine di adulti, nella zona della baia di Baly.
+- q: Dove vedere le testuggini raggiate?
+  a: Al Villaggio delle Tartarughe vicino a Ifaty, che accoglie animali sequestrati, e in libertà nella foresta spinosa del Sud, per esempio nel parco di Tsimanampetsotsa.
+- q: Cosa fare se mi offrono una tartaruga in vendita?
+  a: 'Rifiutate e, se potete, segnalatelo alla guida o alle autorità del parco più vicino. Non comprate per «salvare» l''animale: pagate il trafficante.'
 sources:
-  - name: "Wildlife Conservation Society, «A Slow and Steady Decline» (in inglese)"
-    url: "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/4626/A-Slow-and-Steady-Decline.aspx"
-  - name: "Mongabay, «New report warns 54% of turtles and tortoises are at risk of extinction», agosto 2025 (in inglese)"
-    url: "https://news.mongabay.com/2025/08/new-report-warns-54-of-turtles-and-tortoises-are-at-risk-of-extinction/"
-
+- name: Wildlife Conservation Society, «A Slow and Steady Decline» (in inglese)
+  url: https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/4626/A-Slow-and-Steady-Decline.aspx
+- name: Mongabay, «New report warns 54% of turtles and tortoises are at risk of extinction», agosto 2025 (in inglese)
+  url: https://news.mongabay.com/2025/08/new-report-warns-54-of-turtles-and-tortoises-are-at-risk-of-extinction/
 related:
-  - destinations/tulear-ifaty
-  - destinations/ankarafantsika
-  - nature/foret-epineuse
-  - nature/especes-disparues
-  - culture/fady
-  - destinations/morondava
+- destinations/tulear-ifaty
+- destinations/ankarafantsika
+- nature/foret-epineuse
+- nature/especes-disparues
+- culture/fady
+- destinations/morondava

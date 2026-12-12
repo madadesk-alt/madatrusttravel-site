@@ -1,78 +1,74 @@
 template: article
-name: "Camaleonti"
-title: "I camaleonti del Madagascar: specie, colori e dove vederli"
-description: "Quasi la metà dei camaleonti del mondo vive in Madagascar, dal camaleonte pantera di Nosy Be ai minuscoli Brookesia. I loro segreti, le specie da conoscere, dove vederli e come osservarli."
-kicker: "Fauna e flora"
+name: Camaleonti
+title: 'I camaleonti del Madagascar: specie, colori e dove vederli'
+description: Quasi la metà dei camaleonti del mondo vive in Madagascar, dal camaleonte pantera di Nosy Be ai minuscoli Brookesia. I loro segreti, le specie da conoscere, dove vederli e come osservarli.
+kicker: Fauna e flora
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Fauna e flora"
-intro: "Il Madagascar ospita quasi la metà delle specie di camaleonti conosciute al mondo. Ci sono il camaleonte di Parson, grande come un avambraccio, il camaleonte pantera dai colori di un fuoco d'artificio e dei Brookesia così piccoli da stare su un'unghia. Li si incontra al bordo di un sentiero, su un ramo sopra la strada, a volte persino nel giardino dell'hotel. Spesso basta un'uscita notturna con una buona guida per vederne diverse specie in un'ora."
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Fauna e flora
+intro: Il Madagascar ospita quasi la metà delle specie di camaleonti conosciute al mondo. Ci sono il camaleonte di Parson, grande come un avambraccio, il camaleonte pantera dai colori di un fuoco d'artificio e dei Brookesia così piccoli da stare su un'unghia. Li si incontra al bordo di un sentiero, su un ramo sopra la strada, a volte persino nel giardino dell'hotel. Spesso basta un'uscita notturna con una buona guida per vederne diverse specie in un'ora.
+facts_title: L'essenziale
 facts:
-  - label: "Diversità"
-    value: "Quasi la metà delle specie del mondo"
-  - label: "Il più grande"
-    value: "Il camaleonte di Parson e il camaleonte di Oustalet"
-  - label: "Il più piccolo"
-    value: "Brookesia nana, scoperto nel Nord"
-  - label: "Quando cercarli"
-    value: "Di notte, quando dormono pallidi sui rami"
-  - label: "Stato"
-    value: "Tutte le specie sono protette"
-
+- label: Diversità
+  value: Quasi la metà delle specie del mondo
+- label: Il più grande
+  value: Il camaleonte di Parson e il camaleonte di Oustalet
+- label: Il più piccolo
+  value: Brookesia nana, scoperto nel Nord
+- label: Quando cercarli
+  value: Di notte, quando dormono pallidi sui rami
+- label: Stato
+  value: Tutte le specie sono protette
 sections:
-  - heading: "Un animale pieno di sorprese"
-    paragraphs:
-      - "Il camaleonte sembra un'invenzione. I suoi occhi si muovono indipendentemente l'uno dall'altro, tanto che può guardare avanti e indietro contemporaneamente. Quando individua una preda, fa convergere i due occhi per stimare la distanza, poi proietta la lingua, a volte più lunga del corpo, in una frazione di secondo. Le zampe a pinza e la coda arrotolata gli permettono di tenersi sui rami più sottili."
-      - "Si muove lentamente, dondolando il corpo avanti e indietro come una foglia al vento. È una forma di mimetismo: un predatore fa fatica a notare qualcosa che si muove come il fogliame."
-      - "In Madagascar i camaleonti hanno a volte una cattiva reputazione. In alcune regioni si dice che portino sfortuna, e molte persone evitano di toccarli. Questo fady li protegge un po'."
-  - heading: "Le specie che potreste incontrare"
-    photo: "destinations/montagne-d-ambre"
-    caption: "Un camaleonte della Montagne d'Ambre (Calumma amber), maschio."
-    bullets:
-      - "Il camaleonte pantera, coloratissimo, frequente a Nosy Be, ad Ambanja e nel Nord. I maschi sono rossi, verdi, blu o turchesi a seconda della regione in cui vivono. Si vedono spesso nei giardini."
-      - "Il camaleonte di Parson, verde o turchese, uno dei più grandi al mondo, nelle foreste umide dell'Est come Andasibe e Ranomafana. È lento, discreto e impressionante."
-      - "Il camaleonte di Oustalet, anch'esso grande, comune perfino nei giardini, nelle siepi e ai bordi delle strade in gran parte dell'isola."
-      - "I camaleonti con corna o naso allungato, alcune specie dei quali portano sul muso appendici sorprendenti."
-      - "I Brookesia, minuscoli e marroni, che vivono tra le foglie morte. Brookesia nana, descritto nel 2021, è uno dei rettili più piccoli conosciuti. Queste specie si cercano alla Montagne d'Ambre e in altre foreste del Nord."
-  - heading: "A cosa servono i colori"
-    paragraphs:
-      - "I camaleonti non cambiano colore per confondersi con l'ambiente, contrariamente a un'idea diffusa. Cambiano soprattutto in base all'umore, alla temperatura e alla luce. Sotto la pelle, alcune cellule contengono minuscoli cristalli che riflettono la luce in modo diverso a seconda che siano ravvicinati o distanziati."
-      - "Un maschio si schiarisce e si illumina per impressionare una femmina o intimidire un rivale. Una femmina già fecondata assume a volte colori scuri con macchie vivaci per segnalare che non è disponibile. Un animale stressato o infreddolito si scurisce."
-      - "Di notte i camaleonti dormono in cima ai rami e diventano pallidissimi, quasi bianchi. È il momento migliore per individuarli con la torcia: risaltano nettamente sul fogliame scuro."
-  - heading: "Dove vederli"
-    paragraphs:
-      - "Le foreste umide dell'Est, Andasibe e Ranomafana in testa, ospitano molte specie, tra cui il camaleonte di Parson. Al Nord, la Montagne d'Ambre è il posto ideale per i Brookesia e diverse specie rare. Nosy Be e la sua regione sono il regno del camaleonte pantera. Nell'Ovest e nel Sud, il camaleonte di Oustalet e altre specie degli ambienti secchi si vedono ai bordi delle piste."
-      - "La stagione delle piogge, da novembre a marzo, è la più favorevole: i camaleonti sono più attivi, ed è il periodo riproduttivo per molte specie. Ma se ne vedono tutto l'anno."
-  - heading: "Osservarli bene"
-    bullets:
-      - "Guardate senza toccare: manipolarli li stressa e può ferirli."
-      - "Evitate di abbagliarli a lungo con la torcia o il flash."
-      - "Non spostateli per una foto migliore."
-      - "Rifiutate le foto in cui vi mettono un camaleonte sulla mano a bordo strada in cambio di una mancia."
-
+- heading: Un animale pieno di sorprese
+  paragraphs:
+  - Il camaleonte sembra un'invenzione. I suoi occhi si muovono indipendentemente l'uno dall'altro, tanto che può guardare avanti e indietro contemporaneamente. Quando individua una preda, fa convergere i due occhi per stimare la distanza, poi proietta la lingua, a volte più lunga del corpo, in una frazione di secondo. Le zampe a pinza e la coda arrotolata gli permettono di tenersi sui rami più sottili.
+  - 'Si muove lentamente, dondolando il corpo avanti e indietro come una foglia al vento. È una forma di mimetismo: un predatore fa fatica a notare qualcosa che si muove come il fogliame.'
+  - In Madagascar i camaleonti hanno a volte una cattiva reputazione. In alcune regioni si dice che portino sfortuna e molte persone evitano di toccarli, un fady che li protegge un po'.
+- heading: Le specie che potreste incontrare
+  photo: destinations/montagne-d-ambre
+  caption: Un camaleonte della Montagne d'Ambre (Calumma amber), maschio.
+  bullets:
+  - Il camaleonte pantera, coloratissimo, frequente a Nosy Be, ad Ambanja e nel Nord. I maschi sono rossi, verdi, blu o turchesi a seconda della regione in cui vivono. Si vedono spesso nei giardini.
+  - Il camaleonte di Parson, verde o turchese, uno dei più grandi al mondo, nelle foreste umide dell'Est come Andasibe e Ranomafana. È lento, discreto e impressionante.
+  - Il camaleonte di Oustalet, anch'esso grande, comune perfino nei giardini, nelle siepi e ai bordi delle strade in gran parte dell'isola.
+  - I camaleonti con corna o naso allungato, alcune specie dei quali portano sul muso appendici sorprendenti.
+  - I Brookesia, minuscoli e marroni, che vivono tra le foglie morte. Brookesia nana, descritto nel 2021, è uno dei rettili più piccoli conosciuti. Queste specie si cercano alla Montagne d'Ambre e in altre foreste del Nord.
+- heading: A cosa servono i colori
+  paragraphs:
+  - I camaleonti non cambiano colore per confondersi con l'ambiente, contrariamente a un'idea diffusa. Cambiano soprattutto in base all'umore, alla temperatura e alla luce. Sotto la pelle, alcune cellule contengono minuscoli cristalli che riflettono la luce in modo diverso a seconda che siano ravvicinati o distanziati.
+  - Un maschio si schiarisce e si illumina per impressionare una femmina o intimidire un rivale. Una femmina già fecondata assume a volte colori scuri con macchie vivaci per segnalare che non è disponibile. Un animale stressato o infreddolito si scurisce.
+  - 'Di notte i camaleonti dormono in cima ai rami e diventano pallidissimi, quasi bianchi. È il momento migliore per individuarli con la torcia: risaltano nettamente sul fogliame scuro.'
+- heading: Dove vederli
+  paragraphs:
+  - Le foreste umide dell'Est, Andasibe e Ranomafana in testa, ospitano molte specie, tra cui il camaleonte di Parson. Al Nord, la Montagne d'Ambre è il posto ideale per i Brookesia e diverse specie rare. Nosy Be e la sua regione sono il regno del camaleonte pantera. Nell'Ovest e nel Sud, il camaleonte di Oustalet e altre specie degli ambienti secchi si vedono ai bordi delle piste.
+  - 'La stagione delle piogge, da novembre a marzo, è la più favorevole: i camaleonti sono più attivi, ed è il periodo riproduttivo per molte specie. Ma se ne vedono tutto l''anno.'
+- heading: Osservarli bene
+  bullets:
+  - 'Guardate senza toccare: manipolarli li stressa e può ferirli.'
+  - Evitate di abbagliarli a lungo con la torcia o il flash.
+  - Non spostateli per una foto migliore.
+  - Rifiutate le foto in cui vi mettono un camaleonte sulla mano a bordo strada in cambio di una mancia.
 tips:
-  - kind: bonplan
-    text: "Prenotate una visita notturna ad Andasibe, Ranomafana o alla Montagne d'Ambre. In due ore una buona guida vi mostra spesso diverse specie di camaleonti, rane e lemuri notturni. Portate una frontale e scarpe chiuse."
-  - kind: avoid
-    text: "Comprare o raccogliere un camaleonte. Tutte le specie sono protette, e la loro uscita dal paese è rigorosamente regolamentata."
-
+- kind: bonplan
+  text: Prenotate una visita notturna ad Andasibe, Ranomafana o alla Montagne d'Ambre. In due ore una buona guida vi mostra spesso diverse specie di camaleonti, rane e lemuri notturni. Portate una frontale e scarpe chiuse.
+- kind: avoid
+  text: Comprare o raccogliere un camaleonte. Tutte le specie sono protette, e la loro uscita dal paese è rigorosamente regolamentata.
 faq:
-  - q: "Quante specie di camaleonti vivono in Madagascar?"
-    a: "Quasi la metà delle specie conosciute al mondo. E se ne descrivono ancora regolarmente di nuove, soprattutto tra le specie piccolissime che vivono tra le foglie morte. Il Madagascar è di gran lunga il paese più ricco per questi animali."
-  - q: "Dove vedere il camaleonte pantera?"
-    a: "Nel Nord, soprattutto a Nosy Be, intorno ad Ambanja e a Diego-Suarez. Si mostra spesso nei giardini, nelle siepi e ai bordi dei sentieri. I maschi hanno colori diversi a seconda della regione: rossi, verdi, blu o turchesi."
-  - q: "I camaleonti sono pericolosi?"
-    a: "No. Possono aprire la bocca e soffiare per intimidire, e a volte pizzicare se manipolati, ma non sono velenosi. Il vero rischio è per loro: toccarli li stressa e può ferirli."
-  - q: "Qual è il momento migliore per vederli?"
-    a: "Di notte, con una guida e una torcia. I camaleonti dormono in cima ai rami e diventano pallidissimi: risaltano allora nettamente sul fogliame scuro. La stagione delle piogge, da novembre a marzo, è la più favorevole, ma se ne vedono tutto l'anno."
-  - q: "I camaleonti cambiano colore per mimetizzarsi?"
-    a: "Non proprio. Cambiano soprattutto in base all'umore, alla temperatura e alla luce. Un maschio si illumina per impressionare una femmina o un rivale, un animale stressato o infreddolito si scurisce. Il mimetismo viene piuttosto dalla loro andatura lenta, che imita una foglia al vento."
-
+- q: Quante specie di camaleonti vivono in Madagascar?
+  a: Quasi la metà delle specie conosciute al mondo. E se ne descrivono ancora regolarmente di nuove, soprattutto tra le specie piccolissime che vivono tra le foglie morte. Il Madagascar è di gran lunga il paese più ricco per questi animali.
+- q: Dove vedere il camaleonte pantera?
+  a: 'Nel Nord, soprattutto a Nosy Be, intorno ad Ambanja e a Diego-Suarez. Si mostra spesso nei giardini, nelle siepi e ai bordi dei sentieri. I maschi hanno colori diversi a seconda della regione: rossi, verdi, blu o turchesi.'
+- q: I camaleonti sono pericolosi?
+  a: 'No. Possono aprire la bocca e soffiare per intimidire, e a volte pizzicare se manipolati, ma non sono velenosi. Il vero rischio è per loro: toccarli li stressa e può ferirli.'
+- q: Qual è il momento migliore per vederli?
+  a: 'Di notte, con una guida e una torcia. I camaleonti dormono in cima ai rami e diventano pallidissimi: risaltano allora nettamente sul fogliame scuro. La stagione delle piogge, da novembre a marzo, è la più favorevole, ma se ne vedono tutto l''anno.'
+- q: I camaleonti cambiano colore per mimetizzarsi?
+  a: Non proprio. Cambiano soprattutto in base all'umore, alla temperatura e alla luce. Un maschio si illumina per impressionare una femmina o un rivale, un animale stressato o infreddolito si scurisce. Il mimetismo viene piuttosto dalla loro andatura lenta, che imita una foglia al vento.
 related:
-  - destinations/montagne-d-ambre
-  - destinations/nosy-be
-  - destinations/andasibe
-  - destinations/ranomafana
-  - nature/lemuriens
+- destinations/montagne-d-ambre
+- destinations/nosy-be
+- destinations/andasibe
+- destinations/ranomafana
+- nature/lemuriens
