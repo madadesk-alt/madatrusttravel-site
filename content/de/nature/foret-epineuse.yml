@@ -1,76 +1,71 @@
 template: article
-name: "Dornenwald"
-title: "Der Dornenwald im Süden Madagaskars: Didiereagewächse, Pachypodien und wo man ihn sieht"
-description: "Im Südwesten wachsen im Dornenwald Pflanzen, die es nirgendwo sonst gibt: Didiereagewächse, Pachypodien, Wolfsmilchgewächse und Baobabs. Wie er aussieht, was dort lebt und die besten Orte."
-kicker: "Tier- und Pflanzenwelt"
+name: Dornenwald
+title: 'Der Dornenwald im Süden Madagaskars: Didiereagewächse, Pachypodien und wo man ihn sieht'
+description: 'Im Südwesten wachsen im Dornenwald Pflanzen, die es nirgendwo sonst gibt: Didiereagewächse, Pachypodien, Wolfsmilchgewächse und Baobabs. Wie er aussieht, was dort lebt und die besten Orte.'
+kicker: Tier- und Pflanzenwelt
 breadcrumb:
-  - name: "Madagaskar"
-    page: index
-  - name: "Tier- und Pflanzenwelt"
-intro: "Man denkt an eine mexikanische Wüste, doch keine dieser Pflanzen ist ein Kaktus. Im Südwesten Madagaskars reihen sich im Dornenwald stachelige Stämme, die über zehn Meter hoch werden, flaschenförmige Sträucher und bauchige Baobabs. Es regnet wenig und unregelmäßig. Rund 95 % der Pflanzenarten dieser Region wachsen nirgendwo sonst."
-facts_title: "Das Wichtigste"
+- name: Madagaskar
+  page: index
+- name: Tier- und Pflanzenwelt
+intro: Man denkt an eine mexikanische Wüste, doch keine dieser Pflanzen ist ein Kaktus. Im Südwesten Madagaskars reihen sich im Dornenwald stachelige Stämme, die über zehn Meter hoch werden, flaschenförmige Sträucher und bauchige Baobabs. Es regnet wenig und unregelmäßig. Rund 95 % der Pflanzenarten dieser Region wachsen nirgendwo sonst.
+facts_title: Das Wichtigste
 facts:
-  - label: "Wo"
-    value: "Der Süden und Südwesten, von Tuléar bis Fort-Dauphin"
-  - label: "Typische Pflanzen"
-    value: "Didiereagewächse, Pachypodien, Wolfsmilchgewächse, Baobabs"
-  - label: "Endemismus"
-    value: "Rund 95 % der Pflanzenarten gibt es nur in dieser Region"
-  - label: "Wo man ihn sieht"
-    value: "Ifaty, Berenty, Tsimanampetsotsa, Andohahela"
-  - label: "Schutz"
-    value: "Weniger als 10 % der Fläche sind geschützt"
-
+- label: Wo
+  value: Der Süden und Südwesten, von Tuléar bis Fort-Dauphin
+- label: Typische Pflanzen
+  value: Didiereagewächse, Pachypodien, Wolfsmilchgewächse, Baobabs
+- label: Endemismus
+  value: Rund 95 % der Pflanzenarten gibt es nur in dieser Region
+- label: Wo man ihn sieht
+  value: Ifaty, Berenty, Tsimanampetsotsa, Andohahela
+- label: Schutz
+  value: Weniger als 10 % der Fläche sind geschützt
 sections:
-  - heading: "Didiereagewächse, falsche Kakteen"
-    paragraphs:
-      - "Die Didiereagewächse sind eine Pflanzenfamilie, die es nur auf Madagaskar gibt. Ihre elf Arten sehen aus wie Kakteen, mit kleinen Blättern und langen Dornen, doch ihre Stämme sind holzig statt fleischig. Alluaudia procera treibt graue Stämme voller Dornen und kleiner runder Blätter in die Höhe, manchmal über zehn Meter."
-      - "Lemuren klettern daran, ohne sich zu verletzen, besonders die Larvensifakas, die von einem dornigen Stamm zum nächsten springen. In Berenty können Sie ihnen dabei zusehen."
-  - heading: "Pachypodien, Wolfsmilch und Baobabs"
-    paragraphs:
-      - "Pachypodien sind Pflanzen mit verdicktem Stamm, der Wasser speichert. Manche sehen aus wie Flaschen, andere wie Elefantenfüße. Ihre gelben oder weißen Blüten erscheinen am Ende der Trockenzeit, wenn der Strauch manchmal kein einziges Blatt mehr trägt. Man sieht sie auch auf den Felsen des Isalo."
-      - "Baumförmige Wolfsmilchgewächse mit weißem Milchsaft und mehrere Baobab-Arten vervollständigen die Landschaft. Bei Ifaty haben manche Baobabs riesige Stämme bei geringer Höhe, was ihnen die Silhouette einer Teekanne gibt."
-  - heading: "Eine angepasste Tierwelt"
-    paragraphs:
-      - "Im Dornenwald leben die Strahlenschildkröte, mehrere Vogelarten, die es nur hier gibt, wie die Monias-Stelzenralle, und an Trockenheit angepasste Lemuren, darunter der Larvensifaka und der Katta. Reptilien sind zahlreich, besonders Leguane und Schlangen, die sich in der Sonne wärmen."
-      - "Die Tiere sind vor allem früh am Morgen und am späten Nachmittag aktiv. Mittags ist es sehr heiß, und der Wald wirkt leer."
-  - heading: "Wo man ihn sieht"
-    photo: "destinations/berenty"
-    caption: "Berenty bei Fort-Dauphin. Das Reservat verbindet Dornenwald und Galeriewald, mit Kattas und Sifakas."
-    paragraphs:
-      - "Bei Tuléar hat die Gegend von Ifaty und Mangily mehrere kleine Dornenwald-Reservate, die man früh am Morgen gut zu Fuß besuchen kann. Weiter südlich verbindet der Nationalpark Tsimanampetsotsa Dornenwald, einen Salzsee und Höhlen."
-      - "Bei Fort-Dauphin lassen sich das Reservat Berenty und Parzelle 3 des Nationalparks Andohahela leicht besuchen. Die Straße von Fort-Dauphin nach Amboasary führt an langen Abschnitten mit Didiereagewächsen vorbei."
-  - heading: "Ein bedrohter Wald"
-    paragraphs:
-      - "Weniger als 10 % des Dornenwalds sind geschützt. Der Rest schrumpft durch Holzkohleherstellung, Rodungen für Felder und Viehzucht. Die Pflanzen wachsen sehr langsam, und ein abgeholzter Wald braucht Jahrzehnte, um zurückzukehren, wenn überhaupt."
-      - "Wenn Sie Reservate besuchen, die von lokalen Vereinen geführt werden, tragen Sie direkt zu ihrem Schutz bei. Kaufen Sie keine Gegenstände aus dem Holz von Didiereagewächsen oder Baobabs."
-
+- heading: Didiereagewächse, falsche Kakteen
+  paragraphs:
+  - Die Didiereagewächse sind eine Pflanzenfamilie, die es nur auf Madagaskar gibt. Ihre elf Arten sehen aus wie Kakteen, mit kleinen Blättern und langen Dornen, doch ihre Stämme sind holzig statt fleischig. Alluaudia procera treibt graue Stämme voller Dornen und kleiner runder Blätter in die Höhe, manchmal über zehn Meter.
+  - Lemuren klettern daran, ohne sich zu verletzen, besonders die Larvensifakas, die von einem dornigen Stamm zum nächsten springen. In Berenty können Sie ihnen dabei zusehen.
+- heading: Pachypodien, Wolfsmilch und Baobabs
+  paragraphs:
+  - Pachypodien sind Pflanzen mit verdicktem Stamm, der Wasser speichert. Manche sehen aus wie Flaschen, andere wie Elefantenfüße. Ihre gelben oder weißen Blüten erscheinen am Ende der Trockenzeit, wenn der Strauch manchmal kein einziges Blatt mehr trägt. Man sieht sie auch auf den Felsen des Isalo.
+  - Baumförmige Wolfsmilchgewächse mit weißem Milchsaft und mehrere Baobab-Arten vervollständigen die Landschaft. Bei Ifaty haben manche Baobabs riesige Stämme bei geringer Höhe, was ihnen die Silhouette einer Teekanne gibt.
+- heading: Eine angepasste Tierwelt
+  paragraphs:
+  - Im Dornenwald leben die Strahlenschildkröte, mehrere Vogelarten, die es nur hier gibt, wie die Monias-Stelzenralle, und an Trockenheit angepasste Lemuren, darunter der Larvensifaka und der Katta. Reptilien sind zahlreich, besonders Leguane und Schlangen, die sich in der Sonne wärmen.
+  - Die Tiere sind vor allem früh am Morgen und am späten Nachmittag aktiv. Mittags ist es sehr heiß, und der Wald wirkt leer.
+- heading: Wo man ihn sieht
+  photo: destinations/berenty
+  caption: Berenty bei Fort-Dauphin. Das Reservat verbindet Dornenwald und Galeriewald, mit Kattas und Sifakas.
+  paragraphs:
+  - Bei Tuléar hat die Gegend von Ifaty und Mangily mehrere kleine Dornenwald-Reservate, die man früh am Morgen gut zu Fuß besuchen kann. Weiter südlich verbindet der Nationalpark Tsimanampetsotsa Dornenwald, einen Salzsee und Höhlen.
+  - Bei Fort-Dauphin lassen sich das Reservat Berenty und Parzelle 3 des Nationalparks Andohahela leicht besuchen. Die Straße von Fort-Dauphin nach Amboasary führt an langen Abschnitten mit Didiereagewächsen vorbei.
+- heading: Ein bedrohter Wald
+  paragraphs:
+  - Weniger als 10 % des Dornenwalds sind geschützt. Der Rest schrumpft durch Holzkohleherstellung, Rodungen für Felder und Viehzucht. Die Pflanzen wachsen sehr langsam, und ein abgeholzter Wald braucht Jahrzehnte, um zurückzukehren, wenn überhaupt.
+  - Wenn Sie Reservate besuchen, die von lokalen Vereinen geführt werden, tragen Sie direkt zu ihrem Schutz bei. Kaufen Sie keine Gegenstände aus dem Holz von Didiereagewächsen oder Baobabs.
 tips:
-  - kind: bonplan
-    text: "Besuchen Sie den Dornenwald bei Sonnenaufgang. Das flache Licht bringt Dornen und Stämme zur Geltung, die Tiere sind aktiv, und die Hitze ist noch erträglich."
-  - kind: avoid
-    text: "Wolfsmilchgewächse berühren. Ihr weißer Milchsaft reizt die Haut und kann die Augen verätzen. Waschen Sie sich die Hände, wenn Sie versehentlich eines berührt haben."
-
+- kind: bonplan
+  text: Besuchen Sie den Dornenwald bei Sonnenaufgang. Das flache Licht bringt Dornen und Stämme zur Geltung, die Tiere sind aktiv, und die Hitze ist noch erträglich.
+- kind: avoid
+  text: Wolfsmilchgewächse berühren. Ihr weißer Milchsaft reizt die Haut und kann die Augen verätzen. Waschen Sie sich die Hände, wenn Sie versehentlich eines berührt haben.
 faq:
-  - q: "Sind die Pflanzen des Dornenwalds Kakteen?"
-    a: "Nein. Didiereagewächse ähneln Kakteen, bilden aber eine eigene Familie, die es nur auf Madagaskar gibt, mit holzigen Stämmen. Kakteen stammen aus Amerika."
-  - q: "Wo sieht man den Dornenwald am einfachsten?"
-    a: "Rund um Ifaty nördlich von Tuléar oder im Reservat Berenty bei Fort-Dauphin. Beide lassen sich in wenigen Stunden zu Fuß besuchen."
-  - q: "Welche Jahreszeit ist die beste?"
-    a: "Die Trockenzeit von April bis November, mit milderen Temperaturen von Juni bis August. Pachypodien blühen am Ende der Trockenzeit."
-  - q: "Ist der Dornenwald geschützt?"
-    a: "Nur teilweise: Weniger als 10 % der Fläche liegen in Schutzgebieten wie Tsimanampetsotsa, Berenty oder Andohahela."
-
+- q: Sind die Pflanzen des Dornenwalds Kakteen?
+  a: Nein. Didiereagewächse ähneln den aus Amerika stammenden Kakteen, bilden aber eine eigene Familie mit holzigen Stämmen, die es nur auf Madagaskar gibt.
+- q: Wo sieht man den Dornenwald am einfachsten?
+  a: Rund um Ifaty nördlich von Tuléar oder im Reservat Berenty bei Fort-Dauphin. Beide lassen sich in wenigen Stunden zu Fuß besuchen.
+- q: Welche Jahreszeit ist die beste?
+  a: Die Trockenzeit von April bis November, mit milderen Temperaturen von Juni bis August. Pachypodien blühen am Ende der Trockenzeit.
+- q: Ist der Dornenwald geschützt?
+  a: 'Nur teilweise: Weniger als 10 % der Fläche liegen in Schutzgebieten wie Tsimanampetsotsa, Berenty oder Andohahela.'
 sources:
-  - name: "WWF, Madagascar spiny thickets (englisch)"
-    url: "https://ecoregions.worldwildlife.org/ecoregions/at1311"
-  - name: "Madagascar Conservation & Development, „Desert Trees of Madagascar“, 2018 (englisch)"
-    url: "https://journalmcd.com/index.php/mcd/article/view/572"
-
+- name: WWF, Madagascar spiny thickets (englisch)
+  url: https://ecoregions.worldwildlife.org/ecoregions/at1311
+- name: Madagascar Conservation & Development, „Desert Trees of Madagascar“, 2018 (englisch)
+  url: https://journalmcd.com/index.php/mcd/article/view/572
 related:
-  - destinations/tulear-ifaty
-  - destinations/berenty
-  - destinations/fort-dauphin
-  - nature/baobabs
-  - nature/tortues
-  - nature/lemuriens
+- destinations/tulear-ifaty
+- destinations/berenty
+- destinations/fort-dauphin
+- nature/baobabs
+- nature/tortues
+- nature/lemuriens

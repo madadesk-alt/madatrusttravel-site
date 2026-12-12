@@ -1,69 +1,65 @@
 template: article
-name: "Fossa"
-title: "Die Fossa, Madagaskars großes Raubtier: wo und wann man sie sieht"
-description: "Die Fossa ist das größte Raubtier Madagaskars und der wichtigste Feind der Lemuren. Wie sie aussieht, wie sie lebt, wo man sie beobachtet und die beste Zeit für Kirindy."
-kicker: "Tier- und Pflanzenwelt"
+name: Fossa
+title: 'Die Fossa, Madagaskars großes Raubtier: wo und wann man sie sieht'
+description: Die Fossa ist das größte Raubtier Madagaskars und der wichtigste Feind der Lemuren. Wie sie aussieht, wie sie lebt, wo man sie beobachtet und die beste Zeit für Kirindy.
+kicker: Tier- und Pflanzenwelt
 breadcrumb:
-  - name: "Madagaskar"
-    page: index
-  - name: "Tier- und Pflanzenwelt"
-intro: "Die Fossa sieht aus wie ein kleiner Puma mit langgestrecktem Körper und einem Schwanz, der fast so lang ist wie sie selbst. Sie ist das größte Raubtier Madagaskars und der einzige echte Feind erwachsener Lemuren. Sie klettert erstaunlich geschickt, springt von Ast zu Ast und jagt bei Tag wie bei Nacht. Ihr zu begegnen, erfordert meist viel Glück. Außer in einigen Wäldern im Westen, wo sie manchmal gemächlich zwischen den Bungalows umherstreift."
-facts_title: "Das Wichtigste"
+- name: Madagaskar
+  page: index
+- name: Tier- und Pflanzenwelt
+intro: Die Fossa sieht aus wie ein kleiner Puma mit langgestrecktem Körper und einem Schwanz, der fast so lang ist wie sie selbst. Sie ist das größte Raubtier Madagaskars und der einzige echte Feind erwachsener Lemuren. Sie klettert erstaunlich geschickt, springt von Ast zu Ast und jagt bei Tag wie bei Nacht. Ihr zu begegnen, erfordert meist viel Glück. Außer in einigen Wäldern im Westen, wo sie manchmal gemächlich zwischen den Bungalows umherstreift.
+facts_title: Das Wichtigste
 facts:
-  - label: "Familie"
-    value: "Madagassische Raubtiere (Eupleridae), nur auf Madagaskar"
-  - label: "Größe"
-    value: "Etwa 1,5 m vom Kopf bis zur Schwanzspitze"
-  - label: "Gewicht"
-    value: "Bis zu etwa zehn Kilo bei einem großen Männchen"
-  - label: "Wo man sie sieht"
-    value: "Kirindy-Wald bei Morondava"
-  - label: "Beste Zeit"
-    value: "Oktober und November, in der Paarungszeit"
-
+- label: Familie
+  value: Madagassische Raubtiere (Eupleridae), nur auf Madagaskar
+- label: Größe
+  value: Etwa 1,5 m vom Kopf bis zur Schwanzspitze
+- label: Gewicht
+  value: Bis zu etwa zehn Kilo bei einem großen Männchen
+- label: Wo man sie sieht
+  value: Kirindy-Wald bei Morondava
+- label: Beste Zeit
+  value: Oktober und November, in der Paarungszeit
 sections:
-  - heading: "Ein Tier für sich"
-    paragraphs:
-      - "Trotz ihres katzenartigen Aussehens ist die Fossa keine Katze. Sie gehört zu einer Raubtierfamilie, die es nur auf Madagaskar gibt, und ihre nächsten Verwandten sind die Mangusten. Sie alle stammen von einem einzigen Vorfahren ab, der die Insel vor mehreren Millionen Jahren erreichte und sich in rund zehn Arten aufspaltete."
-      - "Die Fossa hat kurzes, rotbraunes Fell, runde Ohren und große Augen. Dank halb einziehbarer Krallen und sehr beweglicher Fußgelenke klettert sie wie ein Eichhörnchen die Stämme hinauf und kommt kopfüber wieder herunter. Der lange Schwanz hilft ihr, das Gleichgewicht zu halten, wenn sie von Baum zu Baum springt."
-      - "Sie ernährt sich vor allem von Lemuren, die sie bis in die Äste verfolgt, aber auch von Vögeln, Reptilien, Tenreks und kleinen Säugetieren. Sie jagt allein in einem sehr großen Revier und braucht deshalb ausgedehnte Wälder zum Überleben."
-  - heading: "Ein ungeliebtes Raubtier"
-    paragraphs:
-      - "In den Dörfern hat die Fossa einen schlechten Ruf. Man wirft ihr vor, Geflügel zu stehlen, und viele Legenden beschreiben sie als listiges, gefährliches Tier, das ein Ferkel davontragen kann. Manchmal wird sie deshalb gejagt, oder weil sie in manchen Regionen als Unglücksbringerin gilt."
-      - "In Wirklichkeit meidet sie Menschen und ist für sie keine Gefahr. Ihre größte Bedrohung ist der Verlust der Wälder. Die IUCN stuft sie als gefährdet ein. Da sie an der Spitze der Nahrungskette steht, ist ihre Anwesenheit ein gutes Zeichen: Ein Wald, in dem Fossas leben, ist noch groß und reich genug, um alle zu ernähren."
-  - heading: "Wo und wann man sie beobachtet"
-    photo: "destinations/morondava"
-    caption: "Die Piste an der Baobab-Allee, auf dem Weg zum Kirindy-Wald."
-    paragraphs:
-      - "Der Kirindy-Wald nördlich von Morondava ist der Ort mit den besten Chancen. Dieser Trockenwald ist ein Forschungsgebiet, und die Fossas dort sind an Menschen gewöhnt. Manchmal kommen sie nahe ans Camp, an die Wege und die Bungalows, vor allem am Ende der Trockenzeit."
-      - "Oktober und November sind Paarungszeit. Die Weibchen setzen sich auf einen großen Baum, oft jedes Jahr denselben, und mehrere Männchen versammeln sich tagelang um sie. Das ist die beste Zeit, um sie zu sehen und zu fotografieren, mit einem Führer, der die betreffenden Bäume kennt."
-      - "Anderswo, in Ankarafantsika, im Ankarana, in Ranomafana oder in den Wäldern des Ostens, begegnet man ihr seltener, manchmal an einer Wegbiegung oder nachts. Ein örtlicher Führer weiß, ob sie in letzter Zeit gesehen wurde."
-  - heading: "Richtig beobachten"
-    bullets:
-      - "Halten Sie Abstand und bleiben Sie ruhig: Die Fossa ist neugierig, flieht aber, wenn man sie bedrängt."
-      - "Lassen Sie rund um die Bungalows nie Essen offen liegen."
-      - "Nachts kein Blitz, und die Lampe beim Gehen zum Boden richten."
-
+- heading: Ein Tier für sich
+  paragraphs:
+  - Trotz ihres katzenartigen Aussehens ist die Fossa keine Katze. Sie gehört zu einer Raubtierfamilie, die es nur auf Madagaskar gibt, und ihre nächsten Verwandten sind die Mangusten. Sie alle stammen von einem einzigen Vorfahren ab, der die Insel vor mehreren Millionen Jahren erreichte und sich in rund zehn Arten aufspaltete.
+  - Die Fossa hat kurzes, rotbraunes Fell, runde Ohren und große Augen. Dank halb einziehbarer Krallen und sehr beweglicher Fußgelenke klettert sie wie ein Eichhörnchen die Stämme hinauf und kommt kopfüber wieder herunter. Der lange Schwanz hilft ihr, das Gleichgewicht zu halten, wenn sie von Baum zu Baum springt.
+  - Sie ernährt sich vor allem von Lemuren, die sie bis in die Äste verfolgt, aber auch von Vögeln, Reptilien, Tenreks und kleinen Säugetieren. Sie jagt allein in einem sehr großen Revier und braucht deshalb ausgedehnte Wälder zum Überleben.
+- heading: Ein ungeliebtes Raubtier
+  paragraphs:
+  - In den Dörfern hat die Fossa einen schlechten Ruf. Man wirft ihr vor, Geflügel zu stehlen, und viele Legenden beschreiben sie als listiges, gefährliches Tier, das ein Ferkel davontragen kann. Manchmal wird sie deshalb gejagt, oder weil sie in manchen Regionen als Unglücksbringerin gilt.
+  - 'In Wirklichkeit meidet sie Menschen und ist für sie keine Gefahr. Ihre größte Bedrohung ist der Verlust der Wälder. Die IUCN stuft sie als gefährdet ein. Da sie an der Spitze der Nahrungskette steht, ist ihre Anwesenheit ein gutes Zeichen: Ein Wald, in dem Fossas leben, ist noch groß und reich genug, um alle zu ernähren.'
+- heading: Wo und wann man sie beobachtet
+  photo: destinations/morondava
+  caption: Die Piste an der Baobab-Allee, auf dem Weg zum Kirindy-Wald.
+  paragraphs:
+  - Der Kirindy-Wald nördlich von Morondava ist der Ort mit den besten Chancen. Dieser Trockenwald ist ein Forschungsgebiet, und die Fossas dort sind an Menschen gewöhnt. Manchmal kommen sie nahe ans Camp, an die Wege und die Bungalows, vor allem am Ende der Trockenzeit.
+  - Oktober und November sind Paarungszeit. Die Weibchen setzen sich auf einen großen Baum, oft jedes Jahr denselben, und mehrere Männchen versammeln sich tagelang um sie. Das ist die beste Zeit, um sie zu sehen und zu fotografieren, mit einem Führer, der die betreffenden Bäume kennt.
+  - Anderswo, in Ankarafantsika, im Ankarana, in Ranomafana oder in den Wäldern des Ostens, begegnet man ihr seltener, manchmal an einer Wegbiegung oder nachts. Ein örtlicher Führer weiß, ob sie in letzter Zeit gesehen wurde.
+- heading: Richtig beobachten
+  bullets:
+  - 'Halten Sie Abstand und bleiben Sie ruhig: Die Fossa ist neugierig, flieht aber, wenn man sie bedrängt.'
+  - Lassen Sie rund um die Bungalows nie Essen offen liegen.
+  - Nachts kein Blitz, und die Lampe beim Gehen zum Boden richten.
 tips:
-  - kind: bonplan
-    text: "Verbinden Sie Kirindy mit der Baobab-Allee und bleiben Sie mindestens eine Nacht vor Ort. Bei Nachtführungen sehen Sie auch den Berthe-Mausmaki, einen der kleinsten Primaten der Welt, und mehrere nachtaktive Lemuren."
-  - kind: avoid
-    text: "Eine Fossa für ein Foto mit Futter anlocken. Das verändert ihr Verhalten, macht sie von Besuchern abhängig und kann sie in Richtung Dörfer treiben."
-
+- kind: bonplan
+  text: Verbinden Sie Kirindy mit der Baobab-Allee und bleiben Sie mindestens eine Nacht vor Ort. Bei Nachtführungen sehen Sie auch den Berthe-Mausmaki, einen der kleinsten Primaten der Welt, und mehrere nachtaktive Lemuren.
+- kind: avoid
+  text: Eine Fossa für ein Foto mit Futter anlocken. Das verändert ihr Verhalten, macht sie von Besuchern abhängig und kann sie in Richtung Dörfer treiben.
 faq:
-  - q: "Ist die Fossa für Menschen gefährlich?"
-    a: "Nein. Sie meidet Menschen und greift sie nicht an. Die Geschichten aus den Dörfern sind stark übertrieben. Wie bei jedem Wildtier gilt: in Ruhe lassen und nie versuchen, sie mit Futter anzulocken."
-  - q: "Wo hat man die besten Chancen, eine Fossa zu sehen?"
-    a: "Im Kirindy-Wald bei Morondava. Die Fossas dort sind an Menschen gewöhnt und kommen manchmal nahe ans Camp und an die Bungalows. Anderswo, in Ankarafantsika, im Ankarana oder in Ranomafana, sind Begegnungen seltener."
-  - q: "Wann sieht man sie am besten?"
-    a: "Im Oktober und November, während der Paarungszeit. Die Weibchen setzen sich auf einen großen Baum, und mehrere Männchen versammeln sich tagelang um sie. Mit einem Führer, der diese Bäume kennt, sind Sichtungen in Kirindy dann fast sicher."
-  - q: "Ist die Fossa eine Katze?"
-    a: "Nein, auch wenn sie so aussieht. Sie gehört zur Familie der Madagassischen Raubtiere (Eupleridae), die es nur auf Madagaskar gibt. Ihre nächsten Verwandten sind Mangusten, keine Katzen. Die Ähnlichkeit mit einem kleinen Puma kommt von einer ähnlichen Lebensweise als Jägerin."
-  - q: "Ist die Fossa bedroht?"
-    a: "Die IUCN stuft sie als gefährdet ein. Ihre größte Bedrohung ist der Verlust der Wälder, weil sie sehr große Reviere braucht. Manchmal wird sie auch gejagt, weil man ihr vorwirft, Geflügel zu stehlen. Sie in freier Wildbahn zu sehen, ist ein gutes Zeichen für den Wald, in dem sie lebt."
-
+- q: Ist die Fossa für Menschen gefährlich?
+  a: 'Nein. Sie meidet Menschen und greift sie nicht an. Die Geschichten aus den Dörfern sind stark übertrieben. Wie bei jedem Wildtier gilt: in Ruhe lassen und nie versuchen, sie mit Futter anzulocken.'
+- q: Wo hat man die besten Chancen, eine Fossa zu sehen?
+  a: Im Kirindy-Wald bei Morondava. Die Fossas dort sind an Menschen gewöhnt und kommen manchmal nahe ans Camp und an die Bungalows. Anderswo, in Ankarafantsika, im Ankarana oder in Ranomafana, sind Begegnungen seltener.
+- q: Wann sieht man sie am besten?
+  a: Im Oktober und November, während der Paarungszeit. Die Weibchen setzen sich auf einen großen Baum, und mehrere Männchen versammeln sich tagelang um sie. Mit einem Führer, der diese Bäume kennt, sind Sichtungen in Kirindy dann fast sicher.
+- q: Ist die Fossa eine Katze?
+  a: Nein, auch wenn sie so aussieht. Sie gehört zur Familie der Madagassischen Raubtiere (Eupleridae), die es nur auf Madagaskar gibt, und ihre nächsten Verwandten sind Mangusten, keine Katzen. Die Ähnlichkeit mit einem kleinen Puma kommt von einer ähnlichen Lebensweise als Jägerin.
+- q: Ist die Fossa bedroht?
+  a: Die IUCN stuft sie als gefährdet ein. Ihre größte Bedrohung ist der Verlust der Wälder, weil sie sehr große Reviere braucht. Manchmal wird sie auch gejagt, weil man ihr vorwirft, Geflügel zu stehlen. Sie in freier Wildbahn zu sehen, ist ein gutes Zeichen für den Wald, in dem sie lebt.
 related:
-  - destinations/morondava
-  - nature/lemuriens
-  - nature/baobabs
-  - destinations/ankarafantsika
+- destinations/morondava
+- nature/lemuriens
+- nature/baobabs
+- destinations/ankarafantsika
