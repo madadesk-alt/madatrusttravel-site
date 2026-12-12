@@ -1,63 +1,63 @@
-template: "destination"
-name: "Fort-Dauphin"
-title: "Fort-Dauphin (Taolagnaro): Lokaro, Nahampoana, Berenty"
-description: "Guía práctica de Fort-Dauphin: bahía de Lokaro, reservas de Nahampoana y Berenty, parque de Andohahela, vuelos desde Antananarivo."
+template: destination
+name: Fort-Dauphin
+title: 'Fort-Dauphin (Taolagnaro): Lokaro, Nahampoana, Berenty'
+description: 'Guía práctica de Fort-Dauphin: bahía de Lokaro, reservas de Nahampoana y Berenty, parque de Andohahela, vuelos desde Antananarivo.'
 favourite: false
-photo_note: "Foto real próximamente: bahía de Lokaro"
+photo_note: 'Foto real próximamente: bahía de Lokaro'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "El Sur"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Fort-Dauphin al mejor precio"
-verdict: "Una ciudad del sureste entre montañas y océano, casi aislada del resto de la isla por malas carreteras. Se llega en avión. Alrededor encontrará playas salvajes, selva y, más al oeste, los lémures de cola anillada y los sifakas de Berenty. Prevea al menos tres días allí, vuelos incluidos, porque los vuelos no son diarios. Parte de la región de Anosy tiene avisos de seguridad: viaje con una agencia y consulte las recomendaciones antes de salir."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Sur
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Fort-Dauphin al mejor precio
+verdict: 'Una ciudad del sureste entre montañas y océano, casi aislada del resto de la isla por malas carreteras. Se llega en avión. Alrededor encontrará playas salvajes, selva y, más al oeste, los lémures de cola anillada y los sifakas de Berenty. Prevea al menos tres días allí, vuelos incluidos, porque los vuelos no son diarios. Parte de la región de Anosy tiene avisos de seguridad: viaje con una agencia y consulte las recomendaciones antes de salir.'
 likes:
-- "La bahía de Lokaro, en barco o en 4x4"
-- "Los lémures de cola anillada y los sifakas de Berenty"
+- La bahía de Lokaro, en barco o en 4x4
+- Los lémures de cola anillada y los sifakas de Berenty
 dislikes:
-- "Carreteras muy malas hacia el resto del país"
-- "Vuelos a veces cancelados o cambiados"
+- Carreteras muy malas hacia el resto del país
+- Vuelos a veces cancelados o cambiados
 sights:
-- name: "La bahía de Lokaro"
+- name: La bahía de Lokaro
   must: true
-  text: "Playas, dunas y aguas turquesa al norte de la ciudad, a las que se llega en barco o en 4x4. Un día completo, a menudo con almuerzo allí."
-- name: "La reserva de Nahampoana"
-  text: "Cerca de la ciudad: lémures, camaleones, tortugas y jardín botánico, por senderos fáciles."
-- name: "La reserva de Berenty"
+  text: Playas, dunas y aguas turquesa al norte de la ciudad, a las que se llega en barco o en 4x4. Un día completo, a menudo con almuerzo allí.
+- name: La reserva de Nahampoana
+  text: 'Cerca de la ciudad: lémures, camaleones, tortugas y jardín botánico, por senderos fáciles.'
+- name: La reserva de Berenty
   must: true
-  text: "Reserva privada conocida por sus lémures de cola anillada y sus sifakas que avanzan a saltos por el suelo. Está a varias horas de pista al oeste: prevea una noche allí."
-- name: "El parque de Andohahela"
-  text: "A 40 km al noroeste, selva y bosque espinoso en el mismo parque."
+  text: 'Reserva privada conocida por sus lémures de cola anillada y sus sifakas que avanzan a saltos por el suelo. Está a varias horas de pista al oeste: prevea una noche allí.'
+- name: El parque de Andohahela
+  text: A 40 km al noroeste, selva y bosque espinoso en el mismo parque.
 tips:
-- kind: "bonplan"
-  text: "Guarde un día libre antes del vuelo de regreso, por si lo cambian."
-- kind: "avoid"
-  text: "Pensar en llegar por carretera desde Tuléar sin 4x4 ni margen de tiempo."
+- kind: bonplan
+  text: Guarde un día libre antes del vuelo de regreso, por si lo cambian.
+- kind: avoid
+  text: Pensar en llegar por carretera desde Tuléar sin 4x4 ni margen de tiempo.
 getting_there:
-- how: "En avión"
-  text: "vuelos desde Antananarivo, unas 2 horas, y conexiones desde Tuléar."
-- how: "Por carretera"
-  text: "las pistas hacia Tuléar y el resto del país son largas y están en mal estado."
+- how: En avión
+  text: vuelos desde Antananarivo, unas 2 horas, y conexiones desde Tuléar.
+- how: Por carretera
+  text: las pistas hacia Tuléar y el resto del país son largas y están en mal estado.
 facts:
-- label: "Cuántos días"
-  value: "3 a 4 noches con Berenty"
-- label: "Mejor época"
-  value: "Fuera de la temporada de ciclones (enero a marzo)"
-- label: "Acceso"
-  value: "En avión"
+- label: Cuántos días
+  value: 3 a 4 noches con Berenty
+- label: Mejor época
+  value: Fuera de la temporada de ciclones (enero a marzo)
+- label: Acceso
+  value: En avión
 related:
-- "destinations/tulear-ifaty"
-- "destinations/isalo"
+- destinations/tulear-ifaty
+- destinations/isalo
 faq:
-- q: "¿Se puede visitar Berenty en un día?"
-  a: "Es largo. La pista lleva varias horas en cada sentido. Una noche en la reserva le da tiempo para ver los lémures por la tarde y por la mañana."
-- q: "¿Se combina Fort-Dauphin con la RN7?"
-  a: "Sí, en avión: por ejemplo la RN7 hasta Tuléar y luego un vuelo a Fort-Dauphin."
+- q: ¿Se puede visitar Berenty en un día?
+  a: 'Es largo: la pista lleva varias horas en cada sentido. Una noche en la reserva le da tiempo para ver los lémures por la tarde y por la mañana, cuando están más activos.'
+- q: ¿Se combina Fort-Dauphin con la RN7?
+  a: 'Sí, en avión: por ejemplo la RN7 hasta Tuléar y luego un vuelo a Fort-Dauphin.'
 sources:
-- name: "Madagascar Airlines: Taolagnaro (vuelos, Berenty, Nahampoana)"
-  url: "https://madagascarairlines.com/en/our-destinations/discover-our-madagascar-destinations/taolagnaro-fort-dauphin"
-- name: "Wikipedia: Fort-Dauphin (Andohahela a 40 km)"
-  url: "https://en.wikipedia.org/wiki/Tolanaro"
+- name: 'Madagascar Airlines: Taolagnaro (vuelos, Berenty, Nahampoana)'
+  url: https://madagascarairlines.com/en/our-destinations/discover-our-madagascar-destinations/taolagnaro-fort-dauphin
+- name: 'Wikipedia: Fort-Dauphin (Andohahela a 40 km)'
+  url: https://en.wikipedia.org/wiki/Tolanaro

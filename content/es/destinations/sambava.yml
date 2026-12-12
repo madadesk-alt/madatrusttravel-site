@@ -1,60 +1,60 @@
-template: "destination"
-name: "Sambava y la costa de la vainilla"
-title: "Sambava y la región SAVA: la costa de la vainilla | MadaTrust"
-description: "Guía práctica de Sambava y la región SAVA: plantaciones y curado de la vainilla, cocotal, puerta del parque de Marojejy."
+template: destination
+name: Sambava y la costa de la vainilla
+title: 'Sambava y la región SAVA: la costa de la vainilla | MadaTrust'
+description: 'Guía práctica de Sambava y la región SAVA: plantaciones y curado de la vainilla, cocotal, puerta del parque de Marojejy.'
 favourite: false
-photo_note: "Foto real próximamente: vainas de vainilla secándose"
+photo_note: 'Foto real próximamente: vainas de vainilla secándose'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "El Norte"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "La SAVA al mejor precio"
-verdict: "Sambava es la capital de la SAVA, la región que produce la mayor parte de la vainilla mundial junto con Antalaha, Vohémar y Andapa. Se visitan plantaciones y talleres donde la vainilla se seca al sol. La ciudad es también la puerta de entrada al parque de Marojejy. La región SAVA recibe pocos turistas y conserva un ritmo tranquilo. En Sambava los alojamientos son sencillos pero correctos. La temporada de curado de la vainilla anima toda la región."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: La SAVA al mejor precio
+verdict: Sambava es la capital de la SAVA, la región que produce la mayor parte de la vainilla del mundo junto con Antalaha, Vohémar y Andapa. Se visitan plantaciones y talleres donde la vainilla se seca al sol. La ciudad también es la puerta de entrada al parque de Marojejy. La región recibe pocos turistas, y el alojamiento en Sambava es sencillo pero correcto.
 likes:
-- "Entender todo sobre la vainilla, de la flor a la vaina"
-- "Una región muy poco turística"
+- Entender todo sobre la vainilla, de la flor a la vaina
+- Una región muy poco turística
 dislikes:
-- "Un acceso casi solo en avión"
-- "Mucha lluvia de diciembre a marzo"
+- Un acceso casi solo en avión
+- Mucha lluvia de diciembre a marzo
 sights:
-- name: "Plantaciones y talleres de vainilla"
+- name: Plantaciones y talleres de vainilla
   must: true
-  text: "La vainilla se poliniza a mano y luego se seca semanas al sol. Los preparadores muestran cada paso."
-- name: "El cocotal de Soavoanio"
-  text: "Una de las mayores plantaciones de cocoteros del mundo, cerca de Sambava."
-- name: "Antalaha"
-  text: "Una ciudad vecina que creció con la vainilla a principios del siglo XX."
+  text: La vainilla se poliniza a mano y luego se seca semanas al sol. Los preparadores muestran cada paso.
+- name: El cocotal de Soavoanio
+  text: Una de las mayores plantaciones de cocoteros del mundo, cerca de Sambava.
+- name: Antalaha
+  text: Una ciudad vecina que creció con la vainilla a principios del siglo XX.
 tips:
-- kind: "bonplan"
-  text: "Combine Sambava con Marojejy: los separan 65 km de carretera asfaltada."
-- kind: "avoid"
-  text: "Comprar vainilla sin saber cómo transportarla: debe ir seca y en un envase cerrado."
+- kind: bonplan
+  text: 'Combine Sambava con Marojejy: los separan 65 km de carretera asfaltada.'
+- kind: avoid
+  text: 'Comprar vainilla sin saber cómo transportarla: debe ir seca y en un envase cerrado.'
 getting_there:
-- how: "En avión"
-  text: "vuelos interiores a Sambava desde Tana, a veces vía otras ciudades del Norte."
-- how: "Por carretera"
-  text: "la carretera del Norte es larga y está en mal estado. El avión es la opción práctica."
+- how: En avión
+  text: vuelos interiores a Sambava desde Tana, a veces vía otras ciudades del Norte.
+- how: Por carretera
+  text: la carretera del Norte es larga y está en mal estado. El avión es la opción práctica.
 facts:
-- label: "Cuántos días"
-  value: "2 noches, más con Marojejy"
-- label: "Mejor época"
-  value: "De mayo a noviembre"
-- label: "Especialidad"
-  value: "Vainilla"
+- label: Cuántos días
+  value: 2 noches, más con Marojejy
+- label: Mejor época
+  value: De mayo a noviembre
+- label: Especialidad
+  value: Vainilla
 related:
-- "destinations/marojejy"
-- "destinations/masoala"
+- destinations/marojejy
+- destinations/masoala
 faq:
-- q: "¿Cuándo se ve la vainilla?"
-  a: "Se la ve secar y preparar gran parte del año. La cosecha suele empezar hacia el invierno austral, según los años."
-- q: "¿Se puede llevar vainilla a casa?"
-  a: "Sí, en cantidad razonable para uso personal. Compruebe las normas de su país a la vuelta."
+- q: ¿Cuándo se ve la vainilla?
+  a: Se la ve secar y preparar buena parte del año. La cosecha suele empezar hacia el invierno austral, según los años.
+- q: ¿Se puede llevar vainilla a casa?
+  a: Sí, en cantidad razonable para uso personal. Compruebe las normas de su país a la vuelta.
 sources:
-- name: "Lonely Planet: la costa de la Vainilla (en francés)"
-  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"
-- name: "MadaCamp: Sambava (vainilla, cocotal, vuelos, en inglés)"
-  url: "https://madacamp.com/Sambava"
+- name: 'Lonely Planet: la costa de la Vainilla (en francés)'
+  url: https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille
+- name: 'MadaCamp: Sambava (vainilla, cocotal, vuelos, en inglés)'
+  url: https://madacamp.com/Sambava

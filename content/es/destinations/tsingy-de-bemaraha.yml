@@ -1,75 +1,79 @@
 template: destination
-name: "Tsingy de Bemaraha"
-title: "Tsingy de Bemaraha: acceso, temporada y circuitos"
-description: "Guía práctica del parque nacional de los Tsingy de Bemaraha: acceso desde Morondava, temporada de apertura, circuitos y gargantas del Manambolo."
+name: Tsingy de Bemaraha
+title: 'Tsingy de Bemaraha: acceso, temporada y circuitos'
+description: 'Guía práctica del parque nacional de los Tsingy de Bemaraha: acceso desde Morondava, temporada de apertura, circuitos y gargantas del Manambolo.'
 favourite: true
-photo_note: "Foto real próximamente: pasarela sobre los Grandes Tsingy"
+photo_note: 'Foto real próximamente: pasarela sobre los Grandes Tsingy'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinos"
-    page: destinations
-  - name: "El Oeste"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Los Tsingy al mejor precio"
-
-verdict: "Un bosque de agujas calizas, Patrimonio Mundial de la Unesco, que se recorre por pasarelas, escaleras y cables. Llegar cuesta: una larga jornada de pista desde Morondava. Pero el paisaje no se parece a nada. Prevea al menos dos noches en Bekopaka, una para los Grandes Tsingy y otra para los Pequeños. El parque solo abre en la estación seca, normalmente de abril o mayo a noviembre según las pistas. El circuito de los Grandes Tsingy exige arnés, buen calzado y no tener vértigo."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Oeste
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Los Tsingy al mejor precio
+verdict: Un bosque de agujas calizas declarado Patrimonio Mundial por la Unesco, que se recorre por pasarelas, escaleras y cables. Hace falta una larga jornada de pista desde Morondava para llegar. Prevea al menos dos noches en Bekopaka, una para los Grandes Tsingy y otra para los Pequeños. El parque solo abre en la estación seca, en general de abril o mayo a noviembre según las pistas. Para los Grandes Tsingy hacen falta arnés, buen calzado y no tener vértigo.
 likes:
-  - "Las pasarelas colgantes de los Grandes Tsingy"
-  - "El descenso de las gargantas del Manambolo en piragua"
-  - "La parada en el bosque de Kirindy por el camino"
+- Las pasarelas colgantes de los Grandes Tsingy
+- El descenso de las gargantas del Manambolo en piragua
+- La parada en el bosque de Kirindy por el camino
 dislikes:
-  - "Una jornada de pista a la ida y a la vuelta"
-  - "Acceso imposible en la temporada de lluvias"
-
+- Una jornada de pista a la ida y a la vuelta
+- Acceso imposible en la temporada de lluvias
 sights:
-  - name: "Grandes Tsingy"
-    must: true
-    text: "El circuito más completo: agujas calizas, pasarelas y panorámicas. Requiere buena forma física."
-  - name: "Pequeños Tsingy"
-    must: true
-    text: "Más cerca de Bekopaka y más fáciles, una buena introducción."
-  - name: "Gargantas del Manambolo"
-    text: "Descenso en piragua entre acantilados, con cuevas y tumbas."
-  - name: "Bosque de Kirindy"
-    text: "En la ruta desde Morondava, uno de los mejores lugares para ver la fosa."
-
+- name: Grandes Tsingy
+  must: true
+  text: 'El circuito más completo: agujas calizas, pasarelas y panorámicas. Requiere buena forma física.'
+- name: Pequeños Tsingy
+  must: true
+  text: Más cerca de Bekopaka y más fáciles, para empezar.
+- name: Gargantas del Manambolo
+  text: Descenso en piragua entre acantilados, con cuevas y tumbas.
+- name: Bosque de Kirindy
+  text: En la ruta desde Morondava, uno de los mejores lugares para ver la fosa.
 tips:
-  - kind: bonplan
-    text: "Duerme al menos dos noches en Bekopaka para visitar los Grandes y los Pequeños Tsingy sin prisas."
-  - kind: avoid
-    text: "Planear la visita demasiado pronto o demasiado tarde en la temporada: la lluvia puede cortar la pista."
-
+- kind: bonplan
+  text: Duerme al menos dos noches en Bekopaka para visitar los Grandes y los Pequeños Tsingy sin prisas.
+- kind: avoid
+  text: 'Planear la visita demasiado pronto o demasiado tarde en la temporada: la lluvia puede cortar la pista.'
 calendar:
-  - label: "Acceso al parque"
-    months: [0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0]
-calendar_note: "Abierto solo en la estación seca, normalmente de mayo a mediados de noviembre: el parque cierra cuando las lluvias hacen crecer el río Manambolo. Ideal de junio a septiembre."
-
+- label: Acceso al parque
+  months:
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 1
+  - 0
+calendar_note: 'Abierto solo en la estación seca, normalmente de mayo a mediados de noviembre: el parque cierra cuando las lluvias hacen crecer el río Manambolo. Ideal de junio a septiembre.'
 getting_there:
-  - how: "Desde Morondava"
-    text: "unos 200 km de pista en 4x4 hasta Bekopaka: una larga jornada de carretera, con travesías en transbordador. Cuente de 7 a 8 horas según el estado de la pista."
-  - how: "Desde Tana"
-    text: "llegar primero a Morondava, en vuelo interno o por carretera en dos días."
-
+- how: Desde Morondava
+  text: 'unos 200 km de pista en 4x4 hasta Bekopaka: una larga jornada de carretera, con travesías en transbordador. Cuente de 7 a 8 horas según el estado de la pista.'
+- how: Desde Tana
+  text: llegar primero a Morondava, en vuelo interno o por carretera en dos días.
 facts:
-  - label: "Cuántos días"
-    value: "4 a 5 días ida y vuelta desde Morondava"
-  - label: "Temporada"
-    value: "De mayo a octubre"
-  - label: "Nivel"
-    value: "Buena forma física para los Grandes Tsingy"
-  - label: "Guía"
-    value: "Obligatorio en el parque"
-  - label: "Presupuesto"
-    value: "Horquilla orientativa: unos 90 a 170 € por día y persona en destino, para dos, 4x4 y combustible incluidos"
-
+- label: Cuántos días
+  value: 4 a 5 días ida y vuelta desde Morondava
+- label: Temporada
+  value: De mayo a octubre
+- label: Nivel
+  value: Buena forma física para los Grandes Tsingy
+- label: Guía
+  value: Obligatorio en el parque
+- label: Presupuesto
+  value: 'Horquilla orientativa: unos 90 a 170 € por día y persona en destino, para dos, 4x4 y combustible incluidos'
 related:
-  - destinations/morondava
-  - preparer/meilleure-saison
-
+- destinations/morondava
+- preparer/meilleure-saison
 faq:
-  - q: "¿Se pueden visitar los Tsingy en abril o en noviembre?"
-    a: "A veces sí, pero es arriesgado: todo depende del estado de la pista tras las lluvias. Pregunta a la agencia justo antes de salir."
-  - q: "¿El circuito de los Grandes Tsingy es apto si tengo vértigo?"
-    a: "El circuito tiene pasarelas y tramos equipados con cables. No es técnico, pero se desaconseja en caso de vértigo fuerte."
+- q: ¿Se pueden visitar los Tsingy en abril o en noviembre?
+  a: 'A veces sí, pero es arriesgado: todo depende del estado de la pista tras las lluvias. Pregunta a la agencia justo antes de salir.'
+- q: ¿El circuito de los Grandes Tsingy es apto si tengo vértigo?
+  a: El circuito tiene pasarelas y tramos equipados con cables. No es técnico, pero se desaconseja en caso de vértigo fuerte.

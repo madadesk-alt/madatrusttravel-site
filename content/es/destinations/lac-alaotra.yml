@@ -1,60 +1,60 @@
-template: "destination"
-name: "Lago Alaotra"
-title: "Lago Alaotra: el bandro, los arrozales y las piraguas | MadaTrust"
-description: "Guía práctica del lago Alaotra: el mayor lago de Madagascar, el lémur del bambú bandro, paseos en piragua entre los juncos, acceso por Ambatondrazaka."
+template: destination
+name: Lago Alaotra
+title: 'Lago Alaotra: el bandro, los arrozales y las piraguas | MadaTrust'
+description: 'Guía práctica del lago Alaotra: el mayor lago de Madagascar, el lémur del bambú bandro, paseos en piragua entre los juncos, acceso por Ambatondrazaka.'
 favourite: false
-photo_note: "Foto real próximamente: piragua entre los juncos del lago Alaotra"
+photo_note: 'Foto real próximamente: piragua entre los juncos del lago Alaotra'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "El Este"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "El lago Alaotra al mejor precio"
-verdict: "El mayor lago de Madagascar, rodeado de arrozales, al noreste de Tana. Sus marismas albergan el bandro, un lémur que no existe en ningún otro lugar. Se busca en piragua, entre los juncos, con pescadores del lago. Un destino fuera de los circuitos clásicos. La región vive del arroz y de la pesca, y se ven pocos turistas. Los alojamientos son sencillos, alrededor de Ambatondrazaka y Andreba. El viaje se combina bien con Andasibe, en la misma carretera."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Este
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: El lago Alaotra al mejor precio
+verdict: El mayor lago de Madagascar, rodeado de arrozales, al nordeste de Tana. Sus marismas albergan el bandro, un lémur que no existe en ningún otro lugar y que se busca en piragua entre los juncos con pescadores del lago. La región vive del arroz y de la pesca y recibe pocos turistas. El alojamiento es sencillo, en torno a Ambatondrazaka y Andreba. Andasibe está en la misma ruta, lo que permite combinar ambos.
 likes:
-- "La piragua entre los juncos al amanecer"
-- "Un lémur que solo vive aquí"
+- La piragua entre los juncos al amanecer
+- Un lémur que solo vive aquí
 dislikes:
-- "Una larga carretera desde Tana"
-- "Pocos alojamientos, muy sencillos"
+- Una larga carretera desde Tana
+- Pocos alojamientos, muy sencillos
 sights:
-- name: "El parque Bandro"
+- name: El parque Bandro
   must: true
-  text: "Cerca de Andreba, marismas protegidas donde vive el bandro. Un campamento sencillo recibe a los visitantes."
-- name: "La piragua por el lago"
-  text: "El lago es poco profundo. Los pescadores le guían entre juncos, nenúfares y aves acuáticas."
-- name: "Ambatondrazaka"
-  text: "La ciudad principal, con su mercado de pescado y arroz."
+  text: Cerca de Andreba, marismas protegidas donde vive el bandro. Un campamento sencillo recibe a los visitantes.
+- name: La piragua por el lago
+  text: El lago es poco profundo. Los pescadores le guían entre juncos, nenúfares y aves acuáticas.
+- name: Ambatondrazaka
+  text: La ciudad principal, con su mercado de pescado y arroz.
 tips:
-- kind: "bonplan"
-  text: "Salga en piragua temprano: los bandros están activos y la luz es bonita."
-- kind: "avoid"
-  text: "Ir en plena temporada de lluvias: las pistas alrededor del lago se vuelven difíciles."
+- kind: bonplan
+  text: Salga en piragua temprano por la mañana, cuando los bandros están activos.
+- kind: avoid
+  text: 'Ir en plena temporada de lluvias: las pistas alrededor del lago se vuelven difíciles.'
 getting_there:
-- how: "Desde Antananarivo"
-  text: "por la RN2 hasta Moramanga y luego la RN44 hacia el norte, unos 160 km más hasta Ambatondrazaka."
-- how: "Hacia el parque Bandro"
-  text: "unos 45 minutos de carretera desde Ambatondrazaka."
+- how: Desde Antananarivo
+  text: por la RN2 hasta Moramanga y luego la RN44 hacia el norte, unos 160 km más hasta Ambatondrazaka.
+- how: Hacia el parque Bandro
+  text: unos 45 minutos de carretera desde Ambatondrazaka.
 facts:
-- label: "Cuántos días"
-  value: "2 noches"
-- label: "Mejor época"
-  value: "De mayo a noviembre"
-- label: "Estatus"
-  value: "Humedal de importancia internacional (Ramsar)"
+- label: Cuántos días
+  value: 2 noches
+- label: Mejor época
+  value: De mayo a noviembre
+- label: Estatus
+  value: Humedal de importancia internacional (Ramsar)
 related:
-- "destinations/andasibe"
-- "destinations/tamatave"
+- destinations/andasibe
+- destinations/tamatave
 faq:
-- q: "¿Qué es el bandro?"
-  a: "Un pequeño lémur del bambú gris que vive entre los juncos del lago. Es el único lémur que vive en una marisma."
-- q: "¿Se puede combinar con Andasibe?"
-  a: "Sí, ambos están en la carretera de Moramanga. Calcule un día de carretera entre Andasibe y el lago."
+- q: ¿Qué es el bandro?
+  a: Un pequeño lémur del bambú gris que vive en los juncos del lago Alaotra y en ningún otro sitio. Es el único lémur que vive en una marisma.
+- q: ¿Se puede combinar con Andasibe?
+  a: Sí, los dos están en la ruta de Moramanga. Cuente una jornada de carretera entre Andasibe y el lago.
 sources:
-- name: "Routard: Ambatondrazaka y el lago Alaotra (en francés)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka"
-- name: "Ramsar: el lago Alaotra (en francés)"
-  url: "https://rsis.ramsar.org/ris/1312"
+- name: 'Routard: Ambatondrazaka y el lago Alaotra (en francés)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka
+- name: 'Ramsar: el lago Alaotra (en francés)'
+  url: https://rsis.ramsar.org/ris/1312

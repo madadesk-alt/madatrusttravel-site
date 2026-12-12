@@ -1,70 +1,63 @@
 template: destination
-name: "Diego-Suarez"
-title: "Diego-Suarez (Antsiranana): mar Esmeralda, Montaña de Ámbar"
-description: "Guía práctica de Diego-Suarez: mar Esmeralda, Montaña de Ámbar, Tsingy rojos, Ankarana, cuándo ir y cómo llegar."
+name: Diego-Suarez
+title: 'Diego-Suarez (Antsiranana): mar Esmeralda, Montaña de Ámbar'
+description: 'Guía práctica de Diego-Suarez: mar Esmeralda, Montaña de Ámbar, Tsingy rojos, Ankarana, cuándo ir y cómo llegar.'
 favourite: false
-photo_note: "Foto real próximamente: mar Esmeralda o bahía de Diego"
+photo_note: 'Foto real próximamente: mar Esmeralda o bahía de Diego'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinos"
-    page: destinations
-  - name: "El Norte"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Diego-Suarez al mejor precio"
-
-verdict: "Una ciudad con encanto colonial junto a una bahía inmensa, rodeada de lugares muy distintos: laguna turquesa, selva húmeda de montaña, tsingy grises y rojos. Una base ideal para explorar el Norte, fácil de combinar con Nosy Be. Calcule de tres a cinco días para la ciudad, el Mar Esmeralda, la Montaña de Ámbar y los tsingy del Ankarana. El viento sopla fuerte de abril a noviembre: perfecto para el kitesurf, menos para las travesías en barcas pequeñas. La RN6 une la ciudad con Nosy Be en un día de carretera."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Diego-Suarez al mejor precio
+verdict: 'Una ciudad de arquitectura colonial junto a una enorme bahía, rodeada de lugares muy distintos: laguna turquesa, bosque húmedo de montaña, tsingy grises y rojos. Sirve de base para recorrer el norte y se combina con Nosy Be. Cuente de tres a cinco días para la ciudad, el mar Esmeralda, la Montagne d''Ambre y los tsingy del Ankarana. El viento sopla fuerte de abril a noviembre: bueno para el kitesurf, menos para las travesías en barcos pequeños. La RN6 une la ciudad con Nosy Be en una jornada de carretera.'
 likes:
-  - "La salida en barco al mar Esmeralda"
-  - "El bosque y las cascadas de la Montaña de Ámbar"
-  - "La variedad de paisajes en pocos días"
+- La salida en barco al mar Esmeralda
+- El bosque y las cascadas de la Montaña de Ámbar
+- La variedad de paisajes en pocos días
 dislikes:
-  - "El viento, a veces muy fuerte en la temporada seca"
-  - "Lugares alejados entre sí, que requieren vehículo"
-
+- El viento, a veces muy fuerte en la temporada seca
+- Lugares alejados entre sí, que requieren vehículo
 sights:
-  - name: "Mar Esmeralda"
-    must: true
-    text: "Laguna turquesa a la entrada de la bahía, en barco desde Ramena."
-  - name: "Parque nacional de la Montaña de Ámbar"
-    must: true
-    text: "Selva húmeda de montaña, cascadas, lagos de cráter y camaleones."
-  - name: "Las Tres Bahías"
-    text: "Bahía de Sakalava, de las Palomas y de las Dunas, salvajes y ventosas."
-  - name: "Tsingy rojos"
-    text: "Formaciones de laterita esculpidas por la erosión, de colores sorprendentes."
-  - name: "Reserva de Ankarana"
-    text: "Tsingy grises, cuevas y bosque seco, más al sur. La entrada principal, en Mahamasina, está a unos 108 km al sur de Diego: de 2 a 3 horas de carretera."
-
+- name: Mar Esmeralda
+  must: true
+  text: Laguna turquesa a la entrada de la bahía, en barco desde Ramena.
+- name: Parque nacional de la Montaña de Ámbar
+  must: true
+  text: Selva húmeda de montaña, cascadas, lagos de cráter y camaleones.
+- name: Las Tres Bahías
+  text: Bahía de Sakalava, de las Palomas y de las Dunas, salvajes y ventosas.
+- name: Tsingy rojos
+  text: Formaciones de laterita esculpidas por la erosión, de colores sorprendentes.
+- name: Reserva de Ankarana
+  text: 'Tsingy grises, cuevas y bosque seco, más al sur. La entrada principal, en Mahamasina, está a unos 108 km al sur de Diego: de 2 a 3 horas de carretera.'
 tips:
-  - kind: bonplan
-    text: "La bahía de Sakalava es un spot de kitesurf conocido cuando sopla el viento."
-  - kind: avoid
-    text: "Salir hacia el Mar Esmeralda a media mañana: el viento suele levantarse durante el día y la travesía se vuelve movida. Mejor embarcar temprano."
-
+- kind: bonplan
+  text: La bahía de Sakalava es un spot de kitesurf conocido cuando sopla el viento.
+- kind: avoid
+  text: 'Salir hacia el mar Esmeralda a media mañana: el viento suele levantarse durante el día y la travesía se agita.'
 getting_there:
-  - how: "En avión desde Tana"
-    text: "vuelos internos a Diego-Suarez. Unas 2 horas desde Tana, en principio a diario."
-  - how: "Desde Nosy Be"
-    text: "barco hasta Ankify y después carretera hacia el norte. Cuente de 30 a 45 minutos de barco y después unos 250 km y 5 a 8 horas de carretera según su estado."
-
+- how: En avión desde Tana
+  text: vuelos internos a Diego-Suarez. Unas 2 horas desde Tana, en principio a diario.
+- how: Desde Nosy Be
+  text: barco hasta Ankify y después carretera hacia el norte. Cuente de 30 a 45 minutos de barco y después unos 250 km y 5 a 8 horas de carretera según su estado.
 facts:
-  - label: "Cuántos días"
-    value: "3 a 5 días"
-  - label: "Mejor época"
-    value: "De mayo a noviembre"
-  - label: "Combinar con"
-    value: "Nosy Be, Ankarana"
-  - label: "Presupuesto"
-    value: "Horquilla orientativa: unos 60 a 120 € por día y persona en destino, para dos, sin vuelos"
-
+- label: Cuántos días
+  value: 3 a 5 días
+- label: Mejor época
+  value: De mayo a noviembre
+- label: Combinar con
+  value: Nosy Be, Ankarana
+- label: Presupuesto
+  value: 'Horquilla orientativa: unos 60 a 120 € por día y persona en destino, para dos, sin vuelos'
 related:
-  - destinations/nosy-be
-  - preparer/meilleure-saison
-
+- destinations/nosy-be
+- preparer/meilleure-saison
 faq:
-  - q: "¿Se pueden combinar Diego-Suarez y Nosy Be?"
-    a: "Sí, es un circuito clásico del Norte pasando por Ankify. Cuenta al menos una semana para ambos."
-  - q: "¿Se puede visitar el mar Esmeralda todo el año?"
-    a: "La salida depende del tiempo y del viento. Tu agencia te aconsejará el mejor día sobre el terreno."
+- q: ¿Se pueden combinar Diego-Suarez y Nosy Be?
+  a: Sí, es un circuito clásico del Norte pasando por Ankify. Cuenta al menos una semana para ambos.
+- q: ¿Se puede visitar el mar Esmeralda todo el año?
+  a: La salida depende del tiempo y del viento. Su agencia le aconsejará el mejor día allí mismo, y se embarca temprano por la mañana.

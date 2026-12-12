@@ -1,60 +1,60 @@
-template: "destination"
-name: "Marojejy"
-title: "Parque nacional de Marojejy: bosque de montaña y trekking"
-description: "Guía práctica de Marojejy: selva primaria de montaña, campamentos, trekking a la cima, sifaka sedoso, acceso desde Sambava por Manantenina."
+template: destination
+name: Marojejy
+title: 'Parque nacional de Marojejy: bosque de montaña y trekking'
+description: 'Guía práctica de Marojejy: selva primaria de montaña, campamentos, trekking a la cima, sifaka sedoso, acceso desde Sambava por Manantenina.'
 favourite: false
-photo_note: "Foto real próximamente: bosque y cumbres de Marojejy"
+photo_note: 'Foto real próximamente: bosque y cumbres de Marojejy'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "El Norte"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Marojejy al mejor precio"
-verdict: "Un macizo de selva primaria en el noreste, protegido por la UNESCO, entre Sambava y Andapa. Tres campamentos jalonan un sendero empinado que sube hasta la cima, a 2.132 m. Aquí se busca el sifaka sedoso, uno de los lémures más raros del mundo. El parque recibe pocos visitantes, y el bosque sigue muy tranquilo. Los senderos son empinados y resbaladizos, y los campamentos no tienen electricidad. Se va por el bosque intacto y el sifaka sedoso, no por la comodidad."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Marojejy al mejor precio
+verdict: Un macizo de bosque primario en el nordeste, declarado por la UNESCO, entre Sambava y Andapa. Tres campamentos jalonan un sendero empinado que sube hasta la cumbre, a 2.132 m. Se viene a buscar el sifaka sedoso, uno de los lémures más raros del mundo. El parque recibe pocos visitantes y el bosque está muy tranquilo. Los senderos son empinados y resbaladizos, y los campamentos no tienen electricidad.
 likes:
-- "Una selva intacta y muy poco visitada"
-- "La posibilidad de ver el sifaka sedoso"
+- Una selva intacta y muy poco visitada
+- La posibilidad de ver el sifaka sedoso
 dislikes:
-- "Senderos empinados, resbaladizos y húmedos"
-- "Sin electricidad en los campamentos"
+- Senderos empinados, resbaladizos y húmedos
+- Sin electricidad en los campamentos
 sights:
-- name: "El campamento Mantella"
+- name: El campamento Mantella
   must: true
-  text: "El primer campamento, a 4 o 5 horas a pie de Manantenina, con cabañas con camas."
-- name: "El campamento Marojejia"
-  text: "Más arriba, con vistas a los picos y al bosque. La mejor zona para el sifaka sedoso."
-- name: "La cima"
-  text: "El trekking hasta la cima, a 2.132 m, exige al menos cuatro días ida y vuelta."
+  text: El primer campamento, a 4 o 5 horas a pie de Manantenina, con cabañas con camas.
+- name: El campamento Marojejia
+  text: Más arriba, con vistas a los picos y al bosque. La mejor zona para el sifaka sedoso.
+- name: La cima
+  text: El trekking hasta la cima, a 2.132 m, exige al menos cuatro días ida y vuelta.
 tips:
-- kind: "bonplan"
-  text: "Quédese al menos dos noches en el parque para tener tiempo de buscar el sifaka sedoso."
-- kind: "avoid"
-  text: "Subir sin haber cargado las baterías en Sambava: los campamentos no tienen corriente."
+- kind: bonplan
+  text: Quédese al menos dos noches en el parque para tener tiempo de buscar el sifaka sedoso.
+- kind: avoid
+  text: 'Subir sin haber cargado las baterías en Sambava: los campamentos no tienen corriente.'
 getting_there:
-- how: "Desde Sambava"
-  text: "unos 65 km de carretera asfaltada hasta la oficina del parque en Manantenina, de 1 hora a 1 hora y media."
-- how: "Hacia los campamentos"
-  text: "a pie desde Manantenina. Entradas, guías y porteadores se contratan en la oficina del parque, en efectivo."
+- how: Desde Sambava
+  text: unos 65 km de carretera asfaltada hasta la oficina del parque en Manantenina, de 1 hora a 1 hora y media.
+- how: Hacia los campamentos
+  text: a pie desde Manantenina. Entradas, guías y porteadores se contratan en la oficina del parque, en efectivo.
 facts:
-- label: "Cuántos días"
-  value: "2 a 4 noches"
-- label: "Mejor época"
-  value: "De agosto a mediados de noviembre"
-- label: "Guía"
-  value: "Obligatorio en el parque"
+- label: Cuántos días
+  value: 2 a 4 noches
+- label: Mejor época
+  value: De agosto a mediados de noviembre
+- label: Guía
+  value: Obligatorio en el parque
 related:
-- "destinations/sambava"
-- "destinations/masoala"
+- destinations/sambava
+- destinations/masoala
 faq:
-- q: "¿Hay que llegar a la cima?"
-  a: "No. Los dos primeros campamentos ya ofrecen la selva, la fauna y las vistas. La cima es para buenos caminantes."
-- q: "¿Se puede pagar con tarjeta?"
-  a: "No. Entrada, guías y porteadores se pagan en efectivo, en ariary, en la oficina del parque."
+- q: ¿Hay que llegar a la cima?
+  a: No. Los dos primeros campamentos ya ofrecen la selva, la fauna y las vistas. La cima es para buenos caminantes.
+- q: ¿Se puede pagar con tarjeta?
+  a: No. Entrada, guías y porteadores se pagan en efectivo, en ariary, en la oficina del parque.
 sources:
-- name: "Marojejy.com: visitar el parque (Manantenina, campamentos, en inglés)"
-  url: "https://marojejy.com/visiting"
-- name: "Marojejy.com: logística (4 días para la cima, en inglés)"
-  url: "https://marojejy.com/logistics/"
+- name: 'Marojejy.com: visitar el parque (Manantenina, campamentos, en inglés)'
+  url: https://marojejy.com/visiting
+- name: 'Marojejy.com: logística (4 días para la cima, en inglés)'
+  url: https://marojejy.com/logistics/

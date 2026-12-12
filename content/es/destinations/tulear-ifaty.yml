@@ -1,66 +1,66 @@
-template: "destination"
-name: "Tuléar e Ifaty"
-title: "Tuléar e Ifaty: bosque espinoso, laguna y Anakao | MadaTrust"
-description: "Guía práctica de Tuléar e Ifaty: bosque espinoso de Reniala, laguna, buceo, excursión a Anakao y Nosy Ve, al final de la RN7."
+template: destination
+name: Tuléar e Ifaty
+title: 'Tuléar e Ifaty: bosque espinoso, laguna y Anakao | MadaTrust'
+description: 'Guía práctica de Tuléar e Ifaty: bosque espinoso de Reniala, laguna, buceo, excursión a Anakao y Nosy Ve, al final de la RN7.'
 favourite: false
-photo_note: "Foto real próximamente: baobabs del bosque espinoso de Reniala"
+photo_note: 'Foto real próximamente: baobabs del bosque espinoso de Reniala'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "El Sur"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Tuléar e Ifaty al mejor precio"
-verdict: "La RN7 termina en Tuléar, en el canal de Mozambique. La mayoría de los viajeros siguen hasta Ifaty, media hora al norte, por la playa, la laguna y el bosque espinoso. Aquí cierra usted un viaje por la RN7, al sol. Dos o tres noches en Ifaty bastan para la laguna y el bosque de Reniala. Si busca más calma, siga en barco hasta Anakao. Tuléar sirve sobre todo de etapa, con su aeropuerto y sus vuelos a Tana."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Sur
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Tuléar e Ifaty al mejor precio
+verdict: La RN7 termina en Tulear, junto al canal de Mozambique. La mayoría de los viajeros sigue hasta Ifaty, media hora al norte, por la playa, la laguna y el bosque espinoso. Dos o tres noches allí bastan para la laguna y el bosque de Reniala. Si busca más calma, continúe en barco hasta Anakao. Tulear sirve sobre todo de etapa, con su aeropuerto y sus vuelos a Tana.
 likes:
-- "Los baobabs y las plantas espinosas de Reniala"
-- "El snorkel en la laguna"
-- "Un clima seco"
+- Los baobabs y las plantas espinosas de Reniala
+- El snorkel en la laguna
+- Un clima seco
 dislikes:
-- "Tuléar en sí, poco agradable de visitar"
-- "Un bosque espinoso amenazado, reducido a unas pocas parcelas"
+- Tuléar en sí, poco agradable de visitar
+- Un bosque espinoso amenazado, reducido a unas pocas parcelas
 sights:
-- name: "La reserva de Reniala"
+- name: La reserva de Reniala
   must: true
-  text: "Bosque espinoso protegido cerca de Ifaty, con baobabs muy antiguos. Dos circuitos, de una hora y de casi dos horas. Temprano por la mañana verá aves raras."
-- name: "La laguna de Ifaty"
-  text: "Arrecife cerca de la playa, snorkel, buceo y salidas en piragua con los pescadores vezo."
-- name: "Anakao y Nosy Ve"
+  text: Bosque espinoso protegido cerca de Ifaty, con baobabs muy antiguos. Dos circuitos, de una hora y de casi dos horas. Temprano por la mañana verá aves raras.
+- name: La laguna de Ifaty
+  text: Arrecife cerca de la playa, snorkel, buceo y salidas en piragua con los pescadores vezo.
+- name: Anakao y Nosy Ve
   must: true
-  text: "Pueblo de pescadores vezo a unos 50 km al sur de Tuléar, al que se llega en barco. Enfrente, el islote de Nosy Ve acoge colonias de aves marinas."
+  text: Pueblo de pescadores vezo a unos 50 km al sur de Tuléar, al que se llega en barco. Enfrente, el islote de Nosy Ve acoge colonias de aves marinas.
 tips:
-- kind: "bonplan"
-  text: "Visite Reniala al amanecer: hace fresco y las aves están activas."
-- kind: "avoid"
-  text: "Planear Anakao por carretera: la pista es mala y el barco es más rápido."
+- kind: bonplan
+  text: 'Visite Reniala al amanecer: hace fresco y las aves están activas.'
+- kind: avoid
+  text: 'Planear Anakao por carretera: la pista es mala y el barco es más rápido.'
 getting_there:
-- how: "Desde Isalo"
-  text: "por la RN7 hacia el sur, unos 240 km y de 5 a 6 horas hasta Tuléar."
-- how: "De Tuléar a Ifaty"
-  text: "27 km de carretera asfaltada hacia el norte, media hora."
-- how: "En avión"
-  text: "vuelos desde Antananarivo a Tuléar."
+- how: Desde Isalo
+  text: por la RN7 hacia el sur, unos 240 km y de 5 a 6 horas hasta Tuléar.
+- how: De Tuléar a Ifaty
+  text: 27 km de carretera asfaltada hacia el norte, media hora.
+- how: En avión
+  text: vuelos desde Antananarivo a Tuléar.
 facts:
-- label: "Cuántos días"
-  value: "2 a 3 noches"
-- label: "Mejor época"
-  value: "De abril a noviembre; clima seco todo el año"
-- label: "Para quién"
-  value: "Final de un viaje por la RN7, playa y naturaleza"
+- label: Cuántos días
+  value: 2 a 3 noches
+- label: Mejor época
+  value: De abril a noviembre; clima seco todo el año
+- label: Para quién
+  value: Final de un viaje por la RN7, playa y naturaleza
 related:
-- "destinations/isalo"
-- "itineraires/10-jours"
+- destinations/isalo
+- itineraires/10-jours
 faq:
-- q: "¿Ifaty o Anakao?"
-  a: "A Ifaty se llega en coche y tiene más hoteles. Anakao, accesible en barco, es más tranquila y aislada."
-- q: "¿Cuánto tiempo para Reniala?"
-  a: "De una a dos horas según el circuito, con un guía de la reserva."
+- q: ¿Ifaty o Anakao?
+  a: A Ifaty se llega en coche y tiene más hoteles. Anakao, accesible en barco, es más tranquila y aislada.
+- q: ¿Cuánto tiempo para Reniala?
+  a: Una o dos horas según el circuito, con un guía de la reserva. Al amanecer hace fresco y las aves raras están más activas. El bosque espinoso tiene además baobabs muy antiguos.
 sources:
-- name: "Lonely Planet: Reniala Nature Reserve (circuitos)"
-  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404"
-- name: "Audley Travel: Anakao"
-  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
-- name: "Road Trip Africa: Tuléar, Ifaty (distancias)"
-  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"
+- name: 'Lonely Planet: Reniala Nature Reserve (circuitos)'
+  url: https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404
+- name: 'Audley Travel: Anakao'
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao
+- name: 'Road Trip Africa: Tuléar, Ifaty (distancias)'
+  url: https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/

@@ -1,64 +1,57 @@
 template: destination
-name: "Andasibe"
-title: "Andasibe-Mantadia: el indri y la selva húmeda | MadaTrust"
-description: "Guía práctica de Andasibe: ver el indri, paseos nocturnos, parque de Mantadia, a pocas horas de carretera de Antananarivo."
+name: Andasibe
+title: 'Andasibe-Mantadia: el indri y la selva húmeda | MadaTrust'
+description: 'Guía práctica de Andasibe: ver el indri, paseos nocturnos, parque de Mantadia, a pocas horas de carretera de Antananarivo.'
 favourite: false
-photo_note: "Foto real próximamente: indri en las copas de los árboles"
+photo_note: 'Foto real próximamente: indri en las copas de los árboles'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinos"
-    page: destinations
-  - name: "El Este"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Andasibe al mejor precio"
-
-verdict: "La selva húmeda más accesible desde la capital. Se viene por el indri, el mayor de los lémures, cuyo canto resuena en el bosque por la mañana. Una etapa ideal al principio o al final del viaje. Dos noches le dan tiempo para Analamazaotra una mañana, Mantadia un día entero y un paseo nocturno. El parque está a unos 150 km de Tana por la RN2, de tres a cuatro horas de carretera. Lleve una chaqueta: llueve a menudo y las noches son frescas."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Este
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Andasibe al mejor precio
+verdict: 'El bosque húmedo más accesible desde la capital. Se viene por el indri, el mayor de los lémures, cuyo canto resuena en el bosque por la mañana. Suele situarse al principio o al final del viaje. Dos noches dan tiempo para Analamazaotra una mañana, Mantadia un día y un paseo nocturno. El parque está a unos 150 km de Tana por la RN2, de tres a cuatro horas de carretera. Lleve una chaqueta: llueve a menudo y las noches son frescas.'
 likes:
-  - "El canto del indri a primera hora"
-  - "Los paseos nocturnos en busca de camaleones"
-  - "La cercanía a Tana"
+- El canto del indri a primera hora
+- Los paseos nocturnos en busca de camaleones
+- La cercanía a Tana
 dislikes:
-  - "La lluvia, posible todo el año"
-  - "Senderos a veces muy concurridos en Analamazaotra en temporada alta"
-
+- La lluvia, posible todo el año
+- Senderos a veces muy concurridos en Analamazaotra en temporada alta
 sights:
-  - name: "Reserva de Analamazaotra"
-    must: true
-    text: "La parte más visitada del parque, con familias de indris acostumbradas a la presencia humana."
-  - name: "Parque nacional de Mantadia"
-    text: "Más al norte, más salvaje y menos visitado."
-  - name: "Paseo nocturno"
-    must: true
-    text: "Camaleones, ranas y pequeños lémures nocturnos, con un guía local. Los paseos nocturnos están prohibidos dentro del parque nacional: se hacen en las reservas comunitarias vecinas (Mitsinjo, VOIMMA), en algunas reservas privadas o a lo largo de la carretera."
-
+- name: Reserva de Analamazaotra
+  must: true
+  text: La parte más visitada del parque, con familias de indris acostumbradas a la presencia humana.
+- name: Parque nacional de Mantadia
+  text: Más al norte, más salvaje y menos visitado.
+- name: Paseo nocturno
+  must: true
+  text: 'Camaleones, ranas y pequeños lémures nocturnos, con un guía local. Los paseos nocturnos están prohibidos dentro del parque nacional: se hacen en las reservas comunitarias vecinas (Mitsinjo, VOIMMA), en algunas reservas privadas o a lo largo de la carretera.'
 tips:
-  - kind: bonplan
-    text: "Empieza la visita temprano por la mañana: es cuando cantan los indris."
-  - kind: avoid
-    text: "Ir sin chubasquero ni calzado cerrado: los senderos pueden estar embarrados."
-
+- kind: bonplan
+  text: 'Empieza la visita temprano por la mañana: es cuando cantan los indris.'
+- kind: avoid
+  text: 'Ir sin chubasquero ni calzado cerrado: los senderos pueden estar embarrados.'
 getting_there:
-  - how: "Desde Tana"
-    text: "por la carretera nacional 2, hacia el este. Unos 150 km y 3 horas y media a 4 horas de carretera según el tráfico."
-
+- how: Desde Tana
+  text: por la carretera nacional 2, hacia el este. Unos 150 km y 3 horas y media a 4 horas de carretera según el tráfico.
 facts:
-  - label: "Cuántos días"
-    value: "1 a 2 noches"
-  - label: "Mejor época"
-    value: "Todo el año; menos lluvia de septiembre a noviembre"
-  - label: "Guía"
-    value: "Obligatorio en el parque"
-  - label: "Presupuesto"
-    value: "Horquilla orientativa: unos 60 a 120 € por día y persona en destino, para dos, sin vuelos"
-
+- label: Cuántos días
+  value: 1 a 2 noches
+- label: Mejor época
+  value: Todo el año; menos lluvia de septiembre a noviembre
+- label: Guía
+  value: Obligatorio en el parque
+- label: Presupuesto
+  value: 'Horquilla orientativa: unos 60 a 120 € por día y persona en destino, para dos, sin vuelos'
 related:
-  - destinations/sainte-marie
-  - preparer/meilleure-saison
-
+- destinations/sainte-marie
+- preparer/meilleure-saison
 faq:
-  - q: "¿Veré seguro el indri en Andasibe?"
-    a: "Las probabilidades son muy buenas con un guía local, porque varias familias están acostumbradas a los visitantes. Con animales salvajes nunca hay garantías."
-  - q: "¿Se puede visitar Andasibe en un día desde Tana?"
-    a: "Es posible pero cansado. Una noche allí permite ver el bosque al amanecer y hacer un paseo nocturno."
+- q: ¿Veré seguro el indri en Andasibe?
+  a: Las probabilidades son muy buenas con un guía local, porque varias familias están acostumbradas a los visitantes. Con animales salvajes nunca hay garantías.
+- q: ¿Se puede visitar Andasibe en un día desde Tana?
+  a: Es posible pero cansado. Una noche allí permite ver el bosque al amanecer y hacer un paseo nocturno.

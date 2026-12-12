@@ -1,64 +1,64 @@
-template: "destination"
-name: "Antsirabe"
-title: "Antsirabe: pousse-pousse, lagos volcánicos y artesanos"
-description: "Guía práctica de Antsirabe: ciudad balneario de las Tierras Altas, pousse-pousse, lagos Tritriva y Andraikiba, artesanos, a 170 km de Tana por la RN7."
+template: destination
+name: Antsirabe
+title: 'Antsirabe: pousse-pousse, lagos volcánicos y artesanos'
+description: 'Guía práctica de Antsirabe: ciudad balneario de las Tierras Altas, pousse-pousse, lagos Tritriva y Andraikiba, artesanos, a 170 km de Tana por la RN7.'
 favourite: false
-photo_note: "Foto real próximamente: pousse-pousse de colores en Antsirabe"
+photo_note: 'Foto real próximamente: pousse-pousse de colores en Antsirabe'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "Las Tierras Altas"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Antsirabe al mejor precio"
-verdict: "Una ciudad balneario de las Tierras Altas, a 1.500 m, en la RN7. Los pousse-pousse de colores sustituyen a los taxis. Es su primera parada en la bajada hacia el sur, con lagos de cráter y talleres de artesanos. Basta una noche, dos si quiere caminar alrededor del lago Tritriva y tomarse su tiempo en los talleres. Las noches son frescas todo el año, sobre todo de junio a agosto. La ciudad es también el punto de salida hacia el oeste y el descenso del Tsiribihina."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: Las Tierras Altas
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Antsirabe al mejor precio
+verdict: Una ciudad balneario de las Tierras Altas, a 1.500 m, en la RN7. Los pousse-pousse de colores sustituyen a los taxis. Es su primera parada en la bajada hacia el sur, con lagos de cráter y talleres de artesanos. Basta una noche, dos si quiere caminar alrededor del lago Tritriva y tomarse su tiempo en los talleres. Las noches son frescas todo el año, sobre todo de junio a agosto. La ciudad es también el punto de salida hacia el oeste y el descenso del Tsiribihina.
 likes:
-- "La vuelta a la ciudad en pousse-pousse"
-- "El lago Tritriva, dentro de un cráter"
-- "Los talleres de cuerno de cebú y miniaturas"
+- La vuelta a la ciudad en pousse-pousse
+- El lago Tritriva, dentro de un cráter
+- Los talleres de cuerno de cebú y miniaturas
 dislikes:
-- "Las noches frías de junio a agosto"
-- "Vendedores insistentes en el centro"
+- Las noches frías de junio a agosto
+- Vendedores insistentes en el centro
 sights:
-- name: "El lago Tritriva"
+- name: El lago Tritriva
   must: true
-  text: "Un lago de cráter de aguas oscuras, a 15 km de la ciudad. Un sendero lo rodea por la cresta."
-- name: "El lago Andraikiba"
-  text: "Más grande y más cercano, a 7 km. Un lugar de paseo y pícnic."
-- name: "La ciudad en pousse-pousse"
+  text: Un lago de cráter de aguas oscuras, a 15 km de la ciudad. Un sendero lo rodea por la cresta.
+- name: El lago Andraikiba
+  text: Más grande y más cercano, a 7 km. Un lugar de paseo y pícnic.
+- name: La ciudad en pousse-pousse
   must: true
-  text: "Antsirabe tiene miles de pousse-pousse. Una vuelta le lleva a la estación, al mercado, a las termas y a los talleres."
-- name: "Los talleres de artesanos"
-  text: "Objetos de cuerno de cebú, miniaturas de metal reciclado, bordados: usted ve el trabajo y compra allí mismo."
+  text: Antsirabe tiene miles de pousse-pousse. Una vuelta le lleva a la estación, al mercado, a las termas y a los talleres.
+- name: Los talleres de artesanos
+  text: 'Objetos de cuerno de cebú, miniaturas de metal reciclado, bordados: usted ve el trabajo y compra allí mismo.'
 tips:
-- kind: "bonplan"
-  text: "Acuerde el precio del pousse-pousse antes de subir."
-- kind: "avoid"
-  text: "Olvidar una chaqueta de abrigo: por la noche hace frío en las Tierras Altas."
+- kind: bonplan
+  text: Acuerde el precio del pousse-pousse antes de subir.
+- kind: avoid
+  text: 'Olvidar una chaqueta de abrigo: por la noche hace frío en las Tierras Altas.'
 getting_there:
-- how: "Desde Tana"
-  text: "por la RN7 hacia el sur, unos 170 km y 4 horas."
-- how: "Hacia el sur"
-  text: "la RN7 sigue hacia Ambositra, Ranomafana y Fianarantsoa."
+- how: Desde Tana
+  text: por la RN7 hacia el sur, unos 170 km y 4 horas.
+- how: Hacia el sur
+  text: la RN7 sigue hacia Ambositra, Ranomafana y Fianarantsoa.
 facts:
-- label: "Cuántos días"
-  value: "1 noche"
-- label: "Mejor época"
-  value: "De abril a noviembre"
-- label: "Altitud"
-  value: "Unos 1.500 m"
+- label: Cuántos días
+  value: 1 noche
+- label: Mejor época
+  value: De abril a noviembre
+- label: Altitud
+  value: Unos 1.500 m
 related:
-- "destinations/ranomafana"
-- "itineraires/10-jours"
+- destinations/ranomafana
+- itineraires/10-jours
 faq:
-- q: "¿Conviene parar en Antsirabe?"
-  a: "En la RN7, sí: la ciudad divide el trayecto entre Tana y Ranomafana, demasiado largo para un solo día."
-- q: "¿Cuánto tiempo para los lagos?"
-  a: "Medio día para Tritriva y Andraikiba juntos."
+- q: ¿Conviene parar en Antsirabe?
+  a: 'En la RN7, sí: la ciudad parte el trayecto entre Tana y Ranomafana, demasiado largo para un solo día.'
+- q: ¿Cuánto tiempo para los lagos?
+  a: Medio día para Tritriva y Andraikiba juntos.
 sources:
-- name: "Wikipedia: Antsirabe (lagos, RN7, pousse-pousse)"
-  url: "https://en.wikipedia.org/wiki/Antsirabe"
-- name: "Fairmoove: Antsirabe (170 km, 1.500 m)"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau"
+- name: 'Wikipedia: Antsirabe (lagos, RN7, pousse-pousse)'
+  url: https://en.wikipedia.org/wiki/Antsirabe
+- name: 'Fairmoove: Antsirabe (170 km, 1.500 m)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau

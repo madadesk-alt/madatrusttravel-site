@@ -1,60 +1,60 @@
-template: "destination"
-name: "Montaña de Ámbar"
-title: "Parque nacional de la Montaña de Ámbar: bosque y cascadas"
-description: "Guía práctica de la Montaña de Ámbar: selva de montaña, cascadas, lagos de cráter, camaleones, a una hora de Diego-Suarez por Joffreville."
+template: destination
+name: Montaña de Ámbar
+title: 'Parque nacional de la Montaña de Ámbar: bosque y cascadas'
+description: 'Guía práctica de la Montaña de Ámbar: selva de montaña, cascadas, lagos de cráter, camaleones, a una hora de Diego-Suarez por Joffreville.'
 favourite: false
-photo_note: "Foto real próximamente: cascada de la Montaña de Ámbar"
+photo_note: 'Foto real próximamente: cascada de la Montaña de Ámbar'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "El Norte"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "La Montaña de Ámbar al mejor precio"
-verdict: "El primer parque nacional de Madagascar, creado en 1958 sobre un macizo volcánico al sur de Diego. La selva contrasta con la costa seca. Se camina hacia cascadas y lagos de cráter, con buenas opciones de ver lémures y camaleones diminutos. El parque sigue fresco y húmedo todo el año, con muchas probabilidades de lluvia. Los senderos son fáciles pero a menudo embarrados. El pueblo de Joffreville, en la entrada, conserva algunas casas coloniales y lodges tranquilos."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: La Montaña de Ámbar al mejor precio
+verdict: El primer parque nacional de Madagascar, creado en 1958 sobre un macizo volcánico al sur de Diego. La selva contrasta con la costa seca. Se camina hacia cascadas y lagos de cráter, con buenas opciones de ver lémures y camaleones diminutos. El parque sigue fresco y húmedo todo el año, con muchas probabilidades de lluvia. Los senderos son fáciles pero a menudo embarrados. El pueblo de Joffreville, en la entrada, conserva algunas casas coloniales y lodges tranquilos.
 likes:
-- "El frescor del bosque tras el calor de Diego"
-- "Las cascadas y los camaleones"
+- El frescor del bosque tras el calor de Diego
+- Las cascadas y los camaleones
 dislikes:
-- "Una pista en mal estado entre Joffreville y la entrada"
-- "A menudo lluvia y barro"
+- Una pista en mal estado entre Joffreville y la entrada
+- A menudo lluvia y barro
 sights:
-- name: "Las cascadas"
+- name: Las cascadas
   must: true
-  text: "La Cascada sagrada y la cascada de Antomboka, al final de senderos por el bosque."
-- name: "Los lagos de cráter"
-  text: "Lagos en el fondo de antiguos volcanes, rodeados de bosque."
-- name: "La fauna"
-  text: "Lémures coronados, brookesias, gecos de cola de hoja y muchas aves."
+  text: La Cascada sagrada y la cascada de Antomboka, al final de senderos por el bosque.
+- name: Los lagos de cráter
+  text: Lagos en el fondo de antiguos volcanes, rodeados de bosque.
+- name: La fauna
+  text: Lémures coronados, brookesias, gecos de cola de hoja y muchas aves.
 tips:
-- kind: "bonplan"
-  text: "Duerma en Joffreville: entrará al parque temprano, cuando la fauna está activa."
-- kind: "avoid"
-  text: "Venir sin chaqueta de lluvia ni calzado cerrado."
+- kind: bonplan
+  text: 'Duerma en Joffreville: entrará al parque temprano, cuando la fauna está activa.'
+- kind: avoid
+  text: Venir sin chaqueta de lluvia ni calzado cerrado.
 getting_there:
-- how: "Desde Diego-Suarez"
-  text: "unos 30 a 35 km al sur por la RN6 y una carretera local hasta Joffreville, cerca de 1 hora."
-- how: "Desde Joffreville"
-  text: "la entrada está a 3 km, por una pista para hacer en 4x4."
+- how: Desde Diego-Suarez
+  text: unos 30 a 35 km al sur por la RN6 y una carretera local hasta Joffreville, cerca de 1 hora.
+- how: Desde Joffreville
+  text: la entrada está a 3 km, por una pista para hacer en 4x4.
 facts:
-- label: "Cuántos días"
-  value: "Un día, o 1 noche en Joffreville"
-- label: "Mejor época"
-  value: "De septiembre a noviembre"
-- label: "Guía"
-  value: "Obligatorio en el parque"
+- label: Cuántos días
+  value: Un día, o 1 noche en Joffreville
+- label: Mejor época
+  value: De septiembre a noviembre
+- label: Guía
+  value: Obligatorio en el parque
 related:
-- "destinations/diego-suarez"
-- "destinations/ankarana"
+- destinations/diego-suarez
+- destinations/ankarana
 faq:
-- q: "¿Se puede visitar la Montaña de Ámbar en el día desde Diego?"
-  a: "Sí, es la excursión más habitual. Una noche en Joffreville permite un paseo nocturno y empezar más temprano."
-- q: "¿Hace frío?"
-  a: "Más fresco que en Diego, y a menudo húmedo. Basta un forro polar ligero y una chaqueta de lluvia."
+- q: ¿Se puede visitar la Montaña de Ámbar en el día desde Diego?
+  a: Sí, es la excursión más habitual. Una noche en Joffreville permite un paseo nocturno y empezar más temprano.
+- q: ¿Hace frío?
+  a: Más fresco que en Diego y a menudo húmedo, con muchas probabilidades de lluvia todo el año. Basta un forro polar ligero y un chubasquero.
 sources:
-- name: "Routard: parque nacional de la Montaña de Ámbar (en francés)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre"
-- name: "WildMadagascar: Montagne d'Ambre (Joffreville, distancia, en inglés)"
-  url: "https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html"
+- name: 'Routard: parque nacional de la Montaña de Ámbar (en francés)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/parc-national-de-la-montagne-d-ambre
+- name: 'WildMadagascar: Montagne d''Ambre (Joffreville, distancia, en inglés)'
+  url: https://www.wildmadagascar.org/conservation/parks/Montagne_d'Ambre.html

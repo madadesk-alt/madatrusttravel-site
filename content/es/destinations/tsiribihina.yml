@@ -1,60 +1,60 @@
-template: "destination"
-name: "Descenso del Tsiribihina"
-title: "Descenso del Tsiribihina: piragua, chalana y vivac | MadaTrust"
-description: "Guía práctica del descenso del Tsiribihina, de Miandrivazo a Belo-sur-Tsiribihina: piragua o chalana, vivac, temporada y continuación hacia los Tsingy."
+template: destination
+name: Descenso del Tsiribihina
+title: 'Descenso del Tsiribihina: piragua, chalana y vivac | MadaTrust'
+description: 'Guía práctica del descenso del Tsiribihina, de Miandrivazo a Belo-sur-Tsiribihina: piragua o chalana, vivac, temporada y continuación hacia los Tsingy.'
 favourite: false
-photo_note: "Foto real próximamente: piragua en el Tsiribihina"
+photo_note: 'Foto real próximamente: piragua en el Tsiribihina'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "El Oeste"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "El Tsiribihina al mejor precio"
-verdict: "Unos 145 km de río entre Miandrivazo y Belo-sur-Tsiribihina, en tres días en chalana o algo más en piragua. Se duerme en los bancos de arena, se pasa por pueblos y por una cascada donde bañarse. También es una bonita forma de llegar a los Tsingy de Bemaraha. Las salidas se hacen sobre todo de mayo a octubre, cuando el nivel del río y las pistas lo permiten. Duerme en tienda, sin agua corriente ni electricidad. La mayoría de los viajeros sigue después hacia los Tsingy de Bemaraha y la avenida de los Baobabs."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Oeste
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: El Tsiribihina al mejor precio
+verdict: Unos 145 km de río entre Miandrivazo y Belo-sur-Tsiribihina, en tres días en chalana o algo más en piragua. Se duerme en tienda sobre los bancos de arena, sin agua corriente ni electricidad, y se pasa por pueblos y una cascada donde bañarse. Las salidas son sobre todo de mayo a octubre, cuando el nivel del río y las pistas lo permiten. La mayoría de los viajeros sigue luego hacia los Tsingy de Bemaraha y la avenida de los Baobabs.
 likes:
-- "El ritmo lento del río y las noches bajo las estrellas"
-- "La cascada de Anosinampela y su piscina natural"
+- El ritmo lento del río y las noches bajo las estrellas
+- La cascada de Anosinampela y su piscina natural
 dislikes:
-- "El sol fuerte en piragua, sin sombra"
-- "El ruido de las chalanas a motor"
+- El sol fuerte en piragua, sin sombra
+- El ruido de las chalanas a motor
 sights:
-- name: "Las gargantas del Tsiribihina"
+- name: Las gargantas del Tsiribihina
   must: true
-  text: "El primer día el río atraviesa gargantas boscosas donde viven lémures y aves."
-- name: "La cascada de Anosinampela"
-  text: "Una parada clásica para bañarse bajo una cascada, a mitad del descenso."
-- name: "Belo-sur-Tsiribihina"
-  text: "La pequeña ciudad de llegada, con su mercado. De aquí sale la pista hacia Bekopaka y los Tsingy."
+  text: El primer día el río atraviesa gargantas boscosas donde viven lémures y aves.
+- name: La cascada de Anosinampela
+  text: Una parada clásica para bañarse bajo una cascada, a mitad del descenso.
+- name: Belo-sur-Tsiribihina
+  text: La pequeña ciudad de llegada, con su mercado. De aquí sale la pista hacia Bekopaka y los Tsingy.
 tips:
-- kind: "bonplan"
-  text: "Elija la piragua por la calma, la chalana por la sombra y el espacio a bordo."
-- kind: "avoid"
-  text: "Salir sin comprobar que el agua embotellada para tres días está incluida en el precio."
+- kind: bonplan
+  text: Elija la piragua por la calma, la chalana por la sombra y el espacio a bordo.
+- kind: avoid
+  text: Salir sin comprobar que el agua embotellada para tres días está incluida en el precio.
 getting_there:
-- how: "Desde Antsirabe"
-  text: "unos 220 km de carretera hacia el oeste hasta Miandrivazo, el punto de partida."
-- how: "Después del descenso"
-  text: "desde Belo-sur-Tsiribihina una pista va al norte hacia Bekopaka (Tsingy) o al sur hacia Morondava."
+- how: Desde Antsirabe
+  text: unos 220 km de carretera hacia el oeste hasta Miandrivazo, el punto de partida.
+- how: Después del descenso
+  text: desde Belo-sur-Tsiribihina una pista va al norte hacia Bekopaka (Tsingy) o al sur hacia Morondava.
 facts:
-- label: "Cuántos días"
-  value: "3 días en chalana, 3 a 5 días en piragua"
-- label: "Mejor época"
-  value: "De abril a octubre"
-- label: "Noches"
-  value: "Vivac en los bancos de arena"
+- label: Cuántos días
+  value: 3 días en chalana, 3 a 5 días en piragua
+- label: Mejor época
+  value: De abril a octubre
+- label: Noches
+  value: Vivac en los bancos de arena
 related:
-- "destinations/tsingy-de-bemaraha"
-- "destinations/morondava"
+- destinations/tsingy-de-bemaraha
+- destinations/morondava
 faq:
-- q: "¿Piragua o chalana?"
-  a: "La piragua es silenciosa y más tradicional, pero se va sentado al sol. La chalana es más rápida, con techo y sitio para moverse."
-- q: "¿Se puede seguir hacia los Tsingy?"
-  a: "Sí, es el programa clásico: descenso del río y luego pista hacia Bekopaka y los Tsingy de Bemaraha, en la estación seca."
+- q: ¿Piragua o chalana?
+  a: La piragua es silenciosa y más tradicional, pero se va sentado al sol y el descenso dura algo más. La chalana es más rápida, con techo y espacio para moverse.
+- q: ¿Se puede seguir hacia los Tsingy?
+  a: 'Sí, es el programa clásico: descenso del río y luego pista de Belo-sur-Tsiribihina a Bekopaka y los Tsingy de Bemaraha, en estación seca.'
 sources:
-- name: "Lonely Planet: por el río Tsiribihina (145 km, duración, en francés)"
-  url: "https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina"
-- name: "Routard: Miandrivazo, punto de partida (en francés)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo"
+- name: 'Lonely Planet: por el río Tsiribihina (145 km, duración, en francés)'
+  url: https://www.lonelyplanet.fr/article/madagascar-au-fil-du-fleuve-tsiribihina
+- name: 'Routard: Miandrivazo, punto de partida (en francés)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/miandrivazo

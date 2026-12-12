@@ -1,61 +1,61 @@
-template: "destination"
-name: "Fianarantsoa"
-title: "Fianarantsoa: ciudad alta, viñedos y té | MadaTrust"
-description: "Guía práctica de Fianarantsoa: ciudad alta histórica, viñedos del país betsileo, plantación de té de Sahambavy y salida del tren FCE."
+template: destination
+name: Fianarantsoa
+title: 'Fianarantsoa: ciudad alta, viñedos y té | MadaTrust'
+description: 'Guía práctica de Fianarantsoa: ciudad alta histórica, viñedos del país betsileo, plantación de té de Sahambavy y salida del tren FCE.'
 favourite: false
-photo_note: "Foto real próximamente: la ciudad alta de Fianarantsoa"
+photo_note: 'Foto real próximamente: la ciudad alta de Fianarantsoa'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "Las Tierras Altas"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Fianarantsoa al mejor precio"
-verdict: "La capital del país betsileo, fundada en 1831 sobre una colina. La ciudad alta conserva sus iglesias y casas de ladrillo. Alrededor están los únicos viñedos de la isla y una gran plantación de té. También es la estación de salida del tren a Manakara. Basta una noche para la ciudad alta y un viñedo, a menudo entre Ranomafana y Ambalavao. La ciudad baja es animada y está congestionada: si puede, duerma cerca del centro histórico. Es también la estación de salida del tren a Manakara, cuando funciona."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: Las Tierras Altas
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Fianarantsoa al mejor precio
+verdict: 'La capital del país betsileo, fundada en 1831 sobre una colina. La ciudad alta conserva sus iglesias y casas de ladrillo. Alrededor están los únicos viñedos de la isla y una gran plantación de té. Una noche basta para la ciudad alta y un viñedo, a menudo entre Ranomafana y Ambalavao. La ciudad baja es animada y está congestionada: mejor dormir cerca del centro histórico. También es la estación de salida del tren a Manakara, cuando circula.'
 likes:
-- "Las callejuelas y las iglesias de la ciudad alta"
-- "Las catas en los viñedos"
+- Las callejuelas y las iglesias de la ciudad alta
+- Las catas en los viñedos
 dislikes:
-- "Una ciudad baja ruidosa y congestionada"
-- "Noches frescas de junio a agosto"
+- Una ciudad baja ruidosa y congestionada
+- Noches frescas de junio a agosto
 sights:
-- name: "La ciudad alta"
+- name: La ciudad alta
   must: true
-  text: "El corazón histórico protegido, con casas de ladrillo, iglesias y vistas a la ciudad baja."
-- name: "Los viñedos"
-  text: "Fincas del país betsileo, alrededor de Fianarantsoa y Ambalavao, donde se prueban vinos malgaches."
-- name: "La plantación de té de Sahambavy"
-  text: "A una veintena de kilómetros al este: colinas de té y visita de la fábrica."
+  text: El corazón histórico protegido, con casas de ladrillo, iglesias y vistas a la ciudad baja.
+- name: Los viñedos
+  text: Fincas del país betsileo, alrededor de Fianarantsoa y Ambalavao, donde se prueban vinos malgaches.
+- name: La plantación de té de Sahambavy
+  text: 'A una veintena de kilómetros al este: colinas de té y visita de la fábrica.'
 tips:
-- kind: "bonplan"
-  text: "Visite la ciudad alta temprano, cuando la luz es suave y las calles están tranquilas."
-- kind: "avoid"
-  text: "Contar con el tren FCE sin margen: sus horarios son muy inciertos."
+- kind: bonplan
+  text: Visite la ciudad alta temprano por la mañana, cuando las calles están tranquilas.
+- kind: avoid
+  text: 'Contar con el tren FCE sin margen: sus horarios son muy inciertos.'
 getting_there:
-- how: "Desde Antsirabe"
-  text: "unos 240 km al sur por la RN7, 5 a 6 horas, con parada en Ambositra."
-- how: "Desde Ranomafana"
-  text: "unos 65 km, 2 horas."
+- how: Desde Antsirabe
+  text: unos 240 km al sur por la RN7, 5 a 6 horas, con parada en Ambositra.
+- how: Desde Ranomafana
+  text: unos 65 km, 2 horas.
 facts:
-- label: "Cuántos días"
-  value: "1 noche"
-- label: "Mejor época"
-  value: "De abril a noviembre"
-- label: "Altitud"
-  value: "Unos 1.200 m"
+- label: Cuántos días
+  value: 1 noche
+- label: Mejor época
+  value: De abril a noviembre
+- label: Altitud
+  value: Unos 1.200 m
 related:
-- "destinations/ranomafana"
-- "destinations/ambalavao"
-- "destinations/manakara"
+- destinations/ranomafana
+- destinations/ambalavao
+- destinations/manakara
 faq:
-- q: "¿Merece la pena parar en Fianarantsoa?"
-  a: "Basta una noche, a menudo entre Ranomafana y Ambalavao. Permite ver la ciudad alta y un viñedo."
-- q: "¿Se puede tomar el tren a Manakara?"
-  a: "En principio dos veces por semana, pero la línea se detiene a menudo. Infórmese allí unos días antes."
+- q: ¿Merece la pena parar en Fianarantsoa?
+  a: Una noche, a menudo entre Ranomafana y Ambalavao, para la ciudad alta y un viñedo.
+- q: ¿Se puede tomar el tren a Manakara?
+  a: En principio dos veces por semana, pero la línea se interrumpe a menudo. Infórmese allí unos días antes y deje margen en su programa.
 sources:
-- name: "Lonely Planet: Tanana Ambony, la ciudad alta (en francés)"
-  url: "https://www.lonelyplanet.fr/poi/tanana-ambony"
-- name: "Routard: Sahambavy, plantación de té (en francés)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"
+- name: 'Lonely Planet: Tanana Ambony, la ciudad alta (en francés)'
+  url: https://www.lonelyplanet.fr/poi/tanana-ambony
+- name: 'Routard: Sahambavy, plantación de té (en francés)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy
