@@ -1,66 +1,66 @@
-template: "destination"
-name: "Makay"
-title: "Massif du Makay : canyons, trek et expédition | MadaTrust"
-description: "Guide pratique du Makay : canyons, piscines naturelles, trek de plusieurs jours en bivouac, accès en 4x4 et saison sèche."
+template: destination
+name: Makay
+title: 'Massif du Makay : canyons, trek et expédition | MadaTrust'
+description: 'Guide pratique du Makay : canyons, piscines naturelles, trek de plusieurs jours en bivouac, accès en 4x4 et saison sèche.'
 favourite: false
-photo_note: "Photo réelle à fournir : canyon du Makay"
+photo_note: 'Photo réelle à fournir : canyon du Makay'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "L'Ouest"
-verified_on: "[DATE]"
-verified_by: "[NOM / AGENCE]"
-quote_title: "Une expédition au Makay au meilleur prix"
-verdict: "Un massif de grès de près de 4 000 km² dans le sud-ouest, découpé en centaines de canyons. Vous y marchez plusieurs jours, avec porteurs et cuisiniers, entre falaises, rivières et forêts isolées. Le Makay s'ouvre peu à peu au tourisme : c'est une vraie expédition, pas une excursion. Vous partez avec une équipe complète : guide, porteurs et cuisinier. Plusieurs agences de Tana organisent des treks de cinq à dix jours dans le massif. Le Makay demande une bonne condition physique, mais aucune technique d'escalade."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Une expédition au Makay au meilleur prix
+verdict: 'Un massif de grès de près de 4 000 km² dans le sud-ouest, découpé en centaines de canyons. Vous y marchez plusieurs jours, avec porteurs et cuisiniers, entre falaises, rivières et forêts isolées. Le Makay s''ouvre peu à peu au tourisme : c''est une vraie expédition, pas une excursion. Vous partez avec une équipe complète : guide, porteurs et cuisinier. Plusieurs agences de Tana organisent des treks de cinq à dix jours dans le massif. Le Makay demande une bonne condition physique, mais aucune technique d''escalade.'
 likes:
-- "Des canyons où l'on croise très peu de monde"
-- "Les bains dans les rivières et les piscines naturelles"
+- Des canyons où l'on croise très peu de monde
+- Les bains dans les rivières et les piscines naturelles
 dislikes:
-- "Deux à trois jours de piste en 4x4 depuis Tana"
-- "Un niveau physique sérieux : passages à gué et à quatre pattes"
+- Deux à trois jours de piste en 4x4 depuis Tana
+- 'Un niveau physique sérieux : passages à gué et à quatre pattes'
 sights:
-- name: "Les canyons du nord"
+- name: Les canyons du nord
   must: true
-  text: "Des gorges profondes et humides, bordées de pandanus. Les guides spécialisés connaissent les passages entre les canyons."
-- name: "Les rivières et piscines naturelles"
-  text: "On traverse souvent l'eau à pied. Les bassins clairs servent de pause baignade après les longues marches."
-- name: "Les nuits en bivouac"
-  text: "Tentes sur les bancs de sable, repas au feu de bois préparés par l'équipe locale."
+  text: Des gorges profondes et humides, bordées de pandanus. Les guides spécialisés connaissent les passages entre les canyons.
+- name: Les rivières et piscines naturelles
+  text: On traverse souvent l'eau à pied. Les bassins clairs servent de pause baignade après les longues marches.
+- name: Les nuits en bivouac
+  text: Tentes sur les bancs de sable, repas au feu de bois préparés par l'équipe locale.
 tips:
-- kind: "bonplan"
-  text: "Partez avec une agence qui travaille avec des guides du Makay formés depuis des années : ils connaissent les itinéraires et les villages."
-- kind: "avoid"
-  text: "Y aller en saison des pluies : les pistes et les rivières deviennent infranchissables."
+- kind: bonplan
+  text: 'Partez avec une agence qui travaille avec des guides du Makay formés depuis des années : ils connaissent les itinéraires et les villages.'
+- kind: avoid
+  text: 'Y aller en saison des pluies : les pistes et les rivières deviennent infranchissables.'
 getting_there:
-- how: "Depuis Antananarivo"
-  text: "par la RN7 jusqu'à Antsirabe, puis vers l'ouest et Malaimbandy. Une dernière piste mène aux villages de départ, comme Tsiazorambo. Comptez deux à trois jours de route."
-- how: "Par le sud"
-  text: "certains circuits entrent par Ranohira, près de l'Isalo, avant de longues heures de piste."
+- how: Depuis Antananarivo
+  text: par la RN7 jusqu'à Antsirabe, puis vers l'ouest et Malaimbandy. Une dernière piste mène aux villages de départ, comme Tsiazorambo. Comptez deux à trois jours de route.
+- how: Par le sud
+  text: certains circuits entrent par Ranohira, près de l'Isalo, avant de longues heures de piste.
 facts:
-- label: "Combien de jours"
-  value: "8 à 15 jours, dont 4 à 10 jours de marche"
-- label: "Meilleure période"
-  value: "Avril à novembre (saison sèche)"
-- label: "Niveau"
-  value: "Bon marcheur, à l'aise dans l'eau"
+- label: Combien de jours
+  value: 8 à 15 jours, dont 4 à 10 jours de marche
+- label: Meilleure période
+  value: Avril à novembre (saison sèche)
+- label: Niveau
+  value: Bon marcheur, à l'aise dans l'eau
 related:
-- "destinations/isalo"
-- "destinations/tsingy-de-bemaraha"
+- destinations/isalo
+- destinations/tsingy-de-bemaraha
 faq:
-- q: "Peut-on aller au Makay sans agence ?"
-  a: "C'est déconseillé. Il faut un 4x4, un guide qui connaît les canyons, des porteurs et tout le matériel de bivouac. Plusieurs agences de Tana organisent des treks de cinq à dix jours, avec des guides du Makay formés depuis des années."
-- q: "Faut-il être très sportif ?"
-  a: "Il faut marcher plusieurs heures par jour, traverser des rivières et parfois passer à quatre pattes. Une bonne condition physique suffit, sans technique d'escalade. Être à l'aise dans l'eau aide beaucoup."
-- q: "Combien de jours prévoir ?"
-  a: "Huit à quinze jours en tout, dont quatre à dix jours de marche. Le seul trajet depuis Tana prend deux à trois jours de route. C'est une vraie expédition, pas une excursion."
-- q: "Comment se passent les nuits ?"
-  a: "En bivouac, sous tente, souvent sur des bancs de sable au bord des rivières. L'équipe locale prépare les repas au feu de bois. Les nuits sont calmes, sous un ciel très étoilé."
-- q: "Quand partir ?"
-  a: "D'avril à novembre, pendant la saison sèche. En saison des pluies, les pistes et les rivières deviennent infranchissables, et les treks s'arrêtent."
+- q: Peut-on aller au Makay sans agence ?
+  a: C'est déconseillé. Il faut un 4x4, un guide qui connaît les canyons, des porteurs et tout le matériel de bivouac. Plusieurs agences de Tana organisent des treks de cinq à dix jours, avec des guides du Makay formés depuis des années.
+- q: Faut-il être très sportif ?
+  a: Il faut marcher plusieurs heures par jour, traverser des rivières et parfois passer à quatre pattes. Une bonne condition physique suffit, sans technique d'escalade. Être à l'aise dans l'eau aide beaucoup.
+- q: Combien de jours prévoir ?
+  a: 'Huit à quinze jours en tout, dont quatre à dix jours de marche. Le trajet depuis Tana prend à lui seul deux à trois jours de route : préparez-le comme une expédition.'
+- q: Comment se passent les nuits ?
+  a: En bivouac, sous tente, souvent sur des bancs de sable au bord des rivières. L'équipe locale prépare les repas au feu de bois. Les nuits sont calmes, sous un ciel très étoilé.
+- q: Quand partir ?
+  a: D'avril à novembre, pendant la saison sèche. En saison des pluies, les pistes et les rivières deviennent infranchissables, et les treks s'arrêtent.
 sources:
-- name: "L'Express de Madagascar via AllAfrica : le Makay attire de plus en plus de visiteurs"
-  url: "https://fr.allafrica.com/stories/202411170195.html"
-- name: "Nomade Aventure : trek au Makay (accès par Tsiazorambo)"
-  url: "https://www.nomade-aventure.com/voyage-aventure/madagascar/trek-makay-tsingy-madagascar/mdg71"
+- name: 'L''Express de Madagascar via AllAfrica : le Makay attire de plus en plus de visiteurs'
+  url: https://fr.allafrica.com/stories/202411170195.html
+- name: 'Nomade Aventure : trek au Makay (accès par Tsiazorambo)'
+  url: https://www.nomade-aventure.com/voyage-aventure/madagascar/trek-makay-tsingy-madagascar/mdg71
