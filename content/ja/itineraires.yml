@@ -1,52 +1,52 @@
-template: "itineraries"
-name: "モデルコース"
-title: "マダガスカル旅行モデルコース：7〜21日 | MadaTrust"
-description: "マダガスカルを巡る7つの日程別モデルコース（7〜21日）：RN7、西部、北部、ツィリビヒナ川下り、マカイ探検、島を一周する大周遊。"
-kicker: "旅の計画"
+template: itineraries
+name: モデルコース
+title: マダガスカル旅行モデルコース：7〜21日 | MadaTrust
+description: マダガスカルを巡る7つの日程別モデルコース（7〜21日）：RN7、西部、北部、ツィリビヒナ川下り、マカイ探検、島を一周する大周遊。
+kicker: 旅の計画
 breadcrumb:
-- name: "マダガスカル"
-  page: "index"
-intro: "マダガスカルは広く、道路の移動には時間がかかります。欲張らず、じっくり見るのがおすすめです。ここでは、短いものから充実したものまで、実績のある7つのコースを紹介します。どれも見積もり依頼のたたき台になり、旅行会社が日程、予算、ペースに合わせて調整します。"
+- name: マダガスカル
+  page: index
+intro: マダガスカルは広く、道路の移動には時間がかかります。国中を駆け回るより、1〜2つの地域に絞るのがおすすめです。下の7つのコースは、短いものから充実したものまで並んでいます。どれも見積もり依頼のたたき台になり、旅行会社が日程、予算、ペースに合わせて調整します。
 items:
-- name: "キツネザルとバオバブ"
-  page: "itineraires/7-jours"
-  length: "7日間"
-  photo: "destinations/andasibe"
-  route: "タナ・アンダシベ・ムルンダヴァ・キリンディ"
-  text: "はじめの一歩に。インドリの森、そして西部とバオバブ並木。"
-- name: "国道7号線でイサロへ"
-  page: "itineraires/10-jours"
-  length: "10日間"
-  photo: "destinations/isalo"
-  route: "タナ・アンツィラベ・ラノマファナ・アンバラバオ・イサロ・イファティ"
-  text: "定番のロードトリップ。中央高地、熱帯雨林、峡谷、そして海。"
-- name: "ツィリビヒナとツィンギ"
-  page: "itineraires/tsiribihina-10-jours"
-  length: "10日間"
-  photo: "destinations/tsingy-de-bemaraha"
-  route: "タナ · アンツィラベ · ミアンドリバゾ · ツィリビヒナ · ツィンギ · ムルンダバ"
-  text: "丸木舟で川を下り、歩いてツィンギへ、最後はバオバブ。"
-- name: "北部12日間"
-  page: "itineraires/nord-12-jours"
-  length: "12日間"
-  photo: "destinations/diego-suarez"
-  route: "ディエゴ · アンバー山 · アンカラナ · アンバンジャ · ノシ・ベ"
-  text: "エメラルドの海、森、灰色のツィンギ、カカオ、そして島々。"
-- name: "マカイ探検"
-  page: "itineraires/makay-12-jours"
-  length: "12日間"
-  photo: "destinations/isalo"
-  route: "タナ · アンツィラベ · マライバンディ · マカイ · アンツィラベ · タナ"
-  text: "マカイの峡谷で5日間のトレッキングと野営。"
-- name: "ワイルドな西部とノシベ"
-  page: "itineraires/15-jours"
-  length: "15日間"
-  photo: "destinations/tsingy-de-bemaraha"
-  route: "タナ・アンダシベ・ムルンダヴァ・ツィンギ・ノシベ"
-  text: "すべてを味わう旅。キツネザル、バオバブ、ベマラハのツィンギ、そして島々。"
-- name: "大周遊"
-  page: "itineraires/21-jours"
-  length: "21日間"
-  photo: "destinations/morondava"
-  route: "アンダシベ · RN7 · イサル · イファティ · ムルンダバ · ツィンギ · ノシ・ベ"
-  text: "3週間で熱帯雨林、南部、西部、島々を巡ります。"
+- name: キツネザルとバオバブ
+  page: itineraires/7-jours
+  length: 7日間
+  photo: destinations/andasibe
+  route: タナ・アンダシベ・ムルンダヴァ・キリンディ
+  text: はじめの一歩に。インドリの森、そして西部とバオバブ並木。
+- name: 国道7号線でイサロへ
+  page: itineraires/10-jours
+  length: 10日間
+  photo: destinations/isalo
+  route: タナ・アンツィラベ・ラノマファナ・アンバラバオ・イサロ・イファティ
+  text: 定番のロードトリップ。中央高地、熱帯雨林、峡谷、そして海。
+- name: ツィリビヒナとツィンギ
+  page: itineraires/tsiribihina-10-jours
+  length: 10日間
+  photo: destinations/tsingy-de-bemaraha
+  route: タナ · アンツィラベ · ミアンドリバゾ · ツィリビヒナ · ツィンギ · ムルンダバ
+  text: 丸木舟で川を下り、歩いてツィンギへ、最後はバオバブ。
+- name: 北部12日間
+  page: itineraires/nord-12-jours
+  length: 12日間
+  photo: destinations/diego-suarez
+  route: ディエゴ · アンバー山 · アンカラナ · アンバンジャ · ノシ・ベ
+  text: エメラルドの海、森、灰色のツィンギ、カカオ、そして島々。
+- name: マカイ探検
+  page: itineraires/makay-12-jours
+  length: 12日間
+  photo: destinations/isalo
+  route: タナ · アンツィラベ · マライバンディ · マカイ · アンツィラベ · タナ
+  text: マカイの峡谷で5日間のトレッキングと野営。
+- name: ワイルドな西部とノシベ
+  page: itineraires/15-jours
+  length: 15日間
+  photo: destinations/tsingy-de-bemaraha
+  route: タナ・アンダシベ・ムルンダヴァ・ツィンギ・ノシベ
+  text: すべてを味わう旅。キツネザル、バオバブ、ベマラハのツィンギ、そして島々。
+- name: 大周遊
+  page: itineraires/21-jours
+  length: 21日間
+  photo: destinations/morondava
+  route: アンダシベ · RN7 · イサル · イファティ · ムルンダバ · ツィンギ · ノシ・ベ
+  text: 3週間で熱帯雨林、南部、西部、島々を巡ります。
