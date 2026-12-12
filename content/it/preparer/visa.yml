@@ -1,77 +1,83 @@
 template: article
-name: "Visto e formalità"
-title: "Visto Madagascar 2026: prezzi, e-visa, passaporto | MadaTrust"
-description: "Visto obbligatorio, prezzi dell'e-visa da febbraio 2026, passaporto, tempi e trappole da evitare per entrare in Madagascar."
-kicker: "Preparare il viaggio"
+name: Visto e formalità
+title: 'Visto Madagascar 2026: prezzi, e-visa, passaporto | MadaTrust'
+description: Visto obbligatorio, prezzi dell'e-visa da febbraio 2026, passaporto, tempi e trappole da evitare per entrare in Madagascar.
+kicker: Preparare il viaggio
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparare"
-    page: preparer
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-intro: "Per qualsiasi soggiorno turistico in Madagascar serve un visto, anche per pochi giorni. Si richiede online prima della partenza (e-visa) oppure si ottiene all'arrivo in aeroporto. I prezzi sono aumentati a febbraio 2026."
-warning: "Usa solo il portale ufficiale del governo malgascio. Alcuni siti intermediari fanno pagare lo stesso visto molto di più. Il portale ufficiale è evisamada-mg.com."
-
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+intro: Per qualsiasi soggiorno turistico in Madagascar serve un visto, anche per pochi giorni. Si richiede online prima della partenza (e-visa) oppure si ottiene all'arrivo in aeroporto. I prezzi sono aumentati a febbraio 2026.
+warning: Usa solo il portale ufficiale del governo malgascio. Alcuni siti intermediari fanno pagare lo stesso visto molto di più. Il portale ufficiale è evisamada-mg.com.
+facts_title: L'essenziale
 facts:
-  - label: "Visto"
-    value: "Obbligatorio per ogni soggiorno turistico"
-  - label: "Durata massima"
-    value: "90 giorni"
-  - label: "Prezzo dell'e-visa"
-    value: "Da 30 € (15 giorni) a 50 € (90 giorni)"
-  - label: "Tempi"
-    value: "48-72 ore; richiederlo almeno 7 giorni prima della partenza"
-  - label: "Passaporto"
-    value: "Valido almeno 6 mesi, con pagine libere"
-
+- label: Visto
+  value: Obbligatorio per ogni soggiorno turistico
+- label: Durata massima
+  value: 90 giorni
+- label: Prezzo dell'e-visa
+  value: Da 30 € (15 giorni) a 50 € (90 giorni)
+- label: Tempi
+  value: 48-72 ore; richiederlo almeno 7 giorni prima della partenza
+- label: Passaporto
+  value: Valido almeno 6 mesi, con pagine libere
 sections:
-  - heading: "I prezzi da febbraio 2026"
-    paragraphs:
-      - "Il governo malgascio ha rivisto i prezzi dei visti turistici il 16 febbraio 2026. L'e-visa di 15 giorni, a lungo a 10 €, ora costa 30 €. La tabella riporta i prezzi dell'e-visa; quelli allo sportello all'arrivo sono più sotto."
-    table:
-      head: ["Durata del soggiorno", "Prezzo"]
-      rows:
-        - ["Fino a 15 giorni", "30 €"]
-        - ["Da 16 a 30 giorni", "35 €"]
-        - ["Da 31 a 60 giorni", "40 €"]
-        - ["Da 61 a 90 giorni", "50 €"]
-  - heading: "E-visa o visto all'arrivo?"
-    paragraphs:
-      - "L'e-visa si richiede online ed evita la fila allo sportello dell'aeroporto. È l'opzione più semplice."
-      - "Il visto all'arrivo resta possibile negli aeroporti internazionali (Antananarivo, Nosy Be), per 60 giorni al massimo. Per un soggiorno sotto i 15 giorni è gratuito, ma si pagano 10 € di spese di controllo alla frontiera. Contate 35 € per 30 giorni e 40 € per 60 giorni. Prevedi tempo all'arrivo e l'importo esatto in contanti."
-  - heading: "I documenti da preparare"
-    bullets:
-      - "Un passaporto valido almeno 6 mesi. Per prudenza, conta 6 mesi dopo la data di rientro, con almeno due pagine libere."
-      - "Un biglietto di ritorno o di proseguimento."
-      - "Per l'e-visa: una foto digitale e una carta di pagamento."
-      - "L'indirizzo del primo alloggio."
-  - heading: "Prolungare il soggiorno"
-    paragraphs:
-      - "Il visto turistico non è né prorogabile né trasformabile in visto di lungo soggiorno. Unica eccezione: per arrivare a 90 giorni in totale, si possono chiedere 30 giorni in più al servizio migrazione di Anosy, ad Antananarivo (modulo, prova di alloggio, 2 fototessere, 80.000 ariary)."
-
+- heading: I prezzi da febbraio 2026
+  paragraphs:
+  - Il governo malgascio ha rivisto i prezzi dei visti turistici il 16 febbraio 2026. L'e-visa di 15 giorni, a lungo a 10 €, ora costa 30 €. La tabella riporta i prezzi dell'e-visa; quelli allo sportello all'arrivo sono più sotto.
+  table:
+    head:
+    - Durata del soggiorno
+    - Prezzo
+    rows:
+    - - Fino a 15 giorni
+      - 30 €
+    - - Da 16 a 30 giorni
+      - 35 €
+    - - Da 31 a 60 giorni
+      - 40 €
+    - - Da 61 a 90 giorni
+      - 50 €
+- heading: E-visa o visto all'arrivo?
+  paragraphs:
+  - L'e-visa si richiede online ed evita la fila allo sportello dell'aeroporto. È l'opzione più semplice.
+  - Il visto all'arrivo resta possibile negli aeroporti internazionali (Antananarivo, Nosy Be), per 60 giorni al massimo. Per un soggiorno sotto i 15 giorni è gratuito, ma si pagano 10 € di spese di controllo alla frontiera. Contate 35 € per 30 giorni e 40 € per 60 giorni. Prevedi tempo all'arrivo e l'importo esatto in contanti.
+- heading: I documenti da preparare
+  bullets:
+  - Un passaporto valido almeno 6 mesi. Per prudenza, conta 6 mesi dopo la data di rientro, con almeno due pagine libere.
+  - Un biglietto di ritorno o di proseguimento.
+  - 'Per l''e-visa: una foto digitale e una carta di pagamento.'
+  - L'indirizzo del primo alloggio.
+- heading: Prolungare il soggiorno
+  paragraphs:
+  - 'Il visto turistico non è né prorogabile né trasformabile in visto di lungo soggiorno. Unica eccezione: per arrivare a 90 giorni in totale, si possono chiedere 30 giorni in più al servizio migrazione di Anosy, ad Antananarivo (modulo, prova di alloggio, 2 fototessere, 80.000 ariary).'
 tips:
-  - kind: bonplan
-    text: "Richiedi l'e-visa una o due settimane prima della partenza e tienine una copia stampata con il passaporto."
-  - kind: avoid
-    text: "I siti che «facilitano» l'e-visa con costi di servizio. Il portale ufficiale applica la tariffa base."
-
+- kind: bonplan
+  text: Richiedi l'e-visa una o due settimane prima della partenza e tienine una copia stampata con il passaporto.
+- kind: avoid
+  text: I siti che «facilitano» l'e-visa con costi di servizio. Il portale ufficiale applica la tariffa base.
 related:
-  - preparer/sante
-  - preparer/budget
-  - preparer/meilleure-saison
-
+- preparer/sante
+- preparer/budget
+- preparer/meilleure-saison
 sources:
-  - name: "France Diplomatie: Madagascar, ingresso e soggiorno (aggiornato il 13 novembre 2026, in francese)"
-    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour"
-  - name: "Mada360: Visto Madagascar 2026, prezzi ed e-visa (in francese)"
-    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
-
+- name: 'France Diplomatie: Madagascar, ingresso e soggiorno (aggiornato il 13 novembre 2026, in francese)'
+  url: https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour
+- name: 'Mada360: Visto Madagascar 2026, prezzi ed e-visa (in francese)'
+  url: https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/
 faq:
-  - q: "Serve il visto per una settimana di vacanza?"
-    a: "Sì. Il visto è richiesto dal primo giorno per qualsiasi soggiorno turistico. Per meno di 15 giorni, contate 30 € con l'e-visa, oppure 10 € di spese allo sportello dell'aeroporto."
-  - q: "Con quanto anticipo richiedere l'e-visa?"
-    a: "Almeno 7 giorni prima della partenza. Di solito servono 48-72 ore."
-  - q: "Le regole sono le stesse se atterro a Nosy Be?"
-    a: "Sì, valgono le stesse regole qualunque sia l'aeroporto di arrivo."
+- q: Serve il visto per una settimana di vacanza?
+  a: Sì. Il visto è richiesto dal primo giorno per qualsiasi soggiorno turistico. Per meno di 15 giorni, contate 30 € con l'e-visa, oppure 10 € di spese allo sportello dell'aeroporto.
+- q: Con quanto anticipo richiedere l'e-visa?
+  a: Almeno 7 giorni prima della partenza. Di solito servono 48-72 ore.
+- q: Le regole sono le stesse se atterro a Nosy Be?
+  a: Sì, valgono le stesse regole qualunque sia l'aeroporto di arrivo.
+- q: Come evitare le truffe sul visto?
+  a: Passate solo dal portale ufficiale del governo malgascio, evisamada-mg.com. Alcuni siti intermediari fanno pagare lo stesso visto molto di più, con spese di servizio. Il portale ufficiale applica la tariffa base.
+- q: Che passaporto serve?
+  a: Un passaporto valido almeno sei mesi, con almeno due pagine libere. Per prudenza, contate sei mesi dopo la data di rientro. Tenete anche il biglietto di ritorno e l'indirizzo del primo alloggio.
+- q: Si può prolungare il visto sul posto?
+  a: 'In linea di principio il visto turistico non è prorogabile né convertibile. Unica eccezione: per arrivare a 90 giorni in totale si possono chiedere 30 giorni in più al servizio immigrazione di Anosy, ad Antananarivo, con un modulo, una prova di alloggio, due foto e 80.000 ariary.'

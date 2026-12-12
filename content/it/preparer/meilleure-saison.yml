@@ -1,76 +1,87 @@
 template: article
-name: "Periodo migliore"
-title: "Quando andare in Madagascar? Stagioni, regione per regione"
-description: "Stagione secca, stagione delle piogge, cicloni, balene: il periodo migliore per il Madagascar secondo le regioni e i tuoi desideri."
-kicker: "Preparare il viaggio"
+name: Periodo migliore
+title: Quando andare in Madagascar? Stagioni, regione per regione
+description: 'Stagione secca, stagione delle piogge, cicloni, balene: il periodo migliore per il Madagascar secondo le regioni e i tuoi desideri.'
+kicker: Preparare il viaggio
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparare"
-    page: preparer
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-intro: "Il Madagascar si trova nell'emisfero sud: le stagioni sono invertite rispetto all'Europa. In generale, la stagione secca va da aprile a ottobre e quella delle piogge da novembre a marzo. Ma l'isola è immensa e il clima cambia molto da una regione all'altra."
-warning: "Soprattutto da gennaio a marzo, i cicloni possono colpire l'isola e interrompere strade e piste. A novembre 2026 la diplomazia francese ha lanciato un appello alla prudenza per un episodio di El Niño molto intenso: segui gli avvisi ufficiali prima e durante il viaggio."
-
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Preparare
+  page: preparer
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+intro: 'Il Madagascar si trova nell''emisfero sud: le stagioni sono invertite rispetto all''Europa. In generale, la stagione secca va da aprile a ottobre e quella delle piogge da novembre a marzo. Ma l''isola è immensa e il clima cambia molto da una regione all''altra.'
+warning: 'Soprattutto da gennaio a marzo, i cicloni possono colpire l''isola e interrompere strade e piste. A novembre 2026 la diplomazia francese ha lanciato un appello alla prudenza per un episodio di El Niño molto intenso: segui gli avvisi ufficiali prima e durante il viaggio.'
+facts_title: L'essenziale
 facts:
-  - label: "Periodo migliore"
-    value: "Da aprile-maggio a ottobre (stagione secca)"
-  - label: "Stagione delle piogge"
-    value: "Da novembre a marzo"
-  - label: "Rischio cicloni"
-    value: "Soprattutto da gennaio a marzo"
-  - label: "Alta stagione"
-    value: "Luglio-agosto: prenota presto"
-  - label: "Megattere"
-    value: "Da luglio a settembre, costa orientale"
-
+- label: Periodo migliore
+  value: Da aprile-maggio a ottobre (stagione secca)
+- label: Stagione delle piogge
+  value: Da novembre a marzo
+- label: Rischio cicloni
+  value: Soprattutto da gennaio a marzo
+- label: Alta stagione
+  value: 'Luglio-agosto: prenota presto'
+- label: Megattere
+  value: Da luglio a settembre, costa orientale
 sections:
-  - heading: "Regione per regione"
-    table:
-      head: ["Regione", "Periodo migliore", "Da sapere"]
-      rows:
-        - ["Altipiani (Tana, Antsirabe, RN7)", "Da maggio a settembre", "Notti fresche, anche fredde a giugno-agosto."]
-        - ["Ovest (Morondava, Tsingy)", "Da maggio a ottobre", "Piste spesso impraticabili nella stagione delle piogge."]
-        - ["Sud (Isalo, Tuléar, Ifaty)", "Da aprile a novembre", "La regione più secca; molto calda nell'estate australe."]
-        - ["Est (Sainte-Marie, Andasibe)", "Da settembre a novembre", "Può piovere tutto l'anno; piogge a volte forti da giugno ad agosto, cicloni possibili da gennaio ad aprile."]
-        - ["Nord (Diego, Nosy Be)", "Da maggio a novembre", "Vento forte a Diego nella stagione secca."]
-  - heading: "Stagione per stagione"
-    paragraphs:
-      - "Da aprile a giugno: fine delle piogge, paesaggi verdi, pochi turisti e temperature piacevoli. Un ottimo periodo, anche se ad aprile alcune piste dell'Ovest possono essere ancora difficili."
-      - "Luglio e agosto: alta stagione. Tempo secco, notti fresche sugli Altipiani. Le vacanze europee riempiono gli hotel: prenota con diversi mesi di anticipo."
-      - "Da settembre a novembre: fa più caldo, la natura si risveglia e i turisti diminuiscono. Un periodo eccellente per la fauna."
-      - "Da dicembre a marzo: stagione calda e umida, periodo dei cicloni. Alcune regioni diventano difficili da raggiungere, ma i prezzi sono più bassi."
-  - heading: "Secondo i tuoi desideri"
-    bullets:
-      - "Megattere: da luglio a settembre a Sainte-Marie, fino a ottobre-novembre intorno a Nosy Be."
-      - "Tsingy di Bemaraha: da maggio a ottobre, quando le piste sono praticabili."
-      - "Trekking all'Isalo e sulla RN7: da aprile a giugno e a settembre-ottobre, prima del gran caldo."
-      - "Mare e immersioni nel nord-ovest: da aprile a novembre."
-
+- heading: Regione per regione
+  table:
+    head:
+    - Regione
+    - Periodo migliore
+    - Da sapere
+    rows:
+    - - Altipiani (Tana, Antsirabe, RN7)
+      - Da maggio a settembre
+      - Notti fresche, anche fredde a giugno-agosto.
+    - - Ovest (Morondava, Tsingy)
+      - Da maggio a ottobre
+      - Piste spesso impraticabili nella stagione delle piogge.
+    - - Sud (Isalo, Tuléar, Ifaty)
+      - Da aprile a novembre
+      - La regione più secca; molto calda nell'estate australe.
+    - - Est (Sainte-Marie, Andasibe)
+      - Da settembre a novembre
+      - Può piovere tutto l'anno; piogge a volte forti da giugno ad agosto, cicloni possibili da gennaio ad aprile.
+    - - Nord (Diego, Nosy Be)
+      - Da maggio a novembre
+      - Vento forte a Diego nella stagione secca.
+- heading: Stagione per stagione
+  paragraphs:
+  - 'Da aprile a giugno: fine delle piogge, paesaggi verdi, pochi turisti e temperature piacevoli. Un ottimo periodo, anche se ad aprile alcune piste dell''Ovest possono essere ancora difficili.'
+  - 'Luglio e agosto: alta stagione. Tempo secco, notti fresche sugli Altipiani. Le vacanze europee riempiono gli hotel: prenota con diversi mesi di anticipo.'
+  - 'Da settembre a novembre: fa più caldo, la natura si risveglia e i turisti diminuiscono. Un periodo eccellente per la fauna.'
+  - 'Da dicembre a marzo: stagione calda e umida, periodo dei cicloni. Alcune regioni diventano difficili da raggiungere, ma i prezzi sono più bassi.'
+- heading: Secondo i tuoi desideri
+  bullets:
+  - 'Megattere: da luglio a settembre a Sainte-Marie, fino a ottobre-novembre intorno a Nosy Be.'
+  - 'Tsingy di Bemaraha: da maggio a ottobre, quando le piste sono praticabili.'
+  - 'Trekking all''Isalo e sulla RN7: da aprile a giugno e a settembre-ottobre, prima del gran caldo.'
+  - 'Mare e immersioni nel nord-ovest: da aprile a novembre.'
 tips:
-  - kind: bonplan
-    text: "Maggio, giugno, settembre e ottobre offrono spesso il miglior equilibrio tra clima, affollamento e prezzi."
-  - kind: avoid
-    text: "Programmare un tour nell'Ovest in piena stagione delle piogge: le piste per gli Tsingy diventano impraticabili."
-
+- kind: bonplan
+  text: Maggio, giugno, settembre e ottobre offrono spesso il miglior equilibrio tra clima, affollamento e prezzi.
+- kind: avoid
+  text: 'Programmare un tour nell''Ovest in piena stagione delle piogge: le piste per gli Tsingy diventano impraticabili.'
 related:
-  - destinations/nosy-be
-  - destinations/tsingy-de-bemaraha
-  - destinations/sainte-marie
-  - preparer/budget
-
+- destinations/nosy-be
+- destinations/tsingy-de-bemaraha
+- destinations/sainte-marie
+- preparer/budget
 sources:
-  - name: "France Diplomatie: Consigli ai viaggiatori, Madagascar (in francese)"
-    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
-  - name: "France Diplomatie: Allerta El Niño, novembre 2026 (in francese)"
-    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/phenomene-meteorologique-el-nino-appel-a-la-vigilance-51"
-
+- name: 'France Diplomatie: Consigli ai viaggiatori, Madagascar (in francese)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'France Diplomatie: Allerta El Niño, novembre 2026 (in francese)'
+  url: https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/phenomene-meteorologique-el-nino-appel-a-la-vigilance-51
 faq:
-  - q: "Qual è il mese migliore per andare in Madagascar?"
-    a: "Non ce n'è uno solo. Maggio, giugno, settembre e ottobre sono spesso i più equilibrati. Luglio e agosto sono bellissimi ma più affollati."
-  - q: "Si può partire nella stagione delle piogge?"
-    a: "Sì, scegliendo bene le regioni. Evita l'Ovest, mantieni un itinerario semplice e resta flessibile in caso di ciclone."
-  - q: "Fa freddo in Madagascar?"
-    a: "Sugli Altipiani le notti da giugno ad agosto possono essere fredde. Porta un pile, anche per un viaggio ai tropici."
+- q: Qual è il mese migliore per andare in Madagascar?
+  a: Non ce n'è uno solo. Maggio, giugno, settembre e ottobre sono spesso i più equilibrati. Luglio e agosto sono bellissimi ma più affollati.
+- q: Si può partire nella stagione delle piogge?
+  a: Sì, scegliendo bene le regioni. Evita l'Ovest, mantieni un itinerario semplice e resta flessibile in caso di ciclone.
+- q: Fa freddo in Madagascar?
+  a: Sugli Altipiani le notti da giugno ad agosto possono essere fredde. Porta un pile, anche per un viaggio ai tropici.
+- q: Quando vedere le balene?
+  a: Da luglio a settembre a Sainte-Marie, sulla costa est. Intorno a Nosy Be a volte si vedono fino a ottobre-novembre. Prenotate l'uscita in mare appena arrivate.
+- q: Quando bisogna temere i cicloni?
+  a: Soprattutto da gennaio a marzo. Un ciclone può interrompere strade e piste per diversi giorni. Se partite in quel periodo, seguite le allerte prima e durante il viaggio e tenete giorni di margine.
