@@ -1,78 +1,78 @@
 template: article
-name: "Health and malaria"
-title: "Health in Madagascar: vaccines, malaria, precautions | MadaTrust"
-description: "Recommended vaccines, malaria prevention, water, rabies and insurance: the health precautions to take before a trip to Madagascar."
-kicker: "Plan your trip"
+name: Health and malaria
+title: 'Health in Madagascar: vaccines, malaria, precautions | MadaTrust'
+description: 'Recommended vaccines, malaria prevention, water, rabies and insurance: the health precautions to take before a trip to Madagascar.'
+kicker: Plan your trip
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Plan"
-    page: preparer
-verified_on: "[DATE]"
-verified_by: "[NAME / HEALTH PROFESSIONAL]"
-intro: "Most travellers need no compulsory vaccine for Madagascar, but a few precautions are essential. Malaria is present across the island. See a doctor or a travel clinic 4 to 6 weeks before you leave."
-warning: "This page gives general guidance. It does not replace medical advice: only a health professional can adapt vaccines and preventive treatment to your health, age and itinerary."
-
-facts_title: "Key points"
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+verified_on: '[DATE]'
+verified_by: '[NAME / HEALTH PROFESSIONAL]'
+intro: Most travellers need no compulsory vaccine for Madagascar, but a few precautions are essential. Malaria is present across the island. See a doctor or a travel clinic 4 to 6 weeks before you leave.
+warning: 'This page gives general guidance. It does not replace medical advice: only a health professional can adapt vaccines and preventive treatment to your health, age and itinerary.'
+facts_title: Key points
 facts:
-  - label: "Compulsory vaccine"
-    value: "Yellow fever, only if arriving from a country at risk"
-  - label: "Recommended for everyone"
-    value: "Hepatitis A, plus routine vaccines up to date"
-  - label: "Malaria"
-    value: "Present across the island, especially on the coasts"
-  - label: "Medical appointment"
-    value: "4 to 6 weeks before departure"
-  - label: "Insurance"
-    value: "Medical assistance and repatriation essential"
-
+- label: Compulsory vaccine
+  value: Yellow fever, only if arriving from a country at risk
+- label: Recommended for everyone
+  value: Hepatitis A, plus routine vaccines up to date
+- label: Malaria
+  value: Present across the island, especially on the coasts
+- label: Medical appointment
+  value: 4 to 6 weeks before departure
+- label: Insurance
+  value: Medical assistance and repatriation essential
 sections:
-  - heading: "Vaccines"
-    paragraphs:
-      - "Bring routine vaccines up to date (including diphtheria, tetanus, polio and measles). The Institut Pasteur also recommends the hepatitis A vaccine for all travellers."
-      - "Other vaccines may be advised depending on the length and type of trip: typhoid, hepatitis B, rabies. Your doctor will decide."
-      - "A yellow fever vaccination certificate is only required from travellers aged 9 months and over arriving from a country where the disease circulates, including after a transit of more than 12 hours in such a country."
-  - heading: "Malaria"
-    paragraphs:
-      - "Malaria is present throughout the country, with a higher risk in coastal areas. The mosquitoes that carry it bite mostly from dusk to dawn."
-      - "Preventive treatment is often prescribed: ask your doctor which one suits your trip."
-    bullets:
-      - "From sunset: long, light-coloured clothing and an insect repellent suitable for the tropics."
-      - "Sleep under an insecticide-treated net (also available locally)."
-      - "Any fever during the trip or in the months after your return needs a prompt medical check. Mention your stay in Madagascar."
-  - heading: "Water, food and minor risks"
-    bullets:
-      - "Drink sealed bottled water or treated water, and avoid ice of unknown origin."
-      - "Avoid raw vegetables and unpeeled fruit outside trusted places."
-      - "Do not touch animals, even lemurs used to tourists. After a bite or scratch, seek care immediately: the Institut Pasteur de Madagascar in Antananarivo is the reference, within 48 hours."
-      - "Pack a basic first-aid kit: antiseptic, plasters, anti-diarrhoea medicine, rehydration salts, sunscreen."
-  - heading: "Medical care on the ground"
-    paragraphs:
-      - "Good-quality medical facilities are concentrated in Antananarivo. In rural areas, care can be very far away. Insurance covering medical assistance and repatriation is therefore essential."
-
+- heading: Vaccines
+  paragraphs:
+  - Bring routine vaccines up to date (including diphtheria, tetanus, polio and measles). The Institut Pasteur also recommends the hepatitis A vaccine for all travellers.
+  - 'Other vaccines may be advised depending on the length and type of trip: typhoid, hepatitis B, rabies. Your doctor will decide.'
+  - A yellow fever vaccination certificate is only required from travellers aged 9 months and over arriving from a country where the disease circulates, including after a transit of more than 12 hours in such a country.
+- heading: Malaria
+  paragraphs:
+  - Malaria is present throughout the country, with a higher risk in coastal areas. The mosquitoes that carry it bite mostly from dusk to dawn.
+  - 'Preventive treatment is often prescribed: ask your doctor which one suits your trip.'
+  bullets:
+  - 'From sunset: long, light-coloured clothing and an insect repellent suitable for the tropics.'
+  - Sleep under an insecticide-treated net (also available locally).
+  - Any fever during the trip or in the months after your return needs a prompt medical check. Mention your stay in Madagascar.
+- heading: Water, food and minor risks
+  bullets:
+  - Drink sealed bottled water or treated water, and avoid ice of unknown origin.
+  - Avoid raw vegetables and unpeeled fruit outside trusted places.
+  - 'Do not touch animals, even lemurs used to tourists. After a bite or scratch, seek care immediately: the Institut Pasteur de Madagascar in Antananarivo is the reference, within 48 hours.'
+  - 'Pack a basic first-aid kit: antiseptic, plasters, anti-diarrhoea medicine, rehydration salts, sunscreen.'
+- heading: Medical care on the ground
+  paragraphs:
+  - Good-quality medical facilities are concentrated in Antananarivo. In rural areas, care can be very far away. Insurance covering medical assistance and repatriation is therefore essential.
 tips:
-  - kind: bonplan
-    text: "Register with your country's travel alert service to receive health and safety updates during your stay."
-  - kind: avoid
-    text: "Travelling without repatriation insurance: a medical evacuation from a remote region is very expensive."
-
+- kind: bonplan
+  text: Register with your country's travel alert service to receive health and safety updates during your stay.
+- kind: avoid
+  text: 'Travelling without repatriation insurance: a medical evacuation from a remote region is very expensive.'
 related:
-  - preparer/visa
-  - preparer/meilleure-saison
-  - preparer/budget
-
+- preparer/visa
+- preparer/meilleure-saison
+- preparer/budget
 sources:
-  - name: "Institut Pasteur: Madagascar country sheet (in French)"
-    url: "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar"
-  - name: "Institut Pasteur: Health advice for travellers (in French)"
-    url: "https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/conseils-sante-aux-voyageurs-avant-pendant-et-apres-le-sejour"
-  - name: "France Diplomatie: Travel advice, Madagascar (in French)"
-    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
-
+- name: 'Institut Pasteur: Madagascar country sheet (in French)'
+  url: https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar
+- name: 'Institut Pasteur: Health advice for travellers (in French)'
+  url: https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/conseils-sante-aux-voyageurs-avant-pendant-et-apres-le-sejour
+- name: 'France Diplomatie: Travel advice, Madagascar (in French)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
 faq:
-  - q: "Are any vaccines compulsory for Madagascar?"
-    a: "Not for most travellers. Only the yellow fever certificate is required if you arrive from a country at risk."
-  - q: "Do I need malaria prevention?"
-    a: "It is often recommended, as malaria is present across the island. Your doctor will choose the treatment."
-  - q: "Is there malaria in the Highlands?"
-    a: "The risk is lower than on the coasts, but a typical itinerary almost always passes through risk areas. Protect yourself everywhere."
+- q: Are any vaccines compulsory for Madagascar?
+  a: Not for most travellers. Only the yellow fever certificate is required if you arrive from a country at risk.
+- q: Do I need malaria prevention?
+  a: It is often recommended, as malaria is present across the island. Your doctor will choose the treatment.
+- q: Is there malaria in the Highlands?
+  a: The risk is lower than on the coasts, but a typical itinerary almost always passes through risk areas. Protect yourself everywhere.
+- q: Can I drink tap water?
+  a: No. Drink sealed bottled water or treated water, and avoid ice of unknown origin. Away from good restaurants, also avoid raw vegetables and unpeeled fruit.
+- q: What should I do if an animal bites me?
+  a: See a doctor straight away, even for a small lemur scratch. The Institut Pasteur de Madagascar in Antananarivo is the reference, within 48 hours. Better still, do not touch animals, even those used to tourists.
+- q: Is repatriation insurance really necessary?
+  a: Yes, it is essential. Good medical facilities are concentrated in Antananarivo, and an evacuation from a remote region is very expensive. Check that your policy covers assistance and repatriation.

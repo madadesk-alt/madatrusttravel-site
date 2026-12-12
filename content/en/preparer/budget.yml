@@ -1,75 +1,96 @@
 template: article
-name: "Budget"
-title: "Madagascar trip budget: how much to plan? | MadaTrust"
-description: "Flights, visa, car with driver, accommodation, meals, parks: the main costs of a trip to Madagascar and price ranges."
-kicker: "Plan your trip"
+name: Budget
+title: 'Madagascar trip budget: how much to plan? | MadaTrust'
+description: 'Flights, visa, car with driver, accommodation, meals, parks: the main costs of a trip to Madagascar and price ranges.'
+kicker: Plan your trip
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Plan"
-    page: preparer
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-intro: "On the ground, Madagascar remains affordable. What really adds up is distance: domestic flights and a car with driver are often the biggest part of the budget. Here are the costs to plan for."
-warning: "These prices are ranges, not exact rates: they vary from one agency to another, with the season, the level of comfort and the exchange rate (about 4,500 ariary to the US dollar in late 2026). These ranges are estimates made in December 2026 from flight comparison sites, traveller forums and published rates. Only the agency's quote is binding. Madagascar National Parks announced it would double park entry fees, then suspended the rise in November 2026: check before you go."
-
-facts_title: "Key points"
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+intro: 'On the ground, Madagascar remains affordable. What really adds up is distance: domestic flights and a car with driver are often the biggest part of the budget. Here are the costs to plan for.'
+warning: 'These prices are ranges, not exact rates: they vary from one agency to another, with the season, the level of comfort and the exchange rate (about 4,500 ariary to the US dollar in late 2026). These ranges are estimates made in December 2026 from flight comparison sites, traveller forums and published rates. Only the agency''s quote is binding. Madagascar National Parks announced it would double park entry fees, then suspended the rise in November 2026: check before you go.'
+facts_title: Key points
 facts:
-  - label: "Currency"
-    value: "Ariary (MGA)"
-  - label: "Visa"
-    value: "$33 to $55 depending on length of stay (official prices €30 to €50)"
-  - label: "Tana-Nosy Be flight"
-    value: "About $330 to $440 return"
-  - label: "Biggest cost"
-    value: "Domestic transport"
-
+- label: Currency
+  value: Ariary (MGA)
+- label: Visa
+  value: $33 to $55 depending on length of stay (official prices €30 to €50)
+- label: Tana-Nosy Be flight
+  value: About $330 to $440 return
+- label: Biggest cost
+  value: Domestic transport
 sections:
-  - heading: "Main costs"
-    table:
-      head: ["Item", "Indicative range", "Note"]
-      rows:
-        - ["International flight", "$820 to $1,550 return from Paris", "Depends on season and departure city."]
-        - ["Visa", "$33 to $55", "Official prices of €30 to €50, in force since February 2026."]
-        - ["Domestic flight", "$220 to $440 return", "Tana-Nosy Be: about $330 return, average seen on comparison sites."]
-        - ["Car with driver", "$45 to $65 a day without fuel; $75 to $130 with fuel", "Fuel and driver's costs often included: check each quote."]
-        - ["Simple accommodation", "$16 to $40 per room", ""]
-        - ["Comfortable accommodation", "$55 to $165 per room", ""]
-        - ["Meals", "$3 to $9 in a local eatery, $11 to $20 in a restaurant", "Local eateries (gargotes) are very cheap."]
-        - ["National parks", "45,000 to 65,000 Ar entry per day ($10 to $14), plus 20,000 to 80,000 Ar for the guide per circuit", "A local guide is compulsory in the parks."]
-  - heading: "Sample budgets"
-    paragraphs:
-      - "For 15 days, per person, for two, international flight included: about $1,750 to $2,200 on a tight budget (simple rooms, taxi-brousse, few domestic flights); $2,700 to $3,500 mid-range (car with driver, one or two domestic flights, good hotels); $4,350 to $6,000 for comfort (lodges, several domestic flights, private excursions). These are estimates: the agencies' quotes give the real price."
-  - heading: "Money on the ground"
-    bullets:
-      - "You cannot buy ariary before you leave: exchange money on arrival, at the airport or in town."
-      - "ATMs are found in towns, rarely in rural areas. Take cash before heading out on the tracks."
-      - "Bank cards are accepted mainly in better hotels and restaurants."
-      - "Tips for guides and drivers are customary: include them in your budget."
-
+- heading: Main costs
+  table:
+    head:
+    - Item
+    - Indicative range
+    - Note
+    rows:
+    - - International flight
+      - $820 to $1,550 return from Paris
+      - Depends on season and departure city.
+    - - Visa
+      - $33 to $55
+      - Official prices of €30 to €50, in force since February 2026.
+    - - Domestic flight
+      - $220 to $440 return
+      - 'Tana-Nosy Be: about $330 return, average seen on comparison sites.'
+    - - Car with driver
+      - $45 to $65 a day without fuel; $75 to $130 with fuel
+      - 'Fuel and driver''s costs often included: check each quote.'
+    - - Simple accommodation
+      - $16 to $40 per room
+      - ''
+    - - Comfortable accommodation
+      - $55 to $165 per room
+      - ''
+    - - Meals
+      - $3 to $9 in a local eatery, $11 to $20 in a restaurant
+      - Local eateries (gargotes) are very cheap.
+    - - National parks
+      - 45,000 to 65,000 Ar entry per day ($10 to $14), plus 20,000 to 80,000 Ar for the guide per circuit
+      - A local guide is compulsory in the parks.
+- heading: Sample budgets
+  paragraphs:
+  - 'For 15 days, per person, for two, international flight included: about $1,750 to $2,200 on a tight budget (simple rooms, taxi-brousse, few domestic flights); $2,700 to $3,500 mid-range (car with driver, one or two domestic flights, good hotels); $4,350 to $6,000 for comfort (lodges, several domestic flights, private excursions). These are estimates: the agencies'' quotes give the real price.'
+- heading: Money on the ground
+  bullets:
+  - 'You cannot buy ariary before you leave: exchange money on arrival, at the airport or in town.'
+  - ATMs are found in towns, rarely in rural areas. Take cash before heading out on the tracks.
+  - Bank cards are accepted mainly in better hotels and restaurants.
+  - 'Tips for guides and drivers are customary: include them in your budget.'
 tips:
-  - kind: bonplan
-    text: "Travel in May-June or September-October: the same pleasant weather, but more availability and often better prices than in July-August."
-  - kind: avoid
-    text: "Underestimating distances. An overloaded itinerary costs more in flights and days on the road."
-
+- kind: bonplan
+  text: 'Travel in May-June or September-October: the same pleasant weather, but more availability and often better prices than in July-August.'
+- kind: avoid
+  text: Underestimating distances. An overloaded itinerary costs more in flights and days on the road.
 related:
-  - preparer/visa
-  - preparer/meilleure-saison
-  - preparer/sante
-
+- preparer/visa
+- preparer/meilleure-saison
+- preparer/sante
 sources:
-  - name: "Mada360: 2026 visa prices (in French)"
-    url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
-  - name: "Liligo: Average Antananarivo-Nosy Be flight price (in French)"
-    url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
-  - name: "L'Express de Madagascar: Park entry fee rise suspended (November 2026, in French)"
-    url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
-  - name: "KAYAK: Paris-Antananarivo flight prices (in French)"
-    url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
-
+- name: 'Mada360: 2026 visa prices (in French)'
+  url: https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/
+- name: 'Liligo: Average Antananarivo-Nosy Be flight price (in French)'
+  url: https://www.liligo.fr/vols/itineraires/antananarivo/nossibe
+- name: 'L''Express de Madagascar: Park entry fee rise suspended (November 2026, in French)'
+  url: https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html
+- name: 'KAYAK: Paris-Antananarivo flight prices (in French)'
+  url: https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR
 faq:
-  - q: "What budget for 15 days in Madagascar?"
-    a: "Allow about $1,750 to $2,200 per person on a tight budget, $2,700 to $3,500 mid-range and $4,350 or more for comfort, international flight included. Domestic flights and the car with driver make the biggest difference."
-  - q: "Should I bring dollars or euros?"
-    a: "Yes, US dollars or euros in cash are handy for exchanging on arrival. Keep a reserve in case an ATM is out of order."
+- q: What budget for 15 days in Madagascar?
+  a: Allow about $1,750 to $2,200 per person on a tight budget, $2,700 to $3,500 mid-range and $4,350 or more for comfort, international flight included. Domestic flights and the car with driver make the biggest difference.
+- q: Should I bring dollars or euros?
+  a: Yes, US dollars or euros in cash are handy for exchanging on arrival. Keep a reserve in case an ATM is out of order.
+- q: What is the biggest expense?
+  a: 'Domestic transport. Distances are long and roads slow: domestic flights and a car with driver often make up the largest share of the budget. A lighter itinerary costs less and is more enjoyable.'
+- q: Can I pay by card?
+  a: 'Mainly in good hotels and restaurants. Everywhere else you pay cash. ATMs are found in towns, rarely in the countryside: withdraw before you set off.'
+- q: Should I budget for tips?
+  a: Yes, they are customary for guides and drivers. Include them in your budget from the start. Your agency can tell you what is usual.
+- q: When should I travel to pay less?
+  a: In May-June or September-October. The weather is as pleasant as in July-August, but there is more availability and often better prices. For July-August, book several months ahead.
