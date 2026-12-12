@@ -1,137 +1,152 @@
 template: article
-name: "Madagascar en décembre et janvier"
-title: "Madagascar en décembre et janvier : où aller, que faire"
-description: "Partir à Madagascar pour les fêtes : les régions où il fait beau en décembre et janvier, que faire, ce qu'il vaut mieux éviter et nos conseils pratiques."
-kicker: "Préparer son voyage"
+name: Madagascar en décembre et janvier
+title: 'Madagascar en décembre et janvier : où aller, que faire'
+description: 'Partir à Madagascar pour les fêtes : les régions où il fait beau en décembre et janvier, que faire, ce qu''il vaut mieux éviter et nos conseils pratiques.'
+kicker: Préparer son voyage
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Préparer"
-    page: preparer
-intro: "On peut tout à fait voyager à Madagascar en décembre et en janvier, à condition de bien choisir sa région. C'est la saison chaude et pluvieuse : le sud-ouest reste le plus sec, les îles du nord se visitent entre deux averses, et quelques sites de l'ouest ferment jusqu'en avril."
-warning: "Le risque de cyclone existe surtout de janvier à mars, sur la côte est et aux deux extrémités de l'île. Gardez une marge dans votre programme et suivez les alertes avant et pendant le voyage."
-
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+intro: 'On peut tout à fait voyager à Madagascar en décembre et en janvier, à condition de bien choisir sa région. C''est la saison chaude et pluvieuse : le sud-ouest reste le plus sec, les îles du nord se visitent entre deux averses, et quelques sites de l''ouest ferment jusqu''en avril.'
+warning: Le risque de cyclone existe surtout de janvier à mars, sur la côte est et aux deux extrémités de l'île. Gardez une marge dans votre programme et suivez les alertes avant et pendant le voyage.
+facts_title: L'essentiel
 facts:
-  - label: "Où aller"
-    value: "Sud-ouest (Tuléar, Ifaty, Anakao), Isalo, Nosy Be"
-  - label: "Températures"
-    value: "Autour de 30 à 33 °C sur les côtes"
-  - label: "À éviter"
-    value: "Tsingy de Bemaraha, fermés jusqu'en avril"
-  - label: "Le meilleur moment"
-    value: "La première quinzaine de décembre"
-  - label: "Spécialité de saison"
-    value: "Les litchis, de fin novembre à janvier"
-
+- label: Où aller
+  value: Sud-ouest (Tuléar, Ifaty, Anakao), Isalo, Nosy Be
+- label: Températures
+  value: Autour de 30 à 33 °C sur les côtes
+- label: À éviter
+  value: Tsingy de Bemaraha, fermés jusqu'en avril
+- label: Le meilleur moment
+  value: La première quinzaine de décembre
+- label: Spécialité de saison
+  value: Les litchis, de fin novembre à janvier
 sections:
-  - heading: "Pourquoi partir en décembre ou en janvier"
-    paragraphs:
-      - "On nous pose souvent la question à l'approche des vacances de Noël. Beaucoup de voyageurs craignent que l'île soit « fermée » pendant la saison des pluies. En fait, les forêts sont vertes, les lémuriens ont leurs petits, les litchis sont sur tous les marchés, et il y a nettement moins de monde dans les parcs qu'en août."
-      - "Il faut simplement accepter un peu d'imprévu et construire l'itinéraire en fonction de la météo."
-
-  - heading: "Le climat région par région"
-    paragraphs:
-      - "Décembre et janvier sont les mois les plus chauds de l'année. La grande différence se joue sur la pluie : le sud-ouest a un climat presque aride, alors que le nord et la côte est reçoivent de grosses averses."
-    table:
-      head: ["Région", "Températures maximales", "Pluie", "Notre avis"]
-      rows:
-        - ["Sud-ouest (Tuléar, Ifaty, Anakao)", "30 à 33 °C", "Faible, quelques orages", "La meilleure option"]
-        - ["Sud (Fort-Dauphin, Isalo)", "28 à 32 °C", "Irrégulière", "Très bien, chaleur à gérer"]
-        - ["Nord-ouest et îles (Nosy Be, Majunga)", "29 à 31 °C", "Averses fréquentes, souvent la nuit", "Bien, avec de la souplesse"]
-        - ["Hautes Terres (Tana, Antsirabe, Fianarantsoa)", "20 à 27 °C", "Orages en fin d'après-midi", "Bien, matinées claires"]
-        - ["Côte est (Tamatave, Sainte-Marie)", "27 à 30 °C", "Abondante", "Correct en décembre, plus risqué en janvier"]
-        - ["Ouest (Morondava, Bemaraha)", "27 à 33 °C", "Forte dès la mi-novembre", "Pistes difficiles, Tsingy fermés"]
-
-  - heading: "Tuléar, Ifaty et Anakao : le soleil du sud-ouest"
-    photo: "destinations/anakao"
-    caption: "Le lagon d'Anakao, d'où partent les pirogues pour Nosy Ve."
-    paragraphs:
-      - "Pour les fêtes, c'est la région qu'on conseille en premier. Cette côte est la plus sèche de l'île, même en plein été austral, car les alizés du sud-est y dominent. Les journées sont chaudes, la mer est calme le matin, et le lagon protégé par la barrière de corail se prête au snorkeling."
-      - "À Ifaty, partez tôt dans la forêt de Reniala pour voir les baobabs avant la grosse chaleur. À Anakao, on rejoint en pirogue l'îlot de Nosy Ve. Prévoyez chapeau, crème solaire et de l'eau : les après-midi dépassent souvent 32 °C."
-
-  - heading: "Isalo : canyons et piscines naturelles"
-    photo: "destinations/isalo"
-    caption: "La Fenêtre de l'Isalo, à voir en fin de journée quand la chaleur retombe."
-    paragraphs:
-      - "Le massif de l'Isalo est encore très agréable en décembre. Les orages tombent plutôt en fin de journée, ce qui laisse les matinées libres pour randonner. Après les premières pluies, les piscines naturelles sont bien remplies et les cascades coulent à nouveau. Commencez les marches à l'aube : à midi, le grès renvoie une chaleur impressionnante."
-
-  - heading: "Nosy Be et ses îles : la mer chaude, avec un peu de patience"
-    photo: "destinations/nosy-be"
-    caption: "Un banc de sable dans l'archipel de Nosy Be : l'eau dépasse souvent 29 °C en décembre."
-    paragraphs:
-      - "Nosy Be reste une bonne destination de fin d'année. Il pleut, oui, mais souvent la nuit ou en grosse averse courte, et le soleil revient vite. L'eau est à 29 ou 30 °C. Gardez un jour de marge pour les excursions en bateau vers Nosy Iranja, Nosy Komba ou Nosy Tanikely : si la mer est trop agitée, on décale au lendemain."
-
-  - heading: "Les Hautes Terres et la route du sud"
-    paragraphs:
-      - "Antananarivo, Antsirabe, Ambositra et Fianarantsoa se visitent bien en décembre. Les rizières sont d'un vert éclatant, c'est la saison du repiquage, et les températures restent douces grâce à l'altitude. Le rythme est simple à prendre : visites le matin, café ou musée quand l'orage de 16 h arrive."
-
-  - heading: "Andasibe et Ranomafana : les forêts pour les amoureux de la nature"
-    photo: "destinations/andasibe"
-    caption: "Un indri et son petit à Andasibe. On les entend chanter bien avant de les voir."
-    paragraphs:
-      - "Les forêts humides de l'est sont en pleine forme. C'est la meilleure période pour les grenouilles, dont le chœur s'entend dès la tombée de la nuit, et les caméléons sont très actifs avec la chaleur. À Andasibe, les indris chantent le matin, et beaucoup d'espèces de lémuriens ont des petits nés quelques semaines plus tôt. En contrepartie, les sentiers sont glissants : de bonnes chaussures et un poncho changent tout."
-
-  - heading: "Que faire à cette saison"
-    photo: "destinations/montagne-d-ambre"
-    caption: "Un caméléon de la Montagne d'Ambre. Avec la chaleur, les reptiles sont partout en balade de nuit."
-    bullets:
-      - "Goûter les litchis. Madagascar est l'un des grands producteurs mondiaux, et la récolte démarre fin novembre autour de Tamatave. En décembre, on en trouve par cagettes au bord des routes de la côte est et sur les marchés de Tana."
-      - "Partir en balade de nuit. La chaleur et l'humidité réveillent toute la petite faune : à Andasibe, à Ranomafana ou à la Montagne d'Ambre, on voit souvent plus de grenouilles et de caméléons qu'en hiver."
-      - "Profiter des parcs presque vides. Décembre et surtout janvier sont la basse saison, vous croisez beaucoup moins de groupes et les guides prennent leur temps."
-      - "Nager et faire du snorkeling. L'eau tourne autour de 28 à 30 °C au nord comme au sud-ouest, et les lagons d'Ifaty et d'Anakao sont parfaits pour ça."
-      - "Fêter Noël et le Nouvel An à la malgache. Le 25 décembre est une grande fête familiale, avec messes chantées, repas de fête et marchés illuminés à Tana. Le soir du 31, on se souhaite « Arahaba tratry ny taona ! », bonne année."
-      - "Photographier les rizières. Autour d'Antsirabe et d'Ambositra, elles sont au plus vert en début de saison des pluies."
-
-  - heading: "Les Tsingy de Bemaraha : à garder pour la saison sèche"
-    photo: "destinations/tsingy-de-bemaraha"
-    caption: "Les Tsingy de Bemaraha : magnifiques, mais à garder pour la saison sèche."
-    paragraphs:
-      - "C'est la mauvaise surprise classique de la saison. Le parc et ses lodges ferment généralement de fin novembre à avril. Certaines années, la crue de la rivière Manambolo le fait fermer encore plus tôt : Madagascar National Parks l'a déjà fermé dès le 16 novembre pour raison de sécurité. Si les Tsingy sont votre rêve, visez plutôt mai à octobre."
-
-  - heading: "Ce qu'il vaut mieux garder pour une autre fois"
-    bullets:
-      - "Les longues pistes de l'ouest et du nord-est. La piste Morondava-Belo-sur-Tsiribihina, la descente de la Tsiribihina ou la route de Maroantsetra deviennent vite boueuses, parfois impraticables. L'allée des Baobabs reste accessible depuis Morondava."
-      - "Un programme trop serré. C'est l'erreur qu'on voit le plus souvent. Un vol intérieur peut être retardé, un bateau peut rester au port, une route peut être coupée quelques heures. Prévoyez au moins une journée libre avant votre vol international."
-      - "La côte est en janvier. Sainte-Marie et Tamatave sont très belles en décembre. En janvier, la pluie s'installe et le risque de cyclone augmente : gardez des billets modifiables."
-
-  - heading: "Les plus et les moins"
-    paragraphs:
-      - "Décembre et janvier conviennent bien à un voyage plage et nature, un peu moins à un grand circuit sur pistes."
-    table:
-      head: ["Les plus", "Les moins"]
-      rows:
-        - ["Le sud-ouest presque sec et ensoleillé", "Pluies fortes au nord, à l'est et à l'ouest"]
-        - ["Forêts vertes, rizières éclatantes", "Tsingy de Bemaraha fermés jusqu'en avril"]
-        - ["Bébés lémuriens, grenouilles et caméléons très actifs", "Pistes boueuses, temps de trajet allongés"]
-        - ["Saison des litchis et ambiance des fêtes", "Risque de cyclone, surtout de janvier à mars"]
-        - ["Parcs peu fréquentés, guides disponibles", "Chaleur forte, plus de 32 °C sur les côtes"]
-        - ["Mer à 28 ou 30 °C", "Vols et hôtels plus chers autour de Noël"]
-
-  - heading: "Conseils pratiques"
-    bullets:
-      - "Réservez tôt pour les fêtes. Entre le 20 décembre et le 5 janvier, les familles malgaches voyagent aussi, et les vols intérieurs comme les bons hôtels de Nosy Be ou d'Ifaty se remplissent vite."
-      - "Bâtissez l'itinéraire autour du sud-ouest. Une formule qui marche bien : Hautes Terres, route du sud jusqu'à l'Isalo, quelques jours de plage à Ifaty ou Anakao, puis retour en avion depuis Tuléar."
-      - "Marchez le matin. Les orages tombent surtout l'après-midi, alors partez à l'aube pour les randonnées et gardez l'après-midi pour la plage ou la sieste."
-      - "Prévoyez un poncho léger, des chaussures qui sèchent vite, un sac étanche pour le téléphone, de la crème solaire et un bon répulsif anti-moustiques."
-      - "Parlez du paludisme à votre médecin avant le départ : les moustiques sont plus nombreux en saison des pluies, surtout sur les côtes."
-      - "Gardez une journée libre avant le vol retour, prenez des billets modifiables si possible, et choisissez un chauffeur-guide qui connaît l'état des routes cette semaine-là."
-      - "En janvier, jetez un œil aux alertes cycloniques de Météo Madagascar et de Météo-France La Réunion."
-
+- heading: Pourquoi partir en décembre ou en janvier
+  paragraphs:
+  - On nous pose souvent la question à l'approche des vacances de Noël. Beaucoup de voyageurs craignent que l'île soit « fermée » pendant la saison des pluies. En fait, les forêts sont vertes, les lémuriens ont leurs petits, les litchis sont sur tous les marchés, et il y a nettement moins de monde dans les parcs qu'en août.
+  - Il faut simplement accepter un peu d'imprévu et construire l'itinéraire en fonction de la météo.
+- heading: Le climat région par région
+  paragraphs:
+  - 'Décembre et janvier sont les mois les plus chauds de l''année. La grande différence se joue sur la pluie : le sud-ouest a un climat presque aride, alors que le nord et la côte est reçoivent de grosses averses.'
+  table:
+    head:
+    - Région
+    - Températures maximales
+    - Pluie
+    - Notre avis
+    rows:
+    - - Sud-ouest (Tuléar, Ifaty, Anakao)
+      - 30 à 33 °C
+      - Faible, quelques orages
+      - La meilleure option
+    - - Sud (Fort-Dauphin, Isalo)
+      - 28 à 32 °C
+      - Irrégulière
+      - Très bien, chaleur à gérer
+    - - Nord-ouest et îles (Nosy Be, Majunga)
+      - 29 à 31 °C
+      - Averses fréquentes, souvent la nuit
+      - Bien, avec de la souplesse
+    - - Hautes Terres (Tana, Antsirabe, Fianarantsoa)
+      - 20 à 27 °C
+      - Orages en fin d'après-midi
+      - Bien, matinées claires
+    - - Côte est (Tamatave, Sainte-Marie)
+      - 27 à 30 °C
+      - Abondante
+      - Correct en décembre, plus risqué en janvier
+    - - Ouest (Morondava, Bemaraha)
+      - 27 à 33 °C
+      - Forte dès la mi-novembre
+      - Pistes difficiles, Tsingy fermés
+- heading: 'Tuléar, Ifaty et Anakao : le soleil du sud-ouest'
+  photo: destinations/anakao
+  caption: Le lagon d'Anakao, d'où partent les pirogues pour Nosy Ve.
+  paragraphs:
+  - Pour les fêtes, c'est la région qu'on conseille en premier. Cette côte est la plus sèche de l'île, même en plein été austral, car les alizés du sud-est y dominent. Les journées sont chaudes, la mer est calme le matin, et le lagon protégé par la barrière de corail se prête au snorkeling.
+  - 'À Ifaty, partez tôt dans la forêt de Reniala pour voir les baobabs avant la grosse chaleur. À Anakao, on rejoint en pirogue l''îlot de Nosy Ve. Prévoyez chapeau, crème solaire et de l''eau : les après-midi dépassent souvent 32 °C.'
+- heading: 'Isalo : canyons et piscines naturelles'
+  photo: destinations/isalo
+  caption: La Fenêtre de l'Isalo, à voir en fin de journée quand la chaleur retombe.
+  paragraphs:
+  - 'Le massif de l''Isalo est encore très agréable en décembre. Les orages tombent plutôt en fin de journée, ce qui laisse les matinées libres pour randonner. Après les premières pluies, les piscines naturelles sont bien remplies et les cascades coulent à nouveau. Commencez les marches à l''aube : à midi, le grès renvoie une chaleur impressionnante.'
+- heading: 'Nosy Be et ses îles : la mer chaude, avec un peu de patience'
+  photo: destinations/nosy-be
+  caption: 'Un banc de sable dans l''archipel de Nosy Be : l''eau dépasse souvent 29 °C en décembre.'
+  paragraphs:
+  - 'Nosy Be reste une bonne destination de fin d''année. Il pleut, oui, mais souvent la nuit ou en grosse averse courte, et le soleil revient vite. L''eau est à 29 ou 30 °C. Gardez un jour de marge pour les excursions en bateau vers Nosy Iranja, Nosy Komba ou Nosy Tanikely : si la mer est trop agitée, on décale au lendemain.'
+- heading: Les Hautes Terres et la route du sud
+  paragraphs:
+  - 'Antananarivo, Antsirabe, Ambositra et Fianarantsoa se visitent bien en décembre. Les rizières sont d''un vert éclatant, c''est la saison du repiquage, et les températures restent douces grâce à l''altitude. Le rythme est simple à prendre : visites le matin, café ou musée quand l''orage de 16 h arrive.'
+- heading: 'Andasibe et Ranomafana : les forêts pour les amoureux de la nature'
+  photo: destinations/andasibe
+  caption: Un indri et son petit à Andasibe. On les entend chanter bien avant de les voir.
+  paragraphs:
+  - 'Les forêts humides de l''est sont en pleine forme. C''est la meilleure période pour les grenouilles, dont le chœur s''entend dès la tombée de la nuit, et les caméléons sont très actifs avec la chaleur. À Andasibe, les indris chantent le matin, et beaucoup d''espèces de lémuriens ont des petits nés quelques semaines plus tôt. En contrepartie, les sentiers sont glissants : de bonnes chaussures et un poncho changent tout.'
+- heading: Que faire à cette saison
+  photo: destinations/montagne-d-ambre
+  caption: Un caméléon de la Montagne d'Ambre. Avec la chaleur, les reptiles sont partout en balade de nuit.
+  bullets:
+  - Goûter les litchis. Madagascar est l'un des grands producteurs mondiaux, et la récolte démarre fin novembre autour de Tamatave. En décembre, on en trouve par cagettes au bord des routes de la côte est et sur les marchés de Tana.
+  - 'Partir en balade de nuit. La chaleur et l''humidité réveillent toute la petite faune : à Andasibe, à Ranomafana ou à la Montagne d''Ambre, on voit souvent plus de grenouilles et de caméléons qu''en hiver.'
+  - Profiter des parcs presque vides. Décembre et surtout janvier sont la basse saison, vous croisez beaucoup moins de groupes et les guides prennent leur temps.
+  - Nager et faire du snorkeling. L'eau tourne autour de 28 à 30 °C au nord comme au sud-ouest, et les lagons d'Ifaty et d'Anakao sont parfaits pour ça.
+  - Fêter Noël et le Nouvel An à la malgache. Le 25 décembre est une grande fête familiale, avec messes chantées, repas de fête et marchés illuminés à Tana. Le soir du 31, on se souhaite « Arahaba tratry ny taona ! », bonne année.
+  - Photographier les rizières. Autour d'Antsirabe et d'Ambositra, elles sont au plus vert en début de saison des pluies.
+- heading: 'Les Tsingy de Bemaraha : à garder pour la saison sèche'
+  photo: destinations/tsingy-de-bemaraha
+  caption: Les Tsingy de Bemaraha, fermés jusqu'en avril.
+  paragraphs:
+  - 'C''est la mauvaise surprise classique de la saison. Le parc et ses lodges ferment généralement de fin novembre à avril. Certaines années, la crue de la rivière Manambolo le fait fermer encore plus tôt : Madagascar National Parks l''a déjà fermé dès le 16 novembre pour raison de sécurité. Si les Tsingy sont votre rêve, visez plutôt mai à octobre.'
+- heading: Ce qu'il vaut mieux garder pour une autre fois
+  bullets:
+  - Les longues pistes de l'ouest et du nord-est. La piste Morondava-Belo-sur-Tsiribihina, la descente de la Tsiribihina ou la route de Maroantsetra deviennent vite boueuses, parfois impraticables. L'allée des Baobabs reste accessible depuis Morondava.
+  - Un programme trop serré. C'est l'erreur qu'on voit le plus souvent. Un vol intérieur peut être retardé, un bateau peut rester au port, une route peut être coupée quelques heures. Prévoyez au moins une journée libre avant votre vol international.
+  - 'La côte est en janvier. Sainte-Marie et Tamatave sont très belles en décembre. En janvier, la pluie s''installe et le risque de cyclone augmente : gardez des billets modifiables.'
+- heading: Les plus et les moins
+  paragraphs:
+  - Décembre et janvier conviennent bien à un voyage plage et nature, un peu moins à un grand circuit sur pistes.
+  table:
+    head:
+    - Les plus
+    - Les moins
+    rows:
+    - - Le sud-ouest presque sec et ensoleillé
+      - Pluies fortes au nord, à l'est et à l'ouest
+    - - Forêts vertes, rizières éclatantes
+      - Tsingy de Bemaraha fermés jusqu'en avril
+    - - Bébés lémuriens, grenouilles et caméléons très actifs
+      - Pistes boueuses, temps de trajet allongés
+    - - Saison des litchis et ambiance des fêtes
+      - Risque de cyclone, surtout de janvier à mars
+    - - Parcs peu fréquentés, guides disponibles
+      - Chaleur forte, plus de 32 °C sur les côtes
+    - - Mer à 28 ou 30 °C
+      - Vols et hôtels plus chers autour de Noël
+- heading: Conseils pratiques
+  bullets:
+  - Réservez tôt pour les fêtes. Entre le 20 décembre et le 5 janvier, les familles malgaches voyagent aussi, et les vols intérieurs comme les bons hôtels de Nosy Be ou d'Ifaty se remplissent vite.
+  - 'Bâtissez l''itinéraire autour du sud-ouest. Une formule qui marche bien : Hautes Terres, route du sud jusqu''à l''Isalo, quelques jours de plage à Ifaty ou Anakao, puis retour en avion depuis Tuléar.'
+  - Marchez le matin. Les orages tombent surtout l'après-midi, alors partez à l'aube pour les randonnées et gardez l'après-midi pour la plage ou la sieste.
+  - Prévoyez un poncho léger, des chaussures qui sèchent vite, un sac étanche pour le téléphone, de la crème solaire et un bon répulsif anti-moustiques.
+  - 'Parlez du paludisme à votre médecin avant le départ : les moustiques sont plus nombreux en saison des pluies, surtout sur les côtes.'
+  - Gardez une journée libre avant le vol retour, prenez des billets modifiables si possible, et choisissez un chauffeur-guide qui connaît l'état des routes cette semaine-là.
+  - En janvier, jetez un œil aux alertes cycloniques de Météo Madagascar et de Météo-France La Réunion.
 sources:
-  - name: "Voyageurs du Monde : quand partir à Madagascar"
-    url: "https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/quand-partir"
-  - name: "Climats et voyages : le climat de Madagascar"
-    url: "https://www.climatsetvoyages.com/temperatures/madagascar"
-  - name: "Où et quand : quand partir à Madagascar"
-    url: "https://www.ou-et-quand.net/partir/quand/afrique/madagascar/"
-  - name: "SafariBookings : Bemaraha, meilleure période"
-    url: "https://safaribookings.com/bemaraha/best-time"
-  - name: "Newsmada : fermeture du parc national de Bemaraha"
-    url: "https://newsmada.com/?p=3840"
-
+- name: 'Voyageurs du Monde : quand partir à Madagascar'
+  url: https://www.voyageursdumonde.fr/voyage-sur-mesure/voyages/guide-voyage/madagascar/quand-partir
+- name: 'Climats et voyages : le climat de Madagascar'
+  url: https://www.climatsetvoyages.com/temperatures/madagascar
+- name: 'Où et quand : quand partir à Madagascar'
+  url: https://www.ou-et-quand.net/partir/quand/afrique/madagascar/
+- name: 'SafariBookings : Bemaraha, meilleure période'
+  url: https://safaribookings.com/bemaraha/best-time
+- name: 'Newsmada : fermeture du parc national de Bemaraha'
+  url: https://newsmada.com/?p=3840
 related:
-  - preparer/meilleure-saison
-  - destinations/tulear-ifaty
-  - destinations/nosy-be
-  - destinations/isalo
+- preparer/meilleure-saison
+- destinations/tulear-ifaty
+- destinations/nosy-be
+- destinations/isalo
