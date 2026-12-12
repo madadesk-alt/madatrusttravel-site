@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Quatre-vingt-dix guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Quatre-vingt-onze guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -48,6 +48,9 @@ items:
 - name: Sécurité
   page: preparer/securite
   text: Les précautions à prendre dans les villes, sur les routes et dans les régions sensibles.
+- name: "Drogue et loi"
+  page: preparer/drogue-loi
+  text: "Cannabis, drogues dures, khat, médicaments : ce que prévoit la loi et ce que vous risquez."
 - name: La valise
   page: preparer/valise
   text: 'Vêtements, santé, matériel et documents : la liste pour ne rien oublier.'
