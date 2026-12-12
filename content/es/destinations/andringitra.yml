@@ -1,61 +1,67 @@
-template: "destination"
-name: "Andringitra y Tsaranoro"
-title: "Andringitra y Tsaranoro: Pic Boby y senderismo | MadaTrust"
-description: "Guía práctica del Andringitra: ascenso al Pic Boby, valle y macizo del Tsaranoro, acceso desde Ambalavao, temporada y nivel."
+template: destination
+name: Andringitra y Tsaranoro
+title: 'Andringitra y Tsaranoro: Pic Boby y senderismo | MadaTrust'
+description: 'Guía práctica del Andringitra: ascenso al Pic Boby, valle y macizo del Tsaranoro, acceso desde Ambalavao, temporada y nivel.'
 favourite: false
-photo_note: "Foto real próximamente: el macizo del Tsaranoro"
+photo_note: 'Foto real próximamente: el macizo del Tsaranoro'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "Las Tierras Altas"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "El Andringitra al mejor precio"
-verdict: "Un macizo de granito al sur de Ambalavao, con el Pic Boby, la cumbre accesible más alta de la isla, a 2.658 m. El valle del Tsaranoro, a sus pies, ofrece acantilados y pueblos de tierra. El mejor lugar de Madagascar para el senderismo de montaña. Las noches son frías en altura: necesita un buen saco de dormir y un forro polar. El guía es obligatorio en el parque y, para el Pic Boby, se suele ir con porteadores. El valle del Tsaranoro también conviene a quien no quiera subir a la cima."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: Las Tierras Altas
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: El Andringitra al mejor precio
+verdict: 'Un macizo de granito al sur de Ambalavao, con el Pic Boby, la cumbre accesible más alta de la isla, a 2.658 m. El valle del Tsaranoro, a sus pies, ofrece acantilados y pueblos de tierra. El mejor lugar de Madagascar para el senderismo de montaña. Las noches son frías en altura: necesita un buen saco de dormir y un forro polar. El guía es obligatorio en el parque y, para el Pic Boby, se suele ir con porteadores. El valle del Tsaranoro también conviene a quien no quiera subir a la cima.'
 likes:
-- "El amanecer en la cima del Pic Boby"
-- "Los acantilados del Tsaranoro sobre el valle"
+- El amanecer en la cima del Pic Boby
+- Los acantilados del Tsaranoro sobre el valle
 dislikes:
-- "Noches frías en altura, a veces bajo cero"
-- "Pistas de acceso largas y rotas"
+- Noches frías en altura, a veces bajo cero
+- Pistas de acceso largas y rotas
 sights:
-- name: "El ascenso al Pic Boby"
+- name: El ascenso al Pic Boby
   must: true
-  text: "Dos o tres días de caminata por el circuito Imarivolanitra, con una noche en el campamento antes de la cima."
-- name: "El valle del Tsaranoro"
+  text: Dos o tres días de caminata por el circuito Imarivolanitra, con una noche en el campamento antes de la cima.
+- name: El valle del Tsaranoro
   must: true
-  text: "Un valle rodeado de acantilados de granito, con lodges y caminatas de un día, como la vuelta al macizo."
-- name: "Las cascadas sagradas"
-  text: "Las cascadas de Riandahy y Riambavy, camino del valle de Namoly. Respete los fady que indica el guía."
+  text: Un valle rodeado de acantilados de granito, con lodges y caminatas de un día, como la vuelta al macizo.
+- name: Las cascadas sagradas
+  text: Las cascadas de Riandahy y Riambavy, camino del valle de Namoly. Respete los fady que indica el guía.
 tips:
-- kind: "bonplan"
-  text: "Duerma una noche en el valle del Tsaranoro antes de subir: caminará mejor y disfrutará del atardecer sobre los acantilados."
-- kind: "avoid"
-  text: "Subir al Pic Boby sin un saco de dormir caliente: la noche en el campamento es fría."
+- kind: bonplan
+  text: 'Duerma una noche en el valle del Tsaranoro antes de subir: caminará mejor y disfrutará del atardecer sobre los acantilados.'
+- kind: avoid
+  text: 'Subir al Pic Boby sin un saco de dormir caliente: la noche en el campamento es fría.'
 getting_there:
-- how: "Hacia el valle del Tsaranoro"
-  text: "por la RN7 al sur de Ambalavao y luego una veintena de kilómetros de pista en 4x4."
-- how: "Hacia la entrada de Namoly"
-  text: "desde Ambalavao, unos 47 km de pista en 4x4, 3 a 4 horas."
+- how: Hacia el valle del Tsaranoro
+  text: por la RN7 al sur de Ambalavao y luego una veintena de kilómetros de pista en 4x4.
+- how: Hacia la entrada de Namoly
+  text: desde Ambalavao, unos 47 km de pista en 4x4, 3 a 4 horas.
 facts:
-- label: "Cuántos días"
-  value: "2 a 4 noches"
-- label: "Mejor época"
-  value: "De abril a noviembre"
-- label: "Guía"
-  value: "Obligatorio en el parque"
+- label: Cuántos días
+  value: 2 a 4 noches
+- label: Mejor época
+  value: De abril a noviembre
+- label: Guía
+  value: Obligatorio en el parque
 related:
-- "destinations/ambalavao"
-- "destinations/isalo"
+- destinations/ambalavao
+- destinations/isalo
 faq:
-- q: "¿Es difícil el Pic Boby?"
-  a: "El ascenso exige buena forma física, sin técnica. Calcule dos días como mínimo, tres para ir con calma."
-- q: "¿Dormir en Tsaranoro o en Namoly?"
-  a: "Tsaranoro tiene más lodges y caminatas de un día. Namoly es la entrada más directa al Pic Boby."
+- q: ¿Es difícil el Pic Boby?
+  a: El ascenso exige buena forma física, sin técnica. Calcule dos días como mínimo, tres para ir con calma.
+- q: ¿Dormir en Tsaranoro o en Namoly?
+  a: Tsaranoro tiene más lodges y caminatas de un día. Namoly es la entrada más directa al Pic Boby.
+- q: ¿Qué hay que llevar?
+  a: 'Un buen saco de dormir y un forro polar: las noches son frías en altura, sobre todo en el campamento antes de la cumbre. Añada buen calzado de montaña, una linterna frontal y protección solar para el día.'
+- q: ¿Se puede disfrutar del Andringitra sin subir a la cumbre?
+  a: Sí. El valle del Tsaranoro ofrece caminatas de un día, entre ellas la vuelta al macizo, entre acantilados de granito y pueblos de adobe. El camino a las cascadas sagradas de Namoly también es un bonito paseo.
+- q: ¿Cuál es la mejor época?
+  a: 'De abril a noviembre, en la estación seca. Las pistas son practicables y los senderos más seguros. En pleno invierno austral, las noches en altura pueden ser muy frías: equípese en consecuencia.'
 sources:
-- name: "Routard: Pic Boby (2.658 m, acceso desde Ambalavao, en francés)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/plateau-de-diavolana"
-- name: "Routard: valle del Tsaranoro (en francés)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"
+- name: 'Routard: Pic Boby (2.658 m, acceso desde Ambalavao, en francés)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/plateau-de-diavolana
+- name: 'Routard: valle del Tsaranoro (en francés)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro

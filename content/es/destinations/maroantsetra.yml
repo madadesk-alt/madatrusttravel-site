@@ -1,60 +1,66 @@
-template: "destination"
-name: "Maroantsetra y Nosy Mangabe"
-title: "Maroantsetra y Nosy Mangabe: aye-aye y ballenas | MadaTrust"
-description: "Guía práctica de Maroantsetra y Nosy Mangabe: isla de selva tropical, aye-aye, gecos, ballenas de julio a septiembre, puerta del Masoala."
+template: destination
+name: Maroantsetra y Nosy Mangabe
+title: 'Maroantsetra y Nosy Mangabe: aye-aye y ballenas | MadaTrust'
+description: 'Guía práctica de Maroantsetra y Nosy Mangabe: isla de selva tropical, aye-aye, gecos, ballenas de julio a septiembre, puerta del Masoala.'
 favourite: false
-photo_note: "Foto real próximamente: playa de Nosy Mangabe"
+photo_note: 'Foto real próximamente: playa de Nosy Mangabe'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "El Este"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Maroantsetra al mejor precio"
-verdict: "Una pequeña ciudad al fondo de la bahía de Antongil, a la que se llega en avión. Da acceso al Masoala y a Nosy Mangabe, una isla de selva tropical a 30 o 45 minutos en barco. De noche se busca el aye-aye, y las ballenas pasan frente a la costa de julio a septiembre. La ciudad vive al ritmo de las lluvias, los barcos y el comercio de vainilla y clavo. No tiene una carretera fiable hacia el resto del país: el avión es la forma práctica de llegar. Combínela con Masoala para una estancia de cinco a siete días."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Este
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Maroantsetra al mejor precio
+verdict: 'Una pequeña ciudad al fondo de la bahía de Antongil, a la que se llega en avión. Da acceso al Masoala y a Nosy Mangabe, una isla de selva tropical a 30 o 45 minutos en barco. De noche se busca el aye-aye, y las ballenas pasan frente a la costa de julio a septiembre. La ciudad vive al ritmo de las lluvias, los barcos y el comercio de vainilla y clavo. No tiene una carretera fiable hacia el resto del país: el avión es la forma práctica de llegar. Combínela con Masoala para una estancia de cinco a siete días.'
 likes:
-- "Nosy Mangabe, una isla de selva y playas"
-- "Buenas opciones de ver el aye-aye"
+- Nosy Mangabe, una isla de selva y playas
+- Buenas opciones de ver el aye-aye
 dislikes:
-- "Llueve mucho, casi todo el año"
-- "Una ciudad de poco interés en sí misma"
+- Llueve mucho, casi todo el año
+- Una ciudad de poco interés en sí misma
 sights:
-- name: "Nosy Mangabe"
+- name: Nosy Mangabe
   must: true
-  text: "Una isla de selva protegida, con gecos de cola de hoja, lémures y un bonito camping junto a la playa."
-- name: "Las ballenas de la bahía de Antongil"
-  text: "De julio a septiembre, las ballenas jorobadas entran en la bahía para dar a luz."
-- name: "La reserva de Farankaraina"
-  text: "Un bosque cerca de la ciudad, conocido por los paseos nocturnos y el aye-aye."
+  text: Una isla de selva protegida, con gecos de cola de hoja, lémures y un bonito camping junto a la playa.
+- name: Las ballenas de la bahía de Antongil
+  text: De julio a septiembre, las ballenas jorobadas entran en la bahía para dar a luz.
+- name: La reserva de Farankaraina
+  text: Un bosque cerca de la ciudad, conocido por los paseos nocturnos y el aye-aye.
 tips:
-- kind: "bonplan"
-  text: "Duerma una noche en Nosy Mangabe: el paseo nocturno es el mejor momento para la fauna."
-- kind: "avoid"
-  text: "Venir sin ropa de lluvia ni bolsa estanca."
+- kind: bonplan
+  text: 'Duerma una noche en Nosy Mangabe: el paseo nocturno es el mejor momento para la fauna.'
+- kind: avoid
+  text: Venir sin ropa de lluvia ni bolsa estanca.
 getting_there:
-- how: "En avión"
-  text: "vuelos interiores a Maroantsetra desde Tana. La carretera desde Tamatave es larga e incierta."
-- how: "Hacia Nosy Mangabe"
-  text: "30 a 45 minutos en barco desde Maroantsetra. Permisos en la oficina de Madagascar National Parks en la ciudad."
+- how: En avión
+  text: vuelos interiores a Maroantsetra desde Tana. La carretera desde Tamatave es larga e incierta.
+- how: Hacia Nosy Mangabe
+  text: 30 a 45 minutos en barco desde Maroantsetra. Permisos en la oficina de Madagascar National Parks en la ciudad.
 facts:
-- label: "Cuántos días"
-  value: "2 a 3 noches, más si va al Masoala"
-- label: "Mejor época"
-  value: "De septiembre a diciembre; ballenas de julio a septiembre"
-- label: "Guía"
-  value: "Obligatorio en el parque"
+- label: Cuántos días
+  value: 2 a 3 noches, más si va al Masoala
+- label: Mejor época
+  value: De septiembre a diciembre; ballenas de julio a septiembre
+- label: Guía
+  value: Obligatorio en el parque
 related:
-- "destinations/masoala"
-- "destinations/sainte-marie"
+- destinations/masoala
+- destinations/sainte-marie
 faq:
-- q: "¿Seguro que veré el aye-aye?"
-  a: "No, es un animal discreto y nocturno. Los guías de Nosy Mangabe y Farankaraina conocen sus árboles, lo que aumenta sus opciones."
-- q: "¿Nosy Mangabe o Masoala?"
-  a: "Nosy Mangabe se visita fácilmente en uno o dos días. El Masoala pide más tiempo y más barco. Muchos combinan ambos."
+- q: ¿Seguro que veré el aye-aye?
+  a: No, es un animal discreto y nocturno. Los guías de Nosy Mangabe y Farankaraina conocen sus árboles, lo que aumenta sus opciones.
+- q: ¿Nosy Mangabe o Masoala?
+  a: Nosy Mangabe se visita fácilmente en uno o dos días. El Masoala pide más tiempo y más barco. Muchos combinan ambos.
+- q: ¿Cómo ir a Maroantsetra?
+  a: 'En avión desde Tana: es la opción práctica. La carretera desde Tamatave es larga e incierta. Una vez allí, todo se hace en barco o a pie.'
+- q: ¿Se puede dormir en Nosy Mangabe?
+  a: Sí, la isla tiene un camping junto a la playa. Una noche allí permite el paseo nocturno, el mejor momento para la fauna. El permiso se saca en la oficina de Madagascar National Parks en la ciudad.
+- q: ¿Qué llevar en la mochila?
+  a: 'Ropa de lluvia y una bolsa estanca: llueve a menudo y los traslados son en barco. Añada una linterna frontal para los paseos nocturnos y calzado que agarre en el barro.'
 sources:
-- name: "Lonely Planet: Nosy Mangabe (aye-aye, ballenas, barco, en inglés)"
-  url: "https://www.lonelyplanet.com/points-of-interest/nosy-mangabe/1524724"
-- name: "Routard: Maroantsetra (en francés)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/maroantsetra"
+- name: 'Lonely Planet: Nosy Mangabe (aye-aye, ballenas, barco, en inglés)'
+  url: https://www.lonelyplanet.com/points-of-interest/nosy-mangabe/1524724
+- name: 'Routard: Maroantsetra (en francés)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/maroantsetra

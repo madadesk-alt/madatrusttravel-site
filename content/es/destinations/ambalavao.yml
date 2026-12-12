@@ -1,64 +1,70 @@
-template: "destination"
-name: "Ambalavao"
-title: "Ambalavao: mercado de cebúes, papel antemoro y reserva de Anja"
-description: "Guía práctica de Ambalavao: mercado de cebúes, papel antemoro, reserva comunitaria de Anja y sus lémures de cola anillada, en la RN7 al sur de Fianarantsoa."
+template: destination
+name: Ambalavao
+title: 'Ambalavao: mercado de cebúes, papel antemoro y reserva de Anja'
+description: 'Guía práctica de Ambalavao: mercado de cebúes, papel antemoro, reserva comunitaria de Anja y sus lémures de cola anillada, en la RN7 al sur de Fianarantsoa.'
 favourite: false
-photo_note: "Foto real próximamente: mercado de cebúes de Ambalavao"
+photo_note: 'Foto real próximamente: mercado de cebúes de Ambalavao'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinos"
-  page: "destinations"
-- name: "Las Tierras Altas"
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-quote_title: "Ambalavao al mejor precio"
-verdict: "Una pequeña ciudad betsileo en la RN7, a 56 km al sur de Fianarantsoa. Usted viene por el mercado de cebúes, uno de los mayores del país, y por el taller de papel antemoro. A 13 km, la reserva de Anja le pone los lémures de cola anillada a pocos metros, al pie de grandes bloques de granito. Calcule una noche para ver el mercado a primera hora y, justo después, la reserva de Anja. La ciudad también sirve de base para el valle del Tsaranoro y el Andringitra, a una o dos horas de pista."
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: Las Tierras Altas
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Ambalavao al mejor precio
+verdict: Una pequeña ciudad betsileo en la RN7, a 56 km al sur de Fianarantsoa. Usted viene por el mercado de cebúes, uno de los mayores del país, y por el taller de papel antemoro. A 13 km, la reserva de Anja le pone los lémures de cola anillada a pocos metros, al pie de grandes bloques de granito. Calcule una noche para ver el mercado a primera hora y, justo después, la reserva de Anja. La ciudad también sirve de base para el valle del Tsaranoro y el Andringitra, a una o dos horas de pista.
 likes:
-- "Los lémures de cola anillada de Anja"
-- "El mercado de cebúes"
-- "El papel antemoro hecho delante de usted"
+- Los lémures de cola anillada de Anja
+- El mercado de cebúes
+- El papel antemoro hecho delante de usted
 dislikes:
-- "El mercado solo se celebra ciertos días"
-- "Las noches frescas en el invierno austral"
+- El mercado solo se celebra ciertos días
+- Las noches frescas en el invierno austral
 sights:
-- name: "El mercado de cebúes"
+- name: El mercado de cebúes
   must: true
-  text: "Cientos de cebúes llegan a pie desde las regiones vecinas. El mercado se celebra a mitad de semana, por la mañana: pida a su agencia que confirme el día."
-- name: "El taller de papel antemoro"
-  text: "Papel hecho a mano con corteza y decorado con flores secas. El taller se visita en el centro."
-- name: "La reserva de Anja"
+  text: 'Cientos de cebúes llegan a pie desde las regiones vecinas. El mercado se celebra a mitad de semana, por la mañana: pida a su agencia que confirme el día.'
+- name: El taller de papel antemoro
+  text: Papel hecho a mano con corteza y decorado con flores secas. El taller se visita en el centro.
+- name: La reserva de Anja
   must: true
-  text: "Gestionada por los vecinos desde finales de los años noventa. Los lémures de cola anillada viven en el bosque al pie de tres grandes rocas. Los ingresos financian proyectos del pueblo."
+  text: Gestionada por los vecinos desde finales de los años noventa. Los lémures de cola anillada viven en el bosque al pie de tres grandes rocas. Los ingresos financian proyectos del pueblo.
 tips:
-- kind: "bonplan"
-  text: "Pase un día de mercado y vaya a Anja por la tarde."
-- kind: "avoid"
-  text: "Fotografiar a los vendedores de cebúes sin pedir permiso."
+- kind: bonplan
+  text: Pase un día de mercado y vaya a Anja por la tarde.
+- kind: avoid
+  text: Fotografiar a los vendedores de cebúes sin pedir permiso.
 getting_there:
-- how: "Desde Fianarantsoa"
-  text: "por la RN7 hacia el sur, 56 km, de 1 h 30 a 2 horas."
-- how: "Hacia Isalo"
-  text: "la RN7 sigue hacia Ihosy y Ranohira. El macizo de Andringitra y el valle de Tsaranoro también están cerca."
+- how: Desde Fianarantsoa
+  text: por la RN7 hacia el sur, 56 km, de 1 h 30 a 2 horas.
+- how: Hacia Isalo
+  text: la RN7 sigue hacia Ihosy y Ranohira. El macizo de Andringitra y el valle de Tsaranoro también están cerca.
 facts:
-- label: "Cuántos días"
-  value: "Una parada o 1 noche"
-- label: "Mejor época"
-  value: "De abril a noviembre"
-- label: "Anja"
-  value: "A 13 km al sur de la ciudad"
+- label: Cuántos días
+  value: Una parada o 1 noche
+- label: Mejor época
+  value: De abril a noviembre
+- label: Anja
+  value: A 13 km al sur de la ciudad
 related:
-- "destinations/ranomafana"
-- "destinations/isalo"
+- destinations/ranomafana
+- destinations/isalo
 faq:
-- q: "¿Qué día se celebra el mercado de cebúes?"
-  a: "Las fuentes citan el miércoles, y a veces también el jueves por la mañana. Pida confirmación a su agencia antes de fijar el programa."
-- q: "¿Merece la pena Anja?"
-  a: "Sí, si no va a Berenty: es el lugar más sencillo de la RN7 para ver lémures de cola anillada de cerca."
+- q: ¿Qué día se celebra el mercado de cebúes?
+  a: Las fuentes citan el miércoles, y a veces también el jueves por la mañana. Pida confirmación a su agencia antes de fijar el programa.
+- q: ¿Merece la pena Anja?
+  a: 'Sí, si no va a Berenty: es el lugar más sencillo de la RN7 para ver lémures de cola anillada de cerca.'
+- q: ¿Cuánto tiempo quedarse en Ambalavao?
+  a: En general basta una noche. Permite ver el mercado temprano por la mañana, visitar el taller de papel antemoro e ir a Anja a continuación. Si después sale de caminata por el Andringitra o el valle del Tsaranoro, Ambalavao es una buena base.
+- q: ¿Se puede fotografiar el mercado de cebúes?
+  a: Sí, pero pregunte antes de fotografiar a los vendedores. Son hombres haciendo negocios, no figurantes. Una sonrisa, un gesto hacia la cámara y un sí con la cabeza suelen bastar. Si le dicen que no, guarde la cámara.
+- q: ¿Cuál es la mejor época para venir?
+  a: De abril a noviembre, en la estación seca. Las carreteras y pistas son más fáciles y las caminatas hacia el Andringitra más agradables. El mercado de cebúes se celebra todo el año.
 sources:
-- name: "Wikipedia: Ambalavao (mercado, papel, Anja a 13 km)"
-  url: "https://en.wikipedia.org/wiki/Ambalavao"
-- name: "Routard: sitio ecoturístico de Anja"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja"
-- name: "Fairmoove: mercado de cebúes de Ambalavao"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus"
+- name: 'Wikipedia: Ambalavao (mercado, papel, Anja a 13 km)'
+  url: https://en.wikipedia.org/wiki/Ambalavao
+- name: 'Routard: sitio ecoturístico de Anja'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/ambalavao/site-ecotouristique-d-anja
+- name: 'Fairmoove: mercado de cebúes de Ambalavao'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/ambalavao-zebus
