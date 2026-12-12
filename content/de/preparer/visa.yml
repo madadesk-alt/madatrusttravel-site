@@ -1,77 +1,83 @@
-template: "article"
-name: "Visum und Einreise"
-title: "Visum Madagaskar 2026: Preise, E-Visum, Reisepass | MadaTrust"
-description: "Visumpflicht, E-Visum-Preise seit Februar 2026, Passregeln, Bearbeitungszeiten und Fallen bei der Einreise nach Madagaskar."
-kicker: "Reise vorbereiten"
+template: article
+name: Visum und Einreise
+title: 'Visum Madagaskar 2026: Preise, E-Visum, Reisepass | MadaTrust'
+description: Visumpflicht, E-Visum-Preise seit Februar 2026, Passregeln, Bearbeitungszeiten und Fallen bei der Einreise nach Madagaskar.
+kicker: Reise vorbereiten
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Vorbereiten"
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
   page: preparer
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-intro: "Für jeden touristischen Aufenthalt in Madagaskar ist ein Visum nötig, auch für wenige Tage. Sie können es vor der Reise online beantragen (E-Visum) oder bei der Ankunft am Flughafen erhalten. Im Februar 2026 sind die Preise gestiegen."
-warning: "Nutzen Sie nur das offizielle Portal der madagassischen Regierung. Manche Vermittlerseiten verlangen für dasselbe Visum deutlich mehr. Das offizielle Portal ist evisamada-mg.com."
-facts_title: "Das Wichtigste"
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+intro: Für jeden touristischen Aufenthalt in Madagaskar ist ein Visum nötig, auch für wenige Tage. Sie können es vor der Reise online beantragen (E-Visum) oder bei der Ankunft am Flughafen erhalten. Im Februar 2026 sind die Preise gestiegen.
+warning: Nutzen Sie nur das offizielle Portal der madagassischen Regierung. Manche Vermittlerseiten verlangen für dasselbe Visum deutlich mehr. Das offizielle Portal ist evisamada-mg.com.
+facts_title: Das Wichtigste
 facts:
-- label: "Visum"
-  value: "Für jeden touristischen Aufenthalt Pflicht"
-- label: "Maximale Aufenthaltsdauer"
-  value: "90 Tage"
-- label: "Preis E-Visum"
-  value: "Von 30 € (15 Tage) bis 50 € (90 Tage)"
-- label: "Bearbeitungszeit"
-  value: "48 bis 72 Stunden; mindestens 7 Tage vor Abreise beantragen"
-- label: "Reisepass"
-  value: "Mindestens 6 Monate gültig, mit freien Seiten"
+- label: Visum
+  value: Für jeden touristischen Aufenthalt Pflicht
+- label: Maximale Aufenthaltsdauer
+  value: 90 Tage
+- label: Preis E-Visum
+  value: Von 30 € (15 Tage) bis 50 € (90 Tage)
+- label: Bearbeitungszeit
+  value: 48 bis 72 Stunden; mindestens 7 Tage vor Abreise beantragen
+- label: Reisepass
+  value: Mindestens 6 Monate gültig, mit freien Seiten
 sections:
-- heading: "Preise seit Februar 2026"
+- heading: Preise seit Februar 2026
   paragraphs:
-  - "Die madagassische Regierung hat die Preise für Touristenvisa am 16. Februar 2026 angepasst. Das 15-Tage-E-Visum, lange für 10 € zu haben, kostet jetzt 30 €. Die Tabelle zeigt die E-Visum-Preise; die Preise am Flughafenschalter stehen weiter unten."
+  - Die madagassische Regierung hat die Preise für Touristenvisa am 16. Februar 2026 angepasst. Das 15-Tage-E-Visum, lange für 10 € zu haben, kostet jetzt 30 €. Die Tabelle zeigt die E-Visum-Preise; die Preise am Flughafenschalter stehen weiter unten.
   table:
     head:
-    - "Aufenthaltsdauer"
-    - "Preis"
+    - Aufenthaltsdauer
+    - Preis
     rows:
-    - - "Bis 15 Tage"
-      - "30 €"
-    - - "16 bis 30 Tage"
-      - "35 €"
-    - - "31 bis 60 Tage"
-      - "40 €"
-    - - "61 bis 90 Tage"
-      - "50 €"
-- heading: "E-Visum oder Visum bei Ankunft?"
+    - - Bis 15 Tage
+      - 30 €
+    - - 16 bis 30 Tage
+      - 35 €
+    - - 31 bis 60 Tage
+      - 40 €
+    - - 61 bis 90 Tage
+      - 50 €
+- heading: E-Visum oder Visum bei Ankunft?
   paragraphs:
-  - "Das E-Visum wird online beantragt und erspart Ihnen die Schlange am Flughafenschalter. Es ist die einfachste Lösung."
-  - "Ein Visum bei Ankunft gibt es weiterhin an den internationalen Flughäfen (Antananarivo, Nosy Be), für bis zu 60 Tage. Für Aufenthalte unter 15 Tagen ist es kostenlos, aber es wird eine Grenzkontrollgebühr von 10 € erhoben. Rechnen Sie mit 35 € für 30 Tage und 40 € für 60 Tage. Planen Sie bei der Ankunft Zeit ein und halten Sie den passenden Betrag in bar bereit."
-- heading: "Diese Unterlagen brauchen Sie"
+  - Das E-Visum wird online beantragt und erspart Ihnen die Schlange am Flughafenschalter. Es ist die einfachste Lösung.
+  - Ein Visum bei Ankunft gibt es weiterhin an den internationalen Flughäfen (Antananarivo, Nosy Be), für bis zu 60 Tage. Für Aufenthalte unter 15 Tagen ist es kostenlos, aber es wird eine Grenzkontrollgebühr von 10 € erhoben. Rechnen Sie mit 35 € für 30 Tage und 40 € für 60 Tage. Planen Sie bei der Ankunft Zeit ein und halten Sie den passenden Betrag in bar bereit.
+- heading: Diese Unterlagen brauchen Sie
   bullets:
-  - "Einen Reisepass, der mindestens 6 Monate gültig ist. Rechnen Sie sicherheitshalber 6 Monate ab dem Rückreisedatum, mit mindestens zwei freien Seiten."
-  - "Ein Rück- oder Weiterreiseticket."
-  - "Für das E-Visum: ein digitales Passfoto und eine Bankkarte zur Zahlung."
-  - "Die Adresse Ihrer ersten Unterkunft."
-- heading: "Aufenthalt verlängern"
+  - Einen Reisepass, der mindestens 6 Monate gültig ist. Rechnen Sie sicherheitshalber 6 Monate ab dem Rückreisedatum, mit mindestens zwei freien Seiten.
+  - Ein Rück- oder Weiterreiseticket.
+  - 'Für das E-Visum: ein digitales Passfoto und eine Bankkarte zur Zahlung.'
+  - Die Adresse Ihrer ersten Unterkunft.
+- heading: Aufenthalt verlängern
   paragraphs:
-  - "Ein Touristenvisum lässt sich weder verlängern noch in ein Visum für einen längeren Aufenthalt umwandeln. Einzige Ausnahme: Um insgesamt 90 Tage zu erreichen, können beim Migrationsdienst in Anosy, Antananarivo, zusätzliche 30 Tage beantragt werden (Formular, Unterkunftsnachweis, 2 Passfotos, 80.000 Ariary)."
+  - 'Ein Touristenvisum lässt sich weder verlängern noch in ein Visum für einen längeren Aufenthalt umwandeln. Einzige Ausnahme: Um insgesamt 90 Tage zu erreichen, können beim Migrationsdienst in Anosy, Antananarivo, zusätzliche 30 Tage beantragt werden (Formular, Unterkunftsnachweis, 2 Passfotos, 80.000 Ariary).'
 tips:
-- kind: "bonplan"
-  text: "Beantragen Sie das E-Visum ein bis zwei Wochen vor der Abreise und tragen Sie einen Ausdruck mit Ihrem Pass bei sich."
-- kind: "avoid"
-  text: "Websites, die gegen eine Servicegebühr beim E-Visum „helfen“. Das offizielle Portal verlangt den Grundpreis."
+- kind: bonplan
+  text: Beantragen Sie das E-Visum ein bis zwei Wochen vor der Abreise und tragen Sie einen Ausdruck mit Ihrem Pass bei sich.
+- kind: avoid
+  text: Websites, die gegen eine Servicegebühr beim E-Visum „helfen“. Das offizielle Portal verlangt den Grundpreis.
 related:
-- "preparer/sante"
-- "preparer/budget"
-- "preparer/meilleure-saison"
+- preparer/sante
+- preparer/budget
+- preparer/meilleure-saison
 sources:
-- name: "France Diplomatie: Madagaskar, Einreise und Aufenthalt (Stand 13. November 2026, auf Französisch)"
-  url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour"
-- name: "Mada360: Visum Madagaskar 2026, Preise und E-Visum (auf Französisch)"
-  url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
+- name: 'France Diplomatie: Madagaskar, Einreise und Aufenthalt (Stand 13. November 2026, auf Französisch)'
+  url: https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour
+- name: 'Mada360: Visum Madagaskar 2026, Preise und E-Visum (auf Französisch)'
+  url: https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/
 faq:
-- q: "Brauche ich für eine Woche ein Visum?"
-  a: "Ja. Für jeden touristischen Aufenthalt ist ab dem ersten Tag ein Visum nötig. Für Aufenthalte unter 15 Tagen rechnen Sie mit 30 € für ein E-Visum oder einer Gebühr von 10 € am Flughafenschalter."
-- q: "Wie früh sollte ich das E-Visum beantragen?"
-  a: "Mindestens 7 Tage vor der Abreise. Die Bearbeitung dauert meist 48 bis 72 Stunden."
-- q: "Gelten dieselben Regeln, wenn ich in Nosy Be lande?"
-  a: "Ja, es gelten dieselben Regeln, egal an welchem Flughafen Sie ankommen."
+- q: Brauche ich für eine Woche ein Visum?
+  a: Ja. Für jeden touristischen Aufenthalt ist ab dem ersten Tag ein Visum nötig. Für Aufenthalte unter 15 Tagen rechnen Sie mit 30 € für ein E-Visum oder einer Gebühr von 10 € am Flughafenschalter.
+- q: Wie früh sollte ich das E-Visum beantragen?
+  a: Mindestens 7 Tage vor der Abreise. Die Bearbeitung dauert meist 48 bis 72 Stunden.
+- q: Gelten dieselben Regeln, wenn ich in Nosy Be lande?
+  a: Ja, es gelten dieselben Regeln, egal an welchem Flughafen Sie ankommen.
+- q: Wie vermeidet man Visa-Betrug?
+  a: Nutzen Sie nur das offizielle Portal der madagassischen Regierung, evisamada-mg.com. Vermittlerseiten verlangen für dasselbe Visum deutlich mehr, mit Servicegebühren. Das offizielle Portal berechnet den Grundtarif.
+- q: Welchen Reisepass braucht man?
+  a: Einen Pass, der mindestens sechs Monate gültig ist und mindestens zwei leere Seiten hat. Rechnen Sie sicherheitshalber sechs Monate ab dem Rückreisedatum. Halten Sie auch Rückflugticket und Adresse der ersten Unterkunft bereit.
+- q: Kann man das Visum vor Ort verlängern?
+  a: 'Das Touristenvisum ist grundsätzlich weder verlängerbar noch umwandelbar. Einzige Ausnahme: Um insgesamt 90 Tage zu erreichen, kann man bei der Einwanderungsbehörde in Anosy, Antananarivo, 30 zusätzliche Tage beantragen, mit Formular, Unterkunftsnachweis, zwei Fotos und 80.000 Ariary.'

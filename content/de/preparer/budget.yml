@@ -1,88 +1,96 @@
-template: "article"
-name: "Budget"
-title: "Reisebudget Madagaskar: Wie viel einplanen? | MadaTrust"
-description: "Flüge, Visum, Auto mit Fahrer, Unterkunft, Essen, Parks: die wichtigsten Kosten einer Madagaskar-Reise und Preisspannen."
-kicker: "Reise vorbereiten"
+template: article
+name: Budget
+title: 'Reisebudget Madagaskar: Wie viel einplanen? | MadaTrust'
+description: 'Flüge, Visum, Auto mit Fahrer, Unterkunft, Essen, Parks: die wichtigsten Kosten einer Madagaskar-Reise und Preisspannen.'
+kicker: Reise vorbereiten
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Vorbereiten"
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
   page: preparer
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-intro: "Vor Ort bleibt Madagaskar erschwinglich. Was wirklich ins Geld geht, sind die Entfernungen: Inlandsflüge und ein Auto mit Fahrer machen oft den größten Teil des Budgets aus. Mit diesen Kosten sollten Sie rechnen."
-warning: "Diese Preise sind Spannen, keine exakten Tarife: Sie hängen von der Agentur, der Saison, dem Komfort und dem Wechselkurs ab (Ende 2026 etwa 5.000 Ariary für 1 €). Diese Spannen sind Schätzungen vom Dezember 2026, gestützt auf Flugvergleichsportale, Reiseforen und veröffentlichte Tarife. Verbindlich ist nur das Angebot der Agentur. Madagascar National Parks hatte eine Verdopplung der Eintrittspreise angekündigt und sie im November 2026 ausgesetzt: Prüfen Sie dies vor der Abreise."
-facts_title: "Das Wichtigste"
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+intro: 'Vor Ort bleibt Madagaskar erschwinglich. Was wirklich ins Geld geht, sind die Entfernungen: Inlandsflüge und ein Auto mit Fahrer machen oft den größten Teil des Budgets aus. Mit diesen Kosten sollten Sie rechnen.'
+warning: 'Diese Preise sind Spannen, keine exakten Tarife: Sie hängen von der Agentur, der Saison, dem Komfort und dem Wechselkurs ab (Ende 2026 etwa 5.000 Ariary für 1 €). Diese Spannen sind Schätzungen vom Dezember 2026, gestützt auf Flugvergleichsportale, Reiseforen und veröffentlichte Tarife. Verbindlich ist nur das Angebot der Agentur. Madagascar National Parks hatte eine Verdopplung der Eintrittspreise angekündigt und sie im November 2026 ausgesetzt: Prüfen Sie dies vor der Abreise.'
+facts_title: Das Wichtigste
 facts:
-- label: "Währung"
-  value: "Ariary (MGA)"
-- label: "Visum"
-  value: "30 bis 50 € je nach Aufenthaltsdauer"
-- label: "Flug Tana-Nosy Be"
-  value: "Etwa 300 bis 400 € hin und zurück"
-- label: "Größter Posten"
-  value: "Transport im Land"
+- label: Währung
+  value: Ariary (MGA)
+- label: Visum
+  value: 30 bis 50 € je nach Aufenthaltsdauer
+- label: Flug Tana-Nosy Be
+  value: Etwa 300 bis 400 € hin und zurück
+- label: Größter Posten
+  value: Transport im Land
 sections:
-- heading: "Wichtigste Kosten"
+- heading: Wichtigste Kosten
   table:
     head:
-    - "Posten"
-    - "Richtspanne"
-    - "Hinweis"
+    - Posten
+    - Richtspanne
+    - Hinweis
     rows:
-    - - "Internationaler Flug"
-      - "750 bis 1.400 € hin und zurück ab Paris"
-      - "Je nach Saison und Abflugort."
-    - - "Visum"
-      - "30 bis 50 €"
-      - "Preise gültig seit Februar 2026."
-    - - "Inlandsflug"
-      - "200 bis 400 € hin und zurück"
-      - "Tana-Nosy Be: etwa 300 € hin und zurück, Durchschnitt auf Vergleichsportalen."
-    - - "Auto mit Fahrer"
-      - "40 bis 60 € pro Tag ohne Treibstoff; 70 bis 120 € mit Treibstoff"
-      - "Treibstoff und Kosten des Fahrers oft inbegriffen: in jedem Angebot prüfen."
-    - - "Einfache Unterkunft"
-      - "15 bis 35 € pro Zimmer"
-      - ""
-    - - "Komfortable Unterkunft"
-      - "50 bis 150 € pro Zimmer"
-      - ""
-    - - "Mahlzeiten"
-      - "3 bis 8 € in einer Garküche, 10 bis 20 € im Restaurant"
-      - "Einfache Garküchen (Gargotes) sind sehr günstig."
-    - - "Nationalparks"
-      - "45.000 bis 65.000 Ar Eintritt pro Tag (9 bis 13 €), plus 20.000 bis 80.000 Ar für den Führer pro Rundgang"
-      - "In den Parks ist ein lokaler Führer Pflicht."
-- heading: "Beispielbudgets"
+    - - Internationaler Flug
+      - 750 bis 1.400 € hin und zurück ab Paris
+      - Je nach Saison und Abflugort.
+    - - Visum
+      - 30 bis 50 €
+      - Preise gültig seit Februar 2026.
+    - - Inlandsflug
+      - 200 bis 400 € hin und zurück
+      - 'Tana-Nosy Be: etwa 300 € hin und zurück, Durchschnitt auf Vergleichsportalen.'
+    - - Auto mit Fahrer
+      - 40 bis 60 € pro Tag ohne Treibstoff; 70 bis 120 € mit Treibstoff
+      - 'Treibstoff und Kosten des Fahrers oft inbegriffen: in jedem Angebot prüfen.'
+    - - Einfache Unterkunft
+      - 15 bis 35 € pro Zimmer
+      - ''
+    - - Komfortable Unterkunft
+      - 50 bis 150 € pro Zimmer
+      - ''
+    - - Mahlzeiten
+      - 3 bis 8 € in einer Garküche, 10 bis 20 € im Restaurant
+      - Einfache Garküchen (Gargotes) sind sehr günstig.
+    - - Nationalparks
+      - 45.000 bis 65.000 Ar Eintritt pro Tag (9 bis 13 €), plus 20.000 bis 80.000 Ar für den Führer pro Rundgang
+      - In den Parks ist ein lokaler Führer Pflicht.
+- heading: Beispielbudgets
   paragraphs:
-  - "Für 15 Tage, pro Person, zu zweit, inklusive internationalem Flug: etwa 1.600 bis 2.000 € mit kleinem Budget (einfache Unterkünfte, Taxi-brousse, wenige Inlandsflüge); 2.500 bis 3.200 € in der Mittelklasse (Auto mit Fahrer, ein oder zwei Inlandsflüge, gute Hotels); 4.000 bis 5.500 € mit Komfort (Lodges, mehrere Inlandsflüge, private Ausflüge). Das sind Schätzungen: Den echten Preis nennt das Angebot der Agenturen."
-- heading: "Geld vor Ort"
+  - 'Für 15 Tage, pro Person, zu zweit, inklusive internationalem Flug: etwa 1.600 bis 2.000 € mit kleinem Budget (einfache Unterkünfte, Taxi-brousse, wenige Inlandsflüge); 2.500 bis 3.200 € in der Mittelklasse (Auto mit Fahrer, ein oder zwei Inlandsflüge, gute Hotels); 4.000 bis 5.500 € mit Komfort (Lodges, mehrere Inlandsflüge, private Ausflüge). Das sind Schätzungen: Den echten Preis nennt das Angebot der Agenturen.'
+- heading: Geld vor Ort
   bullets:
-  - "Ariary können Sie vor der Abreise nicht kaufen: Tauschen Sie bei der Ankunft am Flughafen oder in der Stadt."
-  - "Geldautomaten gibt es in den Städten, auf dem Land selten. Nehmen Sie Bargeld mit, bevor Sie auf die Pisten fahren."
-  - "Bankkarten werden vor allem in besseren Hotels und Restaurants akzeptiert."
-  - "Trinkgeld für Führer und Fahrer ist üblich: Planen Sie es im Budget ein."
+  - 'Ariary können Sie vor der Abreise nicht kaufen: Tauschen Sie bei der Ankunft am Flughafen oder in der Stadt.'
+  - Geldautomaten gibt es in den Städten, auf dem Land selten. Nehmen Sie Bargeld mit, bevor Sie auf die Pisten fahren.
+  - Bankkarten werden vor allem in besseren Hotels und Restaurants akzeptiert.
+  - 'Trinkgeld für Führer und Fahrer ist üblich: Planen Sie es im Budget ein.'
 tips:
-- kind: "bonplan"
-  text: "Reisen Sie im Mai-Juni oder September-Oktober: dasselbe angenehme Wetter, aber mehr freie Plätze und oft bessere Preise als im Juli-August."
-- kind: "avoid"
-  text: "Entfernungen unterschätzen. Eine überladene Route kostet mehr an Flügen und Fahrtagen."
+- kind: bonplan
+  text: 'Reisen Sie im Mai-Juni oder September-Oktober: dasselbe angenehme Wetter, aber mehr freie Plätze und oft bessere Preise als im Juli-August.'
+- kind: avoid
+  text: Entfernungen unterschätzen. Eine überladene Route kostet mehr an Flügen und Fahrtagen.
 related:
-- "preparer/visa"
-- "preparer/meilleure-saison"
-- "preparer/sante"
+- preparer/visa
+- preparer/meilleure-saison
+- preparer/sante
 sources:
-- name: "Mada360: Visumpreise 2026 (auf Französisch)"
-  url: "https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/"
-- name: "Liligo: Durchschnittspreis Flug Antananarivo-Nosy Be (auf Französisch)"
-  url: "https://www.liligo.fr/vols/itineraires/antananarivo/nossibe"
-- name: "L'Express de Madagascar: Erhöhung der Parkeintritte ausgesetzt (November 2026, auf Französisch)"
-  url: "https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html"
-- name: "KAYAK: Flugpreise Paris-Antananarivo (auf Französisch)"
-  url: "https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR"
+- name: 'Mada360: Visumpreise 2026 (auf Französisch)'
+  url: https://www.mada360.mg/voyage-tourisme/visa-madagascar-2026-tarifs-evisa-prolongation/
+- name: 'Liligo: Durchschnittspreis Flug Antananarivo-Nosy Be (auf Französisch)'
+  url: https://www.liligo.fr/vols/itineraires/antananarivo/nossibe
+- name: 'L''Express de Madagascar: Erhöhung der Parkeintritte ausgesetzt (November 2026, auf Französisch)'
+  url: https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html
+- name: 'KAYAK: Flugpreise Paris-Antananarivo (auf Französisch)'
+  url: https://www.kayak.fr/vols/Paris-PAR/Antananarivo-TNR
 faq:
-- q: "Welches Budget für 15 Tage Madagaskar?"
-  a: "Rechnen Sie mit etwa 1.600 bis 2.000 € pro Person mit kleinem Budget, 2.500 bis 3.200 € in der Mittelklasse und 4.000 € oder mehr mit Komfort, inklusive internationalem Flug. Inlandsflüge und das Auto mit Fahrer machen den größten Unterschied."
-- q: "Sollte ich Euro mitnehmen?"
-  a: "Ja, Euro in bar sind praktisch, um bei der Ankunft zu tauschen. Behalten Sie eine Reserve, falls ein Geldautomat ausfällt."
+- q: Welches Budget für 15 Tage Madagaskar?
+  a: Rechnen Sie mit etwa 1.600 bis 2.000 € pro Person mit kleinem Budget, 2.500 bis 3.200 € in der Mittelklasse und 4.000 € oder mehr mit Komfort, inklusive internationalem Flug. Inlandsflüge und das Auto mit Fahrer machen den größten Unterschied.
+- q: Sollte ich Euro mitnehmen?
+  a: Ja, Euro in bar sind praktisch, um bei der Ankunft zu tauschen. Behalten Sie eine Reserve, falls ein Geldautomat ausfällt.
+- q: Was ist der größte Kostenpunkt?
+  a: 'Der Transport im Land. Die Entfernungen sind groß und die Straßen langsam: Inlandsflüge und Auto mit Fahrer machen oft den größten Teil des Budgets aus. Eine weniger dichte Route kostet weniger und lässt sich besser genießen.'
+- q: Kann man mit Karte zahlen?
+  a: 'Vor allem in guten Hotels und Restaurants. Sonst zahlt man bar. Geldautomaten gibt es in den Städten, selten auf dem Land: Heben Sie vor der Abfahrt ab.'
+- q: Sollte man Trinkgeld einplanen?
+  a: Ja, für Führer und Fahrer ist es üblich. Planen Sie es von Anfang an im Budget ein. Ihre Agentur sagt Ihnen, was üblich ist.
+- q: Wann reist man am günstigsten?
+  a: Im Mai-Juni oder September-Oktober. Das Wetter ist so angenehm wie im Juli-August, aber es gibt mehr Verfügbarkeit und oft bessere Preise. Für Juli-August buchen Sie mehrere Monate im Voraus.

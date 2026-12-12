@@ -1,83 +1,87 @@
-template: "article"
-name: "Beste Reisezeit"
-title: "Wann nach Madagaskar? Reisezeiten Region für Region | MadaTrust"
-description: "Trockenzeit, Regenzeit, Zyklone, Wale: die beste Reisezeit für Madagaskar je nach Region und Vorhaben."
-kicker: "Reise vorbereiten"
+template: article
+name: Beste Reisezeit
+title: Wann nach Madagaskar? Reisezeiten Region für Region | MadaTrust
+description: 'Trockenzeit, Regenzeit, Zyklone, Wale: die beste Reisezeit für Madagaskar je nach Region und Vorhaben.'
+kicker: Reise vorbereiten
 breadcrumb:
-- name: "Madagaskar"
-  page: "index"
-- name: "Vorbereiten"
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
   page: preparer
-verified_on: "[DATUM]"
-verified_by: "[NAME / AGENTUR]"
-intro: "Madagaskar liegt auf der Südhalbkugel, die Jahreszeiten sind also umgekehrt zu Europa. Grob gilt: Trockenzeit von April bis Oktober, Regenzeit von November bis März. Doch die Insel ist riesig und das Klima unterscheidet sich stark von Region zu Region."
-warning: "Vor allem von Januar bis März können Zyklone die Insel treffen und Straßen und Pisten unterbrechen. Im November 2026 warnte France Diplomatie vor einem sehr starken El-Niño-Ereignis: Verfolgen Sie die offiziellen Warnungen vor und während Ihrer Reise."
-facts_title: "Das Wichtigste"
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+intro: 'Madagaskar liegt auf der Südhalbkugel, die Jahreszeiten sind also umgekehrt zu Europa. Grob gilt: Trockenzeit von April bis Oktober, Regenzeit von November bis März. Doch die Insel ist riesig und das Klima unterscheidet sich stark von Region zu Region.'
+warning: 'Vor allem von Januar bis März können Zyklone die Insel treffen und Straßen und Pisten unterbrechen. Im November 2026 warnte France Diplomatie vor einem sehr starken El-Niño-Ereignis: Verfolgen Sie die offiziellen Warnungen vor und während Ihrer Reise.'
+facts_title: Das Wichtigste
 facts:
-- label: "Beste Reisezeit"
-  value: "April-Mai bis Oktober (Trockenzeit)"
-- label: "Regenzeit"
-  value: "November bis März"
-- label: "Zyklonrisiko"
-  value: "Vor allem Januar bis März"
-- label: "Hochsaison"
-  value: "Juli-August: früh buchen"
-- label: "Buckelwale"
-  value: "Juli bis September, Ostküste"
+- label: Beste Reisezeit
+  value: April-Mai bis Oktober (Trockenzeit)
+- label: Regenzeit
+  value: November bis März
+- label: Zyklonrisiko
+  value: Vor allem Januar bis März
+- label: Hochsaison
+  value: 'Juli-August: früh buchen'
+- label: Buckelwale
+  value: Juli bis September, Ostküste
 sections:
-- heading: "Region für Region"
+- heading: Region für Region
   table:
     head:
-    - "Region"
-    - "Beste Reisezeit"
-    - "Gut zu wissen"
+    - Region
+    - Beste Reisezeit
+    - Gut zu wissen
     rows:
-    - - "Hochland (Tana, Antsirabe, RN7)"
-      - "Mai bis September"
-      - "Kühle, im Juni-August sogar kalte Nächte."
-    - - "Westen (Morondava, Tsingy)"
-      - "Mai bis Oktober"
-      - "Pisten in der Regenzeit oft unpassierbar."
-    - - "Süden (Isalo, Tuléar, Ifaty)"
-      - "April bis November"
-      - "Die trockenste Region; im Südsommer sehr heiß."
-    - - "Osten (Sainte-Marie, Andasibe)"
-      - "September bis November"
-      - "Regen ist das ganze Jahr möglich; von Juni bis August teils stark, von Januar bis April sind Zyklone möglich."
-    - - "Norden (Diego, Nosy Be)"
-      - "Mai bis November"
-      - "Starker Wind rund um Diego in der Trockenzeit."
-- heading: "Jahreszeit für Jahreszeit"
+    - - Hochland (Tana, Antsirabe, RN7)
+      - Mai bis September
+      - Kühle, im Juni-August sogar kalte Nächte.
+    - - Westen (Morondava, Tsingy)
+      - Mai bis Oktober
+      - Pisten in der Regenzeit oft unpassierbar.
+    - - Süden (Isalo, Tuléar, Ifaty)
+      - April bis November
+      - Die trockenste Region; im Südsommer sehr heiß.
+    - - Osten (Sainte-Marie, Andasibe)
+      - September bis November
+      - Regen ist das ganze Jahr möglich; von Juni bis August teils stark, von Januar bis April sind Zyklone möglich.
+    - - Norden (Diego, Nosy Be)
+      - Mai bis November
+      - Starker Wind rund um Diego in der Trockenzeit.
+- heading: Jahreszeit für Jahreszeit
   paragraphs:
-  - "April bis Juni: Ende der Regenzeit, grüne Landschaften, wenige Besucher und angenehme Temperaturen. Eine sehr gute Zeit, auch wenn manche Pisten im Westen im April noch schwierig sein können."
-  - "Juli und August: Hochsaison. Trockenes Wetter, kühle Nächte im Hochland. Die europäischen Ferien füllen die Hotels: Buchen Sie mehrere Monate im Voraus."
-  - "September bis November: wärmer, die Natur erwacht, die Besucherzahlen sinken. Eine ausgezeichnete Zeit für Tierbeobachtungen."
-  - "Dezember bis März: heiß und feucht, Zyklonsaison. Manche Regionen sind schwer erreichbar, aber die Preise sind niedriger."
-- heading: "Je nach Vorhaben"
+  - 'April bis Juni: Ende der Regenzeit, grüne Landschaften, wenige Besucher und angenehme Temperaturen. Eine sehr gute Zeit, auch wenn manche Pisten im Westen im April noch schwierig sein können.'
+  - 'Juli und August: Hochsaison. Trockenes Wetter, kühle Nächte im Hochland. Die europäischen Ferien füllen die Hotels: Buchen Sie mehrere Monate im Voraus.'
+  - 'September bis November: wärmer, die Natur erwacht, die Besucherzahlen sinken. Eine ausgezeichnete Zeit für Tierbeobachtungen.'
+  - 'Dezember bis März: heiß und feucht, Zyklonsaison. Manche Regionen sind schwer erreichbar, aber die Preise sind niedriger.'
+- heading: Je nach Vorhaben
   bullets:
-  - "Buckelwale: Juli bis September vor Sainte-Marie, bis Oktober-November rund um Nosy Be."
-  - "Tsingy de Bemaraha: Mai bis Oktober, wenn die Pisten befahrbar sind."
-  - "Wandern in Isalo und entlang der RN7: April bis Juni und September-Oktober, vor der großen Hitze."
-  - "Strände und Tauchen im Nordwesten: April bis November."
+  - 'Buckelwale: Juli bis September vor Sainte-Marie, bis Oktober-November rund um Nosy Be.'
+  - 'Tsingy de Bemaraha: Mai bis Oktober, wenn die Pisten befahrbar sind.'
+  - 'Wandern in Isalo und entlang der RN7: April bis Juni und September-Oktober, vor der großen Hitze.'
+  - 'Strände und Tauchen im Nordwesten: April bis November.'
 tips:
-- kind: "bonplan"
-  text: "Mai, Juni, September und Oktober bieten oft das beste Gleichgewicht zwischen Wetter, Andrang und Preisen."
-- kind: "avoid"
-  text: "Eine Rundreise im Westen mitten in der Regenzeit planen: Die Pisten zu den Tsingy werden unpassierbar."
+- kind: bonplan
+  text: Mai, Juni, September und Oktober bieten oft das beste Gleichgewicht zwischen Wetter, Andrang und Preisen.
+- kind: avoid
+  text: 'Eine Rundreise im Westen mitten in der Regenzeit planen: Die Pisten zu den Tsingy werden unpassierbar.'
 related:
-- "destinations/nosy-be"
-- "destinations/tsingy-de-bemaraha"
-- "destinations/sainte-marie"
-- "preparer/budget"
+- destinations/nosy-be
+- destinations/tsingy-de-bemaraha
+- destinations/sainte-marie
+- preparer/budget
 sources:
-- name: "France Diplomatie: Reisehinweise Madagaskar (auf Französisch)"
-  url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
-- name: "France Diplomatie: El-Niño-Warnung, November 2026 (auf Französisch)"
-  url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/phenomene-meteorologique-el-nino-appel-a-la-vigilance-51"
+- name: 'France Diplomatie: Reisehinweise Madagaskar (auf Französisch)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'France Diplomatie: El-Niño-Warnung, November 2026 (auf Französisch)'
+  url: https://www.diplomatie.gouv.fr/fr/information-par-pays/alertes/phenomene-meteorologique-el-nino-appel-a-la-vigilance-51
 faq:
-- q: "Welcher Monat ist der beste für Madagaskar?"
-  a: "Es gibt nicht den einen. Mai, Juni, September und Oktober sind oft am ausgewogensten. Juli und August sind schön, aber voller."
-- q: "Kann ich in der Regenzeit reisen?"
-  a: "Ja, wenn Sie die Regionen sorgfältig wählen. Meiden Sie den Westen, halten Sie die Route einfach und bleiben Sie flexibel, falls ein Zyklon kommt."
-- q: "Wird es in Madagaskar kalt?"
-  a: "Im Hochland können die Nächte von Juni bis August kalt sein. Packen Sie eine Fleecejacke ein, auch für eine Tropenreise."
+- q: Welcher Monat ist der beste für Madagaskar?
+  a: Es gibt nicht den einen. Mai, Juni, September und Oktober sind oft am ausgewogensten. Juli und August sind schön, aber voller.
+- q: Kann ich in der Regenzeit reisen?
+  a: Ja, wenn Sie die Regionen sorgfältig wählen. Meiden Sie den Westen, halten Sie die Route einfach und bleiben Sie flexibel, falls ein Zyklon kommt.
+- q: Wird es in Madagaskar kalt?
+  a: Im Hochland können die Nächte von Juni bis August kalt sein. Packen Sie eine Fleecejacke ein, auch für eine Tropenreise.
+- q: Wann sieht man Wale?
+  a: Von Juli bis September bei Sainte-Marie an der Ostküste. Rund um Nosy Be sieht man sie manchmal bis Oktober-November. Buchen Sie Ihre Bootstour gleich nach der Ankunft.
+- q: Wann muss man mit Zyklonen rechnen?
+  a: Vor allem von Januar bis März. Ein Zyklon kann Straßen und Pisten mehrere Tage lang unterbrechen. Wenn Sie in dieser Zeit reisen, verfolgen Sie die Warnungen vor und während der Reise und planen Sie Puffertage ein.
