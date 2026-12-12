@@ -30,7 +30,14 @@ sections:
 - heading: 由谁回复
   paragraphs:
   - 一个驻马达加斯加的马达加斯加小团队。书面联系时，我们会用您的语言回复，支持网站的全部9种语言。
+- heading: 同行与合作伙伴
+  paragraphs:
+    - 您是旅行社、酒店、导游、记者或协会吗？请使用我们的“商务与合作”页面：勾选您的需求，留言会自动生成。
+  cta:
+    label: 商务与合作
+    page: pro
 related:
+- pro
 - devis
 - a-propos
 - preparer
