@@ -1,62 +1,62 @@
-template: "destination"
-name: "Masoala"
-title: "Masoala National Park: rainforest and Antongil Bay | MadaTrust"
-description: "Practical guide to Masoala: primary rainforest, red ruffed lemurs, whales in Antongil Bay, access by plane then boat from Maroantsetra."
+template: destination
+name: Masoala
+title: 'Masoala National Park: rainforest and Antongil Bay | MadaTrust'
+description: 'Practical guide to Masoala: primary rainforest, red ruffed lemurs, whales in Antongil Bay, access by plane then boat from Maroantsetra.'
 favourite: false
-photo_note: "Real photo to come: Masoala forest by the sea"
+photo_note: 'Real photo to come: Masoala forest by the sea'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The East"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Masoala at the best price"
-verdict: "Madagascar's largest national park covers most of a peninsula in the north-east. Primary forest runs right down to the sea. No road enters it: you fly to Maroantsetra, then go by boat. Masoala takes time and money, and pays off for forest lovers. Lodges and camps are simple, and rain falls almost all year. Allow at least four nights on the peninsula for the forest, the sea and the boat transfers. From July to September, you often see whales during the crossing."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The East
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Masoala at the best price
+verdict: 'Madagascar''s largest national park covers almost an entire peninsula in the north-east, where primary forest runs down to the sea. No road goes in: you fly to Maroantsetra, then continue by boat. The trip takes time and money. The lodges and camps are simple, and it rains almost all year. Plan at least four nights on the peninsula for the forest, the sea and the transfers. From July to September, you often see whales during the crossing.'
 likes:
-- "Forest that meets the sea"
-- "The red ruffed lemur, found only here"
-- "Whales from July to September during the crossing"
+- Forest that meets the sea
+- The red ruffed lemur, found only here
+- Whales from July to September during the crossing
 dislikes:
-- "One of the wettest regions of the island"
-- "Long, expensive access that depends on the sea"
+- One of the wettest regions of the island
+- Long, expensive access that depends on the sea
 sights:
-- name: "The primary forest"
+- name: The primary forest
   must: true
-  text: "Steep trails, streams to wade, palms, orchids and ferns. You look for the red ruffed lemur, endemic to the peninsula."
-- name: "Nosy Mangabe"
-  text: "A forested island in Antongil Bay, part of the park, a short boat ride from Maroantsetra."
-- name: "Whales in Antongil Bay"
+  text: Steep trails, streams to wade, palms, orchids and ferns. You look for the red ruffed lemur, endemic to the peninsula.
+- name: Nosy Mangabe
+  text: A forested island in Antongil Bay, part of the park, a short boat ride from Maroantsetra.
+- name: Whales in Antongil Bay
   must: true
-  text: "From July to September, humpback whales come to the bay to give birth. You can see them from the shore and during boat transfers."
+  text: From July to September, humpback whales come to the bay to give birth. You can see them from the shore and during boat transfers.
 tips:
-- kind: "bonplan"
-  text: "Leave Maroantsetra early in the morning, when the sea is calmer."
-- kind: "avoid"
-  text: "Coming during the cyclone season, from January to March."
+- kind: bonplan
+  text: Leave Maroantsetra early in the morning, when the sea is calmer.
+- kind: avoid
+  text: Coming during the cyclone season, from January to March.
 getting_there:
-- how: "By air"
-  text: "domestic flight to Maroantsetra, the gateway to the park."
-- how: "By boat"
-  text: "2 to 3 hours across Antongil Bay from Maroantsetra, depending on the sea. Lodges arrange transfers: book them ahead."
+- how: By air
+  text: domestic flight to Maroantsetra, the gateway to the park.
+- how: By boat
+  text: '2 to 3 hours across Antongil Bay from Maroantsetra, depending on the sea. Lodges arrange transfers: book them ahead.'
 facts:
-- label: "How long to stay"
-  value: "3 to 4 nights, plus Maroantsetra"
-- label: "Best time"
-  value: "September to December, the least rainy period"
-- label: "Guide"
-  value: "Compulsory in the park"
+- label: How long to stay
+  value: 3 to 4 nights, plus Maroantsetra
+- label: Best time
+  value: September to December, the least rainy period
+- label: Guide
+  value: Compulsory in the park
 related:
-- "destinations/sainte-marie"
-- "preparer/meilleure-saison"
+- destinations/sainte-marie
+- preparer/meilleure-saison
 faq:
-- q: "Can you reach Masoala by road?"
-  a: "No. No road enters the park. You fly to Maroantsetra, then reach the park by boat, or on foot on a long trek."
-- q: "Is Masoala right for a first trip?"
-  a: "It suits a second trip better. The park needs several days, transfers that depend on the weather and good fitness for the trails."
+- q: Can you reach Masoala by road?
+  a: No. No road enters the park. You fly to Maroantsetra, then reach the park by boat, or on foot on a long trek.
+- q: Is Masoala right for a first trip?
+  a: Better for a second trip. The park needs several days, transfers that depend on the weather and good fitness for the steep trails.
 sources:
-- name: "Wikipedia: Masoala National Park (season, boat access)"
-  url: "https://en.wikipedia.org/wiki/Masoala_National_Park"
-- name: "Lonely Planet: Parc National de Masoala (whales, season)"
-  url: "https://www.lonelyplanet.com/madagascar/attractions/parc-national-de-masoala/a/poi-sig/1521721/355367"
+- name: 'Wikipedia: Masoala National Park (season, boat access)'
+  url: https://en.wikipedia.org/wiki/Masoala_National_Park
+- name: 'Lonely Planet: Parc National de Masoala (whales, season)'
+  url: https://www.lonelyplanet.com/madagascar/attractions/parc-national-de-masoala/a/poi-sig/1521721/355367

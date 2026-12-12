@@ -1,60 +1,60 @@
-template: "destination"
-name: "Ampefy and Lake Itasy"
-title: "Ampefy and Lake Itasy: Lily falls and geysers | MadaTrust"
-description: "Practical guide to Ampefy: Lake Itasy, the Lily falls, Analavory geysers and volcano walks, about 120 km west of Antananarivo."
+template: destination
+name: Ampefy and Lake Itasy
+title: 'Ampefy and Lake Itasy: Lily falls and geysers | MadaTrust'
+description: 'Practical guide to Ampefy: Lake Itasy, the Lily falls, Analavory geysers and volcano walks, about 120 km west of Antananarivo.'
 favourite: false
-photo_note: "Real photo to come: Lake Itasy from Ampefy"
+photo_note: 'Real photo to come: Lake Itasy from Ampefy'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The Highlands"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Ampefy at the best price"
-verdict: "A small town on Lake Itasy, about 120 km west of Tana. The volcanic landscape offers waterfalls, geysers and easy trails. It is the ideal break for a night or two, or a stop on the way to Miandrivazo. Ampefy is popular with people from Tana, who come at weekends. On weekdays you get peace and quiet and emptier hotels. The trails are easy and suit families."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The Highlands
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Ampefy at the best price
+verdict: A small town on Lake Itasy, about 120 km west of Tana. Around it is volcanic country with waterfalls, geysers and easy, family-friendly trails. People come for a day or two, or stop on the way to Miandrivazo. Tana residents spend weekends here; on weekdays it is quieter and the hotels are less full.
 likes:
-- "The Lily falls, on foot from the village"
-- "The calm of the lake after busy Tana"
+- The Lily falls, on foot from the village
+- The calm of the lake after busy Tana
 dislikes:
-- "Little to do beyond two days"
-- "Busy weekends when people from Tana arrive"
+- Little to do beyond two days
+- Busy weekends when people from Tana arrive
 sights:
-- name: "The Lily falls"
+- name: The Lily falls
   must: true
-  text: "Two waterfalls over twenty metres high on the Lily River, reached on a path through rice fields and villages."
-- name: "The Analavory geysers"
-  text: "Cold springs bursting from orange mineral domes. A stop on the way from Tana."
-- name: "Lake Itasy and the Virgin's islet"
-  text: "A dugout ride on the lake, then the view from the hill of the Virgin."
+  text: Two waterfalls over twenty metres high on the Lily River, reached on a path through rice fields and villages.
+- name: The Analavory geysers
+  text: Cold springs bursting from orange mineral domes. A stop on the way from Tana.
+- name: Lake Itasy and the Virgin's islet
+  text: A dugout ride on the lake, then the view from the hill of the Virgin.
 tips:
-- kind: "bonplan"
-  text: "Come on a weekday: you have the trails and the lake almost to yourself."
-- kind: "avoid"
-  text: "Driving back to Tana after dark: leave before late afternoon."
+- kind: bonplan
+  text: 'Come on a weekday: you have the trails and the lake almost to yourself.'
+- kind: avoid
+  text: 'Driving back to Tana after dark: leave before late afternoon.'
 getting_there:
-- how: "From Antananarivo"
-  text: "west on the RN1, about 120 km and 2.5 to 3 hours by road."
-- how: "Heading west"
-  text: "Ampefy is on the road to Tsiroanomandidy and can be a stop towards Miandrivazo."
+- how: From Antananarivo
+  text: west on the RN1, about 120 km and 2.5 to 3 hours by road.
+- how: Heading west
+  text: Ampefy is on the road to Tsiroanomandidy and can be a stop towards Miandrivazo.
 facts:
-- label: "How long to stay"
-  value: "1 to 2 nights"
-- label: "Best time"
-  value: "All year; drier from April to October"
-- label: "Altitude"
-  value: "About 1,200 m"
+- label: How long to stay
+  value: 1 to 2 nights
+- label: Best time
+  value: All year; drier from April to October
+- label: Altitude
+  value: About 1,200 m
 related:
-- "destinations/antananarivo"
-- "destinations/antsirabe"
+- destinations/antananarivo
+- destinations/antsirabe
 faq:
-- q: "Can you visit Ampefy as a day trip from Tana?"
-  a: "Yes, but you spend five to six hours on the road. A night by the lake makes the visit far more pleasant."
-- q: "Are the geysers hot?"
-  a: "No, they are cold, fizzy geysers. Mineral deposits give them their colours."
+- q: Can you visit Ampefy as a day trip from Tana?
+  a: Yes, but you spend five to six hours on the road there and back. With a night by the lake, you see the falls and the geysers and take a pirogue trip without rushing.
+- q: Are the geysers hot?
+  a: No, they are cold, fizzy geysers. Mineral deposits give them their colours.
 sources:
-- name: "Routard: Ampefy, Lily falls and geysers (in French)"
-  url: "https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm"
-- name: "Wikipedia: Itasy Region (lake, falls, geysers)"
-  url: "https://en.wikipedia.org/wiki/Itasy_Region"
+- name: 'Routard: Ampefy, Lily falls and geysers (in French)'
+  url: https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm
+- name: 'Wikipedia: Itasy Region (lake, falls, geysers)'
+  url: https://en.wikipedia.org/wiki/Itasy_Region

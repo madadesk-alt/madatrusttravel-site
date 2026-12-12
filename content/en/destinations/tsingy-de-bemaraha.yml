@@ -1,75 +1,79 @@
 template: destination
-name: "Tsingy de Bemaraha"
-title: "Tsingy de Bemaraha: access, season, Grands and Petits Tsingy"
-description: "Practical guide to Tsingy de Bemaraha National Park: access from Morondava, opening season, trails and the Manambolo gorges."
+name: Tsingy de Bemaraha
+title: 'Tsingy de Bemaraha: access, season, Grands and Petits Tsingy'
+description: 'Practical guide to Tsingy de Bemaraha National Park: access from Morondava, opening season, trails and the Manambolo gorges.'
 favourite: true
-photo_note: "Real photo to come: rope bridge above the Grands Tsingy"
+photo_note: 'Real photo to come: rope bridge above the Grands Tsingy'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinations"
-    page: destinations
-  - name: "The West"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "The Tsingy at the best price"
-
-verdict: "A forest of limestone pinnacles listed as a UNESCO World Heritage Site, explored along rope bridges, ladders and cables. Getting there takes effort: a long day on dirt tracks from Morondava. But the landscape is like nothing else. Plan at least two nights in Bekopaka, one for the Grands Tsingy and one for the Petits. The park only opens in the dry season, usually from April or May to November depending on the tracks. The Grands Tsingy circuit needs a harness, good shoes and a head for heights."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The West
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: The Tsingy at the best price
+verdict: A forest of limestone pinnacles listed as a UNESCO World Heritage Site, explored along walkways, ladders and cables. It takes a long day on dirt tracks from Morondava to get there. Plan at least two nights in Bekopaka, one for the Grands Tsingy and one for the Petits. The park only opens in the dry season, usually from April or May to November depending on the tracks. The Grands Tsingy need a harness, good shoes and a head for heights.
 likes:
-  - "The suspended bridges of the Grands Tsingy"
-  - "Paddling through the Manambolo gorges by dugout canoe"
-  - "A stop in Kirindy forest on the way"
+- The suspended bridges of the Grands Tsingy
+- Paddling through the Manambolo gorges by dugout canoe
+- A stop in Kirindy forest on the way
 dislikes:
-  - "A full day on the track each way"
-  - "No access in the rainy season"
-
+- A full day on the track each way
+- No access in the rainy season
 sights:
-  - name: "Grands Tsingy"
-    must: true
-    text: "The most complete trail: limestone spires, bridges and panoramas. Good fitness required."
-  - name: "Petits Tsingy"
-    must: true
-    text: "Closer to Bekopaka and easier, a good introduction."
-  - name: "Manambolo gorges"
-    text: "A dugout canoe trip between cliffs, with caves and tombs."
-  - name: "Kirindy forest"
-    text: "On the way from Morondava, one of the best places to see the fossa."
-
+- name: Grands Tsingy
+  must: true
+  text: 'The most complete trail: limestone spires, bridges and panoramas. Good fitness required.'
+- name: Petits Tsingy
+  must: true
+  text: Closer to Bekopaka and easier, a good place to start.
+- name: Manambolo gorges
+  text: A dugout canoe trip between cliffs, with caves and tombs.
+- name: Kirindy forest
+  text: On the way from Morondava, one of the best places to see the fossa.
 tips:
-  - kind: bonplan
-    text: "Spend at least two nights in Bekopaka to visit both the Grands and Petits Tsingy without rushing."
-  - kind: avoid
-    text: "Visiting too early or too late in the season: rain can cut the track."
-
+- kind: bonplan
+  text: Spend at least two nights in Bekopaka to visit both the Grands and Petits Tsingy without rushing.
+- kind: avoid
+  text: 'Visiting too early or too late in the season: rain can cut the track.'
 calendar:
-  - label: "Park access"
-    months: [0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0]
-calendar_note: "Open only in the dry season, usually from May to mid-November: the park closes when the rains raise the Manambolo river. Best from June to September."
-
+- label: Park access
+  months:
+  - 0
+  - 0
+  - 0
+  - 1
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 1
+  - 0
+calendar_note: 'Open only in the dry season, usually from May to mid-November: the park closes when the rains raise the Manambolo river. Best from June to September.'
 getting_there:
-  - how: "From Morondava"
-    text: "about 200 km of 4x4 track to Bekopaka: a long day on the road, with ferry crossings. Allow 7 to 8 hours depending on the state of the track."
-  - how: "From Tana"
-    text: "first reach Morondava, by domestic flight or by road over two days."
-
+- how: From Morondava
+  text: 'about 200 km of 4x4 track to Bekopaka: a long day on the road, with ferry crossings. Allow 7 to 8 hours depending on the state of the track.'
+- how: From Tana
+  text: first reach Morondava, by domestic flight or by road over two days.
 facts:
-  - label: "How long to stay"
-    value: "4 to 5 days return from Morondava"
-  - label: "Season"
-    value: "May to October"
-  - label: "Level"
-    value: "Good fitness for the Grands Tsingy"
-  - label: "Guide"
-    value: "Compulsory in the park"
-  - label: "Budget"
-    value: "Indicative range: about $100 to $185 per day per person on the ground, for two, including 4x4 and fuel"
-
+- label: How long to stay
+  value: 4 to 5 days return from Morondava
+- label: Season
+  value: May to October
+- label: Level
+  value: Good fitness for the Grands Tsingy
+- label: Guide
+  value: Compulsory in the park
+- label: Budget
+  value: 'Indicative range: about $100 to $185 per day per person on the ground, for two, including 4x4 and fuel'
 related:
-  - destinations/morondava
-  - preparer/meilleure-saison
-
+- destinations/morondava
+- preparer/meilleure-saison
 faq:
-  - q: "Can I visit the Tsingy in April or November?"
-    a: "Sometimes, but it is risky: it all depends on the track after the rains. Ask the agency just before you leave."
-  - q: "Is the Grands Tsingy trail suitable if I'm afraid of heights?"
-    a: "The trail includes bridges and sections with cables. It is not technical, but not advised if you suffer from strong vertigo."
+- q: Can I visit the Tsingy in April or November?
+  a: 'Sometimes, but it is risky: it all depends on the track after the rains. Ask the agency just before you leave.'
+- q: Is the Grands Tsingy trail suitable if I'm afraid of heights?
+  a: The trail includes bridges and sections with cables. It is not technical, but not advised if you suffer from strong vertigo.

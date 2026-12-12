@@ -1,61 +1,61 @@
-template: "destination"
-name: "Kirindy Mitea and Belo-sur-Mer"
-title: "Kirindy Mitea and Belo-sur-Mer: baobabs, lagoons and dhows"
-description: "Practical guide to Kirindy Mitea and Belo-sur-Mer: coastal national park, flamingo lakes, baobabs, dhow builders, access by track or boat from Morondava."
+template: destination
+name: Kirindy Mitea and Belo-sur-Mer
+title: 'Kirindy Mitea and Belo-sur-Mer: baobabs, lagoons and dhows'
+description: 'Practical guide to Kirindy Mitea and Belo-sur-Mer: coastal national park, flamingo lakes, baobabs, dhow builders, access by track or boat from Morondava.'
 favourite: false
-photo_note: "Real photo to come: a dhow being built in Belo-sur-Mer"
+photo_note: 'Real photo to come: a dhow being built in Belo-sur-Mer'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The West"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Belo-sur-Mer at the best price"
-verdict: "South of Morondava, Kirindy Mitea National Park mixes dry forest, baobabs, mangroves, salt lakes and islets. Belo-sur-Mer, a Vezo fishing village, is the base. You come for the calm, the birds and the carpenters who still build dhows by hand. The area sees few visitors, with a handful of simple hotels by the lagoon. The journey from Morondava is part of the adventure, by track or by sea. Stay three or four nights to enjoy it without rushing."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The West
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Belo-sur-Mer at the best price
+verdict: South of Morondava, Kirindy Mitea National Park mixes dry forest, baobabs, mangroves, salt lakes and islets. Belo-sur-Mer, a Vezo fishing village, is the base. People come for the quiet, the birds and the carpenters who still build dhows by hand. It sees few visitors and has a few simple hotels on the lagoon. You get there from Morondava by track or by sea.
 likes:
-- "The dhow builders on the beach"
-- "Flamingos on the park's lakes"
+- The dhow builders on the beach
+- Flamingos on the park's lakes
 dislikes:
-- "Long access, by track or by sea"
-- "Intense heat from December to February"
+- Long access, by track or by sea
+- Intense heat from December to February
 sights:
-- name: "The dhow builders"
+- name: The dhow builders
   must: true
-  text: "In Belo-sur-Mer, carpenters build wooden sailing boats without plans, with skills passed from father to son."
-- name: "Kirindy Mitea National Park"
+  text: In Belo-sur-Mer, carpenters build wooden sailing boats without plans, with skills passed from father to son.
+- name: Kirindy Mitea National Park
   must: true
-  text: "Dry forest, baobabs and lakes with flamingos. The park has some sixty bird species and several lemurs."
-- name: "The offshore islets"
-  text: "Sandbanks for snorkelling, reached by dugout."
+  text: Dry forest, baobabs and lakes with flamingos. The park has some sixty bird species and several lemurs.
+- name: The offshore islets
+  text: Sandbanks for snorkelling, reached by dugout.
 tips:
-- kind: "bonplan"
-  text: "Stay at least three or four nights: access is long, and the park is best early in the morning."
-- kind: "avoid"
-  text: "Taking the track after heavy rain: it can become impassable."
+- kind: bonplan
+  text: 'Stay at least three or four nights: access is long, and the park is best early in the morning.'
+- kind: avoid
+  text: 'Taking the track after heavy rain: it can become impassable.'
 getting_there:
-- how: "From Morondava by track"
-  text: "about 70 to 80 km of sandy track, 4 hours by 4x4, from May to November."
-- how: "From Morondava by sea"
-  text: "2.5 to 3 hours by motorboat, depending on the sea."
+- how: From Morondava by track
+  text: about 70 to 80 km of sandy track, 4 hours by 4x4, from May to November.
+- how: From Morondava by sea
+  text: 2.5 to 3 hours by motorboat, depending on the sea.
 facts:
-- label: "How long to stay"
-  value: "3 to 4 nights"
-- label: "Best time"
-  value: "May to November"
-- label: "Guide"
-  value: "Compulsory in the park"
+- label: How long to stay
+  value: 3 to 4 nights
+- label: Best time
+  value: May to November
+- label: Guide
+  value: Compulsory in the park
 related:
-- "destinations/morondava"
-- "destinations/tsingy-de-bemaraha"
+- destinations/morondava
+- destinations/tsingy-de-bemaraha
 faq:
-- q: "Is Kirindy Mitea the same as Kirindy forest?"
-  a: "No. Kirindy forest, known for the fossa, lies north of Morondava. Kirindy Mitea National Park is to the south, around Belo-sur-Mer."
-- q: "Track or boat?"
-  a: "The boat is faster when the sea is calm. The track passes villages and rivers, but needs a 4x4 and the dry season."
+- q: Is Kirindy Mitea the same as Kirindy forest?
+  a: No. Kirindy forest, known for the fossa, lies north of Morondava. Kirindy Mitea National Park is to the south, around Belo-sur-Mer.
+- q: Track or boat?
+  a: The boat is faster when the sea is calm. The track passes villages and rivers, but needs a 4x4 and the dry season.
 sources:
-- name: "Wikipedia: Kirindy Mitea National Park (access by boat or track)"
-  url: "https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park"
-- name: "Routard: Belo-sur-Mer, shipyards and salt pans (in French)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer"
+- name: 'Wikipedia: Kirindy Mitea National Park (access by boat or track)'
+  url: https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park
+- name: 'Routard: Belo-sur-Mer, shipyards and salt pans (in French)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer

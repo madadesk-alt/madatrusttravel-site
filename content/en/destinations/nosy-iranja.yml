@@ -1,59 +1,59 @@
-template: "destination"
-name: "Nosy Iranja"
-title: "Nosy Iranja: turtle island and its sandbar | MadaTrust"
-description: "Practical guide to Nosy Iranja: two islets joined by a sandbar, sea turtles, and a boat trip from Nosy Be."
+template: destination
+name: Nosy Iranja
+title: 'Nosy Iranja: turtle island and its sandbar | MadaTrust'
+description: 'Practical guide to Nosy Iranja: two islets joined by a sandbar, sea turtles, and a boat trip from Nosy Be.'
 favourite: false
-photo_note: "Real photo to come: the Nosy Iranja sandbar"
+photo_note: 'Real photo to come: the Nosy Iranja sandbar'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The North"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Nosy Iranja at the best price"
-verdict: "Two islets south-west of Nosy Be, joined at low tide by a sandbar nearly 2 km long. Sea turtles come here to lay their eggs. You go for the day by boat, to walk between two seas and swim in very clear water. Most visitors come for the day from Nosy Be, with lunch on the beach. A lodge lets you sleep on the island, in peace once the boats have left. The sea is calmest from May to November."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Nosy Iranja at the best price
+verdict: 'Two islets south-west of Nosy Be, linked at low tide by a sandbank almost 2 km long, where sea turtles come to nest. Most visitors come by boat for the day from Nosy Be: a walk between two seas, a swim in very clear water, lunch on the beach. A lodge lets you sleep on the island, which goes quiet once the boats have left. The sea is calmest from May to November.'
 likes:
-- "Walking the sandbar at low tide"
-- "Crystal-clear water for swimming and snorkelling"
+- Walking the sandbar at low tide
+- Crystal-clear water for swimming and snorkelling
 dislikes:
-- "A long day with a lot of boat time"
-- "Crowds at peak times in high season"
+- A long day with a lot of boat time
+- Crowds at peak times in high season
 sights:
-- name: "The sandbar"
+- name: The sandbar
   must: true
-  text: "It joins Nosy Iranja Be and Nosy Iranja Kely at low tide. Watch for the rising tide."
-- name: "The village and lighthouse"
-  text: "A fishing village on the larger island and an old lighthouse with views over the archipelago."
-- name: "The turtles"
-  text: "Green and hawksbill turtles nest on the beaches. Keep your distance from the nests."
+  text: It joins Nosy Iranja Be and Nosy Iranja Kely at low tide. Watch for the rising tide.
+- name: The village and lighthouse
+  text: A fishing village on the larger island and an old lighthouse with views over the archipelago.
+- name: The turtles
+  text: Green and hawksbill turtles nest on the beaches. Keep your distance from the nests.
 tips:
-- kind: "bonplan"
-  text: "Pick a date when low tide falls around midday so you can enjoy the sandbar."
-- kind: "avoid"
-  text: "Boarding an overloaded boat or one without life jackets, or setting off in rough seas."
+- kind: bonplan
+  text: Pick a date when low tide falls around midday so you can enjoy the sandbar.
+- kind: avoid
+  text: Boarding an overloaded boat or one without life jackets, or setting off in rough seas.
 getting_there:
-- how: "From Nosy Be"
-  text: "by speedboat from Ambatoloaka or Hell-Ville, about 1 to 1.5 hours."
-- how: "How"
-  text: "a day trip, or a night at the island's lodge."
+- how: From Nosy Be
+  text: by speedboat from Ambatoloaka or Hell-Ville, about 1 to 1.5 hours.
+- how: How
+  text: a day trip, or a night at the island's lodge.
 facts:
-- label: "How long to stay"
-  value: "A day, or 1 night"
-- label: "Best time"
-  value: "May to October"
-- label: "Excursion"
-  value: "Indicative range: $55 to $220 per person depending on the boat"
+- label: How long to stay
+  value: A day, or 1 night
+- label: Best time
+  value: May to October
+- label: Excursion
+  value: 'Indicative range: $55 to $220 per person depending on the boat'
 related:
-- "destinations/nosy-be"
+- destinations/nosy-be
 faq:
-- q: "Can you stay on Nosy Iranja?"
-  a: "Yes, the island has a lodge. Most visitors come for the day from Nosy Be."
-- q: "Will I see turtles nesting?"
-  a: "Sometimes, in the evening, in the nesting season. On a day trip it is rare."
+- q: Can you stay on Nosy Iranja?
+  a: Yes, the island has a lodge. In the evening, once the day boats have gone, the island is quiet.
+- q: Will I see turtles nesting?
+  a: Sometimes, in the evening, in the nesting season. On a day trip it is rare.
 sources:
-- name: "Routard: Nosy Iranja island (in French)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja"
-- name: "FairMoove: Nosy Iranja, trip length and price (in French)"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja"
+- name: 'Routard: Nosy Iranja island (in French)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja
+- name: 'FairMoove: Nosy Iranja, trip length and price (in French)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja

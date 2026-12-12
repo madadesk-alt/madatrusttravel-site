@@ -1,60 +1,60 @@
-template: "destination"
-name: "Anakao and Nosy Ve"
-title: "Anakao and Nosy Ve: beach, Vezo fishermen and seabirds"
-description: "Practical guide to Anakao: Vezo fishing village, beach, the islet of Nosy Ve and its seabirds, access by boat from Tuléar."
+template: destination
+name: Anakao and Nosy Ve
+title: 'Anakao and Nosy Ve: beach, Vezo fishermen and seabirds'
+description: 'Practical guide to Anakao: Vezo fishing village, beach, the islet of Nosy Ve and its seabirds, access by boat from Tuléar.'
 favourite: false
-photo_note: "Real photo to come: Vezo dugouts at Anakao"
+photo_note: 'Real photo to come: Vezo dugouts at Anakao'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The South"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Anakao at the best price"
-verdict: "A Vezo fishing village about 50 km south of Tuléar, reached by boat. The beach is long and calm, and the islet of Nosy Ve opposite has seabird colonies. More isolated than Ifaty, Anakao suits those who want to end the RN7 in peace. The village lives from fishing, to the rhythm of the Vezo sailing canoes. Hotels are spread along the beach, mostly without luxury. Anakao suits those who want to end the RN7 in peace, far from the road."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Anakao at the best price
+verdict: A Vezo fishing village about 50 km south of Tulear, reached by boat. The beach is long and calm, and the islet of Nosy Ve, just offshore, has colonies of seabirds. The village lives from fishing, to the rhythm of the Vezo sailing pirogues. More isolated than Ifaty, Anakao suits those who want to end the RN7 somewhere quiet. The hotels, mostly simple, line the beach.
 likes:
-- "The outrigger dugouts of the Vezo fishermen"
-- "Nosy Ve and its birds, including the tropicbird"
+- The outrigger dugouts of the Vezo fishermen
+- Nosy Ve and its birds, including the tropicbird
 dislikes:
-- "Access depends on the sea"
-- "Little choice beyond the hotels"
+- Access depends on the sea
+- Little choice beyond the hotels
 sights:
-- name: "Nosy Ve"
+- name: Nosy Ve
   must: true
-  text: "A flat islet opposite the village, with tropicbird colonies and a reef for snorkelling."
-- name: "The Vezo village"
-  text: "Fishermen set off in sailing dugouts at dawn and come back around midday."
-- name: "Nosy Satrana"
-  text: "A peninsula to the south with a reef and good snorkelling."
+  text: A flat islet opposite the village, with tropicbird colonies and a reef for snorkelling.
+- name: The Vezo village
+  text: Fishermen set off in sailing dugouts at dawn and come back around midday.
+- name: Nosy Satrana
+  text: A peninsula to the south with a reef and good snorkelling.
 tips:
-- kind: "bonplan"
-  text: "Leave Tuléar in the morning: the sea is calmer and the crossing more pleasant."
-- kind: "avoid"
-  text: "Coming by track from Tuléar: it is long and bad, and the boat is faster."
+- kind: bonplan
+  text: 'Leave Tuléar in the morning: the sea is calmer and the crossing more pleasant.'
+- kind: avoid
+  text: 'Coming by track from Tuléar: it is long and bad, and the boat is faster.'
 getting_there:
-- how: "From Tuléar"
-  text: "by boat, about 1 hour depending on the sea. Hotels arrange the transfer."
-- how: "From Isalo"
-  text: "on the RN7 to Tuléar, then the boat."
+- how: From Tuléar
+  text: by boat, about 1 hour depending on the sea. Hotels arrange the transfer.
+- how: From Isalo
+  text: on the RN7 to Tuléar, then the boat.
 facts:
-- label: "How long to stay"
-  value: "2 to 3 nights"
-- label: "Best time"
-  value: "April to November"
-- label: "Access"
-  value: "In practice by boat only"
+- label: How long to stay
+  value: 2 to 3 nights
+- label: Best time
+  value: April to November
+- label: Access
+  value: In practice by boat only
 related:
-- "destinations/tulear-ifaty"
-- "destinations/isalo"
+- destinations/tulear-ifaty
+- destinations/isalo
 faq:
-- q: "Anakao or Ifaty?"
-  a: "Ifaty is reached by car and has more hotels. Anakao, by boat, is quieter and more isolated."
-- q: "Do you need a permit for Nosy Ve?"
-  a: "A small access fee is charged. Your hotel or boatman takes care of it."
+- q: Anakao or Ifaty?
+  a: Ifaty is reached by car and has more hotels. Anakao, by boat, is quieter and more isolated.
+- q: Do you need a permit for Nosy Ve?
+  a: A small access fee is charged. Your hotel or boatman takes care of it.
 sources:
-- name: "Audley Travel: Anakao"
-  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
-- name: "Road Trip Africa: Tuléar, Ifaty (distances)"
-  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"
+- name: 'Audley Travel: Anakao'
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao
+- name: 'Road Trip Africa: Tuléar, Ifaty (distances)'
+  url: https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/

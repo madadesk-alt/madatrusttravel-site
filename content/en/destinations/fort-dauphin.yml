@@ -1,63 +1,63 @@
-template: "destination"
-name: "Fort-Dauphin"
-title: "Fort-Dauphin (Taolagnaro): Lokaro, Nahampoana, Berenty"
-description: "Practical guide to Fort-Dauphin: Lokaro Bay, Nahampoana and Berenty reserves, Andohahela park, flights from Antananarivo."
+template: destination
+name: Fort-Dauphin
+title: 'Fort-Dauphin (Taolagnaro): Lokaro, Nahampoana, Berenty'
+description: 'Practical guide to Fort-Dauphin: Lokaro Bay, Nahampoana and Berenty reserves, Andohahela park, flights from Antananarivo.'
 favourite: false
-photo_note: "Real photo to come: Lokaro Bay"
+photo_note: 'Real photo to come: Lokaro Bay'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The South"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Fort-Dauphin at the best price"
-verdict: "A south-eastern town between mountains and ocean, almost cut off from the rest of the island by bad roads. You arrive by plane. Around it you find wild beaches, rainforest and, further west, the ring-tailed lemurs and sifakas of Berenty. Plan at least three days on site, flights included, since flights do not run every day. Part of the Anosy region is under safety warnings: travel with an agency and check the advice before you go."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Fort-Dauphin at the best price
+verdict: 'A south-eastern town between mountains and ocean, almost cut off from the rest of the island by bad roads. You arrive by plane. Around it you find wild beaches, rainforest and, further west, the ring-tailed lemurs and sifakas of Berenty. Plan at least three days on site, flights included, since flights do not run every day. Part of the Anosy region is under safety warnings: travel with an agency and check the advice before you go.'
 likes:
-- "Lokaro Bay, by boat or 4x4"
-- "Berenty's ring-tailed lemurs and sifakas"
+- Lokaro Bay, by boat or 4x4
+- Berenty's ring-tailed lemurs and sifakas
 dislikes:
-- "Very bad roads to the rest of the country"
-- "Flights sometimes cancelled or rescheduled"
+- Very bad roads to the rest of the country
+- Flights sometimes cancelled or rescheduled
 sights:
-- name: "Lokaro Bay"
+- name: Lokaro Bay
   must: true
-  text: "Beaches, dunes and turquoise water north of town, reached by boat or 4x4. A full day, often with lunch on site."
-- name: "Nahampoana reserve"
-  text: "Close to town: lemurs, chameleons, tortoises and a botanical garden on easy trails."
-- name: "Berenty reserve"
+  text: Beaches, dunes and turquoise water north of town, reached by boat or 4x4. A full day, often with lunch on site.
+- name: Nahampoana reserve
+  text: 'Close to town: lemurs, chameleons, tortoises and a botanical garden on easy trails.'
+- name: Berenty reserve
   must: true
-  text: "Private reserve known for its ring-tailed lemurs and its sifakas that hop across the ground. It lies several hours west by dirt road: plan a night there."
-- name: "Andohahela park"
-  text: "40 km to the north-west, rainforest and spiny forest in the same park."
+  text: 'Private reserve known for its ring-tailed lemurs and its sifakas that hop across the ground. It lies several hours west by dirt road: plan a night there.'
+- name: Andohahela park
+  text: 40 km to the north-west, rainforest and spiny forest in the same park.
 tips:
-- kind: "bonplan"
-  text: "Keep a free day before your return flight in case it is rescheduled."
-- kind: "avoid"
-  text: "Planning to arrive by road from Tulear without a 4x4 or spare time."
+- kind: bonplan
+  text: Keep a free day before your return flight in case it is rescheduled.
+- kind: avoid
+  text: Planning to arrive by road from Tulear without a 4x4 or spare time.
 getting_there:
-- how: "By air"
-  text: "flights from Antananarivo, about 2 hours, and connections from Tulear."
-- how: "By road"
-  text: "the tracks to Tulear and the rest of the country are long and in poor condition."
+- how: By air
+  text: flights from Antananarivo, about 2 hours, and connections from Tulear.
+- how: By road
+  text: the tracks to Tulear and the rest of the country are long and in poor condition.
 facts:
-- label: "How long to stay"
-  value: "3 to 4 nights with Berenty"
-- label: "Best time"
-  value: "Outside the cyclone season (January to March)"
-- label: "Access"
-  value: "By plane"
+- label: How long to stay
+  value: 3 to 4 nights with Berenty
+- label: Best time
+  value: Outside the cyclone season (January to March)
+- label: Access
+  value: By plane
 related:
-- "destinations/tulear-ifaty"
-- "destinations/isalo"
+- destinations/tulear-ifaty
+- destinations/isalo
 faq:
-- q: "Can you visit Berenty in a day?"
-  a: "It is long. The track takes several hours each way. A night in the reserve gives you time to see the lemurs in the evening and morning."
-- q: "Can you combine Fort-Dauphin with the RN7?"
-  a: "Yes, by plane: for example the RN7 to Tulear, then a flight to Fort-Dauphin."
+- q: Can you visit Berenty in a day?
+  a: 'It is a long day: the track takes several hours each way. A night in the reserve gives you time to see the lemurs in the evening and the morning, when they are most active.'
+- q: Can you combine Fort-Dauphin with the RN7?
+  a: 'Yes, by plane: for example the RN7 to Tulear, then a flight to Fort-Dauphin.'
 sources:
-- name: "Madagascar Airlines: Taolagnaro (flights, Berenty, Nahampoana)"
-  url: "https://madagascarairlines.com/en/our-destinations/discover-our-madagascar-destinations/taolagnaro-fort-dauphin"
-- name: "Wikipedia: Fort-Dauphin (Andohahela 40 km away)"
-  url: "https://en.wikipedia.org/wiki/Tolanaro"
+- name: 'Madagascar Airlines: Taolagnaro (flights, Berenty, Nahampoana)'
+  url: https://madagascarairlines.com/en/our-destinations/discover-our-madagascar-destinations/taolagnaro-fort-dauphin
+- name: 'Wikipedia: Fort-Dauphin (Andohahela 40 km away)'
+  url: https://en.wikipedia.org/wiki/Tolanaro

@@ -1,64 +1,57 @@
 template: destination
-name: "Andasibe"
-title: "Andasibe-Mantadia: the indri and the rainforest | MadaTrust"
-description: "Practical guide to Andasibe: seeing the indri, night walks, Mantadia National Park, a few hours' drive from Antananarivo."
+name: Andasibe
+title: 'Andasibe-Mantadia: the indri and the rainforest | MadaTrust'
+description: 'Practical guide to Andasibe: seeing the indri, night walks, Mantadia National Park, a few hours'' drive from Antananarivo.'
 favourite: false
-photo_note: "Real photo to come: indri in the canopy"
+photo_note: 'Real photo to come: indri in the canopy'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinations"
-    page: destinations
-  - name: "The East"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Andasibe at the best price"
-
-verdict: "The most accessible rainforest from the capital. People come for the indri, the largest of the lemurs, whose song echoes through the forest in the morning. An ideal stop at the start or end of a trip. Two nights give you time for Analamazaotra one morning, Mantadia for a full day and a night walk. The park lies about 150 km from Tana on the RN2, three to four hours by road. Bring a jacket: it rains often and nights are cool."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The East
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Andasibe at the best price
+verdict: 'The most accessible rainforest from the capital. People come for the indri, the largest lemur, whose song fills the forest in the morning. It often goes at the start or end of a trip. Two nights give you time for Analamazaotra one morning, Mantadia for a day and a night walk. The park is about 150 km from Tana on the RN2, three to four hours by road. Bring a jacket: it rains often and the nights are cool.'
 likes:
-  - "The indri's song in the early morning"
-  - "Night walks looking for chameleons"
-  - "Being close to Tana"
+- The indri's song in the early morning
+- Night walks looking for chameleons
+- Being close to Tana
 dislikes:
-  - "Rain, possible all year round"
-  - "Trails at Analamazaotra that can get very busy in high season"
-
+- Rain, possible all year round
+- Trails at Analamazaotra that can get very busy in high season
 sights:
-  - name: "Analamazaotra Reserve"
-    must: true
-    text: "The most visited part of the park, with indri families used to people."
-  - name: "Mantadia National Park"
-    text: "Further north, wilder and less visited."
-  - name: "Night walk"
-    must: true
-    text: "Chameleons, frogs and small nocturnal lemurs, with a local guide. Night walks are not allowed inside the national park: they take place in the neighbouring community reserves (Mitsinjo, VOIMMA), in some private reserves or along the road."
-
+- name: Analamazaotra Reserve
+  must: true
+  text: The most visited part of the park, with indri families used to people.
+- name: Mantadia National Park
+  text: Further north, wilder and less visited.
+- name: Night walk
+  must: true
+  text: 'Chameleons, frogs and small nocturnal lemurs, with a local guide. Night walks are not allowed inside the national park: they take place in the neighbouring community reserves (Mitsinjo, VOIMMA), in some private reserves or along the road.'
 tips:
-  - kind: bonplan
-    text: "Start your visit early in the morning: that's when the indris sing."
-  - kind: avoid
-    text: "Coming without a rain jacket or closed shoes: the trails can be muddy."
-
+- kind: bonplan
+  text: 'Start your visit early in the morning: that''s when the indris sing.'
+- kind: avoid
+  text: 'Coming without a rain jacket or closed shoes: the trails can be muddy.'
 getting_there:
-  - how: "From Tana"
-    text: "along national road 2, heading east. About 150 km and 3.5 to 4 hours' drive depending on traffic."
-
+- how: From Tana
+  text: along national road 2, heading east. About 150 km and 3.5 to 4 hours' drive depending on traffic.
 facts:
-  - label: "How long to stay"
-    value: "1 to 2 nights"
-  - label: "Best time"
-    value: "All year; less rain from September to November"
-  - label: "Guide"
-    value: "Compulsory in the park"
-  - label: "Budget"
-    value: "Indicative range: about $65 to $130 per day per person on the ground, for two, excluding flights"
-
+- label: How long to stay
+  value: 1 to 2 nights
+- label: Best time
+  value: All year; less rain from September to November
+- label: Guide
+  value: Compulsory in the park
+- label: Budget
+  value: 'Indicative range: about $65 to $130 per day per person on the ground, for two, excluding flights'
 related:
-  - destinations/sainte-marie
-  - preparer/meilleure-saison
-
+- destinations/sainte-marie
+- preparer/meilleure-saison
 faq:
-  - q: "Am I sure to see the indri in Andasibe?"
-    a: "Your chances are very good with a local guide, as several families are used to visitors. Nothing is ever guaranteed with wild animals."
-  - q: "Can I visit Andasibe as a day trip from Tana?"
-    a: "It's possible but tiring. A night there lets you see the forest at dawn and go on a night walk."
+- q: Am I sure to see the indri in Andasibe?
+  a: Your chances are very good with a local guide, as several families are used to visitors. Nothing is ever guaranteed with wild animals.
+- q: Can I visit Andasibe as a day trip from Tana?
+  a: It's possible but tiring. A night there lets you see the forest at dawn and go on a night walk.

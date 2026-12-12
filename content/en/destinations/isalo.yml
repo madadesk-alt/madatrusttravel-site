@@ -1,68 +1,61 @@
 template: destination
-name: "Isalo"
-title: "Isalo National Park: hikes, natural pools, lemurs | MadaTrust"
-description: "Practical guide to Isalo: canyons, natural pools, lemurs, hiking, when to go and how to get there along the RN7."
+name: Isalo
+title: 'Isalo National Park: hikes, natural pools, lemurs | MadaTrust'
+description: 'Practical guide to Isalo: canyons, natural pools, lemurs, hiking, when to go and how to get there along the RN7.'
 favourite: true
-photo_note: "Real photo to come: natural pool or the Isalo Window"
+photo_note: 'Real photo to come: natural pool or the Isalo Window'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinations"
-    page: destinations
-  - name: "The South"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Isalo at the best price"
-
-verdict: "A sandstone massif carved into canyons, cliffs and oases, on the road south. You walk between natural pools and gallery forests where ring-tailed lemurs live. One of the finest stops on the RN7. Two nights give you time for the natural pool, the Canyon des Makis and a sunset at the Window. It gets very hot at midday, so start walking early. Ranohira, at the park entrance, has the hotels and the guides' office."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Isalo at the best price
+verdict: A sandstone massif cut by canyons, cliffs and oases, on the RN7 between Fianarantsoa and Tulear. You walk between natural pools and gallery forests where ring-tailed lemurs live. Two nights are enough for the natural pool, the Canyon des Makis and the sunset at the Window. The midday heat is fierce, so set off early. The hotels and the guides' office are in Ranohira, at the park entrance.
 likes:
-  - "Swimming in the natural pools"
-  - "The ring-tailed lemurs in the canyon"
-  - "Sunset at the Isalo Window"
+- Swimming in the natural pools
+- The ring-tailed lemurs in the canyon
+- Sunset at the Isalo Window
 dislikes:
-  - "The heat from December to February"
-  - "Little shade on the plateau between canyons"
-
+- The heat from December to February
+- Little shade on the plateau between canyons
 sights:
-  - name: "The natural pool"
-    must: true
-    text: "A clear pool below a waterfall, at the end of a beautiful hike."
-  - name: "Canyon des Makis"
-    must: true
-    text: "A shaded gorge where you often meet ring-tailed lemurs."
-  - name: "Blue and Black Pools"
-    text: "Two pools one after the other, framed by cliffs."
-  - name: "The Isalo Window"
-    text: "A rock arch famous for its sunsets."
-
+- name: The natural pool
+  must: true
+  text: A clear pool at the foot of a waterfall, at the end of the park's best-known hike.
+- name: Canyon des Makis
+  must: true
+  text: A shaded gorge where you often meet ring-tailed lemurs.
+- name: Blue and Black Pools
+  text: Two pools one after the other, at the foot of the cliffs.
+- name: The Isalo Window
+  text: A rock arch where people come to watch the sunset.
 tips:
-  - kind: bonplan
-    text: "Start hiking early in the morning: it is cooler and the animals are more active."
-  - kind: avoid
-    text: "Underestimating water and sun: carry at least two litres per person on a hike."
-
+- kind: bonplan
+  text: 'Start hiking early in the morning: it is cooler and the animals are more active.'
+- kind: avoid
+  text: 'Underestimating water and sun: carry at least two litres per person on a hike.'
 getting_there:
-  - how: "Along the RN7"
-    text: "Isalo is a stop on the RN7 between Fianarantsoa and Tuléar. The village of Ranohira is the gateway to the park. Ranohira is about 285 km from Fianarantsoa, 5 to 6 hours by road."
-  - how: "From Tuléar"
-    text: "the nearest airport is Tuléar, linked to Tana by domestic flights. Then allow about 240 km and 5 to 6 hours by road to Ranohira; the stretch near Tuléar is in poor condition."
-
+- how: Along the RN7
+  text: Isalo is a stop on the RN7 between Fianarantsoa and Tuléar. The village of Ranohira is the gateway to the park. Ranohira is about 285 km from Fianarantsoa, 5 to 6 hours by road.
+- how: From Tuléar
+  text: the nearest airport is Tuléar, linked to Tana by domestic flights. Then allow about 240 km and 5 to 6 hours by road to Ranohira; the stretch near Tuléar is in poor condition.
 facts:
-  - label: "How long to stay"
-    value: "2 to 3 days"
-  - label: "Best time"
-    value: "April to June, September-October"
-  - label: "Guide"
-    value: "Compulsory in the park"
-  - label: "Budget"
-    value: "Indicative range: about $65 to $130 per day per person on the ground, for two, excluding flights"
-
+- label: How long to stay
+  value: 2 to 3 days
+- label: Best time
+  value: April to June, September-October
+- label: Guide
+  value: Compulsory in the park
+- label: Budget
+  value: 'Indicative range: about $65 to $130 per day per person on the ground, for two, excluding flights'
 related:
-  - preparer/meilleure-saison
-  - destinations/andasibe
-
+- preparer/meilleure-saison
+- destinations/andasibe
 faq:
-  - q: "Which hike should I do in Isalo?"
-    a: "The loop to the natural pool is the best known. Your guide will adapt the route to your level and the time you have."
-  - q: "Can I swim in Isalo?"
-    a: "Yes, in the natural pools, following your guide's instructions."
+- q: Which hike should I do in Isalo?
+  a: The loop to the natural pool is the best known, with a clear pool at the foot of a waterfall. The Canyon des Makis and the blue and black pools are easy to add. Your guide adjusts the route to your level and the time you have.
+- q: Can I swim in Isalo?
+  a: Yes, in the natural pools, following the guide's instructions. Pack a swimsuit.

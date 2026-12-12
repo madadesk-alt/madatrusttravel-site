@@ -1,66 +1,66 @@
-template: "destination"
-name: "Tulear and Ifaty"
-title: "Tulear and Ifaty: spiny forest, lagoon and Anakao | MadaTrust"
-description: "Practical guide to Tulear and Ifaty: Reniala spiny forest, lagoon, diving, trip to Anakao and Nosy Ve, at the end of the RN7."
+template: destination
+name: Tulear and Ifaty
+title: 'Tulear and Ifaty: spiny forest, lagoon and Anakao | MadaTrust'
+description: 'Practical guide to Tulear and Ifaty: Reniala spiny forest, lagoon, diving, trip to Anakao and Nosy Ve, at the end of the RN7.'
 favourite: false
-photo_note: "Real photo to come: baobabs in the Reniala spiny forest"
+photo_note: 'Real photo to come: baobabs in the Reniala spiny forest'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinations"
-  page: "destinations"
-- name: "The South"
-verified_on: "[DATE]"
-verified_by: "[NAME / AGENCY]"
-quote_title: "Tulear and Ifaty at the best price"
-verdict: "The RN7 ends in Tulear, on the Mozambique Channel. Most travellers head on to Ifaty, half an hour north, for the beach, the lagoon and the spiny forest. You end an RN7 trip here, in the sun. Two or three nights in Ifaty are enough for the lagoon and the Reniala forest. For more quiet, carry on by boat to Anakao. Tuléar itself is mostly a stopover, with its airport and flights to Tana."
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The South
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Tulear and Ifaty at the best price
+verdict: The RN7 ends in Tulear, on the Mozambique Channel. Most travellers head straight to Ifaty, half an hour north, for the beach, the lagoon and the spiny forest. Two to three nights there are enough for the lagoon and Reniala forest. For more peace and quiet, carry on by boat to Anakao. Tulear itself is mainly a stopover, with its airport and flights to Tana.
 likes:
-- "The baobabs and spiny plants of Reniala"
-- "Snorkelling in the lagoon"
-- "A dry climate"
+- The baobabs and spiny plants of Reniala
+- Snorkelling in the lagoon
+- A dry climate
 dislikes:
-- "Tulear itself, not pleasant to visit"
-- "A threatened spiny forest, reduced to a few plots"
+- Tulear itself, not pleasant to visit
+- A threatened spiny forest, reduced to a few plots
 sights:
-- name: "Reniala reserve"
+- name: Reniala reserve
   must: true
-  text: "Protected spiny forest near Ifaty, with very old baobabs. Two trails, of about one hour and nearly two hours. Early in the morning you see rare birds."
-- name: "Ifaty lagoon"
-  text: "Reef close to the beach, snorkelling, diving and dugout trips with Vezo fishermen."
-- name: "Anakao and Nosy Ve"
+  text: Protected spiny forest near Ifaty, with very old baobabs. Two trails, of about one hour and nearly two hours. Early in the morning you see rare birds.
+- name: Ifaty lagoon
+  text: Reef close to the beach, snorkelling, diving and dugout trips with Vezo fishermen.
+- name: Anakao and Nosy Ve
   must: true
-  text: "Vezo fishing village about 50 km south of Tulear, reached by boat. Opposite, the islet of Nosy Ve is home to seabird colonies."
+  text: Vezo fishing village about 50 km south of Tulear, reached by boat. Opposite, the islet of Nosy Ve is home to seabird colonies.
 tips:
-- kind: "bonplan"
-  text: "Visit Reniala at sunrise, when it is cool and the birds are active."
-- kind: "avoid"
-  text: "Planning Anakao by road: the track is bad and the boat is faster."
+- kind: bonplan
+  text: Visit Reniala at sunrise, when it is cool and the birds are active.
+- kind: avoid
+  text: 'Planning Anakao by road: the track is bad and the boat is faster.'
 getting_there:
-- how: "From Isalo"
-  text: "south on the RN7, about 240 km and 5 to 6 hours to Tulear."
-- how: "From Tulear to Ifaty"
-  text: "27 km of paved road north, half an hour."
-- how: "By air"
-  text: "flights from Antananarivo to Tulear."
+- how: From Isalo
+  text: south on the RN7, about 240 km and 5 to 6 hours to Tulear.
+- how: From Tulear to Ifaty
+  text: 27 km of paved road north, half an hour.
+- how: By air
+  text: flights from Antananarivo to Tulear.
 facts:
-- label: "How long to stay"
-  value: "2 to 3 nights"
-- label: "Best time"
-  value: "April to November; dry climate all year"
-- label: "Who it suits"
-  value: "End of an RN7 trip, beach and nature"
+- label: How long to stay
+  value: 2 to 3 nights
+- label: Best time
+  value: April to November; dry climate all year
+- label: Who it suits
+  value: End of an RN7 trip, beach and nature
 related:
-- "destinations/isalo"
-- "itineraires/10-jours"
+- destinations/isalo
+- itineraires/10-jours
 faq:
-- q: "Ifaty or Anakao?"
-  a: "Ifaty is reached by car and has more hotels. Anakao, reached by boat, is quieter and more isolated."
-- q: "How long does Reniala take?"
-  a: "One to two hours depending on the trail, with a reserve guide."
+- q: Ifaty or Anakao?
+  a: Ifaty is reached by car and has more hotels. Anakao, reached by boat, is quieter and more isolated.
+- q: How long does Reniala take?
+  a: One to two hours depending on the trail, with a reserve guide. At daybreak it is cool and the rare birds are most active. The spiny forest also has some very old baobabs.
 sources:
-- name: "Lonely Planet: Reniala Nature Reserve (trails)"
-  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404"
-- name: "Audley Travel: Anakao"
-  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
-- name: "Road Trip Africa: Tulear, Ifaty (distances)"
-  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"
+- name: 'Lonely Planet: Reniala Nature Reserve (trails)'
+  url: https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404
+- name: 'Audley Travel: Anakao'
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao
+- name: 'Road Trip Africa: Tulear, Ifaty (distances)'
+  url: https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/
