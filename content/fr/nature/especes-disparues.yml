@@ -1,74 +1,69 @@
 template: article
-name: "Espèces disparues"
-title: "Les géants disparus de Madagascar : aepyornis, hippopotames nains et lémuriens géants"
-description: "Il y a mille ans, Madagascar abritait l'oiseau le plus lourd de l'histoire, des hippopotames nains et des lémuriens de la taille d'un gorille. Qui étaient ces géants, pourquoi ils ont disparu et où voir leurs restes."
-kicker: "Faune et flore"
+name: Espèces disparues
+title: 'Les géants disparus de Madagascar : aepyornis, hippopotames nains et lémuriens géants'
+description: Il y a mille ans, Madagascar abritait l'oiseau le plus lourd de l'histoire, des hippopotames nains et des lémuriens de la taille d'un gorille. Qui étaient ces géants, pourquoi ils ont disparu et où voir leurs restes.
+kicker: Faune et flore
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Faune et flore"
-intro: "Il y a un peu plus de mille ans, on croisait encore à Madagascar des oiseaux de trois mètres, des hippopotames à peine plus hauts qu'un zébu et des lémuriens aussi lourds qu'un gorille. Les scientifiques appellent cette faune la mégafaune subfossile, parce que ses os n'ont pas eu le temps de se fossiliser. Les premiers habitants de l'île l'ont côtoyée pendant des siècles. Dans le Sud et l'Ouest, des récits gardent le souvenir de l'hippopotame, appelé lalomena."
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Faune et flore
+intro: Il y a un peu plus de mille ans, on croisait encore à Madagascar des oiseaux de trois mètres, des hippopotames à peine plus hauts qu'un zébu et des lémuriens aussi lourds qu'un gorille. Les scientifiques appellent cette faune la mégafaune subfossile, parce que ses os n'ont pas eu le temps de se fossiliser. Les premiers habitants de l'île l'ont côtoyée pendant des siècles. Dans le Sud et l'Ouest, des récits gardent le souvenir de l'hippopotame, appelé lalomena.
+facts_title: L'essentiel
 facts:
-  - label: "Disparition"
-    value: "La plupart entre 800 et 1200 de notre ère, selon les datations"
-  - label: "Les plus connus"
-    value: "Aepyornis, hippopotames nains, au moins dix-sept espèces de lémuriens géants"
-  - label: "Causes"
-    value: "Chasse, recul des forêts, élevage et changements du climat, à des degrés encore discutés"
-  - label: "Où voir des restes"
-    value: "Musée du parc de Tsimbazaza, à Tana"
-  - label: "À savoir"
-    value: "Sortir des fossiles ou des coquilles d'œuf du pays est interdit sans autorisation"
-
+- label: Disparition
+  value: La plupart entre 800 et 1200 de notre ère, selon les datations
+- label: Les plus connus
+  value: Aepyornis, hippopotames nains, au moins dix-sept espèces de lémuriens géants
+- label: Causes
+  value: Chasse, recul des forêts, élevage et changements du climat, à des degrés encore discutés
+- label: Où voir des restes
+  value: Musée du parc de Tsimbazaza, à Tana
+- label: À savoir
+  value: Sortir des fossiles ou des coquilles d'œuf du pays est interdit sans autorisation
 sections:
-  - heading: "L'aepyornis, l'oiseau-éléphant"
-    paragraphs:
-      - "L'aepyornis ne volait pas. Il mesurait environ trois mètres et pesait autour de 400 kilos, ce qui en fait sans doute l'oiseau le plus lourd ayant jamais existé. Ses œufs pouvaient peser une dizaine de kilos, soit le volume d'environ 160 œufs de poule. On l'a souvent rapproché du roc, l'oiseau géant des contes arabes."
-      - "Des os d'aepyornis portant des traces de découpe, datés de plus de 10 500 ans, montrent que des humains le chassaient ou le dépeçaient déjà. L'espèce a pourtant survécu longtemps à côté d'eux, et elle s'est éteinte il y a environ mille ans. On trouve encore des fragments de coquille d'œuf dans le sable du Sud, autour de Tuléar et de Fort-Dauphin."
-  - heading: "Les hippopotames nains, ou lalomena"
-    paragraphs:
-      - "Deux espèces d'hippopotames vivaient sur l'île. Elles mesuraient environ un mètre au garrot, bien moins que l'hippopotame africain. L'une passait sa vie dans l'eau, l'autre se déplaçait davantage sur la terre ferme. Des os découpés, datés d'il y a plus de 4 000 ans, montrent qu'on les chassait aussi."
-      - "Leurs derniers restes datés ont environ mille ans. Mais des villageois du Sud et de l'Ouest ont décrit, jusqu'au siècle dernier, un animal qui grogne la nuit près des rivières et qu'ils appellent lalomena ou kilopilopitsofy. Aucun os récent ne prouve qu'il ait survécu aussi tard, et les chercheurs restent prudents."
-  - heading: "Les lémuriens géants"
-    paragraphs:
-      - "Au moins dix-sept espèces de lémuriens ont disparu, et toutes étaient plus grandes que les lémuriens actuels. Archaeoindris, le plus grand, avait la taille d'un gorille mâle. Les lémuriens paresseux, comme Palaeopropithecus, se suspendaient aux branches à la manière des paresseux d'Amérique. Les lémuriens koalas, ou Megaladapis, pesaient jusqu'à 85 kilos."
-      - "Un cousin géant de l'aye-aye, Daubentonia robusta, a lui aussi disparu. Le fait que ces grands lémuriens aient vécu au sol ou lentement dans les arbres les rendait sans doute plus faciles à chasser que les petites espèces agiles qui ont survécu."
-  - heading: "Pourquoi ont-ils disparu ?"
-    paragraphs:
-      - "Les datations montrent que ces animaux ont vécu avec les humains pendant au moins un millénaire, parfois davantage. Leur disparition n'a donc pas été brutale. La plupart des dernières dates tombent entre 800 et 1200 de notre ère, une période où l'élevage du zébu s'étend et où les paysages changent."
-      - "Les chercheurs y voient plusieurs causes mêlées : la chasse, les feux et le recul des forêts, la concurrence avec le bétail, et une période plus sèche. Leur poids respectif fait encore débat. Les mêmes pressions pèsent aujourd'hui sur la faune vivante."
-  - heading: "Où voir leurs restes"
-    paragraphs:
-      - "À Tana, le musée du parc botanique et zoologique de Tsimbazaza présente des squelettes subfossiles, dont celui d'un aepyornis, et des œufs. Certains hôtels et boutiques du Sud exposent aussi des œufs reconstitués."
-      - "Sur les plages du Sud, on vous proposera peut-être des morceaux de coquille, voire des œufs entiers. Ne les achetez pas : ces vestiges sont protégés, et les sortir du pays sans autorisation est interdit. Les douanes les saisissent, et leur commerce alimente le pillage des sites."
-
+- heading: L'aepyornis, l'oiseau-éléphant
+  paragraphs:
+  - L'aepyornis ne volait pas. Il mesurait environ trois mètres et pesait autour de 400 kilos, ce qui en fait sans doute l'oiseau le plus lourd ayant jamais existé. Ses œufs pouvaient peser une dizaine de kilos, soit le volume d'environ 160 œufs de poule. On l'a souvent rapproché du roc, l'oiseau géant des contes arabes.
+  - Des os d'aepyornis portant des traces de découpe, datés de plus de 10 500 ans, montrent que des humains le chassaient ou le dépeçaient déjà. L'espèce a pourtant survécu longtemps à côté d'eux, et elle s'est éteinte il y a environ mille ans. On trouve encore des fragments de coquille d'œuf dans le sable du Sud, autour de Tuléar et de Fort-Dauphin.
+- heading: Les hippopotames nains, ou lalomena
+  paragraphs:
+  - Deux espèces d'hippopotames vivaient sur l'île. Elles mesuraient environ un mètre au garrot, bien moins que l'hippopotame africain. L'une passait sa vie dans l'eau, l'autre se déplaçait davantage sur la terre ferme. Des os découpés, datés d'il y a plus de 4 000 ans, montrent qu'on les chassait aussi.
+  - Leurs derniers restes datés ont environ mille ans. Mais des villageois du Sud et de l'Ouest ont décrit, jusqu'au siècle dernier, un animal qui grogne la nuit près des rivières et qu'ils appellent lalomena ou kilopilopitsofy. Aucun os récent ne prouve qu'il ait survécu aussi tard, et les chercheurs restent prudents.
+- heading: Les lémuriens géants
+  paragraphs:
+  - Au moins dix-sept espèces de lémuriens ont disparu, et toutes étaient plus grandes que les lémuriens actuels. Archaeoindris, le plus grand, avait la taille d'un gorille mâle. Les lémuriens paresseux, comme Palaeopropithecus, se suspendaient aux branches à la manière des paresseux d'Amérique. Les lémuriens koalas, ou Megaladapis, pesaient jusqu'à 85 kilos.
+  - Un cousin géant de l'aye-aye, Daubentonia robusta, a lui aussi disparu. Le fait que ces grands lémuriens aient vécu au sol ou lentement dans les arbres les rendait sans doute plus faciles à chasser que les petites espèces agiles qui ont survécu.
+- heading: Pourquoi ont-ils disparu ?
+  paragraphs:
+  - Les datations montrent que ces animaux ont vécu avec les humains pendant au moins un millénaire, parfois davantage. Leur disparition n'a donc pas été brutale. La plupart des dernières dates tombent entre 800 et 1200 de notre ère, une période où l'élevage du zébu s'étend et où les paysages changent.
+  - 'Les chercheurs y voient plusieurs causes mêlées : la chasse, les feux et le recul des forêts, la concurrence avec le bétail, et une période plus sèche. Leur poids respectif fait encore débat. Les mêmes pressions pèsent aujourd''hui sur la faune vivante.'
+- heading: Où voir leurs restes
+  paragraphs:
+  - À Tana, le musée du parc botanique et zoologique de Tsimbazaza présente des squelettes subfossiles, dont celui d'un aepyornis, et des œufs. Certains hôtels et boutiques du Sud exposent aussi des œufs reconstitués.
+  - 'Sur les plages du Sud, on vous proposera peut-être des morceaux de coquille, voire des œufs entiers. Ne les achetez pas : ces vestiges sont protégés, et les sortir du pays sans autorisation est interdit. Les douanes les saisissent, et leur commerce alimente le pillage des sites.'
 tips:
-  - kind: bonplan
-    text: "Combinez la visite du musée de Tsimbazaza avec le parc zoologique voisin : vous y verrez des lémuriens vivants à quelques mètres des squelettes de leurs cousins géants."
-  - kind: avoid
-    text: "Acheter un fragment d'œuf d'aepyornis comme souvenir, même petit et même présenté comme « autorisé ». Vous risquez la saisie à l'aéroport et une amende."
-
+- kind: bonplan
+  text: 'Combinez la visite du musée de Tsimbazaza avec le parc zoologique voisin : vous y verrez des lémuriens vivants à quelques mètres des squelettes de leurs cousins géants.'
+- kind: avoid
+  text: Acheter un fragment d'œuf d'aepyornis comme souvenir, même petit et même présenté comme « autorisé ». Vous risquez la saisie à l'aéroport et une amende.
 faq:
-  - q: "L'aepyornis était-il vraiment le plus gros oiseau du monde ?"
-    a: "C'est l'oiseau le plus lourd connu : environ trois mètres de haut et autour de 400 kilos. Ses œufs pouvaient peser une dizaine de kilos. Certains moas de Nouvelle-Zélande étaient plus hauts, mais plus légers."
-  - q: "Que veut dire lalomena ?"
-    a: "C'est un des noms malgaches donnés à l'hippopotame dans les récits du Sud et de l'Ouest. Les hippopotames nains de Madagascar ont disparu il y a environ mille ans, même si des villageois ont décrit des animaux semblables jusqu'au XXe siècle."
-  - q: "Quand ces animaux ont-ils disparu ?"
-    a: "La plupart des dernières datations se situent entre 800 et 1200 de notre ère. Ils ont donc vécu au moins un millénaire à côté des premiers habitants de l'île."
-  - q: "Peut-on rapporter un morceau d'œuf d'aepyornis ?"
-    a: "Non. Ces vestiges sont protégés et leur sortie du territoire est interdite sans autorisation officielle. Les douanes les saisissent régulièrement."
-
+- q: L'aepyornis était-il vraiment le plus gros oiseau du monde ?
+  a: 'C''est l''oiseau le plus lourd connu : environ trois mètres de haut et autour de 400 kilos. Ses œufs pouvaient peser une dizaine de kilos. Certains moas de Nouvelle-Zélande étaient plus hauts, mais plus légers.'
+- q: Que veut dire lalomena ?
+  a: C'est un des noms malgaches donnés à l'hippopotame dans les récits du Sud et de l'Ouest. Les hippopotames nains de Madagascar ont disparu il y a environ mille ans, même si des villageois ont décrit des animaux semblables jusqu'au XXe siècle.
+- q: Quand ces animaux ont-ils disparu ?
+  a: La plupart des dernières datations se situent entre 800 et 1200 de notre ère. Ils ont donc vécu au moins un millénaire à côté des premiers habitants de l'île.
+- q: Peut-on rapporter un morceau d'œuf d'aepyornis ?
+  a: Non. Ces vestiges sont protégés, leur sortie du territoire est interdite sans autorisation officielle, et les douanes les saisissent régulièrement.
 sources:
-  - name: "Hansford et al., « Early Holocene human presence in Madagascar evidenced by exploitation of avian megafauna », Science Advances, 2018"
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541"
-  - name: "Crowley, « A refined chronology of prehistoric Madagascar and the demise of the megafauna », Quaternary Science Reviews, 2010"
-    url: "https://core.ac.uk/download/357589386.pdf"
-
+- name: Hansford et al., « Early Holocene human presence in Madagascar evidenced by exploitation of avian megafauna », Science Advances, 2018
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541
+- name: Crowley, « A refined chronology of prehistoric Madagascar and the demise of the megafauna », Quaternary Science Reviews, 2010
+  url: https://core.ac.uk/download/357589386.pdf
 related:
-  - nature/lemuriens
-  - nature/tortues
-  - nature/aye-aye
-  - destinations/antananarivo
-  - destinations/tulear-ifaty
-  - culture/zebu
+- nature/lemuriens
+- nature/tortues
+- nature/aye-aye
+- destinations/antananarivo
+- destinations/tulear-ifaty
+- culture/zebu

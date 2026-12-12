@@ -1,72 +1,67 @@
 template: article
-name: "Épices"
-title: "Les épices de Madagascar : girofle, poivre sauvage, cannelle et baies roses"
-description: "Madagascar est le premier exportateur mondial de clous de girofle et produit un poivre sauvage rare, le voatsiperifery. Les épices, leurs régions, et comment les acheter et les rapporter."
-kicker: "Faune et flore"
+name: Épices
+title: 'Les épices de Madagascar : girofle, poivre sauvage, cannelle et baies roses'
+description: Madagascar est le premier exportateur mondial de clous de girofle et produit un poivre sauvage rare, le voatsiperifery. Les épices, leurs régions, et comment les acheter et les rapporter.
+kicker: Faune et flore
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Faune et flore"
-intro: "Madagascar ne produit pas que de la vanille. Le long de la côte Est, les clous de girofle sèchent sur des nattes devant les maisons, et leur odeur flotte sur les villages. Dans les forêts, des cueilleurs récoltent un poivre sauvage à queue, le voatsiperifery. Sur les marchés, on trouve aussi cannelle, poivre noir, gingembre et baies roses."
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Faune et flore
+intro: Madagascar ne produit pas que de la vanille. Le long de la côte Est, les clous de girofle sèchent sur des nattes devant les maisons, et leur odeur flotte sur les villages. Dans les forêts, des cueilleurs récoltent un poivre sauvage à queue, le voatsiperifery. Sur les marchés, on trouve aussi cannelle, poivre noir, gingembre et baies roses.
+facts_title: L'essentiel
 facts:
-  - label: "Girofle"
-    value: "Madagascar est le premier exportateur mondial de clous de girofle"
-  - label: "Poivre sauvage"
-    value: "Le voatsiperifery, cueilli en forêt"
-  - label: "Autres épices"
-    value: "Vanille, poivre noir, cannelle, gingembre, baies roses, curcuma"
-  - label: "Régions"
-    value: "Côte Est pour le girofle, Nord-Est (Sava) pour la vanille"
-  - label: "Où acheter"
-    value: "Marchés locaux, coopératives, boutiques de Tana"
-
+- label: Girofle
+  value: Madagascar est le premier exportateur mondial de clous de girofle
+- label: Poivre sauvage
+  value: Le voatsiperifery, cueilli en forêt
+- label: Autres épices
+  value: Vanille, poivre noir, cannelle, gingembre, baies roses, curcuma
+- label: Régions
+  value: Côte Est pour le girofle, Nord-Est (Sava) pour la vanille
+- label: Où acheter
+  value: Marchés locaux, coopératives, boutiques de Tana
 sections:
-  - heading: "Le girofle, l'odeur de la côte Est"
-    paragraphs:
-      - "Le giroflier a été introduit au XIXe siècle et s'est installé le long de la côte Est, entre Tamatave et Maroantsetra. La région s'appelle d'ailleurs Analanjirofo, « la forêt de girofliers ». Les clous sont les boutons floraux, cueillis avant qu'ils s'ouvrent, puis séchés au soleil pendant plusieurs jours."
-      - "En 2022, Madagascar était le premier exportateur mondial de clous de girofle, surtout vers l'Indonésie, qui les mélange au tabac de ses cigarettes kretek. L'île est aussi le premier exportateur d'huile essentielle de girofle, distillée à partir des feuilles. Entre septembre et décembre, pendant la récolte, la route de la côte Est est bordée de nattes couvertes de clous."
-  - heading: "Le voatsiperifery, poivre sauvage"
-    paragraphs:
-      - "Le voatsiperifery vient d'une liane sauvage, Piper borbonense, qui grimpe jusqu'à vingt mètres dans les arbres des forêts humides. Ses grains ont une petite queue et un goût boisé, frais et moins piquant que le poivre noir. Son nom vient de voa, le fruit, et tsiperifery, le nom de la plante."
-      - "Il est récolté à la main, souvent en coupant la liane, ce qui menace la ressource. Les chercheurs alertent sur une exploitation mal encadrée depuis que la demande internationale a explosé. Préférez les vendeurs qui indiquent une cueillette durable."
-  - heading: "Cannelle, poivre, baies roses et gingembre"
-    paragraphs:
-      - "La cannelle de Madagascar, de la même espèce que celle de Ceylan, pousse sur la côte Est. Le poivre noir, cultivé dans le Nord et l'Est, est réputé pour son arôme. Les baies roses, qui ne sont pas du poivre mais les fruits d'un arbuste, sont récoltées surtout sur la côte Est et exportées vers l'Europe."
-      - "Le gingembre et le curcuma se trouvent sur tous les marchés, frais ou séchés. La cuisine malgache les utilise peu dans les plats du quotidien, mais ils entrent dans les achards et les sauces."
-  - heading: "Acheter et rapporter"
-    photo: "destinations/sambava"
-    caption: "Sambava, dans la région Sava, capitale de la vanille. Le Nord-Est produit aussi girofle, poivre et cacao."
-    paragraphs:
-      - "Les marchés locaux offrent les meilleurs prix, mais la qualité varie. Sentez et regardez : des clous de girofle bien secs, avec leur tête, et des grains de poivre entiers et parfumés. Les coopératives et les boutiques spécialisées de Tana vendent des sachets étiquetés, plus chers mais plus sûrs."
-      - "Pour la vanille, le Nord-Est autour de Sambava et Antalaha reste la référence. Les épices sèches en petites quantités, pour votre usage personnel, se rapportent sans difficulté. Gardez les factures, en particulier pour la vanille, qui fait parfois l'objet de contrôles."
-
+- heading: Le girofle, l'odeur de la côte Est
+  paragraphs:
+  - Le giroflier a été introduit au XIXe siècle et s'est installé le long de la côte Est, entre Tamatave et Maroantsetra. La région s'appelle d'ailleurs Analanjirofo, « la forêt de girofliers ». Les clous sont les boutons floraux, cueillis avant qu'ils s'ouvrent, puis séchés au soleil pendant plusieurs jours.
+  - En 2022, Madagascar était le premier exportateur mondial de clous de girofle, surtout vers l'Indonésie, qui les mélange au tabac de ses cigarettes kretek. L'île est aussi le premier exportateur d'huile essentielle de girofle, distillée à partir des feuilles. Entre septembre et décembre, pendant la récolte, la route de la côte Est est bordée de nattes couvertes de clous.
+- heading: Le voatsiperifery, poivre sauvage
+  paragraphs:
+  - Le voatsiperifery vient d'une liane sauvage, Piper borbonense, qui grimpe jusqu'à vingt mètres dans les arbres des forêts humides. Ses grains ont une petite queue et un goût boisé, frais et moins piquant que le poivre noir. Son nom vient de voa, le fruit, et tsiperifery, le nom de la plante.
+  - Il est récolté à la main, souvent en coupant la liane, ce qui menace la ressource. Les chercheurs alertent sur une exploitation mal encadrée depuis que la demande internationale a explosé. Préférez les vendeurs qui indiquent une cueillette durable.
+- heading: Cannelle, poivre, baies roses et gingembre
+  paragraphs:
+  - La cannelle de Madagascar, de la même espèce que celle de Ceylan, pousse sur la côte Est. Le poivre noir du Nord et de l'Est est réputé pour son arôme. Les baies roses, qui ne sont pas du poivre mais les fruits d'un arbuste, sont récoltées surtout sur la côte Est et exportées vers l'Europe.
+  - Le gingembre et le curcuma se trouvent sur tous les marchés, frais ou séchés. La cuisine malgache les utilise peu dans les plats du quotidien, mais ils entrent dans les achards et les sauces.
+- heading: Acheter et rapporter
+  photo: destinations/sambava
+  caption: Sambava, dans la région Sava, capitale de la vanille. Le Nord-Est produit aussi girofle, poivre et cacao.
+  paragraphs:
+  - 'Les marchés locaux offrent les meilleurs prix, mais la qualité varie. Sentez et regardez : des clous de girofle bien secs, avec leur tête, et des grains de poivre entiers et parfumés. Les coopératives et les boutiques spécialisées de Tana vendent des sachets étiquetés, plus chers mais plus sûrs.'
+  - Pour la vanille, le Nord-Est autour de Sambava et Antalaha reste la référence. Les épices sèches en petites quantités, pour votre usage personnel, se rapportent sans difficulté. Gardez les factures, en particulier pour la vanille, qui fait parfois l'objet de contrôles.
 tips:
-  - kind: bonplan
-    text: "Si vous longez la côte Est entre septembre et décembre, arrêtez-vous dans un village où l'on fait sécher le girofle. Les familles expliquent volontiers la récolte, et vous pourrez acheter directement aux producteurs."
-  - kind: avoid
-    text: "Acheter des épices vendues en vrac au bord des routes touristiques sans les sentir. Certains vendeurs mélangent des grains anciens ou humides, qui moisissent dans la valise."
-
+- kind: bonplan
+  text: Si vous longez la côte Est entre septembre et décembre, arrêtez-vous dans un village où l'on fait sécher le girofle. Les familles expliquent volontiers la récolte, et vous pourrez acheter directement aux producteurs.
+- kind: avoid
+  text: Acheter des épices vendues en vrac au bord des routes touristiques sans les sentir. Certains vendeurs mélangent des grains anciens ou humides, qui moisissent dans la valise.
 faq:
-  - q: "Madagascar produit-il beaucoup de girofle ?"
-    a: "Oui. En 2022, l'île était le premier exportateur mondial de clous de girofle, et elle est aussi le premier exportateur d'huile essentielle de girofle. La production se concentre sur la côte Est."
-  - q: "Qu'est-ce que le voatsiperifery ?"
-    a: "Un poivre sauvage de Madagascar, issu d'une liane forestière. Ses grains ont une petite queue et un goût boisé et frais. Il est cueilli à la main en forêt."
-  - q: "Les baies roses sont-elles du poivre ?"
-    a: "Non. Ce sont les fruits d'un arbuste, souvent vendus avec les poivres pour leur goût doux et légèrement piquant. Madagascar en exporte beaucoup."
-  - q: "Peut-on rapporter des épices de Madagascar ?"
-    a: "Oui, en petites quantités pour un usage personnel. Gardez les factures, surtout pour la vanille, et vérifiez les règles d'importation de votre pays."
-
+- q: Madagascar produit-il beaucoup de girofle ?
+  a: Oui. En 2022, l'île était le premier exportateur mondial de clous de girofle, et elle est aussi le premier exportateur d'huile essentielle de girofle. La production se concentre sur la côte Est.
+- q: Qu'est-ce que le voatsiperifery ?
+  a: Un poivre sauvage de Madagascar, issu d'une liane forestière. Ses grains ont une petite queue et un goût boisé et frais. Il est cueilli à la main en forêt.
+- q: Les baies roses sont-elles du poivre ?
+  a: 'Non : ce sont les fruits d''un arbuste, souvent vendus avec les poivres pour leur goût doux et légèrement piquant, et Madagascar en exporte beaucoup.'
+- q: Peut-on rapporter des épices de Madagascar ?
+  a: Oui, en petites quantités pour un usage personnel. Gardez les factures, surtout pour la vanille, et vérifiez les règles d'importation de votre pays.
 sources:
-  - name: "OEC, Cloves in Madagascar"
-    url: "https://www.oec.world/en/profile/bilateral-product/cloves/reporter/mdg"
-  - name: "Razafimandimby et al., « Tsiperifery, the wild pepper from Madagascar », Fruits (CIRAD)"
-    url: "https://revues.cirad.fr/index.php/fruits/article/download/32055/31654/34919"
-
+- name: OEC, Cloves in Madagascar
+  url: https://www.oec.world/en/profile/bilateral-product/cloves/reporter/mdg
+- name: Razafimandimby et al., « Tsiperifery, the wild pepper from Madagascar », Fruits (CIRAD)
+  url: https://revues.cirad.fr/index.php/fruits/article/download/32055/31654/34919
 related:
-  - nature/orchidees
-  - destinations/sambava
-  - destinations/tamatave
-  - destinations/foulpointe-mahambo
-  - nature/plantes-medicinales
-  - destinations/nosy-be
+- nature/orchidees
+- destinations/sambava
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+- nature/plantes-medicinales
+- destinations/nosy-be
