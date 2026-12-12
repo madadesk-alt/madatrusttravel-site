@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ochenta y seis guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Noventa guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -201,6 +201,18 @@ items:
 - name: "Pesca deportiva"
   page: preparer/peche-sportive
   text: "Pesca de altura en Nosy Be: lugares, especies, temporadas y captura y suelta."
+- name: "Pesca de altura: técnicas y presupuesto"
+  page: preparer/peche-au-gros
+  text: "Curricán, jigging o popper, calendario de especies y precio de una salida."
+- name: "Alquilar coche, moto, bus o quad"
+  page: preparer/location-vehicules
+  text: "Qué vehículo alquilar, dónde, a qué precio y qué comprobar."
+- name: "Alquilar un barco o un avión"
+  page: preparer/location-bateau-avion
+  text: "Barco por un día, avión privado y helicóptero: precios y precauciones."
+- name: "La vela"
+  page: preparer/voile
+  text: "Viento, temporada, alquiler de velero, dhows y piraguas vezo."
 - name: "Parques nacionales: tarifas y normas"
   page: preparer/parcs-nationaux-tarifs
   text: "Precio de entrada, guía obligatorio, pago y normas que conocer."
