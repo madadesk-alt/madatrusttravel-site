@@ -1275,3 +1275,80 @@ destinations/nosy-sakatia:
     zh: 从海上望见的萨卡蒂亚岛
     ru: Остров Нуси-Сакатия с моря
     ar: جزيرة نوسي ساكاتيا من البحر
+destinations/katsepy:
+  file: dest-katsepy
+  credit: Cocofor / Wikimedia Commons
+  credit_url: https://commons.wikimedia.org/wiki/File:Le_port_de_Katsepy.JPG
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/deed.fr
+  note: &id001
+    fr: recadrée
+    en: cropped
+    it: ritagliata
+    es: recortada
+    de: zugeschnitten
+    ja: トリミング
+    zh: 已裁剪
+    ru: кадрировано
+    ar: مقصوصة
+  alt:
+    fr: Le rivage de Katsepy, où accostent pirogues et bacs
+    en: The Katsepy shore, where pirogues and ferries land
+    it: La riva di Katsepy, dove attraccano piroghe e traghetti
+    es: La orilla de Katsepy, donde atracan piraguas y transbordadores
+    de: Das Ufer von Katsepy, wo Pirogen und Fähren anlegen
+    ja: 丸木舟やフェリーが着くカツェピの岸辺
+    zh: 卡采皮的岸边,独木舟和渡轮在此靠岸
+    ru: Берег Кацепи, где причаливают пироги и паромы
+    ar: شاطئ كاتسيبي حيث ترسو القوارب والعبّارات
+destinations/grottes-d-anjohibe:
+  file: dest-anjohibe
+  credit: Phantom401 / Wikimedia Commons
+  credit_url: https://commons.wikimedia.org/wiki/File:Stalactites_et_stalagmites_dans_la_grotte_Anjohibe_Madagascar.jpg
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.fr
+  note: *id001
+  alt:
+    fr: Stalactites dans la grotte d'Anjohibe
+    en: Stalactites in the Anjohibe cave
+    it: Stalattiti nella grotta di Anjohibe
+    es: Estalactitas en la gruta de Anjohibe
+    de: Stalaktiten in der Höhle von Anjohibe
+    ja: アンジュイベ洞窟の鍾乳石
+    zh: 安久伊贝洞穴中的钟乳石
+    ru: Сталактиты в пещере Анджуйбе
+    ar: هوابط في كهف أنجوهيبي
+destinations/tsingy-de-namoroka:
+  file: dest-namoroka
+  credit: Samuelsidler / Wikimedia Commons
+  credit_url: https://commons.wikimedia.org/wiki/File:Namoroka_Tsingy.jpg
+  license: Domaine public
+  license_url: https://creativecommons.org/publicdomain/mark/1.0/deed.fr
+  note: *id001
+  alt:
+    fr: Les pointes calcaires des tsingy de Namoroka
+    en: The limestone pinnacles of the Namoroka tsingy
+    it: Le guglie calcaree degli tsingy di Namoroka
+    es: Las agujas calizas de los tsingy de Namoroka
+    de: Die Kalksteinnadeln der Tsingy von Namoroka
+    ja: ナモロカのツィンギの石灰岩の尖塔
+    zh: 纳莫罗卡石林的石灰岩尖峰
+    ru: Известняковые пики цинги Наморука
+    ar: القمم الكلسية المدببة في تسينجي ناموروكا
+destinations/mahavavy-kinkony:
+  file: dest-kinkony
+  credit: Anai171 / Wikimedia Commons
+  credit_url: https://commons.wikimedia.org/wiki/File:Oiseaux_aquatiques_du_Lac_Kinkony,_Boeny,_Madagascar.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/deed.fr
+  note: *id001
+  alt:
+    fr: Aigrettes et oiseaux d'eau au bord du lac Kinkony
+    en: Egrets and waterbirds on the edge of Lake Kinkony
+    it: Garzette e uccelli acquatici sulle rive del lago Kinkony
+    es: Garcetas y aves acuáticas a orillas del lago Kinkony
+    de: Reiher und Wasservögel am Ufer des Kinkony-Sees
+    ja: キンコニ湖のほとりのシラサギと水鳥
+    zh: 金科尼湖畔的白鹭和水鸟
+    ru: Цапли и водоплавающие птицы на берегу озера Кинкуни
+    ar: بلشونات وطيور مائية على ضفة بحيرة كينكوني
