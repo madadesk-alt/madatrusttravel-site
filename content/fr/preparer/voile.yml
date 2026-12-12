@@ -1,0 +1,75 @@
+template: article
+name: La voile
+title: 'Faire de la voile à Madagascar : où et sur quel bateau'
+description: 'Naviguer à Madagascar : vents et saison autour de Nosy Be, location de voilier ou de catamaran, boutres de Belo-sur-Mer et pirogues à voile des pêcheurs vezo.'
+kicker: Préparer son voyage
+breadcrumb:
+  - name: Madagascar
+    page: index
+  - name: Préparer
+    page: preparer
+intro: 'Autour de Nosy Be, la mer reste plate et le vent modéré : un bon terrain pour naviguer en catamaran ou en voilier. Sur la côte ouest, la voile sert encore à travailler, sur les boutres de cabotage et les pirogues à balancier des pêcheurs vezo. Vous pouvez prendre la barre vous-même, ou monter à bord avec ceux qui en vivent.'
+facts_title: L'essentiel
+facts:
+  - label: Zone principale
+    value: Nosy Be et ses archipels
+  - label: Vent
+    value: En moyenne 6 à 8 nœuds, rarement plus de 15
+  - label: Meilleure saison
+    value: De mai à octobre
+  - label: Risque cyclonique
+    value: De novembre à mi-mai
+  - label: Eau
+    value: 26 à 29 °C toute l'année
+sections:
+  - heading: Naviguer autour de Nosy Be
+    photo: destinations/nosy-sakatia
+    caption: Nosy Sakatia vue depuis la mer, à l'ouest de Nosy Be.
+    paragraphs:
+      - Les eaux de Nosy Be sont bien abritées de la houle, sauf pendant les tempêtes tropicales. Le vent général est faible, en moyenne 6 à 8 nœuds, rarement plus de 15, du nord-est ou de l'ouest-sud-ouest. L'après-midi, la brise de mer donne de belles heures de navigation.
+      - La saison la plus favorable va de mai à octobre. Août et septembre sont les mois les plus frais, janvier le plus pluvieux. De novembre à mi-mai, le risque de cyclone est élevé.
+      - Une semaine type part de Nosy Be vers Nosy Tanikely, la baie des Russes et Nosy Iranja, puis rejoint les Radama, avec des mouillages souvent déserts.
+  - heading: Louer un voilier, avec ou sans skipper
+    paragraphs:
+      - 'Les loueurs de Nosy Be proposent surtout des catamarans de croisière de 38 à 47 pieds, soit 11 à 14 mètres environ. La plupart partent avec un skipper, souvent avec un cuisinier. Quelques bateaux se louent sans équipage : il faut alors un permis et une vraie expérience de chef de bord.'
+      - 'Naviguer seul ici demande de la prudence. Les cartes marines de la région sont imprécises : un équipage a relevé jusqu''à un mille et demi d''écart entre sa position GPS et les cartes. Les mouillages n''offrent aucun service, alors faites le plein d''eau et de gasoil avant de partir.'
+      - Pour une croisière organisée, avec cabines et repas, voyez notre guide « Croisière en voilier ou catamaran ».
+  - heading: Les boutres, voiliers de travail
+    photo: destinations/kirindy-mitea
+    caption: Un boutre terminé, au mouillage à Belo-sur-Mer.
+    paragraphs:
+      - Les boutres sont des voiliers en bois gréés d'une voile latine, proches des dhows arabes. Ils transportent encore des marchandises le long des côtes, et on en croise des dizaines près de Hell-Ville, à Nosy Be.
+      - 'Belo-sur-Mer, au sud de Morondava, est le centre historique de leur construction : les coques y sont montées en bois, sur la plage.'
+      - 'Embarquer sur un boutre comme passager n''a rien d''une croisière : les départs dépendent du fret et du vent, sans horaire fixe. Gardez cette idée pour un voyage où vous avez du temps.'
+  - heading: La pirogue à voile des Vezo
+    photo: destinations/tulear-ifaty
+    caption: Une pirogue de pêcheurs dans le lagon d'Ifaty.
+    paragraphs:
+      - Sur la côte sud-ouest, les pêcheurs vezo naviguent en lakana, une pirogue à balancier taillée dans le bois, souvent équipée d'une voile. Sans moteur ni instruments, ils lisent le vent et la couleur de l'eau.
+      - 'À Anakao et à Ifaty, des initiatives locales emmènent les voyageurs en mer avec eux : on apprend à pagayer, à lever la voile, à suivre le lagon. Fixez le prix avec le piroguier avant de partir, et emportez de l''eau et un chapeau.'
+tips:
+  - kind: bonplan
+    text: Si vous n'avez jamais navigué sous les tropiques, commencez par une journée en catamaran avec skipper avant de louer un bateau pour une semaine.
+  - kind: avoid
+    text: Partir sans skipper entre novembre et mi-mai, ou sans suivre de près la météo des cyclones.
+faq:
+  - q: Quelle est la meilleure saison pour la voile à Madagascar ?
+    a: De mai à octobre autour de Nosy Be. De novembre à mi-mai, le risque de cyclone est élevé.
+  - q: Peut-on louer un voilier sans skipper à Nosy Be ?
+    a: Oui, quelques catamarans se louent sans équipage, avec un permis et une expérience de chef de bord. La plupart partent avec skipper.
+  - q: Le vent est-il fort autour de Nosy Be ?
+    a: 'Plutôt léger : 6 à 8 nœuds en moyenne, rarement plus de 15, avec une brise de mer l''après-midi.'
+  - q: Peut-on naviguer sur une pirogue vezo ?
+    a: Oui, à Anakao ou à Ifaty, des pêcheurs emmènent des voyageurs en pirogue à voile. Fixez le prix avant de partir.
+sources:
+  - name: 'Multihulls World : Madagascar, naviguer en catamaran autour de Nosy Be (en anglais)'
+    url: https://www.multihulls-world.com/destinations-charter/indian-ocean/-madagascar-discover-the-last-sailing-paradise
+  - name: 'Cruising World : Sailing Madagascar, Land of Crescent Sails (en anglais)'
+    url: https://www.cruisingworld.com/destinations/sailing-madagascar-land-crescent-sails/
+  - name: 'Le Figaro Nautisme : à la rencontre des pêcheurs vezo de Madagascar'
+    url: https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2025-04-29/77554-a-la-rencontre-des-pecheurs-vezo-de-madagascar
+related:
+  - preparer/croisiere-voilier
+  - preparer/kitesurf-surf
+  - destinations/kirindy-mitea
+  - destinations/anakao
