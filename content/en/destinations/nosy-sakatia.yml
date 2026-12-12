@@ -1,0 +1,66 @@
+template: destination
+name: Nosy Sakatia
+title: 'Nosy Sakatia: swimming with turtles near Nosy Be | MadaTrust'
+description: 'Practical guide to Nosy Sakatia: green turtles in the seagrass, snorkelling and diving, a quiet island a few minutes by boat west of Nosy Be.'
+favourite: false
+photo_note: 'Real photo to come: green turtle at Nosy Sakatia'
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Nosy Sakatia at the best price
+verdict: 'A small, quiet island west of Nosy Be, five to fifteen minutes by boat from Chanty Beach. People come mainly to swim with green turtles, which graze the seagrass beds close to shore. Quieter than Nosy Tanikely, the island has no roads: just paths, villages and mango trees. Half a day is enough for the turtles, a night in a lodge to enjoy the calm.'
+likes:
+- Green turtles, easy to see with a mask
+- The calm, far from busy Nosy Be
+dislikes:
+- Rougher seas from December to April
+- Group trips that can disturb the turtles
+sights:
+- name: The turtles of the seagrass
+  must: true
+  text: In Ambohibe bay, green turtles graze the shallow seagrass. With a mask and snorkel you often see them without going far.
+- name: Diving around the island
+  text: Shallow coral gardens for beginners and deeper sites for experienced divers, with dive centres on Nosy Be or the island.
+- name: Paths and villages
+  text: A walk across the island, between beaches, mango trees and fishing villages.
+tips:
+- kind: bonplan
+  text: 'Go early in the morning: the sea is calmer and you share the turtles with fewer boats.'
+- kind: avoid
+  text: Touching or chasing the turtles. Keep your distance and let them come up to breathe.
+getting_there:
+- how: From Nosy Be
+  text: by boat from Chanty Beach, on the west coast, in five to fifteen minutes.
+- how: As an excursion
+  text: most hotels and dive centres on Nosy Be offer the half-day trip.
+facts:
+- label: How long
+  value: Half a day, or one night on the island
+- label: Best time
+  value: April to November, calmer seas
+- label: For whom
+  value: Snorkellers, divers, families
+related:
+- destinations/nosy-be
+- destinations/nosy-tanikely
+- destinations/nosy-komba
+- preparer/plongee-snorkeling
+faq:
+- q: Am I sure to see turtles at Nosy Sakatia?
+  a: There is never a guarantee with wild animals, but green turtles are often in the bay's seagrass. Your chances are better with a local guide.
+- q: Do I need to know how to dive?
+  a: No. The turtles are usually seen with a mask and snorkel, near the surface. Scuba diving lets you explore the deeper sites around the island.
+- q: Can I sleep on the island?
+  a: Yes, a few lodges take guests. A night lets you enjoy the calm once the day trips have left.
+- q: Nosy Sakatia or Nosy Tanikely?
+  a: Tanikely is a very busy marine park known for its fish. Sakatia is quieter and known for its turtles. Many travellers do both.
+sources:
+- name: 'Fairmoove: Nosy Sakatia and its turtles'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-sakatia
+- name: 'Evaneos: Nosy Sakatia'
+  url: https://www.evaneos.fr/madagascar/voyage/etape/7315-nosy-sakatia/
