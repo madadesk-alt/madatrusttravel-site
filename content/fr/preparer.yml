@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Quatre-vingt-six guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Quatre-vingt-dix guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -201,6 +201,18 @@ items:
 - name: "Pêche sportive"
   page: preparer/peche-sportive
   text: "Pêche au gros autour de Nosy Be : spots, espèces, saisons et no-kill."
+- name: "Pêche au gros : techniques et budget"
+  page: preparer/peche-au-gros
+  text: "Traîne, jig ou popper, calendrier des espèces et prix d'une sortie."
+- name: "Location auto, moto, bus ou quad"
+  page: preparer/location-vehicules
+  text: "Quel véhicule louer, où, à quel prix, et ce qu'il faut vérifier."
+- name: "Louer un bateau ou un avion"
+  page: preparer/location-bateau-avion
+  text: "Bateau à la journée, avion privé et hélicoptère : prix et précautions."
+- name: "La voile"
+  page: preparer/voile
+  text: "Vent, saison, location de voilier, boutres et pirogues vezo."
 - name: "Parcs nationaux : tarifs et règles"
   page: preparer/parcs-nationaux-tarifs
   text: "Prix d'entrée, guide obligatoire, paiement et règles à connaître."
