@@ -1,65 +1,61 @@
 template: article
-name: "Ravinala"
-title: "The ravinala, the traveller's tree and symbol of Madagascar"
-description: "The ravinala, or traveller's tree, spreads its fan of leaves along Madagascar's east coast. Its name, its legends, its use in traditional houses and why it became a symbol of the country."
-kicker: "Wildlife and plants"
+name: Ravinala
+title: The ravinala, the traveller's tree and symbol of Madagascar
+description: The ravinala, or traveller's tree, spreads its fan of leaves along Madagascar's east coast. Its name, its legends, its use in traditional houses and why it became a symbol of the country.
+kicker: Wildlife and plants
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Wildlife and plants"
-intro: "With its large leaves arranged in a fan, the ravinala is one of the most recognisable shapes in Madagascar. It is also called the traveller's tree. It grows mainly on the east coast, in wetlands and cleared forest, where it sometimes forms vast stands. People have always used it to build their houses, and it appears on many of the country's emblems."
-facts_title: "Key facts"
+- name: Madagascar
+  page: index
+- name: Wildlife and plants
+intro: With its large leaves arranged in a fan, the ravinala is one of the most recognisable shapes in Madagascar. It is also called the traveller's tree. It grows mainly on the east coast, in wetlands and cleared forest, where it sometimes forms vast stands. People have always used it to build their houses, and it appears on many of the country's emblems.
+facts_title: Key facts
 facts:
-  - label: "Scientific name"
-    value: "Ravenala madagascariensis"
-  - label: "Malagasy name"
-    value: "Ravinala, \"leaf of the forest\""
-  - label: "Where"
-    value: "Mainly the east coast and the rainforests"
-  - label: "Height"
-    value: "Often 7 to 15 metres"
-  - label: "Peculiarity"
-    value: "It isn't a palm, despite appearances"
-
+- label: Scientific name
+  value: Ravenala madagascariensis
+- label: Malagasy name
+  value: Ravinala, "leaf of the forest"
+- label: Where
+  value: Mainly the east coast and the rainforests
+- label: Height
+  value: Often 7 to 15 metres
+- label: Peculiarity
+  value: It isn't a palm, despite appearances
 sections:
-  - heading: "A fan that isn't a palm"
-    paragraphs:
-      - "The ravinala looks like a palm, but it belongs to the same family as the bird of paradise, the orange and blue flower of tropical gardens. Its leaves, several metres long and close to those of the banana plant, all grow in a single plane, which gives it its fan shape. The wind often tears them into strips, which adds to their look."
-      - "Its white flowers emerge from large green, boat-shaped bracts. They produce plenty of nectar, which attracts lemurs, especially the ruffed lemur, which helps pollinate them. The seeds are wrapped in a bright blue membrane, a rare colour in the plant world."
-  - heading: "Why \"traveller's tree\""
-    paragraphs:
-      - "Rainwater collects in hollow sheaths at the base of the leaves. Legend says a thirsty traveller could drink from them by piercing the base of a leaf. That's the most common explanation for its name. In reality the water is often lukewarm and full of debris, and we don't recommend trying it."
-      - "Another explanation goes around: the fan is said to face along an east-west axis, which would help you find your bearings. Botanists remain cautious on this point, and in the field many ravinala do as they please."
-  - heading: "A tree with endless uses"
-    paragraphs:
-      - "On the east coast, among the Betsimisaraka in particular, the ravinala is the basic building material. Dried leaves cover the roofs. The straight, light midribs are assembled into panels to make the walls. The flattened bark of the trunk provides the floor. A whole house can be built almost entirely from one kind of tree."
-      - "Along the Pangalanes Canal, around Tamatave, Foulpointe or Manakara, you'll see whole villages built this way, often on stilts to keep out the damp. These houses are cool and light, and easy to repair after a cyclone."
-      - "The leaves are also used for wrapping at the market, or as plates and tablecloths for festive meals."
-  - heading: "A national symbol"
-    paragraphs:
-      - "The ravinala appears on official Malagasy emblems and featured for a long time in the Air Madagascar logo. You'll find it on hotel signs and on countless souvenirs. For many Malagasy people it stands for hospitality: the tree that gives the traveller a drink."
-      - "Planted in tropical gardens all over the world, it remains a deeply Malagasy tree. In the forest you see it among tree ferns and vines, often in large groups."
-
+- heading: A fan that isn't a palm
+  paragraphs:
+  - The ravinala looks like a palm, but it belongs to the same family as the bird of paradise, the orange and blue flower of tropical gardens. Its leaves, several metres long and close to those of the banana plant, all grow in a single plane, which gives it its fan shape. The wind often tears them into strips, which adds to their look.
+  - Its white flowers emerge from large green, boat-shaped bracts. They produce plenty of nectar, which attracts lemurs, especially the ruffed lemur, which helps pollinate them. The seeds are wrapped in a bright blue membrane, a rare colour in the plant world.
+- heading: Why "traveller's tree"
+  paragraphs:
+  - Rainwater collects in hollow sheaths at the base of the leaves. Legend says a thirsty traveller could drink from them by piercing the base of a leaf. That's the most common explanation for its name. In reality the water is often lukewarm and full of debris, and we don't recommend trying it.
+  - 'Another explanation goes around: the fan is said to face along an east-west axis, which would help you find your bearings. Botanists remain cautious on this point, and in the field many ravinala do as they please.'
+- heading: A tree with endless uses
+  paragraphs:
+  - On the east coast, among the Betsimisaraka in particular, the ravinala is the basic building material. Dried leaves cover the roofs. The straight, light midribs are assembled into panels to make the walls. The flattened bark of the trunk provides the floor. A whole house can be built almost entirely from one kind of tree.
+  - Along the Pangalanes Canal, around Tamatave, Foulpointe or Manakara, you'll see whole villages built this way, often on stilts to keep out the damp. These houses are cool and light, and easy to repair after a cyclone.
+  - The leaves are also used for wrapping at the market, or as plates and tablecloths for festive meals.
+- heading: A national symbol
+  paragraphs:
+  - 'The ravinala appears on official Malagasy emblems and featured for a long time in the Air Madagascar logo. You''ll find it on hotel signs and on countless souvenirs. For many Malagasy people it stands for hospitality: the tree that gives the traveller a drink.'
+  - Planted in tropical gardens all over the world, it remains a deeply Malagasy tree. In the forest you see it among tree ferns and vines, often in large groups.
 tips:
-  - kind: bonplan
-    text: "On the Pangalanes Canal, ask your boatman to stop at a village: people will show you how a ravinala house is put together, and you'll see how much this tree is part of daily life."
-  - kind: avoid
-    text: "Cutting leaves for a photo or a souvenir. For the villagers, they are the materials of their homes."
-
+- kind: bonplan
+  text: 'On the Pangalanes Canal, ask your boatman to stop at a village: people will show you how a ravinala house is put together, and you''ll see how much this tree is part of daily life.'
+- kind: avoid
+  text: Cutting leaves for a photo or a souvenir. For the villagers, they are the materials of their homes.
 faq:
-  - q: "Is the ravinala a palm tree?"
-    a: "No. It belongs to the Strelitziaceae family, like the bird of paradise, the orange and blue flower of tropical gardens. Seen up close, its leaves look more like those of a banana plant than a palm."
-  - q: "Can you drink the water from a ravinala?"
-    a: "Legend says so, and that's where its nickname, the traveller's tree, comes from. But the water that collects at the base of the leaves is often lukewarm and full of debris. Better to keep your water bottle and leave the legend where it is."
-  - q: "Where can I see the finest ravinala?"
-    a: "All along the east coast, where they sometimes form vast stands. Along the Pangalanes Canal, around Tamatave and Manakara, they are everywhere. You also see them in the forests of Andasibe and Ranomafana, among the tree ferns."
-  - q: "What is the ravinala used for?"
-    a: "On the east coast, almost everything. The leaves cover roofs, the midribs make walls, and the trunk's bark becomes flooring. The leaves are also used for wrapping at the market or as plates at festive meals. In some villages, almost every house is made of ravinala."
-  - q: "Why is the ravinala a symbol of Madagascar?"
-    a: "Because you see it everywhere and it is part of daily life. It appears on official emblems and featured for a long time in the Air Madagascar logo. For many Malagasy people it stands for hospitality: the tree that gives the traveller a drink."
-
+- q: Is the ravinala a palm tree?
+  a: No. It belongs to the Strelitziaceae family, like the bird of paradise, the orange and blue flower of tropical gardens. Seen up close, its leaves look more like those of a banana plant than a palm.
+- q: Can you drink the water from a ravinala?
+  a: Legend says so, and that's where its nickname, the traveller's tree, comes from. But the water that collects at the base of the leaves is often lukewarm and full of debris. Better to keep your water bottle and leave the legend where it is.
+- q: Where can I see the finest ravinala?
+  a: All along the east coast, where they sometimes form vast stands. Along the Pangalanes Canal, around Tamatave and Manakara, they are everywhere. You also see them in the forests of Andasibe and Ranomafana, among the tree ferns.
+- q: What is the ravinala used for?
+  a: On the east coast, almost everything. The leaves cover roofs, the midribs make walls, the trunk's bark becomes flooring, and the leaves are also used for wrapping at the market or as plates at festive meals. In some villages, almost every house is made of ravinala.
+- q: Why is the ravinala a symbol of Madagascar?
+  a: 'Because you see it everywhere and it is part of daily life. It appears on official emblems and featured for a long time in the Air Madagascar logo. For many Malagasy people it stands for hospitality: the tree that gives the traveller a drink.'
 related:
-  - destinations/canal-des-pangalanes
-  - destinations/tamatave
-  - nature/orchidees
-  - nature/baobabs
+- destinations/canal-des-pangalanes
+- destinations/tamatave
+- nature/orchidees
+- nature/baobabs

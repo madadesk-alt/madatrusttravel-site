@@ -1,72 +1,67 @@
 template: article
-name: "Geckos and snakes"
-title: "Geckos and snakes of Madagascar: leaf-tailed geckos, day geckos and harmless boas"
-description: "Madagascar's leaf-tailed geckos are among the masters of camouflage, and none of the island's snakes is dangerous to people. The species, where to see them and how to look for them."
-kicker: "Wildlife and plants"
+name: Geckos and snakes
+title: 'Geckos and snakes of Madagascar: leaf-tailed geckos, day geckos and harmless boas'
+description: Madagascar's leaf-tailed geckos are among the masters of camouflage, and none of the island's snakes is dangerous to people. The species, where to see them and how to look for them.
+kicker: Wildlife and plants
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Wildlife and plants"
-intro: "The leaf-tailed gecko spends its days pressed against a trunk, head down, so well camouflaged that you can look straight at it without seeing it. At night it opens its big eyes and goes hunting. Madagascar has more than 260 reptile species, over 90% of which live nowhere else. And if snakes frighten you, none of the island's 80 or so land snakes poses a real danger to people."
-facts_title: "Key facts"
+- name: Madagascar
+  page: index
+- name: Wildlife and plants
+intro: The leaf-tailed gecko spends its days pressed against a trunk, head down, so well camouflaged that you can look straight at it without seeing it. At night it opens its big eyes and goes hunting. Madagascar has more than 260 reptile species, over 90% of which live nowhere else. And if snakes frighten you, none of the island's 80 or so land snakes poses a real danger to people.
+facts_title: Key facts
 facts:
-  - label: "Reptiles"
-    value: "More than 260 species, over 90% endemic"
-  - label: "Leaf-tailed geckos"
-    value: "22 Uroplatus species, all endemic"
-  - label: "Snakes"
-    value: "More than 80 land species, none dangerous to people"
-  - label: "Where to see them"
-    value: "Andasibe, Ranomafana, Montagne d'Ambre, Nosy Mangabe"
-  - label: "Best time"
-    value: "Night walks, in the hot, wet season"
-
+- label: Reptiles
+  value: More than 260 species, over 90% endemic
+- label: Leaf-tailed geckos
+  value: 22 Uroplatus species, all endemic
+- label: Snakes
+  value: More than 80 land species, none dangerous to people
+- label: Where to see them
+  value: Andasibe, Ranomafana, Montagne d'Ambre, Nosy Mangabe
+- label: Best time
+  value: Night walks, in the hot, wet season
 sections:
-  - heading: "Uroplatus, masters of camouflage"
-    paragraphs:
-      - "There are 22 species of Uroplatus, or leaf-tailed geckos. The giant leaf-tailed gecko can exceed 30 centimetres, with a fringe of skin along its body that erases its outline against the bark. The satanic leaf-tailed gecko, smaller, looks like a dead leaf right down to the veins and nibbled edges."
-      - "By day they stay motionless on trunks or among the leaves. At night they hunt insects. When threatened, some open a bright red mouth and scream, a sight that long fed local legends. They are nonetheless harmless."
-  - heading: "Day geckos, neon green everywhere"
-    paragraphs:
-      - "Phelsumas, or day geckos, do the opposite and show off: bright green, often spotted with red or blue, and active by day. You see them on trunks, bungalow walls, banana plants and traveller's trees. The Madagascar giant day gecko can reach about twenty centimetres."
-      - "They lick nectar from flowers and ripe fruit, and hunt insects."
-  - heading: "Harmless snakes"
-    paragraphs:
-      - "Madagascar has no cobras, mambas, vipers or pythons. Its land snakes are mostly boas and colubrids. A few colubrids have weak venom delivered by fangs at the back of the mouth. A bite can cause pain and swelling, but it is rarely serious. Two venomous sea snakes live in coastal waters, but they are not aggressive."
-      - "The Madagascar ground boa and tree boa are the most impressive, sometimes over two metres. In the leaf-nosed snake, or langaha, the male has a pointed snout and the female a leaf-shaped nose. In some regions, killing a boa is fady, because it is believed to hold the spirit of an ancestor."
-  - heading: "Where and how to look"
-    photo: "destinations/montagne-d-ambre"
-    caption: "The forest of Montagne d'Ambre, in the North. Its night walks are among the best for leaf-tailed geckos."
-    paragraphs:
-      - "Night walks with a guide are the best way to see leaf-tailed geckos. Andasibe, Ranomafana, Montagne d'Ambre and Nosy Mangabe are known for them. The guide picks out the geckos by torchlight, often on low branches beside the trails."
-      - "Snakes are more often seen by day, especially in the hot season, from November to April. They cross trails or bask in the sun. In the West, the dry forests of Kirindy and Ankarafantsika are home to many."
-
+- heading: Uroplatus, masters of camouflage
+  paragraphs:
+  - There are 22 species of Uroplatus, or leaf-tailed geckos. The giant leaf-tailed gecko can exceed 30 centimetres, with a fringe of skin along its body that erases its outline against the bark. The satanic leaf-tailed gecko, smaller, looks like a dead leaf right down to the veins and nibbled edges.
+  - By day they stay motionless on trunks or among the leaves, and at night they hunt insects. When threatened, some open a bright red mouth and scream, a sight that long fed local legends even though they are harmless.
+- heading: Day geckos, neon green everywhere
+  paragraphs:
+  - 'Phelsumas, or day geckos, do the opposite and show off: bright green, often spotted with red or blue, and active by day. You see them on trunks, bungalow walls, banana plants and traveller''s trees. The Madagascar giant day gecko can reach about twenty centimetres.'
+  - They lick nectar from flowers and ripe fruit, and hunt insects.
+- heading: Harmless snakes
+  paragraphs:
+  - 'Madagascar has no cobras, mambas, vipers or pythons. Its land snakes are mostly boas and colubrids. A few colubrids have weak venom delivered by fangs at the back of the mouth: their bite can cause pain and swelling, but it is rarely serious. Two venomous sea snakes live in coastal waters, but they are not aggressive.'
+  - The Madagascar ground boa and tree boa are the most impressive, sometimes over two metres. In the leaf-nosed snake, or langaha, the male has a pointed snout and the female a leaf-shaped nose. In some regions, killing a boa is fady, because it is believed to hold the spirit of an ancestor.
+- heading: Where and how to look
+  photo: destinations/montagne-d-ambre
+  caption: The forest of Montagne d'Ambre, in the North. Its night walks are among the best for leaf-tailed geckos.
+  paragraphs:
+  - Night walks with a guide are the best way to see leaf-tailed geckos. Andasibe, Ranomafana, Montagne d'Ambre and Nosy Mangabe are known for them. The guide picks out the geckos by torchlight, often on low branches beside the trails.
+  - Snakes are more often seen by day, especially in the hot season, from November to April. They cross trails or bask in the sun. In the West, the dry forests of Kirindy and Ankarafantsika are home to many.
 tips:
-  - kind: bonplan
-    text: "Book at least one night walk during your trip. That is when you will see leaf-tailed geckos, sleeping chameleons and frogs, often within an hour of slow walking."
-  - kind: avoid
-    text: "Handling a gecko or a snake for a photo. Leaf-tailed geckos have fragile skin, and a stressed animal can injure itself or drop its tail. Let the guide show you the animal where it is."
-
+- kind: bonplan
+  text: Book at least one night walk during your trip. That is when you will see leaf-tailed geckos, sleeping chameleons and frogs, often within an hour of slow walking.
+- kind: avoid
+  text: Handling a gecko or a snake for a photo. Leaf-tailed geckos have fragile skin, and a stressed animal can injure itself or drop its tail. Let the guide show you the animal where it is.
 faq:
-  - q: "Are there dangerous snakes in Madagascar?"
-    a: "No, none of the island's land snakes poses a real danger to people. A few colubrids have weak venom, but their bites are rarely serious. There are no cobras, vipers or mambas."
-  - q: "Where can I see leaf-tailed geckos?"
-    a: "On night walks in Andasibe, Ranomafana, Montagne d'Ambre or Nosy Mangabe. A local guide finds them easily by torchlight."
-  - q: "Are day geckos easy to see?"
-    a: "Yes. They often live near houses, on walls and garden trees. You will probably see some at your very first lodge."
-  - q: "Can I touch the reptiles?"
-    a: "Better not. Stress and handling weaken them, and some, like leaf-tailed geckos, have very fragile skin."
-
+- q: Are there dangerous snakes in Madagascar?
+  a: No, none of the island's land snakes poses a real danger to people. A few colubrids have weak venom, but their bites are rarely serious. There are no cobras, vipers or mambas.
+- q: Where can I see leaf-tailed geckos?
+  a: On night walks in Andasibe, Ranomafana, Montagne d'Ambre or Nosy Mangabe. A local guide finds them easily by torchlight.
+- q: Are day geckos easy to see?
+  a: Yes. They often live near houses, on walls and garden trees. You will probably see some at your very first lodge.
+- q: Can I touch the reptiles?
+  a: Better not. Stress and handling weaken them, and some, like leaf-tailed geckos, have very fragile skin.
 sources:
-  - name: "Wildmadagascar.org, Snakes of Madagascar"
-    url: "https://www.wildmadagascar.org/wildlife/snakes.html"
-  - name: "Wikipedia, Uroplatus"
-    url: "https://en.wikipedia.org/wiki/Uroplatus"
-
+- name: Wildmadagascar.org, Snakes of Madagascar
+  url: https://www.wildmadagascar.org/wildlife/snakes.html
+- name: Wikipedia, Uroplatus
+  url: https://en.wikipedia.org/wiki/Uroplatus
 related:
-  - nature/cameleons
-  - destinations/andasibe
-  - destinations/montagne-d-ambre
-  - destinations/ranomafana
-  - destinations/maroantsetra
-  - culture/fady
+- nature/cameleons
+- destinations/andasibe
+- destinations/montagne-d-ambre
+- destinations/ranomafana
+- destinations/maroantsetra
+- culture/fady

@@ -1,74 +1,69 @@
 template: article
-name: "Extinct species"
-title: "Madagascar's lost giants: elephant birds, pygmy hippos and giant lemurs"
-description: "A thousand years ago, Madagascar was home to the heaviest bird in history, pygmy hippos and lemurs the size of a gorilla. Who these giants were, why they died out and where to see their remains."
-kicker: "Wildlife and plants"
+name: Extinct species
+title: 'Madagascar''s lost giants: elephant birds, pygmy hippos and giant lemurs'
+description: A thousand years ago, Madagascar was home to the heaviest bird in history, pygmy hippos and lemurs the size of a gorilla. Who these giants were, why they died out and where to see their remains.
+kicker: Wildlife and plants
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Wildlife and plants"
-intro: "Just over a thousand years ago, you could still meet three-metre birds in Madagascar, hippos barely taller than a zebu and lemurs as heavy as a gorilla. Scientists call this the subfossil megafauna, because the bones have not had time to fossilise. The island's first inhabitants lived alongside these animals for centuries. In the South and West, local stories still remember the hippo, called lalomena."
-facts_title: "Key facts"
+- name: Madagascar
+  page: index
+- name: Wildlife and plants
+intro: Just over a thousand years ago, you could still meet three-metre birds in Madagascar, hippos barely taller than a zebu and lemurs as heavy as a gorilla. Scientists call this the subfossil megafauna, because the bones have not had time to fossilise. The island's first inhabitants lived alongside these animals for centuries. In the South and West, local stories still remember the hippo, called lalomena.
+facts_title: Key facts
 facts:
-  - label: "Extinction"
-    value: "Mostly between 800 and 1200 CE, according to dating"
-  - label: "Best known"
-    value: "Elephant bird, pygmy hippos, at least seventeen species of giant lemur"
-  - label: "Causes"
-    value: "Hunting, forest loss, livestock and climate change, in proportions still debated"
-  - label: "Where to see remains"
-    value: "Tsimbazaza park museum, in Tana"
-  - label: "Good to know"
-    value: "Taking fossils or eggshell out of the country without a permit is illegal"
-
+- label: Extinction
+  value: Mostly between 800 and 1200 CE, according to dating
+- label: Best known
+  value: Elephant bird, pygmy hippos, at least seventeen species of giant lemur
+- label: Causes
+  value: Hunting, forest loss, livestock and climate change, in proportions still debated
+- label: Where to see remains
+  value: Tsimbazaza park museum, in Tana
+- label: Good to know
+  value: Taking fossils or eggshell out of the country without a permit is illegal
 sections:
-  - heading: "Aepyornis, the elephant bird"
-    paragraphs:
-      - "The elephant bird, Aepyornis, could not fly. It stood about three metres tall and weighed around 400 kilos, which probably makes it the heaviest bird that ever lived. Its eggs could weigh about ten kilos, the volume of some 160 hen's eggs. It has often been linked to the roc, the giant bird of Arabian tales."
-      - "Elephant bird bones with cut marks, dated to more than 10,500 years ago, show that people were already hunting or butchering it. Yet the species survived alongside them for a long time and died out about a thousand years ago. Fragments of eggshell still turn up in the sand of the South, around Tuléar and Fort-Dauphin."
-  - heading: "Pygmy hippos, or lalomena"
-    paragraphs:
-      - "Two species of hippo lived on the island. They stood about a metre at the shoulder, far smaller than the African hippo. One spent its life in water, the other moved about more on dry land. Cut bones dated to more than 4,000 years ago show that they were hunted too."
-      - "Their most recent dated remains are about a thousand years old. But villagers in the South and West described, until the last century, an animal that grunts at night near rivers and that they call lalomena or kilopilopitsofy. No recent bone proves it survived that late, and researchers remain cautious."
-  - heading: "Giant lemurs"
-    paragraphs:
-      - "At least seventeen species of lemur have disappeared, and all were larger than today's lemurs. Archaeoindris, the largest, was the size of a male gorilla. Sloth lemurs such as Palaeopropithecus hung from branches like the sloths of the Americas. Koala lemurs, or Megaladapis, weighed up to 85 kilos."
-      - "A giant cousin of the aye-aye, Daubentonia robusta, also died out. Because these large lemurs lived on the ground or moved slowly through the trees, they were probably easier to hunt than the small, agile species that survived."
-  - heading: "Why did they disappear?"
-    paragraphs:
-      - "Dating shows that these animals lived alongside humans for at least a thousand years, sometimes longer. Their disappearance was therefore not sudden. Most of the last dates fall between 800 and 1200 CE, a period when zebu herding spread and the landscape changed."
-      - "Researchers see several causes working together: hunting, fire and forest loss, competition with cattle, and a drier period. How much each one counted is still debated. The same pressures weigh on the island's living wildlife today."
-  - heading: "Where to see their remains"
-    paragraphs:
-      - "In Tana, the museum at the Tsimbazaza botanical and zoological park displays subfossil skeletons, including an elephant bird, and eggs. Some hotels and shops in the South also display reconstructed eggs."
-      - "On beaches in the South, you may be offered pieces of shell, or even whole eggs. Don't buy them: these remains are protected, and taking them out of the country without a permit is illegal. Customs confiscate them, and the trade fuels the looting of sites."
-
+- heading: Aepyornis, the elephant bird
+  paragraphs:
+  - The elephant bird, Aepyornis, could not fly. It stood about three metres tall and weighed around 400 kilos, which probably makes it the heaviest bird that ever lived. Its eggs could weigh about ten kilos, the volume of some 160 hen's eggs. It has often been linked to the roc, the giant bird of Arabian tales.
+  - Elephant bird bones with cut marks, dated to more than 10,500 years ago, show that people were already hunting or butchering it. Yet the species survived alongside them for a long time and died out about a thousand years ago. Fragments of eggshell still turn up in the sand of the South, around Tuléar and Fort-Dauphin.
+- heading: Pygmy hippos, or lalomena
+  paragraphs:
+  - Two species of hippo lived on the island. They stood about a metre at the shoulder, far smaller than the African hippo. One spent its life in water, the other moved about more on dry land. Cut bones dated to more than 4,000 years ago show that they were hunted too.
+  - Their most recent dated remains are about a thousand years old. But villagers in the South and West described, until the last century, an animal that grunts at night near rivers and that they call lalomena or kilopilopitsofy. No recent bone proves it survived that late, and researchers remain cautious.
+- heading: Giant lemurs
+  paragraphs:
+  - At least seventeen species of lemur have disappeared, and all were larger than today's lemurs. Archaeoindris, the largest, was the size of a male gorilla. Sloth lemurs such as Palaeopropithecus hung from branches like the sloths of the Americas. Koala lemurs, or Megaladapis, weighed up to 85 kilos.
+  - A giant cousin of the aye-aye, Daubentonia robusta, also died out. Because these large lemurs lived on the ground or moved slowly through the trees, they were probably easier to hunt than the small, agile species that survived.
+- heading: Why did they disappear?
+  paragraphs:
+  - Dating shows that these animals lived alongside humans for at least a thousand years, sometimes longer. Their disappearance was therefore not sudden. Most of the last dates fall between 800 and 1200 CE, a period when zebu herding spread and the landscape changed.
+  - 'Researchers see several causes working together: hunting, fire and forest loss, competition with cattle, and a drier period. How much each one counted is still debated. The same pressures weigh on the island''s living wildlife today.'
+- heading: Where to see their remains
+  paragraphs:
+  - In Tana, the museum at the Tsimbazaza botanical and zoological park displays subfossil skeletons, including an elephant bird, and eggs. Some hotels and shops in the South also display reconstructed eggs.
+  - 'On beaches in the South, you may be offered pieces of shell, or even whole eggs. Don''t buy them: these remains are protected, and taking them out of the country without a permit is illegal. Customs confiscate them, and the trade fuels the looting of sites.'
 tips:
-  - kind: bonplan
-    text: "Combine the Tsimbazaza museum with the zoo next door: you will see living lemurs a few metres from the skeletons of their giant cousins."
-  - kind: avoid
-    text: "Buying a piece of elephant bird egg as a souvenir, however small and even if it is presented as \"authorised\". You risk having it seized at the airport and a fine."
-
+- kind: bonplan
+  text: 'Combine the Tsimbazaza museum with the zoo next door: you will see living lemurs a few metres from the skeletons of their giant cousins.'
+- kind: avoid
+  text: Buying a piece of elephant bird egg as a souvenir, however small and even if it is presented as "authorised". You risk having it seized at the airport and a fine.
 faq:
-  - q: "Was the elephant bird really the biggest bird in the world?"
-    a: "It is the heaviest bird known: about three metres tall and around 400 kilos. Its eggs could weigh about ten kilos. Some New Zealand moas were taller, but lighter."
-  - q: "What does lalomena mean?"
-    a: "It is one of the Malagasy names for the hippo in stories from the South and West. Madagascar's pygmy hippos died out about a thousand years ago, although villagers described similar animals until the 20th century."
-  - q: "When did these animals disappear?"
-    a: "Most of the last dates fall between 800 and 1200 CE. They therefore lived for at least a thousand years alongside the island's first inhabitants."
-  - q: "Can I take home a piece of elephant bird egg?"
-    a: "No. These remains are protected and taking them out of the country is illegal without official permission. Customs regularly seize them."
-
+- q: Was the elephant bird really the biggest bird in the world?
+  a: 'It is the heaviest bird known: about three metres tall and around 400 kilos. Its eggs could weigh about ten kilos. Some New Zealand moas were taller, but lighter.'
+- q: What does lalomena mean?
+  a: It is one of the Malagasy names for the hippo in stories from the South and West. Madagascar's pygmy hippos died out about a thousand years ago, although villagers described similar animals until the 20th century.
+- q: When did these animals disappear?
+  a: Most of the last dates fall between 800 and 1200 CE. They therefore lived for at least a thousand years alongside the island's first inhabitants.
+- q: Can I take home a piece of elephant bird egg?
+  a: No. These remains are protected, taking them out of the country is illegal without official permission, and customs regularly seize them.
 sources:
-  - name: "Hansford et al., \"Early Holocene human presence in Madagascar evidenced by exploitation of avian megafauna\", Science Advances, 2018"
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541"
-  - name: "Crowley, \"A refined chronology of prehistoric Madagascar and the demise of the megafauna\", Quaternary Science Reviews, 2010"
-    url: "https://core.ac.uk/download/357589386.pdf"
-
+- name: Hansford et al., "Early Holocene human presence in Madagascar evidenced by exploitation of avian megafauna", Science Advances, 2018
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541
+- name: Crowley, "A refined chronology of prehistoric Madagascar and the demise of the megafauna", Quaternary Science Reviews, 2010
+  url: https://core.ac.uk/download/357589386.pdf
 related:
-  - nature/lemuriens
-  - nature/tortues
-  - nature/aye-aye
-  - destinations/antananarivo
-  - destinations/tulear-ifaty
-  - culture/zebu
+- nature/lemuriens
+- nature/tortues
+- nature/aye-aye
+- destinations/antananarivo
+- destinations/tulear-ifaty
+- culture/zebu

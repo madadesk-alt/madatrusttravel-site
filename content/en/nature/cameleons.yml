@@ -1,78 +1,74 @@
 template: article
-name: "Chameleons"
-title: "Chameleons of Madagascar: species, colours and where to see them"
-description: "Nearly half the world's chameleons live in Madagascar, from the panther chameleon of Nosy Be to the tiny Brookesia. Their secrets, the species to know, where to see them and how to watch them."
-kicker: "Wildlife and plants"
+name: Chameleons
+title: 'Chameleons of Madagascar: species, colours and where to see them'
+description: Nearly half the world's chameleons live in Madagascar, from the panther chameleon of Nosy Be to the tiny Brookesia. Their secrets, the species to know, where to see them and how to watch them.
+kicker: Wildlife and plants
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Wildlife and plants"
-intro: "Madagascar is home to nearly half of the world's known chameleon species. There is Parson's chameleon, as big as a forearm, the panther chameleon in fireworks colours, and Brookesia so small they fit on a fingernail. You come across them beside a trail, on a branch above the road, sometimes even in the hotel garden. A night walk with a good guide is often enough to see several species in an hour."
-facts_title: "Key facts"
+- name: Madagascar
+  page: index
+- name: Wildlife and plants
+intro: Madagascar is home to nearly half of the world's known chameleon species. There is Parson's chameleon, as big as a forearm, the panther chameleon in fireworks colours, and Brookesia so small they fit on a fingernail. You come across them beside a trail, on a branch above the road, sometimes even in the hotel garden. A night walk with a good guide is often enough to see several species in an hour.
+facts_title: Key facts
 facts:
-  - label: "Diversity"
-    value: "Nearly half the world's species"
-  - label: "The largest"
-    value: "Parson's chameleon and Oustalet's chameleon"
-  - label: "The smallest"
-    value: "Brookesia nana, discovered in the North"
-  - label: "When to look"
-    value: "At night, when they sleep pale on the branches"
-  - label: "Status"
-    value: "All species are protected"
-
+- label: Diversity
+  value: Nearly half the world's species
+- label: The largest
+  value: Parson's chameleon and Oustalet's chameleon
+- label: The smallest
+  value: Brookesia nana, discovered in the North
+- label: When to look
+  value: At night, when they sleep pale on the branches
+- label: Status
+  value: All species are protected
 sections:
-  - heading: "An animal full of surprises"
-    paragraphs:
-      - "The chameleon seems almost invented. Its eyes move independently of each other, so it can look forwards and backwards at the same time. When it spots prey, it focuses both eyes to judge the distance, then shoots out its tongue, sometimes longer than its body, in a fraction of a second. Its pincer-like feet and curled tail let it grip the thinnest branches."
-      - "It moves slowly, rocking its body back and forth like a leaf in the wind. This is a form of camouflage: a predator has trouble spotting something that moves like foliage."
-      - "In Madagascar, chameleons sometimes have a bad reputation. In some regions they are said to bring bad luck, and many people avoid touching them. This fady protects them a little."
-  - heading: "Species you might come across"
-    photo: "destinations/montagne-d-ambre"
-    caption: "A male Amber Mountain chameleon (Calumma amber)."
-    bullets:
-      - "The panther chameleon, very colourful, common on Nosy Be, around Ambanja and in the North. Males are red, green, blue or turquoise depending on where they live. You often see them in gardens."
-      - "Parson's chameleon, green or turquoise, one of the largest in the world, in the eastern rainforests such as Andasibe and Ranomafana. It is slow, discreet and impressive."
-      - "Oustalet's chameleon, also large, common even in gardens, hedges and along roadsides across much of the island."
-      - "Horned or long-nosed chameleons, some species of which carry astonishing appendages on their snouts."
-      - "Brookesia, tiny and brown, which live in the leaf litter. Brookesia nana, described in 2021, is one of the smallest reptiles known. People look for these species at Montagne d'Ambre and in other northern forests."
-  - heading: "What the colours are for"
-    paragraphs:
-      - "Chameleons don't change colour to blend into their surroundings, contrary to popular belief. They change mainly according to their mood, the temperature and the light. Under their skin, cells contain tiny crystals that reflect light differently depending on whether they are packed together or spread apart."
-      - "A male lightens and lights up to impress a female or intimidate a rival. A female that has already mated sometimes takes on dark colours with bright spots to signal she is not available. A stressed or cold animal turns darker."
-      - "At night, chameleons sleep at the tips of branches and turn very pale, almost white. That's the best time to spot them by torchlight: they stand out clearly against the dark foliage."
-  - heading: "Where to see them"
-    paragraphs:
-      - "The eastern rainforests, Andasibe and Ranomafana above all, are home to many species, including Parson's chameleon. In the North, Montagne d'Ambre is ideal for Brookesia and several rare species. Nosy Be and its region are the kingdom of the panther chameleon. In the West and South, Oustalet's chameleon and other dry-habitat species can be seen beside the tracks."
-      - "The rainy season, from November to March, is the best time: chameleons are more active, and it's the breeding season for many species. But you can see them all year round."
-  - heading: "Watching them well"
-    bullets:
-      - "Look but don't touch: handling stresses them and can injure them."
-      - "Avoid dazzling them for long with your torch or flash."
-      - "Don't move them for a better photo."
-      - "Say no to roadside photos where someone puts a chameleon on your hand in exchange for a tip."
-
+- heading: An animal full of surprises
+  paragraphs:
+  - The chameleon seems almost invented. Its eyes move independently of each other, so it can look forwards and backwards at the same time. When it spots prey, it focuses both eyes to judge the distance, then shoots out its tongue, sometimes longer than its body, in a fraction of a second. Its pincer-like feet and curled tail let it grip the thinnest branches.
+  - 'It moves slowly, rocking its body back and forth like a leaf in the wind. This is a form of camouflage: a predator has trouble spotting something that moves like foliage.'
+  - In Madagascar, chameleons sometimes have a bad reputation. In some regions they are said to bring bad luck and many people avoid touching them, a fady that protects them a little.
+- heading: Species you might come across
+  photo: destinations/montagne-d-ambre
+  caption: A male Amber Mountain chameleon (Calumma amber).
+  bullets:
+  - The panther chameleon, very colourful, common on Nosy Be, around Ambanja and in the North. Males are red, green, blue or turquoise depending on where they live. You often see them in gardens.
+  - Parson's chameleon, green or turquoise, one of the largest in the world, in the eastern rainforests such as Andasibe and Ranomafana. It is slow, discreet and impressive.
+  - Oustalet's chameleon, also large, common even in gardens, hedges and along roadsides across much of the island.
+  - Horned or long-nosed chameleons, some species of which carry astonishing appendages on their snouts.
+  - Brookesia, tiny and brown, which live in the leaf litter. Brookesia nana, described in 2021, is one of the smallest reptiles known. People look for these species at Montagne d'Ambre and in other northern forests.
+- heading: What the colours are for
+  paragraphs:
+  - Chameleons don't change colour to blend into their surroundings, contrary to popular belief. They change mainly according to their mood, the temperature and the light. Under their skin, cells contain tiny crystals that reflect light differently depending on whether they are packed together or spread apart.
+  - A male lightens and lights up to impress a female or intimidate a rival. A female that has already mated sometimes takes on dark colours with bright spots to signal she is not available. A stressed or cold animal turns darker.
+  - 'At night, chameleons sleep at the tips of branches and turn very pale, almost white. That''s the best time to spot them by torchlight: they stand out clearly against the dark foliage.'
+- heading: Where to see them
+  paragraphs:
+  - The eastern rainforests, Andasibe and Ranomafana above all, are home to many species, including Parson's chameleon. In the North, Montagne d'Ambre is ideal for Brookesia and several rare species. Nosy Be and its region are the kingdom of the panther chameleon. In the West and South, Oustalet's chameleon and other dry-habitat species can be seen beside the tracks.
+  - 'The rainy season, from November to March, is the best time: chameleons are more active, and it''s the breeding season for many species. But you can see them all year round.'
+- heading: Watching them well
+  bullets:
+  - 'Look but don''t touch: handling stresses them and can injure them.'
+  - Avoid dazzling them for long with your torch or flash.
+  - Don't move them for a better photo.
+  - Say no to roadside photos where someone puts a chameleon on your hand in exchange for a tip.
 tips:
-  - kind: bonplan
-    text: "Book a night visit at Andasibe, Ranomafana or Montagne d'Ambre. In two hours, a good guide will often show you several species of chameleon, frogs and nocturnal lemurs. Bring a head torch and closed shoes."
-  - kind: avoid
-    text: "Buying or picking up a chameleon. All species are protected, and taking them out of the country is strictly controlled."
-
+- kind: bonplan
+  text: Book a night visit at Andasibe, Ranomafana or Montagne d'Ambre. In two hours, a good guide will often show you several species of chameleon, frogs and nocturnal lemurs. Bring a head torch and closed shoes.
+- kind: avoid
+  text: Buying or picking up a chameleon. All species are protected, and taking them out of the country is strictly controlled.
 faq:
-  - q: "How many species of chameleon live in Madagascar?"
-    a: "Nearly half of the species known worldwide. And new ones are still described regularly, especially among the very small species that live in the leaf litter. Madagascar is by far the richest country for these animals."
-  - q: "Where can I see the panther chameleon?"
-    a: "In the North, especially on Nosy Be and around Ambanja and Diego-Suarez. It often shows up in gardens, hedges and along paths. Males have different colours depending on the region: red, green, blue or turquoise."
-  - q: "Are chameleons dangerous?"
-    a: "No. They may open their mouths and hiss to look impressive, and sometimes nip if handled, but they are not venomous. The real risk is for them: touching them stresses them and can injure them."
-  - q: "What is the best time to see them?"
-    a: "At night, with a guide and a torch. Chameleons sleep at the tips of branches and turn very pale, so they stand out clearly against the dark foliage. The rainy season, from November to March, is the best time, but you can see them all year round."
-  - q: "Do chameleons change colour to camouflage themselves?"
-    a: "Not really. They change mainly according to mood, temperature and light. A male lights up to impress a female or a rival; a stressed or cold animal turns darker. Their camouflage comes more from their slow gait, which mimics a leaf in the wind."
-
+- q: How many species of chameleon live in Madagascar?
+  a: Nearly half of the species known worldwide. And new ones are still described regularly, especially among the very small species that live in the leaf litter. Madagascar is by far the richest country for these animals.
+- q: Where can I see the panther chameleon?
+  a: 'In the North, especially on Nosy Be and around Ambanja and Diego-Suarez. It often shows up in gardens, hedges and along paths. Males have different colours depending on the region: red, green, blue or turquoise.'
+- q: Are chameleons dangerous?
+  a: 'No. They may open their mouths and hiss to look impressive, and sometimes nip if handled, but they are not venomous. The real risk is for them: touching them stresses them and can injure them.'
+- q: What is the best time to see them?
+  a: At night, with a guide and a torch. Chameleons sleep at the tips of branches and turn very pale, so they stand out clearly against the dark foliage. The rainy season, from November to March, is the best time, but you can see them all year round.
+- q: Do chameleons change colour to camouflage themselves?
+  a: Not really. They change mainly according to mood, temperature and light. A male lights up to impress a female or a rival; a stressed or cold animal turns darker. Their camouflage comes more from their slow gait, which mimics a leaf in the wind.
 related:
-  - destinations/montagne-d-ambre
-  - destinations/nosy-be
-  - destinations/andasibe
-  - destinations/ranomafana
-  - nature/lemuriens
+- destinations/montagne-d-ambre
+- destinations/nosy-be
+- destinations/andasibe
+- destinations/ranomafana
+- nature/lemuriens
