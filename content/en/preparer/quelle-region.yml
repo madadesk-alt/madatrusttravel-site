@@ -1,90 +1,94 @@
 template: article
-name: "Which region for a first trip?"
-title: "North, south, west or east: which region of Madagascar for a first trip"
-description: "The Highlands and the RN7, the west of the baobabs and the Tsingy, the eastern forests, the north and its islands: what each region offers, the right season and who it suits."
-kicker: "Plan your trip"
+name: Which region for a first trip?
+title: 'North, south, west or east: which region of Madagascar for a first trip'
+description: 'The Highlands and the RN7, the west of the baobabs and the Tsingy, the eastern forests, the north and its islands: what each region offers, the right season and who it suits.'
+kicker: Plan your trip
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Plan"
-    page: preparer
-intro: "You cannot see Madagascar in one go. Each region has its own landscapes, season and pace. For a first trip, the most important thing is to choose one or two regions that suit you, rather than trying to see everything."
-warning: "France Diplomatie advises against travel in the Anosy region around Betroka, and calls for vigilance in Anjozorobe. Check its latest advice before you fix your route."
-
-facts_title: "Key points"
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+intro: You cannot see Madagascar in one go. Each region has its own landscapes, season and pace. For a first trip, the most important thing is to choose one or two regions that suit you, rather than trying to see everything.
+warning: France Diplomatie advises against travel in the Anosy region around Betroka, and calls for vigilance in Anjozorobe. Check its latest advice before you fix your route.
+facts_title: Key points
 facts:
-  - label: "Most classic"
-    value: "The RN7, from the Highlands to Isalo"
-  - label: "Most spectacular"
-    value: "The west: baobabs and Tsingy, in the dry season"
-  - label: "For lemurs"
-    value: "The eastern forests, such as Andasibe or Ranomafana"
-  - label: "For the sea"
-    value: "Nosy Be, Sainte-Marie or the southwest"
-
+- label: Most classic
+  value: The RN7, from the Highlands to Isalo
+- label: Most spectacular
+  value: 'The west: baobabs and Tsingy, in the dry season'
+- label: For lemurs
+  value: The eastern forests, such as Andasibe or Ranomafana
+- label: For the sea
+  value: Nosy Be, Sainte-Marie or the southwest
 sections:
-  - heading: "The Highlands and the RN7"
-    photo: "img/rizieres-collines"
-    caption: "Terraced rice fields in the Highlands. The RN7 crosses landscapes like this for several days."
-    paragraphs:
-      - "This is the best-known tour, for good reasons. The road runs south from Tana through rice fields, brick villages, rainforest at Ranomafana, vast plateaus and the Isalo canyons, all the way to the sea at Ifaty or Anakao. Along the way you meet the crafts of Antsirabe, Ambositra and Ambalavao, and village life."
-      - "The road is paved, the stops are well established and there are plenty of hotels. It is the best choice if you want a bit of everything without too much adventure. It is cool in the Highlands in July and August: bring a sweater."
-
-  - heading: "The west: baobabs, Tsingy and tracks"
-    paragraphs:
-      - "The Avenue of the Baobabs near Morondava, the Kirindy forest and the Tsingy de Bemaraha are among the most famous landscapes on the island. Most people fly to Morondava, then travel by 4x4 on long tracks. You can also arrive by the Tsiribihina, travelling down the river by boat."
-      - "This region is for the dry season only. The Tsingy usually close during the rainy season, when the tracks become impassable. It suits travellers who accept long days on tracks and simpler comfort."
-
-  - heading: "The east: rainforest and the Pangalanes canal"
-    paragraphs:
-      - "Three to four hours' drive from Tana, Andasibe is the easiest park for seeing lemurs, including the indri and its song. Further on, the Pangalanes canal and the coast around Tamatave have a different, more tropical feel. The east is green because it rains a lot in every season: bring a rain jacket."
-
-  - heading: "The north and the islands"
-    paragraphs:
-      - "The north packs very different landscapes into a small area: the bay of Diego-Suarez and the Emerald Sea, the Amber Mountain forest, the Ankarana tsingy, the cocoa plantations near Ambanja, then the Nosy Be archipelago. It is a good region for combining nature and beach without too much driving."
-      - "Sainte-Marie, on the east coast, is another option for the sea, quieter than Nosy Be, with whales in July, August and September. Most people get there by plane."
-
-  - heading: "The deep south and remote regions"
-    paragraphs:
-      - "Fort-Dauphin and Berenty, the Makay, Masoala or Marojejy are magnificent, but harder to reach, more expensive and often more physical. They suit a second trip better, or travellers who have time and are used to adventure travel."
-
-  - heading: "The regions side by side"
-    table:
-      head: ["Region", "For whom", "Best season"]
-      rows:
-        - ["Highlands and RN7", "First trip, culture, varied landscapes", "May to September, until November for the south of the road"]
-        - ["West, baobabs and Tsingy", "Spectacular landscapes, a taste for adventure", "May to October"]
-        - ["East, Andasibe", "Lemurs, forest, short stay", "September to November, but it can rain all year"]
-        - ["North and Nosy Be", "Nature and beach, little driving", "May to November"]
-        - ["Sainte-Marie", "Quiet beach, whales", "July to September for whales"]
-        - ["Deep south and remote regions", "Second trip, seasoned travellers", "Dry season"]
-
+- heading: The Highlands and the RN7
+  photo: img/rizieres-collines
+  caption: Terraced rice fields in the Highlands. The RN7 crosses landscapes like this for several days.
+  paragraphs:
+  - This is the best-known tour, for good reasons. The road runs south from Tana through rice fields, brick villages, rainforest at Ranomafana, vast plateaus and the Isalo canyons, all the way to the sea at Ifaty or Anakao. Along the way you meet the crafts of Antsirabe, Ambositra and Ambalavao, and village life.
+  - 'The road is paved, the stops are well established and there are plenty of hotels. It is the best choice if you want a bit of everything without too much adventure. It is cool in the Highlands in July and August: bring a sweater.'
+- heading: 'The west: baobabs, Tsingy and tracks'
+  paragraphs:
+  - The Avenue of the Baobabs near Morondava, the Kirindy forest and the Tsingy de Bemaraha are among the most famous landscapes on the island. Most people fly to Morondava, then travel by 4x4 on long tracks. You can also arrive by the Tsiribihina, travelling down the river by boat.
+  - This region is for the dry season only. The Tsingy usually close during the rainy season, when the tracks become impassable. It suits travellers who accept long days on tracks and simpler comfort.
+- heading: 'The east: rainforest and the Pangalanes canal'
+  paragraphs:
+  - 'Three to four hours'' drive from Tana, Andasibe is the easiest park for seeing lemurs, including the indri and its song. Further on, the Pangalanes canal and the coast around Tamatave have a different, more tropical feel. The east is green because it rains a lot in every season: bring a rain jacket.'
+- heading: The north and the islands
+  paragraphs:
+  - 'The north packs very different landscapes into a small area: the bay of Diego-Suarez and the Emerald Sea, the Amber Mountain forest, the Ankarana tsingy, the cocoa plantations near Ambanja, then the Nosy Be archipelago. It is a good region for combining nature and beach without too much driving.'
+  - Sainte-Marie, on the east coast, is another option for the sea, quieter than Nosy Be, with whales in July, August and September. Most people get there by plane.
+- heading: The deep south and remote regions
+  paragraphs:
+  - Fort-Dauphin and Berenty, the Makay, Masoala or Marojejy are harder to reach, more expensive and often more physical. They suit a second trip better, or travellers with time and experience of adventurous travel.
+- heading: The regions side by side
+  table:
+    head:
+    - Region
+    - For whom
+    - Best season
+    rows:
+    - - Highlands and RN7
+      - First trip, culture, varied landscapes
+      - May to September, until November for the south of the road
+    - - West, baobabs and Tsingy
+      - Spectacular landscapes, a taste for adventure
+      - May to October
+    - - East, Andasibe
+      - Lemurs, forest, short stay
+      - September to November, but it can rain all year
+    - - North and Nosy Be
+      - Nature and beach, little driving
+      - May to November
+    - - Sainte-Marie
+      - Quiet beach, whales
+      - July to September for whales
+    - - Deep south and remote regions
+      - Second trip, seasoned travellers
+      - Dry season
 tips:
-  - kind: bonplan
-    text: "For a first two-week trip, the most balanced combination is still one region to explore, such as the RN7 or the west, then a few days by the sea."
-  - kind: avoid
-    text: "Mixing the north, the west and the RN7 in fifteen days. You would spend more time in planes and cars than in the places themselves."
-
+- kind: bonplan
+  text: For a first two-week trip, the most balanced combination is still one region to explore, such as the RN7 or the west, then a few days by the sea.
+- kind: avoid
+  text: Mixing the north, the west and the RN7 in fifteen days. You would spend more time in planes and cars than in the places themselves.
 faq:
-  - q: "Which is the best region for a first trip?"
-    a: "The RN7 is the simplest and most complete choice: paved road, well-established stops, varied landscapes, crafts and parks. If you travel in the dry season and like adventure, the west of the baobabs and the Tsingy is a very good choice too."
-  - q: "Where can I see lemurs easily?"
-    a: "Andasibe, a few hours' drive from Tana, is the simplest. Ranomafana, on the RN7, is another very good option. You can also see them in the north and the west."
-  - q: "Which region should I choose for the beach?"
-    a: "Nosy Be for warm sea and boat trips, Sainte-Marie for peace and quiet and whales in season, Ifaty and Anakao on the southwest coast to end an RN7 tour."
-  - q: "Can I visit the west in the rainy season?"
-    a: "It is not advisable. The tracks become impassable and the Tsingy usually close during the rainy season. Keep the west for the dry season."
-  - q: "Are there regions to avoid?"
-    a: "France Diplomatie advises against travel in the Anosy region around Betroka, and calls for vigilance in Anjozorobe. Check its latest advice, and your own government's, before you leave."
-
+- q: Which is the best region for a first trip?
+  a: 'The RN7 is the simplest and most complete choice: paved road, well-established stops, varied landscapes, crafts and parks. If you travel in the dry season and like adventure, the west of the baobabs and the Tsingy is a very good choice too.'
+- q: Where can I see lemurs easily?
+  a: Andasibe, a few hours' drive from Tana, is the simplest. Ranomafana, on the RN7, is another very good option. You can also see them in the north and the west.
+- q: Which region should I choose for the beach?
+  a: Nosy Be for warm sea and boat trips, Sainte-Marie for peace and quiet and whales in season, Ifaty and Anakao on the southwest coast to end an RN7 tour.
+- q: Can I visit the west in the rainy season?
+  a: It is not advisable. The tracks become impassable and the Tsingy usually close during the rainy season. Keep the west for the dry season.
+- q: Are there regions to avoid?
+  a: France Diplomatie advises against travel in the Anosy region around Betroka, and calls for vigilance in Anjozorobe. Check its latest advice, and your own government's, before you leave.
 sources:
-  - name: "France Diplomatie: Madagascar travel advice (safety by region, in French)"
-    url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
-  - name: "Le Routard: when to go to Madagascar (in French)"
-    url: "https://www.routard.com/guide/madagascar/945/meteo.htm"
-
+- name: 'France Diplomatie: Madagascar travel advice (safety by region, in French)'
+  url: https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/
+- name: 'Le Routard: when to go to Madagascar (in French)'
+  url: https://www.routard.com/guide/madagascar/945/meteo.htm
 related:
-  - preparer/combien-de-jours
-  - preparer/meilleure-saison
-  - destinations
-  - itineraires
+- preparer/combien-de-jours
+- preparer/meilleure-saison
+- destinations
+- itineraires
