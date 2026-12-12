@@ -40,7 +40,12 @@ sections:
 - heading: Nous écrire
   paragraphs:
   - Une question, une info à corriger, une adresse à partager ? Écrivez-nous à contact@madatrusttravel.com.
+  - 'Vous êtes un professionnel du voyage ou souhaitez collaborer avec nous ? Utilisez la page Pro et collaboration : cochez votre demande, le message se rédige tout seul.'
+  cta:
+    label: Pro et collaboration
+    page: pro
 related:
+- pro
 - devis
 - preparer
 - destinations
