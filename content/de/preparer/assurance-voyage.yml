@@ -1,0 +1,71 @@
+template: article
+name: Reiseversicherung
+title: 'Reiseversicherung für Madagaskar: was sie wirklich abdecken muss'
+description: Warum eine Reiseversicherung in Madagaskar unverzichtbar ist, was sie abdecken sollte (Behandlung, Evakuierung, Aktivitäten) und welche Fallen Sie vor der Abreise prüfen sollten.
+kicker: Reise vorbereiten
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Vorbereiten
+  page: preparer
+intro: In Madagaskar sind gut ausgestattete Krankenhäuser außerhalb der großen Städte selten, und ein ernstes Gesundheitsproblem wird oft anderswo behandelt, auf La Réunion, Mauritius oder in Südafrika. Ein medizinischer Rücktransport ist sehr teuer. Deshalb halten Außenministerien eine Reiseversicherung für dieses Land für unverzichtbar.
+warning: Wir verkaufen keine Versicherungen und empfehlen keinen Versicherer. Dieser Ratgeber hilft Ihnen, die richtigen Fragen zu stellen.
+facts_title: Das Wichtigste
+facts:
+- label: Unverzichtbar
+  value: Medizinische Behandlung und Evakuierung
+- label: Evakuierung nach
+  value: La Réunion, Mauritius, Südafrika oder Europa
+- label: Zu prüfen
+  value: Höchstbeträge, versicherte Aktivitäten, Reisedauer
+- label: Immer dabei
+  value: Vertragsnummer und Notrufnummer der Assistance
+sections:
+- heading: Warum es hier unverzichtbar ist
+  paragraphs:
+  - Die Kliniken in Antananarivo bieten die umfassendste Versorgung im Land. In einem schweren Fall ist oft eine Evakuierung nach La Réunion oder Mauritius nötig, manchmal weiter. Ohne Versicherung kann ein Ambulanzflug mehrere Zehntausend Euro kosten.
+  - Das belgische Außenministerium zum Beispiel hält eine Versicherung mit ausreichender Deckung für Behandlungs- und Evakuierungskosten für unverzichtbar.
+- heading: Was der Vertrag abdecken sollte
+  paragraphs:
+  - 'Lesen Sie die Bedingungen, bevor Sie zahlen. Die wichtigsten Punkte für Madagaskar:'
+  bullets:
+  - Behandlungskosten vor Ort, mit hohem Höchstbetrag
+  - Medizinische Evakuierung und Rücktransport
+  - 'Die geplanten Aktivitäten: Tauchen, Wandern, Kitesurfen, Motorrad'
+  - Die gesamte Reisedauer, ohne Lücke zwischen zwei Verträgen
+  - Wenn möglich Reiserücktritt und Reiseabbruch
+- heading: Kreditkarte oder eigener Vertrag?
+  paragraphs:
+  - Manche Kreditkarten enthalten eine Assistance, oft aber mit niedrigen Höchstbeträgen, begrenzter Dauer und nur, wenn die Reise mit der Karte bezahlt wurde. Rufen Sie Ihre Bank an und fragen Sie nach den genauen Beträgen für Behandlung und Evakuierung. Sind die Zahlen niedrig, ist ein eigener Vertrag sicherer.
+- heading: Die richtigen Reflexe vor Ort
+  paragraphs:
+  - 'Rufen Sie im Ernstfall zuerst die Notrufnummer der Assistance an: Sie organisiert und bezahlt die Evakuierung. Bewahren Sie alle Rechnungen und Rezepte für die Erstattung auf.'
+  bullets:
+  - Notrufnummer im Handy und auf Papier notieren
+  - Eine Kopie des Vertrags offline speichern
+  - Die Nummer Ihrem Fahrer-Guide geben
+  - Ihre üblichen Medikamente in die Reiseapotheke packen
+tips:
+- kind: bonplan
+  text: 'Stellen Sie dem Versicherer vor dem Abschluss eine genaue Frage: „Decken Sie eine Evakuierung aus einem abgelegenen Park in Madagaskar nach La Réunion?" Die Antwort sagt viel über den Vertrag.'
+- kind: avoid
+  text: Sich auf eine Kreditkarte verlassen, ohne ihre Höchstbeträge zu kennen. Für eine Evakuierung sind sie oft zu niedrig.
+faq:
+- q: Ist eine Reiseversicherung für Madagaskar Pflicht?
+  a: Außenministerien halten sie für unverzichtbar, vor allem für Behandlung und Evakuierung. Prüfen Sie auch die Visabedingungen zum Zeitpunkt Ihrer Abreise.
+- q: Wohin wird man in einem schweren Fall evakuiert?
+  a: Oft nach La Réunion oder Mauritius, manchmal nach Südafrika oder Europa. Die Assistance entscheidet und organisiert den Transport.
+- q: Reicht meine Kreditkarte?
+  a: Manchmal, aber die Höchstbeträge sind oft niedrig und die Deckung zeitlich begrenzt. Fragen Sie vor der Abreise Ihre Bank nach den genauen Beträgen.
+- q: Was tun im Notfall vor Ort?
+  a: Rufen Sie zuerst die Notrufnummer Ihres Vertrags an. Sie organisiert Behandlung und Evakuierung. Bewahren Sie alle Rechnungen und Rezepte auf.
+sources:
+- name: 'Belgisches Außenministerium: Gesundheit und Hygiene in Madagaskar'
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/sante-et-hygiene-madagascar
+- name: 'April International: Krankenversicherung in Madagaskar'
+  url: https://www.april-international.com/fr/destinations/afrique/lassurance-sante-a-madagascar
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/papiers-sur-soi
+- preparer/visa
