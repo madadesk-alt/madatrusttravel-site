@@ -1,52 +1,52 @@
-template: "itineraries"
-name: "Itineraries"
-title: "Madagascar itineraries: 7 to 21 days | MadaTrust"
-description: "Seven day-by-day itineraries to discover Madagascar, from 7 to 21 days: the RN7, the wild west, the North, the Tsiribihina river trip, a Makay expedition and a grand tour."
-kicker: "Planning your trip"
+template: itineraries
+name: Itineraries
+title: 'Madagascar itineraries: 7 to 21 days | MadaTrust'
+description: 'Seven day-by-day itineraries to discover Madagascar, from 7 to 21 days: the RN7, the wild west, the North, the Tsiribihina river trip, a Makay expedition and a grand tour.'
+kicker: Planning your trip
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-intro: "Madagascar is huge and the roads are slow: it is better to see less, but see it well. Here are seven tried-and-tested itineraries, from the shortest to the most complete. Each one can be the starting point for your quote request: the agencies adapt it to your dates, budget and pace."
+- name: Madagascar
+  page: index
+intro: 'Madagascar is huge and the roads are slow: it is better to stick to one or two regions than to rush round the whole country. The seven itineraries below run from the shortest to the most complete. Each one can be the starting point for your quote request: the agencies adapt it to your dates, budget and pace.'
 items:
-- name: "Lemurs and baobabs"
-  page: "itineraires/7-jours"
-  length: "7 days"
-  photo: "destinations/andasibe"
-  route: "Tana · Andasibe · Morondava · Kirindy"
-  text: "A first taste: the indri forest, then the west and the Avenue of the Baobabs."
-- name: "The RN7 to Isalo"
-  page: "itineraires/10-jours"
-  length: "10 days"
-  photo: "destinations/isalo"
-  route: "Tana · Antsirabe · Ranomafana · Ambalavao · Isalo · Ifaty"
-  text: "The great road-trip classic: highlands, rainforest, canyons and the ocean."
-- name: "Tsiribihina and the Tsingy"
-  page: "itineraires/tsiribihina-10-jours"
-  length: "10 days"
-  photo: "destinations/tsingy-de-bemaraha"
-  route: "Tana · Antsirabe · Miandrivazo · Tsiribihina · Tsingy · Morondava"
-  text: "The river by dugout, the Tsingy on foot, the baobabs to finish."
-- name: "The North in 12 days"
-  page: "itineraires/nord-12-jours"
-  length: "12 days"
-  photo: "destinations/diego-suarez"
-  route: "Diego · Amber Mountain · Ankarana · Ambanja · Nosy Be"
-  text: "The Emerald Sea, forests, grey tsingy, cocoa, then the islands."
-- name: "Makay expedition"
-  page: "itineraires/makay-12-jours"
-  length: "12 days"
-  photo: "destinations/isalo"
-  route: "Tana · Antsirabe · Malaimbandy · Makay · Antsirabe · Tana"
-  text: "Five days of walking and camping in the Makay canyons."
-- name: "The wild west and Nosy Be"
-  page: "itineraires/15-jours"
-  length: "15 days"
-  photo: "destinations/tsingy-de-bemaraha"
-  route: "Tana · Andasibe · Morondava · Tsingy · Nosy Be"
-  text: "The full journey: lemurs, baobabs, the Tsingy de Bemaraha, then the islands."
-- name: "The grand tour"
-  page: "itineraires/21-jours"
-  length: "21 days"
-  photo: "destinations/morondava"
-  route: "Andasibe · RN7 · Isalo · Ifaty · Morondava · Tsingy · Nosy Be"
-  text: "Three weeks to see the forest, the South, the West and the islands."
+- name: Lemurs and baobabs
+  page: itineraires/7-jours
+  length: 7 days
+  photo: destinations/andasibe
+  route: Tana · Andasibe · Morondava · Kirindy
+  text: 'A first taste: the indri forest, then the west and the Avenue of the Baobabs.'
+- name: The RN7 to Isalo
+  page: itineraires/10-jours
+  length: 10 days
+  photo: destinations/isalo
+  route: Tana · Antsirabe · Ranomafana · Ambalavao · Isalo · Ifaty
+  text: 'The great road-trip classic: highlands, rainforest, canyons and the ocean.'
+- name: Tsiribihina and the Tsingy
+  page: itineraires/tsiribihina-10-jours
+  length: 10 days
+  photo: destinations/tsingy-de-bemaraha
+  route: Tana · Antsirabe · Miandrivazo · Tsiribihina · Tsingy · Morondava
+  text: The river by dugout, the Tsingy on foot, the baobabs to finish.
+- name: The North in 12 days
+  page: itineraires/nord-12-jours
+  length: 12 days
+  photo: destinations/diego-suarez
+  route: Diego · Amber Mountain · Ankarana · Ambanja · Nosy Be
+  text: The Emerald Sea, forests, grey tsingy, cocoa, then the islands.
+- name: Makay expedition
+  page: itineraires/makay-12-jours
+  length: 12 days
+  photo: destinations/isalo
+  route: Tana · Antsirabe · Malaimbandy · Makay · Antsirabe · Tana
+  text: Five days of walking and camping in the Makay canyons.
+- name: The wild west and Nosy Be
+  page: itineraires/15-jours
+  length: 15 days
+  photo: destinations/tsingy-de-bemaraha
+  route: Tana · Andasibe · Morondava · Tsingy · Nosy Be
+  text: 'The full journey: lemurs, baobabs, the Tsingy de Bemaraha, then the islands.'
+- name: The grand tour
+  page: itineraires/21-jours
+  length: 21 days
+  photo: destinations/morondava
+  route: Andasibe · RN7 · Isalo · Ifaty · Morondava · Tsingy · Nosy Be
+  text: Three weeks to see the forest, the South, the West and the islands.
