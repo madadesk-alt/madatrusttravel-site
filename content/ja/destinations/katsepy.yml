@@ -1,0 +1,64 @@
+template: destination
+name: カツェピ
+title: カツェピ:マハジャンガの対岸の漁村 | MadaTrust
+description: カツェピの実用ガイド。マハジャンガからのフェリー、漁村、1901年の灯台、海岸散策。半日から1日で。
+favourite: false
+photo_note: 実際の写真は後日:カツェピ行きのフェリー
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北西部
+verified_on: '[DATE]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: カツェピをお得な料金で
+verdict: ベツィボカ川の河口、ボンベトカ湾をはさんでマハジャンガのちょうど対岸にある漁村です。訪れる人の多くは、フェリーやスピードボートでの渡航そのものと、町を離れた気分転換が目当てです。浜辺、丸木舟、村の暮らし、1901年に建てられた灯台があります。ソアララやナモロカのツィンギへ向かうピストの出発点でもあります。半日で十分、灯台まで行くなら1日を。
+likes:
+- 丸木舟のあいだを抜ける湾の渡航
+- にぎやかなマハジャンガの後の村の静けさ
+dislikes:
+- フェリーは1日1往復のみ
+- 休暇シーズンは船が満員になりがち
+sights:
+- name: ボンベトカ湾を渡る
+  must: true
+  text: 朝のフェリーかスピードボートで。マハジャンガとダウ船を眺める渡航自体がひとつの楽しみです。
+- name: 漁村
+  text: 丸木舟、干された網、その日の魚。歩いて回るのがいちばんです。
+- name: カツェピの灯台
+  text: 1901年建造。村から車で向かい、海岸を見渡せます。
+tips:
+- kind: bonplan
+  text: 行きは朝のフェリー、帰りは好きな時間に戻れるスピードボートがおすすめです。
+- kind: avoid
+  text: 救命胴衣なしで船に乗ること。出発前に必ず頼みましょう。
+getting_there:
+- how: マハジャンガから
+  text: マロラカ埠頭から朝8時ごろ出るフェリー、またはスピードボートで。渡航は約1時間。
+- how: 南へ
+  text: カツェピはミツィンジョ、ソアララ、ナモロカのツィンギへ向かうRN19ピストの起点です。
+facts:
+- label: 所要時間
+  value: 半日から1日
+- label: ベストシーズン
+  value: 4月から11月
+- label: こんな人に
+  value: 好奇心旺盛な人、家族連れ、南へ向かう旅行者
+related:
+- destinations/mahajanga
+- destinations/tsingy-de-namoroka
+- destinations/mahavavy-kinkony
+- preparer/bateaux-traversees
+faq:
+- q: マハジャンガからカツェピへはどう行きますか?
+  a: マロラカ埠頭を朝8時ごろに出て1日1往復するフェリー、またはスピードボートで。渡航は約1時間です。
+- q: カツェピは日帰りできますか?
+  a: はい。村と浜辺なら半日で十分です。灯台まで行くなら1日見ておきましょう。
+- q: 渡航は安全ですか?
+  a: 2025年に港湾当局が救命胴衣の着用義務をあらためて呼びかけました。必ず求め、定員オーバーの船は避けましょう。
+sources:
+- name: Evaneos:カツェピ
+  url: https://www.evaneos.fr/madagascar/voyage/etape/91-katsepy/
+- name: L'Express de Madagascar:カツェピ航路の海上安全(2025年)
+  url: https://www.lexpress.mg/2025/08/katsepy-rappel-des-mesures-de-securite.html

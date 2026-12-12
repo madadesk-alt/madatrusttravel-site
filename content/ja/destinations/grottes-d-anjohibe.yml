@@ -1,0 +1,66 @@
+template: destination
+name: アンジュイベ洞窟
+title: アンジュイベ洞窟:マハジャンガ近郊の大洞窟群 | MadaTrust
+description: アンジュイベ洞窟の実用ガイド。広間と鍾乳石、コウモリ、滝のある天然プール。4月から11月、マハジャンガから4WDのピストで。
+favourite: false
+photo_note: 実際の写真は後日:アンジュイベ洞窟の広間
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北西部
+verified_on: '[DATE]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: アンジュイベ洞窟をお得な料金で
+verdict: マダガスカル有数の大洞窟群で、マハジャンガから約80km、サバンナとカシューの木のあいだを抜けるピストの先にあります。ガイドについて、ときに巨大な広間が続く迷路を歩き、鍾乳石や石筍、コウモリの群れを見ます。サカラヴァの人々にとっての聖地でもあります。見学のあとは、滝が注ぐ天然プールでひと休みできます。マハジャンガからは長い1日、または現地でキャンプ1泊を。
+likes:
+- 見ごたえのある地下の広間
+- 滝が注ぐ天然プール
+dislikes:
+- 乾季しか通れず、4WDが必要なピスト
+- 現地の設備はほとんどない
+sights:
+- name: 広間と鍾乳石
+  must: true
+  text: 大きな石灰岩の造形が並ぶ広間と通路の迷路。ガイドと一緒に見学します。
+- name: コウモリ
+  text: 洞窟にはいくつものコロニーが暮らしています。声を抑え、ライトを直接向けないようにしましょう。
+- name: 天然プール
+  text: 高さ20mほどの滝が注ぐ大きな水場。見学のあとにぴったりです。
+tips:
+- kind: bonplan
+  text: マハジャンガはかなり早朝に出発を。ピストは長く、見学にも時間がかかります。
+- kind: avoid
+  text: ガイドなしで入ること。洞窟は広く、地元の人にとって神聖な場所もあります。
+getting_there:
+- how: マハジャンガから
+  text: RN4の舗装路を約20km、その後4WDでピストを60kmほど。
+- how: 時期
+  text: ピストを通れるのは乾季のみ。雨の具合により4月から10月または11月まで。
+facts:
+- label: 所要時間
+  value: 長い1日、またはキャンプ1泊
+- label: ベストシーズン
+  value: 4月から10月
+- label: こんな人に
+  value: 自然や洞窟が好きな人、4WDで旅する人
+related:
+- destinations/mahajanga
+- destinations/ankarafantsika
+- destinations/katsepy
+- preparer/location-voiture
+faq:
+- q: アンジュイベ洞窟はどこにありますか?
+  a: ボエニ地方、マハジャンガから約80km、サバンナを横切るピストの先です。
+- q: 4WDは必要ですか?
+  a: はい。約20kmの道路のあと、乾季にしか通れないピストが60kmほど続きます。
+- q: ガイドは必要ですか?
+  a: はい。洞窟は非常に広く神聖な場所もあるため、地元ガイドが見学できる広間へ案内します。
+- q: 泳げますか?
+  a: はい、洞窟近くの滝が注ぐ天然プールで泳げます。
+sources:
+- name: Routard:アンジュイベ洞窟
+  url: https://www.routard.com/fr/guide/afrique/madagascar/majunga-mahajanga-et-sa-region/grottes-d-anjohibe
+- name: Lonely Planet:Grottes d'Anjohibe
+  url: https://www.lonelyplanet.com/points-of-interest/grottes-danjohibe/1616839
