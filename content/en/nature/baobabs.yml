@@ -1,69 +1,65 @@
 template: article
-name: "Baobabs"
-title: "Baobabs of Madagascar: species, the Avenue of the Baobabs and where to see them"
-description: "Madagascar has six species of baobab that grow nowhere else. Their history, their uses, the Avenue of the Baobabs near Morondava, the baobabs in love and the other sites to know."
-kicker: "Wildlife and plants"
+name: Baobabs
+title: 'Baobabs of Madagascar: species, the Avenue of the Baobabs and where to see them'
+description: Madagascar has six species of baobab that grow nowhere else. Their history, their uses, the Avenue of the Baobabs near Morondava, the baobabs in love and the other sites to know.
+kicker: Wildlife and plants
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Wildlife and plants"
-intro: "There are eight species of baobab in the world, and six of them grow only in Madagascar. Malagasy people call the largest reniala, the mother of the forest. You recognise it by its smooth, massive trunk, straight as a column, topped with a few short branches that look like roots. The most famous row of them stands near Morondava, on the west coast. Every evening, visitors from all over the country wait there for the sunset."
-facts_title: "Key facts"
+- name: Madagascar
+  page: index
+- name: Wildlife and plants
+intro: There are eight species of baobab in the world, and six of them grow only in Madagascar. Malagasy people call the largest reniala, the mother of the forest. You recognise it by its smooth, massive trunk, straight as a column, topped with a few short branches that look like roots. The most famous row of them stands near Morondava, on the west coast. Every evening, visitors from all over the country wait there for the sunset.
+facts_title: Key facts
 facts:
-  - label: "Species"
-    value: "8 worldwide, 6 of them endemic to Madagascar"
-  - label: "The best known"
-    value: "Adansonia grandidieri, the one on the Avenue of the Baobabs"
-  - label: "Where"
-    value: "Mainly the West, the South and the North"
-  - label: "Age"
-    value: "Several centuries for the largest"
-  - label: "Best time"
-    value: "Sunrise and sunset"
-
+- label: Species
+  value: 8 worldwide, 6 of them endemic to Madagascar
+- label: The best known
+  value: Adansonia grandidieri, the one on the Avenue of the Baobabs
+- label: Where
+  value: Mainly the West, the South and the North
+- label: Age
+  value: Several centuries for the largest
+- label: Best time
+  value: Sunrise and sunset
 sections:
-  - heading: "The Avenue of the Baobabs"
-    photo: "index"
-    caption: "The Avenue of the Baobabs at sunrise, near Morondava."
-    paragraphs:
-      - "About twenty kilometres from Morondava, a red dirt track runs between some twenty Grandidier's baobabs, over twenty metres tall. These trees are what remains of a great forest that once covered the region. The forest was cleared for farming, and only the baobabs, respected and useful, were spared. The site is now protected."
-      - "At sunset, the trunks stand out against the red sky, zebu carts roll along the track and children walk home from school. It's the most photographed image in the country. Sunrise is just as beautiful, with softer light and far fewer people."
-      - "Around the avenue, rice paddies and small ponds reflect the trees during and just after the rainy season. In the dry season, the track is dusty and the light more golden. Both have their charm."
-  - heading: "The baobabs in love and other sites"
-    paragraphs:
-      - "Not far from the avenue, the baobabs in love are two trees whose trunks twist around each other. A local legend sees in them two young people who loved each other despite their families' opposition and asked to stay together forever. Malagasy couples sometimes come to have their photo taken there."
-      - "On the road to Belo-sur-Tsiribihina, the sacred baobab is an enormous tree where local people leave offerings. You only approach it while respecting the fady of the place."
-      - "In the South-west, around Tuléar and Ifaty, the baobabs are stockier, shaped like bottles or teapots, and grow in the middle of the spiny forest. The Reniala reserve near Ifaty lets you see some very old ones along a trail. In the North, around Diego-Suarez, other species blend into the dry landscapes, and some have red flowers."
-  - heading: "A tree with endless uses"
-    paragraphs:
-      - "The baobab's trunk stores rainy-season water in its spongy wood, which lets it get through long dry months. That's why it looks so swollen. In arid regions, it long served as an emergency water reserve."
-      - "Its fruit, rich in vitamin C, has a white, tangy pulp that is eaten as it is or mixed with water. You find it in the markets of the West at the end of the dry season. Its seeds give an oil, and its fibrous bark was once used to make rope and thatch roofs."
-      - "Madagascar's baobabs often flower at night, with large white or yellow blooms pollinated by bats, moths and sometimes lemurs."
-  - heading: "Trees under threat"
-    paragraphs:
-      - "Several species of Malagasy baobab are threatened. The forests where they grow are disappearing, and young trees struggle to grow back in fields and pastures. The great solitary baobabs we admire are often survivors that are no longer being replaced. Associations run replanting programmes in the Morondava region."
-
+- heading: The Avenue of the Baobabs
+  photo: index
+  caption: The Avenue of the Baobabs at sunrise, near Morondava.
+  paragraphs:
+  - About twenty kilometres from Morondava, a red dirt track runs between some twenty Grandidier's baobabs, over twenty metres tall. These trees are what remains of a great forest that once covered the region. The forest was cleared for farming, and only the baobabs, respected and useful, were spared. The site is now protected.
+  - At sunset, the trunks stand out against the red sky, zebu carts roll along the track and children walk home from school. It's the most photographed image in the country. Sunrise is just as beautiful, with softer light and far fewer people.
+  - Around the avenue, rice fields and small ponds reflect the trees during and just after the rainy season. In the dry season the track is dusty and the light more golden.
+- heading: The baobabs in love and other sites
+  paragraphs:
+  - Not far from the avenue, the baobabs in love are two trees whose trunks twist around each other. A local legend sees in them two young people who loved each other despite their families' opposition and asked to stay together forever. Malagasy couples sometimes come to have their photo taken there.
+  - On the road to Belo-sur-Tsiribihina, the sacred baobab is an enormous tree where local people leave offerings. You only approach it while respecting the fady of the place.
+  - In the South-west, around Tuléar and Ifaty, the baobabs are stockier, shaped like bottles or teapots, and grow in the middle of the spiny forest. The Reniala reserve near Ifaty lets you see some very old ones along a trail. In the North, around Diego-Suarez, other species blend into the dry landscapes, and some have red flowers.
+- heading: A tree with endless uses
+  paragraphs:
+  - The baobab's trunk stores rainy-season water in its spongy wood, which lets it get through long dry months. That's why it looks so swollen. In arid regions, it long served as an emergency water reserve.
+  - Its fruit, rich in vitamin C, has a white, tangy pulp that is eaten as it is or mixed with water. You find it in the markets of the West at the end of the dry season. Its seeds give an oil, and its fibrous bark was once used to make rope and thatch roofs.
+  - Madagascar's baobabs often flower at night, with large white or yellow blooms pollinated by bats, moths and sometimes lemurs.
+- heading: Trees under threat
+  paragraphs:
+  - Several species of Malagasy baobab are threatened. The forests where they grow are disappearing, and young trees struggle to grow back in fields and pastures. The great solitary baobabs we admire are often survivors that are no longer being replaced. Associations run replanting programmes in the Morondava region.
 tips:
-  - kind: bonplan
-    text: "Go to the Avenue of the Baobabs at sunrise rather than sunset. The light is just as beautiful, and you'll often have the place almost to yourself. Come back in the evening if you have time: the atmosphere is different."
-  - kind: avoid
-    text: "Climbing baobabs or carving their bark. Some of these trees are several centuries old, they are protected, and several are sacred to local people."
-
+- kind: bonplan
+  text: 'Go to the Avenue of the Baobabs at sunrise rather than sunset. The light is just as beautiful, and you''ll often have the place almost to yourself. Come back in the evening if you have time: the atmosphere is different.'
+- kind: avoid
+  text: Climbing baobabs or carving their bark. Some of these trees are several centuries old, they are protected, and several are sacred to local people.
 faq:
-  - q: "How many species of baobab are there in Madagascar?"
-    a: "Six endemic species, out of eight worldwide. The African baobab, which was introduced, is also found on the island. Each species has its own shape, flowers and region: the most famous, on the avenue near Morondava, are Grandidier's baobabs."
-  - q: "How far is the Avenue of the Baobabs from Morondava?"
-    a: "About twenty kilometres, or roughly forty-five minutes on the track depending on its condition. Most visitors go in the late afternoon for the sunset. Sunrise is just as beautiful, with far fewer people."
-  - q: "What is the best season for the baobabs?"
-    a: "The dry season, from April to November, makes the track easier and the light more golden. In the rainy season, the rice paddies around the avenue reflect the trees, which is superb, but the road can become difficult. Both seasons have their charm."
-  - q: "Can I see baobabs anywhere other than Morondava?"
-    a: "Yes. In the South-west, around Tuléar and Ifaty, baobabs grow in the middle of the spiny forest, and the Reniala reserve lets you see some very old ones. In the North, around Diego-Suarez, other species blend into the dry landscapes. You'll also often pass them by the roadside in the West."
-  - q: "Are baobabs under threat?"
-    a: "Several species are. The forests where they grow are disappearing, and young trees struggle to grow back in fields and pastures. Many great solitary baobabs are survivors that are no longer being replaced. Associations are replanting in the Morondava region."
-
+- q: How many species of baobab are there in Madagascar?
+  a: 'Six endemic species, out of eight worldwide. The African baobab, which was introduced, is also found on the island. Each species has its own shape, flowers and region: the most famous, on the avenue near Morondava, are Grandidier''s baobabs.'
+- q: How far is the Avenue of the Baobabs from Morondava?
+  a: About twenty kilometres, or roughly forty-five minutes on the track depending on its condition. Most visitors go in the late afternoon for the sunset. Sunrise is just as beautiful, with far fewer people.
+- q: What is the best season for the baobabs?
+  a: The dry season, from April to November, makes the track easier and the light more golden. In the rainy season the rice fields around the avenue reflect the trees, but the road can become difficult.
+- q: Can I see baobabs anywhere other than Morondava?
+  a: Yes. In the South-west, around Tuléar and Ifaty, baobabs grow in the middle of the spiny forest, and the Reniala reserve lets you see some very old ones. In the North, around Diego-Suarez, other species blend into the dry landscapes. You'll also often pass them by the roadside in the West.
+- q: Are baobabs under threat?
+  a: Several species are. The forests where they grow are disappearing, and young trees struggle to grow back in fields and pastures. Many great solitary baobabs are survivors that are no longer being replaced. Associations are replanting in the Morondava region.
 related:
-  - destinations/morondava
-  - destinations/tulear-ifaty
-  - destinations/tsingy-de-bemaraha
-  - nature/fossa
-  - nature/ravinala
+- destinations/morondava
+- destinations/tulear-ifaty
+- destinations/tsingy-de-bemaraha
+- nature/fossa
+- nature/ravinala
