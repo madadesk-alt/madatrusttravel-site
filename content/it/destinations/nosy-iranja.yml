@@ -1,59 +1,59 @@
-template: "destination"
-name: "Nosy Iranja"
-title: "Nosy Iranja: l'isola delle tartarughe e la lingua di sabbia"
-description: "Guida pratica a Nosy Iranja: due isolotti uniti da una lingua di sabbia, tartarughe marine, escursione in barca da Nosy Be."
+template: destination
+name: Nosy Iranja
+title: 'Nosy Iranja: l''isola delle tartarughe e la lingua di sabbia'
+description: 'Guida pratica a Nosy Iranja: due isolotti uniti da una lingua di sabbia, tartarughe marine, escursione in barca da Nosy Be.'
 favourite: false
-photo_note: "Foto reale in arrivo: la lingua di sabbia di Nosy Iranja"
+photo_note: 'Foto reale in arrivo: la lingua di sabbia di Nosy Iranja'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Il Nord"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Nosy Iranja al miglior prezzo"
-verdict: "Due isolotti a sud-ovest di Nosy Be, uniti con la bassa marea da una lingua di sabbia di quasi 2 km. Le tartarughe marine vengono a deporre le uova. Ci si va in giornata in barca, per camminare tra due mari e nuotare in un'acqua limpidissima. La maggior parte dei visitatori viene in giornata da Nosy Be, con pranzo in spiaggia. Un lodge permette di dormire sull'isola, in pace una volta ripartite le barche. Il mare è più calmo da maggio a novembre."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Nosy Iranja al miglior prezzo
+verdict: 'Due isolotti a sud-ovest di Nosy Be, uniti con la bassa marea da un banco di sabbia di quasi 2 km, dove le tartarughe marine vengono a deporre le uova. La maggior parte dei visitatori arriva in barca per la giornata da Nosy Be: passeggiata tra due mari, bagno in acqua limpidissima, pranzo sulla spiaggia. Un lodge permette di dormire sull''isola, tranquilla una volta ripartite le barche. Il mare è più calmo da maggio a novembre.'
 likes:
-- "La passeggiata sulla lingua di sabbia con la bassa marea"
-- "L'acqua limpida per nuotare e fare snorkeling"
+- La passeggiata sulla lingua di sabbia con la bassa marea
+- L'acqua limpida per nuotare e fare snorkeling
 dislikes:
-- "Una giornata lunga, con molta barca"
-- "Gente nelle ore di punta in alta stagione"
+- Una giornata lunga, con molta barca
+- Gente nelle ore di punta in alta stagione
 sights:
-- name: "La lingua di sabbia"
+- name: La lingua di sabbia
   must: true
-  text: "Unisce Nosy Iranja Be e Nosy Iranja Kely con la bassa marea. Attenzione alla marea che risale."
-- name: "Il villaggio e il faro"
-  text: "Un villaggio di pescatori sull'isola grande e un vecchio faro con vista sull'arcipelago."
-- name: "Le tartarughe"
-  text: "Tartarughe verdi ed embricate depongono sulle spiagge. Restate lontani dai nidi."
+  text: Unisce Nosy Iranja Be e Nosy Iranja Kely con la bassa marea. Attenzione alla marea che risale.
+- name: Il villaggio e il faro
+  text: Un villaggio di pescatori sull'isola grande e un vecchio faro con vista sull'arcipelago.
+- name: Le tartarughe
+  text: Tartarughe verdi ed embricate depongono sulle spiagge. Restate lontani dai nidi.
 tips:
-- kind: "bonplan"
-  text: "Scegliete un giorno in cui la bassa marea cade a metà giornata per godervi la lingua di sabbia."
-- kind: "avoid"
-  text: "Salire su una barca sovraccarica o senza giubbotti, o partire con mare grosso."
+- kind: bonplan
+  text: Scegliete un giorno in cui la bassa marea cade a metà giornata per godervi la lingua di sabbia.
+- kind: avoid
+  text: Salire su una barca sovraccarica o senza giubbotti, o partire con mare grosso.
 getting_there:
-- how: "Da Nosy Be"
-  text: "in motoscafo da Ambatoloaka o Hell-Ville, circa 1 ora-1 ora e mezza."
-- how: "Formula"
-  text: "escursione in giornata, o una notte nel lodge dell'isola."
+- how: Da Nosy Be
+  text: in motoscafo da Ambatoloaka o Hell-Ville, circa 1 ora-1 ora e mezza.
+- how: Formula
+  text: escursione in giornata, o una notte nel lodge dell'isola.
 facts:
-- label: "Quanti giorni"
-  value: "Una giornata, o 1 notte"
-- label: "Periodo migliore"
-  value: "Da maggio a ottobre"
-- label: "Escursione"
-  value: "Fascia indicativa: 50-200 € a persona secondo la barca"
+- label: Quanti giorni
+  value: Una giornata, o 1 notte
+- label: Periodo migliore
+  value: Da maggio a ottobre
+- label: Escursione
+  value: 'Fascia indicativa: 50-200 € a persona secondo la barca'
 related:
-- "destinations/nosy-be"
+- destinations/nosy-be
 faq:
-- q: "Si può dormire a Nosy Iranja?"
-  a: "Sì, l'isola ha un lodge. La maggior parte dei visitatori viene in giornata da Nosy Be."
-- q: "Si vedono le tartarughe deporre?"
-  a: "A volte, la sera, nella stagione della deposizione. Durante un'escursione in giornata è raro."
+- q: Si può dormire a Nosy Iranja?
+  a: Sì, l'isola ha un lodge. La sera, ripartite le barche della giornata, l'isola è tranquilla.
+- q: Si vedono le tartarughe deporre?
+  a: A volte, la sera, nella stagione della deposizione. Durante un'escursione in giornata è raro.
 sources:
-- name: "Routard: isola di Nosy Iranja (in francese)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja"
-- name: "FairMoove: Nosy Iranja, durata e prezzo (in francese)"
-  url: "https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja"
+- name: 'Routard: isola di Nosy Iranja (in francese)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ile-de-nosy-iranja
+- name: 'FairMoove: Nosy Iranja, durata e prezzo (in francese)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/iles-nord-ouest/nosy-iranja

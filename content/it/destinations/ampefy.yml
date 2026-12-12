@@ -1,60 +1,60 @@
-template: "destination"
-name: "Ampefy e il lago Itasy"
-title: "Ampefy e il lago Itasy: cascate della Lily e geyser | MadaTrust"
-description: "Guida pratica ad Ampefy: lago Itasy, cascate della Lily, geyser di Analavory, escursioni sui vulcani, circa 120 km a ovest di Antananarivo."
+template: destination
+name: Ampefy e il lago Itasy
+title: 'Ampefy e il lago Itasy: cascate della Lily e geyser | MadaTrust'
+description: 'Guida pratica ad Ampefy: lago Itasy, cascate della Lily, geyser di Analavory, escursioni sui vulcani, circa 120 km a ovest di Antananarivo.'
 favourite: false
-photo_note: "Foto reale in arrivo: il lago Itasy da Ampefy"
+photo_note: 'Foto reale in arrivo: il lago Itasy da Ampefy'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Gli Altopiani"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Ampefy al miglior prezzo"
-verdict: "Una cittadina sulle rive del lago Itasy, circa 120 km a ovest di Tana. Il paesaggio vulcanico offre cascate, geyser e sentieri facili. È la fuga ideale per una o due notti, o una tappa sulla strada per Miandrivazo. Ampefy piace agli abitanti di Tana, che ci vengono nel fine settimana. In settimana trovate calma e alberghi meno pieni. I sentieri sono facili e adatti alle famiglie."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Gli Altopiani
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Ampefy al miglior prezzo
+verdict: Una piccola città sul lago Itasy, a circa 120 km a ovest di Tana. Intorno, un paesaggio vulcanico con cascate, geyser e sentieri facili, adatti alle famiglie. Ci si viene per uno o due giorni, o come tappa sulla strada per Miandrivazo. Gli abitanti di Tana ci passano il fine settimana; in settimana è più tranquillo e gli hotel sono meno pieni.
 likes:
-- "Le cascate della Lily, a piedi dal villaggio"
-- "La calma del lago dopo il caos di Tana"
+- Le cascate della Lily, a piedi dal villaggio
+- La calma del lago dopo il caos di Tana
 dislikes:
-- "Poco da fare oltre i due giorni"
-- "Fine settimana affollati quando arrivano gli abitanti di Tana"
+- Poco da fare oltre i due giorni
+- Fine settimana affollati quando arrivano gli abitanti di Tana
 sights:
-- name: "Le cascate della Lily"
+- name: Le cascate della Lily
   must: true
-  text: "Due cascate di oltre venti metri sul fiume Lily, da raggiungere con un sentiero tra risaie e villaggi."
-- name: "I geyser di Analavory"
-  text: "Sorgenti fredde che sgorgano tra cupole di depositi minerali arancioni. Una sosta venendo da Tana."
-- name: "Il lago Itasy e l'isolotto della Vergine"
-  text: "Giro in piroga sul lago, poi la vista dalla collina della Vergine."
+  text: Due cascate di oltre venti metri sul fiume Lily, da raggiungere con un sentiero tra risaie e villaggi.
+- name: I geyser di Analavory
+  text: Sorgenti fredde che sgorgano tra cupole di depositi minerali arancioni. Una sosta venendo da Tana.
+- name: Il lago Itasy e l'isolotto della Vergine
+  text: Giro in piroga sul lago, poi la vista dalla collina della Vergine.
 tips:
-- kind: "bonplan"
-  text: "Venite in settimana: sentieri e lago sono quasi solo per voi."
-- kind: "avoid"
-  text: "Tornare a Tana di notte: partite prima del tardo pomeriggio."
+- kind: bonplan
+  text: 'Venite in settimana: sentieri e lago sono quasi solo per voi.'
+- kind: avoid
+  text: 'Tornare a Tana di notte: partite prima del tardo pomeriggio.'
 getting_there:
-- how: "Da Antananarivo"
-  text: "sulla RN1 verso ovest, circa 120 km e 2 ore e mezza-3 ore di strada."
-- how: "Verso ovest"
-  text: "Ampefy si trova sulla strada per Tsiroanomandidy e può fare da tappa verso Miandrivazo."
+- how: Da Antananarivo
+  text: sulla RN1 verso ovest, circa 120 km e 2 ore e mezza-3 ore di strada.
+- how: Verso ovest
+  text: Ampefy si trova sulla strada per Tsiroanomandidy e può fare da tappa verso Miandrivazo.
 facts:
-- label: "Quanti giorni"
-  value: "1-2 notti"
-- label: "Periodo migliore"
-  value: "Tutto l'anno, più secco da aprile a ottobre"
-- label: "Altitudine"
-  value: "Circa 1.200 m"
+- label: Quanti giorni
+  value: 1-2 notti
+- label: Periodo migliore
+  value: Tutto l'anno, più secco da aprile a ottobre
+- label: Altitudine
+  value: Circa 1.200 m
 related:
-- "destinations/antananarivo"
-- "destinations/antsirabe"
+- destinations/antananarivo
+- destinations/antsirabe
 faq:
-- q: "Si può fare Ampefy in giornata da Tana?"
-  a: "Sì, ma si passano cinque o sei ore in strada. Una notte sul lago rende la visita molto più piacevole."
-- q: "I geyser sono caldi?"
-  a: "No, sono geyser di acqua fredda e frizzante. I depositi minerali danno loro i colori."
+- q: Si può fare Ampefy in giornata da Tana?
+  a: Sì, ma passate cinque o sei ore in strada tra andata e ritorno. Con una notte sul lago vedete cascate e geyser e fate un giro in piroga senza fretta.
+- q: I geyser sono caldi?
+  a: No, sono geyser di acqua fredda e frizzante. I depositi minerali danno loro i colori.
 sources:
-- name: "Routard: Ampefy, cascate della Lily e geyser (in francese)"
-  url: "https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm"
-- name: "Wikipedia: regione Itasy (lago, cascate, geyser, in inglese)"
-  url: "https://en.wikipedia.org/wiki/Itasy_Region"
+- name: 'Routard: Ampefy, cascate della Lily e geyser (in francese)'
+  url: https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm
+- name: 'Wikipedia: regione Itasy (lago, cascate, geyser, in inglese)'
+  url: https://en.wikipedia.org/wiki/Itasy_Region

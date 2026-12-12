@@ -1,61 +1,61 @@
-template: "destination"
-name: "Kirindy Mitea e Belo-sur-Mer"
-title: "Kirindy Mitea e Belo-sur-Mer: baobab, lagune e dhow | MadaTrust"
-description: "Guida pratica a Kirindy Mitea e Belo-sur-Mer: parco nazionale costiero, laghi con fenicotteri, baobab, costruttori di dhow, accesso su pista o in barca da Morondava."
+template: destination
+name: Kirindy Mitea e Belo-sur-Mer
+title: 'Kirindy Mitea e Belo-sur-Mer: baobab, lagune e dhow | MadaTrust'
+description: 'Guida pratica a Kirindy Mitea e Belo-sur-Mer: parco nazionale costiero, laghi con fenicotteri, baobab, costruttori di dhow, accesso su pista o in barca da Morondava.'
 favourite: false
-photo_note: "Foto reale in arrivo: un dhow in costruzione a Belo-sur-Mer"
+photo_note: 'Foto reale in arrivo: un dhow in costruzione a Belo-sur-Mer'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "L'Ovest"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Belo-sur-Mer al miglior prezzo"
-verdict: "A sud di Morondava, il parco nazionale di Kirindy Mitea unisce foresta secca, baobab, mangrovie, laghi salati e isolotti. Belo-sur-Mer, villaggio di pescatori vezo, fa da base. Si viene per la calma, gli uccelli e i carpentieri che costruiscono ancora i dhow a mano. Il luogo resta poco frequentato, con qualche albergo semplice in riva alla laguna. Il viaggio da Morondava fa parte dell'avventura, su pista o via mare. Restate tre o quattro notti per goderlo senza fretta."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: L'Ovest
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Belo-sur-Mer al miglior prezzo
+verdict: A sud di Morondava, il parco nazionale di Kirindy Mitea unisce foresta secca, baobab, mangrovie, laghi salati e isolotti. Belo-sur-Mer, villaggio di pescatori vezo, fa da base. Ci si viene per la calma, gli uccelli e i carpentieri che costruiscono ancora sambuchi a mano. È poco frequentato, con qualche hotel semplice sulla laguna. Ci si arriva da Morondava per pista o via mare.
 likes:
-- "I cantieri dei dhow sulla spiaggia"
-- "I fenicotteri sui laghi del parco"
+- I cantieri dei dhow sulla spiaggia
+- I fenicotteri sui laghi del parco
 dislikes:
-- "Un accesso lungo, su pista o via mare"
-- "Il gran caldo da dicembre a febbraio"
+- Un accesso lungo, su pista o via mare
+- Il gran caldo da dicembre a febbraio
 sights:
-- name: "I cantieri dei dhow"
+- name: I cantieri dei dhow
   must: true
-  text: "A Belo-sur-Mer i carpentieri costruiscono velieri in legno senza progetti, con gesti tramandati di padre in figlio."
-- name: "Il parco nazionale di Kirindy Mitea"
+  text: A Belo-sur-Mer i carpentieri costruiscono velieri in legno senza progetti, con gesti tramandati di padre in figlio.
+- name: Il parco nazionale di Kirindy Mitea
   must: true
-  text: "Foresta secca, baobab e laghi con fenicotteri. Il parco conta una sessantina di specie di uccelli e diversi lemuri."
-- name: "Gli isolotti al largo"
-  text: "Banchi di sabbia per lo snorkeling, da raggiungere in piroga."
+  text: Foresta secca, baobab e laghi con fenicotteri. Il parco conta una sessantina di specie di uccelli e diversi lemuri.
+- name: Gli isolotti al largo
+  text: Banchi di sabbia per lo snorkeling, da raggiungere in piroga.
 tips:
-- kind: "bonplan"
-  text: "Restate almeno tre o quattro notti: l'accesso è lungo e il parco si visita meglio la mattina presto."
-- kind: "avoid"
-  text: "Prendere la pista dopo forti piogge: può diventare impraticabile."
+- kind: bonplan
+  text: 'Restate almeno tre o quattro notti: l''accesso è lungo e il parco si visita meglio la mattina presto.'
+- kind: avoid
+  text: 'Prendere la pista dopo forti piogge: può diventare impraticabile.'
 getting_there:
-- how: "Da Morondava su pista"
-  text: "circa 70-80 km di pista sabbiosa, 4 ore in 4x4, da maggio a novembre."
-- how: "Da Morondava via mare"
-  text: "da 2 ore e mezza a 3 ore in barca a motore, secondo il mare."
+- how: Da Morondava su pista
+  text: circa 70-80 km di pista sabbiosa, 4 ore in 4x4, da maggio a novembre.
+- how: Da Morondava via mare
+  text: da 2 ore e mezza a 3 ore in barca a motore, secondo il mare.
 facts:
-- label: "Quanti giorni"
-  value: "3-4 notti"
-- label: "Periodo migliore"
-  value: "Da maggio a novembre"
-- label: "Guida"
-  value: "Obbligatoria nel parco"
+- label: Quanti giorni
+  value: 3-4 notti
+- label: Periodo migliore
+  value: Da maggio a novembre
+- label: Guida
+  value: Obbligatoria nel parco
 related:
-- "destinations/morondava"
-- "destinations/tsingy-de-bemaraha"
+- destinations/morondava
+- destinations/tsingy-de-bemaraha
 faq:
-- q: "Kirindy Mitea è la stessa cosa della foresta di Kirindy?"
-  a: "No. La foresta di Kirindy, nota per il fossa, si trova a nord di Morondava. Il parco di Kirindy Mitea è a sud, intorno a Belo-sur-Mer."
-- q: "Pista o barca?"
-  a: "La barca è più rapida con mare calmo. La pista attraversa villaggi e fiumi, ma richiede un 4x4 e la stagione secca."
+- q: Kirindy Mitea è la stessa cosa della foresta di Kirindy?
+  a: No. La foresta di Kirindy, nota per il fossa, si trova a nord di Morondava. Il parco di Kirindy Mitea è a sud, intorno a Belo-sur-Mer.
+- q: Pista o barca?
+  a: La barca è più rapida con mare calmo. La pista attraversa villaggi e fiumi, ma richiede un 4x4 e la stagione secca.
 sources:
-- name: "Wikipedia: Kirindy Mitea National Park (accesso in barca o su pista, in inglese)"
-  url: "https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park"
-- name: "Routard: Belo-sur-Mer, cantieri e saline (in francese)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer"
+- name: 'Wikipedia: Kirindy Mitea National Park (accesso in barca o su pista, in inglese)'
+  url: https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park
+- name: 'Routard: Belo-sur-Mer, cantieri e saline (in francese)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer

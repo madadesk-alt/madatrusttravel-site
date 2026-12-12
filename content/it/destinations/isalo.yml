@@ -1,68 +1,61 @@
 template: destination
-name: "Isalo"
-title: "Parco nazionale dell'Isalo: trekking, piscine naturali, lemuri"
-description: "Guida pratica dell'Isalo: canyon, piscine naturali, lemuri, trekking, quando andare e come arrivare sulla RN7."
+name: Isalo
+title: 'Parco nazionale dell''Isalo: trekking, piscine naturali, lemuri'
+description: 'Guida pratica dell''Isalo: canyon, piscine naturali, lemuri, trekking, quando andare e come arrivare sulla RN7.'
 favourite: true
-photo_note: "Foto reale in arrivo: piscina naturale o finestra dell'Isalo"
+photo_note: 'Foto reale in arrivo: piscina naturale o finestra dell''Isalo'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinazioni"
-    page: destinations
-  - name: "Il Sud"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "L'Isalo al miglior prezzo"
-
-verdict: "Un massiccio di arenaria scolpito da canyon, falesie e oasi, sulla strada del Sud. Si cammina tra piscine naturali e foreste a galleria dove vivono i lemuri catta. Una delle tappe più belle della RN7. Due notti vi danno il tempo per la piscina naturale, il canyon dei Maki e un tramonto alla Finestra. A metà giornata fa molto caldo: partite a camminare presto. Ranohira, all'ingresso del parco, riunisce alberghi e ufficio delle guide."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: L'Isalo al miglior prezzo
+verdict: Un massiccio di arenaria scavato da canyon, falesie e oasi, sulla RN7 tra Fianarantsoa e Tulear. Si cammina tra piscine naturali e foreste a galleria dove vivono i lemuri catta. Due notti bastano per la piscina naturale, il canyon dei Makis e il tramonto alla Finestra. A mezzogiorno il caldo è forte, quindi si parte a camminare presto. Gli hotel e l'ufficio delle guide sono a Ranohira, all'ingresso del parco.
 likes:
-  - "Il bagno nelle piscine naturali"
-  - "I lemuri catta nel canyon"
-  - "Il tramonto alla finestra dell'Isalo"
+- Il bagno nelle piscine naturali
+- I lemuri catta nel canyon
+- Il tramonto alla finestra dell'Isalo
 dislikes:
-  - "Il caldo da dicembre a febbraio"
-  - "Poca ombra sull'altopiano tra un canyon e l'altro"
-
+- Il caldo da dicembre a febbraio
+- Poca ombra sull'altopiano tra un canyon e l'altro
 sights:
-  - name: "La piscina naturale"
-    must: true
-    text: "Una vasca d'acqua limpida ai piedi di una cascata, al termine di un bel trekking."
-  - name: "Canyon dei Maki"
-    must: true
-    text: "Una gola ombreggiata dove si incontrano spesso i lemuri catta."
-  - name: "Piscine blu e nera"
-    text: "Due vasche una dopo l'altra, tra le falesie."
-  - name: "La finestra dell'Isalo"
-    text: "Un arco di roccia famoso per il tramonto."
-
+- name: La piscina naturale
+  must: true
+  text: Una vasca d'acqua limpida ai piedi di una cascata, al termine dell'escursione più nota del parco.
+- name: Canyon dei Maki
+  must: true
+  text: Una gola ombreggiata dove si incontrano spesso i lemuri catta.
+- name: Piscine blu e nera
+  text: Due vasche una dopo l'altra, ai piedi delle falesie.
+- name: La finestra dell'Isalo
+  text: Un arco di roccia dove si viene a vedere il tramonto.
 tips:
-  - kind: bonplan
-    text: "Parti presto la mattina: fa più fresco e gli animali sono più attivi."
-  - kind: avoid
-    text: "Sottovalutare acqua e sole: porta almeno due litri a persona per un trekking."
-
+- kind: bonplan
+  text: 'Parti presto la mattina: fa più fresco e gli animali sono più attivi.'
+- kind: avoid
+  text: 'Sottovalutare acqua e sole: porta almeno due litri a persona per un trekking.'
 getting_there:
-  - how: "Sulla RN7"
-    text: "l'Isalo è una tappa della RN7 tra Fianarantsoa e Tuléar. Il villaggio di Ranohira è la porta del parco. Ranohira è a circa 285 km da Fianarantsoa, 5-6 ore di strada."
-  - how: "Da Tuléar"
-    text: "l'aeroporto più vicino è quello di Tuléar, collegato a Tana con voli interni. Poi contate circa 240 km e 5-6 ore di strada fino a Ranohira; il tratto vicino a Tuléar è in cattivo stato."
-
+- how: Sulla RN7
+  text: l'Isalo è una tappa della RN7 tra Fianarantsoa e Tuléar. Il villaggio di Ranohira è la porta del parco. Ranohira è a circa 285 km da Fianarantsoa, 5-6 ore di strada.
+- how: Da Tuléar
+  text: l'aeroporto più vicino è quello di Tuléar, collegato a Tana con voli interni. Poi contate circa 240 km e 5-6 ore di strada fino a Ranohira; il tratto vicino a Tuléar è in cattivo stato.
 facts:
-  - label: "Quanti giorni"
-    value: "2-3 giorni"
-  - label: "Periodo migliore"
-    value: "Da aprile a giugno, settembre-ottobre"
-  - label: "Guida"
-    value: "Obbligatoria nel parco"
-  - label: "Budget"
-    value: "Fascia indicativa: circa 60-120 € al giorno a persona sul posto, in due, voli esclusi"
-
+- label: Quanti giorni
+  value: 2-3 giorni
+- label: Periodo migliore
+  value: Da aprile a giugno, settembre-ottobre
+- label: Guida
+  value: Obbligatoria nel parco
+- label: Budget
+  value: 'Fascia indicativa: circa 60-120 € al giorno a persona sul posto, in due, voli esclusi'
 related:
-  - preparer/meilleure-saison
-  - destinations/andasibe
-
+- preparer/meilleure-saison
+- destinations/andasibe
 faq:
-  - q: "Quale trekking fare all'Isalo?"
-    a: "L'anello verso la piscina naturale è il più conosciuto. La guida adatterà il percorso al tuo livello e al tempo che hai."
-  - q: "Ci si può fare il bagno all'Isalo?"
-    a: "Sì, nelle piscine naturali, seguendo le indicazioni della guida."
+- q: Quale trekking fare all'Isalo?
+  a: Il percorso verso la piscina naturale è il più noto, con una vasca d'acqua limpida ai piedi di una cascata. Il canyon dei Makis e le piscine blu e nera si aggiungono facilmente. La guida adatta il giro al vostro livello e al tempo che avete.
+- q: Ci si può fare il bagno all'Isalo?
+  a: Sì, nelle piscine naturali, seguendo le indicazioni della guida. Mettete un costume nello zaino.

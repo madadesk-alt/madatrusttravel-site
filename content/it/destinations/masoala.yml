@@ -1,62 +1,62 @@
-template: "destination"
-name: "Masoala"
-title: "Parco nazionale di Masoala: foresta pluviale e baia d'Antongil"
-description: "Guida pratica di Masoala: foresta primaria, vari rosso, balene nella baia di Antongil, accesso in aereo e poi in barca da Maroantsetra."
+template: destination
+name: Masoala
+title: 'Parco nazionale di Masoala: foresta pluviale e baia d''Antongil'
+description: 'Guida pratica di Masoala: foresta primaria, vari rosso, balene nella baia di Antongil, accesso in aereo e poi in barca da Maroantsetra.'
 favourite: false
-photo_note: "Foto reale in arrivo: foresta di Masoala sul mare"
+photo_note: 'Foto reale in arrivo: foresta di Masoala sul mare'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "L'Est"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Masoala al miglior prezzo"
-verdict: "Il più grande parco nazionale del Madagascar copre quasi tutta una penisola del Nord-Est. La foresta primaria scende fino al mare. Nessuna strada vi entra: arrivate in aereo a Maroantsetra, poi in barca. Masoala chiede tempo e budget, e ripaga chi ama la foresta. Lodge e campi sono semplici, e la pioggia cade quasi tutto l'anno. Prevedete almeno quattro notti sulla penisola per la foresta, il mare e i trasferimenti in barca. Da luglio a settembre incrociate spesso le balene durante la traversata."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: L'Est
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Masoala al miglior prezzo
+verdict: 'Il più grande parco nazionale del Madagascar copre quasi tutta una penisola del nord-est, dove la foresta primaria scende fino al mare. Nessuna strada vi entra: si arriva in aereo a Maroantsetra, poi in barca. Il viaggio richiede tempo e budget. I lodge e i campi sono semplici, e piove quasi tutto l''anno. Prevedete almeno quattro notti sulla penisola per la foresta, il mare e i trasferimenti. Da luglio a settembre si incontrano spesso balene durante la traversata.'
 likes:
-- "La foresta che tocca il mare"
-- "Il vari rosso, che si vede solo qui"
-- "Le balene da luglio a settembre durante la traversata"
+- La foresta che tocca il mare
+- Il vari rosso, che si vede solo qui
+- Le balene da luglio a settembre durante la traversata
 dislikes:
-- "Una delle regioni più piovose dell'isola"
-- "Un accesso lungo e costoso, che dipende dal mare"
+- Una delle regioni più piovose dell'isola
+- Un accesso lungo e costoso, che dipende dal mare
 sights:
-- name: "La foresta primaria"
+- name: La foresta primaria
   must: true
-  text: "Sentieri ripidi, ruscelli da guadare, palme, orchidee e felci. Si cerca il vari rosso, endemico della penisola."
-- name: "Nosy Mangabe"
-  text: "Un'isola boscosa della baia di Antongil, parte del parco, a una breve traversata da Maroantsetra."
-- name: "Le balene della baia di Antongil"
+  text: Sentieri ripidi, ruscelli da guadare, palme, orchidee e felci. Si cerca il vari rosso, endemico della penisola.
+- name: Nosy Mangabe
+  text: Un'isola boscosa della baia di Antongil, parte del parco, a una breve traversata da Maroantsetra.
+- name: Le balene della baia di Antongil
   must: true
-  text: "Da luglio a settembre le megattere entrano nella baia per partorire. Potete vederle dalla costa e durante i trasferimenti in barca."
+  text: Da luglio a settembre le megattere entrano nella baia per partorire. Potete vederle dalla costa e durante i trasferimenti in barca.
 tips:
-- kind: "bonplan"
-  text: "Partite da Maroantsetra di primo mattino: il mare è più calmo."
-- kind: "avoid"
-  text: "Venire durante la stagione dei cicloni, da gennaio a marzo."
+- kind: bonplan
+  text: 'Partite da Maroantsetra di primo mattino: il mare è più calmo.'
+- kind: avoid
+  text: Venire durante la stagione dei cicloni, da gennaio a marzo.
 getting_there:
-- how: "In aereo"
-  text: "volo interno fino a Maroantsetra, porta d'accesso al parco."
-- how: "In barca"
-  text: "2-3 ore di traversata della baia di Antongil da Maroantsetra, a seconda del mare. I lodge organizzano i trasferimenti: prenotateli in anticipo."
+- how: In aereo
+  text: volo interno fino a Maroantsetra, porta d'accesso al parco.
+- how: In barca
+  text: '2-3 ore di traversata della baia di Antongil da Maroantsetra, a seconda del mare. I lodge organizzano i trasferimenti: prenotateli in anticipo.'
 facts:
-- label: "Quanti giorni"
-  value: "3-4 notti, più Maroantsetra"
-- label: "Periodo migliore"
-  value: "Da settembre a dicembre, il periodo meno piovoso"
-- label: "Guida"
-  value: "Obbligatoria nel parco"
+- label: Quanti giorni
+  value: 3-4 notti, più Maroantsetra
+- label: Periodo migliore
+  value: Da settembre a dicembre, il periodo meno piovoso
+- label: Guida
+  value: Obbligatoria nel parco
 related:
-- "destinations/sainte-marie"
-- "preparer/meilleure-saison"
+- destinations/sainte-marie
+- preparer/meilleure-saison
 faq:
-- q: "Si può arrivare a Masoala su strada?"
-  a: "No. Nessuna strada entra nel parco. Raggiungete Maroantsetra in aereo, poi il parco in barca, oppure a piedi con un lungo trekking."
-- q: "Masoala va bene per un primo viaggio?"
-  a: "Meglio per un secondo. Il parco richiede diversi giorni, trasferimenti che dipendono dal meteo e una buona forma per i sentieri."
+- q: Si può arrivare a Masoala su strada?
+  a: No. Nessuna strada entra nel parco. Raggiungete Maroantsetra in aereo, poi il parco in barca, oppure a piedi con un lungo trekking.
+- q: Masoala va bene per un primo viaggio?
+  a: Meglio per un secondo viaggio. Il parco richiede diversi giorni, trasferimenti che dipendono dal meteo e una buona forma per i sentieri ripidi.
 sources:
-- name: "Wikipedia: Masoala National Park (stagione, accesso in barca)"
-  url: "https://en.wikipedia.org/wiki/Masoala_National_Park"
-- name: "Lonely Planet: Parc National de Masoala (balene, stagione)"
-  url: "https://www.lonelyplanet.com/madagascar/attractions/parc-national-de-masoala/a/poi-sig/1521721/355367"
+- name: 'Wikipedia: Masoala National Park (stagione, accesso in barca)'
+  url: https://en.wikipedia.org/wiki/Masoala_National_Park
+- name: 'Lonely Planet: Parc National de Masoala (balene, stagione)'
+  url: https://www.lonelyplanet.com/madagascar/attractions/parc-national-de-masoala/a/poi-sig/1521721/355367

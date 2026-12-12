@@ -1,60 +1,60 @@
-template: "destination"
-name: "Manakara e il treno FCE"
-title: "Manakara e il treno FCE: la costa sud-est | MadaTrust"
-description: "Guida pratica a Manakara: treno Fianarantsoa-Côte Est, canale dei Pangalanes, spiaggia e piroghe sulla costa sud-est."
+template: destination
+name: Manakara e il treno FCE
+title: 'Manakara e il treno FCE: la costa sud-est | MadaTrust'
+description: 'Guida pratica a Manakara: treno Fianarantsoa-Côte Est, canale dei Pangalanes, spiaggia e piroghe sulla costa sud-est.'
 favourite: false
-photo_note: "Foto reale in arrivo: il treno FCE in stazione"
+photo_note: 'Foto reale in arrivo: il treno FCE in stazione'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "L'Est"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Manakara al miglior prezzo"
-verdict: "Una città costiera del sud-est, al capolinea del treno che scende da Fianarantsoa. Il viaggio in treno dura una giornata o più, attraverso 48 gallerie, foreste e villaggi. All'arrivo si scopre in piroga il sud del canale dei Pangalanes. La città si trova alla fine della RN12, lontano dai grandi circuiti. Due notti vi lasciano il tempo del canale e di un giro in piroga. Il treno ha fatto la fama di Manakara, ma verificate che circoli prima di costruirci intorno il viaggio."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: L'Est
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Manakara al miglior prezzo
+verdict: Una città costiera del sud-est, capolinea del treno che scende da Fianarantsoa in una giornata o più, attraverso 48 gallerie, foreste e villaggi. Sul posto si scopre in piroga il sud del canale dei Pangalanes. La città è alla fine della RN12, fuori dai grandi circuiti, e due notti bastano. Verificate che il treno circoli prima di costruirci attorno il viaggio.
 likes:
-- "La vita dei villaggi vista dal treno"
-- "Le gite in piroga sul canale"
+- La vita dei villaggi vista dal treno
+- Le gite in piroga sul canale
 dislikes:
-- "Un treno lento e spesso sospeso"
-- "Un mare troppo pericoloso per il bagno"
+- Un treno lento e spesso sospeso
+- Un mare troppo pericoloso per il bagno
 sights:
-- name: "Il treno FCE"
+- name: Il treno FCE
   must: true
-  text: "163 km di binari, 48 gallerie e 67 ponti tra Fianarantsoa e Manakara. Il viaggio dura spesso dieci ore o più."
-- name: "Il canale dei Pangalanes"
-  text: "Gite in piroga tra villaggi di pescatori e foreste sull'acqua."
-- name: "Il lungomare"
-  text: "Una lunga spiaggia battuta dalle onde, bella per camminare, non per nuotare."
+  text: 163 km di binari, 48 gallerie e 67 ponti tra Fianarantsoa e Manakara. Il viaggio dura spesso dieci ore o più.
+- name: Il canale dei Pangalanes
+  text: Gite in piroga tra villaggi di pescatori e foreste sull'acqua.
+- name: Il lungomare
+  text: Una lunga spiaggia battuta dalle onde, per camminare ma non per nuotare.
 tips:
-- kind: "bonplan"
-  text: "Prendete il treno da Fianarantsoa verso Manakara: attraversate il tratto più bello in pieno giorno."
-- kind: "avoid"
-  text: "Fare il bagno nell'oceano: le correnti sono forti e ci sono squali."
+- kind: bonplan
+  text: 'Prendete il treno da Fianarantsoa verso Manakara: attraversate il tratto più bello in pieno giorno.'
+- kind: avoid
+  text: 'Fare il bagno nell''oceano: le correnti sono forti e ci sono squali.'
 getting_there:
-- how: "In treno da Fianarantsoa"
-  text: "in teoria il martedì e il sabato, ritorno il mercoledì e la domenica. Confermate sul posto: la linea si ferma spesso."
-- how: "Su strada"
-  text: "da Ranomafana sulla RN25 e poi la RN12, diverse ore di strada."
+- how: In treno da Fianarantsoa
+  text: 'in teoria il martedì e il sabato, ritorno il mercoledì e la domenica. Confermate sul posto: la linea si ferma spesso.'
+- how: Su strada
+  text: da Ranomafana sulla RN25 e poi la RN12, diverse ore di strada.
 facts:
-- label: "Quanti giorni"
-  value: "2 notti"
-- label: "Periodo migliore"
-  value: "Da settembre a dicembre, più secco"
-- label: "Treno"
-  value: "Orari da confermare sul posto"
+- label: Quanti giorni
+  value: 2 notti
+- label: Periodo migliore
+  value: Da settembre a dicembre, più secco
+- label: Treno
+  value: Orari da confermare sul posto
 related:
-- "destinations/fianarantsoa"
-- "destinations/canal-des-pangalanes"
+- destinations/fianarantsoa
+- destinations/canal-des-pangalanes
 faq:
-- q: "Il treno FCE circola in questo momento?"
-  a: "La linea ha avuto lunghe interruzioni e lo Stato ne annuncia il rilancio. Chiedete alla vostra agenzia di verificare poco prima della partenza."
-- q: "Quanto dura il viaggio?"
-  a: "Calcolate almeno una decina di ore. I guasti possono allungarlo molto."
+- q: Il treno FCE circola in questo momento?
+  a: La linea ha avuto lunghe interruzioni e lo Stato ne annuncia il rilancio. Chiedete alla vostra agenzia di verificare poco prima della partenza.
+- q: Quanto dura il viaggio?
+  a: Calcolate almeno una decina di ore per 163 km, 48 gallerie e 67 ponti. I guasti possono allungarlo molto. Portate acqua, snack e pazienza.
 sources:
-- name: "Lonely Planet: viaggiare sul treno lento del Madagascar (in inglese)"
-  url: "https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train"
-- name: "L'Express de Madagascar: il treno inizia la sua rinascita (ottobre 2026, in francese)"
-  url: "https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html"
+- name: 'Lonely Planet: viaggiare sul treno lento del Madagascar (in inglese)'
+  url: https://www.lonelyplanet.com/articles/travelling-on-madagascars-slow-train
+- name: 'L''Express de Madagascar: il treno inizia la sua rinascita (ottobre 2026, in francese)'
+  url: https://www.lexpress.mg/2026/10/transports-ferroviaires-le-train-entame.html

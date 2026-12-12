@@ -1,62 +1,62 @@
-template: "destination"
-name: "Ankarafantsika"
-title: "Parco nazionale di Ankarafantsika: sifaka e lago Ravelobe"
-description: "Guida pratica di Ankarafantsika: foresta secca, sifaka di Coquerel, lago Ravelobe e i suoi coccodrilli, sulla RN4 a due ore da Mahajanga."
+template: destination
+name: Ankarafantsika
+title: 'Parco nazionale di Ankarafantsika: sifaka e lago Ravelobe'
+description: 'Guida pratica di Ankarafantsika: foresta secca, sifaka di Coquerel, lago Ravelobe e i suoi coccodrilli, sulla RN4 a due ore da Mahajanga.'
 favourite: false
-photo_note: "Foto reale in arrivo: sifaka di Coquerel"
+photo_note: 'Foto reale in arrivo: sifaka di Coquerel'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Il Nord-Ovest"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Ankarafantsika al miglior prezzo"
-verdict: "Una foresta secca attraversata dalla RN4, a due ore da Mahajanga. I sifaka di Coquerel vivono vicino alla stazione di Ampijoroa, dove partono i sentieri. Il lago Ravelobe attira uccelli acquatici e coccodrilli. Una tappa semplice sulla strada del Nord-Ovest. Una notte sul posto basta per una passeggiata serale e un'uscita all'alba, i momenti migliori per la fauna. Il parco protegge anche uccelli rari dell'Ovest, e gli appassionati ci restano volentieri due giorni."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord-Ovest
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Ankarafantsika al miglior prezzo
+verdict: Una foresta secca attraversata dalla RN4, a due ore da Mahajanga. I sifaka di Coquerel vivono vicino alla stazione di Ampijoroa, dove partono i sentieri. Il lago Ravelobe attira uccelli acquatici e coccodrilli. Una tappa semplice sulla strada del Nord-Ovest. Una notte sul posto basta per una passeggiata serale e un'uscita all'alba, i momenti migliori per la fauna. Il parco protegge anche uccelli rari dell'Ovest, e gli appassionati ci restano volentieri due giorni.
 likes:
-- "I sifaka vicino ai sentieri"
-- "L'uscita in barca sul lago Ravelobe"
-- "Un accesso facile su strada in buono stato"
+- I sifaka vicino ai sentieri
+- L'uscita in barca sul lago Ravelobe
+- Un accesso facile su strada in buono stato
 dislikes:
-- "Il caldo da aprile a ottobre"
-- "Le zanzare vicino al lago"
+- Il caldo da aprile a ottobre
+- Le zanzare vicino al lago
 sights:
-- name: "I sentieri di Ampijoroa"
+- name: I sentieri di Ampijoroa
   must: true
-  text: "Foresta secca, baobab, lemuri e camaleonti su percorsi facili dalla stazione forestale."
-- name: "Il lago Ravelobe"
+  text: Foresta secca, baobab, lemuri e camaleonti su percorsi facili dalla stazione forestale.
+- name: Il lago Ravelobe
   must: true
-  text: "Un giro in barca per avvicinare gli uccelli acquatici e osservare i coccodrilli del Nilo."
-- name: "La passeggiata notturna"
-  text: "Microcebi, camaleonti e gechi ai margini del parco, con una guida."
+  text: Un giro in barca per avvicinare gli uccelli acquatici e osservare i coccodrilli del Nilo.
+- name: La passeggiata notturna
+  text: Microcebi, camaleonti e gechi ai margini del parco, con una guida.
 tips:
-- kind: "bonplan"
-  text: "Camminate di primo mattino: gli animali sono attivi e l'aria è più fresca."
-- kind: "avoid"
-  text: "Partire senza cappello né crema solare: nella stagione secca il caldo è forte."
+- kind: bonplan
+  text: 'Camminate di primo mattino: gli animali sono attivi e l''aria è più fresca.'
+- kind: avoid
+  text: 'Partire senza cappello né crema solare: nella stagione secca il caldo è forte.'
 getting_there:
-- how: "Da Mahajanga"
-  text: "sulla RN4, circa 115 km e 2 ore di strada asfaltata."
-- how: "Da Antananarivo"
-  text: "circa 450 km sulla RN4, una giornata di viaggio."
+- how: Da Mahajanga
+  text: sulla RN4, circa 115 km e 2 ore di strada asfaltata.
+- how: Da Antananarivo
+  text: circa 450 km sulla RN4, una giornata di viaggio.
 facts:
-- label: "Quanti giorni"
-  value: "1 notte"
-- label: "Periodo migliore"
-  value: "Da maggio a novembre (stagione secca)"
-- label: "Guida"
-  value: "Obbligatoria nel parco"
+- label: Quanti giorni
+  value: 1 notte
+- label: Periodo migliore
+  value: Da maggio a novembre (stagione secca)
+- label: Guida
+  value: Obbligatoria nel parco
 related:
-- "destinations/mahajanga"
-- "destinations/andasibe"
+- destinations/mahajanga
+- destinations/andasibe
 faq:
-- q: "Si può dormire nel parco?"
-  a: "Sì. La stazione di Ampijoroa offre bungalow e un campeggio."
-- q: "Serve una notte sul posto?"
-  a: "Vi permette di fare la passeggiata notturna e di camminare all'alba, i momenti migliori per la fauna."
+- q: Si può dormire nel parco?
+  a: Sì. La stazione di Ampijoroa offre bungalow e un campeggio.
+- q: Serve una notte sul posto?
+  a: 'È molto consigliata: fate la passeggiata notturna per i microcebi e i camaleonti, poi camminate presto al mattino.'
 sources:
-- name: "WildMadagascar: Ankarafantsika (distanze, caldo)"
-  url: "https://wildmadagascar.org/conservation/parks/Ankarafantsika.html"
-- name: "Rough Guides: Parc National d'Ankarafantsika"
-  url: "https://www.roughguides.com/destinations/africa/madagascar/western-madagascar/parc-national-dankaranfantsika"
+- name: 'WildMadagascar: Ankarafantsika (distanze, caldo)'
+  url: https://wildmadagascar.org/conservation/parks/Ankarafantsika.html
+- name: 'Rough Guides: Parc National d''Ankarafantsika'
+  url: https://www.roughguides.com/destinations/africa/madagascar/western-madagascar/parc-national-dankaranfantsika

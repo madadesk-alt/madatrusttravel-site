@@ -1,63 +1,63 @@
-template: "destination"
-name: "Mahajanga"
-title: "Mahajanga (Majunga): baobab, Cirque Rouge e lungomare | MadaTrust"
-description: "Guida pratica di Mahajanga: il grande baobab, il Cirque Rouge, il lungomare e come arrivare sulla RN4 o in aereo da Antananarivo."
+template: destination
+name: Mahajanga
+title: 'Mahajanga (Majunga): baobab, Cirque Rouge e lungomare | MadaTrust'
+description: 'Guida pratica di Mahajanga: il grande baobab, il Cirque Rouge, il lungomare e come arrivare sulla RN4 o in aereo da Antananarivo.'
 favourite: false
-photo_note: "Foto reale in arrivo: Cirque Rouge al tramonto"
+photo_note: 'Foto reale in arrivo: Cirque Rouge al tramonto'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Il Nord-Ovest"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Mahajanga al miglior prezzo"
-verdict: "Una città portuale del Nord-Ovest, sul canale del Mozambico. I malgasci ci vengono in vacanza per il lungomare e il sole. La combinate con il Cirque Rouge e il parco di Ankarafantsika, sulla stessa strada. Bastano due notti per la città, il Cirque Rouge e una serata sul lungomare. Fa caldo tutto l'anno e l'acqua della baia è spesso torbida vicino alla città. La RN4 la collega a Tana in una lunga giornata di strada, passando per Ankarafantsika."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord-Ovest
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Mahajanga al miglior prezzo
+verdict: Una città portuale del Nord-Ovest, sul canale del Mozambico. I malgasci ci vengono in vacanza per il lungomare e il sole. La combinate con il Cirque Rouge e il parco di Ankarafantsika, sulla stessa strada. Bastano due notti per la città, il Cirque Rouge e una serata sul lungomare. Fa caldo tutto l'anno e l'acqua della baia è spesso torbida vicino alla città. La RN4 la collega a Tana in una lunga giornata di strada, passando per Ankarafantsika.
 likes:
-- "Il Cirque Rouge nel tardo pomeriggio"
-- "Le serate sul lungomare"
+- Il Cirque Rouge nel tardo pomeriggio
+- Le serate sul lungomare
 dislikes:
-- "Il caldo forte per gran parte dell'anno"
-- "Una lunga giornata di strada da Tana"
+- Il caldo forte per gran parte dell'anno
+- Una lunga giornata di strada da Tana
 sights:
-- name: "Il grande baobab"
+- name: Il grande baobab
   must: true
-  text: "Il simbolo della città, in mezzo a una rotonda vicino al lungomare. Il tronco misura 21 m di circonferenza: è il più grande baobab africano del Madagascar."
-- name: "Il Cirque Rouge"
+  text: 'Il simbolo della città, in mezzo a una rotonda vicino al lungomare. Il tronco misura 21 m di circonferenza: è il più grande baobab africano del Madagascar.'
+- name: Il Cirque Rouge
   must: true
-  text: "A 12 km a nord della città, l'erosione ha scolpito un anfiteatro di roccia rossa, rosa, ocra e bianca. Venite nel tardo pomeriggio e restate fino al tramonto."
-- name: "Il lungomare"
-  text: "La sera gli abitanti passeggiano e le bancarelle vendono spiedini e bevande."
+  text: A 12 km a nord della città, l'erosione ha scolpito un anfiteatro di roccia rossa, rosa, ocra e bianca. Venite nel tardo pomeriggio e restate fino al tramonto.
+- name: Il lungomare
+  text: La sera gli abitanti passeggiano e le bancarelle vendono spiedini e bevande.
 tips:
-- kind: "bonplan"
-  text: "Fate l'andata su strada per fermarvi ad Ankarafantsika, e il ritorno in aereo."
-- kind: "avoid"
-  text: "Arrampicarsi sulle pareti del Cirque Rouge: la roccia è fragile."
+- kind: bonplan
+  text: Fate l'andata su strada per fermarvi ad Ankarafantsika, e il ritorno in aereo.
+- kind: avoid
+  text: 'Arrampicarsi sulle pareti del Cirque Rouge: la roccia è fragile.'
 getting_there:
-- how: "In aereo"
-  text: "voli regolari da Antananarivo. L'aeroporto si trova a nord della città."
-- how: "Su strada"
-  text: "la RN4 collega Antananarivo e Mahajanga, circa 570 km. Calcolate una lunga giornata di viaggio."
+- how: In aereo
+  text: voli regolari da Antananarivo. L'aeroporto si trova a nord della città.
+- how: Su strada
+  text: la RN4 collega Antananarivo e Mahajanga, circa 570 km. Calcolate una lunga giornata di viaggio.
 facts:
-- label: "Quanti giorni"
-  value: "2-3 notti con Ankarafantsika"
-- label: "Periodo migliore"
-  value: "Da aprile a novembre (stagione secca)"
-- label: "Clima"
-  value: "Caldo tutto l'anno"
+- label: Quanti giorni
+  value: 2-3 notti con Ankarafantsika
+- label: Periodo migliore
+  value: Da aprile a novembre (stagione secca)
+- label: Clima
+  value: Caldo tutto l'anno
 related:
-- "destinations/ankarafantsika"
-- "preparer/meilleure-saison"
+- destinations/ankarafantsika
+- preparer/meilleure-saison
 faq:
-- q: "Quanto tempo serve per il Cirque Rouge?"
-  a: "Due o tre ore dalla città, tragitto compreso. Un taxi può portarvi e aspettarvi."
-- q: "Si può fare il bagno a Mahajanga?"
-  a: "Sì, sulle spiagge intorno alla città. Chiedete al vostro hotel quali sono le più sicure."
+- q: Quanto tempo serve per il Cirque Rouge?
+  a: Due o tre ore dalla città, tragitto compreso. Un taxi può portarvi e aspettarvi. Venite nel tardo pomeriggio e restate fino al tramonto, quando la roccia prende i colori più vivi. Non arrampicatevi sulle pareti, la roccia è fragile.
+- q: Si può fare il bagno a Mahajanga?
+  a: Sì, sulle spiagge intorno alla città. Chiedete al vostro hotel quali sono le più sicure.
 sources:
-- name: "Lonely Planet: Cirque Rouge (12 km da Majunga)"
-  url: "https://www.lonelyplanet.com/pois/1616838"
-- name: "Wikipedia: Majunga (baobab di 21 m di circonferenza)"
-  url: "https://en.wikipedia.org/wiki/Mahajanga"
-- name: "Wikipedia: Route nationale 4 (570 km)"
-  url: "https://en.wikipedia.org/wiki/Route_nationale_4_(Madagascar)"
+- name: 'Lonely Planet: Cirque Rouge (12 km da Majunga)'
+  url: https://www.lonelyplanet.com/pois/1616838
+- name: 'Wikipedia: Majunga (baobab di 21 m di circonferenza)'
+  url: https://en.wikipedia.org/wiki/Mahajanga
+- name: 'Wikipedia: Route nationale 4 (570 km)'
+  url: https://en.wikipedia.org/wiki/Route_nationale_4_(Madagascar)

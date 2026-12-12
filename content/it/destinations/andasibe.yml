@@ -1,64 +1,57 @@
 template: destination
-name: "Andasibe"
-title: "Andasibe-Mantadia: l'indri e la foresta pluviale | MadaTrust"
-description: "Guida pratica di Andasibe: vedere l'indri, passeggiate notturne, parco di Mantadia, a poche ore di strada da Antananarivo."
+name: Andasibe
+title: 'Andasibe-Mantadia: l''indri e la foresta pluviale | MadaTrust'
+description: 'Guida pratica di Andasibe: vedere l''indri, passeggiate notturne, parco di Mantadia, a poche ore di strada da Antananarivo.'
 favourite: false
-photo_note: "Foto reale in arrivo: indri tra le chiome"
+photo_note: 'Foto reale in arrivo: indri tra le chiome'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinazioni"
-    page: destinations
-  - name: "L'Est"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Andasibe al miglior prezzo"
-
-verdict: "La foresta pluviale più facile da raggiungere dalla capitale. Ci si viene per l'indri, il più grande dei lemuri, il cui canto risuona nella foresta al mattino. Una tappa ideale all'inizio o alla fine del viaggio. Due notti vi lasciano il tempo per Analamazaotra una mattina, Mantadia per una giornata e una passeggiata notturna. Il parco si trova a circa 150 km da Tana sulla RN2, tre o quattro ore di strada. Portate una giacca: piove spesso e le notti sono fresche."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: L'Est
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Andasibe al miglior prezzo
+verdict: 'La foresta pluviale più facile da raggiungere dalla capitale. Ci si viene per l''indri, il più grande dei lemuri, il cui canto risuona nella foresta al mattino. Di solito si mette all''inizio o alla fine del viaggio. Due notti bastano per Analamazaotra una mattina, Mantadia una giornata e una passeggiata notturna. Il parco è a circa 150 km da Tana sulla RN2, tre o quattro ore di strada. Portate una giacca: piove spesso e le notti sono fresche.'
 likes:
-  - "Il canto dell'indri al mattino presto"
-  - "Le passeggiate notturne alla ricerca dei camaleonti"
-  - "La vicinanza a Tana"
+- Il canto dell'indri al mattino presto
+- Le passeggiate notturne alla ricerca dei camaleonti
+- La vicinanza a Tana
 dislikes:
-  - "La pioggia, possibile tutto l'anno"
-  - "Sentieri talvolta molto affollati ad Analamazaotra in alta stagione"
-
+- La pioggia, possibile tutto l'anno
+- Sentieri talvolta molto affollati ad Analamazaotra in alta stagione
 sights:
-  - name: "Riserva di Analamazaotra"
-    must: true
-    text: "La parte più visitata del parco, con famiglie di indri abituate alla presenza umana."
-  - name: "Parco nazionale di Mantadia"
-    text: "Più a nord, più selvaggio e meno frequentato."
-  - name: "Passeggiata notturna"
-    must: true
-    text: "Camaleonti, rane e piccoli lemuri notturni, con una guida locale. Le passeggiate notturne sono vietate nel parco nazionale: si fanno nelle riserve comunitarie vicine (Mitsinjo, VOIMMA), in alcune riserve private o lungo la strada."
-
+- name: Riserva di Analamazaotra
+  must: true
+  text: La parte più visitata del parco, con famiglie di indri abituate alla presenza umana.
+- name: Parco nazionale di Mantadia
+  text: Più a nord, più selvaggio e meno frequentato.
+- name: Passeggiata notturna
+  must: true
+  text: 'Camaleonti, rane e piccoli lemuri notturni, con una guida locale. Le passeggiate notturne sono vietate nel parco nazionale: si fanno nelle riserve comunitarie vicine (Mitsinjo, VOIMMA), in alcune riserve private o lungo la strada.'
 tips:
-  - kind: bonplan
-    text: "Inizia la visita presto la mattina: è il momento in cui gli indri cantano."
-  - kind: avoid
-    text: "Venire senza giacca impermeabile e scarpe chiuse: i sentieri possono essere fangosi."
-
+- kind: bonplan
+  text: 'Inizia la visita presto la mattina: è il momento in cui gli indri cantano.'
+- kind: avoid
+  text: 'Venire senza giacca impermeabile e scarpe chiuse: i sentieri possono essere fangosi.'
 getting_there:
-  - how: "Da Tana"
-    text: "lungo la strada nazionale 2, verso est. Circa 150 km e 3 ore e mezza - 4 ore di strada secondo il traffico."
-
+- how: Da Tana
+  text: lungo la strada nazionale 2, verso est. Circa 150 km e 3 ore e mezza - 4 ore di strada secondo il traffico.
 facts:
-  - label: "Quanti giorni"
-    value: "1-2 notti"
-  - label: "Periodo migliore"
-    value: "Tutto l'anno; meno pioggia da settembre a novembre"
-  - label: "Guida"
-    value: "Obbligatoria nel parco"
-  - label: "Budget"
-    value: "Fascia indicativa: circa 60-120 € al giorno a persona sul posto, in due, voli esclusi"
-
+- label: Quanti giorni
+  value: 1-2 notti
+- label: Periodo migliore
+  value: Tutto l'anno; meno pioggia da settembre a novembre
+- label: Guida
+  value: Obbligatoria nel parco
+- label: Budget
+  value: 'Fascia indicativa: circa 60-120 € al giorno a persona sul posto, in due, voli esclusi'
 related:
-  - destinations/sainte-marie
-  - preparer/meilleure-saison
-
+- destinations/sainte-marie
+- preparer/meilleure-saison
 faq:
-  - q: "Si è sicuri di vedere l'indri ad Andasibe?"
-    a: "Le probabilità sono molto buone con una guida locale, perché diverse famiglie sono abituate ai visitatori. Con gli animali selvatici nulla è mai garantito."
-  - q: "Si può visitare Andasibe in giornata da Tana?"
-    a: "È possibile ma faticoso. Una notte sul posto permette di vedere la foresta all'alba e fare una passeggiata notturna."
+- q: Si è sicuri di vedere l'indri ad Andasibe?
+  a: Le probabilità sono molto buone con una guida locale, perché diverse famiglie sono abituate ai visitatori. Con gli animali selvatici nulla è mai garantito.
+- q: Si può visitare Andasibe in giornata da Tana?
+  a: È possibile ma faticoso. Una notte sul posto permette di vedere la foresta all'alba e fare una passeggiata notturna.

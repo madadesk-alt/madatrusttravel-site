@@ -1,65 +1,58 @@
 template: destination
-name: "Morondava"
-title: "Morondava e il viale dei Baobab: cosa vedere | MadaTrust"
-description: "Guida pratica di Morondava: il viale dei Baobab al tramonto, la foresta di Kirindy, come arrivare e porta d'accesso agli Tsingy."
+name: Morondava
+title: 'Morondava e il viale dei Baobab: cosa vedere | MadaTrust'
+description: 'Guida pratica di Morondava: il viale dei Baobab al tramonto, la foresta di Kirindy, come arrivare e porta d''accesso agli Tsingy.'
 favourite: false
-photo_note: "Foto reale in arrivo: viale dei Baobab al tramonto"
+photo_note: 'Foto reale in arrivo: viale dei Baobab al tramonto'
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Destinazioni"
-    page: destinations
-  - name: "L'Ovest"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Morondava al miglior prezzo"
-
-verdict: "Una piccola città costiera sul canale del Mozambico, famosa nel mondo per il vicino viale dei Baobab. È anche il punto di partenza per le spedizioni verso gli Tsingy di Bemaraha. Contate due notti per il Viale dei Baobab all'alba e al tramonto, e una notte in più per la foresta di Kirindy. La città in sé è semplice, con una lunga spiaggia e alberghi sul mare. Nella stagione delle piogge diverse piste della regione diventano impraticabili."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: L'Ovest
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Morondava al miglior prezzo
+verdict: Una piccola città costiera sul canale di Mozambico, nota per il vicino viale dei Baobab. È anche il punto di partenza delle spedizioni verso gli Tsingy di Bemaraha. Calcolate due notti per vedere il viale dei Baobab all'alba e al tramonto, più una per la foresta di Kirindy. La città in sé è semplice, con una lunga spiaggia e hotel sul mare. Nella stagione delle piogge, diverse piste della zona diventano impraticabili.
 likes:
-  - "Il viale dei Baobab al tramonto e all'alba"
-  - "La fauna della foresta di Kirindy"
-  - "I tramonti sulla spiaggia"
-
+- Il viale dei Baobab al tramonto e all'alba
+- La fauna della foresta di Kirindy
+- I tramonti sulla spiaggia
 sights:
-  - name: "Il viale dei Baobab"
-    must: true
-    text: "Una pista fiancheggiata da baobab giganti, una ventina di chilometri a nord della città, sulla RN8 (circa 45 minuti di strada). Andateci all'alba o al tramonto."
-  - name: "I Baobab innamorati"
-    text: "Due baobab intrecciati, non lontano dal viale."
-  - name: "Foresta di Kirindy"
-    must: true
-    text: "Foresta secca famosa per il fossa e i lemuri, ideale per una passeggiata notturna."
-  - name: "Belo-sur-Mer"
-    text: "Villaggio di pescatori e costruttori di barche tradizionali, a sud. Circa 3-4 ore di pista in 4x4 da Morondava, oppure in barca."
-
+- name: Il viale dei Baobab
+  must: true
+  text: Una pista fiancheggiata da baobab giganti, una ventina di chilometri a nord della città, sulla RN8 (circa 45 minuti di strada). Andateci all'alba o al tramonto.
+- name: I Baobab innamorati
+  text: Due baobab intrecciati, non lontano dal viale.
+- name: Foresta di Kirindy
+  must: true
+  text: Foresta secca famosa per il fossa e i lemuri, ideale per una passeggiata notturna.
+- name: Belo-sur-Mer
+  text: Villaggio di pescatori e costruttori di barche tradizionali, a sud. Circa 3-4 ore di pista in 4x4 da Morondava, oppure in barca.
 tips:
-  - kind: bonplan
-    text: "Vai al viale dei Baobab all'alba: la luce è bella come al tramonto, con molta meno gente."
-  - kind: avoid
-    text: "Programmare gli Tsingy o Kirindy nella stagione delle piogge: le piste diventano spesso impraticabili e gli Tsingy chiudono. Verificate lo stato delle strade con l'agenzia prima di prenotare."
-
+- kind: bonplan
+  text: 'Andate al viale dei Baobab all''alba: c''è molta meno gente che al tramonto.'
+- kind: avoid
+  text: 'Programmare gli Tsingy o Kirindy nella stagione delle piogge: le piste diventano spesso impraticabili e gli Tsingy chiudono. Verificate lo stato delle strade con l''agenzia prima di prenotare.'
 getting_there:
-  - how: "In aereo da Tana"
-    text: "voli interni per Morondava. Circa 1 h 15 da Tana, 3-4 voli a settimana."
-  - how: "Su strada"
-    text: "da Tana via Antsirabe e Miandrivazo, meglio in due giorni con una tappa. Circa 650 km: Tana-Antsirabe 3-4 ore, Antsirabe-Miandrivazo 5-6 ore, Miandrivazo-Morondava circa 5 ore."
-
+- how: In aereo da Tana
+  text: voli interni per Morondava. Circa 1 h 15 da Tana, 3-4 voli a settimana.
+- how: Su strada
+  text: 'da Tana via Antsirabe e Miandrivazo, meglio in due giorni con una tappa. Circa 650 km: Tana-Antsirabe 3-4 ore, Antsirabe-Miandrivazo 5-6 ore, Miandrivazo-Morondava circa 5 ore.'
 facts:
-  - label: "Quanti giorni"
-    value: "2-3 giorni, più gli Tsingy"
-  - label: "Periodo migliore"
-    value: "Da maggio a ottobre"
-  - label: "Da abbinare a"
-    value: "Tsingy di Bemaraha, Kirindy"
-  - label: "Budget"
-    value: "Fascia indicativa: circa 60-120 € al giorno a persona sul posto, in due, voli esclusi"
-
+- label: Quanti giorni
+  value: 2-3 giorni, più gli Tsingy
+- label: Periodo migliore
+  value: Da maggio a ottobre
+- label: Da abbinare a
+  value: Tsingy di Bemaraha, Kirindy
+- label: Budget
+  value: 'Fascia indicativa: circa 60-120 € al giorno a persona sul posto, in due, voli esclusi'
 related:
-  - destinations/tsingy-de-bemaraha
-  - preparer/meilleure-saison
-
+- destinations/tsingy-de-bemaraha
+- preparer/meilleure-saison
 faq:
-  - q: "Quanto tempo serve per il viale dei Baobab?"
-    a: "Basta mezza giornata, meglio all'alba o al tramonto."
-  - q: "Si possono abbinare Morondava e gli Tsingy?"
-    a: "Sì, è il classico circuito dell'Ovest. Conta 4-5 giorni andata e ritorno da Morondava, nella stagione secca."
+- q: Quanto tempo serve per il viale dei Baobab?
+  a: Basta mezza giornata, all'alba o al tramonto. Il viale è a circa 45 minuti di strada dalla città.
+- q: Si possono abbinare Morondava e gli Tsingy?
+  a: Sì, è il classico circuito dell'Ovest. Conta 4-5 giorni andata e ritorno da Morondava, nella stagione secca.

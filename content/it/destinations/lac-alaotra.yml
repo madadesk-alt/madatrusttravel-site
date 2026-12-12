@@ -1,60 +1,60 @@
-template: "destination"
-name: "Lago Alaotra"
-title: "Lago Alaotra: il bandro, le risaie e le piroghe | MadaTrust"
-description: "Guida pratica al lago Alaotra: il lago più grande del Madagascar, l'apalemure bandro, giri in piroga tra i canneti, accesso da Ambatondrazaka."
+template: destination
+name: Lago Alaotra
+title: 'Lago Alaotra: il bandro, le risaie e le piroghe | MadaTrust'
+description: 'Guida pratica al lago Alaotra: il lago più grande del Madagascar, l''apalemure bandro, giri in piroga tra i canneti, accesso da Ambatondrazaka.'
 favourite: false
-photo_note: "Foto reale in arrivo: piroga tra i canneti del lago Alaotra"
+photo_note: 'Foto reale in arrivo: piroga tra i canneti del lago Alaotra'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "L'Est"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Il lago Alaotra al miglior prezzo"
-verdict: "Il lago più grande del Madagascar, circondato da risaie, a nord-est di Tana. Le sue paludi ospitano il bandro, un lemure che non esiste altrove. Lo si cerca in piroga, tra i canneti, con i pescatori del lago. Una meta fuori dai circuiti classici. La regione vive di riso e pesca: si vedono pochi turisti. Gli alloggi sono semplici, intorno ad Ambatondrazaka e Andreba. Il viaggio si combina bene con Andasibe, sulla stessa strada."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: L'Est
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Il lago Alaotra al miglior prezzo
+verdict: Il più grande lago del Madagascar, circondato da risaie, a nord-est di Tana. Le sue paludi ospitano il bandro, un lemure che non esiste altrove e che si cerca in piroga tra i canneti con i pescatori del lago. La regione vive di riso e pesca e vede pochi turisti. Gli alloggi sono semplici, intorno ad Ambatondrazaka e Andreba. Andasibe è sulla stessa strada, quindi si possono combinare.
 likes:
-- "La piroga tra i canneti all'alba"
-- "Un lemure che vive solo qui"
+- La piroga tra i canneti all'alba
+- Un lemure che vive solo qui
 dislikes:
-- "Una lunga strada da Tana"
-- "Pochi alloggi, molto semplici"
+- Una lunga strada da Tana
+- Pochi alloggi, molto semplici
 sights:
-- name: "Il parco Bandro"
+- name: Il parco Bandro
   must: true
-  text: "Vicino ad Andreba, paludi protette dove vive il bandro. Un campo semplice accoglie i visitatori."
-- name: "La piroga sul lago"
-  text: "Il lago è poco profondo. I pescatori vi guidano tra canneti, ninfee e uccelli acquatici."
-- name: "Ambatondrazaka"
-  text: "La città principale, con il mercato di pesce e riso."
+  text: Vicino ad Andreba, paludi protette dove vive il bandro. Un campo semplice accoglie i visitatori.
+- name: La piroga sul lago
+  text: Il lago è poco profondo. I pescatori vi guidano tra canneti, ninfee e uccelli acquatici.
+- name: Ambatondrazaka
+  text: La città principale, con il mercato di pesce e riso.
 tips:
-- kind: "bonplan"
-  text: "Uscite in piroga la mattina presto: i bandro sono attivi e la luce è bella."
-- kind: "avoid"
-  text: "Andarci in piena stagione delle piogge: le piste intorno al lago diventano difficili."
+- kind: bonplan
+  text: Uscite in piroga presto al mattino, quando i bandro sono attivi.
+- kind: avoid
+  text: 'Andarci in piena stagione delle piogge: le piste intorno al lago diventano difficili.'
 getting_there:
-- how: "Da Antananarivo"
-  text: "sulla RN2 fino a Moramanga, poi la RN44 verso nord, circa 160 km in più fino ad Ambatondrazaka."
-- how: "Verso il parco Bandro"
-  text: "circa 45 minuti di strada da Ambatondrazaka."
+- how: Da Antananarivo
+  text: sulla RN2 fino a Moramanga, poi la RN44 verso nord, circa 160 km in più fino ad Ambatondrazaka.
+- how: Verso il parco Bandro
+  text: circa 45 minuti di strada da Ambatondrazaka.
 facts:
-- label: "Quanti giorni"
-  value: "2 notti"
-- label: "Periodo migliore"
-  value: "Da maggio a novembre"
-- label: "Status"
-  value: "Zona umida d'importanza internazionale (Ramsar)"
+- label: Quanti giorni
+  value: 2 notti
+- label: Periodo migliore
+  value: Da maggio a novembre
+- label: Status
+  value: Zona umida d'importanza internazionale (Ramsar)
 related:
-- "destinations/andasibe"
-- "destinations/tamatave"
+- destinations/andasibe
+- destinations/tamatave
 faq:
-- q: "Che cos'è il bandro?"
-  a: "Un piccolo apalemure grigio che vive tra i canneti del lago. È l'unico lemure che vive in una palude."
-- q: "Si può combinare con Andasibe?"
-  a: "Sì, entrambi sono sulla strada di Moramanga. Calcolate una giornata di strada tra Andasibe e il lago."
+- q: Che cos'è il bandro?
+  a: Un piccolo lemure del bambù grigio che vive nei canneti del lago Alaotra e in nessun altro posto. È l'unico lemure che vive in una palude.
+- q: Si può combinare con Andasibe?
+  a: Sì, sono entrambi sulla strada di Moramanga. Calcolate una giornata di strada tra Andasibe e il lago.
 sources:
-- name: "Routard: Ambatondrazaka e il lago Alaotra (in francese)"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka"
-- name: "Ramsar: il lago Alaotra (in francese)"
-  url: "https://rsis.ramsar.org/ris/1312"
+- name: 'Routard: Ambatondrazaka e il lago Alaotra (in francese)'
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tamatave-toamasina-et-sa-region/ambatondrazaka
+- name: 'Ramsar: il lago Alaotra (in francese)'
+  url: https://rsis.ramsar.org/ris/1312

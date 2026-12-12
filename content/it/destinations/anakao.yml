@@ -1,60 +1,60 @@
-template: "destination"
-name: "Anakao e Nosy Ve"
-title: "Anakao e Nosy Ve: spiaggia, pescatori vezo e uccelli marini"
-description: "Guida pratica ad Anakao: villaggio di pescatori vezo, spiaggia, isolotto di Nosy Ve e i suoi uccelli marini, accesso in barca da Tuléar."
+template: destination
+name: Anakao e Nosy Ve
+title: 'Anakao e Nosy Ve: spiaggia, pescatori vezo e uccelli marini'
+description: 'Guida pratica ad Anakao: villaggio di pescatori vezo, spiaggia, isolotto di Nosy Ve e i suoi uccelli marini, accesso in barca da Tuléar.'
 favourite: false
-photo_note: "Foto reale in arrivo: piroghe vezo ad Anakao"
+photo_note: 'Foto reale in arrivo: piroghe vezo ad Anakao'
 breadcrumb:
-- name: "Madagascar"
-  page: "index"
-- name: "Destinazioni"
-  page: "destinations"
-- name: "Il Sud"
-verified_on: "[DATA]"
-verified_by: "[NOME / AGENZIA]"
-quote_title: "Anakao al miglior prezzo"
-verdict: "Un villaggio di pescatori vezo circa 50 km a sud di Tuléar, che si raggiunge in barca. La spiaggia è lunga e tranquilla, e l'isolotto di Nosy Ve, di fronte, ospita colonie di uccelli marini. Più isolato di Ifaty, Anakao è adatto a chi vuole chiudere la RN7 nella calma. Il villaggio vive di pesca, al ritmo delle piroghe a vela dei Vezo. Gli alberghi sono sparsi lungo la spiaggia, spesso senza lusso. Anakao è adatta a chi vuole chiudere la RN7 nella calma, lontano dalla strada."
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Anakao al miglior prezzo
+verdict: Un villaggio di pescatori vezo a circa 50 km a sud di Tulear, raggiungibile in barca. La spiaggia è lunga e tranquilla, e l'isolotto di Nosy Ve, di fronte, ospita colonie di uccelli marini. Il villaggio vive di pesca, al ritmo delle piroghe a vela dei Vezo. Più isolato di Ifaty, Anakao è adatto a chi vuole chiudere la RN7 con calma. Gli hotel, per lo più semplici, sono allineati lungo la spiaggia.
 likes:
-- "Le piroghe a bilanciere dei pescatori vezo"
-- "Nosy Ve e i suoi uccelli, tra cui il fetonte"
+- Le piroghe a bilanciere dei pescatori vezo
+- Nosy Ve e i suoi uccelli, tra cui il fetonte
 dislikes:
-- "Un accesso che dipende dal mare"
-- "Poca scelta al di fuori degli hotel"
+- Un accesso che dipende dal mare
+- Poca scelta al di fuori degli hotel
 sights:
-- name: "Nosy Ve"
+- name: Nosy Ve
   must: true
-  text: "Un isolotto piatto di fronte al villaggio, con colonie di fetonti e una barriera per lo snorkeling."
-- name: "Il villaggio vezo"
-  text: "I pescatori partono in piroga a vela all'alba e tornano a metà giornata."
-- name: "Nosy Satrana"
-  text: "Una penisola a sud, con una barriera e buoni punti per lo snorkeling."
+  text: Un isolotto piatto di fronte al villaggio, con colonie di fetonti e una barriera per lo snorkeling.
+- name: Il villaggio vezo
+  text: I pescatori partono in piroga a vela all'alba e tornano a metà giornata.
+- name: Nosy Satrana
+  text: Una penisola a sud, con una barriera e buoni punti per lo snorkeling.
 tips:
-- kind: "bonplan"
-  text: "Partite da Tuléar la mattina: il mare è più calmo e la traversata più piacevole."
-- kind: "avoid"
-  text: "Venire su pista da Tuléar: è lunga e brutta, la barca è più veloce."
+- kind: bonplan
+  text: 'Partite da Tuléar la mattina: il mare è più calmo e la traversata più piacevole.'
+- kind: avoid
+  text: 'Venire su pista da Tuléar: è lunga e brutta, la barca è più veloce.'
 getting_there:
-- how: "Da Tuléar"
-  text: "in barca, circa 1 ora secondo il mare. Gli hotel organizzano il trasferimento."
-- how: "Dall'Isalo"
-  text: "sulla RN7 fino a Tuléar, poi la barca."
+- how: Da Tuléar
+  text: in barca, circa 1 ora secondo il mare. Gli hotel organizzano il trasferimento.
+- how: Dall'Isalo
+  text: sulla RN7 fino a Tuléar, poi la barca.
 facts:
-- label: "Quanti giorni"
-  value: "2-3 notti"
-- label: "Periodo migliore"
-  value: "Da aprile a novembre"
-- label: "Accesso"
-  value: "In pratica solo in barca"
+- label: Quanti giorni
+  value: 2-3 notti
+- label: Periodo migliore
+  value: Da aprile a novembre
+- label: Accesso
+  value: In pratica solo in barca
 related:
-- "destinations/tulear-ifaty"
-- "destinations/isalo"
+- destinations/tulear-ifaty
+- destinations/isalo
 faq:
-- q: "Anakao o Ifaty?"
-  a: "Ifaty si raggiunge in auto e offre più hotel. Anakao, in barca, è più tranquilla e isolata."
-- q: "Serve un permesso per Nosy Ve?"
-  a: "Si paga una piccola tassa d'accesso. Se ne occupa l'hotel o il barcaiolo."
+- q: Anakao o Ifaty?
+  a: Ifaty si raggiunge in auto e offre più hotel. Anakao, in barca, è più tranquilla e isolata.
+- q: Serve un permesso per Nosy Ve?
+  a: Si paga una piccola tassa d'accesso. Se ne occupa l'hotel o il barcaiolo.
 sources:
-- name: "Audley Travel: Anakao (in inglese)"
-  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
-- name: "Road Trip Africa: Tuléar, Ifaty (distanze, in inglese)"
-  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"
+- name: 'Audley Travel: Anakao (in inglese)'
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao
+- name: 'Road Trip Africa: Tuléar, Ifaty (distanze, in inglese)'
+  url: https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/
