@@ -1,128 +1,128 @@
 template: envies
-name: "Идеи для поездки"
-title: "Идеи поездки на Мадагаскар по интересам | MadaTrust"
-description: "Лемуры, пляжи, походы, пейзажи, культура, приключения, киты: лучшие места Мадагаскара для того, что вы любите."
-kicker: "Идеи"
+name: Идеи для поездки
+title: Идеи поездки на Мадагаскар по интересам | MadaTrust
+description: 'Лемуры, пляжи, походы, пейзажи, культура, приключения, киты: лучшие места Мадагаскара для того, что вы любите.'
+kicker: Идеи
 breadcrumb:
-- name: "Мадагаскар"
+- name: Мадагаскар
   page: index
-intro: "Выберите интерес, и мы покажем направления, которые подходят лучше всего. В одной поездке можно совместить несколько."
+intro: Выберите интерес, и мы покажем направления, которые подходят лучше всего. В одной поездке можно совместить несколько.
 items:
-- name: "Лемуры и животные"
-  text: "На Мадагаскаре живут более ста видов лемуров, которых больше нигде нет. В этих лесах больше всего шансов их увидеть, днём и ночью."
+- name: Лемуры и животные
+  text: На Мадагаскаре живут более ста видов лемуров, которых больше нигде нет. В этих лесах больше всего шансов их увидеть, днём и ночью.
   photo: destinations/andasibe
   dest:
-  - name: "Андасибе"
+  - name: Андасибе
     page: destinations/andasibe
-  - name: "Раномафана"
+  - name: Раномафана
     page: destinations/ranomafana
-  - name: "Беренти"
+  - name: Беренти
     page: destinations/berenty
-  - name: "Анкарафанцика"
+  - name: Анкарафанцика
     page: destinations/ankarafantsika
-  - name: "Маруджедзи"
+  - name: Маруджедзи
     page: destinations/marojejy
-- name: "Пляжи и острова"
-  text: "Вы купаетесь в бирюзовых лагунах и гуляете по островкам с белым песком. На северо-западе больше всего солнца; восток лучше всего с сентября по декабрь."
+- name: Пляжи и острова
+  text: Вы купаетесь в бирюзовых лагунах и гуляете по островкам с белым песком. На северо-западе больше всего солнца; восток лучше всего с сентября по декабрь.
   photo: destinations/nosy-iranja
   dest:
-  - name: "Нуси-Бе"
+  - name: Нуси-Бе
     page: destinations/nosy-be
-  - name: "Сент-Мари"
+  - name: Сент-Мари
     page: destinations/sainte-marie
-  - name: "Нуси-Иранджа"
+  - name: Нуси-Иранджа
     page: destinations/nosy-iranja
-  - name: "Тулеар и Ифати"
+  - name: Тулеар и Ифати
     page: destinations/tulear-ifaty
-  - name: "Анакау и Нуси-Ве"
+  - name: Анакау и Нуси-Ве
     page: destinations/anakao
-  - name: "Фульпуэнт и Махамбу"
+  - name: Фульпуэнт и Махамбу
     page: destinations/foulpointe-mahambo
-- name: "Походы и треккинг"
-  text: "От прогулок на полдня до многодневных походов с палатками. Рельеф от гранита Андрингитры и песчаника Исалу до горного леса северо-востока."
+- name: Походы и треккинг
+  text: От прогулок на полдня до многодневных походов с палатками. Рельеф от гранита Андрингитры и песчаника Исалу до горного леса северо-востока.
   photo: destinations/andringitra
   dest:
-  - name: "Андрингитра и Царанору"
+  - name: Андрингитра и Царанору
     page: destinations/andringitra
-  - name: "Исалу"
+  - name: Исалу
     page: destinations/isalo
-  - name: "Макай"
+  - name: Макай
     page: destinations/makay
-  - name: "Маруджедзи"
+  - name: Маруджедзи
     page: destinations/marojejy
-  - name: "Масуала"
+  - name: Масуала
     page: destinations/masoala
-- name: "Необыкновенные пейзажи"
-  text: "Цинги образуют каменные леса, гигантские баобабы выстроились вдоль грунтовок запада, а эрозия вырезала каньоны и красные амфитеатры."
+- name: Необыкновенные пейзажи
+  text: Цинги образуют каменные леса, гигантские баобабы выстроились вдоль грунтовок запада, а эрозия вырезала каньоны и красные амфитеатры.
   photo: destinations/tsingy-de-bemaraha
   dest:
-  - name: "Цинги-де-Бемараха"
+  - name: Цинги-де-Бемараха
     page: destinations/tsingy-de-bemaraha
-  - name: "Анкарана"
+  - name: Анкарана
     page: destinations/ankarana
-  - name: "Морондава"
+  - name: Морондава
     page: destinations/morondava
-  - name: "Исалу"
+  - name: Исалу
     page: destinations/isalo
-  - name: "Махадзанга"
+  - name: Махадзанга
     page: destinations/mahajanga
-- name: "Культура и ремёсла"
-  text: "На плато вы посещаете королевские дворцы и рынки, смотрите, как делают бумагу антемуру и маркетри, вплоть до деревень зафиманири."
+- name: Культура и ремёсла
+  text: На плато вы посещаете королевские дворцы и рынки, смотрите, как делают бумагу антемуру и маркетри, вплоть до деревень зафиманири.
   photo: destinations/ambositra
   dest:
-  - name: "Антананариву"
+  - name: Антананариву
     page: destinations/antananarivo
-  - name: "Амбуситра и край зафиманири"
+  - name: Амбуситра и край зафиманири
     page: destinations/ambositra
-  - name: "Амбалавау"
+  - name: Амбалавау
     page: destinations/ambalavao
-  - name: "Анцирабе"
+  - name: Анцирабе
     page: destinations/antsirabe
-  - name: "Фианаранцуа"
+  - name: Фианаранцуа
     page: destinations/fianarantsoa
-- name: "Вдали от туристов"
-  text: "Вы сплавляетесь по реке на пироге, днями едете на внедорожнике или идёте, никого не встречая. Удобства простые, часто в палатке."
+- name: Вдали от туристов
+  text: Вы сплавляетесь по реке на пироге, днями едете на внедорожнике или идёте, никого не встречая. Удобства простые, часто в палатке.
   photo: destinations/tsiribihina
   dest:
-  - name: "Сплав по Цирибихине"
+  - name: Сплав по Цирибихине
     page: destinations/tsiribihina
-  - name: "Макай"
+  - name: Макай
     page: destinations/makay
-  - name: "Киринди-Митеа и Белу-сюр-Мер"
+  - name: Киринди-Митеа и Белу-сюр-Мер
     page: destinations/kirindy-mitea
-  - name: "Озеро Алаутра"
+  - name: Озеро Алаутра
     page: destinations/lac-alaotra
-  - name: "Манакара и поезд FCE"
+  - name: Манакара и поезд FCE
     page: destinations/manakara
-- name: "Киты"
-  text: "С июля по сентябрь горбатые киты приходят рожать у восточного побережья. Вот где за ними наблюдать."
+- name: Киты
+  text: С июля по сентябрь горбатые киты приходят рожать у восточного побережья, особенно у острова Сент-Мари.
   photo: destinations/sainte-marie
   dest:
-  - name: "Сент-Мари"
+  - name: Сент-Мари
     page: destinations/sainte-marie
-  - name: "Маруанцетра и Нуси-Мангабе"
+  - name: Маруанцетра и Нуси-Мангабе
     page: destinations/maroantsetra
-  - name: "Масуала"
+  - name: Масуала
     page: destinations/masoala
-  - name: "Тулеар и Ифати"
+  - name: Тулеар и Ифати
     page: destinations/tulear-ifaty
-- name: "Вкусы и плантации"
-  text: "Какао, ваниль, специи, вино и чай: посетите плантации и попробуйте у истоков."
+- name: Вкусы и плантации
+  text: 'Какао, ваниль, специи, вино и чай: посетите плантации и попробуйте у истоков.'
   photo: destinations/ambanja
   dest:
-  - name: "Амбанджа и Самбирану"
+  - name: Амбанджа и Самбирану
     page: destinations/ambanja
-  - name: "Самбава и Ванильный берег"
+  - name: Самбава и Ванильный берег
     page: destinations/sambava
-  - name: "Фианаранцуа"
+  - name: Фианаранцуа
     page: destinations/fianarantsoa
-- name: "Поездки недалеко от Таны"
-  text: "Час-три езды, и вы за пределами столицы: лес, озеро или курортный город, идеально в начале или в конце поездки."
+- name: Поездки недалеко от Таны
+  text: 'Час-три езды, и вы за пределами столицы: лес, озеро или курортный город, идеально в начале или в конце поездки.'
   photo: destinations/ampefy
   dest:
-  - name: "Ампефи и озеро Итаси"
+  - name: Ампефи и озеро Итаси
     page: destinations/ampefy
-  - name: "Андасибе"
+  - name: Андасибе
     page: destinations/andasibe
-  - name: "Анцирабе"
+  - name: Анцирабе
     page: destinations/antsirabe
