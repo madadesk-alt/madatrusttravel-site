@@ -30,7 +30,14 @@ sections:
 - heading: Chi vi risponde
   paragraphs:
   - Un piccolo team malgascio con sede in Madagascar. Per iscritto vi rispondiamo nella vostra lingua, tra le 9 lingue del sito.
+- heading: Professionisti e partner
+  paragraphs:
+    - 'Siete un''agenzia, un hotel, una guida, un giornalista o un''associazione? Usate la nostra pagina Pro e collaborazioni: spuntate la vostra richiesta e il messaggio si scrive da solo.'
+  cta:
+    label: Pro e collaborazioni
+    page: pro
 related:
+- pro
 - devis
 - a-propos
 - preparer
