@@ -30,7 +30,14 @@ sections:
 - heading: Who replies
   paragraphs:
   - A small Malagasy team based in Madagascar. In writing, we reply in your language, among the site's 9 languages.
+- heading: Professionals and partners
+  paragraphs:
+    - 'Are you an agency, a hotel, a guide, a journalist or an association? Use our Pro and partnerships page: tick your request and the message writes itself.'
+  cta:
+    label: Pro and partnerships
+    page: pro
 related:
+- pro
 - devis
 - a-propos
 - preparer
