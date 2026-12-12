@@ -1,61 +1,61 @@
-template: "destination"
-name: "キリンディ・ミテアとベロ・シュル・メール"
-title: "キリンディ・ミテアとベロ・シュル・メール：バオバブ、ラグーン、ダウ船 | MadaTrust"
-description: "キリンディ・ミテアとベロ・シュル・メールの実用ガイド：海沿いの国立公園、フラミンゴの湖、バオバブ、ダウ船づくり、ムルンダバからの陸路または船でのアクセス。"
+template: destination
+name: キリンディ・ミテアとベロ・シュル・メール
+title: キリンディ・ミテアとベロ・シュル・メール：バオバブ、ラグーン、ダウ船 | MadaTrust
+description: キリンディ・ミテアとベロ・シュル・メールの実用ガイド：海沿いの国立公園、フラミンゴの湖、バオバブ、ダウ船づくり、ムルンダバからの陸路または船でのアクセス。
 favourite: false
-photo_note: "実際の写真を準備中：ベロ・シュル・メールで建造中のダウ船"
+photo_note: 実際の写真を準備中：ベロ・シュル・メールで建造中のダウ船
 breadcrumb:
-- name: "マダガスカル"
-  page: "index"
-- name: "旅先"
-  page: "destinations"
-- name: "西部"
-verified_on: "[日付]"
-verified_by: "[名前 / 旅行会社]"
-quote_title: "ベロ・シュル・メールをお得な料金で"
-verdict: "ムルンダバの南にあるキリンディ・ミテア国立公園には、乾燥林、バオバブ、マングローブ、塩湖、小島がそろっています。拠点はヴェズ族の漁村ベロ・シュル・メール。静けさ、野鳥、そして今も手作業でダウ船を造る船大工に会いに訪れる場所です。 訪れる人は少なく、ラグーン沿いに簡素なホテルが数軒あるだけです。ムルンダバからは陸路でも海路でも、移動そのものが冒険です。ゆっくり楽しむなら3〜4泊しましょう。"
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 西部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: ベロ・シュル・メールをお得な料金で
+verdict: モロンダヴァの南にあるキリンディ・ミテア国立公園は、乾燥林、バオバブ、マングローブ、塩湖、小島が混在しています。ヴェズの漁村ベロ・シュル・メールが拠点です。静けさ、鳥、今も手作業でダウ船を造る船大工を目当てに訪れます。訪れる人は少なく、ラグーン沿いに簡素なホテルがいくつかあります。モロンダヴァからピストか海路で向かいます。
 likes:
-- "浜辺のダウ船造船所"
-- "公園の湖にいるフラミンゴ"
+- 浜辺のダウ船造船所
+- 公園の湖にいるフラミンゴ
 dislikes:
-- "陸路でも海路でも長いアクセス"
-- "12月〜2月の厳しい暑さ"
+- 陸路でも海路でも長いアクセス
+- 12月〜2月の厳しい暑さ
 sights:
-- name: "ダウ船の造船所"
+- name: ダウ船の造船所
   must: true
-  text: "ベロ・シュル・メールの船大工は設計図なしで木造帆船を造ります。技は父から子へ受け継がれています。"
-- name: "キリンディ・ミテア国立公園"
+  text: ベロ・シュル・メールの船大工は設計図なしで木造帆船を造ります。技は父から子へ受け継がれています。
+- name: キリンディ・ミテア国立公園
   must: true
-  text: "乾燥林、バオバブ、フラミンゴの湖。公園には約60種の鳥と数種のキツネザルがいます。"
-- name: "沖合の小島"
-  text: "丸木舟で行く、シュノーケリング向きの砂州です。"
+  text: 乾燥林、バオバブ、フラミンゴの湖。公園には約60種の鳥と数種のキツネザルがいます。
+- name: 沖合の小島
+  text: 丸木舟で行く、シュノーケリング向きの砂州です。
 tips:
-- kind: "bonplan"
-  text: "少なくとも3〜4泊しましょう。移動に時間がかかり、公園は早朝が一番です。"
-- kind: "avoid"
-  text: "大雨のあとに陸路を走ること。通れなくなることがあります。"
+- kind: bonplan
+  text: 少なくとも3〜4泊しましょう。移動に時間がかかり、公園は早朝が一番です。
+- kind: avoid
+  text: 大雨のあとに陸路を走ること。通れなくなることがあります。
 getting_there:
-- how: "ムルンダバから陸路で"
-  text: "砂の悪路を約70〜80km、4WDで4時間。5月〜11月のみ。"
-- how: "ムルンダバから海路で"
-  text: "モーターボートで2時間半〜3時間、海の状態によります。"
+- how: ムルンダバから陸路で
+  text: 砂の悪路を約70〜80km、4WDで4時間。5月〜11月のみ。
+- how: ムルンダバから海路で
+  text: モーターボートで2時間半〜3時間、海の状態によります。
 facts:
-- label: "滞在日数の目安"
-  value: "3〜4泊"
-- label: "ベストシーズン"
-  value: "5月〜11月"
-- label: "ガイド"
-  value: "公園内では同行必須"
+- label: 滞在日数の目安
+  value: 3〜4泊
+- label: ベストシーズン
+  value: 5月〜11月
+- label: ガイド
+  value: 公園内では同行必須
 related:
-- "destinations/morondava"
-- "destinations/tsingy-de-bemaraha"
+- destinations/morondava
+- destinations/tsingy-de-bemaraha
 faq:
-- q: "キリンディ・ミテアとキリンディの森は同じですか？"
-  a: "違います。フォッサで知られるキリンディの森はムルンダバの北、キリンディ・ミテア国立公園は南のベロ・シュル・メール周辺にあります。"
-- q: "陸路と船、どちらがいいですか？"
-  a: "海が穏やかなら船のほうが速いです。陸路は村や川を通りますが、4WDと乾季が条件です。"
+- q: キリンディ・ミテアとキリンディの森は同じですか？
+  a: 違います。フォッサで知られるキリンディの森はムルンダバの北、キリンディ・ミテア国立公園は南のベロ・シュル・メール周辺にあります。
+- q: 陸路と船、どちらがいいですか？
+  a: 海が穏やかなら船のほうが速いです。陸路は村や川を通りますが、4WDと乾季が条件です。
 sources:
-- name: "Wikipedia：Kirindy Mitea National Park（船または陸路でのアクセス、英語）"
-  url: "https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park"
-- name: "Routard：ベロ・シュル・メール、造船所と塩田（フランス語）"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer"
+- name: Wikipedia：Kirindy Mitea National Park（船または陸路でのアクセス、英語）
+  url: https://en.wikipedia.org/wiki/Kirindy_Mitea_National_Park
+- name: Routard：ベロ・シュル・メール、造船所と塩田（フランス語）
+  url: https://www.routard.com/fr/guide/afrique/madagascar/tulear-toliara-et-sa-region/belo-sur-mer

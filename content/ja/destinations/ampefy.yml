@@ -1,60 +1,60 @@
-template: "destination"
-name: "アンペフィとイタシ湖"
-title: "アンペフィとイタシ湖：リリーの滝と間欠泉 | MadaTrust"
-description: "アンペフィの実用ガイド：イタシ湖、リリーの滝、アナラボリの間欠泉、火山のハイキング。アンタナナリボの西約120km。"
+template: destination
+name: アンペフィとイタシ湖
+title: アンペフィとイタシ湖：リリーの滝と間欠泉 | MadaTrust
+description: アンペフィの実用ガイド：イタシ湖、リリーの滝、アナラボリの間欠泉、火山のハイキング。アンタナナリボの西約120km。
 favourite: false
-photo_note: "実際の写真を準備中：アンペフィから見たイタシ湖"
+photo_note: 実際の写真を準備中：アンペフィから見たイタシ湖
 breadcrumb:
-- name: "マダガスカル"
-  page: "index"
-- name: "旅先"
-  page: "destinations"
-- name: "中央高地"
-verified_on: "[日付]"
-verified_by: "[名前 / 旅行会社]"
-quote_title: "アンペフィをお得な料金で"
-verdict: "タナの西約120km、イタシ湖のほとりにある小さな町です。火山地形に滝や間欠泉、歩きやすい小道があります。1〜2泊の小旅行にも、ミアンドリバゾへ向かう途中の立ち寄りにもぴったりです。 アンペフィは週末に訪れるタナの人々に人気です。平日なら静かで、ホテルも空いています。小道は歩きやすく、家族連れにも向いています。"
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 中央高地
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: アンペフィをお得な料金で
+verdict: タナの西約120km、イタシ湖畔の小さな町です。周辺は火山地形で、滝や間欠泉、家族でも歩ける易しい小道があります。1〜2日の小旅行に、またミアンドリヴァズへ向かう途中の立ち寄り先として訪れます。週末はタナの人々でにぎわい、平日は静かでホテルも空いています。
 likes:
-- "村から歩いて行けるリリーの滝"
-- "タナの喧騒のあとの静かな湖"
+- 村から歩いて行けるリリーの滝
+- タナの喧騒のあとの静かな湖
 dislikes:
-- "2日以上いると、することが少ない"
-- "タナからの人で混む週末"
+- 2日以上いると、することが少ない
+- タナからの人で混む週末
 sights:
-- name: "リリーの滝"
+- name: リリーの滝
   must: true
-  text: "リリー川にかかる高さ20m超の2つの滝。田んぼと村の間の小道を歩いて向かいます。"
-- name: "アナラボリの間欠泉"
-  text: "オレンジ色の鉱物のドームの間から冷たい湧き水が噴き出します。タナから来る途中の立ち寄りスポットです。"
-- name: "イタシ湖と聖母の小島"
-  text: "丸木舟で湖を巡り、聖母の丘から景色を眺めます。"
+  text: リリー川にかかる高さ20m超の2つの滝。田んぼと村の間の小道を歩いて向かいます。
+- name: アナラボリの間欠泉
+  text: オレンジ色の鉱物のドームの間から冷たい湧き水が噴き出します。タナから来る途中の立ち寄りスポットです。
+- name: イタシ湖と聖母の小島
+  text: 丸木舟で湖を巡り、聖母の丘から景色を眺めます。
 tips:
-- kind: "bonplan"
-  text: "平日に訪れれば、小道も湖もほぼ独り占めです。"
-- kind: "avoid"
-  text: "夜にタナへ戻ること。夕方より前に出発しましょう。"
+- kind: bonplan
+  text: 平日に訪れれば、小道も湖もほぼ独り占めです。
+- kind: avoid
+  text: 夜にタナへ戻ること。夕方より前に出発しましょう。
 getting_there:
-- how: "アンタナナリボから"
-  text: "RN1で西へ約120km、車で2時間半〜3時間。"
-- how: "さらに西へ"
-  text: "アンペフィはツィロアノマンディディへ向かう道沿いにあり、ミアンドリバゾ方面への中継地になります。"
+- how: アンタナナリボから
+  text: RN1で西へ約120km、車で2時間半〜3時間。
+- how: さらに西へ
+  text: アンペフィはツィロアノマンディディへ向かう道沿いにあり、ミアンドリバゾ方面への中継地になります。
 facts:
-- label: "滞在日数の目安"
-  value: "1〜2泊"
-- label: "ベストシーズン"
-  value: "通年。4月〜10月はより乾燥"
-- label: "標高"
-  value: "約1,200m"
+- label: 滞在日数の目安
+  value: 1〜2泊
+- label: ベストシーズン
+  value: 通年。4月〜10月はより乾燥
+- label: 標高
+  value: 約1,200m
 related:
-- "destinations/antananarivo"
-- "destinations/antsirabe"
+- destinations/antananarivo
+- destinations/antsirabe
 faq:
-- q: "タナから日帰りできますか？"
-  a: "できますが、車に5〜6時間乗ることになります。湖畔で1泊すると、ずっと快適に楽しめます。"
-- q: "間欠泉は熱いですか？"
-  a: "いいえ、冷たい炭酸水が噴き出す間欠泉です。色は鉱物の堆積によるものです。"
+- q: タナから日帰りできますか？
+  a: はい。ただし往復で5〜6時間を車で過ごします。湖畔に1泊すれば、滝と間欠泉を見て、丸木舟にもゆっくり乗れます。
+- q: 間欠泉は熱いですか？
+  a: いいえ、冷たい炭酸水が噴き出す間欠泉です。色は鉱物の堆積によるものです。
 sources:
-- name: "Routard：アンペフィ、リリーの滝と間欠泉（フランス語）"
-  url: "https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm"
-- name: "Wikipedia：イタシ地方（湖、滝、間欠泉、英語）"
-  url: "https://en.wikipedia.org/wiki/Itasy_Region"
+- name: Routard：アンペフィ、リリーの滝と間欠泉（フランス語）
+  url: https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm
+- name: Wikipedia：イタシ地方（湖、滝、間欠泉、英語）
+  url: https://en.wikipedia.org/wiki/Itasy_Region

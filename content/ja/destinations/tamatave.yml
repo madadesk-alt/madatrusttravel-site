@@ -1,61 +1,61 @@
-template: "destination"
-name: "タマタブ"
-title: "タマタブ（トアマシナ）：港、海沿いの大通り、イボロイナ | MadaTrust"
-description: "タマタブの実用ガイド：海沿いの大通り、バザリー・ベ市場、イボロイナ公園、フルポワント、サント・マリー、パンガラン運河への出発地。"
+template: destination
+name: タマタブ
+title: タマタブ（トアマシナ）：港、海沿いの大通り、イボロイナ | MadaTrust
+description: タマタブの実用ガイド：海沿いの大通り、バザリー・ベ市場、イボロイナ公園、フルポワント、サント・マリー、パンガラン運河への出発地。
 favourite: false
-photo_note: "実際の写真を準備中：タマタブの海沿いの大通り"
+photo_note: 実際の写真を準備中：タマタブの海沿いの大通り
 breadcrumb:
-- name: "マダガスカル"
-  page: "index"
-- name: "旅先"
-  page: "destinations"
-- name: "東部"
-verified_on: "[日付]"
-verified_by: "[名前 / 旅行会社]"
-quote_title: "タマタブをお得な料金で"
-verdict: "マダガスカル最大の港で、東海岸の大都市です。アンダシベとサント・マリーやパンガランの間で1泊するのが一般的です。夕方になると海沿いの大通りがにぎわい、近くのイボロイナ公園では半野生のキツネザルが見られます。 暑く湿気が多く、港町らしい活気のある町です。たいていは1泊で十分で、サント・マリーやパンガラン運河の前後に泊まるのが一般的です。キツネザルが好きなら、イボロイナ公園に半日かける価値があります。"
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 東部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: タマタブをお得な料金で
+verdict: マダガスカル最大の港で、東海岸の大都市です。アンダシベとサント・マリーやパンガラヌ運河のあいだで1泊することが多い町です。夕方になると海沿いの通りがにぎわいます。近くのイヴォロイナ公園では半放し飼いのキツネザルが見られ、好きなら半日かける価値があります。町は暑く湿気があってにぎやかで、港のリズムで動いています。
 likes:
-- "イボロイナ公園のキツネザル"
-- "スパイスと花が並ぶバザリー・ベ市場"
+- イボロイナ公園のキツネザル
+- スパイスと花が並ぶバザリー・ベ市場
 dislikes:
-- "遊泳をおすすめできない浜辺"
-- "一年中暑く湿気の多い町"
+- 遊泳をおすすめできない浜辺
+- 一年中暑く湿気の多い町
 sights:
-- name: "イボロイナ公園"
+- name: イボロイナ公園
   must: true
-  text: "北へ約12km。湖畔の動物園兼森林公園で、十数種のキツネザルがいます。"
-- name: "バザリー・ベ市場"
-  text: "中心街で果物、スパイス、かご細工、花が並びます。"
-- name: "海沿いの大通り"
-  text: "夕方に住民が散歩する通り。古いクレオール様式の家も残ります。"
+  text: 北へ約12km。湖畔の動物園兼森林公園で、十数種のキツネザルがいます。
+- name: バザリー・ベ市場
+  text: 中心街で果物、スパイス、かご細工、花が並びます。
+- name: 海沿いの大通り
+  text: 夕方に住民が散歩する通り。古いクレオール様式の家も残ります。
 tips:
-- kind: "bonplan"
-  text: "夜行性のキツネザルを見るなら、イボロイナのナイトツアーを予約しましょう。"
-- kind: "avoid"
-  text: "町の浜辺で泳ぐこと。波が荒く、水も汚れています。"
+- kind: bonplan
+  text: 夜行性のキツネザルを見るなら、イボロイナのナイトツアーを予約しましょう。
+- kind: avoid
+  text: 町の浜辺で泳ぐこと。波が荒く、水も汚れています。
 getting_there:
-- how: "アンタナナリボから"
-  text: "RN2で約350km、丸1日の移動。アンダシベに立ち寄れます。"
-- how: "飛行機で"
-  text: "タナから国内線があります。"
+- how: アンタナナリボから
+  text: RN2で約350km、丸1日の移動。アンダシベに立ち寄れます。
+- how: 飛行機で
+  text: タナから国内線があります。
 facts:
-- label: "滞在日数の目安"
-  value: "中継地として1泊"
-- label: "ベストシーズン"
-  value: "9月〜12月（雨が少なめ）"
-- label: "気候"
-  value: "一年中、高温多湿"
+- label: 滞在日数の目安
+  value: 中継地として1泊
+- label: ベストシーズン
+  value: 9月〜12月（雨が少なめ）
+- label: 気候
+  value: 一年中、高温多湿
 related:
-- "destinations/foulpointe-mahambo"
-- "destinations/canal-des-pangalanes"
-- "destinations/sainte-marie"
+- destinations/foulpointe-mahambo
+- destinations/canal-des-pangalanes
+- destinations/sainte-marie
 faq:
-- q: "タマタブに泊まる価値はありますか？"
-  a: "1泊で十分で、サント・マリーやパンガランへ向かう前に泊まるのが一般的です。イボロイナ公園には半日かける価値があります。"
-- q: "タマタブで泳げますか？"
-  a: "町なかではおすすめしません。泳ぐならサンゴ礁に守られたフルポワントへ行きましょう。"
+- q: タマタブに泊まる価値はありますか？
+  a: 1泊なら、はい。サント・マリーやパンガラヌ運河へ向かう前に泊まることが多いです。キツネザルが好きならイヴォロイナ公園に半日足しましょう。
+- q: タマタブで泳げますか？
+  a: 町なかではおすすめしません。泳ぐならサンゴ礁に守られたフルポワントへ行きましょう。
 sources:
-- name: "Routard：タマタブと周辺、イボロイナ（フランス語）"
-  url: "https://www.routard.com/guide_voyage_lieu/1604-tamatave_(toamasina)_et_sa_region.htm"
-- name: "Lonely Planet：Parc Zoologique Ivoloina（英語）"
-  url: "https://www.lonelyplanet.com/madagascar/parc-zoologique-ivoloina/attractions/parc-zoologique-ivoloina/a/poi-sig/1316617/1331392"
+- name: Routard：タマタブと周辺、イボロイナ（フランス語）
+  url: https://www.routard.com/guide_voyage_lieu/1604-tamatave_(toamasina)_et_sa_region.htm
+- name: Lonely Planet：Parc Zoologique Ivoloina（英語）
+  url: https://www.lonelyplanet.com/madagascar/parc-zoologique-ivoloina/attractions/parc-zoologique-ivoloina/a/poi-sig/1316617/1331392

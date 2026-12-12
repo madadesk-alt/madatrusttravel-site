@@ -1,60 +1,60 @@
-template: "destination"
-name: "アンバンジャとサンビラノ"
-title: "アンバンジャとサンビラノ渓谷：カカオとスパイス | MadaTrust"
-description: "アンバンジャの実用ガイド：サンビラノ渓谷のカカオ、イランイラン、スパイスの農園。アンキフィ港から18km。"
+template: destination
+name: アンバンジャとサンビラノ
+title: アンバンジャとサンビラノ渓谷：カカオとスパイス | MadaTrust
+description: アンバンジャの実用ガイド：サンビラノ渓谷のカカオ、イランイラン、スパイスの農園。アンキフィ港から18km。
 favourite: false
-photo_note: "実際の写真を準備中：サンビラノのカカオの実"
+photo_note: 実際の写真を準備中：サンビラノのカカオの実
 breadcrumb:
-- name: "マダガスカル"
-  page: "index"
-- name: "旅先"
-  page: "destinations"
-- name: "北部"
-verified_on: "[日付]"
-verified_by: "[名前 / 旅行会社]"
-quote_title: "アンバンジャをお得な料金で"
-verdict: "北西部、サンビラノ渓谷の中心にある町で、世界でも評価の高いカカオが育ちます。農園では収穫、発酵、乾燥の工程を見学できます。アンバンジャはノシ・ベ行きの船が出るアンキフィから18kmです。 町そのものは、ディエゴとノシ・ベを結ぶ道の途中の立ち寄り先です。見どころは周囲の渓谷の農園にあります。試食付きのガイドツアーに半日を見込みましょう。"
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: アンバンジャをお得な料金で
+verdict: 北西部の町で、世界でも評価の高いカカオが育つサンビラノ渓谷の中心にあります。渓谷の農園では収穫、発酵、乾燥の様子を見せてくれます。試食付きのガイドツアーには半日を見ておきましょう。町自体は主にディエゴとノシ・ベのあいだの中継地で、島行きの船が出るアンキフィまで18kmです。
 likes:
-- "木から豆までをたどる農園見学"
-- "イランイランとコショウの香り"
+- 木から豆までをたどる農園見学
+- イランイランとコショウの香り
 dislikes:
-- "浜辺のない通過点の町"
-- "一年中続く蒸し暑さ"
+- 浜辺のない通過点の町
+- 一年中続く蒸し暑さ
 sights:
-- name: "ミロ農園"
+- name: ミロ農園
   must: true
-  text: "アンバンジャとアンキフィの間にある、1904年創業の歴史ある農園。有機カカオ、スパイス、精油を扱います。"
-- name: "カカオの道"
-  text: "アンバンジャのショコラティエが、木から板チョコまでの流れを見せてくれます。"
-- name: "アンバンジャの市場"
-  text: "果物、スパイス、カカオが並ぶ活気ある市場。"
+  text: アンバンジャとアンキフィの間にある、1904年創業の歴史ある農園。有機カカオ、スパイス、精油を扱います。
+- name: カカオの道
+  text: アンバンジャのショコラティエが、木から板チョコまでの流れを見せてくれます。
+- name: アンバンジャの市場
+  text: 果物、スパイス、カカオが並ぶ活気ある市場。
 tips:
-- kind: "bonplan"
-  text: "ディエゴからアンキフィへ向かう途中で農園に寄り、それからノシ・ベへ渡りましょう。"
-- kind: "avoid"
-  text: "夕方遅くにアンキフィに着くこと。海が荒れやすく、船が揺れます。"
+- kind: bonplan
+  text: ディエゴからアンキフィへ向かう途中で農園に寄り、それからノシ・ベへ渡りましょう。
+- kind: avoid
+  text: 夕方遅くにアンキフィに着くこと。海が荒れやすく、船が揺れます。
 getting_there:
-- how: "ディエゴ・スアレスから"
-  text: "RN6で南へ約240km、5〜6時間。途中にアンカラナがあります。"
-- how: "ノシ・ベから"
-  text: "船でアンキフィへ（30〜45分）、そこから車で18km。"
+- how: ディエゴ・スアレスから
+  text: RN6で南へ約240km、5〜6時間。途中にアンカラナがあります。
+- how: ノシ・ベから
+  text: 船でアンキフィへ（30〜45分）、そこから車で18km。
 facts:
-- label: "滞在日数の目安"
-  value: "立ち寄り、または1泊"
-- label: "ベストシーズン"
-  value: "5月〜11月"
-- label: "名産"
-  value: "サンビラノの高級カカオ"
+- label: 滞在日数の目安
+  value: 立ち寄り、または1泊
+- label: ベストシーズン
+  value: 5月〜11月
+- label: 名産
+  value: サンビラノの高級カカオ
 related:
-- "destinations/nosy-be"
-- "destinations/diego-suarez"
+- destinations/nosy-be
+- destinations/diego-suarez
 faq:
-- q: "予約なしで農園を見学できますか？"
-  a: "特に昼食付きのガイドツアーは、前日までに旅行会社かホテルを通して連絡しておくのが安心です。"
-- q: "アンバンジャに泊まる必要はありますか？"
-  a: "必須ではありません。移動の途中で見学し、ノシ・ベかアンキフィに泊まる人が多いです。"
+- q: 予約なしで農園を見学できますか？
+  a: 特に昼食付きのガイドツアーは、前日までに旅行会社かホテルを通して連絡しておくのが安心です。
+- q: アンバンジャに泊まる必要はありますか？
+  a: 必須ではありません。移動の途中で見学し、ノシ・ベかアンキフィに泊まる人が多いです。
 sources:
-- name: "Routard：アンバンジャ、サンビラノ渓谷（フランス語）"
-  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ambanja"
-- name: "Lonely Planet：Millot Plantations（英語）"
-  url: "https://www.lonelyplanet.com/madagascar/ambanja/attractions/millot-plantations/a/poi-sig/1436013/1331376"
+- name: Routard：アンバンジャ、サンビラノ渓谷（フランス語）
+  url: https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/ambanja
+- name: Lonely Planet：Millot Plantations（英語）
+  url: https://www.lonelyplanet.com/madagascar/ambanja/attractions/millot-plantations/a/poi-sig/1436013/1331376

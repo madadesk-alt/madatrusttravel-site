@@ -1,60 +1,60 @@
-template: "destination"
-name: "フルポワントとマハンボ"
-title: "フルポワントとマハンボ：東海岸の浜辺とラグーン | MadaTrust"
-description: "フルポワントとマハンボの実用ガイド：サンゴ礁に守られたラグーン、海水浴、メリナ王国時代の古い砦。タマタブの北60kmと90km。"
+template: destination
+name: フルポワントとマハンボ
+title: フルポワントとマハンボ：東海岸の浜辺とラグーン | MadaTrust
+description: フルポワントとマハンボの実用ガイド：サンゴ礁に守られたラグーン、海水浴、メリナ王国時代の古い砦。タマタブの北60kmと90km。
 favourite: false
-photo_note: "実際の写真を準備中：フルポワントのラグーン"
+photo_note: 実際の写真を準備中：フルポワントのラグーン
 breadcrumb:
-- name: "マダガスカル"
-  page: "index"
-- name: "旅先"
-  page: "destinations"
-- name: "東部"
-verified_on: "[日付]"
-verified_by: "[名前 / 旅行会社]"
-quote_title: "フルポワントとマハンボをお得な料金で"
-verdict: "タマタブの北にある2つの浜辺で、東海岸では数少ない安心して泳げる場所です。フルポワントではサンゴ礁が浅いラグーンを守っています。さらに先のマハンボは静かで緑豊か。サント・マリーの前後のひと休みに向いています。 この海岸の海は危険なことが多いですが、ここではサンゴ礁がラグーンをつくり、安心して泳げます。フルポワントは週末に混み、マハンボは静かなままです。どちらもサント・マリーへの道中に組み込みやすい場所です。"
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 東部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: フルポワントとマハンボをお得な料金で
+verdict: タマタヴの北にある二つの浜辺で、東海岸では珍しく安心して泳げる場所です。この海岸の海はしばしば危険ですが、ここではサンゴ礁がラグーンを守っています。フルポワントのラグーンは浅く、週末は浜が混みます。その先のマハンボはより静かで緑豊かです。どちらもサント・マリーへ向かう途中に組み込みやすい場所です。
 likes:
-- "ラグーンで安心して泳げる"
-- "平日のマハンボの静けさ"
+- ラグーンで安心して泳げる
+- 平日のマハンボの静けさ
 dislikes:
-- "週末のフルポワントはとても混む"
-- "一年中雨が降る可能性がある"
+- 週末のフルポワントはとても混む
+- 一年中雨が降る可能性がある
 sights:
-- name: "フルポワントのラグーン"
+- name: フルポワントのラグーン
   must: true
-  text: "サンゴ礁に守られた浅い湾で、水面は穏やかです。"
-- name: "メリナの砦"
-  text: "フルポワントの北にある、19世紀の厚い壁の砦の遺跡です。"
-- name: "マハンボの浜辺"
-  text: "緑に縁取られた長い浜辺。ラグーンが広く、人も少なめです。"
+  text: サンゴ礁に守られた浅い湾で、水面は穏やかです。
+- name: メリナの砦
+  text: フルポワントの北にある、19世紀の厚い壁の砦の遺跡です。
+- name: マハンボの浜辺
+  text: 緑に縁取られた長い浜辺。ラグーンが広く、人も少なめです。
 tips:
-- kind: "bonplan"
-  text: "静けさならマハンボ、レストランやにぎわいならフルポワントを選びましょう。"
-- kind: "avoid"
-  text: "夜にRN5を走ること。日中に移動しましょう。"
+- kind: bonplan
+  text: 静けさならマハンボ、レストランやにぎわいならフルポワントを選びましょう。
+- kind: avoid
+  text: 夜にRN5を走ること。日中に移動しましょう。
 getting_there:
-- how: "タマタブから"
-  text: "RN5で北へ。フルポワントまで約60km（1時間半）、マハンボはさらに約30km先。"
-- how: "サント・マリー方面へ"
-  text: "道は島への船が出るソアニエラナ・イボンゴへ続きます。"
+- how: タマタブから
+  text: RN5で北へ。フルポワントまで約60km（1時間半）、マハンボはさらに約30km先。
+- how: サント・マリー方面へ
+  text: 道は島への船が出るソアニエラナ・イボンゴへ続きます。
 facts:
-- label: "滞在日数の目安"
-  value: "1〜3泊"
-- label: "ベストシーズン"
-  value: "9月〜12月"
-- label: "海水浴"
-  value: "ラグーン内で可能"
+- label: 滞在日数の目安
+  value: 1〜3泊
+- label: ベストシーズン
+  value: 9月〜12月
+- label: 海水浴
+  value: ラグーン内で可能
 related:
-- "destinations/tamatave"
-- "destinations/sainte-marie"
+- destinations/tamatave
+- destinations/sainte-marie
 faq:
-- q: "フルポワントとマハンボ、どちらがいいですか？"
-  a: "フルポワントはにぎやかで、ラグーンはとても浅いです。マハンボは静かで、浜辺がより長く続きます。"
-- q: "タマタブから日帰りできますか？"
-  a: "フルポワントなら車で1時間半なので可能です。マハンボは現地に泊まるほうがいいでしょう。"
+- q: フルポワントとマハンボ、どちらがいいですか？
+  a: フルポワントはにぎやかで、レストランがあり、ラグーンはとても浅く、週末は混みます。マハンボは静かで緑が多く、浜辺もより長いです。
+- q: タマタブから日帰りできますか？
+  a: フルポワントなら車で1時間半なので可能です。マハンボは現地に泊まるほうがいいでしょう。
 sources:
-- name: "Routard：フルポワント、守られたラグーン（フランス語）"
-  url: "https://www.routard.com/guide_voyage_lieu/9954-foulpointe.htm"
-- name: "Lonely Planet：タマタブの北、メリナの砦（英語）"
-  url: "https://www.lonelyplanet.com/madagascar/eastern-madagascar/north-of-toamasina/attractions"
+- name: Routard：フルポワント、守られたラグーン（フランス語）
+  url: https://www.routard.com/guide_voyage_lieu/9954-foulpointe.htm
+- name: Lonely Planet：タマタブの北、メリナの砦（英語）
+  url: https://www.lonelyplanet.com/madagascar/eastern-madagascar/north-of-toamasina/attractions

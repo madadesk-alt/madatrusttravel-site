@@ -1,62 +1,62 @@
-template: "destination"
-name: "アンカラファンツィカ"
-title: "アンカラファンツィカ国立公園：シファカとラヴェロベ湖 | MadaTrust"
-description: "アンカラファンツィカの実用ガイド：乾燥林、コクレルシファカ、ワニのいるラヴェロベ湖。マハジャンガから国道4号線で2時間。"
+template: destination
+name: アンカラファンツィカ
+title: アンカラファンツィカ国立公園：シファカとラヴェロベ湖 | MadaTrust
+description: アンカラファンツィカの実用ガイド：乾燥林、コクレルシファカ、ワニのいるラヴェロベ湖。マハジャンガから国道4号線で2時間。
 favourite: false
-photo_note: "実際の写真は準備中：コクレルシファカ"
+photo_note: 実際の写真は準備中：コクレルシファカ
 breadcrumb:
-- name: "マダガスカル"
-  page: "index"
-- name: "旅先"
-  page: "destinations"
-- name: "北西部"
-verified_on: "[日付]"
-verified_by: "[名前 / 旅行会社]"
-quote_title: "アンカラファンツィカをお得な価格で"
-verdict: "国道4号線が貫く乾燥林で、マハジャンガから2時間。遊歩道の起点となるアンピジョロア・ステーションの近くにコクレルシファカが暮らしています。ラヴェロベ湖には水鳥とワニが集まります。北西部を巡る道中で気軽に立ち寄れます。 動物観察に最適な夕方の散策と夜明けの散策をするなら、現地で1泊すれば十分です。西部の珍しい鳥も保護されており、野鳥好きは2日滞在することもよくあります。"
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北西部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: アンカラファンツィカをお得な価格で
+verdict: 国道4号線が貫く乾燥林で、マハジャンガから2時間。遊歩道の起点となるアンピジョロア・ステーションの近くにコクレルシファカが暮らしています。ラヴェロベ湖には水鳥とワニが集まります。北西部を巡る道中で気軽に立ち寄れます。 動物観察に最適な夕方の散策と夜明けの散策をするなら、現地で1泊すれば十分です。西部の珍しい鳥も保護されており、野鳥好きは2日滞在することもよくあります。
 likes:
-- "遊歩道のすぐそばにいるシファカ"
-- "ラヴェロベ湖のボート散策"
-- "舗装路で行きやすいこと"
+- 遊歩道のすぐそばにいるシファカ
+- ラヴェロベ湖のボート散策
+- 舗装路で行きやすいこと
 dislikes:
-- "4月〜10月の暑さ"
-- "湖周辺の蚊"
+- 4月〜10月の暑さ
+- 湖周辺の蚊
 sights:
-- name: "アンピジョロアの遊歩道"
+- name: アンピジョロアの遊歩道
   must: true
-  text: "森林ステーションから歩きやすい遊歩道が延び、乾燥林、バオバブ、キツネザル、カメレオンに出会えます。"
-- name: "ラヴェロベ湖"
+  text: 森林ステーションから歩きやすい遊歩道が延び、乾燥林、バオバブ、キツネザル、カメレオンに出会えます。
+- name: ラヴェロベ湖
   must: true
-  text: "ボートで水鳥に近づき、ナイルワニを観察します。"
-- name: "ナイトウォーク"
-  text: "公園の外れで、ガイドと一緒にネズミキツネザル、カメレオン、ヤモリを探します。"
+  text: ボートで水鳥に近づき、ナイルワニを観察します。
+- name: ナイトウォーク
+  text: 公園の外れで、ガイドと一緒にネズミキツネザル、カメレオン、ヤモリを探します。
 tips:
-- kind: "bonplan"
-  text: "動物が活発で涼しい早朝に歩きましょう。"
-- kind: "avoid"
-  text: "帽子や日焼け止めなしで行くこと。乾季の暑さは厳しいです。"
+- kind: bonplan
+  text: 動物が活発で涼しい早朝に歩きましょう。
+- kind: avoid
+  text: 帽子や日焼け止めなしで行くこと。乾季の暑さは厳しいです。
 getting_there:
-- how: "マハジャンガから"
-  text: "国道4号線で約115km、舗装路で2時間。"
-- how: "アンタナナリボから"
-  text: "国道4号線で約450km、車で丸1日。"
+- how: マハジャンガから
+  text: 国道4号線で約115km、舗装路で2時間。
+- how: アンタナナリボから
+  text: 国道4号線で約450km、車で丸1日。
 facts:
-- label: "滞在日数の目安"
-  value: "1泊"
-- label: "ベストシーズン"
-  value: "5月〜11月（乾季）"
-- label: "ガイド"
-  value: "公園内では同行必須"
+- label: 滞在日数の目安
+  value: 1泊
+- label: ベストシーズン
+  value: 5月〜11月（乾季）
+- label: ガイド
+  value: 公園内では同行必須
 related:
-- "destinations/mahajanga"
-- "destinations/andasibe"
+- destinations/mahajanga
+- destinations/andasibe
 faq:
-- q: "公園内に泊まれますか？"
-  a: "はい。アンピジョロア・ステーションにバンガローとキャンプ場があります。"
-- q: "1泊する必要はありますか？"
-  a: "1泊すれば、ナイトウォークと早朝の散策ができます。どちらも動物観察に最適な時間帯です。"
+- q: 公園内に泊まれますか？
+  a: はい。アンピジョロア・ステーションにバンガローとキャンプ場があります。
+- q: 1泊する必要はありますか？
+  a: 強くおすすめします。夜はネズミキツネザルやカメレオンを探すナイトウォーク、翌朝は早くから歩けます。
 sources:
-- name: "WildMadagascar：アンカラファンツィカ（距離、暑さ）"
-  url: "https://wildmadagascar.org/conservation/parks/Ankarafantsika.html"
-- name: "Rough Guides：アンカラファンツィカ国立公園"
-  url: "https://www.roughguides.com/destinations/africa/madagascar/western-madagascar/parc-national-dankaranfantsika"
+- name: WildMadagascar：アンカラファンツィカ（距離、暑さ）
+  url: https://wildmadagascar.org/conservation/parks/Ankarafantsika.html
+- name: Rough Guides：アンカラファンツィカ国立公園
+  url: https://www.roughguides.com/destinations/africa/madagascar/western-madagascar/parc-national-dankaranfantsika

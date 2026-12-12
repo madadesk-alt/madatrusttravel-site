@@ -1,66 +1,66 @@
-template: "destination"
-name: "トゥリアラとイファティ"
-title: "トゥリアラとイファティ：トゲの森、潟、アナカウ | MadaTrust"
-description: "トゥリアラとイファティの実用ガイド：レニアラのトゲの森、潟、ダイビング、アナカウとノシ・ヴェへの小旅行。国道7号線の終点。"
+template: destination
+name: トゥリアラとイファティ
+title: トゥリアラとイファティ：トゲの森、潟、アナカウ | MadaTrust
+description: トゥリアラとイファティの実用ガイド：レニアラのトゲの森、潟、ダイビング、アナカウとノシ・ヴェへの小旅行。国道7号線の終点。
 favourite: false
-photo_note: "実際の写真は準備中：レニアラのトゲの森のバオバブ"
+photo_note: 実際の写真は準備中：レニアラのトゲの森のバオバブ
 breadcrumb:
-- name: "マダガスカル"
-  page: "index"
-- name: "旅先"
-  page: "destinations"
-- name: "南部"
-verified_on: "[日付]"
-verified_by: "[名前 / 旅行会社]"
-quote_title: "トゥリアラとイファティをお得な価格で"
-verdict: "国道7号線はモザンビーク海峡に面したトゥリアラで終わります。多くの旅行者は北へ30分のイファティまで足を延ばし、ビーチ、潟、トゲの森を楽しみます。国道7号線の旅を、ここで太陽の下で締めくくりましょう。 ラグーンとレニアラの森を楽しむなら、イファティで2〜3泊で十分です。さらに静けさを求めるなら、船でアナカオへ。トゥリアール自体は空港とタナ行きの便がある中継地です。"
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 南部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: トゥリアラとイファティをお得な価格で
+verdict: RN7はモザンビーク海峡に面したトゥレアールで終わります。多くの旅行者は北へ30分のイファティへ直行し、浜辺、ラグーン、とげの森を楽しみます。ラグーンとレニアラの森なら2〜3泊で足ります。もっと静かに過ごしたいなら、船でアナカウへ。トゥレアールは主に空港とタナ行きの便がある中継地です。
 likes:
-- "レニアラのバオバブとトゲのある植物"
-- "潟でのシュノーケリング"
-- "乾燥した気候"
+- レニアラのバオバブとトゲのある植物
+- 潟でのシュノーケリング
+- 乾燥した気候
 dislikes:
-- "観光には向かないトゥリアラの町"
-- "わずかな区画に減ってしまった、危機にあるトゲの森"
+- 観光には向かないトゥリアラの町
+- わずかな区画に減ってしまった、危機にあるトゲの森
 sights:
-- name: "レニアラ保護区"
+- name: レニアラ保護区
   must: true
-  text: "イファティ近くの保護されたトゲの森で、樹齢の高いバオバブがあります。約1時間と2時間弱の2つのコース。早朝には珍しい鳥が見られます。"
-- name: "イファティの潟"
-  text: "ビーチのすぐ近くのサンゴ礁で、シュノーケリング、ダイビング、ヴェズ族の漁師との丸木舟めぐりを楽しめます。"
-- name: "アナカウとノシ・ヴェ"
+  text: イファティ近くの保護されたトゲの森で、樹齢の高いバオバブがあります。約1時間と2時間弱の2つのコース。早朝には珍しい鳥が見られます。
+- name: イファティの潟
+  text: ビーチのすぐ近くのサンゴ礁で、シュノーケリング、ダイビング、ヴェズ族の漁師との丸木舟めぐりを楽しめます。
+- name: アナカウとノシ・ヴェ
   must: true
-  text: "トゥリアラの南約50kmにあるヴェズ族の漁村で、ボートで行きます。向かいの小島ノシ・ヴェには海鳥のコロニーがあります。"
+  text: トゥリアラの南約50kmにあるヴェズ族の漁村で、ボートで行きます。向かいの小島ノシ・ヴェには海鳥のコロニーがあります。
 tips:
-- kind: "bonplan"
-  text: "レニアラは涼しく鳥が活発な日の出の時間に。"
-- kind: "avoid"
-  text: "アナカウへ陸路で行こうとすること。道が悪く、ボートのほうが速いです。"
+- kind: bonplan
+  text: レニアラは涼しく鳥が活発な日の出の時間に。
+- kind: avoid
+  text: アナカウへ陸路で行こうとすること。道が悪く、ボートのほうが速いです。
 getting_there:
-- how: "イサロから"
-  text: "国道7号線を南へ。トゥリアラまで約240km、5〜6時間。"
-- how: "トゥリアラからイファティへ"
-  text: "舗装路を北へ27km、30分。"
-- how: "飛行機で"
-  text: "アンタナナリボからトゥリアラへの便があります。"
+- how: イサロから
+  text: 国道7号線を南へ。トゥリアラまで約240km、5〜6時間。
+- how: トゥリアラからイファティへ
+  text: 舗装路を北へ27km、30分。
+- how: 飛行機で
+  text: アンタナナリボからトゥリアラへの便があります。
 facts:
-- label: "滞在日数の目安"
-  value: "2〜3泊"
-- label: "ベストシーズン"
-  value: "4月〜11月。一年中乾燥した気候"
-- label: "こんな人に"
-  value: "国道7号線の旅の締めくくりに、ビーチと自然"
+- label: 滞在日数の目安
+  value: 2〜3泊
+- label: ベストシーズン
+  value: 4月〜11月。一年中乾燥した気候
+- label: こんな人に
+  value: 国道7号線の旅の締めくくりに、ビーチと自然
 related:
-- "destinations/isalo"
-- "itineraires/10-jours"
+- destinations/isalo
+- itineraires/10-jours
 faq:
-- q: "イファティとアナカウ、どちらがよいですか？"
-  a: "イファティは車で行け、ホテルも多めです。ボートで行くアナカウは、より静かで隔絶されています。"
-- q: "レニアラにはどれくらいかかりますか？"
-  a: "コースにより1〜2時間。保護区のガイドが同行します。"
+- q: イファティとアナカウ、どちらがよいですか？
+  a: イファティは車で行け、ホテルも多めです。ボートで行くアナカウは、より静かで隔絶されています。
+- q: レニアラにはどれくらいかかりますか？
+  a: コースにより1〜2時間、保護区のガイドと歩きます。夜明けは涼しく、珍しい鳥が最も活発です。とげの森にはとても古いバオバブもあります。
 sources:
-- name: "Lonely Planet：レニアラ自然保護区（コース）"
-  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404"
-- name: "Audley Travel：アナカウ"
-  url: "https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao"
-- name: "Road Trip Africa：トゥリアラ、イファティ（距離）"
-  url: "https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/"
+- name: Lonely Planet：レニアラ自然保護区（コース）
+  url: https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/reniala-nature-reserve/a/poi-sig/1435953/355404
+- name: Audley Travel：アナカウ
+  url: https://www.audleytravel.com/us/madagascar/places-to-go/southern-tip-of-madagascar/anakao
+- name: Road Trip Africa：トゥリアラ、イファティ（距離）
+  url: https://roadtripafrica.com/en/madagascar/travel-notes/tulear-plusifaty-saint-augustin/
