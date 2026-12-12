@@ -1,103 +1,109 @@
 template: article
-name: "Morengy"
-title: "Il morengy, la boxe tradizionale malgascia, e i suoi cugini dell'oceano Indiano"
-description: "Il morengy si combatte a mani nude, con musica e canti, nel nord e nell'ovest del Madagascar. La sua storia, come si svolge un incontro, dove vederlo e i suoi cugini: il moringue della Riunione, il mrengé delle Comore e il moringué di Mayotte."
-kicker: "Cultura"
+name: Morengy
+title: Il morengy, la boxe tradizionale malgascia, e i suoi cugini dell'oceano Indiano
+description: 'Il morengy si combatte a mani nude, con musica e canti, nel nord e nell''ovest del Madagascar. La sua storia, come si svolge un incontro, dove vederlo e i suoi cugini: il moringue della Riunione, il mrengé delle Comore e il moringué di Mayotte.'
+kicker: Cultura
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Cultura"
-intro: "La domenica, a Diego-Suarez, la folla si accalca intorno a un campo da calcio per vedere il morengy. Due lottatori a torso nudo e a piedi nudi si affrontano a pugni, a volte a calci, al ritmo della musica e dei canti dei tifosi. Nato presso i sakalava della costa occidentale, questo combattimento si pratica soprattutto nel nord e nel nord-ovest dell'isola. Con altri nomi lo si ritrova anche alla Riunione, a Mayotte e alle Comore."
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Cultura
+intro: La domenica, a Diego-Suarez, la folla si accalca intorno a un campo da calcio per vedere il morengy. Due lottatori a torso nudo e a piedi nudi si affrontano a pugni, a volte a calci, al ritmo della musica e dei canti dei tifosi. Nato presso i sakalava della costa occidentale, questo combattimento si pratica soprattutto nel nord e nel nord-ovest dell'isola. Con altri nomi lo si ritrova anche alla Riunione, a Mayotte e alle Comore.
+facts_title: L'essenziale
 facts:
-  - label: "Che cos'è"
-    value: "Un combattimento in piedi a mani nude, soprattutto con i pugni"
-  - label: "Dove"
-    value: "Nord e nord-ovest: Diego-Suarez, Nosy Be, Mahajanga, e la costa occidentale"
-  - label: "Origine"
-    value: "La costa occidentale, presso i sakalava, verso il XVII secolo"
-  - label: "Status"
-    value: "Patrimonio culturale immateriale nazionale dal 2015"
-  - label: "I suoi cugini"
-    value: "Moringue alla Riunione, mrengé alle Comore, moringué a Mayotte"
-
+- label: Che cos'è
+  value: Un combattimento in piedi a mani nude, soprattutto con i pugni
+- label: Dove
+  value: 'Nord e nord-ovest: Diego-Suarez, Nosy Be, Mahajanga, e la costa occidentale'
+- label: Origine
+  value: La costa occidentale, presso i sakalava, verso il XVII secolo
+- label: Status
+  value: Patrimonio culturale immateriale nazionale dal 2015
+- label: I suoi cugini
+  value: Moringue alla Riunione, mrengé alle Comore, moringué a Mayotte
 sections:
-  - heading: "Un combattimento nato presso i sakalava"
-    photo: "img/morengy-combat"
-    caption: "Un incontro di morengy davanti alla folla, su un campo d'erba."
-    paragraphs:
-      - "Il morengy, scritto anche moraingy, risale al XVII secolo, sulla costa occidentale del Madagascar. Sarebbe nato sotto la dinastia dei Maroseranana, che regnò sul regno sakalava a partire dal 1675. Deriva dai riti di iniziazione: durante le feste e le circoncisioni, i giovani si affrontavano per mostrare la propria forza, e gli anziani ne giudicavano il valore."
-      - "Oggi il morengy si pratica soprattutto nel nord e nel nord-ovest, presso i sakalava, da Diego-Suarez a Mahajanga. Nel nord i lottatori si chiamano fagnorolahy. Non esiste una federazione: il sapere si tramanda di generazione in generazione, e alcuni allenatori hanno messo su la propria scuderia, come a Diego."
-  - heading: "Come si svolge un incontro"
-    paragraphs:
-      - "Un raduno di morengy riunisce spesso i lottatori di diversi villaggi o quartieri. Si tiene all'aperto, spesso su un campo da calcio circondato dal pubblico. Prima dei combattimenti, i lottatori fanno il giro dell'arena per studiarsi e scegliere l'avversario. Ogni schieramento canta per il proprio campione."
-      - "Ogni incontro dura una sola ripresa. Si ferma quando un lottatore esce dall'arena, cade, non riesce più a difendersi, è chiaramente dominato o si ferisce. Dei giudici designano il vincitore, e la loro decisione non si discute. Dominano i pugni: diretti, ganci, colpi dall'alto verso il basso. A seconda della regione sono ammessi i calci e perfino le testate. Ogni lottatore ha il suo stile, più libero che nel pugilato."
-      - "La musica fa parte del combattimento. Il salegy, la musica da ballo del nord, e i canti accompagnano gli incontri per scaldare i lottatori e la folla, fino a una sorta di trance. Tra uno scambio e l'altro, i lottatori ballano per provocare l'altro schieramento, e il pubblico risponde con grida e canti."
-  - heading: "Anche le donne scendono in campo"
-    photo: "img/morengy-femmes"
-    caption: "Un incontro di morengy tra due donne."
-    paragraphs:
-      - "Per molto tempo il morengy è stato riservato ai giovani uomini. Oggi combattono anche le donne, come qui durante un raduno nel 2010."
-  - heading: "Uno sport in cerca di regole"
-    paragraphs:
-      - "Dal 2015 il ministero malgascio della Cultura iscrive il morengy nel patrimonio culturale immateriale nazionale. Nel nord richiama folle ogni settimana, e alcuni lottatori ci vivono. Ricevono un premio per incontro, il cui importo resta riservato, e gli spettatori allungano loro qualche banconota dopo una bella vittoria."
-      - "Eppure lo sport resta poco organizzato. Non esiste un regolamento scritto, e i lottatori non hanno né controlli medici né protezioni. I guantoni servono solo per l'allenamento. Nell'aprile 2025 un primo grande evento, Morengy Iarivo, ha riunito dodici lottatori ad Antananarivo, dove il morengy è ancora poco conosciuto. Il suo organizzatore, il regista Geoffrey Gaspard, vuole riunire gli attori del settore per scrivere regole comuni e proteggere i lottatori."
-  - heading: "I cugini dell'oceano Indiano"
-    photo: "img/moringue-reunion"
-    caption: "Dimostrazione di moringue alla Riunione: abiti bianchi, tamburo e acrobazie a terra."
-    paragraphs:
-      - "Il morengy ha dei cugini nelle isole vicine. Si chiama mrengé alle Comore, moringué o mouringué a Mayotte, e moringue o moring alla Riunione. Se ne segnalano forme anche alle Seychelles e a Mauritius. Gli storici vi vedono un'unica famiglia, le cui forme hanno viaggiato con le persone, al ritmo dei commerci, delle migrazioni e della schiavitù."
-      - "La sua prima origine è discussa. Alcuni studiosi collegano il morengy alle arti di combattimento del Sud-est asiatico, come il tomoi malese, arrivate con i primi popolamenti austronesiani del Madagascar. Altri insistono sugli apporti africani: alle Comore, alla Riunione e in Madagascar, questi combattimenti sono stati a lungo associati agli schiavi portati dal Mozambico."
-    table:
-      head: ["Isola", "Nome", "Cosa lo distingue"]
-      rows:
-        - ["Madagascar", "Morengy, moraingy", "Soprattutto pugni, qualche calcio, al ritmo del salegy e dei canti"]
-        - ["Comore", "Mrengé", "Considerato la forma più antica: pugni, piedi, prese e testate"]
-        - ["Mayotte", "Moringué, mouringué", "Combattimenti a pugni, senza calci né strangolamenti, soprattutto nelle notti del Ramadan"]
-        - ["Riunione", "Moringue, moring", "Soprattutto calci e acrobazie, in un cerchio, in abiti bianchi"]
-  - heading: "Mayotte e la Riunione: due strade diverse"
-    paragraphs:
-      - "A Mayotte il moringué resta una pratica di villaggio. Si svolge in tutta l'isola, soprattutto durante le notti del mese di Ramadan, al suono dei tamburi. Ha anche il suo spazio al Festival delle arti tradizionali di Mayotte. Alcuni comuni lo hanno vietato negli ultimi anni, dopo incontri degenerati in risse tra bande."
-      - "Alla Riunione, una versione diffusa vuole che il moringue sia arrivato con gli schiavi malgasci delle piantagioni di canna, ma alcuni universitari riunionesi la contestano. Il moringue attuale è stato rilanciato negli anni Novanta da Jean-René Dreinaza, ex campione di Francia e d'Europa di pugilato, con vecchi praticanti che ne avevano conservato i gesti e la musica. Il moringue riunionese di oggi somiglia alla capoeira brasiliana: si gioca in un cerchio, in abiti bianchi, con calci, acrobazie e percussioni, e conta club e tesserati."
-  - heading: "Dove e quando vedere il morengy"
-    photo: "destinations/diego-suarez"
-    caption: "La baia di Diego-Suarez: nel nord, la città è la capitale del morengy."
-    paragraphs:
-      - "Diego-Suarez è il posto migliore per vedere il morengy. Gli incontri si tengono spesso la domenica, su un campo da calcio. Nel resto del nord e del nord-ovest, come a Nosy Be o a Mahajanga, e nei villaggi della costa occidentale, accompagnano spesso le feste."
-      - "Non esiste un calendario ufficiale. La cosa più semplice è chiedere al vostro hotel, alla vostra guida o al vostro autista: di solito sanno dove si terrà il prossimo incontro."
-    bullets:
-      - "Restate ai margini della folla, lontano dall'area di combattimento."
-      - "Tenete telefono e soldi addosso: la folla è fitta."
-      - "Chiedete prima di fotografare un lottatore da vicino, soprattutto dopo un incontro."
-
+- heading: Un combattimento nato presso i sakalava
+  photo: img/morengy-combat
+  caption: Un incontro di morengy davanti alla folla, su un campo d'erba.
+  paragraphs:
+  - 'Il morengy, scritto anche moraingy, risale al XVII secolo, sulla costa occidentale del Madagascar. Sarebbe nato sotto la dinastia dei Maroseranana, che regnò sul regno sakalava a partire dal 1675. Deriva dai riti di iniziazione: durante le feste e le circoncisioni, i giovani si affrontavano per mostrare la propria forza, e gli anziani ne giudicavano il valore.'
+  - 'Oggi il morengy si pratica soprattutto nel nord e nel nord-ovest, presso i sakalava, da Diego-Suarez a Mahajanga. Nel nord i lottatori si chiamano fagnorolahy. Non esiste una federazione: il sapere si tramanda di generazione in generazione, e alcuni allenatori hanno messo su la propria scuderia, come a Diego.'
+- heading: Come si svolge un incontro
+  paragraphs:
+  - Un raduno di morengy riunisce spesso i lottatori di diversi villaggi o quartieri. Si tiene all'aperto, spesso su un campo da calcio circondato dal pubblico. Prima dei combattimenti, i lottatori fanno il giro dell'arena per studiarsi e scegliere l'avversario, mentre ogni schieramento canta per il proprio campione.
+  - 'Ogni incontro dura una sola ripresa. Si ferma quando un lottatore esce dall''arena, cade, non riesce più a difendersi, è chiaramente dominato o si ferisce. Dei giudici designano il vincitore, e la loro decisione non si discute. Dominano i pugni: diretti, ganci, colpi dall''alto verso il basso. A seconda della regione sono ammessi i calci e perfino le testate. Ogni lottatore ha il suo stile, più libero che nel pugilato.'
+  - La musica fa parte del combattimento. Il salegy, la musica da ballo del nord, e i canti accompagnano gli incontri per scaldare i lottatori e la folla, fino a una sorta di trance. Tra uno scambio e l'altro, i lottatori ballano per provocare l'altro schieramento, e il pubblico risponde con grida e canti.
+- heading: Anche le donne scendono in campo
+  photo: img/morengy-femmes
+  caption: Un incontro di morengy tra due donne.
+  paragraphs:
+  - Per molto tempo il morengy è stato riservato ai giovani uomini. Oggi combattono anche le donne, come qui durante un raduno nel 2010.
+- heading: Uno sport in cerca di regole
+  paragraphs:
+  - Dal 2015 il ministero malgascio della Cultura iscrive il morengy nel patrimonio culturale immateriale nazionale. Nel nord richiama folle ogni settimana, e alcuni lottatori ci vivono. Ricevono un premio per incontro, il cui importo resta riservato, e gli spettatori allungano loro qualche banconota dopo una bella vittoria.
+  - Eppure lo sport resta poco organizzato. Non esiste un regolamento scritto, e i lottatori non hanno né controlli medici né protezioni. I guantoni servono solo per l'allenamento. Nell'aprile 2025 un primo grande evento, Morengy Iarivo, ha riunito dodici lottatori ad Antananarivo, dove il morengy è ancora poco conosciuto. Il suo organizzatore, il regista Geoffrey Gaspard, vuole riunire gli attori del settore per scrivere regole comuni e proteggere i lottatori.
+- heading: I cugini dell'oceano Indiano
+  photo: img/moringue-reunion
+  caption: 'Dimostrazione di moringue alla Riunione: abiti bianchi, tamburo e acrobazie a terra.'
+  paragraphs:
+  - Il morengy ha dei cugini nelle isole vicine. Si chiama mrengé alle Comore, moringué o mouringué a Mayotte, e moringue o moring alla Riunione. Se ne segnalano forme anche alle Seychelles e a Mauritius. Gli storici vi vedono un'unica famiglia, le cui forme hanno viaggiato con le persone, al ritmo dei commerci, delle migrazioni e della schiavitù.
+  - 'La sua prima origine è discussa. Alcuni studiosi collegano il morengy alle arti di combattimento del Sud-est asiatico, come il tomoi malese, arrivate con i primi popolamenti austronesiani del Madagascar. Altri insistono sugli apporti africani: alle Comore, alla Riunione e in Madagascar, questi combattimenti sono stati a lungo associati agli schiavi portati dal Mozambico.'
+  table:
+    head:
+    - Isola
+    - Nome
+    - Cosa lo distingue
+    rows:
+    - - Madagascar
+      - Morengy, moraingy
+      - Soprattutto pugni, qualche calcio, al ritmo del salegy e dei canti
+    - - Comore
+      - Mrengé
+      - 'Considerato la forma più antica: pugni, piedi, prese e testate'
+    - - Mayotte
+      - Moringué, mouringué
+      - Combattimenti a pugni, senza calci né strangolamenti, soprattutto nelle notti del Ramadan
+    - - Riunione
+      - Moringue, moring
+      - Soprattutto calci e acrobazie, in un cerchio, in abiti bianchi
+- heading: 'Mayotte e la Riunione: due strade diverse'
+  paragraphs:
+  - A Mayotte il moringué resta una pratica di villaggio. Si svolge in tutta l'isola, soprattutto durante le notti del mese di Ramadan, al suono dei tamburi. Ha anche il suo spazio al Festival delle arti tradizionali di Mayotte. Alcuni comuni lo hanno vietato negli ultimi anni, dopo incontri degenerati in risse tra bande.
+  - 'Alla Riunione, una versione diffusa vuole che il moringue sia arrivato con gli schiavi malgasci delle piantagioni di canna, ma alcuni universitari riunionesi la contestano. Il moringue attuale è stato rilanciato negli anni Novanta da Jean-René Dreinaza, ex campione di Francia e d''Europa di pugilato, con vecchi praticanti che ne avevano conservato i gesti e la musica. Il moringue riunionese di oggi somiglia alla capoeira brasiliana: si gioca in un cerchio, in abiti bianchi, con calci, acrobazie e percussioni, e conta club e tesserati.'
+- heading: Dove e quando vedere il morengy
+  photo: destinations/diego-suarez
+  caption: 'La baia di Diego-Suarez: nel nord, la città è la capitale del morengy.'
+  paragraphs:
+  - Diego-Suarez è il posto migliore per vedere il morengy. Gli incontri si tengono spesso la domenica, su un campo da calcio. Nel resto del nord e del nord-ovest, come a Nosy Be o a Mahajanga, e nei villaggi della costa occidentale, accompagnano spesso le feste.
+  - 'Non esiste un calendario ufficiale. La cosa più semplice è chiedere al vostro hotel, alla vostra guida o al vostro autista: di solito sanno dove si terrà il prossimo incontro.'
+  bullets:
+  - Restate ai margini della folla, lontano dall'area di combattimento.
+  - 'Tenete telefono e soldi addosso: la folla è fitta.'
+  - Chiedete prima di fotografare un lottatore da vicino, soprattutto dopo un incontro.
 tips:
-  - kind: bonplan
-    text: "Se passate una domenica a Diego-Suarez, chiedete al vostro hotel se c'è un morengy. Arrivate un po' prima per vedere i lottatori fare il giro del campo e scegliere gli avversari."
-  - kind: avoid
-    text: "Entrare nell'area di combattimento, anche solo per una foto. Restate dietro il pubblico: gli animi si scaldano in fretta."
-
+- kind: bonplan
+  text: Se passate una domenica a Diego-Suarez, chiedete al vostro hotel se c'è un morengy. Arrivate un po' prima per vedere i lottatori fare il giro del campo e scegliere gli avversari.
+- kind: avoid
+  text: 'Entrare nell''area di combattimento, anche solo per una foto. Restate dietro il pubblico: gli animi si scaldano in fretta.'
 faq:
-  - q: "Il morengy è pericoloso per gli spettatori?"
-    a: "I colpi li prendono i lottatori, non il pubblico. Il rischio principale viene dalla folla, fitta e a volte agitata. Restate ai margini, tenete le vostre cose addosso e andatevene se l'atmosfera si guasta."
-  - q: "Quando si può vedere il morengy?"
-    a: "A Diego-Suarez gli incontri si tengono spesso la domenica. Altrove accompagnano le feste di villaggio. Non c'è un calendario ufficiale: chiedete al vostro hotel o alla vostra guida."
-  - q: "Che differenza c'è con il pugilato?"
-    a: "Si combatte a mani nude e a piedi nudi, in una sola ripresa, senza regolamento scritto. Dominano i pugni, ma a seconda della regione sono ammessi i calci e a volte le testate. Musica, canti e danze fanno parte del combattimento."
-  - q: "Il moringue della Riunione è la stessa cosa?"
-    a: "È un cugino. Viene dalla stessa famiglia di combattimenti, ma è cambiato molto. Il moringue riunionese si pratica soprattutto con i piedi, con acrobazie, in un cerchio e in abiti bianchi, e somiglia di più alla capoeira."
-  - q: "Le donne praticano il morengy?"
-    a: "Sì. A lungo riservato ai giovani uomini, il morengy conta oggi anche delle lottatrici, che si affrontano davanti allo stesso pubblico."
-
+- q: Il morengy è pericoloso per gli spettatori?
+  a: I colpi li prendono i lottatori, non il pubblico. Il rischio principale viene dalla folla, fitta e a volte agitata. Restate ai margini, tenete le vostre cose addosso e andatevene se l'atmosfera si guasta.
+- q: Quando si può vedere il morengy?
+  a: 'A Diego-Suarez gli incontri si tengono spesso la domenica. Altrove accompagnano le feste di villaggio. Non c''è un calendario ufficiale: chiedete al vostro hotel o alla vostra guida.'
+- q: Che differenza c'è con il pugilato?
+  a: Si combatte a mani nude e a piedi nudi, in una sola ripresa, senza regolamento scritto. Dominano i pugni, ma a seconda della regione sono ammessi i calci e a volte le testate. Musica, canti e danze fanno parte del combattimento.
+- q: Il moringue della Riunione è la stessa cosa?
+  a: È un cugino. Viene dalla stessa famiglia di combattimenti, ma è cambiato molto. Il moringue riunionese si pratica soprattutto con i piedi, con acrobazie, in un cerchio e in abiti bianchi, e somiglia di più alla capoeira.
+- q: Le donne praticano il morengy?
+  a: Sì. A lungo riservato ai giovani uomini, il morengy conta oggi anche delle lottatrici, che si affrontano davanti allo stesso pubblico.
 sources:
-  - name: "RFI tramite AllAfrica, «Le morengy, sport de combat traditionnel, en quête de professionnalisation», aprile 2025 (in francese)"
-    url: "https://fr.allafrica.com/stories/202504070305.html"
-  - name: "Africanews, «Traditional boxing as an economic lifeline for young Madagascans», 2016 (in inglese)"
-    url: "https://www.africanews.com/2016/04/17/traditional-boxing-as-an-economic-lifeline-for-young-madagascans"
-  - name: "Mayotte Hebdo, «Le moringué, un art martial de plus en plus décrié» (in francese)"
-    url: "https://www.mayottehebdo.com/actualite/sport/le-moringue-un-art-martial-de-plus-en-plus-decrie"
-
+- name: RFI tramite AllAfrica, «Le morengy, sport de combat traditionnel, en quête de professionnalisation», aprile 2025 (in francese)
+  url: https://fr.allafrica.com/stories/202504070305.html
+- name: Africanews, «Traditional boxing as an economic lifeline for young Madagascans», 2016 (in inglese)
+  url: https://www.africanews.com/2016/04/17/traditional-boxing-as-an-economic-lifeline-for-young-madagascans
+- name: Mayotte Hebdo, «Le moringué, un art martial de plus en plus décrié» (in francese)
+  url: https://www.mayottehebdo.com/actualite/sport/le-moringue-un-art-martial-de-plus-en-plus-decrie
 related:
-  - culture/masonjoany
-  - culture/savika
-  - destinations/diego-suarez
-  - destinations/nosy-be
+- culture/masonjoany
+- culture/savika
+- destinations/diego-suarez
+- destinations/nosy-be
