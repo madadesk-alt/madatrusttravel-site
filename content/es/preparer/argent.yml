@@ -1,69 +1,64 @@
 template: article
-name: "Dinero y cambio"
-title: "Dinero en Madagascar: ariary, cambio, tarjetas y cajeros"
-description: "El ariary, dónde cambiar euros, cajeros y tarjetas, cuánto efectivo llevar y las normas para sacar divisas de Madagascar."
-kicker: "Preparar el viaje"
+name: Dinero y cambio
+title: 'Dinero en Madagascar: ariary, cambio, tarjetas y cajeros'
+description: El ariary, dónde cambiar euros, cajeros y tarjetas, cuánto efectivo llevar y las normas para sacar divisas de Madagascar.
+kicker: Preparar el viaje
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Preparar"
-    page: preparer
-verified_on: "[FECHA]"
-verified_by: "[NOMBRE / AGENCIA]"
-intro: "La moneda de Madagascar es el ariary (MGA). No es convertible: no se puede comprar antes de salir ni revender fácilmente a la vuelta. En cuanto se sale de Tana y de los grandes lugares turísticos, el efectivo manda. Así puede organizarse."
-warning: "Al salir del país, la aduana limita el efectivo en divisas a 1.000 euros por persona, salvo con un certificado de cambio emitido por un banco. Guarde los recibos de cambio y no lleve grandes sumas."
-
-facts_title: "Lo esencial"
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+intro: 'La moneda de Madagascar es el ariary (MGA). No es convertible: no se puede comprar antes de salir ni revender fácilmente a la vuelta. En cuanto se sale de Tana y de los grandes lugares turísticos, el efectivo manda.'
+warning: Al salir del país, la aduana limita el efectivo en divisas a 1.000 euros por persona, salvo con un certificado de cambio emitido por un banco. Guarde los recibos de cambio y no lleve grandes sumas.
+facts_title: Lo esencial
 facts:
-  - label: "Moneda"
-    value: "Ariary (MGA), no convertible"
-  - label: "Cambio orientativo"
-    value: "Unos 5.000 ariary por 1 euro en 2026, variable"
-  - label: "Dónde cambiar"
-    value: "Bancos y oficinas de cambio, también en el aeropuerto de Ivato"
-  - label: "Cajeros"
-    value: "En las ciudades grandes, sobre todo para tarjetas Visa"
-  - label: "Salida de divisas"
-    value: "Máximo 1.000 € en efectivo sin certificado de cambio"
-
+- label: Moneda
+  value: Ariary (MGA), no convertible
+- label: Cambio orientativo
+  value: Unos 5.000 ariary por 1 euro en 2026, variable
+- label: Dónde cambiar
+  value: Bancos y oficinas de cambio, también en el aeropuerto de Ivato
+- label: Cajeros
+  value: En las ciudades grandes, sobre todo para tarjetas Visa
+- label: Salida de divisas
+  value: Máximo 1.000 € en efectivo sin certificado de cambio
 sections:
-  - heading: "Cambiar euros"
-    paragraphs:
-      - "Lleve euros en efectivo, en billetes recientes y en buen estado: se cambian en todas partes en bancos y oficinas de cambio. A la llegada, el aeropuerto de Ivato tiene oficinas de cambio y cajeros, prácticos para los primeros días aunque el cambio no siempre sea el mejor."
-      - "El cambio del ariary varía a menudo: a principios de 2026 el euro valía algo menos o algo más de 5.000 ariary según la semana. Consulte el cambio del día antes de cambiar y nunca cambie en la calle: existen estafas con cambios falsos o billetes falsos."
-    bullets:
-      - "Cambie pequeñas cantidades a lo largo del viaje: el ariary es difícil de revender a la vuelta."
-      - "Guarde los recibos de cambio: la aduana puede pedirlos al salir."
-      - "Los billetes de ariary son numerosos y abultan: lleve una funda específica."
-  - heading: "Tarjetas y cajeros"
-    paragraphs:
-      - "Los cajeros de los principales bancos (BNI, BOA, BFV-SG, BMOI) están en Tana, en las ciudades medianas y en los polos turísticos como Nosy Be, Diego-Suarez, Tamatave o Tuléar. La Visa es la tarjeta más aceptada; la Mastercard, menos. Cada retirada tiene un límite y a las comisiones de su banco se suman las locales."
-      - "Fuera de estas ciudades, la tarjeta se vuelve rara: en el campo, en los pueblos pequeños y a menudo en los parques se paga en efectivo. Saque dinero antes de ir a regiones aisladas."
-    bullets:
-      - "Avise a su banco del viaje y compruebe sus límites de retirada en el extranjero."
-      - "Lleve dos tarjetas, a ser posible de redes distintas, guardadas por separado."
-      - "Si un terminal le propone pagar en euros en lugar de ariary, rechácelo: el cambio aplicado suele ser peor."
-  - heading: "¿Cuánto efectivo llevar?"
-    paragraphs:
-      - "Si su viaje está reservado con una agencia, lo esencial (alojamiento, vehículo, guía) ya está pagado. Lleve efectivo para las comidas no incluidas, las entradas a los parques y los guías locales según lo que esté cubierto, las propinas y la artesanía. Pregunte a la agencia qué queda por pagar allí para calcular la cantidad."
-      - "Las propinas son habituales para guías, conductores y porteadores. No son obligatorias. Referencias habituales: de 5 a 10 € al día para un conductor-guía, unos pocos euros por visita para un guía del parque, 1 o 2 € para un porteador y del 5 al 10 % de la cuenta en el restaurante. Su agencia puede indicarle la costumbre."
-
+- heading: Cambiar euros
+  paragraphs:
+  - 'Lleve euros en efectivo, en billetes recientes y en buen estado: se cambian en todas partes en bancos y oficinas de cambio. A la llegada, el aeropuerto de Ivato tiene oficinas de cambio y cajeros, prácticos para los primeros días aunque el cambio no siempre sea el mejor.'
+  - 'El cambio del ariary varía a menudo: a principios de 2026 el euro valía algo menos o algo más de 5.000 ariary según la semana. Consulte el cambio del día antes de cambiar y nunca cambie en la calle: existen estafas con cambios falsos o billetes falsos.'
+  bullets:
+  - 'Cambie pequeñas cantidades a lo largo del viaje: el ariary es difícil de revender a la vuelta.'
+  - 'Guarde los recibos de cambio: la aduana puede pedirlos al salir.'
+  - 'Los billetes de ariary son numerosos y abultan: lleve una funda específica.'
+- heading: Tarjetas y cajeros
+  paragraphs:
+  - Los cajeros de los principales bancos (BNI, BOA, BFV-SG, BMOI) están en Tana, en las ciudades medianas y en los polos turísticos como Nosy Be, Diego-Suarez, Tamatave o Tuléar. La Visa es la tarjeta más aceptada; la Mastercard, menos. Cada retirada tiene un límite y a las comisiones de su banco se suman las locales.
+  - 'Fuera de estas ciudades, la tarjeta se vuelve rara: en el campo, en los pueblos pequeños y a menudo en los parques se paga en efectivo. Saque dinero antes de ir a regiones aisladas.'
+  bullets:
+  - Avise a su banco del viaje y compruebe sus límites de retirada en el extranjero.
+  - Lleve dos tarjetas, a ser posible de redes distintas, guardadas por separado.
+  - 'Si un terminal le propone pagar en euros en lugar de ariary, rechácelo: el cambio aplicado suele ser peor.'
+- heading: ¿Cuánto efectivo llevar?
+  paragraphs:
+  - Si su viaje está reservado con una agencia, lo esencial (alojamiento, vehículo, guía) ya está pagado. Lleve efectivo para las comidas no incluidas, las entradas a los parques y los guías locales según lo que esté cubierto, las propinas y la artesanía. Pregunte a la agencia qué queda por pagar allí para calcular la cantidad.
+  - 'Las propinas son habituales para guías, conductores y porteadores. No son obligatorias. Referencias habituales: de 5 a 10 € al día para un conductor-guía, unos pocos euros por visita para un guía del parque, 1 o 2 € para un porteador y del 5 al 10 % de la cuenta en el restaurante. Su agencia puede indicarle la costumbre.'
 tips:
-  - kind: bonplan
-    text: "Guarde algunos billetes pequeños de euro para imprevistos: se cambian fácilmente y sirven de reserva si un cajero no funciona."
-  - kind: avoid
-    text: "Ir al campo sin efectivo confiando en la tarjeta: allí los cajeros son escasos y los cortes de red frecuentes."
-
+- kind: bonplan
+  text: 'Guarde algunos billetes pequeños de euro para imprevistos: se cambian fácilmente y sirven de reserva si un cajero no funciona.'
+- kind: avoid
+  text: 'Ir al campo sin efectivo confiando en la tarjeta: allí los cajeros son escasos y los cortes de red frecuentes.'
 related:
-  - preparer/ariary-franc-malgache
-  - preparer/budget
-  - preparer/securite
-  - preparer/visa
-
+- preparer/ariary-franc-malgache
+- preparer/budget
+- preparer/securite
+- preparer/visa
 sources:
-  - name: "Newsmada: recordatorio de la Aduana sobre la salida de divisas (1.000 euros sin certificado)"
-    url: "https://newsmada.com/?p=170498"
-  - name: "L'Express de Madagascar vía AllAfrica: cambio euro/ariary, febrero de 2026"
-    url: "https://fr.allafrica.com/stories/202602250257.html"
-  - name: "France Diplomatie: Madagascar, información útil"
-    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles"
+- name: 'Newsmada: recordatorio de la Aduana sobre la salida de divisas (1.000 euros sin certificado)'
+  url: https://newsmada.com/?p=170498
+- name: 'L''Express de Madagascar vía AllAfrica: cambio euro/ariary, febrero de 2026'
+  url: https://fr.allafrica.com/stories/202602250257.html
+- name: 'France Diplomatie: Madagascar, información útil'
+  url: https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-informations-utiles
