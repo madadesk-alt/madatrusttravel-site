@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Ankao
+title: 'Nosy Ankao : l''île privée du nord-est de Madagascar | MadaTrust'
+description: 'Guide pratique de Nosy Ankao : île privée au large de la côte nord-est, réserve marine de Loky-Manambato, tortues, accès en hélicoptère, séjour au lodge Miavana.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Le nord-est de Madagascar au meilleur prix
+verdict: 'Une île privée de quelques kilomètres carrés, à environ 3,5 km de la côte nord-est, entre Diego-Suarez et Vohémar. C''est la plus grande des cinq îles d''un petit archipel protégé par un récif, au cœur d''une aire marine protégée d''environ 15 000 hectares. On ne vient pas à Nosy Ankao en simple visiteur : l''île n''accueille que les clients du lodge de luxe Miavana, qu''on rejoint en hélicoptère depuis Diego. Sur place : plages, snorkeling sur un récif intact, forêt avec lémuriens, et tortues qui viennent pondre. Une adresse hors de prix, réservée à un séjour exceptionnel.'
+likes:
+- Un récif intact tout autour de l'île
+- Les tortues qui pondent sur les plages
+dislikes:
+- Accessible seulement aux clients du lodge
+- Un budget de plusieurs milliers d'euros par nuit
+sights:
+- name: Le récif et les plages
+  text: Snorkeling et plongée autour de l'île, sur un récif en bon état.
+  must: true
+- name: Les tortues
+  text: Quatre espèces de tortues marines fréquentent l'archipel, qui pondent sur les plages en saison.
+- name: Les îlots voisins
+  text: Des îlots déserts de l'archipel, où nichent les sternes et où l'on pique-nique.
+tips:
+- kind: bonplan
+  text: Combinez avec la réserve de Daraina, sur la côte en face, pour voir le propithèque à couronne dorée.
+- kind: avoid
+  text: 'Espérer y aller en excursion à la journée : l''île est privée.'
+getting_there:
+- how: Depuis Diego-Suarez
+  text: en hélicoptère, organisé par le lodge.
+- how: Région
+  text: côte nord-est, au large de Daraina et de la réserve de Loky-Manambato.
+facts:
+- label: Combien de jours
+  value: 3 à 5 nuits au lodge
+- label: Meilleure période
+  value: Avril à novembre, saison sèche
+- label: Accès
+  value: Île privée, clients du lodge uniquement
+related:
+- destinations/iles-de-madagascar
+- destinations/daraina
+- destinations/diego-suarez
+- destinations/sambava
+faq:
+- q: Peut-on visiter Nosy Ankao sans dormir au lodge ?
+  a: Non. L'île est privée et réservée aux clients du lodge Miavana. Il n'y a ni excursion ni bateau public.
+- q: Comment y aller ?
+  a: En hélicoptère depuis Diego-Suarez, transfert organisé par le lodge au moment de la réservation.
+- q: Quand voir les tortues ?
+  a: Selon le lodge, les pontes et les éclosions ont lieu surtout de décembre à avril. Les sternes nichent sur un îlot voisin de juin à août.
+sources:
+- name: 'Timbuktu Travel : Nosy Ankao et Miavana'
+  url: https://timbuktutravel.com/lodge/miavana-by-time-tide
+- name: 'Go2Africa : Time + Tide Miavana'
+  url: https://www.go2africa.com/accommodation/miavana-island-sanctuary

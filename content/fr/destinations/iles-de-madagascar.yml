@@ -39,12 +39,27 @@ groups:
   - page: destinations/nosy-lonjo
     name: Nosy Lonjo (Pain de sucre)
     text: Le cône sacré au milieu de la baie de Diego, à admirer depuis la côte.
+  - page: destinations/nosy-faly
+    name: Nosy Faly
+    text: Île sacrée des Sakalava, à l'est de Nosy Be.
+  - page: destinations/nosy-ankao
+    name: Nosy Ankao
+    text: Île privée au large du nord-est, réserve marine et tortues.
 - name: Le Nord-Ouest
   text: Une côte peu visitée, où l'on va pour l'histoire et la mer, loin des circuits.
   places:
   - page: destinations/nosy-lava
     name: Nosy Lava
     text: 'Ancienne île-bagne au large d''Analalava : ruines du pénitencier et phare.'
+  - page: destinations/archipel-des-radama
+    name: Archipel des Radama
+    text: Îles désertes et récifs au sud de Nosy Be, en croisière.
+- name: L'Ouest
+  text: Des îles isolées au large de la côte ouest, réservées aux voyageurs prêts pour l'expédition.
+  places:
+  - page: destinations/iles-barren
+    name: Îles Barren
+    text: Archipel isolé des pêcheurs vezo, au large de Maintirano.
 - name: 'L''Est : Sainte-Marie et la baie d''Antongil'
   text: Des îles vertes et humides, des lagons, et les baleines à bosse de juillet à septembre.
   places:
@@ -60,9 +75,15 @@ groups:
   - page: destinations/ile-aux-prunes
     name: Île aux Prunes (Nosy Alanana)
     text: Petite île boisée au large de Tamatave, avec un phare géant et des roussettes.
+  - page: destinations/nosy-antafana
+    name: Nosy Antafana
+    text: Premier parc marin du pays, face à Sahasoa, au nord de Mananara.
 - name: Le Sud-Ouest
   text: Le canal du Mozambique au large de Tuléar, avec ses îlots de sable et ses oiseaux marins.
   places:
   - page: destinations/anakao
     name: Anakao et Nosy Ve
     text: Village vezo et îlot de Nosy Ve, au sud de Tuléar.
+  - page: destinations/nosy-satrana
+    name: Nosy Satrana
+    text: Îlot désert au sud d'Anakao, lagon turquoise et snorkeling.

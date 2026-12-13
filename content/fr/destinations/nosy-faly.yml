@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Faly
+title: 'Nosy Faly : l''île sacrée des Sakalava près de Nosy Be | MadaTrust'
+description: 'Guide pratique de Nosy Faly : île sacrée à l''est de Nosy Be, où reposent les ancêtres sakalava, villages, plages, règles à respecter, accès en bateau.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Nosy Faly au meilleur prix
+verdict: 'Une île tranquille à l''est de Nosy Be, face à la côte d''Ambanja. Les habitants la considèrent comme sacrée, car des ancêtres des Sakalava y sont enterrés. On y vient avec des gens du coin, qui font découvrir l''île, ses villages et leurs coutumes. Pas de grand hôtel ni de foule : des plages, des balades à pied ou à vélo, la pêche avec les villageois. D''août à octobre, on peut voir passer les baleines au large. Une sortie pour ceux qui veulent voir une autre facette de la région de Nosy Be.'
+likes:
+- Le calme et l'accueil des villages
+- Une île encore peu touristique
+dislikes:
+- Des règles sacrées à connaître et respecter
+- Peu d'hébergements et d'infrastructures
+sights:
+- name: Les lieux sacrés
+  text: Des tombeaux d'ancêtres sakalava, visités seulement avec un guide du village.
+  must: true
+- name: Les villages et les plages
+  text: Balade à pied ou à vélo entre villages de pêcheurs et plages calmes.
+- name: La mer
+  text: Pêche avec les villageois et, d'août à octobre, baleines au large.
+tips:
+- kind: bonplan
+  text: 'Faites-vous accompagner par un habitant : il vous expliquera les interdits et vous ouvrira les portes.'
+- kind: avoid
+  text: Photographier ou approcher les tombeaux sans autorisation.
+getting_there:
+- how: Depuis Nosy Be
+  text: en bateau vers l'est, avec un opérateur ou un piroguier.
+- how: Depuis Ankify
+  text: en bateau depuis la côte, en face de Nosy Be.
+facts:
+- label: Combien de temps
+  value: Une journée, ou une nuit chez l'habitant
+- label: Meilleure période
+  value: Avril à novembre ; baleines d'août à octobre
+- label: Respect
+  value: Lieu sacré, demandez avant de photographier
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/ambanja
+- destinations/nosy-komba
+faq:
+- q: Pourquoi Nosy Faly est-elle sacrée ?
+  a: Parce que des ancêtres des Sakalava y sont enterrés. Des règles s'appliquent près des tombeaux, et le guide vous les explique.
+- q: Comment y aller ?
+  a: En bateau depuis Nosy Be ou depuis Ankify, sur la côte. Les opérateurs de Nosy Be peuvent l'inclure dans une sortie à la journée.
+- q: Que faire sur place ?
+  a: Se promener dans les villages, se baigner, pêcher avec les habitants, et voir les baleines au large en saison.
+sources:
+- name: 'Nosy Be Tourisme : Nosy Faly, l''île sacrée'
+  url: https://nosybe-tourisme.com/en/discover/the-neighbouring-islands/nosy-faly/
+- name: 'Culture Trip : les îles autour de Nosy Be'
+  url: https://theculturetrip.com/articles/guide-to-the-islands-around-nosy-be-madagascar

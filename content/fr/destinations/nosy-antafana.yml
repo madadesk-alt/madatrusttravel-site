@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Antafana
+title: 'Nosy Antafana : le premier parc marin de Madagascar, à Mananara | MadaTrust'
+description: 'Guide pratique de Nosy Antafana : trois îlots du parc national de Mananara-Nord, premier site marin du pays, récifs, roussettes, oiseaux marins, accès depuis Sahasoa.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Mananara et Nosy Antafana au meilleur prix
+verdict: Trois îlots à environ 2,5 km de la côte, face au village de Sahasoa, au nord de Mananara, sur la côte est. Ils forment le volet marin du parc national de Mananara-Nord, le premier site marin créé à Madagascar. On y vient pour le snorkeling sur des récifs réputés, les plages, la mangrove et la forêt du littoral, où nichent des oiseaux marins et des roussettes. La sortie se fait par mer calme, d'octobre à avril, après passage au bureau du parc. Une destination loin des circuits, pour qui visite le nord-est par la route.
+likes:
+- Des récifs parmi les plus beaux de la côte est
+- Un parc presque sans visiteurs
+dislikes:
+- Une région longue à rejoindre
+- Une sortie en mer possible seulement par mer calme
+sights:
+- name: Les récifs
+  text: Snorkeling dans le parc marin, sur des coraux et parmi les poissons de récif.
+  must: true
+- name: Les îlots
+  text: Nosy Antafana, la plus grande, avec une source d'eau douce, et Nosy Rangontsy, chargée de légendes.
+- name: Oiseaux et roussettes
+  text: Des oiseaux marins et des roussettes nichent dans la forêt des îlots.
+tips:
+- kind: bonplan
+  text: Passez au bureau du parc à Mananara ou à Sahasoa pour le permis et le bateau.
+- kind: avoid
+  text: Prévoir la sortie en mer de mai à septembre, quand la mer est souvent forte.
+getting_there:
+- how: Depuis Sahasoa
+  text: en bateau, environ 2,5 km jusqu'aux îlots.
+- how: Vers Mananara
+  text: par la route du nord-est depuis Tamatave, longue et difficile, ou en avion selon les vols.
+facts:
+- label: Combien de temps
+  value: Une journée depuis Sahasoa
+- label: Meilleure période
+  value: Octobre à avril, mer calme
+- label: Statut
+  value: Parc national, premier parc marin du pays
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-mangabe
+- destinations/sainte-marie
+- destinations/tamatave
+faq:
+- q: Faut-il un permis ?
+  a: Oui. Nosy Antafana fait partie du parc national de Mananara-Nord. Passez au bureau du parc avant la sortie.
+- q: Quand y aller ?
+  a: D'octobre à avril, quand la mer est plus calme pour la traversée et le snorkeling.
+- q: Où dormir ?
+  a: À Sahasoa ou à Mananara. Il n'y a pas d'hébergement sur les îlots.
+sources:
+- name: 'MadaCamp : parc national de Mananara-Nord'
+  url: https://www.madacamp.com/Mananara_Nord_National_Park
+- name: 'Madagascar National Parks : circuit Nosy Antafana'
+  url: https://www.parcs-madagascar.com/parcs/pdf/mananara-nord/parc-national-mananara-nord-circuit-nosy-antafana.pdf

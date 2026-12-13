@@ -1,0 +1,63 @@
+template: destination
+name: Archipel des Radama
+title: 'Archipel des Radama : îles désertes et plongée au sud de Nosy Be | MadaTrust'
+description: 'Guide pratique de l''archipel des Radama : îles sauvages du parc national Sahamalaza-Îles Radama, plages désertes, coraux, dauphins, croisière en catamaran depuis Nosy Be.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord-Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: L'archipel des Radama au meilleur prix
+verdict: 'Un groupe d''îles au sud de Nosy Be, dans le canal du Mozambique, nommé d''après le roi Radama Ier. Les principales sont Nosy Kalakajoro, Nosy Berafia, Nosy Antany Mora et Nosy Valiha. L''archipel fait partie du parc national Sahamalaza-Îles Radama, réserve de biosphère de l''UNESCO. Plages désertes, forêts, récifs coralliens riches et dauphins : c''est un coin peu visité, que l''on rejoint surtout en croisière en catamaran ou en bateau de plongée depuis Nosy Be.'
+likes:
+- Des plages désertes et des eaux très claires
+- La plongée sur des récifs en bon état
+dislikes:
+- Accessible seulement en croisière de plusieurs jours
+- Rien à acheter sur les îles
+sights:
+- name: Nosy Kalakajoro
+  text: La plus au nord des Radama, couverte de végétation et bordée d'une grande plage.
+  must: true
+- name: Les récifs et la plongée
+  text: Coraux, poissons de récif, raies, et parfois dauphins autour des îles.
+- name: Les autres îles
+  text: Nosy Berafia, Nosy Antany Mora et Nosy Valiha, la plus proche de la Grande Terre.
+tips:
+- kind: bonplan
+  text: Choisissez une croisière de 5 jours ou plus pour combiner Radama, Nosy Iranja et la plongée.
+- kind: avoid
+  text: 'Partir sans réserve d''eau et de crème solaire : il n''y a rien sur les îles.'
+getting_there:
+- how: Depuis Nosy Be
+  text: en catamaran ou en bateau de plongée, en croisière de plusieurs jours.
+- how: Parc
+  text: parc national Sahamalaza-Îles Radama, géré par Madagascar National Parks.
+facts:
+- label: Combien de jours
+  value: Croisière de 4 à 7 jours depuis Nosy Be
+- label: Meilleure période
+  value: Avril à novembre, mer plus calme
+- label: Statut
+  value: Parc national, réserve de biosphère UNESCO
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/nosy-iranja
+- destinations/nosy-mitsio
+faq:
+- q: Comment aller aux îles Radama ?
+  a: En croisière en catamaran ou en bateau de plongée depuis Nosy Be. Il n'y a pas de liaison régulière.
+- q: Combien de temps prévoir ?
+  a: Au moins quatre jours de croisière. Beaucoup de circuits combinent Radama, Nosy Iranja et d'autres îles.
+- q: Peut-on y plonger ?
+  a: Oui. Les bateaux de plongée de Nosy Be y vont pour les récifs, les poissons et parfois les dauphins.
+sources:
+- name: 'Routard : îles Radama'
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: 'Il Turista : arcipelago delle Radama'
+  url: https://www.ilturista.info/guide/isole-radama-madagascar-immersioni-incontaminato-arcipelago/
