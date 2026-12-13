@@ -1,0 +1,65 @@
+template: destination
+name: Nosy Lava
+title: 'Nosy Lava: the former prison island off Analalava | MadaTrust'
+description: 'Practical guide to Nosy Lava: north-west Madagascar''s prison island, penitentiary ruins, lighthouse, beaches, permit and access from Analalava.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North-West
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Nosy Lava at the best price
+verdict: 'A long, narrow island about fifteen kilometres off Analalava, in the north-west. In the early 20th century the colonial administration built a penitentiary here, which remained the country''s most feared high-security prison for decades. Today you visit the ruined buildings, the lighthouse above the island and almost empty beaches. A few former inmates still live there and sometimes show visitors around. The island is far from everything: a visit needs a permit and some planning. For travellers interested in history, away from the usual routes.'
+likes:
+- A historic place few travellers see
+- Beaches and sea that are almost deserted
+dislikes:
+- A long journey, via Analalava
+- A permit to obtain before you go
+sights:
+- name: The penitentiary ruins
+  text: Cells, walls and prison buildings, slowly taken over by vegetation.
+  must: true
+- name: The lighthouse
+  text: Built in the early 20th century on the island's high point, with views of the coast.
+- name: The beaches
+  text: Sand and calm sea, with no tourist facilities.
+tips:
+- kind: bonplan
+  text: 'Have a guide in Analalava arrange the visit: they handle the permit and the boat.'
+- kind: avoid
+  text: Mixing it up with the other Nosy Lava, an island in the Mitsio archipelago near Nosy Be.
+getting_there:
+- how: From Analalava
+  text: by boat, about 15 km. Prior permit required.
+- how: To Analalava
+  text: by road from Antsohihy, or by boat along the north-west coast.
+facts:
+- label: How many days
+  value: One day from Analalava
+- label: Best time
+  value: May to October, dry season
+- label: Access
+  value: Prior permit required
+related:
+- destinations/iles-de-madagascar
+- destinations/mahajanga
+- destinations/nosy-mitsio
+- destinations/ambanja
+faq:
+- q: Is the prison still in use?
+  a: No. It no longer holds inmates and only ruins remain. A few former prisoners stayed on to live on the island.
+- q: Do you need a permit?
+  a: Yes, prior authorisation is required to visit. A local guide in Analalava can help you get it and arrange the boat.
+- q: Are there two Nosy Lavas?
+  a: Yes. This one is the former prison island off Analalava. Another Nosy Lava belongs to the Mitsio archipelago, north-east of Nosy Be.
+- q: Can you sleep on the island?
+  a: There is no tourist accommodation. Most visitors stay in Analalava and go over for the day.
+sources:
+- name: 'MadaCamp: Nosy Lava (Analalava)'
+  url: https://madacamp.com/Nosy_Lava_(Analalava)
+- name: 'Afrik.com: the convicts of Nosy-Lava (French)'
+  url: https://www.afrik.com/les-bagnards-de-nosy-lava

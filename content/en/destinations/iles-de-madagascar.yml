@@ -1,0 +1,62 @@
+template: islands
+name: The islands of Madagascar
+title: 'The islands of Madagascar: every island and islet, with photos | MadaTrust'
+description: 'All of Madagascar''s islands and islets, one by one: Nosy Be, Nosy Iranja, Nosy Hara, Sainte-Marie, Île aux Nattes, Nosy Mangabe, Nosy Lava, with photos.'
+kicker: Islands and islets
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+intro: 'Madagascar is ringed by dozens of islands: white-sand archipelagos in the north-west, forest islands in the east, a former prison island, sacred islets. Each island has its own page, with access, the best season and photos. Click a pile of photos to browse them.'
+see: Read the guide
+photos_label: photos
+groups:
+- name: 'The North: Nosy Be and its neighbours'
+  text: Around Nosy Be and west of Diego, islands easy to reach by boat, with beaches and diving. Calmest sea from May to November.
+  places:
+  - page: destinations/nosy-be
+    name: Nosy Be
+    text: Islands, beaches and snorkelling, with the Lokobe forest.
+  - page: destinations/nosy-komba
+    name: Nosy Komba
+    text: The island of black lemurs, twenty minutes from Nosy Be.
+  - page: destinations/nosy-tanikely
+    name: Nosy Tanikely
+    text: A marine park where you swim with turtles.
+  - page: destinations/nosy-sakatia
+    name: Nosy Sakatia
+    text: Green turtles in the seagrass, a few minutes from Nosy Be.
+  - page: destinations/nosy-iranja
+    name: Nosy Iranja
+    text: Two islets joined by a sandbar, off Nosy Be.
+  - page: destinations/nosy-mitsio
+    name: Nosy Mitsio
+    text: Basalt columns and diving, north-east of Nosy Be.
+  - page: destinations/nosy-hara
+    name: Nosy Hara
+    text: Limestone islets, empty beaches and the tiny Brookesia micra, west of Diego.
+- name: The North-West
+  text: A little-visited coast, for history and the sea, away from the usual routes.
+  places:
+  - page: destinations/nosy-lava
+    name: Nosy Lava
+    text: 'Former prison island off Analalava: penitentiary ruins and a lighthouse.'
+- name: 'The East: Sainte-Marie and Antongil Bay'
+  text: Green, humid islands, lagoons, and humpback whales from July to September.
+  places:
+  - page: destinations/sainte-marie
+    name: Sainte-Marie
+    text: Whales from July to September and Île aux Nattes.
+  - page: destinations/ile-aux-nattes
+    name: Île aux Nattes
+    text: Car-free island south of Sainte-Marie, reached by pirogue.
+  - page: destinations/nosy-mangabe
+    name: Nosy Mangabe
+    text: Rainforest island facing Maroantsetra, home of the aye-aye.
+- name: The South-West
+  text: The Mozambique Channel off Tuléar, with sandy islets and seabirds.
+  places:
+  - page: destinations/anakao
+    name: Anakao and Nosy Ve
+    text: A Vezo village and the islet of Nosy Ve, south of Tuléar.

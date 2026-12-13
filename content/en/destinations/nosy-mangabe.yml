@@ -1,0 +1,67 @@
+template: destination
+name: Nosy Mangabe
+title: 'Nosy Mangabe: the aye-aye island in Antongil Bay | MadaTrust'
+description: 'Practical guide to Nosy Mangabe: rainforest island off Maroantsetra, aye-aye, leaf-tailed geckos, beachside camping, permits and boat transfer.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The East
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Nosy Mangabe at the best price
+verdict: 'A 520-hectare island covered in rainforest in Antongil Bay, a short boat ride from Maroantsetra. Aye-ayes were released here in the 1960s, when the species was thought to be dying out, and the island became a reserve within Masoala National Park. By day you walk among giant trees, leaf-tailed geckos and small bright frogs. At night you look for the aye-aye with your guide. A well-equipped campsite sits right on the beach. Come for at least one night: the island gives the most after dark.'
+likes:
+- Forest running right down to the beach
+- The night walk and a chance of seeing the aye-aye
+dislikes:
+- Rain, frequent almost all year
+- Access always goes through Maroantsetra, by plane
+sights:
+- name: The forest and its trails
+  text: Marked trails climb into the rainforest, with lemurs, geckos and chameleons.
+  must: true
+- name: The aye-aye at night
+  text: Madagascar's strangest lemur, to be looked for with the guide after dark.
+- name: Small forest wildlife
+  text: Leaf-tailed geckos, green mantellas, boas and dwarf chameleons.
+- name: The beach and the bay
+  text: The campsite is by the water, and whales cross the bay from July to September.
+tips:
+- kind: bonplan
+  text: Get your permit and book the boat as soon as you reach Maroantsetra, at the park office.
+- kind: avoid
+  text: Coming without a head torch, rain gear and a dry bag.
+getting_there:
+- how: From Maroantsetra
+  text: 30 to 45 minutes by boat. Permits at the Madagascar National Parks office in town.
+- how: To Maroantsetra
+  text: by plane from Tana; the road and the boat from Tamatave are long and unreliable.
+facts:
+- label: How many days
+  value: At least 1 night, 2 if you want the aye-aye
+- label: Best time
+  value: September to December; whales July to September
+- label: Guide
+  value: Compulsory in the reserve
+related:
+- destinations/iles-de-madagascar
+- destinations/maroantsetra
+- destinations/masoala
+- destinations/sainte-marie
+faq:
+- q: Am I sure to see the aye-aye?
+  a: No. It is a shy, nocturnal animal. One or two night walks with a guide who knows its trees improve your chances, with no guarantee.
+- q: Can you sleep on the island?
+  a: Yes. Madagascar National Parks runs a beachside campsite with tent shelters, a kitchen, showers and toilets. Bring your food from Maroantsetra.
+- q: How long is the crossing?
+  a: Allow 30 to 45 minutes by boat from Maroantsetra, depending on the sea. Your guide or hotel can arrange it.
+- q: Nosy Mangabe or Masoala?
+  a: 'Nosy Mangabe is closer and simpler: one or two nights are enough. Masoala needs more boat time and more days. Many travellers do both.'
+sources:
+- name: 'Lonely Planet: Nosy Mangabe (permits, boat, camping)'
+  url: https://www.lonelyplanet.com/madagascar/attractions/reserve-de-nosy-mangabe/a/poi-sig/1524724/355367
+- name: 'Wild Madagascar: visiting Nosy Mangabe'
+  url: https://wildmadagascar.org/conservation/parks/Nosy_Mangabe.html
