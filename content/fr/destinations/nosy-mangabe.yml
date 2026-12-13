@@ -1,0 +1,67 @@
+template: destination
+name: Nosy Mangabe
+title: 'Nosy Mangabe : l''île de l''aye-aye dans la baie d''Antongil | MadaTrust'
+description: 'Guide pratique de Nosy Mangabe : île de forêt tropicale face à Maroantsetra, aye-aye, geckos à queue plate, camping en bord de plage, permis et bateau.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Nosy Mangabe au meilleur prix
+verdict: 'Une île de 520 hectares couverte de forêt tropicale, dans la baie d''Antongil, à une petite traversée de Maroantsetra. Des aye-ayes y ont été relâchés dans les années 1960, quand on croyait l''espèce perdue, et l''île est devenue une réserve rattachée au parc national de Masoala. Le jour, vous marchez entre les arbres géants, les geckos à queue plate et les petites grenouilles colorées. La nuit, vous cherchez l''aye-aye avec le guide. Un camping bien équipé se trouve juste au bord de la plage. Venez pour une nuit au moins : c''est la nuit que l''île donne le plus.'
+likes:
+- La forêt qui descend jusqu'à la plage
+- La balade de nuit et la chance de voir l'aye-aye
+dislikes:
+- La pluie, fréquente presque toute l'année
+- Un accès qui passe forcément par Maroantsetra, en avion
+sights:
+- name: La forêt et ses sentiers
+  must: true
+  text: Des circuits balisés montent dans la forêt humide, avec lémuriens, geckos et caméléons.
+- name: L'aye-aye, la nuit
+  text: Le lémurien le plus étrange de Madagascar, à chercher avec le guide après la tombée du jour.
+- name: Les petits animaux de la forêt
+  text: Geckos à queue plate, mantelles vertes, boas et caméléons nains.
+- name: La plage et la baie
+  text: Le camping est au bord de l'eau, et les baleines passent dans la baie de juillet à septembre.
+tips:
+- kind: bonplan
+  text: Prenez le permis et réservez le bateau dès votre arrivée à Maroantsetra, au bureau du parc.
+- kind: avoid
+  text: Venir sans lampe frontale, sans vêtement de pluie et sans sac étanche.
+getting_there:
+- how: Depuis Maroantsetra
+  text: 30 à 45 minutes de bateau. Permis au bureau de Madagascar National Parks en ville.
+- how: Vers Maroantsetra
+  text: en avion depuis Tana ; la route et le bateau depuis Tamatave sont longs et incertains.
+facts:
+- label: Combien de jours
+  value: 1 nuit au moins, 2 si vous cherchez l'aye-aye
+- label: Meilleure période
+  value: Septembre à décembre ; baleines de juillet à septembre
+- label: Guide
+  value: Obligatoire dans la réserve
+related:
+- destinations/iles-de-madagascar
+- destinations/maroantsetra
+- destinations/masoala
+- destinations/sainte-marie
+faq:
+- q: Est-on sûr de voir l'aye-aye ?
+  a: Non. C'est un animal discret et nocturne. Une ou deux balades de nuit avec un guide qui connaît ses arbres augmentent vos chances, sans rien garantir.
+- q: Peut-on dormir sur l'île ?
+  a: Oui. Madagascar National Parks gère un camping en bord de plage, avec abris pour les tentes, cuisine, douches et toilettes. Apportez votre nourriture depuis Maroantsetra.
+- q: Combien de temps dure la traversée ?
+  a: Comptez 30 à 45 minutes de bateau depuis Maroantsetra, selon la mer. Le guide ou votre hôtel peut l'organiser.
+- q: Nosy Mangabe ou Masoala ?
+  a: 'Nosy Mangabe est plus proche et plus simple : une ou deux nuits suffisent. Le Masoala demande plus de bateau et plus de jours. Beaucoup de voyageurs font les deux.'
+sources:
+- name: 'Lonely Planet : Nosy Mangabe (permis, bateau, camping)'
+  url: https://www.lonelyplanet.com/madagascar/attractions/reserve-de-nosy-mangabe/a/poi-sig/1524724/355367
+- name: 'Wild Madagascar : visiting Nosy Mangabe'
+  url: https://wildmadagascar.org/conservation/parks/Nosy_Mangabe.html

@@ -1,0 +1,65 @@
+template: destination
+name: Nosy Lava
+title: 'Nosy Lava : l''ancienne île bagne au large d''Analalava | MadaTrust'
+description: 'Guide pratique de Nosy Lava : l''île-prison du nord-ouest de Madagascar, ruines du bagne, phare, plages, autorisation et accès depuis Analalava.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord-Ouest
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Nosy Lava au meilleur prix
+verdict: 'Une île longue et étroite, à une quinzaine de kilomètres au large d''Analalava, dans le nord-ouest. Au début du XXe siècle, l''administration coloniale y a construit un bagne, qui est resté la prison de haute sécurité la plus redoutée du pays pendant des décennies. Aujourd''hui, on visite les ruines des bâtiments, le phare qui domine l''île et des plages presque vides. Quelques anciens détenus vivent encore sur place et font parfois visiter. L''île est loin de tout : la visite demande une autorisation et de l''organisation. Pour les voyageurs curieux d''histoire, hors des circuits classiques.'
+likes:
+- Un lieu d'histoire que peu de voyageurs voient
+- Des plages et une mer presque désertes
+dislikes:
+- Un accès long, via Analalava
+- Une autorisation à obtenir avant de partir
+sights:
+- name: Les ruines du bagne
+  must: true
+  text: Cellules, murs et bâtiments du pénitencier, gagnés par la végétation.
+- name: Le phare
+  text: Construit au début du XXe siècle sur le point haut de l'île, avec vue sur la côte.
+- name: Les plages
+  text: Du sable et une mer calme, sans infrastructure touristique.
+tips:
+- kind: bonplan
+  text: Faites organiser la visite par un guide d'Analalava, qui s'occupe de l'autorisation et du bateau.
+- kind: avoid
+  text: Confondre avec l'autre Nosy Lava, une île de l'archipel des Mitsio près de Nosy Be.
+getting_there:
+- how: Depuis Analalava
+  text: en bateau, sur environ 15 km. Autorisation préalable obligatoire.
+- how: Vers Analalava
+  text: par la route depuis Antsohihy, ou en bateau le long de la côte nord-ouest.
+facts:
+- label: Combien de jours
+  value: Une journée depuis Analalava
+- label: Meilleure période
+  value: Mai à octobre, saison sèche
+- label: Accès
+  value: Autorisation préalable obligatoire
+related:
+- destinations/iles-de-madagascar
+- destinations/mahajanga
+- destinations/nosy-mitsio
+- destinations/ambanja
+faq:
+- q: Le bagne est-il encore en service ?
+  a: Non. La prison n'accueille plus de détenus, et il n'en reste que des ruines. Quelques anciens prisonniers sont restés vivre sur l'île.
+- q: Faut-il une autorisation ?
+  a: Oui, une autorisation préalable est demandée pour visiter l'île. Un guide local d'Analalava peut vous aider à l'obtenir et à organiser le bateau.
+- q: Y a-t-il deux Nosy Lava ?
+  a: Oui. Celle-ci est l'ancienne île-prison au large d'Analalava. Une autre Nosy Lava fait partie de l'archipel des Mitsio, au nord-est de Nosy Be.
+- q: Peut-on dormir sur l'île ?
+  a: Il n'y a pas d'hébergement touristique. La plupart des visiteurs dorment à Analalava et font l'aller-retour dans la journée.
+sources:
+- name: 'MadaCamp : Nosy Lava (Analalava)'
+  url: https://madacamp.com/Nosy_Lava_(Analalava)
+- name: 'Afrik.com : les bagnards de Nosy-Lava'
+  url: https://www.afrik.com/les-bagnards-de-nosy-lava

@@ -1,0 +1,69 @@
+template: destination
+name: Nosy Hara
+title: 'Nosy Hara : tsingy dans la mer et plus petit caméléon du monde | MadaTrust'
+description: 'Guide pratique de Nosy Hara : parc national marin à l''ouest de Diego-Suarez, îlots de calcaire, Brookesia micra, bivouac sur la plage, accès depuis Ampasindava.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Nosy Hara au meilleur prix
+verdict: 'Un archipel d''îlots de calcaire posés dans le canal du Mozambique, à l''ouest de Diego-Suarez. Les rochers ont la forme des tsingy, les plages sont désertes et l''eau est claire. Nosy Hara est un parc national géré par Madagascar National Parks, et c''est aussi un lieu sacré pour les Sakalava, avec ses interdits. On y vient pour marcher sur l''île principale, nager au-dessus des coraux et chercher le Brookesia micra, l''un des plus petits caméléons connus. Il n''y a ni magasin ni eau potable sur place : tout part de Diego. Comptez une journée, ou mieux deux avec une nuit en bivouac.'
+likes:
+- Les îlots de calcaire qui sortent de l'eau
+- Des plages sans personne, une nuit sous la tente
+dislikes:
+- 'Rien sur place : eau et nourriture à apporter'
+- Une sortie qui dépend beaucoup de l'état de la mer
+sights:
+- name: L'île de Nosy Hara
+  must: true
+  text: Des sentiers taillés dans la roche mènent vers les hauteurs et les points de vue sur l'archipel.
+- name: Le Brookesia micra
+  text: Un caméléon de la taille d'une allumette, à chercher avec le guide dans la litière.
+- name: Les plages et les fonds
+  text: Baignade et snorkeling autour des îlots, avec des coraux et des poissons de récif.
+- name: Ampasindava et la baie du Courrier
+  text: Le village de départ des bateaux, sur la Grande Terre, face à l'archipel.
+tips:
+- kind: bonplan
+  text: 'Restez une nuit en bivouac : le soir et le matin, l''archipel est à vous.'
+- kind: avoid
+  text: Partir sans assez d'eau, ou sans connaître les interdits du lieu (demandez au guide).
+getting_there:
+- how: Depuis Diego-Suarez
+  text: 30 minutes à 1 heure de 4x4 vers le cap d'Ambre jusqu'au village d'Ampasindava, sur la baie du Courrier.
+- how: En bateau
+  text: depuis Ampasindava vers l'archipel, avec un opérateur et un guide du parc.
+facts:
+- label: Combien de jours
+  value: Une journée, ou 2 jours avec une nuit en bivouac
+- label: Meilleure période
+  value: Avril à novembre, mer plus calme
+- label: Guide
+  value: Obligatoire dans le parc
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/montagne-d-ambre
+- destinations/ankarana
+faq:
+- q: Peut-on aller à Nosy Hara sans agence ?
+  a: Pas vraiment. Il faut un bateau, un guide du parc et souvent un 4x4 jusqu'à Ampasindava. Le plus simple est de passer par un opérateur de Diego-Suarez, qui annonce la visite au bureau de Madagascar National Parks.
+- q: Voit-on vraiment le Brookesia micra ?
+  a: Souvent, avec un guide qui connaît les coins. Il est minuscule et brun comme les feuilles mortes. Ne le touchez pas et ne le déplacez pas pour une photo.
+- q: Que faut-il emporter ?
+  a: Toute l'eau, la nourriture, la crème solaire, un chapeau et des chaussures fermées pour la roche coupante. Il n'y a aucun commerce sur l'île ni dans les villages de la côte.
+- q: Peut-on dormir sur place ?
+  a: Oui, certains opérateurs proposent un bivouac sur la plage, avec les tentes. C'est le meilleur moyen de profiter du lieu sans les allers-retours.
+- q: Pourquoi parle-t-on d'interdits ?
+  a: 'Les Sakalava considèrent l''île comme sacrée. Des règles s''appliquent sur place, et le guide vous les explique à l''arrivée. Respectez-les : c''est la condition pour être bien reçu.'
+sources:
+- name: 'Madamagazine : le parc national de Nosy Hara'
+  url: https://www.madamagazine.com/en/nosy-hara-nationalpark/
+- name: 'FAPBM : fiche du parc national de Nosy Hara'
+  url: https://www.fapbm.org/app/uploads/2023/02/FAPBM-Factsheet-Parc-national-de-Nosy-Hara-FR.pdf

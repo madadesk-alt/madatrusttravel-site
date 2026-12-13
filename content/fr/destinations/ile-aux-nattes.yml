@@ -1,0 +1,67 @@
+template: destination
+name: Île aux Nattes
+title: 'Île aux Nattes (Nosy Nato) : l''île sans voiture au sud de Sainte-Marie | MadaTrust'
+description: 'Guide pratique de l''île aux Nattes : petite île sans voiture au sud de Sainte-Marie, traversée en pirogue, tour à pied, plages, lagon et baleines.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: L'île aux Nattes au meilleur prix
+verdict: 'Une petite île de 3 km² à la pointe sud de Sainte-Marie, séparée d''elle par un chenal que l''on traverse en pirogue en quelques minutes. Il n''y a pas de voiture : des sentiers de sable passent entre les cocotiers, les villages et les plages. Vous faites le tour de l''île à pied en deux ou trois heures, avec des arrêts baignade dans le lagon. On y dort dans de petits bungalows au bord de l''eau. De juillet à septembre, les baleines à bosse passent juste au large.'
+likes:
+- Le calme d'une île sans voiture
+- Le lagon, très clair à marée haute
+dislikes:
+- Peu de distractions le soir
+- Des plages parfois couvertes d'algues selon la saison
+sights:
+- name: Le tour de l'île à pied
+  must: true
+  text: Un sentier fait presque le tour de l'île, entre plages, villages et cocotiers.
+- name: Les plages et le lagon
+  text: Baignade et snorkeling dans une eau chaude et calme, protégée par le récif.
+- name: La traversée en pirogue
+  text: Quelques minutes de pirogue depuis la pointe sud de Sainte-Marie, près de l'aéroport.
+- name: La vie des villages
+  text: Des maisons en bois, des pirogues sur le sable et des lémuriens dans les arbres.
+tips:
+- kind: bonplan
+  text: 'Dormez au moins une nuit sur l''île : le soir, quand les visiteurs de la journée sont repartis, tout change.'
+- kind: avoid
+  text: Prendre une pirogue surchargée quand le chenal est agité, ou traverser de nuit.
+getting_there:
+- how: Depuis Sainte-Marie
+  text: taxi ou tuk-tuk jusqu'à la pointe sud, près de l'aéroport, puis 5 à 10 minutes de pirogue.
+- how: Vers Sainte-Marie
+  text: en avion depuis Tana ou Tamatave, ou en bateau depuis Soanierana-Ivongo.
+facts:
+- label: Combien de jours
+  value: 1 à 3 nuits
+- label: Meilleure période
+  value: Septembre à décembre ; baleines de juillet à septembre
+- label: Sur place
+  value: À pied, sans voiture
+related:
+- destinations/iles-de-madagascar
+- destinations/sainte-marie
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+faq:
+- q: Combien coûte la traversée en pirogue ?
+  a: 'Quelques milliers d''ariary par personne pour le passage de quelques minutes. Les prix varient selon le piroguier et les bagages : demandez avant de monter.'
+- q: Peut-on faire l'île aux Nattes à la journée ?
+  a: 'Oui, depuis Sainte-Marie. Mais une nuit sur place vaut le coup : l''île devient très calme et les couchers de soleil sur le chenal sont beaux.'
+- q: Combien de temps pour faire le tour ?
+  a: Deux à trois heures à pied sans se presser, plus les arrêts baignade. Partez tôt pour éviter la chaleur et emportez de l'eau.
+- q: Voit-on les baleines depuis l'île ?
+  a: Parfois, de juillet à septembre, depuis la plage. Pour les voir de près, faites une sortie en bateau avec un opérateur sérieux depuis Sainte-Marie.
+sources:
+- name: 'FairMoove : île aux Nattes (taille, traversée, tour à pied)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/sainte-marie-plages/ile-aux-nattes
+- name: 'Wandering Wheatleys : travel guide to Île aux Nattes'
+  url: https://wanderingwheatleys.com/travel-guide-ile-aux-nattes-madagascar/
