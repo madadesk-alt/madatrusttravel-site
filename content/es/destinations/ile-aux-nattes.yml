@@ -1,0 +1,67 @@
+template: destination
+name: Île aux Nattes
+title: 'Île aux Nattes (Nosy Nato): la isla sin coches al sur de Sainte-Marie | MadaTrust'
+description: 'Guía práctica de la Île aux Nattes: pequeña isla sin coches al sur de Sainte-Marie, travesía en piragua, vuelta a pie, playas, laguna y ballenas.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Este
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Île aux Nattes al mejor precio
+verdict: 'Una pequeña isla de 3 km² en la punta sur de Sainte-Marie, separada por un canal que se cruza en piragua en pocos minutos. No hay coches: caminos de arena pasan entre cocoteros, aldeas y playas. Se da la vuelta a la isla a pie en dos o tres horas, con paradas para bañarse en la laguna. Se duerme en pequeños bungalós junto al agua. De julio a septiembre, las ballenas jorobadas pasan muy cerca.'
+likes:
+- La calma de una isla sin coches
+- La laguna, muy clara con marea alta
+dislikes:
+- Poco que hacer por la noche
+- Playas a veces cubiertas de algas según la temporada
+sights:
+- name: La vuelta a la isla a pie
+  text: Un sendero rodea casi toda la isla, entre playas, aldeas y cocoteros.
+  must: true
+- name: Playas y laguna
+  text: Baño y snorkel en agua cálida y tranquila, protegida por el arrecife.
+- name: La travesía en piragua
+  text: Pocos minutos de piragua desde la punta sur de Sainte-Marie, cerca del aeropuerto.
+- name: La vida en las aldeas
+  text: Casas de madera, piraguas en la arena y lémures en los árboles.
+tips:
+- kind: bonplan
+  text: 'Duerma al menos una noche en la isla: cuando se van los visitantes del día, todo cambia.'
+- kind: avoid
+  text: Subir a una piragua sobrecargada con el canal agitado, o cruzar de noche.
+getting_there:
+- how: Desde Sainte-Marie
+  text: taxi o tuk-tuk hasta la punta sur, cerca del aeropuerto, y luego 5 a 10 minutos de piragua.
+- how: Hasta Sainte-Marie
+  text: en avión desde Tana o Tamatave, o en barco desde Soanierana-Ivongo.
+facts:
+- label: Cuántos días
+  value: 1 a 3 noches
+- label: Mejor época
+  value: De septiembre a diciembre; ballenas de julio a septiembre
+- label: Desplazamientos
+  value: A pie, sin coches
+related:
+- destinations/iles-de-madagascar
+- destinations/sainte-marie
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+faq:
+- q: ¿Cuánto cuesta la travesía en piragua?
+  a: 'Unos pocos miles de ariarys por persona por unos minutos de travesía. El precio varía según el piraguero y el equipaje: pregunte antes de subir.'
+- q: ¿Se puede visitar en el día?
+  a: 'Sí, desde Sainte-Marie. Pero una noche allí vale la pena: la isla se vuelve muy tranquila y las puestas de sol sobre el canal son bonitas.'
+- q: ¿Cuánto se tarda en dar la vuelta?
+  a: Dos o tres horas sin prisa, más las paradas para bañarse. Salga temprano para evitar el calor y lleve agua.
+- q: ¿Se ven ballenas desde la isla?
+  a: A veces, de julio a septiembre, desde la playa. Para verlas de cerca, haga una salida en barco con un operador serio desde Sainte-Marie.
+sources:
+- name: 'FairMoove: Île aux Nattes (francés)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/sainte-marie-plages/ile-aux-nattes
+- name: 'Wandering Wheatleys: guía de la Île aux Nattes (inglés)'
+  url: https://wanderingwheatleys.com/travel-guide-ile-aux-nattes-madagascar/

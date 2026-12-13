@@ -1,0 +1,62 @@
+template: islands
+name: Las islas de Madagascar
+title: 'Las islas de Madagascar: todas las islas e islotes, con fotos | MadaTrust'
+description: 'Todas las islas e islotes de Madagascar, uno a uno: Nosy Be, Nosy Iranja, Nosy Hara, Sainte-Marie, Île aux Nattes, Nosy Mangabe, Nosy Lava, con fotos.'
+kicker: Islas e islotes
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+intro: 'Madagascar está rodeada de decenas de islas: archipiélagos de arena blanca en el noroeste, islas de selva en el este, una antigua isla prisión, islotes sagrados. Cada isla tiene su página, con el acceso, la mejor época y sus fotos. Haga clic en un montón de fotos para verlas.'
+see: Leer la guía
+photos_label: fotos
+groups:
+- name: 'El Norte: Nosy Be y sus vecinas'
+  text: Alrededor de Nosy Be y al oeste de Diego, islas fáciles de alcanzar en barco, con playas y buceo. Mar más tranquilo de mayo a noviembre.
+  places:
+  - page: destinations/nosy-be
+    name: Nosy Be
+    text: Islas, playas y snorkel, con el bosque de Lokobe.
+  - page: destinations/nosy-komba
+    name: Nosy Komba
+    text: La isla de los lémures negros, a veinte minutos de Nosy Be.
+  - page: destinations/nosy-tanikely
+    name: Nosy Tanikely
+    text: Un parque marino donde se nada con tortugas.
+  - page: destinations/nosy-sakatia
+    name: Nosy Sakatia
+    text: Tortugas verdes en las praderas marinas, a pocos minutos de Nosy Be.
+  - page: destinations/nosy-iranja
+    name: Nosy Iranja
+    text: Dos islotes unidos por un banco de arena, frente a Nosy Be.
+  - page: destinations/nosy-mitsio
+    name: Nosy Mitsio
+    text: Columnas basálticas y buceo, al noreste de Nosy Be.
+  - page: destinations/nosy-hara
+    name: Nosy Hara
+    text: Islotes calizos, playas vacías y el diminuto Brookesia micra, al oeste de Diego.
+- name: El Noroeste
+  text: Una costa poco visitada, para la historia y el mar, lejos de las rutas habituales.
+  places:
+  - page: destinations/nosy-lava
+    name: Nosy Lava
+    text: 'Antigua isla prisión frente a Analalava: ruinas del penal y faro.'
+- name: 'El Este: Sainte-Marie y la bahía de Antongil'
+  text: Islas verdes y húmedas, lagunas y ballenas jorobadas de julio a septiembre.
+  places:
+  - page: destinations/sainte-marie
+    name: Sainte-Marie
+    text: Ballenas de julio a septiembre e Île aux Nattes.
+  - page: destinations/ile-aux-nattes
+    name: Île aux Nattes
+    text: Isla sin coches al sur de Sainte-Marie, a la que se llega en piragua.
+  - page: destinations/nosy-mangabe
+    name: Nosy Mangabe
+    text: Isla de selva frente a Maroantsetra, refugio del aye-aye.
+- name: El Suroeste
+  text: El canal de Mozambique frente a Tuléar, con islotes de arena y aves marinas.
+  places:
+  - page: destinations/anakao
+    name: Anakao y Nosy Ve
+    text: Pueblo vezo e islote de Nosy Ve, al sur de Tuléar.
