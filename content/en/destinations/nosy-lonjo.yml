@@ -1,0 +1,65 @@
+template: destination
+name: Nosy Lonjo (Sugar Loaf)
+title: 'Nosy Lonjo, Diego-Suarez''s Sugar Loaf: the sacred islet | MadaTrust'
+description: 'Practical guide to Nosy Lonjo: the conical islet in the middle of Diego-Suarez bay, a sacred place where no one lands, and the best viewpoints on the Ramena road.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Diego-Suarez and its bay at the best price
+verdict: 'A cone-shaped volcanic islet about 120 metres high, sitting in the middle of the Baie des Français at Diego-Suarez. Covered in green, it is the town''s emblem and appears on the 100 ariary note. Above all it is a sacred place for the northern Sakalava and the Antakarana: nobody lands on the island, and no boat takes visitors there. So you look at it from the shore, especially from the Ramena road, or from the top of the Montagne des Français. It is on Madagascar''s tentative list for World Heritage.'
+likes:
+- The cone rising from the middle of the bay
+- Sunset views from the Ramena road
+dislikes:
+- 'You cannot go there: you see it from a distance'
+- Few places to stop along the road
+sights:
+- name: Sugar Loaf from the shore
+  text: The green cone in the water, ten minutes from town on the Ramena road.
+  must: true
+- name: Diego-Suarez bay
+  text: A huge enclosed harbour, seen whole from the top of the Montagne des Français.
+- name: A sacred place
+  text: A sanctuary of the northern Sakalava and the Antakarana, where traditional ceremonies are held.
+tips:
+- kind: bonplan
+  text: 'Climb the Montagne des Français late in the day: the bay and Sugar Loaf are in the light.'
+- kind: avoid
+  text: 'Looking for a boat to land on the islet: tradition forbids it and it is frowned upon.'
+getting_there:
+- how: From Diego-Suarez
+  text: about 10 minutes by car or taxi on the Ramena road to the first viewpoints.
+- how: By boat
+  text: boat trips in the bay pass in front of it, without landing.
+facts:
+- label: How long
+  value: A one-hour stop, combined with Ramena
+- label: Best time
+  value: April to November, dry season
+- label: Access
+  value: Landing forbidden (sacred site)
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/nosy-hara
+- destinations/montagne-d-ambre
+faq:
+- q: Can you climb Nosy Lonjo?
+  a: No. The islet is sacred to local people and it is fady to set foot on it. No boat offers landings. You admire it from the shore or from a boat passing offshore.
+- q: Where is the best view?
+  a: From the Ramena road, about ten minutes from town, and from the Montagne des Français, which overlooks the whole bay. Morning and late afternoon have the softest light.
+- q: Why is it called Sugar Loaf?
+  a: For its conical shape, which recalls the famous Sugar Loaf in Rio de Janeiro bay.
+- q: How much time should I allow?
+  a: A one-hour photo stop is enough. Most travellers see it on the way to Ramena beach or the Emerald Sea.
+sources:
+- name: 'Lonely Planet: Nosy Lonja (Sugar Loaf)'
+  url: https://www.lonelyplanet.com/points-of-interest/nosy-lonja/1616741
+- name: 'MadaCamp: Nosy Lonja, a fady place'
+  url: https://madacamp.com/Nosy_Lonja

@@ -1,0 +1,65 @@
+template: destination
+name: Île aux Prunes (Nosy Alanana)
+title: 'Île aux Prunes (Nosy Alanana): the great lighthouse off Tamatave | MadaTrust'
+description: 'Practical guide to Île aux Prunes: small wooded island north-east of Tamatave, one of Africa''s tallest lighthouses, flying foxes, beaches, boat trip.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The East
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Île aux Prunes at the best price
+verdict: A small wooded island about 16 kilometres north-north-east of Tamatave, reached by boat. People come mainly for its lighthouse, a tower of about 60 metres described as the tallest lighthouse in Africa. The tower itself is closed to the public, but the site can be visited. A short path crosses the forest, home to flying foxes, Madagascar's large fruit bats. You can also swim and picnic. A quiet day trip to get away from the city.
+likes:
+- The great lighthouse in the middle of the forest
+- Flying foxes hanging in the trees
+dislikes:
+- The lighthouse tower is closed to the public
+- A crossing that depends on the sea
+sights:
+- name: The lighthouse
+  text: A tower of about 60 metres, one of the tallest lighthouses in Africa.
+  must: true
+- name: The forest and flying foxes
+  text: A short path under the trees where Madagascar flying foxes roost.
+- name: The beaches
+  text: Swimming and a picnic before heading back to Tamatave.
+tips:
+- kind: bonplan
+  text: Leave in the morning, when the sea is often calmer for the crossing.
+- kind: avoid
+  text: Making noise under the trees where the flying foxes sleep.
+getting_there:
+- how: From Tamatave
+  text: by boat with a local operator; the island lies about 16 km north-north-east.
+- how: To Tamatave
+  text: by plane from Tana, or along the RN2 in a day's drive.
+facts:
+- label: How long
+  value: A day from Tamatave
+- label: Best time
+  value: September to December, calmer sea
+- label: Lighthouse
+  value: Site open, tower closed to the public
+related:
+- destinations/iles-de-madagascar
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+- destinations/canal-des-pangalanes
+faq:
+- q: Can you climb the lighthouse?
+  a: No, the tower is closed to the public. You can approach it and walk around the site with a guide.
+- q: How do you get to Île aux Prunes?
+  a: By boat from Tamatave with a local operator. Book the day before and check there are life jackets for everyone.
+- q: What is there to see?
+  a: The lighthouse, a small forest with flying foxes, and beaches for swimming. Allow a day including the trip.
+- q: When should I go?
+  a: On a calm sea, often from September to December. In the rainy and cyclone season, January to March, give up if the sea is rough.
+sources:
+- name: 'Wikipedia: Nosy Alañaña Light'
+  url: https://en.wikipedia.org/wiki/Nosy_Ala%C3%B1a%C3%B1a_Light
+- name: 'Vivy Travel: Île aux Prunes'
+  url: https://www.vivytravel.com/?p=17850
