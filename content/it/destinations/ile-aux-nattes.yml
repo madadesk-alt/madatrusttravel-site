@@ -1,0 +1,67 @@
+template: destination
+name: Île aux Nattes
+title: 'Île aux Nattes (Nosy Nato): l''isola senza auto a sud di Sainte-Marie | MadaTrust'
+description: 'Guida pratica all''Île aux Nattes: piccola isola senza auto a sud di Sainte-Marie, traversata in piroga, giro a piedi, spiagge, laguna e balene.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: L'Est
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Île aux Nattes al miglior prezzo
+verdict: 'Una piccola isola di 3 km² alla punta sud di Sainte-Marie, separata da un canale che si attraversa in piroga in pochi minuti. Non ci sono auto: sentieri di sabbia passano tra palme da cocco, villaggi e spiagge. Il giro dell''isola a piedi richiede due o tre ore, con soste per fare il bagno nella laguna. Si dorme in piccoli bungalow sull''acqua. Da luglio a settembre, le megattere passano poco al largo.'
+likes:
+- La calma di un'isola senza auto
+- La laguna, limpidissima con l'alta marea
+dislikes:
+- Poco da fare la sera
+- Spiagge a volte coperte di alghe secondo la stagione
+sights:
+- name: Il giro dell'isola a piedi
+  text: Un sentiero fa quasi tutto il giro, tra spiagge, villaggi e palme.
+  must: true
+- name: Spiagge e laguna
+  text: Bagni e snorkeling in acqua calda e calma, protetta dalla barriera.
+- name: La traversata in piroga
+  text: Pochi minuti di piroga dalla punta sud di Sainte-Marie, vicino all'aeroporto.
+- name: La vita dei villaggi
+  text: Case di legno, piroghe sulla sabbia e lemuri sugli alberi.
+tips:
+- kind: bonplan
+  text: 'Dormite almeno una notte sull''isola: quando partono i visitatori di giornata, tutto cambia.'
+- kind: avoid
+  text: Salire su una piroga sovraccarica con il canale mosso, o attraversare di notte.
+getting_there:
+- how: Da Sainte-Marie
+  text: taxi o tuk-tuk fino alla punta sud, vicino all'aeroporto, poi 5-10 minuti di piroga.
+- how: Per Sainte-Marie
+  text: in aereo da Tana o Tamatave, o in barca da Soanierana-Ivongo.
+facts:
+- label: Quanti giorni
+  value: Da 1 a 3 notti
+- label: Periodo migliore
+  value: Da settembre a dicembre; balene da luglio a settembre
+- label: Spostamenti
+  value: A piedi, senza auto
+related:
+- destinations/iles-de-madagascar
+- destinations/sainte-marie
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+faq:
+- q: Quanto costa la traversata in piroga?
+  a: 'Qualche migliaio di ariary a persona per pochi minuti di traversata. Il prezzo varia secondo il piroghiere e i bagagli: chiedete prima di salire.'
+- q: Si può visitare in giornata?
+  a: 'Sì, da Sainte-Marie. Ma una notte sull''isola vale la pena: diventa molto tranquilla e i tramonti sul canale sono belli.'
+- q: Quanto dura il giro a piedi?
+  a: Due o tre ore senza fretta, più le soste per il bagno. Partite presto per evitare il caldo e portate acqua.
+- q: Si vedono le balene dall'isola?
+  a: A volte, da luglio a settembre, dalla spiaggia. Per vederle da vicino, fate un'uscita in barca con un operatore serio da Sainte-Marie.
+sources:
+- name: 'FairMoove: Île aux Nattes (francese)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/sainte-marie-plages/ile-aux-nattes
+- name: 'Wandering Wheatleys: guida all''Île aux Nattes (inglese)'
+  url: https://wanderingwheatleys.com/travel-guide-ile-aux-nattes-madagascar/

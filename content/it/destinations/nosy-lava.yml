@@ -1,0 +1,65 @@
+template: destination
+name: Nosy Lava
+title: 'Nosy Lava: l''ex isola-prigione al largo di Analalava | MadaTrust'
+description: 'Guida pratica a Nosy Lava: l''isola-prigione del nord-ovest del Madagascar, rovine del penitenziario, faro, spiagge, autorizzazione e accesso da Analalava.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord-Ovest
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Nosy Lava al miglior prezzo
+verdict: 'Un''isola lunga e stretta, una quindicina di chilometri al largo di Analalava, nel nord-ovest. All''inizio del Novecento l''amministrazione coloniale vi costruì un penitenziario, rimasto per decenni il carcere di massima sicurezza più temuto del paese. Oggi si visitano le rovine degli edifici, il faro che domina l''isola e spiagge quasi vuote. Alcuni ex detenuti vivono ancora sul posto e a volte fanno da guida. L''isola è lontana da tutto: la visita richiede un''autorizzazione e organizzazione. Per viaggiatori curiosi di storia, fuori dai circuiti classici.'
+likes:
+- Un luogo storico che pochi viaggiatori vedono
+- Spiagge e mare quasi deserti
+dislikes:
+- Un accesso lungo, via Analalava
+- Un'autorizzazione da ottenere prima di partire
+sights:
+- name: Le rovine del penitenziario
+  text: Celle, muri ed edifici del carcere, invasi dalla vegetazione.
+  must: true
+- name: Il faro
+  text: Costruito all'inizio del Novecento sul punto più alto dell'isola, con vista sulla costa.
+- name: Le spiagge
+  text: Sabbia e mare calmo, senza strutture turistiche.
+tips:
+- kind: bonplan
+  text: Fate organizzare la visita da una guida di Analalava, che si occupa dell'autorizzazione e della barca.
+- kind: avoid
+  text: Confonderla con l'altra Nosy Lava, un'isola dell'arcipelago delle Mitsio vicino a Nosy Be.
+getting_there:
+- how: Da Analalava
+  text: in barca, circa 15 km. Autorizzazione preventiva obbligatoria.
+- how: Per Analalava
+  text: su strada da Antsohihy, o in barca lungo la costa nord-occidentale.
+facts:
+- label: Quanti giorni
+  value: Una giornata da Analalava
+- label: Periodo migliore
+  value: Da maggio a ottobre, stagione secca
+- label: Accesso
+  value: Autorizzazione preventiva obbligatoria
+related:
+- destinations/iles-de-madagascar
+- destinations/mahajanga
+- destinations/nosy-mitsio
+- destinations/ambanja
+faq:
+- q: Il penitenziario è ancora in funzione?
+  a: No. Non ospita più detenuti e ne restano solo rovine. Alcuni ex prigionieri sono rimasti a vivere sull'isola.
+- q: Serve un'autorizzazione?
+  a: Sì, per visitare l'isola è richiesta un'autorizzazione preventiva. Una guida locale di Analalava può aiutarvi a ottenerla e a organizzare la barca.
+- q: Esistono due Nosy Lava?
+  a: Sì. Questa è l'ex isola-prigione al largo di Analalava. Un'altra Nosy Lava fa parte dell'arcipelago delle Mitsio, a nord-est di Nosy Be.
+- q: Si può dormire sull'isola?
+  a: Non ci sono alloggi turistici. La maggior parte dei visitatori dorme ad Analalava e fa andata e ritorno in giornata.
+sources:
+- name: 'MadaCamp: Nosy Lava (inglese)'
+  url: https://madacamp.com/Nosy_Lava_(Analalava)
+- name: 'Afrik.com: i forzati di Nosy-Lava (francese)'
+  url: https://www.afrik.com/les-bagnards-de-nosy-lava

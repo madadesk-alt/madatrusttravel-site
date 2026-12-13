@@ -1,0 +1,69 @@
+template: destination
+name: Nosy Hara
+title: 'Nosy Hara: tsingy nel mare e il camaleonte più piccolo del mondo | MadaTrust'
+description: 'Guida pratica a Nosy Hara: parco nazionale marino a ovest di Diego-Suarez, isolotti calcarei, Brookesia micra, campeggio in spiaggia, barche da Ampasindava.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Nosy Hara al miglior prezzo
+verdict: 'Un arcipelago di isolotti calcarei nel canale del Mozambico, a ovest di Diego-Suarez. Le rocce hanno la forma degli tsingy, le spiagge sono deserte e l''acqua è limpida. Nosy Hara è un parco nazionale gestito da Madagascar National Parks ed è anche un luogo sacro per i Sakalava, con i suoi divieti. Si viene per camminare sull''isola principale, nuotare sopra i coralli e cercare il Brookesia micra, uno dei camaleonti più piccoli conosciuti. Non ci sono negozi né acqua potabile: tutto parte da Diego. Contate una giornata, o meglio due con una notte in tenda.'
+likes:
+- Gli isolotti calcarei che emergono dal mare
+- Spiagge deserte e una notte in tenda
+dislikes:
+- 'Niente sul posto: acqua e cibo da portare'
+- Un'escursione che dipende molto dal mare
+sights:
+- name: L'isola di Nosy Hara
+  text: Sentieri scavati nella roccia salgono a punti panoramici sull'arcipelago.
+  must: true
+- name: Il Brookesia micra
+  text: Un camaleonte grande come una capocchia di fiammifero, da cercare con la guida tra le foglie.
+- name: Spiagge e fondali
+  text: Bagni e snorkeling intorno agli isolotti, con coralli e pesci di barriera.
+- name: Ampasindava e la baia del Courrier
+  text: Il villaggio sulla costa da cui partono le barche, di fronte all'arcipelago.
+tips:
+- kind: bonplan
+  text: 'Restate una notte in tenda: la sera e al mattino l''arcipelago è tutto vostro.'
+- kind: avoid
+  text: Partire senza abbastanza acqua, o senza conoscere i divieti del luogo (chiedete alla guida).
+getting_there:
+- how: Da Diego-Suarez
+  text: da 30 minuti a 1 ora in 4x4 verso capo d'Ambra, fino al villaggio di Ampasindava sulla baia del Courrier.
+- how: In barca
+  text: da Ampasindava verso l'arcipelago, con un operatore e una guida del parco.
+facts:
+- label: Quanti giorni
+  value: Una giornata, o 2 giorni con una notte in tenda
+- label: Periodo migliore
+  value: Da aprile a novembre, mare più calmo
+- label: Guida
+  value: Obbligatoria nel parco
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/montagne-d-ambre
+- destinations/ankarana
+faq:
+- q: Si può andare a Nosy Hara senza agenzia?
+  a: Non proprio. Servono una barca, una guida del parco e di solito un 4x4 fino ad Ampasindava. La soluzione più semplice è un operatore di Diego-Suarez, che registra la visita all'ufficio di Madagascar National Parks.
+- q: Si vede davvero il Brookesia micra?
+  a: Spesso, con una guida che sa dove cercare. È minuscolo e marrone come le foglie secche. Non toccatelo e non spostatelo per una foto.
+- q: Cosa bisogna portare?
+  a: Tutta l'acqua e il cibo, crema solare, cappello e scarpe chiuse per la roccia tagliente. Non ci sono negozi sull'isola né nei villaggi della costa.
+- q: Si può dormire sul posto?
+  a: Sì, alcuni operatori propongono un campeggio in spiaggia con tende. È il modo migliore per godersi il luogo senza andirivieni.
+- q: Perché si parla di divieti?
+  a: 'I Sakalava considerano l''isola sacra. Sul posto valgono alcune regole, che la guida spiega all''arrivo. Rispettatele: così sarete accolti bene.'
+sources:
+- name: 'Madamagazine: parco nazionale di Nosy Hara (inglese)'
+  url: https://www.madamagazine.com/en/nosy-hara-nationalpark/
+- name: 'FAPBM: scheda del parco nazionale di Nosy Hara (francese)'
+  url: https://www.fapbm.org/app/uploads/2023/02/FAPBM-Factsheet-Parc-national-de-Nosy-Hara-FR.pdf
