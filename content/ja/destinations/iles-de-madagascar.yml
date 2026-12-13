@@ -1,0 +1,62 @@
+template: islands
+name: マダガスカルの島々
+title: マダガスカルの島々：すべての島と小島を写真で | MadaTrust
+description: マダガスカルの島と小島をひとつずつ紹介：ノシ・ベ、ノシ・イランジャ、ノシ・ハラ、サント・マリー島、ナット島、ノシ・マンガベ、ノシ・ラヴァ。写真付き。
+kicker: 島と小島
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+intro: マダガスカルは数十の島に囲まれています。北西部の白砂の群島、東部の森の島、旧監獄島、聖なる小島。島ごとにページがあり、アクセス、ベストシーズン、写真を紹介しています。写真の束をクリックすると順に見られます。
+see: ガイドを読む
+photos_label: 枚の写真
+groups:
+- name: 北部：ノシ・ベと周辺の島
+  text: ノシ・ベの周りとディエゴの西に、船で行きやすい島々が並び、浜辺とダイビングが楽しめます。海が最も穏やかなのは5月から11月。
+  places:
+  - page: destinations/nosy-be
+    name: ノシベ
+    text: 島、ビーチ、シュノーケリング、そしてロコベの森。
+  - page: destinations/nosy-komba
+    name: ノシ・コンバ
+    text: 黒いキツネザルの島。ノシベから20分。
+  - page: destinations/nosy-tanikely
+    name: ノシ・タニケリ
+    text: ウミガメと泳げる海洋公園。
+  - page: destinations/nosy-sakatia
+    name: ノシ・サカティア
+    text: ノシ・ベから数分、藻場のアオウミガメ。
+  - page: destinations/nosy-iranja
+    name: ノシ・イランジャ
+    text: ノシ・ベ沖、砂の道でつながる2つの小島。
+  - page: destinations/nosy-mitsio
+    name: ノシ・ミツィオ
+    text: 玄武岩の柱状節理とダイビング。ノシベの北東。
+  - page: destinations/nosy-hara
+    name: ノシ・ハラ
+    text: ディエゴの西、石灰岩の小島と無人の浜、極小のブルケシア・ミクラ。
+- name: 北西部
+  text: 訪れる人の少ない海岸。歴史と海を求めて、定番ルートを離れて。
+  places:
+  - page: destinations/nosy-lava
+    name: ノシ・ラヴァ
+    text: アナララヴァ沖の旧監獄島。刑務所の廃墟と灯台。
+- name: 東部：サント・マリー島とアントンジル湾
+  text: 緑豊かで湿潤な島、ラグーン、7月から9月のザトウクジラ。
+  places:
+  - page: destinations/sainte-marie
+    name: サント・マリー島
+    text: 7月〜9月のクジラとナット島。
+  - page: destinations/ile-aux-nattes
+    name: ナット島
+    text: サント・マリー島の南、丸木舟で渡る車のない島。
+  - page: destinations/nosy-mangabe
+    name: ノシ・マンガベ
+    text: マロアンツェトラ沖の熱帯雨林の島、アイアイのすみか。
+- name: 南西部
+  text: トゥリアール沖のモザンビーク海峡、砂の小島と海鳥。
+  places:
+  - page: destinations/anakao
+    name: アナカオとノシ・ヴェ
+    text: トゥリアールの南、ヴェズ族の村とノシ・ヴェ島。

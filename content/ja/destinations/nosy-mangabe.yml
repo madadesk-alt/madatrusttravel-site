@@ -1,0 +1,67 @@
+template: destination
+name: ノシ・マンガベ
+title: ノシ・マンガベ：アントンジル湾に浮かぶアイアイの島 | MadaTrust
+description: ノシ・マンガベの実用ガイド：マロアンツェトラ沖の熱帯雨林の島、アイアイ、ヘラオヤモリ、浜辺のキャンプ場、入域許可と船。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 東部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: ノシ・マンガベを最適な価格で
+verdict: アントンジル湾に浮かぶ、熱帯雨林に覆われた520ヘクタールの島で、マロアンツェトラから船ですぐです。1960年代、絶滅が心配されたアイアイがこの島に放され、島はマソアラ国立公園に属する保護区になりました。昼は巨木の森を歩き、ヘラオヤモリや色鮮やかな小さなカエルを探します。夜はガイドとアイアイを探します。浜辺のすぐそばに設備の整ったキャンプ場があります。少なくとも一泊を。この島は暗くなってからが本番です。
+likes:
+- 浜辺まで続く森
+- ナイトウォークとアイアイに出会えるチャンス
+dislikes:
+- 一年中よく降る雨
+- 必ずマロアンツェトラ経由、飛行機で行くことになる
+sights:
+- name: 森と遊歩道
+  text: 標識のある道が熱帯雨林へ続き、キツネザル、ヤモリ、カメレオンに出会えます。
+  must: true
+- name: 夜のアイアイ
+  text: マダガスカルで最も不思議なキツネザル。日没後にガイドと探します。
+- name: 森の小さな生き物
+  text: ヘラオヤモリ、緑のマンテラ、ボア、小型のカメレオン。
+- name: 浜辺と湾
+  text: キャンプ場は水辺にあり、7月から9月はクジラが湾を通ります。
+tips:
+- kind: bonplan
+  text: マロアンツェトラに着いたらすぐ、公園事務所で許可を取り船を予約しましょう。
+- kind: avoid
+  text: ヘッドランプ、雨具、防水バッグなしで来ること。
+getting_there:
+- how: マロアンツェトラから
+  text: 船で30から45分。許可は町のMNP事務所で。
+- how: マロアンツェトラへ
+  text: タナから飛行機で。タマタブからの道路や船は時間がかかり不確実です。
+facts:
+- label: 日数
+  value: 最低1泊、アイアイ狙いなら2泊
+- label: ベストシーズン
+  value: 9月から12月。クジラは7月から9月
+- label: ガイド
+  value: 保護区内では必須
+related:
+- destinations/iles-de-madagascar
+- destinations/maroantsetra
+- destinations/masoala
+- destinations/sainte-marie
+faq:
+- q: アイアイは必ず見られますか？
+  a: いいえ。用心深い夜行性の動物です。アイアイの木を知るガイドと1、2回ナイトウォークをすれば確率は上がりますが、保証はありません。
+- q: 島に泊まれますか？
+  a: はい。MNPが浜辺のキャンプ場を運営しており、テント用の屋根、台所、シャワー、トイレがあります。食料はマロアンツェトラから持参してください。
+- q: 船でどれくらいかかりますか？
+  a: 海の状態によりますが、マロアンツェトラから30から45分です。ガイドやホテルが手配できます。
+- q: ノシ・マンガベとマソアラ、どちらがいいですか？
+  a: ノシ・マンガベは近くて手軽で、1、2泊で十分です。マソアラは船も日数も多く必要です。両方訪れる旅行者も多くいます。
+sources:
+- name: Lonely Planet：ノシ・マンガベ（英語）
+  url: https://www.lonelyplanet.com/madagascar/attractions/reserve-de-nosy-mangabe/a/poi-sig/1524724/355367
+- name: Wild Madagascar：ノシ・マンガベ訪問（英語）
+  url: https://wildmadagascar.org/conservation/parks/Nosy_Mangabe.html

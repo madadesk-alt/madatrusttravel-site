@@ -1,0 +1,65 @@
+template: destination
+name: ノシ・ラヴァ
+title: ノシ・ラヴァ：アナララヴァ沖の旧監獄島 | MadaTrust
+description: ノシ・ラヴァの実用ガイド：マダガスカル北西部の監獄島、刑務所の廃墟、灯台、浜辺、許可、アナララヴァからのアクセス。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北西部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: ノシ・ラヴァを最適な価格で
+verdict: 北西部のアナララヴァ沖約15キロにある、細長い島です。20世紀初め、植民地政府がここに刑務所を建て、数十年にわたり国内で最も恐れられた重警備の監獄でした。今は建物の廃墟、島を見下ろす灯台、ほとんど人のいない浜辺を訪ねられます。元受刑者の何人かが今も島で暮らし、時には案内してくれます。島はどこからも遠く、訪問には許可と準備が必要です。定番ルートを外れた、歴史に関心のある旅行者向けの場所です。
+likes:
+- 訪れる人の少ない歴史の舞台
+- ほとんど人のいない浜辺と海
+dislikes:
+- アナララヴァ経由の長い道のり
+- 事前に許可が必要
+sights:
+- name: 刑務所の廃墟
+  text: 植物に覆われつつある独房、壁、監獄の建物。
+  must: true
+- name: 灯台
+  text: 20世紀初めに島の最高地点に建てられ、海岸を見渡せます。
+- name: 浜辺
+  text: 砂浜と穏やかな海。観光施設はありません。
+tips:
+- kind: bonplan
+  text: アナララヴァのガイドに手配を頼みましょう。許可と船を任せられます。
+- kind: avoid
+  text: ノシ・ベ近くのミツィオ諸島にある、もうひとつのノシ・ラヴァと混同すること。
+getting_there:
+- how: アナララヴァから
+  text: 船で約15キロ。事前の許可が必須です。
+- how: アナララヴァへ
+  text: アンツォヒヒから道路で、または北西海岸沿いに船で。
+facts:
+- label: 日数
+  value: アナララヴァから日帰り
+- label: ベストシーズン
+  value: 5月から10月、乾季
+- label: アクセス
+  value: 事前許可が必須
+related:
+- destinations/iles-de-madagascar
+- destinations/mahajanga
+- destinations/nosy-mitsio
+- destinations/ambanja
+faq:
+- q: 刑務所は今も使われていますか？
+  a: いいえ。受刑者はおらず、廃墟が残るだけです。元受刑者の何人かが島に残って暮らしています。
+- q: 許可は必要ですか？
+  a: はい、島を訪れるには事前の許可が必要です。アナララヴァの地元ガイドが取得や船の手配を手伝ってくれます。
+- q: ノシ・ラヴァは二つあるのですか？
+  a: はい。こちらはアナララヴァ沖の旧監獄島です。もうひとつのノシ・ラヴァは、ノシ・ベ北東のミツィオ諸島にあります。
+- q: 島に泊まれますか？
+  a: 観光客向けの宿泊施設はありません。ほとんどの人はアナララヴァに泊まり、日帰りで往復します。
+sources:
+- name: MadaCamp：ノシ・ラヴァ（英語）
+  url: https://madacamp.com/Nosy_Lava_(Analalava)
+- name: Afrik.com：ノシ・ラヴァの受刑者たち（フランス語）
+  url: https://www.afrik.com/les-bagnards-de-nosy-lava
