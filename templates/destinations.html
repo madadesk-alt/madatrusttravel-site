@@ -8,6 +8,7 @@
 <p class="kicker">{{ page.kicker }}</p>
 <h1 class="article-title">{{ page.name }}</h1>
 <p class="lead">{{ page.intro }}</p>
+{% if page.islands_cta and link(lang, 'destinations/iles-de-madagascar') %}<p class="islands-cta"><a class="btn btn-dark" href="{{ link(lang, 'destinations/iles-de-madagascar') }}">{{ page.islands_cta }}</a></p>{% endif %}
 </div>
 <nav class="region-jump" aria-label="{{ page.name }}">
 {% for r in page.regions %}<a href="#region-{{ loop.index }}">{{ r.name }}</a>{% endfor %}

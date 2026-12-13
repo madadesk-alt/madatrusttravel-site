@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap pt-s">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}">
+{% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} {{ '‹' if lang == 'ar' else '›' }} {% endfor %}<span aria-current="page">{{ page.name }}</span>
+</nav>
+<div class="article-head">
+<p class="kicker">{{ page.kicker }}</p>
+<h1 class="article-title">{{ page.name }}</h1>
+<p class="lead">{{ page.intro }}</p>
+</div>
+<nav class="region-jump" aria-label="{{ page.name }}">
+{% for r in page.groups %}<a href="#iles-{{ loop.index }}">{{ r.name }}</a>{% endfor %}
+</nav>
+</section>
+{% for r in page.groups %}
+<section class="wrap section region-block" id="iles-{{ loop.index }}">
+<div class="section-head"><h2>{{ r.name }}</h2></div>
+<p class="muted region-text">{{ r.text }}</p>
+<div class="isles">
+{% for c in r.places %}
+{% set url = link(lang, c.page) %}
+{% if url %}
+{% set galmap = data.get("gallery", {}).get(c.page, {}) %}
+{% set gal = [] %}{% for k in galmap | sort %}{% for g in galmap[k] %}{% set _ = gal.append(g) %}{% endfor %}{% endfor %}
+<article class="isle">
+{% if gal %}{% set s = {'name': c.name} %}<div class="isle-gal">{% include "gallery.html" %}</div>
+{% else %}{% set ph = photos.get(c.page) %}{% if ph %}<a class="isle-photo" href="{{ url }}">{% with ph = ph, eager = false, sizes = "240px", nocredit = true %}{% include "photo.html" %}{% endwith %}</a>{% endif %}{% endif %}
+<div class="isle-body">
+<h3><a href="{{ url }}">{{ c.name }}</a></h3>
+<p>{{ c.text }}</p>
+<p class="isle-links"><a href="{{ url }}">{{ page.see }} {{ '←' if lang == 'ar' else '→' }}</a>{% if gal %}<span class="muted"> · {{ gal | length }} {{ page.photos_label }}</span>{% endif %}</p>
+</div>
+</article>
+{% endif %}
+{% endfor %}
+</div>
+</section>
+{% endfor %}
+{% endblock %}
