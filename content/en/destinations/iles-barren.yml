@@ -1,0 +1,63 @@
+template: destination
+name: Barren Isles
+title: 'Barren Isles: the Vezo fishermen''s archipelago off Maintirano | MadaTrust'
+description: 'Practical guide to the Barren Isles: remote archipelago off the west coast near Maintirano, Vezo fishermen, community-managed marine area, Ramsar site.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The West
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: West Madagascar at the best price
+verdict: 'An archipelago of nine islands and sandbanks scattered over some forty kilometres off the west coast, in the Melaky region near Maintirano. Custom once forbade living there. Today thousands of Vezo fishermen from the south spend much of the year there, in camps of palm leaves and tarpaulins. The archipelago has been a Ramsar site since 2017, and communities manage a large marine area with the NGO Blue Ventures. There is no organised tourism: it is an expedition destination, by sailing boat or with a specialist operator.'
+likes:
+- Reefs and sandbanks far from everything
+- The life of Vezo fishermen
+dislikes:
+- No tourist infrastructure
+- Long and complicated access
+sights:
+- name: Islands and sandbanks
+  text: Nine low islands of sand and coral in the Mozambique Channel.
+  must: true
+- name: Vezo camps
+  text: Seasonal fishing villages, living from the sea and drying fish in the sun.
+- name: The reefs
+  text: Reefs monitored by the fishermen themselves, trained as survey divers.
+tips:
+- kind: bonplan
+  text: Go with an operator or sailing boat that knows the area and the communities.
+- kind: avoid
+  text: Turning up unannounced at the camps, or buying protected species.
+getting_there:
+- how: From Maintirano
+  text: by boat, several hours depending on the wind; arrange locally or through an operator.
+- how: To Maintirano
+  text: by plane or a long track from inland.
+facts:
+- label: How many days
+  value: Expedition of several days
+- label: Best time
+  value: April to November, dry season
+- label: Status
+  value: Ramsar site, community-managed marine area
+related:
+- destinations/iles-de-madagascar
+- destinations/tsingy-de-bemaraha
+- destinations/morondava
+- destinations/mahajanga
+faq:
+- q: Can tourists visit the Barren Isles?
+  a: It is possible, but nothing is organised. You need a boat from Maintirano or a sailing boat, and contact with the communities.
+- q: Who lives on the islands?
+  a: Vezo fishermen from south-west Madagascar, who stay up to ten months a year.
+- q: Are the islands protected?
+  a: Yes. The archipelago has been a Ramsar site since 2017, and a locally managed marine area is being set up with Blue Ventures.
+sources:
+- name: 'Wikipedia: Barren Isles'
+  url: https://en.wikipedia.org/wiki/Barren_Isles
+- name: 'NPR: the Vezo fishermen of the Barren Isles'
+  url: https://www.npr.org/sections/goats-and-soda/2024/12/26/g-s1-36633/fish-sea-madagascar-climate-change-diving

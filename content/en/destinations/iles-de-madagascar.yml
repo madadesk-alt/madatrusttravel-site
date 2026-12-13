@@ -39,12 +39,27 @@ groups:
   - page: destinations/nosy-lonjo
     name: Nosy Lonjo (Sugar Loaf)
     text: The sacred cone in the middle of Diego bay, admired from the shore.
+  - page: destinations/nosy-faly
+    name: Nosy Faly
+    text: The sacred Sakalava island, east of Nosy Be.
+  - page: destinations/nosy-ankao
+    name: Nosy Ankao
+    text: Private island off the north-east, marine reserve and turtles.
 - name: The North-West
   text: A little-visited coast, for history and the sea, away from the usual routes.
   places:
   - page: destinations/nosy-lava
     name: Nosy Lava
     text: 'Former prison island off Analalava: penitentiary ruins and a lighthouse.'
+  - page: destinations/archipel-des-radama
+    name: Radama Archipelago
+    text: Deserted islands and reefs south of Nosy Be, by cruise.
+- name: The West
+  text: Remote islands off the west coast, for travellers ready for an expedition.
+  places:
+  - page: destinations/iles-barren
+    name: Barren Isles
+    text: Remote Vezo fishing archipelago off Maintirano.
 - name: 'The East: Sainte-Marie and Antongil Bay'
   text: Green, humid islands, lagoons, and humpback whales from July to September.
   places:
@@ -60,9 +75,15 @@ groups:
   - page: destinations/ile-aux-prunes
     name: Île aux Prunes (Nosy Alanana)
     text: Small wooded island off Tamatave, with a giant lighthouse and flying foxes.
+  - page: destinations/nosy-antafana
+    name: Nosy Antafana
+    text: The country's first marine park, facing Sahasoa north of Mananara.
 - name: The South-West
   text: The Mozambique Channel off Tuléar, with sandy islets and seabirds.
   places:
   - page: destinations/anakao
     name: Anakao and Nosy Ve
     text: A Vezo village and the islet of Nosy Ve, south of Tuléar.
+  - page: destinations/nosy-satrana
+    name: Nosy Satrana
+    text: Deserted islet south of Anakao, turquoise lagoon and snorkelling.

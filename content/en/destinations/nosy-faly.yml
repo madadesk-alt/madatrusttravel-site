@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Faly
+title: 'Nosy Faly: the sacred Sakalava island near Nosy Be | MadaTrust'
+description: 'Practical guide to Nosy Faly: sacred island east of Nosy Be where Sakalava ancestors rest, villages, beaches, rules to respect, boat access.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: Nosy Faly at the best price
+verdict: 'A quiet island east of Nosy Be, facing the Ambanja coast. Local people consider it sacred because Sakalava ancestors are buried there. You visit with locals, who show you the island, its villages and their customs. No big hotels and no crowds: beaches, walks or bike rides, fishing with the villagers. From August to October you may see whales offshore. A trip for those who want another side of the Nosy Be area.'
+likes:
+- The calm and the welcome in the villages
+- An island still little touched by tourism
+dislikes:
+- Sacred rules to know and respect
+- Few places to stay and little infrastructure
+sights:
+- name: The sacred sites
+  text: Tombs of Sakalava ancestors, visited only with a village guide.
+  must: true
+- name: Villages and beaches
+  text: Walk or cycle between fishing villages and quiet beaches.
+- name: The sea
+  text: Fishing with villagers and, from August to October, whales offshore.
+tips:
+- kind: bonplan
+  text: 'Go with a local: they will explain the taboos and open doors for you.'
+- kind: avoid
+  text: Photographing or approaching the tombs without permission.
+getting_there:
+- how: From Nosy Be
+  text: by boat heading east, with an operator or a boatman.
+- how: From Ankify
+  text: by boat from the mainland coast facing Nosy Be.
+facts:
+- label: How long
+  value: A day, or a night in a homestay
+- label: Best time
+  value: April to November; whales August to October
+- label: Respect
+  value: Sacred site, ask before taking photos
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/ambanja
+- destinations/nosy-komba
+faq:
+- q: Why is Nosy Faly sacred?
+  a: Because Sakalava ancestors are buried there. Rules apply near the tombs, and your guide explains them.
+- q: How do you get there?
+  a: By boat from Nosy Be or from Ankify on the coast. Nosy Be operators can include it in a day trip.
+- q: What is there to do?
+  a: Walk through the villages, swim, fish with locals, and see whales offshore in season.
+sources:
+- name: 'Nosy Be Tourisme: Nosy Faly, the holy island'
+  url: https://nosybe-tourisme.com/en/discover/the-neighbouring-islands/nosy-faly/
+- name: 'Culture Trip: the islands around Nosy Be'
+  url: https://theculturetrip.com/articles/guide-to-the-islands-around-nosy-be-madagascar

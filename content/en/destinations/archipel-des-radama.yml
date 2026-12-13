@@ -1,0 +1,63 @@
+template: destination
+name: Radama Archipelago
+title: 'Radama Archipelago: deserted islands and diving south of Nosy Be | MadaTrust'
+description: 'Practical guide to the Radama Archipelago: wild islands of Sahamalaza-Radama Islands National Park, empty beaches, coral, dolphins, catamaran cruise from Nosy Be.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North-West
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: The Radama Archipelago at the best price
+verdict: 'A group of islands south of Nosy Be in the Mozambique Channel, named after King Radama I. The main ones are Nosy Kalakajoro, Nosy Berafia, Nosy Antany Mora and Nosy Valiha. The archipelago is part of Sahamalaza-Radama Islands National Park, a UNESCO biosphere reserve. Empty beaches, forest, rich coral reefs and dolphins: a little-visited corner, reached mainly by catamaran cruise or dive boat from Nosy Be.'
+likes:
+- Empty beaches and very clear water
+- Diving on healthy reefs
+dislikes:
+- Only reachable on a multi-day cruise
+- Nothing to buy on the islands
+sights:
+- name: Nosy Kalakajoro
+  text: The northernmost of the Radamas, covered in vegetation and edged by a long beach.
+  must: true
+- name: Reefs and diving
+  text: Coral, reef fish, rays and sometimes dolphins around the islands.
+- name: The other islands
+  text: Nosy Berafia, Nosy Antany Mora and Nosy Valiha, the closest to the mainland.
+tips:
+- kind: bonplan
+  text: Choose a cruise of 5 days or more to combine Radama, Nosy Iranja and diving.
+- kind: avoid
+  text: 'Leaving without water and sunscreen: there is nothing on the islands.'
+getting_there:
+- how: From Nosy Be
+  text: by catamaran or dive boat, on a cruise of several days.
+- how: Park
+  text: Sahamalaza-Radama Islands National Park, run by Madagascar National Parks.
+facts:
+- label: How many days
+  value: 4 to 7 day cruise from Nosy Be
+- label: Best time
+  value: April to November, calmer sea
+- label: Status
+  value: National park, UNESCO biosphere reserve
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/nosy-iranja
+- destinations/nosy-mitsio
+faq:
+- q: How do you get to the Radama Islands?
+  a: By catamaran cruise or dive boat from Nosy Be. There is no regular service.
+- q: How much time do you need?
+  a: At least four days of cruising. Many trips combine Radama, Nosy Iranja and other islands.
+- q: Can you dive there?
+  a: Yes. Nosy Be dive boats go there for the reefs, fish and sometimes dolphins.
+sources:
+- name: 'Routard: Radama Islands (French)'
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: 'Il Turista: Radama archipelago (Italian)'
+  url: https://www.ilturista.info/guide/isole-radama-madagascar-immersioni-incontaminato-arcipelago/

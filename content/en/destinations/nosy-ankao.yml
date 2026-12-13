@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Ankao
+title: 'Nosy Ankao: the private island off north-east Madagascar | MadaTrust'
+description: 'Practical guide to Nosy Ankao: private island off the north-east coast, Loky-Manambato marine reserve, turtles, helicopter access, stay at the Miavana lodge.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: The North
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: North-east Madagascar at the best price
+verdict: 'A private island of a few square kilometres, about 3.5 km off the north-east coast, between Diego-Suarez and Vohemar. It is the largest of five islands in a small reef-protected archipelago, at the heart of a marine protected area of about 15,000 hectares. You cannot come to Nosy Ankao as a simple visitor: the island only hosts guests of the luxury Miavana lodge, reached by helicopter from Diego. On site: beaches, snorkelling on an intact reef, forest with lemurs, and turtles coming ashore to nest. A very expensive address, for an exceptional stay.'
+likes:
+- An intact reef all around the island
+- Turtles nesting on the beaches
+dislikes:
+- Open only to lodge guests
+- A budget of several thousand euros a night
+sights:
+- name: The reef and beaches
+  text: Snorkelling and diving around the island, on a reef in good condition.
+  must: true
+- name: The turtles
+  text: Four species of sea turtle use the archipelago and nest on its beaches in season.
+- name: Neighbouring islets
+  text: Deserted islets of the archipelago, where terns nest and picnics are held.
+tips:
+- kind: bonplan
+  text: Combine with the Daraina reserve on the facing coast to see the golden-crowned sifaka.
+- kind: avoid
+  text: 'Hoping for a day trip: the island is private.'
+getting_there:
+- how: From Diego-Suarez
+  text: by helicopter, arranged by the lodge.
+- how: Area
+  text: north-east coast, off Daraina and the Loky-Manambato reserve.
+facts:
+- label: How many days
+  value: 3 to 5 nights at the lodge
+- label: Best time
+  value: April to November, dry season
+- label: Access
+  value: Private island, lodge guests only
+related:
+- destinations/iles-de-madagascar
+- destinations/daraina
+- destinations/diego-suarez
+- destinations/sambava
+faq:
+- q: Can you visit Nosy Ankao without staying at the lodge?
+  a: No. The island is private and reserved for Miavana guests. There are no excursions or public boats.
+- q: How do you get there?
+  a: By helicopter from Diego-Suarez, a transfer arranged by the lodge when you book.
+- q: When can you see the turtles?
+  a: According to the lodge, nesting and hatching happen mainly from December to April. Terns nest on a nearby islet from June to August.
+sources:
+- name: 'Timbuktu Travel: Nosy Ankao and Miavana'
+  url: https://timbuktutravel.com/lodge/miavana-by-time-tide
+- name: 'Go2Africa: Time + Tide Miavana'
+  url: https://www.go2africa.com/accommodation/miavana-island-sanctuary
