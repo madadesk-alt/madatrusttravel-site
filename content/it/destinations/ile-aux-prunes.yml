@@ -1,0 +1,65 @@
+template: destination
+name: Île aux Prunes (Nosy Alanana)
+title: 'Île aux Prunes (Nosy Alanana): il grande faro al largo di Tamatave | MadaTrust'
+description: 'Guida pratica all''Île aux Prunes: piccola isola boscosa a nord-est di Tamatave, uno dei fari più alti d''Africa, volpi volanti, spiagge, gita in barca.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: L'Est
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Île aux Prunes al miglior prezzo
+verdict: Una piccola isola boscosa a circa 16 chilometri a nord-nord-est di Tamatave, che si raggiunge in barca. Si viene soprattutto per il faro, una torre di circa 60 metri presentata come il faro più alto d'Africa. La torre è chiusa al pubblico, ma il sito si visita. Un breve sentiero attraversa la foresta, dove vivono le volpi volanti, i grandi pipistrelli frugivori del Madagascar. Si può anche fare il bagno e un picnic. Una gita tranquilla di un giorno per staccare dalla città.
+likes:
+- Il grande faro in mezzo alla foresta
+- Le volpi volanti appese agli alberi
+dislikes:
+- La torre del faro è chiusa al pubblico
+- Una traversata che dipende dal mare
+sights:
+- name: Il faro
+  text: Una torre di circa 60 metri, uno dei fari più alti del continente africano.
+  must: true
+- name: La foresta e le volpi volanti
+  text: Un breve sentiero sotto gli alberi dove riposano le volpi volanti del Madagascar.
+- name: Le spiagge
+  text: Bagno e picnic prima di tornare a Tamatave.
+tips:
+- kind: bonplan
+  text: Partite al mattino, quando il mare è spesso più calmo per la traversata.
+- kind: avoid
+  text: Fare rumore sotto gli alberi dove dormono le volpi volanti.
+getting_there:
+- how: Da Tamatave
+  text: in barca con un operatore locale; l'isola si trova a circa 16 km a nord-nord-est.
+- how: Per Tamatave
+  text: in aereo da Tana, o lungo la RN2 in una giornata di strada.
+facts:
+- label: Quanto tempo
+  value: Una giornata da Tamatave
+- label: Periodo migliore
+  value: Da settembre a dicembre, mare più calmo
+- label: Faro
+  value: Sito aperto, torre chiusa al pubblico
+related:
+- destinations/iles-de-madagascar
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+- destinations/canal-des-pangalanes
+faq:
+- q: Si può salire in cima al faro?
+  a: No, la torre è chiusa al pubblico. Ci si può avvicinare e fare il giro del sito accompagnati.
+- q: Come si arriva all'Île aux Prunes?
+  a: In barca da Tamatave con un operatore locale. Prenotate il giorno prima e verificate che ci siano giubbotti per tutti.
+- q: Cosa si vede sull'isola?
+  a: Il faro, una piccola foresta con volpi volanti e spiagge per il bagno. Contate una giornata compreso il viaggio.
+- q: Quando andarci?
+  a: Con mare calmo, spesso da settembre a dicembre. Nella stagione delle piogge e dei cicloni, da gennaio a marzo, rinunciate se il mare è agitato.
+sources:
+- name: 'Wikipedia: faro di Nosy Alañaña (inglese)'
+  url: https://en.wikipedia.org/wiki/Nosy_Ala%C3%B1a%C3%B1a_Light
+- name: 'Vivy Travel: Île aux Prunes (inglese)'
+  url: https://www.vivytravel.com/?p=17850

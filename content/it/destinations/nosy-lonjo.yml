@@ -1,0 +1,65 @@
+template: destination
+name: Nosy Lonjo (Pan di Zucchero)
+title: 'Nosy Lonjo, il Pan di Zucchero di Diego-Suarez: l''isolotto sacro | MadaTrust'
+description: 'Guida pratica a Nosy Lonjo: l''isolotto conico al centro della baia di Diego-Suarez, luogo sacro dove non si sbarca, e i punti panoramici migliori sulla strada di Ramena.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Diego-Suarez e la sua baia al miglior prezzo
+verdict: 'Un isolotto vulcanico a forma di cono, alto circa 120 metri, al centro della baia dei Francesi a Diego-Suarez. Coperto di verde, è l''emblema della città e compare sulla banconota da 100 ariary. Soprattutto è un luogo sacro per i Sakalava del nord e gli Antakarana: nessuno sbarca sull''isola e nessuna barca vi porta i visitatori. Lo si guarda quindi dalla costa, in particolare dalla strada di Ramena, o dalla cima della montagna dei Francesi. È nella lista propositiva del Madagascar per il patrimonio mondiale.'
+likes:
+- Il cono al centro della baia
+- I tramonti visti dalla strada di Ramena
+dislikes:
+- 'Non ci si può andare: si guarda da lontano'
+- Pochi posti dove fermarsi lungo la strada
+sights:
+- name: Il Pan di Zucchero dalla costa
+  text: Il cono verde nell'acqua, a dieci minuti dalla città sulla strada di Ramena.
+  must: true
+- name: La baia di Diego-Suarez
+  text: Un'enorme rada chiusa, che si vede tutta dalla montagna dei Francesi.
+- name: Un luogo sacro
+  text: Un santuario dei Sakalava del nord e degli Antakarana, dove si svolgono cerimonie tradizionali.
+tips:
+- kind: bonplan
+  text: 'Salite alla montagna dei Francesi a fine giornata: la baia e il Pan di Zucchero sono nella luce.'
+- kind: avoid
+  text: 'Cercare una barca per sbarcare sull''isolotto: la tradizione lo vieta ed è malvisto.'
+getting_there:
+- how: Da Diego-Suarez
+  text: circa 10 minuti in auto o taxi sulla strada di Ramena fino ai primi punti panoramici.
+- how: In barca
+  text: le uscite nella baia ci passano davanti, senza attraccare.
+facts:
+- label: Quanto tempo
+  value: Una sosta di un'ora, da abbinare a Ramena
+- label: Periodo migliore
+  value: Da aprile a novembre, stagione secca
+- label: Accesso
+  value: Sbarco vietato (luogo sacro)
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/nosy-hara
+- destinations/montagne-d-ambre
+faq:
+- q: Si può salire su Nosy Lonjo?
+  a: No. L'isolotto è sacro per la popolazione locale ed è fady metterci piede. Nessuna barca propone di sbarcare. Lo si ammira dalla costa o da una barca che passa al largo.
+- q: Da dove si ha la vista migliore?
+  a: Dalla strada di Ramena, a una decina di minuti dalla città, e dalla montagna dei Francesi, che domina tutta la baia. Al mattino e a fine pomeriggio la luce è più morbida.
+- q: Perché si chiama Pan di Zucchero?
+  a: Per la sua forma conica, che ricorda il famoso Pan di Zucchero della baia di Rio de Janeiro.
+- q: Quanto tempo prevedere?
+  a: Basta una sosta fotografica di un'ora. La maggior parte dei viaggiatori lo vede andando alla spiaggia di Ramena o al mare di Smeraldo.
+sources:
+- name: 'Lonely Planet: Nosy Lonja (inglese)'
+  url: https://www.lonelyplanet.com/points-of-interest/nosy-lonja/1616741
+- name: 'MadaCamp: Nosy Lonja, luogo fady (inglese)'
+  url: https://madacamp.com/Nosy_Lonja
