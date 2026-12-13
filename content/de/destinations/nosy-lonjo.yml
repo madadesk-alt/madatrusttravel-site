@@ -1,0 +1,65 @@
+template: destination
+name: Nosy Lonjo (Zuckerhut)
+title: 'Nosy Lonjo, der Zuckerhut von Diego-Suarez: die heilige Insel | MadaTrust'
+description: 'Praktischer Reiseführer Nosy Lonjo: die kegelförmige Insel mitten in der Bucht von Diego-Suarez, ein heiliger Ort, den niemand betritt, und die besten Aussichtspunkte an der Straße nach Ramena.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Diego-Suarez und seine Bucht zum besten Preis
+verdict: 'Eine kegelförmige Vulkaninsel von etwa 120 Metern Höhe mitten in der Baie des Français von Diego-Suarez. Grün bewachsen, ist sie das Wahrzeichen der Stadt und auf dem 100-Ariary-Schein abgebildet. Vor allem ist sie ein heiliger Ort der nördlichen Sakalava und der Antakarana: niemand betritt die Insel, und kein Boot bringt Besucher hin. Man betrachtet sie deshalb von der Küste aus, besonders von der Straße nach Ramena oder vom Gipfel der Montagne des Français. Sie steht auf Madagaskars Vorschlagsliste für das Welterbe.'
+likes:
+- Der Kegel mitten in der Bucht
+- Sonnenuntergänge von der Straße nach Ramena
+dislikes:
+- 'Man kann nicht hin: nur aus der Ferne'
+- Wenige Haltemöglichkeiten an der Straße
+sights:
+- name: Der Zuckerhut von der Küste
+  text: Der grüne Kegel im Wasser, zehn Minuten von der Stadt an der Straße nach Ramena.
+  must: true
+- name: Die Bucht von Diego-Suarez
+  text: Eine riesige geschlossene Reede, die man von der Montagne des Français ganz überblickt.
+- name: Ein heiliger Ort
+  text: Ein Heiligtum der nördlichen Sakalava und der Antakarana, wo traditionelle Zeremonien stattfinden.
+tips:
+- kind: bonplan
+  text: 'Steigen Sie am späten Nachmittag auf die Montagne des Français: Bucht und Zuckerhut liegen dann im Licht.'
+- kind: avoid
+  text: 'Ein Boot suchen, um auf der Insel anzulegen: die Tradition verbietet es.'
+getting_there:
+- how: Ab Diego-Suarez
+  text: etwa 10 Minuten mit Auto oder Taxi auf der Straße nach Ramena bis zu den ersten Aussichtspunkten.
+- how: Per Boot
+  text: Bootsausflüge in der Bucht fahren vorbei, ohne anzulegen.
+facts:
+- label: Wie lange
+  value: Ein Stopp von einer Stunde, kombiniert mit Ramena
+- label: Beste Reisezeit
+  value: April bis November, Trockenzeit
+- label: Zugang
+  value: Anlegen verboten (heiliger Ort)
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/nosy-hara
+- destinations/montagne-d-ambre
+faq:
+- q: Kann man Nosy Lonjo besteigen?
+  a: Nein. Die Insel ist der Bevölkerung heilig, und es ist fady, sie zu betreten. Kein Boot bietet Landgänge an. Man bewundert sie von der Küste oder von einem vorbeifahrenden Boot aus.
+- q: Wo ist die schönste Aussicht?
+  a: An der Straße nach Ramena, etwa zehn Minuten von der Stadt, und auf der Montagne des Français, die die ganze Bucht überblickt. Morgens und am späten Nachmittag ist das Licht am weichsten.
+- q: Warum heißt sie Zuckerhut?
+  a: Wegen ihrer Kegelform, die an den berühmten Zuckerhut in der Bucht von Rio de Janeiro erinnert.
+- q: Wie viel Zeit sollte man einplanen?
+  a: Ein einstündiger Fotostopp reicht. Die meisten Reisenden sehen sie auf dem Weg zum Strand von Ramena oder zum Smaragdmeer.
+sources:
+- name: 'Lonely Planet: Nosy Lonja (englisch)'
+  url: https://www.lonelyplanet.com/points-of-interest/nosy-lonja/1616741
+- name: 'MadaCamp: Nosy Lonja, ein Fady-Ort (englisch)'
+  url: https://madacamp.com/Nosy_Lonja

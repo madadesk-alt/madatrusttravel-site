@@ -1,0 +1,65 @@
+template: destination
+name: Île aux Prunes (Nosy Alanana)
+title: 'Île aux Prunes (Nosy Alanana): der große Leuchtturm vor Tamatave | MadaTrust'
+description: 'Praktischer Reiseführer Île aux Prunes: kleine bewaldete Insel nordöstlich von Tamatave, einer der höchsten Leuchttürme Afrikas, Flughunde, Strände, Bootsausflug.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Osten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Île aux Prunes zum besten Preis
+verdict: Eine kleine bewaldete Insel etwa 16 Kilometer nordnordöstlich von Tamatave, die man per Boot erreicht. Man kommt vor allem wegen des Leuchtturms, eines etwa 60 Meter hohen Turms, der als höchster Leuchtturm Afrikas gilt. Der Turm selbst ist für Besucher geschlossen, das Gelände aber zugänglich. Ein kurzer Pfad führt durch den Wald, in dem Flughunde leben, die großen fruchtfressenden Fledertiere Madagaskars. Dazu kann man baden und picknicken. Ein ruhiger Tagesausflug, um der Stadt zu entkommen.
+likes:
+- Der große Leuchtturm mitten im Wald
+- Flughunde, die in den Bäumen hängen
+dislikes:
+- Der Leuchtturm ist für Besucher geschlossen
+- Eine Überfahrt, die vom Seegang abhängt
+sights:
+- name: Der Leuchtturm
+  text: Ein etwa 60 Meter hoher Turm, einer der höchsten Leuchttürme Afrikas.
+  must: true
+- name: Der Wald und die Flughunde
+  text: Ein kurzer Pfad unter Bäumen, in denen Madagaskar-Flughunde schlafen.
+- name: Die Strände
+  text: Baden und Picknick vor der Rückfahrt nach Tamatave.
+tips:
+- kind: bonplan
+  text: Fahren Sie morgens los, wenn das Meer für die Überfahrt oft ruhiger ist.
+- kind: avoid
+  text: Unter den Schlafbäumen der Flughunde Lärm machen.
+getting_there:
+- how: Ab Tamatave
+  text: per Boot mit einem lokalen Anbieter; die Insel liegt etwa 16 km nordnordöstlich.
+- how: Nach Tamatave
+  text: per Flugzeug ab Tana oder über die RN2 an einem Tag.
+facts:
+- label: Wie lange
+  value: Ein Tag ab Tamatave
+- label: Beste Reisezeit
+  value: September bis Dezember, ruhigere See
+- label: Leuchtturm
+  value: Gelände offen, Turm geschlossen
+related:
+- destinations/iles-de-madagascar
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+- destinations/canal-des-pangalanes
+faq:
+- q: Kann man auf den Leuchtturm steigen?
+  a: Nein, der Turm ist für Besucher geschlossen. Man kann sich nähern und das Gelände mit Begleitung besichtigen.
+- q: Wie kommt man zur Île aux Prunes?
+  a: Per Boot ab Tamatave mit einem lokalen Anbieter. Buchen Sie am Vortag und prüfen Sie, ob Schwimmwesten für alle da sind.
+- q: Was gibt es zu sehen?
+  a: Den Leuchtturm, einen kleinen Wald mit Flughunden und Strände zum Baden. Rechnen Sie mit einem Tag inklusive Fahrt.
+- q: Wann sollte man fahren?
+  a: Bei ruhiger See, oft von September bis Dezember. In der Regen- und Zyklonzeit, Januar bis März, verzichten Sie bei rauer See.
+sources:
+- name: 'Wikipedia: Nosy-Alañaña-Leuchtturm (englisch)'
+  url: https://en.wikipedia.org/wiki/Nosy_Ala%C3%B1a%C3%B1a_Light
+- name: 'Vivy Travel: Île aux Prunes (englisch)'
+  url: https://www.vivytravel.com/?p=17850
