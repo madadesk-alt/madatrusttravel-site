@@ -1,0 +1,63 @@
+template: destination
+name: 诺西法利
+title: 诺西法利：诺西贝附近萨卡拉瓦人的圣岛 | MadaTrust
+description: 诺西法利实用指南：诺西贝以东的圣岛，萨卡拉瓦先人安息之地，村庄，海滩，需遵守的规矩，乘船前往。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 诺西法利最优价格
+verdict: 诺西贝以东一座安静的小岛，面对安邦贾海岸。因为岛上埋葬着萨卡拉瓦人的祖先，居民视它为圣岛。游客跟当地人一起前往，由他们介绍小岛、村庄和习俗。这里没有大酒店，也没有人潮：海滩、步行或骑车漫游、跟村民一起捕鱼。8月至10月有时能在外海看到鲸鱼。适合想了解诺西贝地区另一面的人。
+likes:
+- 村庄的宁静和热情
+- 仍少有游客的小岛
+dislikes:
+- 需要了解并遵守的神圣规矩
+- 住宿和设施很少
+sights:
+- name: 圣地
+  text: 萨卡拉瓦先人的墓地，只能在村里向导陪同下参观。
+  must: true
+- name: 村庄和海滩
+  text: 在渔村和安静的海滩之间步行或骑车。
+- name: 大海
+  text: 跟村民捕鱼，8月至10月外海有鲸鱼。
+tips:
+- kind: bonplan
+  text: 请当地人陪同：他会解释禁忌，帮你打开门路。
+- kind: avoid
+  text: 未经允许拍摄或靠近墓地。
+getting_there:
+- how: 从诺西贝
+  text: 跟运营商或船夫乘船向东。
+- how: 从安基菲
+  text: 从诺西贝对面的海岸乘船。
+facts:
+- label: 多长时间
+  value: 一日游，或在民宿住一晚
+- label: 最佳季节
+  value: 4月至11月；鲸鱼8月至10月
+- label: 尊重
+  value: 圣地，拍照前先询问
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/ambanja
+- destinations/nosy-komba
+faq:
+- q: 诺西法利为什么是圣岛？
+  a: 因为岛上埋葬着萨卡拉瓦人的祖先。墓地附近有规矩，向导会说明。
+- q: 怎么去？
+  a: 从诺西贝或海岸边的安基菲乘船。诺西贝的运营商可以把它纳入一日游。
+- q: 岛上做什么？
+  a: 逛村庄、游泳、跟当地人捕鱼，季节里看外海的鲸鱼。
+sources:
+- name: Nosy Be Tourisme：圣岛诺西法利（英文）
+  url: https://nosybe-tourisme.com/en/discover/the-neighbouring-islands/nosy-faly/
+- name: Culture Trip：诺西贝周边岛屿（英文）
+  url: https://theculturetrip.com/articles/guide-to-the-islands-around-nosy-be-madagascar

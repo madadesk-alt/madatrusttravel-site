@@ -1,0 +1,63 @@
+template: destination
+name: 诺西安塔法纳
+title: 诺西安塔法纳：马达加斯加第一个海洋公园，在马纳纳拉 | MadaTrust
+description: 诺西安塔法纳实用指南：马纳纳拉北国家公园的三个小岛，全国第一个海洋保护区，珊瑚礁，狐蝠，海鸟，从萨哈索阿出发。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 东部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 马纳纳拉和诺西安塔法纳最优价格
+verdict: 东海岸马纳纳拉以北、萨哈索阿村对面约2.5公里处的三个小岛。它们构成马纳纳拉北国家公园的海洋部分，是马达加斯加设立的第一个海洋保护区。人们来这里在著名的珊瑚礁上浮潜，看海滩、红树林和海岸森林，海鸟和狐蝠在林中筑巢。出海要在海面平静时，10月至次年4月，先到公园办公室报到。这是远离常规路线的目的地，适合走陆路游东北部的人。
+likes:
+- 东海岸最美的珊瑚礁之一
+- 几乎没有游客的公园
+dislikes:
+- 到达这一地区很费时间
+- 只有海面平静时才能出海
+sights:
+- name: 珊瑚礁
+  text: 在海洋公园里浮潜，看珊瑚和礁鱼。
+  must: true
+- name: 小岛
+  text: 最大的诺西安塔法纳有淡水泉，诺西兰贡齐流传着许多传说。
+- name: 海鸟和狐蝠
+  text: 海鸟和狐蝠在小岛的森林中筑巢。
+tips:
+- kind: bonplan
+  text: 在马纳纳拉或萨哈索阿的公园办公室办许可、安排船只。
+- kind: avoid
+  text: 把出海安排在5月至9月，那时海浪往往很大。
+getting_there:
+- how: 从萨哈索阿
+  text: 乘船约2.5公里到小岛。
+- how: 前往马纳纳拉
+  text: 从塔马塔夫走漫长难行的东北公路，或视航班乘飞机。
+facts:
+- label: 多长时间
+  value: 从萨哈索阿一日游
+- label: 最佳季节
+  value: 10月至次年4月，海面平静
+- label: 地位
+  value: 国家公园，全国第一个海洋公园
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-mangabe
+- destinations/sainte-marie
+- destinations/tamatave
+faq:
+- q: 需要许可吗？
+  a: 需要。诺西安塔法纳属于马纳纳拉北国家公园。出海前先到公园办公室。
+- q: 什么时候去？
+  a: 10月至次年4月，渡海和浮潜时海面较平静。
+- q: 住哪里？
+  a: 萨哈索阿或马纳纳拉。小岛上没有住宿。
+sources:
+- name: MadaCamp：马纳纳拉北国家公园（英文）
+  url: https://www.madacamp.com/Mananara_Nord_National_Park
+- name: 马达加斯加国家公园管理局：诺西安塔法纳线路（法文）
+  url: https://www.parcs-madagascar.com/parcs/pdf/mananara-nord/parc-national-mananara-nord-circuit-nosy-antafana.pdf

@@ -1,0 +1,63 @@
+template: destination
+name: 诺西安考
+title: 诺西安考：马达加斯加东北部的私人岛屿 | MadaTrust
+description: 诺西安考实用指南：东北海岸外的私人岛屿，洛基-马南巴托海洋保护区，海龟，乘直升机前往，入住米亚瓦纳度假屋。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 马达加斯加东北部最优价格
+verdict: 一座几平方公里的私人岛屿，距东北海岸约3.5公里，位于迪耶戈-苏亚雷斯和沃黑马尔之间。它是一个受珊瑚礁保护的五岛小群岛中最大的一座，位于约1.5万公顷海洋保护区的中心。普通游客无法前往：岛上只接待豪华度假屋米亚瓦纳的住客，从迪耶戈乘直升机抵达。岛上有海滩、完好珊瑚礁上的浮潜、有狐猴的森林，还有上岸产卵的海龟。价格极高，适合一次非凡的旅居。
+likes:
+- 环绕全岛的完好珊瑚礁
+- 在海滩产卵的海龟
+dislikes:
+- 只对度假屋住客开放
+- 每晚数千欧元的预算
+sights:
+- name: 珊瑚礁和海滩
+  text: 在状况良好的珊瑚礁上环岛浮潜和潜水。
+  must: true
+- name: 海龟
+  text: 四种海龟出没于群岛，季节里在海滩产卵。
+- name: 邻近小岛
+  text: 群岛中的无人小岛，燕鸥在此筑巢，可以野餐。
+tips:
+- kind: bonplan
+  text: 与对岸的达赖纳保护区一起安排，去看金冠冕狐猴。
+- kind: avoid
+  text: 指望一日游：这是私人岛屿。
+getting_there:
+- how: 从迪耶戈-苏亚雷斯
+  text: 乘直升机，由度假屋安排。
+- how: 区域
+  text: 东北海岸，达赖纳和洛基-马南巴托保护区外海。
+facts:
+- label: 几天
+  value: 在度假屋住3至5晚
+- label: 最佳季节
+  value: 4月至11月，旱季
+- label: 进入
+  value: 私人岛屿，仅限度假屋住客
+related:
+- destinations/iles-de-madagascar
+- destinations/daraina
+- destinations/diego-suarez
+- destinations/sambava
+faq:
+- q: 不住度假屋能去诺西安考吗？
+  a: 不能。岛屿私有，只对米亚瓦纳住客开放。没有游览项目，也没有公共船只。
+- q: 怎么去？
+  a: 从迪耶戈-苏亚雷斯乘直升机，预订时由度假屋安排接送。
+- q: 什么时候能看到海龟？
+  a: 据度假屋介绍，产卵和孵化主要在12月至次年4月。6月至8月燕鸥在附近小岛筑巢。
+sources:
+- name: Timbuktu Travel：诺西安考和米亚瓦纳（英文）
+  url: https://timbuktutravel.com/lodge/miavana-by-time-tide
+- name: Go2Africa：Time + Tide Miavana（英文）
+  url: https://www.go2africa.com/accommodation/miavana-island-sanctuary

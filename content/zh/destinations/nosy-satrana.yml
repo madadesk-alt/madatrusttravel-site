@@ -1,0 +1,63 @@
+template: destination
+name: 诺西萨特拉纳
+title: 诺西萨特拉纳：阿纳考以南的野性小岛 | MadaTrust
+description: 诺西萨特拉纳实用指南：阿纳考以南的无人小岛，碧绿泻湖，退潮时的天然泳池，浮潜和潜水，乘船游览。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 南部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 阿纳考和诺西萨特拉纳最优价格
+verdict: 西南海岸阿纳考以南约七公里的一座无人小岛。岛名来自马达加斯加最常见的棕榈树萨特拉纳。从阿纳考乘船一日游：宽阔的沙滩、碧绿透明的海水，退潮时还会形成天然泳池。小岛周围的海域是这一带最好的浮潜和潜水点之一。游客比诺西韦少，适合寻找宁静的人。
+likes:
+- 空无一人的海滩和极清澈的海水
+- 珊瑚礁浮潜
+dislikes:
+- 岛上没有遮阴和设施
+- 行程取决于风和潮汐
+sights:
+- name: 泻湖和天然泳池
+  text: 退潮时，小岛边缘会形成一池清澈的海水。
+  must: true
+- name: 珊瑚礁
+  text: 跟阿纳考的潜水中心，在连接诺西韦和诺西萨特拉纳的礁石上浮潜、潜水。
+- name: 海滩
+  text: 白沙、游人稀少、海鸟。
+tips:
+- kind: bonplan
+  text: 选退潮在上午晚些时候的日子。
+- kind: avoid
+  text: 不带水、帽子和防晒霜就出发：岛上什么都没有。
+getting_there:
+- how: 从阿纳考
+  text: 乘机动船或帆独木舟向南约7公里。
+- how: 前往阿纳考
+  text: 从图莱亚尔乘船，视海况约一小时。
+facts:
+- label: 多长时间
+  value: 从阿纳考出发半天到一天
+- label: 最佳季节
+  value: 4月至11月，旱季
+- label: 岛上
+  value: 无人小岛，买不到东西
+related:
+- destinations/iles-de-madagascar
+- destinations/anakao
+- destinations/tulear-ifaty
+- destinations/tsimanampetsotsa
+faq:
+- q: 怎么去诺西萨特拉纳？
+  a: 从阿纳考乘船，可通过酒店或村里的船夫安排。出发前谈好价格和返程时间。
+- q: 可以潜水吗？
+  a: 可以。阿纳考的潜水中心组织出海，海面平静时从海滩浮潜也很容易。
+- q: 诺西萨特拉纳还是诺西韦？
+  a: 诺西韦更近，以鸟类闻名。诺西萨特拉纳更远、更原始，游客更少。在阿纳考待两天的话，两个都去。
+sources:
+- name: MadaCamp：诺西萨特拉纳（英文）
+  url: https://madacamp.com/Nosy_Satrana
+- name: Ndao i Travel：诺西萨特拉纳（英文）
+  url: https://ndaoitravel.com/madagascar/en/excursions/nosy-satrana-eng/

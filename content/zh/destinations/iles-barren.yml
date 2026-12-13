@@ -1,0 +1,63 @@
+template: destination
+name: 巴伦群岛
+title: 巴伦群岛：迈因蒂拉诺外海的韦佐渔民群岛 | MadaTrust
+description: 巴伦群岛实用指南：迈因蒂拉诺附近西海岸外的偏远群岛，韦佐渔民，社区管理海域，拉姆萨尔湿地。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 西部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 马达加斯加西部最优价格
+verdict: 一个由九座岛屿和沙洲组成的群岛，散布在西海岸外约四十公里的海域，位于迈因蒂拉诺附近的梅拉基地区。过去习俗禁止在岛上居住。如今，来自南方的数千名韦佐渔民一年中大部分时间住在这里，住在棕榈叶和篷布搭成的营地里。群岛自2017年起列为拉姆萨尔湿地，社区与非政府组织Blue Ventures共同管理一大片海域。这里没有组织好的旅游：只适合乘帆船或跟专业运营商的探险。
+likes:
+- 远离一切的珊瑚礁和沙洲
+- 韦佐渔民的生活
+dislikes:
+- 没有任何旅游设施
+- 交通漫长复杂
+sights:
+- name: 岛屿和沙洲
+  text: 莫桑比克海峡中九座由沙和珊瑚构成的低平岛屿。
+  must: true
+- name: 韦佐营地
+  text: 季节性渔村，以海为生，在阳光下晒鱼。
+- name: 珊瑚礁
+  text: 由渔民自己监测的珊瑚礁，他们受训成为监测潜水员。
+tips:
+- kind: bonplan
+  text: 跟熟悉海域和社区的运营商或帆船前往。
+- kind: avoid
+  text: 不打招呼就闯入营地，或购买受保护物种。
+getting_there:
+- how: 从迈因蒂拉诺
+  text: 乘船，视风况需数小时；在当地或通过运营商安排。
+- how: 前往迈因蒂拉诺
+  text: 乘飞机，或走内陆的漫长土路。
+facts:
+- label: 几天
+  value: 数天的探险
+- label: 最佳季节
+  value: 4月至11月，旱季
+- label: 地位
+  value: 拉姆萨尔湿地，社区管理海域
+related:
+- destinations/iles-de-madagascar
+- destinations/tsingy-de-bemaraha
+- destinations/morondava
+- destinations/mahajanga
+faq:
+- q: 游客能去巴伦群岛吗？
+  a: 可以，但没有任何组织安排。需要从迈因蒂拉诺乘船或乘帆船，并与社区取得联系。
+- q: 谁住在岛上？
+  a: 来自马达加斯加西南部的韦佐渔民，一年最多待十个月。
+- q: 群岛受保护吗？
+  a: 是的。群岛自2017年起是拉姆萨尔湿地，并正与Blue Ventures建立当地管理的海域。
+sources:
+- name: 维基百科：Barren Isles（英文）
+  url: https://en.wikipedia.org/wiki/Barren_Isles
+- name: NPR：巴伦群岛的韦佐渔民（英文）
+  url: https://www.npr.org/sections/goats-and-soda/2024/12/26/g-s1-36633/fish-sea-madagascar-climate-change-diving

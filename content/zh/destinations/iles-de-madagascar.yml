@@ -39,12 +39,27 @@ groups:
   - page: destinations/nosy-lonjo
     name: 诺西隆乔（糖面包岛）
     text: 迪耶戈湾中央的神圣圆锥岛，从岸上欣赏。
+  - page: destinations/nosy-faly
+    name: 诺西法利
+    text: 诺西贝以东，萨卡拉瓦人的圣岛。
+  - page: destinations/nosy-ankao
+    name: 诺西安考
+    text: 东北外海的私人岛屿，海洋保护区和海龟。
 - name: 西北部
   text: 游客稀少的海岸，为历史和大海而来，远离常规路线。
   places:
   - page: destinations/nosy-lava
     name: 诺西拉瓦
     text: 阿纳拉拉瓦外海的旧监狱岛：监狱遗址和灯塔。
+  - page: destinations/archipel-des-radama
+    name: 拉达马群岛
+    text: 诺西贝以南的无人岛和珊瑚礁，乘船巡游。
+- name: 西部
+  text: 西海岸外的偏远岛屿，适合准备好探险的旅行者。
+  places:
+  - page: destinations/iles-barren
+    name: 巴伦群岛
+    text: 迈因蒂拉诺外海偏远的韦佐渔民群岛。
 - name: 东部：圣玛丽岛和安通吉尔湾
   text: 绿意盎然的湿润岛屿、泻湖，7月至9月可见座头鲸。
   places:
@@ -60,9 +75,15 @@ groups:
   - page: destinations/ile-aux-prunes
     name: 李子岛（诺西阿拉纳纳）
     text: 塔马塔夫外海的林木小岛，有巨型灯塔和狐蝠。
+  - page: destinations/nosy-antafana
+    name: 诺西安塔法纳
+    text: 全国第一个海洋公园，在马纳纳拉以北的萨哈索阿对面。
 - name: 西南部
   text: 图莱亚尔外海的莫桑比克海峡，沙洲小岛和海鸟。
   places:
   - page: destinations/anakao
     name: 阿纳考和诺西韦
     text: 图莱亚尔以南的维佐村庄和诺西韦小岛。
+  - page: destinations/nosy-satrana
+    name: 诺西萨特拉纳
+    text: 阿纳考以南的无人小岛，碧绿泻湖和浮潜。

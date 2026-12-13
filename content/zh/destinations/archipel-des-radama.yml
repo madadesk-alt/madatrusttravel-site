@@ -1,0 +1,63 @@
+template: destination
+name: 拉达马群岛
+title: 拉达马群岛：诺西贝以南的无人岛和潜水 | MadaTrust
+description: 拉达马群岛实用指南：萨哈马拉扎-拉达马群岛国家公园的原始岛屿，无人海滩，珊瑚，海豚，从诺西贝乘双体船巡游。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 西北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 拉达马群岛最优价格
+verdict: 诺西贝以南、莫桑比克海峡中的一组岛屿，以国王拉达马一世命名。主要岛屿有诺西卡拉卡乔罗、诺西贝拉菲亚、诺西安塔尼莫拉和诺西瓦利哈。群岛属于萨哈马拉扎-拉达马群岛国家公园，是联合国教科文组织生物圈保护区。无人海滩、森林、丰富的珊瑚礁和海豚：这里游客稀少，主要从诺西贝乘双体船巡游或潜水船前往。
+likes:
+- 无人的海滩和清澈的海水
+- 在健康珊瑚礁潜水
+dislikes:
+- 只能通过多日巡游到达
+- 岛上买不到东西
+sights:
+- name: 诺西卡拉卡乔罗
+  text: 拉达马群岛最北的岛，植被茂密，有一大片海滩。
+  must: true
+- name: 珊瑚礁与潜水
+  text: 岛屿周围有珊瑚、礁鱼、鳐鱼，有时还有海豚。
+- name: 其他岛屿
+  text: 诺西贝拉菲亚、诺西安塔尼莫拉，以及离大陆最近的诺西瓦利哈。
+tips:
+- kind: bonplan
+  text: 选择5天以上的巡游，把拉达马、伊兰贾岛和潜水结合起来。
+- kind: avoid
+  text: 不带水和防晒霜出发：岛上什么都没有。
+getting_there:
+- how: 从诺西贝
+  text: 乘双体船或潜水船，进行数日巡游。
+- how: 公园
+  text: 萨哈马拉扎-拉达马群岛国家公园，由马达加斯加国家公园管理局管理。
+facts:
+- label: 几天
+  value: 从诺西贝出发4至7天巡游
+- label: 最佳季节
+  value: 4月至11月，海况较平静
+- label: 地位
+  value: 国家公园，教科文组织生物圈保护区
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/nosy-iranja
+- destinations/nosy-mitsio
+faq:
+- q: 怎么去拉达马群岛？
+  a: 从诺西贝乘双体船巡游或潜水船。没有定期航班。
+- q: 需要多长时间？
+  a: 至少四天巡游。很多行程把拉达马、伊兰贾岛和其他岛屿结合在一起。
+- q: 可以潜水吗？
+  a: 可以。诺西贝的潜水船会去那里看珊瑚礁、鱼群，有时还有海豚。
+sources:
+- name: Routard：拉达马群岛（法文）
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: Il Turista：拉达马群岛（意大利文）
+  url: https://www.ilturista.info/guide/isole-radama-madagascar-immersioni-incontaminato-arcipelago/
