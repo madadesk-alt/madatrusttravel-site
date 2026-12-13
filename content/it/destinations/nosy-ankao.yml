@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Ankao
+title: 'Nosy Ankao: l''isola privata del nord-est del Madagascar | MadaTrust'
+description: 'Guida pratica a Nosy Ankao: isola privata al largo della costa nord-orientale, riserva marina di Loky-Manambato, tartarughe, accesso in elicottero, soggiorno al lodge Miavana.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Nord
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Il nord-est del Madagascar al miglior prezzo
+verdict: 'Un''isola privata di pochi chilometri quadrati, a circa 3,5 km dalla costa nord-orientale, tra Diego-Suarez e Vohémar. È la più grande delle cinque isole di un piccolo arcipelago protetto da una barriera, nel cuore di un''area marina protetta di circa 15 000 ettari. A Nosy Ankao non si va da semplici visitatori: l''isola accoglie solo gli ospiti del lodge di lusso Miavana, raggiungibile in elicottero da Diego. Sul posto: spiagge, snorkeling su una barriera intatta, foresta con lemuri e tartarughe che vengono a deporre le uova. Un indirizzo carissimo, per un soggiorno eccezionale.'
+likes:
+- Una barriera intatta tutto intorno all'isola
+- Le tartarughe che depongono sulle spiagge
+dislikes:
+- Accessibile solo agli ospiti del lodge
+- Un budget di diverse migliaia di euro a notte
+sights:
+- name: La barriera e le spiagge
+  text: Snorkeling e immersioni intorno all'isola, su una barriera in buono stato.
+  must: true
+- name: Le tartarughe
+  text: Quattro specie di tartarughe marine frequentano l'arcipelago e depongono in stagione.
+- name: Gli isolotti vicini
+  text: Isolotti deserti dell'arcipelago, dove nidificano le sterne e si fanno picnic.
+tips:
+- kind: bonplan
+  text: Abbinatela alla riserva di Daraina, sulla costa di fronte, per vedere il sifaka coronato d'oro.
+- kind: avoid
+  text: 'Sperare in una gita di un giorno: l''isola è privata.'
+getting_there:
+- how: Da Diego-Suarez
+  text: in elicottero, organizzato dal lodge.
+- how: Zona
+  text: costa nord-orientale, di fronte a Daraina e alla riserva di Loky-Manambato.
+facts:
+- label: Quanti giorni
+  value: Da 3 a 5 notti al lodge
+- label: Periodo migliore
+  value: Da aprile a novembre, stagione secca
+- label: Accesso
+  value: Isola privata, solo ospiti del lodge
+related:
+- destinations/iles-de-madagascar
+- destinations/daraina
+- destinations/diego-suarez
+- destinations/sambava
+faq:
+- q: Si può visitare senza dormire al lodge?
+  a: No. L'isola è privata e riservata agli ospiti di Miavana. Non ci sono escursioni né barche pubbliche.
+- q: Come ci si arriva?
+  a: In elicottero da Diego-Suarez, con trasferimento organizzato dal lodge alla prenotazione.
+- q: Quando si vedono le tartarughe?
+  a: Secondo il lodge, deposizioni e schiuse avvengono soprattutto da dicembre ad aprile. Le sterne nidificano su un isolotto vicino da giugno ad agosto.
+sources:
+- name: 'Timbuktu Travel: Nosy Ankao e Miavana (inglese)'
+  url: https://timbuktutravel.com/lodge/miavana-by-time-tide
+- name: 'Go2Africa: Time + Tide Miavana (inglese)'
+  url: https://www.go2africa.com/accommodation/miavana-island-sanctuary

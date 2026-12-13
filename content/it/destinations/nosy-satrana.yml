@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Satrana
+title: 'Nosy Satrana: l''isolotto selvaggio a sud di Anakao | MadaTrust'
+description: 'Guida pratica a Nosy Satrana: isolotto deserto a sud di Anakao, laguna turchese, piscina naturale con la bassa marea, snorkeling e immersioni, gita in barca.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinazioni
+  page: destinations
+- name: Il Sud
+verified_on: '[DATA]'
+verified_by: '[NOME / AGENZIA]'
+quote_title: Anakao e Nosy Satrana al miglior prezzo
+verdict: 'Un piccolo isolotto deserto a circa sette chilometri a sud di Anakao, sulla costa sud-occidentale. Il nome viene dal satrana, la palma più diffusa del Madagascar. Ci si va in barca in giornata da Anakao: grandi spiagge di sabbia, acqua turchese e trasparente e una piscina naturale che si forma con la bassa marea. I fondali intorno all''isolotto sono tra i migliori siti di snorkeling e immersione della zona. Meno frequentato di Nosy Ve, piacerà a chi cerca la calma.'
+likes:
+- Le spiagge deserte e l'acqua limpidissima
+- Lo snorkeling sulla barriera
+dislikes:
+- Nessuna ombra né struttura sull'isolotto
+- Un'uscita che dipende da vento e marea
+sights:
+- name: La laguna e la piscina naturale
+  text: Con la bassa marea si forma una piscina d'acqua limpida al bordo dell'isolotto.
+  must: true
+- name: La barriera
+  text: Snorkeling e immersioni con i centri di Anakao, sulla barriera che unisce Nosy Ve e Nosy Satrana.
+- name: Le spiagge
+  text: Sabbia bianca, poca gente e uccelli marini.
+tips:
+- kind: bonplan
+  text: Scegliete un giorno in cui la bassa marea cade in tarda mattinata.
+- kind: avoid
+  text: 'Partire senza acqua, cappello e crema solare: sul posto non c''è nulla.'
+getting_there:
+- how: Da Anakao
+  text: in barca a motore o in piroga a vela, circa 7 km a sud.
+- how: Per Anakao
+  text: in barca da Tuléar, circa un'ora a seconda del mare.
+facts:
+- label: Quanto tempo
+  value: Da mezza giornata a una giornata da Anakao
+- label: Periodo migliore
+  value: Da aprile a novembre, stagione secca
+- label: Sul posto
+  value: Isolotto deserto, niente da comprare
+related:
+- destinations/iles-de-madagascar
+- destinations/anakao
+- destinations/tulear-ifaty
+- destinations/tsimanampetsotsa
+faq:
+- q: Come si arriva a Nosy Satrana?
+  a: In barca da Anakao, con un hotel o un piroghiere del villaggio. Concordate prezzo e orario del ritorno prima di partire.
+- q: Ci si può immergere?
+  a: Sì. I centri immersione di Anakao organizzano uscite, e lo snorkeling dalla spiaggia è facile con mare calmo.
+- q: Nosy Satrana o Nosy Ve?
+  a: Nosy Ve è più vicina e nota per gli uccelli. Nosy Satrana è più lontana, più selvaggia e meno frequentata. Con due giorni ad Anakao, fatele entrambe.
+sources:
+- name: 'MadaCamp: Nosy Satrana (inglese)'
+  url: https://madacamp.com/Nosy_Satrana
+- name: 'Ndao i Travel: Nosy Satrana (inglese)'
+  url: https://ndaoitravel.com/madagascar/en/excursions/nosy-satrana-eng/
