@@ -1,0 +1,65 @@
+template: destination
+name: ノシ・ロンジョ（シュガーローフ）
+title: ノシ・ロンジョ：ディエゴ・スアレスのシュガーローフ、聖なる小島 | MadaTrust
+description: ノシ・ロンジョの実用ガイド：ディエゴ・スアレス湾の中央に浮かぶ円錐形の小島。上陸できない聖地で、ラメナへの道沿いの展望地点から眺めます。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: ディエゴ・スアレスと湾を最適な価格で
+verdict: ディエゴ・スアレスのフランス湾の中央に浮かぶ、高さ約120メートルの円錐形の火山島です。緑に覆われ、町のシンボルとして100アリアリ紙幣にも描かれています。何より北部サカラヴァとアンタカラナの人々の聖地で、誰も上陸せず、訪問者を運ぶ船もありません。海岸から、特にラメナへ向かう道やフランス山の頂上から眺めます。マダガスカルの世界遺産暫定リストに載っています。
+likes:
+- 湾の中央にそびえる円錐の姿
+- ラメナへの道から見る夕景
+dislikes:
+- 行くことはできず、遠くから眺めるだけ
+- 道沿いに車を停める場所が少ない
+sights:
+- name: 海岸から見るシュガーローフ
+  text: ラメナへの道を町から10分、水面に浮かぶ緑の円錐。
+  must: true
+- name: ディエゴ・スアレス湾
+  text: フランス山の上から一望できる、閉ざされた巨大な湾。
+- name: 聖なる場所
+  text: 北部サカラヴァとアンタカラナの聖地で、伝統儀式が行われます。
+tips:
+- kind: bonplan
+  text: 夕方にフランス山へ登りましょう。湾とシュガーローフが光に包まれます。
+- kind: avoid
+  text: 小島に上陸する船を探すこと。伝統で禁じられており、好まれません。
+getting_there:
+- how: ディエゴ・スアレスから
+  text: ラメナへの道を車かタクシーで約10分、最初の展望地点へ。
+- how: 船で
+  text: 湾内のボートツアーは前を通りますが、上陸はしません。
+facts:
+- label: 所要時間
+  value: ラメナと合わせて1時間ほどの立ち寄り
+- label: ベストシーズン
+  value: 4月から11月、乾季
+- label: アクセス
+  value: 上陸禁止（聖地）
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/nosy-hara
+- destinations/montagne-d-ambre
+faq:
+- q: ノシ・ロンジョに登れますか？
+  a: いいえ。地元の人々にとって聖地で、足を踏み入れることはファディ（禁忌）です。上陸する船もありません。海岸か、沖を通る船から眺めます。
+- q: 一番の眺めはどこですか？
+  a: 町から10分ほどのラメナへの道と、湾全体を見下ろすフランス山です。朝と夕方の光が最も柔らかです。
+- q: なぜシュガーローフと呼ばれるのですか？
+  a: 円錐形が、リオデジャネイロ湾の有名なシュガーローフを思わせるからです。
+- q: どれくらい時間を取ればよいですか？
+  a: 写真の立ち寄りなら1時間で十分です。多くの旅行者はラメナの浜やエメラルド海へ向かう途中で見ます。
+sources:
+- name: Lonely Planet：ノシ・ロンジャ（英語）
+  url: https://www.lonelyplanet.com/points-of-interest/nosy-lonja/1616741
+- name: MadaCamp：ファディの地ノシ・ロンジャ（英語）
+  url: https://madacamp.com/Nosy_Lonja
