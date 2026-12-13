@@ -1,0 +1,65 @@
+template: destination
+name: Île aux Prunes (Nosy Alanana)
+title: 'Île aux Prunes (Nosy Alanana) : le grand phare au large de Tamatave | MadaTrust'
+description: 'Guide pratique de l''île aux Prunes : petite île boisée au nord-est de Tamatave, l''un des plus hauts phares d''Afrique, roussettes, plages, excursion en bateau.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: L'Est
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: L'île aux Prunes au meilleur prix
+verdict: Une petite île boisée à environ 16 kilomètres au nord-nord-est de Tamatave, que l'on rejoint en bateau. On y vient surtout pour son phare, une tour d'environ 60 mètres, présentée comme le plus haut phare d'Afrique. La tour elle-même est fermée au public, mais le site se visite. Un court sentier traverse la forêt, où vivent des roussettes, ces grandes chauves-souris frugivores de Madagascar. On en profite pour se baigner et pique-niquer. Une sortie à la journée tranquille, pour souffler après la ville.
+likes:
+- Le grand phare au milieu de la forêt
+- Les roussettes suspendues dans les arbres
+dislikes:
+- La tour du phare est fermée au public
+- Une traversée qui dépend de la mer
+sights:
+- name: Le phare
+  must: true
+  text: Une tour d'environ 60 mètres, l'un des plus hauts phares du continent africain.
+- name: La forêt et les roussettes
+  text: Un sentier court sous les arbres, où dorment les roussettes de Madagascar.
+- name: Les plages
+  text: Baignade et pique-nique avant le retour vers Tamatave.
+tips:
+- kind: bonplan
+  text: Partez le matin, quand la mer est souvent plus calme pour la traversée.
+- kind: avoid
+  text: Faire du bruit sous les arbres où dorment les roussettes.
+getting_there:
+- how: Depuis Tamatave
+  text: en bateau, avec un opérateur local ; l'île se trouve à environ 16 km au nord-nord-est.
+- how: Vers Tamatave
+  text: en avion depuis Tana, ou par la RN2 en une journée de route.
+facts:
+- label: Combien de temps
+  value: Une journée depuis Tamatave
+- label: Meilleure période
+  value: Septembre à décembre, mer plus calme
+- label: Phare
+  value: Site ouvert, tour fermée au public
+related:
+- destinations/iles-de-madagascar
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+- destinations/canal-des-pangalanes
+faq:
+- q: Peut-on monter en haut du phare ?
+  a: Non, la tour est fermée au public. On peut s'approcher et faire le tour du site, accompagné.
+- q: Comment aller sur l'île aux Prunes ?
+  a: En bateau depuis Tamatave, avec un opérateur local. Réservez la veille et vérifiez qu'il y a des gilets pour tout le monde.
+- q: Que voit-on sur l'île ?
+  a: Le phare, une petite forêt avec des roussettes, et des plages pour se baigner. Comptez une journée avec le trajet.
+- q: Quand y aller ?
+  a: Par mer calme, souvent de septembre à décembre. Pendant la saison des pluies et des cyclones, de janvier à mars, renoncez si la mer est forte.
+sources:
+- name: 'Wikipedia : Nosy Alañaña Light (phare de l''île aux Prunes)'
+  url: https://en.wikipedia.org/wiki/Nosy_Ala%C3%B1a%C3%B1a_Light
+- name: 'Vivy Travel : l''île aux Prunes'
+  url: https://www.vivytravel.com/?p=17850

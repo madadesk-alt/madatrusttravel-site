@@ -1,0 +1,65 @@
+template: destination
+name: Nosy Lonjo (Pain de sucre)
+title: 'Nosy Lonjo, le Pain de sucre de Diego-Suarez : l''îlot sacré | MadaTrust'
+description: 'Guide pratique de Nosy Lonjo : l''îlot conique au milieu de la baie de Diego-Suarez, lieu sacré où l''on ne débarque pas, meilleurs points de vue depuis la route de Ramena.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Le Nord
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Diego-Suarez et sa baie au meilleur prix
+verdict: 'Un îlot volcanique en forme de cône, haut d''environ 120 mètres, posé au milieu de la baie des Français à Diego-Suarez. Couvert de verdure, il sert d''emblème à la ville et figure sur le billet de 100 ariary. C''est surtout un lieu sacré pour les Sakalava du nord et les Antakarana : on ne débarque pas sur l''île, et aucun bateau n''y emmène les visiteurs. On le regarde donc depuis la côte, en particulier depuis la route de Ramena, ou du haut de la montagne des Français. Il est inscrit sur la liste indicative de Madagascar pour le patrimoine mondial.'
+likes:
+- La silhouette du cône au milieu de la baie
+- Les vues au coucher du soleil depuis la route de Ramena
+dislikes:
+- 'On ne peut pas y aller : on le regarde de loin'
+- Peu d'endroits pour s'arrêter au bord de la route
+sights:
+- name: Le Pain de sucre vu de la côte
+  must: true
+  text: Le cône vert au milieu de l'eau, à dix minutes de la ville sur la route de Ramena.
+- name: La baie de Diego-Suarez
+  text: Une immense rade fermée, que l'on voit en entier du haut de la montagne des Français.
+- name: Un lieu sacré
+  text: Un sanctuaire des Sakalava du nord et des Antakarana, où se tiennent des cérémonies traditionnelles.
+tips:
+- kind: bonplan
+  text: 'Montez à la montagne des Français en fin de journée : la baie et le Pain de sucre sont dans la lumière.'
+- kind: avoid
+  text: 'Chercher un bateau pour débarquer sur l''îlot : c''est interdit par la tradition et mal vu.'
+getting_there:
+- how: Depuis Diego-Suarez
+  text: environ 10 minutes en voiture ou en taxi sur la route de Ramena pour les premiers points de vue.
+- how: En bateau
+  text: les sorties en mer dans la baie passent devant, sans accoster.
+facts:
+- label: Combien de temps
+  value: Un arrêt d'une heure, à combiner avec Ramena
+- label: Meilleure période
+  value: Avril à novembre, saison sèche
+- label: Accès
+  value: Débarquement interdit (lieu sacré)
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/nosy-hara
+- destinations/montagne-d-ambre
+faq:
+- q: Peut-on monter sur Nosy Lonjo ?
+  a: Non. L'îlot est sacré pour les populations locales et il est fady d'y mettre les pieds. Aucun bateau ne propose d'y débarquer. On l'admire depuis la côte ou depuis un bateau qui passe au large.
+- q: D'où a-t-on la plus belle vue ?
+  a: Depuis la route de Ramena, à une dizaine de minutes de la ville, et depuis la montagne des Français, qui domine toute la baie. Le matin et en fin d'après-midi, la lumière est la plus douce.
+- q: Pourquoi l'appelle-t-on Pain de sucre ?
+  a: Pour sa forme conique, qui rappelle le célèbre Pain de sucre de la baie de Rio de Janeiro.
+- q: Combien de temps prévoir ?
+  a: Un arrêt photo d'une heure suffit. La plupart des voyageurs le voient en allant à la plage de Ramena ou à la mer d'Émeraude.
+sources:
+- name: 'Lonely Planet : Nosy Lonja (Pain de sucre)'
+  url: https://www.lonelyplanet.com/points-of-interest/nosy-lonja/1616741
+- name: 'MadaCamp : Nosy Lonja, lieu fady'
+  url: https://madacamp.com/Nosy_Lonja
