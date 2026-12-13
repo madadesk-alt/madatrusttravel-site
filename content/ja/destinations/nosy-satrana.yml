@@ -1,0 +1,63 @@
+template: destination
+name: ノシ・サトラナ
+title: ノシ・サトラナ：アナカオ南の野生の小島 | MadaTrust
+description: ノシ・サトラナの実用ガイド：アナカオ南の無人の小島、ターコイズ色のラグーン、干潮時の天然プール、シュノーケリングとダイビング、ボートでの日帰り。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 南部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: アナカオとノシ・サトラナを最適な価格で
+verdict: 南西海岸、アナカオの南約7キロにある小さな無人島です。名前はマダガスカルで最も一般的なヤシ、サトラナに由来します。アナカオから船で日帰りで訪れます。広い砂浜、澄んだターコイズの海、そして干潮時にできる天然のプール。島の周りは、この地域でも指折りのシュノーケリングとダイビングのスポットです。ノシ・ヴェより訪れる人が少なく、静けさを求める人に向いています。
+likes:
+- 誰もいない浜辺ととても澄んだ海
+- サンゴ礁でのシュノーケリング
+dislikes:
+- 日陰も設備もない
+- 風と潮に左右される
+sights:
+- name: ラグーンと天然プール
+  text: 干潮時、島の縁に澄んだ水のプールができます。
+  must: true
+- name: サンゴ礁
+  text: ノシ・ヴェとノシ・サトラナを結ぶ礁で、アナカオのダイビングセンターとシュノーケリングやダイビング。
+- name: 浜辺
+  text: 白い砂、少ない人、海鳥。
+tips:
+- kind: bonplan
+  text: 干潮が午前の遅い時間に来る日を選びましょう。
+- kind: avoid
+  text: 水、帽子、日焼け止めなしで出かけること。現地には何もありません。
+getting_there:
+- how: アナカオから
+  text: モーターボートか帆付きの丸木舟で南へ約7キロ。
+- how: アナカオへ
+  text: トゥリアールから船で、海の状態により約1時間。
+facts:
+- label: 所要時間
+  value: アナカオから半日から1日
+- label: ベストシーズン
+  value: 4月から11月、乾季
+- label: 現地
+  value: 無人島、買える物はなし
+related:
+- destinations/iles-de-madagascar
+- destinations/anakao
+- destinations/tulear-ifaty
+- destinations/tsimanampetsotsa
+faq:
+- q: ノシ・サトラナへはどう行きますか？
+  a: アナカオから、ホテルか村の船頭の船で。出発前に料金と帰りの時間を決めましょう。
+- q: ダイビングはできますか？
+  a: はい。アナカオのダイビングセンターがツアーを行っており、海が穏やかなら浜からのシュノーケリングも簡単です。
+- q: ノシ・サトラナとノシ・ヴェ、どちらがいいですか？
+  a: ノシ・ヴェは近く、鳥で知られています。ノシ・サトラナは遠く、より野生的で人も少ないです。アナカオに2日あれば両方行きましょう。
+sources:
+- name: MadaCamp：ノシ・サトラナ（英語）
+  url: https://madacamp.com/Nosy_Satrana
+- name: Ndao i Travel：ノシ・サトラナ（英語）
+  url: https://ndaoitravel.com/madagascar/en/excursions/nosy-satrana-eng/

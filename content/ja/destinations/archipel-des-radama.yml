@@ -1,0 +1,63 @@
+template: destination
+name: ラダマ諸島
+title: ラダマ諸島：ノシ・ベ南の無人島とダイビング | MadaTrust
+description: ラダマ諸島の実用ガイド：サハマラザ・ラダマ諸島国立公園の野生の島々、無人の浜、サンゴ、イルカ、ノシ・ベからのカタマランクルーズ。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北西部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: ラダマ諸島を最適な価格で
+verdict: ノシ・ベの南、モザンビーク海峡にある島々で、国王ラダマ1世にちなんで名付けられました。主な島はノシ・カラカジョロ、ノシ・ベラフィア、ノシ・アンタニ・モラ、ノシ・ヴァリハです。群島はユネスコの生物圏保護区、サハマラザ・ラダマ諸島国立公園の一部です。無人の浜辺、森、豊かなサンゴ礁、イルカ。訪れる人の少ない場所で、主にノシ・ベからのカタマランクルーズやダイビング船で向かいます。
+likes:
+- 無人の浜辺ととても澄んだ海
+- 健全なサンゴ礁でのダイビング
+dislikes:
+- 数日間のクルーズでしか行けない
+- 島で買える物はない
+sights:
+- name: ノシ・カラカジョロ
+  text: ラダマ諸島の最北の島。植物に覆われ、長い浜辺に縁取られています。
+  must: true
+- name: サンゴ礁とダイビング
+  text: 島の周りにサンゴ、礁の魚、エイ、時にはイルカ。
+- name: ほかの島々
+  text: ノシ・ベラフィア、ノシ・アンタニ・モラ、本土に最も近いノシ・ヴァリハ。
+tips:
+- kind: bonplan
+  text: 5日以上のクルーズを選び、ラダマ、ノシ・イランジャ、ダイビングを組み合わせましょう。
+- kind: avoid
+  text: 水と日焼け止めなしで出かけること。島には何もありません。
+getting_there:
+- how: ノシ・ベから
+  text: カタマランかダイビング船で、数日間のクルーズ。
+- how: 公園
+  text: マダガスカル国立公園局が管理するサハマラザ・ラダマ諸島国立公園。
+facts:
+- label: 日数
+  value: ノシ・ベから4から7日のクルーズ
+- label: ベストシーズン
+  value: 4月から11月、海が穏やか
+- label: 指定
+  value: 国立公園、ユネスコ生物圏保護区
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/nosy-iranja
+- destinations/nosy-mitsio
+faq:
+- q: ラダマ諸島へはどう行きますか？
+  a: ノシ・ベからカタマランクルーズかダイビング船で。定期便はありません。
+- q: どれくらい時間が必要ですか？
+  a: 最低4日のクルーズ。多くのツアーがラダマ、ノシ・イランジャなどを組み合わせます。
+- q: ダイビングはできますか？
+  a: はい。ノシ・ベのダイビング船がサンゴ礁や魚、時にはイルカを目当てに訪れます。
+sources:
+- name: Routard：ラダマ諸島（フランス語）
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: Il Turista：ラダマ諸島（イタリア語）
+  url: https://www.ilturista.info/guide/isole-radama-madagascar-immersioni-incontaminato-arcipelago/

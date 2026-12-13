@@ -1,0 +1,63 @@
+template: destination
+name: ノシ・ファリ
+title: ノシ・ファリ：ノシ・ベ近くのサカラヴァの聖なる島 | MadaTrust
+description: ノシ・ファリの実用ガイド：サカラヴァの祖先が眠るノシ・ベ東の聖なる島、村、浜辺、守るべき決まり、船でのアクセス。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: ノシ・ファリを最適な価格で
+verdict: ノシ・ベの東、アンバンジャの海岸に面した静かな島です。サカラヴァの祖先が埋葬されているため、住民はこの島を聖地としています。地元の人と一緒に訪れ、島や村、習慣を案内してもらいます。大きなホテルも人混みもなく、浜辺、徒歩や自転車での散策、村人との釣りが楽しめます。8月から10月には沖にクジラが見られることもあります。ノシ・ベ周辺の別の顔を知りたい人のための外出です。
+likes:
+- 村の静けさともてなし
+- まだ観光化されていない島
+dislikes:
+- 知って守るべき聖なる決まり
+- 宿も設備も少ない
+sights:
+- name: 聖なる場所
+  text: サカラヴァの祖先の墓。村のガイドと一緒にのみ訪問できます。
+  must: true
+- name: 村と浜辺
+  text: 漁村と静かな浜辺の間を徒歩や自転車で。
+- name: 海
+  text: 村人との釣り、8月から10月は沖にクジラ。
+tips:
+- kind: bonplan
+  text: 住民に同行してもらいましょう。禁忌を説明し、扉を開いてくれます。
+- kind: avoid
+  text: 許可なく墓を撮影したり近づいたりすること。
+getting_there:
+- how: ノシ・ベから
+  text: 業者か船頭の船で東へ。
+- how: アンキフィから
+  text: ノシ・ベの対岸の海岸から船で。
+facts:
+- label: 所要時間
+  value: 日帰り、または民家に1泊
+- label: ベストシーズン
+  value: 4月から11月。クジラは8月から10月
+- label: 敬意
+  value: 聖地。撮影前に確認を
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/ambanja
+- destinations/nosy-komba
+faq:
+- q: なぜノシ・ファリは聖なる島なのですか？
+  a: サカラヴァの祖先が埋葬されているからです。墓の近くでは決まりがあり、ガイドが説明します。
+- q: どうやって行きますか？
+  a: ノシ・ベか海岸のアンキフィから船で。ノシ・ベの業者が日帰りツアーに含めることもできます。
+- q: 現地で何をしますか？
+  a: 村を散策し、泳ぎ、住民と釣りをし、季節には沖のクジラを見ます。
+sources:
+- name: Nosy Be Tourisme：聖なる島ノシ・ファリ（英語）
+  url: https://nosybe-tourisme.com/en/discover/the-neighbouring-islands/nosy-faly/
+- name: Culture Trip：ノシ・ベ周辺の島々（英語）
+  url: https://theculturetrip.com/articles/guide-to-the-islands-around-nosy-be-madagascar

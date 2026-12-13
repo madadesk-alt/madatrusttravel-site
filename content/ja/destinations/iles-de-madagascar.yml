@@ -39,12 +39,27 @@ groups:
   - page: destinations/nosy-lonjo
     name: ノシ・ロンジョ（シュガーローフ）
     text: ディエゴ湾の中央の聖なる円錐。海岸から眺めます。
+  - page: destinations/nosy-faly
+    name: ノシ・ファリ
+    text: ノシ・ベの東、サカラヴァの聖なる島。
+  - page: destinations/nosy-ankao
+    name: ノシ・アンカオ
+    text: 北東沖のプライベートアイランド。海洋保護区とウミガメ。
 - name: 北西部
   text: 訪れる人の少ない海岸。歴史と海を求めて、定番ルートを離れて。
   places:
   - page: destinations/nosy-lava
     name: ノシ・ラヴァ
     text: アナララヴァ沖の旧監獄島。刑務所の廃墟と灯台。
+  - page: destinations/archipel-des-radama
+    name: ラダマ諸島
+    text: ノシ・ベ南の無人島とサンゴ礁。クルーズで。
+- name: 西部
+  text: 西海岸沖の孤立した島々。探検に出る覚悟のある旅行者向け。
+  places:
+  - page: destinations/iles-barren
+    name: バレン諸島
+    text: マインティラノ沖、ヴェズの漁師の孤立した群島。
 - name: 東部：サント・マリー島とアントンジル湾
   text: 緑豊かで湿潤な島、ラグーン、7月から9月のザトウクジラ。
   places:
@@ -60,9 +75,15 @@ groups:
   - page: destinations/ile-aux-prunes
     name: プルーン島（ノシ・アラナナ）
     text: タマタブ沖の小さな森の島。巨大な灯台とオオコウモリ。
+  - page: destinations/nosy-antafana
+    name: ノシ・アンタファナ
+    text: マナナラ北、サハソア沖の国内初の海洋公園。
 - name: 南西部
   text: トゥリアール沖のモザンビーク海峡、砂の小島と海鳥。
   places:
   - page: destinations/anakao
     name: アナカオとノシ・ヴェ
     text: トゥリアールの南、ヴェズ族の村とノシ・ヴェ島。
+  - page: destinations/nosy-satrana
+    name: ノシ・サトラナ
+    text: アナカオ南の無人の小島。ターコイズのラグーンとシュノーケリング。

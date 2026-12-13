@@ -1,0 +1,63 @@
+template: destination
+name: バレン諸島
+title: バレン諸島：マインティラノ沖、ヴェズの漁師たちの群島 | MadaTrust
+description: バレン諸島の実用ガイド：マインティラノ近くの西海岸沖の孤立した群島、ヴェズの漁師、地域住民が管理する海域、ラムサール条約登録地。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 西部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: マダガスカル西部を最適な価格で
+verdict: 西海岸沖、マインティラノに近いメラキ地方に、約40キロにわたって点在する9つの島と砂州の群島です。かつては慣習で居住が禁じられていました。今では南部から来た何千人ものヴェズの漁師が、ヤシの葉と防水シートの野営地で一年の大半を過ごしています。2017年からラムサール条約登録地で、地域住民がNGOブルー・ベンチャーズと広い海域を管理しています。組織的な観光はなく、帆船や専門業者と行く探検向けの目的地です。
+likes:
+- どこからも遠いサンゴ礁と砂州
+- ヴェズの漁師の暮らし
+dislikes:
+- 観光施設が一切ない
+- 長く複雑なアクセス
+sights:
+- name: 島と砂州
+  text: モザンビーク海峡に浮かぶ、砂とサンゴの低い9つの島。
+  must: true
+- name: ヴェズの野営地
+  text: 海で暮らし、魚を天日で干す季節の漁村。
+- name: サンゴ礁
+  text: 調査ダイバーとして訓練を受けた漁師自身が見守るサンゴ礁。
+tips:
+- kind: bonplan
+  text: 地域と住民をよく知る業者か帆船で行きましょう。
+- kind: avoid
+  text: 予告なく野営地に現れること、保護種を買うこと。
+getting_there:
+- how: マインティラノから
+  text: 風次第で数時間の船旅。現地か業者を通して手配。
+- how: マインティラノへ
+  text: 飛行機、または内陸からの長い未舗装路で。
+facts:
+- label: 日数
+  value: 数日間の探検
+- label: ベストシーズン
+  value: 4月から11月、乾季
+- label: 指定
+  value: ラムサール条約登録地、住民管理の海域
+related:
+- destinations/iles-de-madagascar
+- destinations/tsingy-de-bemaraha
+- destinations/morondava
+- destinations/mahajanga
+faq:
+- q: 観光客も訪れられますか？
+  a: 可能ですが、何も組織されていません。マインティラノからの船か帆船、そして住民との連絡が必要です。
+- q: 島には誰が住んでいますか？
+  a: マダガスカル南西部から来たヴェズの漁師で、年に最長10か月滞在します。
+- q: 島は保護されていますか？
+  a: はい。2017年からラムサール条約登録地で、ブルー・ベンチャーズと地域管理の海域が整備されつつあります。
+sources:
+- name: Wikipedia：Barren Isles（英語）
+  url: https://en.wikipedia.org/wiki/Barren_Isles
+- name: NPR：バレン諸島のヴェズの漁師（英語）
+  url: https://www.npr.org/sections/goats-and-soda/2024/12/26/g-s1-36633/fish-sea-madagascar-climate-change-diving

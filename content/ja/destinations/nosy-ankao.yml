@@ -1,0 +1,63 @@
+template: destination
+name: ノシ・アンカオ
+title: ノシ・アンカオ：マダガスカル北東部のプライベートアイランド | MadaTrust
+description: ノシ・アンカオの実用ガイド：北東海岸沖のプライベートアイランド、ロキ・マナンバト海洋保護区、ウミガメ、ヘリコプターでのアクセス、ミアヴァナ・ロッジ滞在。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 北部
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: マダガスカル北東部を最適な価格で
+verdict: 北東海岸の沖約3.5キロ、ディエゴ・スアレスとヴォエマールの間にある、数平方キロのプライベートアイランドです。サンゴ礁に守られた5つの島からなる小さな群島で最大の島で、約1万5000ヘクタールの海洋保護区の中心にあります。一般の訪問者としては行けません。島に滞在できるのは、ディエゴからヘリコプターで向かう高級ロッジ、ミアヴァナの宿泊客だけです。浜辺、手つかずのサンゴ礁でのシュノーケリング、キツネザルのいる森、産卵に上陸するウミガメ。非常に高価な、特別な滞在のための場所です。
+likes:
+- 島を囲む手つかずのサンゴ礁
+- 浜辺で産卵するウミガメ
+dislikes:
+- ロッジの宿泊客しか行けない
+- 1泊数千ユーロの予算
+sights:
+- name: サンゴ礁と浜辺
+  text: 島の周りで、良好な状態のサンゴ礁でシュノーケリングやダイビング。
+  must: true
+- name: ウミガメ
+  text: 4種のウミガメが群島に訪れ、季節には浜辺で産卵します。
+- name: 周辺の小島
+  text: アジサシが営巣し、ピクニックが行われる無人の小島。
+tips:
+- kind: bonplan
+  text: 向かいの海岸のダライナ保護区と組み合わせ、キンイロシファカを見ましょう。
+- kind: avoid
+  text: 日帰りを期待すること。島はプライベートです。
+getting_there:
+- how: ディエゴ・スアレスから
+  text: ロッジが手配するヘリコプターで。
+- how: 地域
+  text: 北東海岸、ダライナとロキ・マナンバト保護区の沖。
+facts:
+- label: 日数
+  value: ロッジに3から5泊
+- label: ベストシーズン
+  value: 4月から11月、乾季
+- label: アクセス
+  value: プライベートアイランド、ロッジ宿泊客のみ
+related:
+- destinations/iles-de-madagascar
+- destinations/daraina
+- destinations/diego-suarez
+- destinations/sambava
+faq:
+- q: ロッジに泊まらずに訪れられますか？
+  a: いいえ。島はプライベートで、ミアヴァナの宿泊客専用です。ツアーも公共の船もありません。
+- q: どうやって行きますか？
+  a: ディエゴ・スアレスからヘリコプターで。予約時にロッジが送迎を手配します。
+- q: ウミガメはいつ見られますか？
+  a: ロッジによると、産卵と孵化は主に12月から4月です。アジサシは6月から8月に近くの小島で営巣します。
+sources:
+- name: Timbuktu Travel：ノシ・アンカオとミアヴァナ（英語）
+  url: https://timbuktutravel.com/lodge/miavana-by-time-tide
+- name: Go2Africa：Time + Tide Miavana（英語）
+  url: https://www.go2africa.com/accommodation/miavana-island-sanctuary
