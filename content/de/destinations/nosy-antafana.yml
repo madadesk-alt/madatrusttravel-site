@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Antafana
+title: 'Nosy Antafana: Madagaskars erster Meerespark, bei Mananara | MadaTrust'
+description: 'Praktischer Reiseführer Nosy Antafana: drei Inseln im Nationalpark Mananara-Nord, erstes Meeresschutzgebiet des Landes, Riffe, Flughunde, Seevögel, Anreise ab Sahasoa.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Osten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Mananara und Nosy Antafana zum besten Preis
+verdict: Drei kleine Inseln etwa 2,5 km vor der Küste, gegenüber dem Dorf Sahasoa nördlich von Mananara an der Ostküste. Sie bilden den Meeresteil des Nationalparks Mananara-Nord, des ersten Meeresschutzgebiets Madagaskars. Man kommt zum Schnorcheln an bekannten Riffen, für Strände, Mangroven und Küstenwald, in dem Seevögel und Flughunde nisten. Der Ausflug findet bei ruhiger See statt, von Oktober bis April, nach einem Halt im Parkbüro. Ein Ziel abseits der üblichen Routen, für Reisende, die den Nordosten auf der Straße erkunden.
+likes:
+- Einige der schönsten Riffe der Ostküste
+- Ein Park fast ohne Besucher
+dislikes:
+- Eine Region mit langer Anreise
+- Bootsausflüge nur bei ruhiger See
+sights:
+- name: Die Riffe
+  text: Schnorcheln im Meerespark, über Korallen und zwischen Rifffischen.
+  must: true
+- name: Die Inseln
+  text: Nosy Antafana, die größte, mit einer Süßwasserquelle, und Nosy Rangontsy, voller Legenden.
+- name: Vögel und Flughunde
+  text: Seevögel und Flughunde nisten im Wald der Inseln.
+tips:
+- kind: bonplan
+  text: Gehen Sie im Parkbüro in Mananara oder Sahasoa vorbei, für Genehmigung und Boot.
+- kind: avoid
+  text: Den Bootsausflug von Mai bis September planen, wenn die See oft rau ist.
+getting_there:
+- how: Ab Sahasoa
+  text: per Boot, etwa 2,5 km bis zu den Inseln.
+- how: Nach Mananara
+  text: über die lange, schwierige Nordoststraße ab Tamatave oder per Flugzeug je nach Flugplan.
+facts:
+- label: Wie lange
+  value: Ein Tag ab Sahasoa
+- label: Beste Reisezeit
+  value: Oktober bis April, ruhige See
+- label: Status
+  value: Nationalpark, erster Meerespark des Landes
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-mangabe
+- destinations/sainte-marie
+- destinations/tamatave
+faq:
+- q: Braucht man eine Genehmigung?
+  a: Ja. Nosy Antafana gehört zum Nationalpark Mananara-Nord. Gehen Sie vor dem Ausflug ins Parkbüro.
+- q: Wann sollte man fahren?
+  a: Von Oktober bis April, wenn die See für Überfahrt und Schnorcheln ruhiger ist.
+- q: Wo übernachtet man?
+  a: In Sahasoa oder Mananara. Auf den Inseln gibt es keine Unterkunft.
+sources:
+- name: 'MadaCamp: Nationalpark Mananara-Nord (englisch)'
+  url: https://www.madacamp.com/Mananara_Nord_National_Park
+- name: 'Madagascar National Parks: Rundgang Nosy Antafana (französisch)'
+  url: https://www.parcs-madagascar.com/parcs/pdf/mananara-nord/parc-national-mananara-nord-circuit-nosy-antafana.pdf

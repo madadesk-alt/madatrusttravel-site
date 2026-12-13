@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Ankao
+title: 'Nosy Ankao: die Privatinsel im Nordosten Madagaskars | MadaTrust'
+description: 'Praktischer Reiseführer Nosy Ankao: Privatinsel vor der Nordostküste, Meeresschutzgebiet Loky-Manambato, Schildkröten, Anreise per Hubschrauber, Aufenthalt in der Miavana Lodge.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Den Nordosten Madagaskars zum besten Preis
+verdict: 'Eine wenige Quadratkilometer große Privatinsel etwa 3,5 km vor der Nordostküste, zwischen Diego-Suarez und Vohémar. Sie ist die größte von fünf Inseln eines kleinen, riffgeschützten Archipels mitten in einem Meeresschutzgebiet von rund 15 000 Hektar. Als einfacher Besucher kommt man nicht nach Nosy Ankao: die Insel empfängt nur Gäste der Luxuslodge Miavana, die man per Hubschrauber ab Diego erreicht. Vor Ort: Strände, Schnorcheln an einem intakten Riff, Wald mit Lemuren und Schildkröten, die zur Eiablage an Land kommen. Eine sehr teure Adresse für einen außergewöhnlichen Aufenthalt.'
+likes:
+- Ein intaktes Riff rund um die Insel
+- Schildkröten bei der Eiablage
+dislikes:
+- Nur für Gäste der Lodge
+- Ein Budget von mehreren tausend Euro pro Nacht
+sights:
+- name: Riff und Strände
+  text: Schnorcheln und Tauchen rund um die Insel, an einem gut erhaltenen Riff.
+  must: true
+- name: Die Schildkröten
+  text: Vier Meeresschildkrötenarten leben im Archipel und legen in der Saison an den Stränden ihre Eier ab.
+- name: Die Nachbarinseln
+  text: Menschenleere Inseln des Archipels, auf denen Seeschwalben brüten und Picknicks stattfinden.
+tips:
+- kind: bonplan
+  text: Kombinieren Sie mit dem Reservat Daraina an der gegenüberliegenden Küste, um den Goldkronensifaka zu sehen.
+- kind: avoid
+  text: 'Auf einen Tagesausflug hoffen: die Insel ist privat.'
+getting_there:
+- how: Ab Diego-Suarez
+  text: per Hubschrauber, organisiert von der Lodge.
+- how: Gegend
+  text: Nordostküste, vor Daraina und dem Schutzgebiet Loky-Manambato.
+facts:
+- label: Wie viele Tage
+  value: 3 bis 5 Nächte in der Lodge
+- label: Beste Reisezeit
+  value: April bis November, Trockenzeit
+- label: Zugang
+  value: Privatinsel, nur für Lodgegäste
+related:
+- destinations/iles-de-madagascar
+- destinations/daraina
+- destinations/diego-suarez
+- destinations/sambava
+faq:
+- q: Kann man Nosy Ankao ohne Übernachtung besuchen?
+  a: Nein. Die Insel ist privat und den Gästen von Miavana vorbehalten. Es gibt keine Ausflüge und keine öffentlichen Boote.
+- q: Wie kommt man hin?
+  a: Per Hubschrauber ab Diego-Suarez, ein Transfer, den die Lodge bei der Buchung organisiert.
+- q: Wann sieht man Schildkröten?
+  a: Laut Lodge finden Eiablage und Schlupf vor allem von Dezember bis April statt. Seeschwalben brüten von Juni bis August auf einer Nachbarinsel.
+sources:
+- name: 'Timbuktu Travel: Nosy Ankao und Miavana (englisch)'
+  url: https://timbuktutravel.com/lodge/miavana-by-time-tide
+- name: 'Go2Africa: Time + Tide Miavana (englisch)'
+  url: https://www.go2africa.com/accommodation/miavana-island-sanctuary

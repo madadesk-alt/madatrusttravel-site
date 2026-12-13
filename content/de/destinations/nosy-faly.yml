@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Faly
+title: 'Nosy Faly: die heilige Insel der Sakalava bei Nosy Be | MadaTrust'
+description: 'Praktischer Reiseführer Nosy Faly: heilige Insel östlich von Nosy Be, wo Sakalava-Ahnen ruhen, Dörfer, Strände, Regeln, Anreise per Boot.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Nosy Faly zum besten Preis
+verdict: 'Eine ruhige Insel östlich von Nosy Be, gegenüber der Küste von Ambanja. Die Bewohner halten sie für heilig, weil dort Ahnen der Sakalava begraben sind. Man besucht sie mit Einheimischen, die die Insel, ihre Dörfer und Bräuche zeigen. Keine großen Hotels, keine Menschenmassen: Strände, Spaziergänge oder Radtouren, Fischen mit den Dorfbewohnern. Von August bis Oktober sieht man vor der Küste mitunter Wale. Ein Ausflug für alle, die eine andere Seite der Region Nosy Be kennenlernen wollen.'
+likes:
+- Die Ruhe und Gastfreundschaft der Dörfer
+- Eine noch wenig touristische Insel
+dislikes:
+- Heilige Regeln, die man kennen und achten muss
+- Wenige Unterkünfte und kaum Infrastruktur
+sights:
+- name: Die heiligen Stätten
+  text: Gräber von Sakalava-Ahnen, nur mit einem Führer aus dem Dorf zu besuchen.
+  must: true
+- name: Dörfer und Strände
+  text: Zu Fuß oder mit dem Rad zwischen Fischerdörfern und ruhigen Stränden.
+- name: Das Meer
+  text: Fischen mit den Bewohnern und von August bis Oktober Wale vor der Küste.
+tips:
+- kind: bonplan
+  text: 'Lassen Sie sich von einem Einheimischen begleiten: er erklärt die Tabus und öffnet Türen.'
+- kind: avoid
+  text: Gräber ohne Erlaubnis fotografieren oder sich ihnen nähern.
+getting_there:
+- how: Ab Nosy Be
+  text: per Boot nach Osten, mit einem Anbieter oder Bootsmann.
+- how: Ab Ankify
+  text: per Boot von der Küste gegenüber Nosy Be.
+facts:
+- label: Wie lange
+  value: Ein Tag oder eine Nacht bei Einheimischen
+- label: Beste Reisezeit
+  value: April bis November; Wale August bis Oktober
+- label: Respekt
+  value: Heiliger Ort, vor dem Fotografieren fragen
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/ambanja
+- destinations/nosy-komba
+faq:
+- q: Warum ist Nosy Faly heilig?
+  a: Weil dort Ahnen der Sakalava begraben sind. In der Nähe der Gräber gelten Regeln, die der Führer erklärt.
+- q: Wie kommt man hin?
+  a: Per Boot ab Nosy Be oder ab Ankify an der Küste. Anbieter auf Nosy Be können die Insel in einen Tagesausflug einbauen.
+- q: Was kann man dort tun?
+  a: Durch die Dörfer spazieren, baden, mit Einheimischen fischen und in der Saison Wale vor der Küste sehen.
+sources:
+- name: 'Nosy Be Tourisme: Nosy Faly (englisch)'
+  url: https://nosybe-tourisme.com/en/discover/the-neighbouring-islands/nosy-faly/
+- name: 'Culture Trip: die Inseln rund um Nosy Be (englisch)'
+  url: https://theculturetrip.com/articles/guide-to-the-islands-around-nosy-be-madagascar

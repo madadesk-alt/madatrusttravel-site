@@ -39,12 +39,27 @@ groups:
   - page: destinations/nosy-lonjo
     name: Nosy Lonjo (Zuckerhut)
     text: Der heilige Kegel mitten in der Bucht von Diego, von der Küste aus zu bewundern.
+  - page: destinations/nosy-faly
+    name: Nosy Faly
+    text: Die heilige Insel der Sakalava, östlich von Nosy Be.
+  - page: destinations/nosy-ankao
+    name: Nosy Ankao
+    text: Privatinsel im Nordosten, Meeresschutzgebiet und Schildkröten.
 - name: Der Nordwesten
   text: Eine wenig besuchte Küste, für Geschichte und Meer, abseits der üblichen Routen.
   places:
   - page: destinations/nosy-lava
     name: Nosy Lava
     text: 'Ehemalige Gefängnisinsel vor Analalava: Ruinen der Strafanstalt und Leuchtturm.'
+  - page: destinations/archipel-des-radama
+    name: Radama-Archipel
+    text: Einsame Inseln und Riffe südlich von Nosy Be, per Kreuzfahrt.
+- name: Der Westen
+  text: Abgelegene Inseln vor der Westküste, für Reisende, die eine Expedition wagen.
+  places:
+  - page: destinations/iles-barren
+    name: Barren-Inseln
+    text: Abgelegenes Archipel der Vezo-Fischer vor Maintirano.
 - name: 'Der Osten: Sainte-Marie und die Bucht von Antongil'
   text: Grüne, feuchte Inseln, Lagunen und Buckelwale von Juli bis September.
   places:
@@ -60,9 +75,15 @@ groups:
   - page: destinations/ile-aux-prunes
     name: Île aux Prunes (Nosy Alanana)
     text: Kleine bewaldete Insel vor Tamatave, mit riesigem Leuchtturm und Flughunden.
+  - page: destinations/nosy-antafana
+    name: Nosy Antafana
+    text: Erster Meerespark des Landes, gegenüber Sahasoa nördlich von Mananara.
 - name: Der Südwesten
   text: Die Straße von Mosambik vor Tuléar, mit Sandinseln und Seevögeln.
   places:
   - page: destinations/anakao
     name: Anakao und Nosy Ve
     text: Vezo-Dorf und die Insel Nosy Ve, südlich von Tuléar.
+  - page: destinations/nosy-satrana
+    name: Nosy Satrana
+    text: Unbewohnte Insel südlich von Anakao, türkisfarbene Lagune und Schnorcheln.

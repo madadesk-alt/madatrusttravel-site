@@ -1,0 +1,63 @@
+template: destination
+name: Radama-Archipel
+title: 'Radama-Archipel: einsame Inseln und Tauchen südlich von Nosy Be | MadaTrust'
+description: 'Praktischer Reiseführer Radama-Archipel: wilde Inseln des Nationalparks Sahamalaza-Radama-Inseln, leere Strände, Korallen, Delfine, Katamarankreuzfahrt ab Nosy Be.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Nordwesten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Den Radama-Archipel zum besten Preis
+verdict: 'Eine Inselgruppe südlich von Nosy Be in der Straße von Mosambik, benannt nach König Radama I. Die wichtigsten Inseln sind Nosy Kalakajoro, Nosy Berafia, Nosy Antany Mora und Nosy Valiha. Das Archipel gehört zum Nationalpark Sahamalaza-Radama-Inseln, einem UNESCO-Biosphärenreservat. Leere Strände, Wald, reiche Korallenriffe und Delfine: eine wenig besuchte Ecke, die man vor allem per Katamarankreuzfahrt oder Tauchboot ab Nosy Be erreicht.'
+likes:
+- Leere Strände und sehr klares Wasser
+- Tauchen an gesunden Riffen
+dislikes:
+- Nur mit einer mehrtägigen Kreuzfahrt erreichbar
+- Nichts zu kaufen auf den Inseln
+sights:
+- name: Nosy Kalakajoro
+  text: Die nördlichste der Radama-Inseln, bewachsen und von einem langen Strand gesäumt.
+  must: true
+- name: Riffe und Tauchen
+  text: Korallen, Rifffische, Rochen und manchmal Delfine rund um die Inseln.
+- name: Die anderen Inseln
+  text: Nosy Berafia, Nosy Antany Mora und Nosy Valiha, die dem Festland am nächsten liegt.
+tips:
+- kind: bonplan
+  text: Wählen Sie eine Kreuzfahrt von 5 Tagen oder mehr, um Radama, Nosy Iranja und Tauchen zu verbinden.
+- kind: avoid
+  text: 'Ohne Wasser und Sonnenschutz aufbrechen: auf den Inseln gibt es nichts.'
+getting_there:
+- how: Ab Nosy Be
+  text: per Katamaran oder Tauchboot, auf einer mehrtägigen Kreuzfahrt.
+- how: Park
+  text: Nationalpark Sahamalaza-Radama-Inseln, verwaltet von Madagascar National Parks.
+facts:
+- label: Wie viele Tage
+  value: Kreuzfahrt von 4 bis 7 Tagen ab Nosy Be
+- label: Beste Reisezeit
+  value: April bis November, ruhigere See
+- label: Status
+  value: Nationalpark, UNESCO-Biosphärenreservat
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/nosy-iranja
+- destinations/nosy-mitsio
+faq:
+- q: Wie kommt man zu den Radama-Inseln?
+  a: Per Katamarankreuzfahrt oder Tauchboot ab Nosy Be. Es gibt keine regelmäßige Verbindung.
+- q: Wie viel Zeit braucht man?
+  a: Mindestens vier Tage Kreuzfahrt. Viele Touren verbinden Radama, Nosy Iranja und weitere Inseln.
+- q: Kann man dort tauchen?
+  a: Ja. Tauchboote ab Nosy Be fahren wegen der Riffe, Fische und manchmal Delfine dorthin.
+sources:
+- name: 'Routard: Radama-Inseln (französisch)'
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: 'Il Turista: Radama-Archipel (italienisch)'
+  url: https://www.ilturista.info/guide/isole-radama-madagascar-immersioni-incontaminato-arcipelago/

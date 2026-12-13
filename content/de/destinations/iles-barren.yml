@@ -1,0 +1,63 @@
+template: destination
+name: Barren-Inseln
+title: 'Barren-Inseln: das Archipel der Vezo-Fischer vor Maintirano | MadaTrust'
+description: 'Praktischer Reiseführer Barren-Inseln: abgelegenes Archipel vor der Westküste bei Maintirano, Vezo-Fischer, gemeinschaftlich verwaltetes Meeresgebiet, Ramsar-Gebiet.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Westen
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Westmadagaskar zum besten Preis
+verdict: 'Ein Archipel aus neun Inseln und Sandbänken, verstreut über rund vierzig Kilometer vor der Westküste, in der Region Melaky bei Maintirano. Früher verbot der Brauch, dort zu wohnen. Heute verbringen Tausende Vezo-Fischer aus dem Süden einen Großteil des Jahres dort, in Lagern aus Palmblättern und Planen. Das Archipel ist seit 2017 Ramsar-Gebiet, und die Gemeinschaften verwalten mit der NGO Blue Ventures ein großes Meeresgebiet. Organisierten Tourismus gibt es nicht: ein Ziel für Expeditionen, per Segelboot oder mit einem spezialisierten Anbieter.'
+likes:
+- Riffe und Sandbänke fernab von allem
+- Das Leben der Vezo-Fischer
+dislikes:
+- Keine touristische Infrastruktur
+- Lange und schwierige Anreise
+sights:
+- name: Inseln und Sandbänke
+  text: Neun flache Inseln aus Sand und Korallen in der Straße von Mosambik.
+  must: true
+- name: Die Vezo-Lager
+  text: Saisonale Fischerdörfer, die vom Meer leben und Fisch in der Sonne trocknen.
+- name: Die Riffe
+  text: Riffe, die von den Fischern selbst überwacht werden, ausgebildet als Monitoring-Taucher.
+tips:
+- kind: bonplan
+  text: Reisen Sie mit einem Anbieter oder Segelboot, das Gegend und Gemeinschaften kennt.
+- kind: avoid
+  text: Unangemeldet in den Lagern auftauchen oder geschützte Arten kaufen.
+getting_there:
+- how: Ab Maintirano
+  text: per Boot, mehrere Stunden je nach Wind; vor Ort oder über einen Anbieter organisieren.
+- how: Nach Maintirano
+  text: per Flugzeug oder über eine lange Piste aus dem Landesinneren.
+facts:
+- label: Wie viele Tage
+  value: Expedition über mehrere Tage
+- label: Beste Reisezeit
+  value: April bis November, Trockenzeit
+- label: Status
+  value: Ramsar-Gebiet, gemeinschaftlich verwaltetes Meeresgebiet
+related:
+- destinations/iles-de-madagascar
+- destinations/tsingy-de-bemaraha
+- destinations/morondava
+- destinations/mahajanga
+faq:
+- q: Kann man die Barren-Inseln als Tourist besuchen?
+  a: Das ist möglich, aber nichts ist organisiert. Man braucht ein Boot ab Maintirano oder ein Segelboot und Kontakt zu den Gemeinschaften.
+- q: Wer lebt auf den Inseln?
+  a: Vezo-Fischer aus dem Südwesten Madagaskars, die bis zu zehn Monate im Jahr bleiben.
+- q: Sind die Inseln geschützt?
+  a: Ja. Das Archipel ist seit 2017 Ramsar-Gebiet, und mit Blue Ventures entsteht ein lokal verwaltetes Meeresgebiet.
+sources:
+- name: 'Wikipedia: Barren Isles (englisch)'
+  url: https://en.wikipedia.org/wiki/Barren_Isles
+- name: 'NPR: die Vezo-Fischer der Barren-Inseln (englisch)'
+  url: https://www.npr.org/sections/goats-and-soda/2024/12/26/g-s1-36633/fish-sea-madagascar-climate-change-diving
