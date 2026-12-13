@@ -1,0 +1,65 @@
+template: destination
+name: Nosy Lonjo (Pan de Azúcar)
+title: 'Nosy Lonjo, el Pan de Azúcar de Diego-Suarez: el islote sagrado | MadaTrust'
+description: 'Guía práctica de Nosy Lonjo: el islote cónico en medio de la bahía de Diego-Suarez, lugar sagrado donde nadie desembarca, y los mejores miradores en la carretera de Ramena.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Diego-Suarez y su bahía al mejor precio
+verdict: 'Un islote volcánico en forma de cono, de unos 120 metros de altura, en medio de la bahía de los Franceses, en Diego-Suarez. Cubierto de verde, es el emblema de la ciudad y aparece en el billete de 100 ariarys. Sobre todo es un lugar sagrado para los sakalava del norte y los antakarana: nadie desembarca en la isla y ningún barco lleva visitantes. Se contempla desde la costa, sobre todo desde la carretera de Ramena, o desde lo alto de la montaña de los Franceses. Figura en la lista indicativa de Madagascar para el patrimonio mundial.'
+likes:
+- El cono en medio de la bahía
+- Las vistas al atardecer desde la carretera de Ramena
+dislikes:
+- 'No se puede ir: se ve de lejos'
+- Pocos lugares para parar en la carretera
+sights:
+- name: El Pan de Azúcar desde la costa
+  text: El cono verde en el agua, a diez minutos de la ciudad por la carretera de Ramena.
+  must: true
+- name: La bahía de Diego-Suarez
+  text: Una enorme rada cerrada, que se ve entera desde la montaña de los Franceses.
+- name: Un lugar sagrado
+  text: Un santuario de los sakalava del norte y los antakarana, donde se celebran ceremonias tradicionales.
+tips:
+- kind: bonplan
+  text: 'Suba a la montaña de los Franceses al final del día: la bahía y el Pan de Azúcar quedan iluminados.'
+- kind: avoid
+  text: 'Buscar un barco para desembarcar en el islote: la tradición lo prohíbe y está mal visto.'
+getting_there:
+- how: Desde Diego-Suarez
+  text: unos 10 minutos en coche o taxi por la carretera de Ramena hasta los primeros miradores.
+- how: En barco
+  text: las salidas por la bahía pasan por delante, sin atracar.
+facts:
+- label: Cuánto tiempo
+  value: Una parada de una hora, combinada con Ramena
+- label: Mejor época
+  value: De abril a noviembre, estación seca
+- label: Acceso
+  value: Prohibido desembarcar (lugar sagrado)
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/nosy-hara
+- destinations/montagne-d-ambre
+faq:
+- q: ¿Se puede subir a Nosy Lonjo?
+  a: No. El islote es sagrado para la población local y es fady pisarlo. Ningún barco ofrece desembarcar. Se admira desde la costa o desde un barco que pasa a lo lejos.
+- q: ¿Dónde está la mejor vista?
+  a: En la carretera de Ramena, a unos diez minutos de la ciudad, y en la montaña de los Franceses, que domina toda la bahía. Por la mañana y al final de la tarde la luz es más suave.
+- q: ¿Por qué se llama Pan de Azúcar?
+  a: Por su forma cónica, que recuerda al famoso Pan de Azúcar de la bahía de Río de Janeiro.
+- q: ¿Cuánto tiempo hay que prever?
+  a: Basta una parada de una hora para fotos. La mayoría de viajeros lo ve de camino a la playa de Ramena o al mar Esmeralda.
+sources:
+- name: 'Lonely Planet: Nosy Lonja (inglés)'
+  url: https://www.lonelyplanet.com/points-of-interest/nosy-lonja/1616741
+- name: 'MadaCamp: Nosy Lonja, lugar fady (inglés)'
+  url: https://madacamp.com/Nosy_Lonja
