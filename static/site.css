@@ -374,3 +374,16 @@ html:lang(zh) h1, html:lang(zh) h2, html:lang(ar) h1, html:lang(ar) h2 { line-he
 .topbar-right { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
 .topbar-pro { background: var(--laterite); color: #fff; text-decoration: none; border-radius: 999px; padding: 2px 12px; font-weight: 700; white-space: nowrap; }
 .topbar-pro:hover { background: var(--laterite-dark); color: #fff; }
+/* Page « Les îles de Madagascar » */
+.isles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 22px 28px; }
+.isle { display: flex; gap: 8px 18px; align-items: flex-start; padding: 6px 0 14px; border-bottom: 1px solid rgba(43,58,48,.14); }
+.isle-gal .gal { margin: 12px 10px 12px 14px; }
+.isle-photo { position: relative; flex: 0 0 240px; display: block; width: 240px; height: 180px; overflow: hidden; border-radius: 4px; margin: 12px 10px 12px 14px; }
+.isle-photo img { width: 100%; height: 100%; object-fit: cover; }
+.isle-body { flex: 1 1 auto; min-width: 0; }
+.isle-body h3 { margin: 10px 0 6px; font-size: 1.2rem; }
+.isle-body h3 a { color: inherit; text-decoration: none; }
+.isle-body p { margin: 0 0 8px; }
+.isle-links a { font-weight: 600; }
+.islands-cta { margin: 14px 0 0; }
+@media (max-width: 640px) { .isle { flex-direction: column; } .isle-gal .gal, .isle-photo { margin-left: 8px; } }
