@@ -1,0 +1,67 @@
+template: destination
+name: 纳特岛
+title: 纳特岛（诺西纳托）：圣玛丽岛南端的无车小岛 | MadaTrust
+description: 纳特岛实用指南：圣玛丽岛以南的无车小岛，独木舟摆渡，步行环岛，海滩，泻湖和鲸鱼。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 东部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 纳特岛最优价格
+verdict: 圣玛丽岛南端一座3平方公里的小岛，隔着一条水道，坐独木舟几分钟就到。岛上没有汽车，沙路穿过椰林、村庄和海滩。步行两三个小时可以环岛一圈，途中在泻湖里游泳。住宿是水边的小木屋。7月至9月，座头鲸就在不远的海上经过。
+likes:
+- 没有汽车的宁静
+- 涨潮时非常清澈的泻湖
+dislikes:
+- 晚上没什么活动
+- 有些季节海滩会有海藻
+sights:
+- name: 步行环岛
+  text: 一条小路几乎环绕全岛，经过海滩、村庄和椰林。
+  must: true
+- name: 海滩和泻湖
+  text: 在珊瑚礁保护下温暖平静的海水中游泳和浮潜。
+- name: 独木舟摆渡
+  text: 从机场附近的圣玛丽岛南端坐独木舟几分钟。
+- name: 村庄生活
+  text: 木屋、沙滩上的独木舟和树上的狐猴。
+tips:
+- kind: bonplan
+  text: 至少在岛上住一晚：一日游的游客走后，气氛完全不同。
+- kind: avoid
+  text: 水道风浪大时坐超载的独木舟，或夜间渡海。
+getting_there:
+- how: 从圣玛丽岛
+  text: 乘出租车或嘟嘟车到机场附近的南端，再坐5至10分钟独木舟。
+- how: 前往圣玛丽岛
+  text: 从塔那那利佛或塔马塔夫乘飞机，或从索阿尼耶拉纳-伊沃恩戈坐船。
+facts:
+- label: 几天
+  value: 1至3晚
+- label: 最佳季节
+  value: 9月至12月；鲸鱼7月至9月
+- label: 岛上出行
+  value: 步行，没有汽车
+related:
+- destinations/iles-de-madagascar
+- destinations/sainte-marie
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+faq:
+- q: 独木舟摆渡多少钱？
+  a: 几分钟的摆渡每人几千阿里亚里。价格因船夫和行李而异，上船前先问清楚。
+- q: 可以一日游吗？
+  a: 可以，从圣玛丽岛出发。但住一晚很值得：岛会变得很安静，水道上的日落很美。
+- q: 环岛要多久？
+  a: 不紧不慢两三个小时，加上游泳的时间。早点出发避开炎热，记得带水。
+- q: 在岛上能看到鲸鱼吗？
+  a: 7月至9月有时能从海滩上看到。想近距离看，可从圣玛丽岛跟靠谱的运营商出海。
+sources:
+- name: FairMoove：纳特岛（法文）
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/sainte-marie-plages/ile-aux-nattes
+- name: Wandering Wheatleys：纳特岛旅行指南（英文）
+  url: https://wanderingwheatleys.com/travel-guide-ile-aux-nattes-madagascar/

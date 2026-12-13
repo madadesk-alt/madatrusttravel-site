@@ -1,0 +1,67 @@
+template: destination
+name: 诺西曼加贝
+title: 诺西曼加贝：安通吉尔湾的指猴岛 | MadaTrust
+description: 诺西曼加贝实用指南：马鲁安采特拉对面的热带雨林岛，指猴，叶尾壁虎，海滩营地，许可证和船。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 东部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 诺西曼加贝最优价格
+verdict: 安通吉尔湾里一座520公顷、被热带雨林覆盖的岛，从马鲁安采特拉坐船很快就到。20世纪60年代，人们以为指猴快要灭绝，把它们放到这座岛上，岛也成了马苏阿拉国家公园的一部分保护区。白天在巨树间徒步，看叶尾壁虎和颜色鲜艳的小青蛙；夜里跟向导寻找指猴。海滩边有一个设施齐全的营地。至少住一晚：天黑后这座岛最精彩。
+likes:
+- 一直延伸到海滩的森林
+- 夜游和看到指猴的机会
+dislikes:
+- 几乎全年多雨
+- 必须经马鲁安采特拉，坐飞机前往
+sights:
+- name: 森林和步道
+  text: 有标识的步道通往雨林深处，可见狐猴、壁虎和变色龙。
+  must: true
+- name: 夜里的指猴
+  text: 马达加斯加最奇特的狐猴，天黑后跟向导寻找。
+- name: 森林里的小动物
+  text: 叶尾壁虎、绿曼蛙、蚺和小型变色龙。
+- name: 海滩和海湾
+  text: 营地就在水边，7月至9月鲸鱼会穿过海湾。
+tips:
+- kind: bonplan
+  text: 一到马鲁安采特拉，就去公园办公室办许可证、订船。
+- kind: avoid
+  text: 不带头灯、雨具和防水袋就来。
+getting_there:
+- how: 从马鲁安采特拉
+  text: 乘船30至45分钟。许可证在镇上的MNP办公室办理。
+- how: 前往马鲁安采特拉
+  text: 从塔那那利佛乘飞机；从塔马塔夫走公路或坐船时间长且不稳定。
+facts:
+- label: 几天
+  value: 至少1晚，想看指猴住2晚
+- label: 最佳季节
+  value: 9月至12月；鲸鱼7月至9月
+- label: 向导
+  value: 保护区内必须
+related:
+- destinations/iles-de-madagascar
+- destinations/maroantsetra
+- destinations/masoala
+- destinations/sainte-marie
+faq:
+- q: 一定能看到指猴吗？
+  a: 不一定。它胆小且夜行。跟熟悉它常去的树的向导夜游一两次，机会更大，但没有保证。
+- q: 可以在岛上过夜吗？
+  a: 可以。MNP在海滩边经营一个营地，有帐篷棚、厨房、淋浴和厕所。食物请从马鲁安采特拉带来。
+- q: 坐船要多久？
+  a: 从马鲁安采特拉出发约30至45分钟，视海况而定。向导或酒店可以安排。
+- q: 诺西曼加贝还是马苏阿拉？
+  a: 诺西曼加贝更近、更简单，一两晚就够。马苏阿拉需要更多船程和天数。很多游客两处都去。
+sources:
+- name: Lonely Planet：诺西曼加贝（英文）
+  url: https://www.lonelyplanet.com/madagascar/attractions/reserve-de-nosy-mangabe/a/poi-sig/1524724/355367
+- name: Wild Madagascar：游览诺西曼加贝（英文）
+  url: https://wildmadagascar.org/conservation/parks/Nosy_Mangabe.html

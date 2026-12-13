@@ -1,0 +1,69 @@
+template: destination
+name: 诺西哈拉
+title: 诺西哈拉：海上石林与世界上最小的变色龙 | MadaTrust
+description: 诺西哈拉实用指南：迪耶戈-苏亚雷斯以西的海洋国家公园，石灰岩小岛，微型枯叶变色龙，海滩露营，从安帕辛达瓦乘船。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 诺西哈拉最优价格
+verdict: 迪耶戈-苏亚雷斯以西、莫桑比克海峡中的一群石灰岩小岛。岩石像石林一样尖峭，海滩空无一人，海水清澈。诺西哈拉是马达加斯加国家公园管理局（MNP）管理的国家公园，也是萨卡拉瓦人的圣地，有自己的禁忌。来这里可以在主岛上徒步，在珊瑚上方游泳，寻找已知最小的变色龙之一：微型枯叶变色龙（Brookesia micra）。岛上没有商店，也没有饮用水，一切都从迪耶戈带来。可以一日游，最好安排两天，在海滩露营一晚。
+likes:
+- 直接从海里升起的石灰岩小岛
+- 无人的海滩和一晚帐篷
+dislikes:
+- 岛上什么都没有，水和食物要自带
+- 行程很大程度取决于海况
+sights:
+- name: 诺西哈拉岛
+  text: 凿在岩石上的小路通往俯瞰群岛的观景点。
+  must: true
+- name: 微型枯叶变色龙
+  text: 只有火柴头大小的变色龙，跟向导在落叶中寻找。
+- name: 海滩与海底
+  text: 在小岛周围游泳、浮潜，可见珊瑚和礁鱼。
+- name: 安帕辛达瓦和库里耶湾
+  text: 群岛对面、大陆上的出船村庄。
+tips:
+- kind: bonplan
+  text: 露营一晚：傍晚和清晨，整个群岛都属于你。
+- kind: avoid
+  text: 没带够水就出发，或不了解当地禁忌（请问向导）。
+getting_there:
+- how: 从迪耶戈-苏亚雷斯
+  text: 乘四驱车往昂布尔角方向30分钟至1小时，到库里耶湾的安帕辛达瓦村。
+- how: 乘船
+  text: 从安帕辛达瓦前往群岛，由运营商和公园向导陪同。
+facts:
+- label: 几天
+  value: 一天，或两天含一晚露营
+- label: 最佳季节
+  value: 4月至11月，海况较平静
+- label: 向导
+  value: 公园内必须
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/montagne-d-ambre
+- destinations/ankarana
+faq:
+- q: 不通过旅行社能去诺西哈拉吗？
+  a: 很难。需要船、公园向导，通常还要四驱车到安帕辛达瓦。最简单的是找迪耶戈-苏亚雷斯的运营商，由他们在MNP办公室登记行程。
+- q: 真的能看到微型枯叶变色龙吗？
+  a: 跟着知道位置的向导，常常能看到。它极小，颜色像枯叶。不要为了拍照去碰它或挪动它。
+- q: 要带什么？
+  a: 全部的水和食物、防晒霜、帽子，以及能应付锋利岩石的包脚鞋。岛上和沿岸村庄都没有商店。
+- q: 可以在岛上过夜吗？
+  a: 可以，一些运营商提供海滩帐篷露营。这是不用来回奔波、好好享受这里的最佳方式。
+- q: 为什么说有禁忌？
+  a: 萨卡拉瓦人视此岛为圣地。岛上有规矩，向导会在抵达时说明。请遵守，这样才会受到欢迎。
+sources:
+- name: Madamagazine：诺西哈拉国家公园（英文）
+  url: https://www.madamagazine.com/en/nosy-hara-nationalpark/
+- name: FAPBM：诺西哈拉国家公园简介（法文）
+  url: https://www.fapbm.org/app/uploads/2023/02/FAPBM-Factsheet-Parc-national-de-Nosy-Hara-FR.pdf

@@ -1,0 +1,65 @@
+template: destination
+name: 诺西拉瓦
+title: 诺西拉瓦：阿纳拉拉瓦外海的旧监狱岛 | MadaTrust
+description: 诺西拉瓦实用指南：马达加斯加西北部的监狱岛，监狱遗址，灯塔，海滩，许可和从阿纳拉拉瓦出发的交通。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 西北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 诺西拉瓦最优价格
+verdict: 西北部阿纳拉拉瓦外海约十五公里处一座狭长的岛。20世纪初，殖民当局在这里建了一座监狱，此后几十年一直是全国最令人畏惧的高度戒备监狱。如今可以参观建筑遗址、俯瞰全岛的灯塔和几乎无人的海滩。几位前囚犯仍住在岛上，有时会带游客参观。这座岛远离一切，参观需要许可和安排。适合对历史感兴趣、想避开常规路线的旅行者。
+likes:
+- 很少有游客到访的历史之地
+- 几乎无人的海滩和大海
+dislikes:
+- 经阿纳拉拉瓦，路途遥远
+- 出发前需要取得许可
+sights:
+- name: 监狱遗址
+  text: 牢房、围墙和监狱建筑，正被植物慢慢吞没。
+  must: true
+- name: 灯塔
+  text: 20世纪初建在岛上最高点，可眺望海岸。
+- name: 海滩
+  text: 沙滩和平静的海，没有旅游设施。
+tips:
+- kind: bonplan
+  text: 请阿纳拉拉瓦的向导安排参观，他会负责许可和船。
+- kind: avoid
+  text: 和诺西贝附近米齐奥群岛的另一个诺西拉瓦搞混。
+getting_there:
+- how: 从阿纳拉拉瓦
+  text: 乘船约15公里。必须事先取得许可。
+- how: 前往阿纳拉拉瓦
+  text: 从安措希希走公路，或沿西北海岸坐船。
+facts:
+- label: 几天
+  value: 从阿纳拉拉瓦一日游
+- label: 最佳季节
+  value: 5月至10月，旱季
+- label: 进入
+  value: 必须事先取得许可
+related:
+- destinations/iles-de-madagascar
+- destinations/mahajanga
+- destinations/nosy-mitsio
+- destinations/ambanja
+faq:
+- q: 监狱还在使用吗？
+  a: 不。已经没有囚犯，只剩遗址。几位前囚犯留在岛上生活。
+- q: 需要许可吗？
+  a: 需要，参观此岛要事先取得许可。阿纳拉拉瓦的当地向导可以帮忙办理并安排船。
+- q: 有两个诺西拉瓦吗？
+  a: 是的。这里是阿纳拉拉瓦外海的旧监狱岛。另一个诺西拉瓦属于诺西贝东北的米齐奥群岛。
+- q: 可以在岛上过夜吗？
+  a: 岛上没有旅游住宿。大多数游客住在阿纳拉拉瓦，当天往返。
+sources:
+- name: MadaCamp：诺西拉瓦（英文）
+  url: https://madacamp.com/Nosy_Lava_(Analalava)
+- name: Afrik.com：诺西拉瓦的囚犯（法文）
+  url: https://www.afrik.com/les-bagnards-de-nosy-lava
