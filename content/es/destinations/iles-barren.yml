@@ -1,0 +1,63 @@
+template: destination
+name: Islas Barren
+title: 'Islas Barren: el archipiélago de los pescadores vezo frente a Maintirano | MadaTrust'
+description: 'Guía práctica de las islas Barren: archipiélago aislado de la costa oeste, frente a Maintirano, pescadores vezo, área marina gestionada por las comunidades, sitio Ramsar.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Oeste
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: El oeste de Madagascar al mejor precio
+verdict: 'Un archipiélago de nueve islas y bancos de arena repartidos por unos cuarenta kilómetros frente a la costa oeste, en la región de Melaky, cerca de Maintirano. Antes, la costumbre prohibía vivir allí. Hoy miles de pescadores vezo venidos del sur pasan gran parte del año en campamentos de palmas y lonas. El archipiélago es sitio Ramsar desde 2017 y las comunidades gestionan una gran área marina con la ONG Blue Ventures. No hay turismo organizado: es un destino de expedición, en velero o con un operador especializado.'
+likes:
+- Arrecifes y bancos de arena lejos de todo
+- La vida de los pescadores vezo
+dislikes:
+- Ninguna infraestructura turística
+- Un acceso largo y complicado
+sights:
+- name: Las islas y bancos de arena
+  text: Nueve islas bajas de arena y coral en el canal de Mozambique.
+  must: true
+- name: Los campamentos vezo
+  text: Aldeas de pesca de temporada, que viven del mar y secan el pescado al sol.
+- name: Los arrecifes
+  text: Arrecifes vigilados por los propios pescadores, formados como buceadores de seguimiento.
+tips:
+- kind: bonplan
+  text: Vaya con un operador o un velero que conozca la zona y las comunidades.
+- kind: avoid
+  text: Presentarse sin aviso en los campamentos o comprar especies protegidas.
+getting_there:
+- how: Desde Maintirano
+  text: en barco, varias horas según el viento; se organiza allí o con un operador.
+- how: Hasta Maintirano
+  text: en avión o por una larga pista desde el interior.
+facts:
+- label: Cuántos días
+  value: Expedición de varios días
+- label: Mejor época
+  value: De abril a noviembre, estación seca
+- label: Estatus
+  value: Sitio Ramsar, área marina gestionada por las comunidades
+related:
+- destinations/iles-de-madagascar
+- destinations/tsingy-de-bemaraha
+- destinations/morondava
+- destinations/mahajanga
+faq:
+- q: ¿Se pueden visitar como turista?
+  a: Es posible, pero nada está organizado. Hace falta un barco desde Maintirano o un velero, y contacto con las comunidades.
+- q: ¿Quién vive en las islas?
+  a: Pescadores vezo del suroeste de Madagascar, que se quedan hasta diez meses al año.
+- q: ¿Están protegidas?
+  a: Sí. El archipiélago es sitio Ramsar desde 2017, y se está creando un área marina gestionada localmente con Blue Ventures.
+sources:
+- name: 'Wikipedia: Barren Isles (inglés)'
+  url: https://en.wikipedia.org/wiki/Barren_Isles
+- name: 'NPR: los pescadores vezo de las islas Barren (inglés)'
+  url: https://www.npr.org/sections/goats-and-soda/2024/12/26/g-s1-36633/fish-sea-madagascar-climate-change-diving

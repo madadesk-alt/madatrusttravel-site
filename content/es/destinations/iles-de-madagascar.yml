@@ -39,12 +39,27 @@ groups:
   - page: destinations/nosy-lonjo
     name: Nosy Lonjo (Pan de Azúcar)
     text: El cono sagrado en medio de la bahía de Diego, que se admira desde la costa.
+  - page: destinations/nosy-faly
+    name: Nosy Faly
+    text: La isla sagrada de los sakalava, al este de Nosy Be.
+  - page: destinations/nosy-ankao
+    name: Nosy Ankao
+    text: Isla privada del noreste, reserva marina y tortugas.
 - name: El Noroeste
   text: Una costa poco visitada, para la historia y el mar, lejos de las rutas habituales.
   places:
   - page: destinations/nosy-lava
     name: Nosy Lava
     text: 'Antigua isla prisión frente a Analalava: ruinas del penal y faro.'
+  - page: destinations/archipel-des-radama
+    name: Archipiélago de las Radama
+    text: Islas desiertas y arrecifes al sur de Nosy Be, en crucero.
+- name: El Oeste
+  text: Islas aisladas frente a la costa oeste, para viajeros dispuestos a una expedición.
+  places:
+  - page: destinations/iles-barren
+    name: Islas Barren
+    text: Archipiélago aislado de pescadores vezo frente a Maintirano.
 - name: 'El Este: Sainte-Marie y la bahía de Antongil'
   text: Islas verdes y húmedas, lagunas y ballenas jorobadas de julio a septiembre.
   places:
@@ -60,9 +75,15 @@ groups:
   - page: destinations/ile-aux-prunes
     name: Île aux Prunes (Nosy Alanana)
     text: Pequeña isla boscosa frente a Tamatave, con un faro gigante y zorros voladores.
+  - page: destinations/nosy-antafana
+    name: Nosy Antafana
+    text: Primer parque marino del país, frente a Sahasoa, al norte de Mananara.
 - name: El Suroeste
   text: El canal de Mozambique frente a Tuléar, con islotes de arena y aves marinas.
   places:
   - page: destinations/anakao
     name: Anakao y Nosy Ve
     text: Pueblo vezo e islote de Nosy Ve, al sur de Tuléar.
+  - page: destinations/nosy-satrana
+    name: Nosy Satrana
+    text: Islote desierto al sur de Anakao, laguna turquesa y snorkel.

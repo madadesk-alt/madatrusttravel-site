@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Antafana
+title: 'Nosy Antafana: el primer parque marino de Madagascar, en Mananara | MadaTrust'
+description: 'Guía práctica de Nosy Antafana: tres islotes del parque nacional de Mananara-Norte, primer sitio marino del país, arrecifes, zorros voladores, aves marinas, acceso desde Sahasoa.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Este
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Mananara y Nosy Antafana al mejor precio
+verdict: Tres islotes a unos 2,5 km de la costa, frente al pueblo de Sahasoa, al norte de Mananara, en la costa este. Forman la parte marina del parque nacional de Mananara-Norte, el primer sitio marino creado en Madagascar. Se va por el snorkel en arrecifes famosos, las playas, el manglar y el bosque litoral, donde anidan aves marinas y zorros voladores. La salida se hace con mar en calma, de octubre a abril, tras pasar por la oficina del parque. Un destino lejos de las rutas habituales, para quien recorre el noreste por carretera.
+likes:
+- Algunos de los arrecifes más bellos de la costa este
+- Un parque casi sin visitantes
+dislikes:
+- Una región larga de alcanzar
+- Salidas en barco solo con mar en calma
+sights:
+- name: Los arrecifes
+  text: Snorkel en el parque marino, sobre corales y entre peces de arrecife.
+  must: true
+- name: Los islotes
+  text: Nosy Antafana, la mayor, con una fuente de agua dulce, y Nosy Rangontsy, llena de leyendas.
+- name: Aves y zorros voladores
+  text: Aves marinas y zorros voladores anidan en el bosque de los islotes.
+tips:
+- kind: bonplan
+  text: Pase por la oficina del parque en Mananara o Sahasoa para el permiso y el barco.
+- kind: avoid
+  text: Planear la salida en barco de mayo a septiembre, cuando el mar suele estar agitado.
+getting_there:
+- how: Desde Sahasoa
+  text: en barco, unos 2,5 km hasta los islotes.
+- how: Hasta Mananara
+  text: por la larga y difícil carretera del noreste desde Tamatave, o en avión según los vuelos.
+facts:
+- label: Cuánto tiempo
+  value: Un día desde Sahasoa
+- label: Mejor época
+  value: De octubre a abril, mar en calma
+- label: Estatus
+  value: Parque nacional, primer parque marino del país
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-mangabe
+- destinations/sainte-marie
+- destinations/tamatave
+faq:
+- q: ¿Hace falta permiso?
+  a: Sí. Nosy Antafana forma parte del parque nacional de Mananara-Norte. Pase por la oficina del parque antes de salir.
+- q: ¿Cuándo ir?
+  a: De octubre a abril, cuando el mar está más tranquilo para la travesía y el snorkel.
+- q: ¿Dónde dormir?
+  a: En Sahasoa o en Mananara. No hay alojamiento en los islotes.
+sources:
+- name: 'MadaCamp: parque nacional de Mananara-Norte (inglés)'
+  url: https://www.madacamp.com/Mananara_Nord_National_Park
+- name: 'Madagascar National Parks: circuito Nosy Antafana (francés)'
+  url: https://www.parcs-madagascar.com/parcs/pdf/mananara-nord/parc-national-mananara-nord-circuit-nosy-antafana.pdf

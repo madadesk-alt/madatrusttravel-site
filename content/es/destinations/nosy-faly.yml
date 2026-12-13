@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Faly
+title: 'Nosy Faly: la isla sagrada de los sakalava junto a Nosy Be | MadaTrust'
+description: 'Guía práctica de Nosy Faly: isla sagrada al este de Nosy Be donde reposan los antepasados sakalava, aldeas, playas, normas que respetar, acceso en barco.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: Nosy Faly al mejor precio
+verdict: 'Una isla tranquila al este de Nosy Be, frente a la costa de Ambanja. Sus habitantes la consideran sagrada porque allí están enterrados antepasados de los sakalava. Se visita con gente del lugar, que muestra la isla, sus aldeas y sus costumbres. Sin grandes hoteles ni multitudes: playas, paseos a pie o en bicicleta, pesca con los aldeanos. De agosto a octubre se pueden ver ballenas a lo lejos. Una salida para quien quiera conocer otra cara de la región de Nosy Be.'
+likes:
+- La calma y la acogida de las aldeas
+- Una isla aún poco turística
+dislikes:
+- Normas sagradas que hay que conocer y respetar
+- Pocos alojamientos e infraestructuras
+sights:
+- name: Los lugares sagrados
+  text: Tumbas de antepasados sakalava, que solo se visitan con un guía del pueblo.
+  must: true
+- name: Aldeas y playas
+  text: Paseo a pie o en bicicleta entre aldeas de pescadores y playas tranquilas.
+- name: El mar
+  text: Pesca con los aldeanos y, de agosto a octubre, ballenas a lo lejos.
+tips:
+- kind: bonplan
+  text: 'Vaya acompañado por un habitante: le explicará los tabúes y le abrirá puertas.'
+- kind: avoid
+  text: Fotografiar o acercarse a las tumbas sin permiso.
+getting_there:
+- how: Desde Nosy Be
+  text: en barco hacia el este, con un operador o un piraguero.
+- how: Desde Ankify
+  text: en barco desde la costa, frente a Nosy Be.
+facts:
+- label: Cuánto tiempo
+  value: Un día, o una noche en casa local
+- label: Mejor época
+  value: De abril a noviembre; ballenas de agosto a octubre
+- label: Respeto
+  value: Lugar sagrado, pregunte antes de fotografiar
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/ambanja
+- destinations/nosy-komba
+faq:
+- q: ¿Por qué es sagrada Nosy Faly?
+  a: Porque allí están enterrados antepasados de los sakalava. Cerca de las tumbas hay normas, que el guía le explicará.
+- q: ¿Cómo se llega?
+  a: En barco desde Nosy Be o desde Ankify, en la costa. Los operadores de Nosy Be pueden incluirla en una salida de un día.
+- q: ¿Qué hacer allí?
+  a: Pasear por las aldeas, bañarse, pescar con los habitantes y ver ballenas a lo lejos en temporada.
+sources:
+- name: 'Nosy Be Tourisme: Nosy Faly (inglés)'
+  url: https://nosybe-tourisme.com/en/discover/the-neighbouring-islands/nosy-faly/
+- name: 'Culture Trip: islas alrededor de Nosy Be (inglés)'
+  url: https://theculturetrip.com/articles/guide-to-the-islands-around-nosy-be-madagascar

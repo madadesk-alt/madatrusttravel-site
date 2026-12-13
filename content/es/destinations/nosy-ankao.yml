@@ -1,0 +1,63 @@
+template: destination
+name: Nosy Ankao
+title: 'Nosy Ankao: la isla privada del noreste de Madagascar | MadaTrust'
+description: 'Guía práctica de Nosy Ankao: isla privada frente a la costa noreste, reserva marina de Loky-Manambato, tortugas, acceso en helicóptero, estancia en el lodge Miavana.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Norte
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: El noreste de Madagascar al mejor precio
+verdict: 'Una isla privada de pocos kilómetros cuadrados, a unos 3,5 km de la costa noreste, entre Diego-Suarez y Vohémar. Es la mayor de las cinco islas de un pequeño archipiélago protegido por un arrecife, en el corazón de un área marina protegida de unas 15 000 hectáreas. No se va a Nosy Ankao como simple visitante: la isla solo recibe a los clientes del lodge de lujo Miavana, al que se llega en helicóptero desde Diego. Allí: playas, snorkel en un arrecife intacto, bosque con lémures y tortugas que vienen a desovar. Una dirección carísima, para una estancia excepcional.'
+likes:
+- Un arrecife intacto alrededor de la isla
+- Las tortugas que desovan en las playas
+dislikes:
+- Solo para clientes del lodge
+- Un presupuesto de varios miles de euros por noche
+sights:
+- name: El arrecife y las playas
+  text: Snorkel y buceo alrededor de la isla, en un arrecife en buen estado.
+  must: true
+- name: Las tortugas
+  text: Cuatro especies de tortugas marinas frecuentan el archipiélago y desovan en temporada.
+- name: Los islotes vecinos
+  text: Islotes desiertos del archipiélago, donde anidan charranes y se hacen pícnics.
+tips:
+- kind: bonplan
+  text: Combínela con la reserva de Daraina, en la costa de enfrente, para ver el sifaka de corona dorada.
+- kind: avoid
+  text: 'Esperar una excursión de un día: la isla es privada.'
+getting_there:
+- how: Desde Diego-Suarez
+  text: en helicóptero, organizado por el lodge.
+- how: Zona
+  text: costa noreste, frente a Daraina y la reserva de Loky-Manambato.
+facts:
+- label: Cuántos días
+  value: 3 a 5 noches en el lodge
+- label: Mejor época
+  value: De abril a noviembre, estación seca
+- label: Acceso
+  value: Isla privada, solo clientes del lodge
+related:
+- destinations/iles-de-madagascar
+- destinations/daraina
+- destinations/diego-suarez
+- destinations/sambava
+faq:
+- q: ¿Se puede visitar sin alojarse en el lodge?
+  a: No. La isla es privada y está reservada a los clientes de Miavana. No hay excursiones ni barcos públicos.
+- q: ¿Cómo se llega?
+  a: En helicóptero desde Diego-Suarez, con un traslado que organiza el lodge al reservar.
+- q: ¿Cuándo se ven las tortugas?
+  a: Según el lodge, la puesta y las eclosiones son sobre todo de diciembre a abril. Los charranes anidan en un islote vecino de junio a agosto.
+sources:
+- name: 'Timbuktu Travel: Nosy Ankao y Miavana (inglés)'
+  url: https://timbuktutravel.com/lodge/miavana-by-time-tide
+- name: 'Go2Africa: Time + Tide Miavana (inglés)'
+  url: https://www.go2africa.com/accommodation/miavana-island-sanctuary

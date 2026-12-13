@@ -1,0 +1,63 @@
+template: destination
+name: Archipiélago de las Radama
+title: 'Archipiélago de las Radama: islas desiertas y buceo al sur de Nosy Be | MadaTrust'
+description: 'Guía práctica del archipiélago de las Radama: islas salvajes del parque nacional Sahamalaza-Islas Radama, playas desiertas, corales, delfines, crucero en catamarán desde Nosy Be.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinos
+  page: destinations
+- name: El Noroeste
+verified_on: '[FECHA]'
+verified_by: '[NOMBRE / AGENCIA]'
+quote_title: El archipiélago de las Radama al mejor precio
+verdict: 'Un grupo de islas al sur de Nosy Be, en el canal de Mozambique, que lleva el nombre del rey Radama I. Las principales son Nosy Kalakajoro, Nosy Berafia, Nosy Antany Mora y Nosy Valiha. El archipiélago forma parte del parque nacional Sahamalaza-Islas Radama, reserva de la biosfera de la UNESCO. Playas desiertas, bosques, arrecifes ricos y delfines: un rincón poco visitado, al que se llega sobre todo en crucero en catamarán o en barco de buceo desde Nosy Be.'
+likes:
+- Playas desiertas y agua muy clara
+- El buceo en arrecifes en buen estado
+dislikes:
+- Solo accesible en crucero de varios días
+- Nada que comprar en las islas
+sights:
+- name: Nosy Kalakajoro
+  text: La más septentrional de las Radama, cubierta de vegetación y con una gran playa.
+  must: true
+- name: Arrecifes y buceo
+  text: Corales, peces de arrecife, rayas y a veces delfines alrededor de las islas.
+- name: Las demás islas
+  text: Nosy Berafia, Nosy Antany Mora y Nosy Valiha, la más cercana a tierra firme.
+tips:
+- kind: bonplan
+  text: Elija un crucero de 5 días o más para combinar Radama, Nosy Iranja y buceo.
+- kind: avoid
+  text: 'Salir sin agua ni crema solar: en las islas no hay nada.'
+getting_there:
+- how: Desde Nosy Be
+  text: en catamarán o barco de buceo, en crucero de varios días.
+- how: Parque
+  text: parque nacional Sahamalaza-Islas Radama, gestionado por Madagascar National Parks.
+facts:
+- label: Cuántos días
+  value: Crucero de 4 a 7 días desde Nosy Be
+- label: Mejor época
+  value: De abril a noviembre, mar más tranquilo
+- label: Estatus
+  value: Parque nacional, reserva de la biosfera UNESCO
+related:
+- destinations/iles-de-madagascar
+- destinations/nosy-be
+- destinations/nosy-iranja
+- destinations/nosy-mitsio
+faq:
+- q: ¿Cómo se llega a las islas Radama?
+  a: En crucero en catamarán o en barco de buceo desde Nosy Be. No hay servicio regular.
+- q: ¿Cuánto tiempo hace falta?
+  a: Al menos cuatro días de crucero. Muchos circuitos combinan Radama, Nosy Iranja y otras islas.
+- q: ¿Se puede bucear?
+  a: Sí. Los barcos de buceo de Nosy Be van allí por los arrecifes, los peces y a veces los delfines.
+sources:
+- name: 'Routard: islas Radama (francés)'
+  url: https://www.routard.com/guide_voyage_lieu/3349-iles_radama.htm
+- name: 'Il Turista: archipiélago de las Radama (italiano)'
+  url: https://www.ilturista.info/guide/isole-radama-madagascar-immersioni-incontaminato-arcipelago/
