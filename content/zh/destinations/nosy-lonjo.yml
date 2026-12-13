@@ -1,0 +1,65 @@
+template: destination
+name: 诺西隆乔（糖面包岛）
+title: 诺西隆乔：迪耶戈-苏亚雷斯的糖面包山，神圣小岛 | MadaTrust
+description: 诺西隆乔实用指南：迪耶戈-苏亚雷斯海湾中央的圆锥形小岛，不可登岛的圣地，以及拉梅纳公路上的最佳观景点。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 北部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 迪耶戈-苏亚雷斯及海湾最优价格
+verdict: 迪耶戈-苏亚雷斯法国湾中央一座约120米高的圆锥形火山小岛。岛上一片翠绿，是城市的象征，还印在100阿里亚里纸币上。它首先是北萨卡拉瓦人和安塔卡拉纳人的圣地：没有人登岛，也没有船载游客上去。所以人们在岸上观看，尤其是在通往拉梅纳的公路上，或在法国山山顶。它已列入马达加斯加世界遗产预备名录。
+likes:
+- 海湾中央的圆锥身影
+- 拉梅纳公路上的日落景色
+dislikes:
+- 不能上岛，只能远观
+- 路边可停车的地方很少
+sights:
+- name: 从岸上看糖面包山
+  text: 拉梅纳公路上离城10分钟，水中的绿色圆锥。
+  must: true
+- name: 迪耶戈-苏亚雷斯湾
+  text: 一个巨大的封闭海湾，在法国山顶可尽收眼底。
+- name: 神圣之地
+  text: 北萨卡拉瓦人和安塔卡拉纳人的圣地，举行传统仪式。
+tips:
+- kind: bonplan
+  text: 傍晚登上法国山：海湾和糖面包山沐浴在光里。
+- kind: avoid
+  text: 找船登岛：这是传统禁止的，会引起反感。
+getting_there:
+- how: 从迪耶戈-苏亚雷斯
+  text: 沿拉梅纳公路开车或打车约10分钟到第一个观景点。
+- how: 乘船
+  text: 海湾游船会从岛前经过，但不靠岸。
+facts:
+- label: 多长时间
+  value: 停留一小时，可与拉梅纳一起安排
+- label: 最佳季节
+  value: 4月至11月，旱季
+- label: 进入
+  value: 禁止登岛（圣地）
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/nosy-hara
+- destinations/montagne-d-ambre
+faq:
+- q: 可以登上诺西隆乔吗？
+  a: 不可以。小岛对当地人来说是圣地，踏上它是禁忌（fady）。没有船提供登岛。只能在岸上或从远处经过的船上欣赏。
+- q: 哪里景色最好？
+  a: 离城约十分钟的拉梅纳公路，以及俯瞰整个海湾的法国山。早晨和傍晚光线最柔和。
+- q: 为什么叫糖面包山？
+  a: 因为它的圆锥外形让人想起里约热内卢海湾著名的糖面包山。
+- q: 要安排多长时间？
+  a: 拍照停留一小时就够了。大多数游客在去拉梅纳海滩或翡翠海的路上顺便看。
+sources:
+- name: Lonely Planet：诺西隆贾（英文）
+  url: https://www.lonelyplanet.com/points-of-interest/nosy-lonja/1616741
+- name: MadaCamp：禁忌之地诺西隆贾（英文）
+  url: https://madacamp.com/Nosy_Lonja

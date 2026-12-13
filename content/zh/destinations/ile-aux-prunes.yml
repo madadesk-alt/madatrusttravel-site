@@ -1,0 +1,65 @@
+template: destination
+name: 李子岛（诺西阿拉纳纳）
+title: 李子岛（诺西阿拉纳纳）：塔马塔夫外海的巨型灯塔 | MadaTrust
+description: 李子岛实用指南：塔马塔夫东北的林木小岛，非洲最高灯塔之一，狐蝠，海滩，乘船一日游。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 东部
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 李子岛最优价格
+verdict: 塔马塔夫北北东约16公里处的一座林木小岛，乘船前往。人们主要为灯塔而来，这座约60米高的塔被称为非洲最高的灯塔。塔身不对公众开放，但可以参观所在地。一条短小路穿过森林，林中住着狐蝠，即马达加斯加的大型食果蝙蝠。还可以游泳、野餐。是离开城市放松一天的安静去处。
+likes:
+- 森林中的巨型灯塔
+- 挂在树上的狐蝠
+dislikes:
+- 灯塔塔身不对公众开放
+- 渡海取决于海况
+sights:
+- name: 灯塔
+  text: 约60米高的塔，非洲大陆最高的灯塔之一。
+  must: true
+- name: 森林和狐蝠
+  text: 林荫下的短小路，马达加斯加狐蝠在树上栖息。
+- name: 海滩
+  text: 返回塔马塔夫前游泳、野餐。
+tips:
+- kind: bonplan
+  text: 早上出发，渡海时海面往往更平静。
+- kind: avoid
+  text: 在狐蝠栖息的树下大声喧哗。
+getting_there:
+- how: 从塔马塔夫
+  text: 跟当地运营商乘船；小岛位于北北东约16公里。
+- how: 前往塔马塔夫
+  text: 从塔那那利佛乘飞机，或沿RN2公路开车一天。
+facts:
+- label: 多长时间
+  value: 从塔马塔夫一日游
+- label: 最佳季节
+  value: 9月至12月，海况较平静
+- label: 灯塔
+  value: 场地开放，塔身不开放
+related:
+- destinations/iles-de-madagascar
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+- destinations/canal-des-pangalanes
+faq:
+- q: 可以登上灯塔吗？
+  a: 不可以，塔身不对公众开放。可以走近，在陪同下参观场地。
+- q: 怎么去李子岛？
+  a: 从塔马塔夫跟当地运营商乘船。提前一天预订，确认每人都有救生衣。
+- q: 岛上能看到什么？
+  a: 灯塔、有狐蝠的小森林和可以游泳的海滩。连路程算一天。
+- q: 什么时候去？
+  a: 海况平静时，多在9月至12月。1月至3月雨季和气旋季节，海浪大就别去。
+sources:
+- name: 维基百科：诺西阿拉尼亚尼亚灯塔（英文）
+  url: https://en.wikipedia.org/wiki/Nosy_Ala%C3%B1a%C3%B1a_Light
+- name: Vivy Travel：李子岛（英文）
+  url: https://www.vivytravel.com/?p=17850
