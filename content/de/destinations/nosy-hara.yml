@@ -1,0 +1,69 @@
+template: destination
+name: Nosy Hara
+title: 'Nosy Hara: Tsingy im Meer und das kleinste Chamäleon der Welt | MadaTrust'
+description: 'Praktischer Reiseführer Nosy Hara: Meeresnationalpark westlich von Diego-Suarez, Kalkinseln, Brookesia micra, Zelten am Strand, Boote ab Ampasindava.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Norden
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Nosy Hara zum besten Preis
+verdict: 'Ein Archipel aus Kalkinseln in der Straße von Mosambik, westlich von Diego-Suarez. Die Felsen sehen aus wie Tsingy, die Strände sind leer und das Wasser ist klar. Nosy Hara ist ein Nationalpark von Madagascar National Parks und zugleich ein heiliger Ort der Sakalava, mit eigenen Tabus. Man kommt, um auf der Hauptinsel zu wandern, über Korallen zu schwimmen und Brookesia micra zu suchen, eines der kleinsten bekannten Chamäleons. Es gibt weder Laden noch Trinkwasser: alles kommt aus Diego. Planen Sie einen Tag ein, besser zwei mit einer Nacht im Zelt.'
+likes:
+- Kalkinseln, die direkt aus dem Meer ragen
+- Menschenleere Strände und eine Nacht im Zelt
+dislikes:
+- 'Nichts vor Ort: Wasser und Essen mitbringen'
+- Ein Ausflug, der stark vom Seegang abhängt
+sights:
+- name: Die Insel Nosy Hara
+  text: In den Fels gehauene Pfade führen zu Aussichtspunkten über den Archipel.
+  must: true
+- name: Brookesia micra
+  text: Ein Chamäleon so groß wie ein Streichholzkopf, mit dem Guide im Laub zu suchen.
+- name: Strände und Riffe
+  text: Baden und Schnorcheln rund um die Inseln, mit Korallen und Rifffischen.
+- name: Ampasindava und die Courrier-Bucht
+  text: Das Dorf auf dem Festland, von dem die Boote ablegen, gegenüber dem Archipel.
+tips:
+- kind: bonplan
+  text: 'Bleiben Sie eine Nacht im Zelt: abends und frühmorgens haben Sie den Archipel für sich.'
+- kind: avoid
+  text: Ohne genug Wasser aufbrechen oder ohne die Tabus des Ortes zu kennen (fragen Sie den Guide).
+getting_there:
+- how: Ab Diego-Suarez
+  text: 30 Minuten bis 1 Stunde im Geländewagen Richtung Cap d'Ambre bis zum Dorf Ampasindava an der Courrier-Bucht.
+- how: Per Boot
+  text: von Ampasindava zum Archipel, mit einem Anbieter und einem Parkguide.
+facts:
+- label: Wie viele Tage
+  value: Ein Tag, oder 2 Tage mit einer Nacht im Zelt
+- label: Beste Reisezeit
+  value: April bis November, ruhigere See
+- label: Guide
+  value: Im Park Pflicht
+related:
+- destinations/iles-de-madagascar
+- destinations/diego-suarez
+- destinations/montagne-d-ambre
+- destinations/ankarana
+faq:
+- q: Kann man Nosy Hara ohne Agentur besuchen?
+  a: Kaum. Man braucht ein Boot, einen Parkguide und meist einen Geländewagen bis Ampasindava. Am einfachsten ist ein Anbieter in Diego-Suarez, der den Besuch beim Büro von Madagascar National Parks anmeldet.
+- q: Sieht man Brookesia micra wirklich?
+  a: Oft, mit einem Guide, der weiß, wo er suchen muss. Es ist winzig und braun wie trockenes Laub. Nicht anfassen und nicht für ein Foto umsetzen.
+- q: Was sollte man mitnehmen?
+  a: Das ganze Wasser und Essen, Sonnenschutz, einen Hut und feste Schuhe für den scharfen Fels. Auf der Insel und in den Küstendörfern gibt es keinen Laden.
+- q: Kann man dort übernachten?
+  a: Ja, einige Anbieter bieten Zelten am Strand an, mit Zelten. So genießt man den Ort ohne lange Hin- und Rückfahrten.
+- q: Warum ist von Tabus die Rede?
+  a: 'Die Sakalava betrachten die Insel als heilig. Vor Ort gelten Regeln, die der Guide bei der Ankunft erklärt. Halten Sie sich daran: so werden Sie gut empfangen.'
+sources:
+- name: 'Madamagazine: Nationalpark Nosy Hara'
+  url: https://www.madamagazine.com/en/nosy-hara-nationalpark/
+- name: 'FAPBM: Steckbrief Nationalpark Nosy Hara (französisch)'
+  url: https://www.fapbm.org/app/uploads/2023/02/FAPBM-Factsheet-Parc-national-de-Nosy-Hara-FR.pdf

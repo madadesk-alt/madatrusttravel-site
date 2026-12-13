@@ -1,0 +1,62 @@
+template: islands
+name: Die Inseln Madagaskars
+title: 'Die Inseln Madagaskars: alle Inseln und Eilande, mit Fotos | MadaTrust'
+description: 'Alle Inseln und Eilande Madagaskars einzeln vorgestellt: Nosy Be, Nosy Iranja, Nosy Hara, Sainte-Marie, Île aux Nattes, Nosy Mangabe, Nosy Lava, mit Fotos.'
+kicker: Inseln und Eilande
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+intro: 'Madagaskar ist von Dutzenden Inseln umgeben: Archipele mit weißem Sand im Nordwesten, Waldinseln im Osten, eine ehemalige Gefängnisinsel, heilige Eilande. Jede Insel hat eine eigene Seite mit Anreise, bester Reisezeit und Fotos. Klicken Sie auf einen Fotostapel, um durchzublättern.'
+see: Zum Reiseführer
+photos_label: Fotos
+groups:
+- name: 'Der Norden: Nosy Be und Nachbarinseln'
+  text: Rund um Nosy Be und westlich von Diego, per Boot leicht erreichbare Inseln mit Stränden und Tauchplätzen. Ruhigste See von Mai bis November.
+  places:
+  - page: destinations/nosy-be
+    name: Nosy Be
+    text: Inseln, Strände und Schnorcheln, dazu der Lokobe-Wald.
+  - page: destinations/nosy-komba
+    name: Nosy Komba
+    text: Die Insel der Mohrenmakis, zwanzig Minuten von Nosy Be.
+  - page: destinations/nosy-tanikely
+    name: Nosy Tanikely
+    text: Ein Meerespark, in dem man mit Schildkröten schwimmt.
+  - page: destinations/nosy-sakatia
+    name: Nosy Sakatia
+    text: Grüne Meeresschildkröten im Seegras, wenige Minuten von Nosy Be.
+  - page: destinations/nosy-iranja
+    name: Nosy Iranja
+    text: Zwei Inselchen, verbunden durch eine Sandbank, vor Nosy Be.
+  - page: destinations/nosy-mitsio
+    name: Nosy Mitsio
+    text: Basaltsäulen und Tauchen, nordöstlich von Nosy Be.
+  - page: destinations/nosy-hara
+    name: Nosy Hara
+    text: Kalkinseln, leere Strände und das winzige Brookesia micra, westlich von Diego.
+- name: Der Nordwesten
+  text: Eine wenig besuchte Küste, für Geschichte und Meer, abseits der üblichen Routen.
+  places:
+  - page: destinations/nosy-lava
+    name: Nosy Lava
+    text: 'Ehemalige Gefängnisinsel vor Analalava: Ruinen der Strafanstalt und Leuchtturm.'
+- name: 'Der Osten: Sainte-Marie und die Bucht von Antongil'
+  text: Grüne, feuchte Inseln, Lagunen und Buckelwale von Juli bis September.
+  places:
+  - page: destinations/sainte-marie
+    name: Sainte-Marie
+    text: Wale von Juli bis September und die Île aux Nattes.
+  - page: destinations/ile-aux-nattes
+    name: Île aux Nattes
+    text: Autofreie Insel südlich von Sainte-Marie, im Einbaum erreichbar.
+  - page: destinations/nosy-mangabe
+    name: Nosy Mangabe
+    text: Regenwaldinsel vor Maroantsetra, Heimat des Fingertiers.
+- name: Der Südwesten
+  text: Die Straße von Mosambik vor Tuléar, mit Sandinseln und Seevögeln.
+  places:
+  - page: destinations/anakao
+    name: Anakao und Nosy Ve
+    text: Vezo-Dorf und die Insel Nosy Ve, südlich von Tuléar.

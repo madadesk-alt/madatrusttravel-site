@@ -1,0 +1,67 @@
+template: destination
+name: Nosy Mangabe
+title: 'Nosy Mangabe: die Fingertier-Insel in der Bucht von Antongil | MadaTrust'
+description: 'Praktischer Reiseführer Nosy Mangabe: Regenwaldinsel vor Maroantsetra, Fingertier, Plattschwanzgeckos, Zeltplatz am Strand, Genehmigung und Boot.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Osten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Nosy Mangabe zum besten Preis
+verdict: 'Eine 520 Hektar große, von Regenwald bedeckte Insel in der Bucht von Antongil, eine kurze Bootsfahrt von Maroantsetra entfernt. In den 1960er-Jahren wurden hier Fingertiere ausgesetzt, als man die Art für fast ausgestorben hielt, und die Insel wurde ein Reservat des Masoala-Nationalparks. Tagsüber wandert man zwischen Baumriesen, Plattschwanzgeckos und kleinen bunten Fröschen. Nachts sucht man mit dem Guide das Fingertier. Ein gut ausgestatteter Zeltplatz liegt direkt am Strand. Bleiben Sie mindestens eine Nacht: nach Einbruch der Dunkelheit zeigt die Insel am meisten.'
+likes:
+- Wald, der bis an den Strand reicht
+- Die Nachtwanderung und die Chance auf das Fingertier
+dislikes:
+- Regen, fast das ganze Jahr über
+- Die Anreise führt immer über Maroantsetra, per Flugzeug
+sights:
+- name: Der Wald und seine Pfade
+  text: Markierte Wege führen in den Regenwald, mit Lemuren, Geckos und Chamäleons.
+  must: true
+- name: Das Fingertier bei Nacht
+  text: Madagaskars seltsamster Lemur, nach Einbruch der Dunkelheit mit dem Guide zu suchen.
+- name: Die kleine Tierwelt des Waldes
+  text: Plattschwanzgeckos, grüne Mantellas, Boas und Zwergchamäleons.
+- name: Strand und Bucht
+  text: Der Zeltplatz liegt am Wasser, und von Juli bis September ziehen Wale durch die Bucht.
+tips:
+- kind: bonplan
+  text: Holen Sie die Genehmigung und buchen Sie das Boot gleich nach der Ankunft in Maroantsetra im Parkbüro.
+- kind: avoid
+  text: Ohne Stirnlampe, Regenkleidung und wasserdichten Beutel anreisen.
+getting_there:
+- how: Ab Maroantsetra
+  text: 30 bis 45 Minuten mit dem Boot. Genehmigungen im Büro von Madagascar National Parks in der Stadt.
+- how: Nach Maroantsetra
+  text: per Flugzeug ab Tana; Straße und Schiff ab Tamatave sind lang und unsicher.
+facts:
+- label: Wie viele Tage
+  value: Mindestens 1 Nacht, 2 für das Fingertier
+- label: Beste Reisezeit
+  value: September bis Dezember; Wale Juli bis September
+- label: Guide
+  value: Im Reservat Pflicht
+related:
+- destinations/iles-de-madagascar
+- destinations/maroantsetra
+- destinations/masoala
+- destinations/sainte-marie
+faq:
+- q: Sieht man das Fingertier sicher?
+  a: Nein. Es ist scheu und nachtaktiv. Ein oder zwei Nachtwanderungen mit einem Guide, der seine Bäume kennt, erhöhen die Chancen, ohne Garantie.
+- q: Kann man auf der Insel übernachten?
+  a: Ja. Madagascar National Parks betreibt einen Zeltplatz am Strand mit Unterständen für Zelte, Küche, Duschen und Toiletten. Bringen Sie Ihr Essen aus Maroantsetra mit.
+- q: Wie lange dauert die Überfahrt?
+  a: 30 bis 45 Minuten mit dem Boot ab Maroantsetra, je nach See. Ihr Guide oder Hotel kann sie organisieren.
+- q: Nosy Mangabe oder Masoala?
+  a: 'Nosy Mangabe ist näher und einfacher: ein oder zwei Nächte reichen. Masoala braucht mehr Bootsfahrt und mehr Tage. Viele Reisende machen beides.'
+sources:
+- name: 'Lonely Planet: Nosy Mangabe (englisch)'
+  url: https://www.lonelyplanet.com/madagascar/attractions/reserve-de-nosy-mangabe/a/poi-sig/1524724/355367
+- name: 'Wild Madagascar: Nosy Mangabe besuchen (englisch)'
+  url: https://wildmadagascar.org/conservation/parks/Nosy_Mangabe.html

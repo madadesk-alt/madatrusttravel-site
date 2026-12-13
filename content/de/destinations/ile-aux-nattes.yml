@@ -1,0 +1,67 @@
+template: destination
+name: Île aux Nattes
+title: 'Île aux Nattes (Nosy Nato): die autofreie Insel vor Sainte-Marie | MadaTrust'
+description: 'Praktischer Reiseführer Île aux Nattes: kleine autofreie Insel südlich von Sainte-Marie, Überfahrt im Einbaum, Inselrundgang, Strände, Lagune und Wale.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Der Osten
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Île aux Nattes zum besten Preis
+verdict: 'Eine kleine, 3 km² große Insel an der Südspitze von Sainte-Marie, getrennt durch einen Kanal, den man im Einbaum in wenigen Minuten überquert. Autos gibt es nicht: Sandwege führen zwischen Kokospalmen, Dörfern und Stränden hindurch. Die Insel umrundet man zu Fuß in zwei bis drei Stunden, mit Badepausen in der Lagune. Man schläft in kleinen Bungalows am Wasser. Von Juli bis September ziehen Buckelwale dicht vor der Küste vorbei.'
+likes:
+- Die Ruhe einer Insel ohne Autos
+- Die Lagune, bei Flut sehr klar
+dislikes:
+- Abends wenig los
+- Strände je nach Saison manchmal voller Algen
+sights:
+- name: Der Inselrundgang zu Fuß
+  text: Ein Pfad führt fast ganz um die Insel, vorbei an Stränden, Dörfern und Palmen.
+  must: true
+- name: Strände und Lagune
+  text: Baden und Schnorcheln in warmem, ruhigem Wasser hinter dem Riff.
+- name: Die Überfahrt im Einbaum
+  text: Wenige Minuten im Einbaum von der Südspitze Sainte-Maries, nahe dem Flughafen.
+- name: Dorfleben
+  text: Holzhäuser, Einbäume am Strand und Lemuren in den Bäumen.
+tips:
+- kind: bonplan
+  text: 'Übernachten Sie mindestens einmal auf der Insel: wenn die Tagesgäste weg sind, ändert sich alles.'
+- kind: avoid
+  text: In einen überladenen Einbaum steigen, wenn der Kanal unruhig ist, oder nachts übersetzen.
+getting_there:
+- how: Ab Sainte-Marie
+  text: Taxi oder Tuk-Tuk bis zur Südspitze nahe dem Flughafen, dann 5 bis 10 Minuten im Einbaum.
+- how: Nach Sainte-Marie
+  text: per Flugzeug ab Tana oder Tamatave, oder per Boot ab Soanierana-Ivongo.
+facts:
+- label: Wie viele Tage
+  value: 1 bis 3 Nächte
+- label: Beste Reisezeit
+  value: September bis Dezember; Wale Juli bis September
+- label: Unterwegs
+  value: Zu Fuß, ohne Autos
+related:
+- destinations/iles-de-madagascar
+- destinations/sainte-marie
+- destinations/tamatave
+- destinations/foulpointe-mahambo
+faq:
+- q: Was kostet die Überfahrt im Einbaum?
+  a: 'Ein paar tausend Ariary pro Person für die wenigen Minuten. Der Preis hängt vom Fährmann und vom Gepäck ab: fragen Sie vor dem Einsteigen.'
+- q: Kann man die Insel als Tagesausflug besuchen?
+  a: 'Ja, ab Sainte-Marie. Eine Nacht lohnt sich aber: die Insel wird sehr ruhig und die Sonnenuntergänge über dem Kanal sind schön.'
+- q: Wie lange dauert der Rundgang?
+  a: Zwei bis drei Stunden ohne Eile, plus Badepausen. Starten Sie früh wegen der Hitze und nehmen Sie Wasser mit.
+- q: Sieht man Wale von der Insel aus?
+  a: Manchmal, von Juli bis September, vom Strand. Aus der Nähe sehen Sie sie bei einer Bootstour mit einem seriösen Anbieter ab Sainte-Marie.
+sources:
+- name: 'FairMoove: Île aux Nattes (französisch)'
+  url: https://www.fairmoove.fr/guide-voyage/madagascar/iles-plages/sainte-marie-plages/ile-aux-nattes
+- name: 'Wandering Wheatleys: Reiseführer Île aux Nattes (englisch)'
+  url: https://wanderingwheatleys.com/travel-guide-ile-aux-nattes-madagascar/
