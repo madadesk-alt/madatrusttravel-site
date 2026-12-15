@@ -1,0 +1,65 @@
+template: destination
+name: "Der Tritriva-See"
+title: "Tritriva-See: der Kratersee bei Antsirabe | MadaTrust"
+description: "Reiseführer zum Tritriva-See: ein etwa 160 Meter tiefer Kratersee, die Legende der zwei Liebenden, das Badeverbot und die Anfahrt von Antsirabe und Belazao."
+favourite: false
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseziele"
+  page: destinations
+- name: "Das Hochland"
+verified_on: "[DATUM]"
+verified_by: "[NAME / AGENTUR]"
+quote_title: "Der Tritriva-See zum besten Preis"
+verdict: "Ein kleiner, dunkelgrüner See am Grund eines alten Kraters, etwa fünfzehn Kilometer westlich von Antsirabe, hinter dem Andraikiba-See. Das Wasser ist rund 160 Meter tief, und der Pegel soll in der Regenzeit sinken und in der Trockenzeit wieder steigen. Man kommt wegen der Kulisse, der Legende der zwei Liebenden und des Pfads am Wasser. Rechnen Sie mit einem halben Tag ab Antsirabe."
+likes:
+- "Ein eindrucksvoller Ort, eine halbe Stunde von Antsirabe"
+- "Eine echte madagassische Legende, vor Ort erzählt"
+dislikes:
+- "Ein schlechtes letztes Pistenstück nach Regen"
+- "Baden ist nicht erlaubt"
+sights:
+- name: "Der See und der Krater"
+  must: true
+  text: "Dunkelgrünes Wasser zwischen Felswänden, erst von oben, dann vom Ufer aus."
+- name: "Der Pfad am See"
+  text: "Ein Weg führt hinunter zum Wasser und am See entlang, mit Blick auf die Kraterwände."
+- name: "Der Andraikiba-See"
+  text: "Ein weiterer, größerer und offener See an der Straße von Antsirabe."
+tips:
+- kind: bonplan
+  text: "Verbinden Sie Tritriva mit dem Andraikiba-See und den Reisterrassen von Betafo an einem Tag: Alles liegt an derselben Straße."
+- kind: avoid
+  text: "Baden. Der See ist fady, das heißt, er unterliegt einem Tabu, und Baden ist verboten."
+getting_there:
+- how: "Von Antsirabe"
+  text: "nach Westen auf der Straße nach Betafo, etwa 15 km. Das letzte Stück ist eine Piste, nach Regen im Geländewagen leichter."
+- how: "Mit öffentlichen Verkehrsmitteln"
+  text: "Taxi-brousse bis Belazao, dann der Rest zu Fuß."
+facts:
+- label: "Wie viele Tage"
+  value: "Ein halber Tag ab Antsirabe"
+- label: "Beste Reisezeit"
+  value: "Ganzjährig, Pfad von April bis Oktober sicherer"
+- label: "Baden"
+  value: "Verboten, der See ist fady"
+related:
+- destinations/antsirabe
+- destinations/betafo
+- destinations/ampefy
+- culture/fady
+faq:
+- q: "Kann man im Tritriva-See baden?"
+  a: "Nein. Der See ist fady: Ein örtliches Tabu verbietet das Baden. Halten Sie sich daran, zumal die Ufer steil sind und das Wasser sehr tief ist."
+- q: "Was erzählt die Legende des Sees?"
+  a: "Man erzählt, dass sich zwei junge Liebende, Rabeniomby und Ravolahanta, gemeinsam in den See stürzten, weil ihre Eltern die Heirat verweigerten. Guides und Einheimische erzählen Ihnen die Geschichte vor Ort."
+- q: "Stimmt es, dass der Pegel in der Trockenzeit steigt?"
+  a: "So heißt es: Der Pegel soll während der Regenzeit sinken und danach wieder steigen. Das Phänomen, das oft unterirdischen Siphons zugeschrieben wird, gehört zum Geheimnis des Sees."
+- q: "Wie viel Zeit sollte man einplanen?"
+  a: "Einen halben Tag ab Antsirabe."
+sources:
+- name: "Wikipedia: Lake Tritriva (englisch)"
+  url: https://en.wikipedia.org/wiki/Lake_Tritriva
+- name: "MadaCamp: Tritriva (englisch)"
+  url: https://madacamp.com/Tritriva
