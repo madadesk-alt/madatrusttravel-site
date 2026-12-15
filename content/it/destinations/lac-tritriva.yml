@@ -1,0 +1,65 @@
+template: destination
+name: "Il lago Tritriva"
+title: "Lago Tritriva: il lago vulcanico vicino ad Antsirabe | MadaTrust"
+description: "Guida pratica al lago Tritriva: lago di cratere profondo circa 160 metri, la leggenda dei due amanti, il divieto di balneazione e l'accesso da Antsirabe e Belazao."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinazioni"
+  page: destinations
+- name: "Gli Altopiani"
+verified_on: "[DATA]"
+verified_by: "[NOME / AGENZIA]"
+quote_title: "Il lago Tritriva al miglior prezzo"
+verdict: "Un piccolo lago verde scuro sul fondo di un antico cratere, una quindicina di chilometri a ovest di Antsirabe, oltre il lago Andraikiba. L'acqua scende fino a circa 160 metri, e si dice che il livello cali nella stagione delle piogge e risalga in quella secca. Si viene per il paesaggio, per la leggenda dei due amanti e per il sentiero lungo l'acqua. Contate mezza giornata da Antsirabe."
+likes:
+- "Un luogo suggestivo a mezz'ora da Antsirabe"
+- "Una vera leggenda malgascia, raccontata sul posto"
+dislikes:
+- "Un ultimo tratto di pista brutto dopo la pioggia"
+- "Non ci si può fare il bagno"
+sights:
+- name: "Il lago e il cratere"
+  must: true
+  text: "Acqua verde scuro chiusa tra pareti di roccia, da vedere dall'alto e poi dalla riva."
+- name: "Il sentiero del lago"
+  text: "Un sentiero scende fino all'acqua e costeggia il lago, con la vista sulle pareti del cratere."
+- name: "Il lago Andraikiba"
+  text: "Un altro lago, più grande e aperto, sulla strada da Antsirabe."
+tips:
+- kind: bonplan
+  text: "Abbinate Tritriva al lago Andraikiba e alle risaie di Betafo nella stessa giornata: sono tutti sulla stessa strada."
+- kind: avoid
+  text: "Fare il bagno. Il lago è fady, cioè soggetto a un divieto, e la balneazione è vietata."
+getting_there:
+- how: "Da Antsirabe"
+  text: "verso ovest sulla strada di Betafo, circa 15 km. L'ultimo tratto è una pista, più facile in 4x4 dopo la pioggia."
+- how: "Con i mezzi pubblici"
+  text: "taxi-brousse fino a Belazao, poi il resto del percorso a piedi."
+facts:
+- label: "Quanti giorni"
+  value: "Mezza giornata da Antsirabe"
+- label: "Periodo migliore"
+  value: "Tutto l'anno, sentiero più sicuro da aprile a ottobre"
+- label: "Balneazione"
+  value: "Vietata, il lago è fady"
+related:
+- destinations/antsirabe
+- destinations/betafo
+- destinations/ampefy
+- culture/fady
+faq:
+- q: "Si può fare il bagno nel lago Tritriva?"
+  a: "No. Il lago è fady: un divieto locale impedisce di fare il bagno. Rispettatelo, tanto più che le sponde sono ripide e l'acqua molto profonda."
+- q: "Qual è la leggenda del lago?"
+  a: "Si racconta che due giovani innamorati, Rabeniomby e Ravolahanta, si gettarono insieme nel lago perché i genitori rifiutavano il loro matrimonio. Guide e abitanti ve la racconteranno sul posto."
+- q: "È vero che il livello sale nella stagione secca?"
+  a: "Così si dice: il livello scenderebbe durante le piogge e risalirebbe dopo. Il fenomeno, spesso attribuito a sifoni sotterranei, fa parte del mistero del lago."
+- q: "Quanto tempo prevedere?"
+  a: "Mezza giornata da Antsirabe."
+sources:
+- name: "Wikipedia: Lake Tritriva (inglese)"
+  url: https://en.wikipedia.org/wiki/Lake_Tritriva
+- name: "MadaCamp: Tritriva (inglese)"
+  url: https://madacamp.com/Tritriva
