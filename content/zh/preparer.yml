@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "九十五篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "九十八篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -21,6 +21,15 @@ items:
 - name: "各地区的季节与健康"
   page: preparer/saisons-regions
   text: "各地区的天气、玩法，以及不同季节需要留意的疾病。"
+- name: "饮水与饮食"
+  page: preparer/eau-nourriture
+  text: "自来水、冰块、小饭馆、海鲜：哪些能放心吃喝，肠胃不适时怎么办。"
+- name: "常见骗局"
+  page: preparer/arnaques
+  text: "搬运工、出租车、街头换汇、假导游、手机钱包短信：常见陷阱和防范方法。"
+- name: "用电与充电"
+  page: preparer/electricite
+  text: "插座、停电、靠发电机的酒店：用充电宝让设备保持有电。"
 - name: "12月和1月"
   page: preparer/decembre-janvier
   text: "假期出行：哪里天气好、做什么、避开什么。"
