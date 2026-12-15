@@ -6,7 +6,7 @@ kicker: Plan
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ninety-five guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
+intro: Ninety-eight guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
 more: Read the guide
 items:
 - name: Visas and entry
@@ -21,6 +21,15 @@ items:
 - name: "Seasons and health by region"
   page: preparer/saisons-regions
   text: "The weather in each region, what to do there and which diseases to watch for in each season."
+- name: "Water and food"
+  page: preparer/eau-nourriture
+  text: "Tap water, ice, street eateries, seafood: what is safe to drink and eat, and what to do if your stomach plays up."
+- name: "Scams to avoid"
+  page: preparer/arnaques
+  text: "Porters, taxis, street money changers, fake guides, mobile money texts: the common traps and how to avoid them."
+- name: "Electricity and charging"
+  page: preparer/electricite
+  text: "Plugs, power cuts, hotels on generators: keeping your devices charged, with a power bank."
 - name: December and January
   page: preparer/decembre-janvier
   text: 'Travelling over the holidays: where the weather is good, what to do and what to skip.'
