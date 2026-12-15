@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Quatre-vingt-onze guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Quatre-vingt-quatorze guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -234,6 +234,15 @@ items:
 - name: "Les grenouilles"
   page: preparer/grenouilles
   text: "Plus de 300 espèces : où et comment les observer, surtout la nuit."
+- name: "Le birdwatching"
+  page: preparer/birdwatching
+  text: "Les trois forêts à couvrir, l'ordre des étapes, la saison, le guide et les jumelles."
+- name: "Les oiseaux à chercher"
+  page: preparer/oiseaux-a-voir
+  text: "Brachyptérolles, couas, vangas et mésites : les espèces forêt par forêt, avec photos."
+- name: "Oiseaux d'eau et de mer"
+  page: preparer/oiseaux-d-eau
+  text: "Flamants, pygargue, sarcelle de Bernier et phaétons : où et quand les voir."
 - name: "Mangroves et dauphins"
   page: preparer/mangroves-dauphins
   text: "Dauphins et mangroves hors saison des baleines, de Nosy Be à Mahajanga."
