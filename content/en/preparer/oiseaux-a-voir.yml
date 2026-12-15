@@ -1,0 +1,65 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Birds to look for
+title: 'Birds of Madagascar: the species to look for, forest by forest'
+description: 'Ground-rollers, couas, vangas, mesites, asities: the endemic birds to put on your list, the sites where guides find them, and photos to help you recognise them.'
+intro: This list brings together the birds Malagasy guides show visitors most often, plus a few rarities worth a detour. They are grouped by forest, because in Madagascar each habitat has its own species. The photos will help you recognise them in the field.
+facts_title: Key points
+facts:
+- label: Rainforest (east)
+  value: Andasibe, Ranomafana, Masoala
+- label: Dry forest (west)
+  value: Ankarafantsika, Kirindy
+- label: Spiny forest (southwest)
+  value: Ifaty, Mangily, Zombitse
+- label: Time of day
+  value: Dawn, between 6 and 9 am
+sections:
+- heading: Eastern rainforest
+  paragraphs:
+  - Velvet Asity is the emblem of Asity Madagascar, BirdLife's partner on the island. The male is black, with a bright green wattle above the eye. You see it at Andasibe and Ranomafana, often near trees in flower or fruit.
+  - Ground-rollers are the big event of mornings at Mantadia and Ranomafana. Pitta-like Ground-roller, blue and rufous, sometimes sits still on a low branch. The rarer Scaly Ground-roller forages on the ground. Rufous-headed Ground-roller is mostly looked for at Ranomafana. The guide finds them by their song, then you wait without moving.
+  - Blue Coua, all blue with bare skin around the eye, crosses the canopy hopping from branch to branch. Red-fronted Coua keeps to the understorey. Among the vangas, Blue Vanga and Nuthatch Vanga, which climbs tree trunks, are seen at Andasibe. Helmet Vanga, with its huge blue bill, means a stay at Masoala or Marojejy.
+- heading: Western dry forest
+  paragraphs:
+  - At Ankarafantsika, the trails start from the Ampijoroa station. White-breasted Mesite lives on the ground there, in small groups walking through the leaf litter. Van Dam's Vanga, rare and local, and Schlegel's Asity, with its green and blue mask, are among the species birders come here for.
+  - Couas are easy to see in the west. Coquerel's Coua and Red-capped Coua walk on the ground, Crested Coua stays in the branches. Giant Coua, the largest of the family, is also looked for at Kirindy, near Morondava. In the same forests, Sickle-billed Vanga probes bark with its long curved bill, in noisy flocks.
+  - Cuckoo-roller turns up in dry forest and rainforest alike. Large and big-headed, it flies slowly over the trees, giving a whistled call. The male is grey, the female rufous and spotted.
+- heading: Southwestern spiny forest
+  paragraphs:
+  - Long-tailed Ground-roller lives only in the Mikea forest, a coastal strip about 200 kilometres long between the Fiherenana and Mangoky rivers. Guides in Mangily, just north of Ifaty, know where to find it. It runs on the ground between bushes and often sings before sunrise.
+  - Subdesert Mesite shares the same forest. It moves in groups and sometimes takes refuge on a low branch when you get close. Running Coua also lives in the spiny forest, and Verreaux's Coua is looked for further south, towards Saint-Augustin and Tsimanampetsotsa.
+  - On the road from Isalo to Toliara, Zombitse forest is home to Appert's Tetraka, found only in this region. The short, easy Ritikala trail is often enough to see it.
+- heading: Along roads and in villages
+  paragraphs:
+  - Some birds can be seen without entering a park. Madagascar Red Fody, an endemic, turns bright red in the breeding season and perches in the rice fields. Madagascar Hoopoe walks through gardens and dry ground. Crested Drongo, black with a small tuft, hunts insects from a perch.
+  - Madagascar Malachite Kingfisher, tiny and blue with a red bill, waits by rivers and paddies, and Olive Bee-eaters perch in groups on power lines. Above the forest, watch for Madagascar Harrier-Hawk, a grey raptor that searches tree holes with its feet.
+tips:
+- kind: bonplan
+  text: Ask the guide to listen before searching. Ground-rollers and mesites are found by ear first, and the guide will know which way to walk.
+- kind: avoid
+  text: Leaving the trail to get closer to a bird on the ground. You will flush it, and in the spiny forest the bushes are full of thorns.
+faq:
+- q: Which bird is hardest to see?
+  a: Among those you can look for on a trip, Helmet Vanga, which means going to Masoala or Marojejy, and Scaly Ground-roller, shy and uncommon. Some very rare species almost never show themselves to visitors.
+- q: Where can I see Long-tailed Ground-roller?
+  a: In the Mikea spiny forest, between Toliara and Morombe. Most visitors look for it at Mangily, north of Ifaty, with a local guide, early in the morning.
+- q: Are couas easy to see?
+  a: Most of them, yes. Blue Coua in the east, Crested Coua and Coquerel's Coua in the west often show well. Giant Coua takes a little more patience.
+sources:
+- name: African Bird Club, Madagascar
+  url: https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/
+- name: BirdLife International, Long-tailed Ground-roller factsheet
+  url: https://datazone.birdlife.org/species/factsheet/long-tailed-ground-roller-uratelornis-chimaera/text
+related:
+- preparer/birdwatching
+- nature/oiseaux
+- preparer/oiseaux-d-eau
+- nature/foret-epineuse
+- destinations/zombitse
+- destinations/masoala

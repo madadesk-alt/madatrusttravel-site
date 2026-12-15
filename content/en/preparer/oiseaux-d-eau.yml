@@ -1,0 +1,69 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Waterbirds and seabirds
+title: 'Flamingos, fish eagles and tropicbirds: Madagascar''s waterbirds'
+description: 'Where to see flamingos, Madagascar Fish Eagle, Bernier''s Teal and tropicbirds: salt lakes, western deltas, Lake Alaotra and islets, with the right seasons.'
+intro: The forests draw most birders, but Madagascar's lakes, mangroves and islets hold some of the rarest birds in the country. Some can be watched from a viewpoint or a pirogue. Others are so rare that only conservation teams get near them.
+facts_title: Key points
+facts:
+- label: Flamingos
+  value: Tsimanampetsotsa, April to October
+- label: Madagascar Fish Eagle
+  value: About 120 pairs, on western lakes and mangroves
+- label: Seabirds
+  value: Tropicbirds on Nosy Ve, terns at Nosy Hara
+- label: Useful gear
+  value: Binoculars, hat, sunscreen
+sections:
+- heading: The flamingos of Tsimanampetsotsa
+  paragraphs:
+  - South of Toliara, Lake Tsimanampetsotsa is salty, shallow and milky white. From April to October, in the dry season, Greater and Lesser Flamingos gather there. They often stay far from the shore, and you watch them from the escarpment through binoculars.
+  - Flamingos also use other western wetlands. At Mahavavy-Kinkony, BirdLife counted 4,200 Greater Flamingos in 1997. Numbers vary from year to year with the water level.
+- heading: Madagascar Fish Eagle
+  paragraphs:
+  - This fish eagle is one of the rarest raptors in the world. BirdLife puts the population at about 120 breeding pairs, or roughly 360 birds. It nests in tall trees beside lakes, rivers and mangroves in the west.
+  - Near Antsalova, the Manambolomaty lakes hold about a tenth of them. Sakalava communities have managed fishing there with The Peregrine Fund since the 1990s. The female is sometimes helped by several males to raise the young, which is rare among eagles.
+- heading: Western deltas and mangroves
+  paragraphs:
+  - The Mahavavy-Kinkony complex, west of Mahajanga, combines a large lake, a delta, a bay and a dry forest. 97 bird species have been recorded there. Bombetoka Bay and the Betsiboka estuary, right next to Mahajanga, host the same rare waterbirds.
+  - Humblot's Heron, tall and grey, fishes alone on the mudflats. Madagascar Sacred Ibis has pale blue eyes. Madagascar Pond Heron breeds on the island and is seen in rice fields and on lake shores. Bernier's Teal, a small brown duck, depends on the western mangroves: at Mahavavy-Kinkony, the largest group counted between 2004 and 2019 was 353 birds.
+- heading: Lake Alaotra and the pochard
+  paragraphs:
+  - Lake Alaotra is the largest lake in the country. A pirogue trip through the reeds shows herons, jacanas and ducks, as well as the bandro, a lemur found only there. Alaotra Grebe was declared extinct in 2010.
+  - Madagascar Pochard nearly went the same way. The last one seen at Alaotra dated from 1991, until a small group was found in 2006 on a remote lake in the north. Captive-reared birds have been released on Lake Sofia since 2018, from floating aviaries. In 2023, a few flew back to Alaotra on their own. In August 2026, Durrell counted about 180 pochards in all, captive and wild.
+- heading: Seabirds on the islets
+  paragraphs:
+  - Off Anakao, the islet of Nosy Ve has a colony of Red-tailed Tropicbirds, white birds with two long red tail streamers. You see them all year, especially at the south end of the islet, where they nest under the bushes. Keep your distance from the nests.
+  - In the Nosy Hara archipelago, west of Diego-Suarez, a Crested Tern colony that was long exploited is now protected. It grew from fewer than 1,000 pairs in 1997 to more than 10,000 in 2008.
+tips:
+- kind: bonplan
+  text: On Lake Ravelobe at Ankarafantsika, an early boat trip shows herons, egrets and sometimes the fish eagle, without leaving the park.
+- kind: avoid
+  text: Walking up to the colonies on Nosy Ve or Nosy Hara for a photo. A bird that leaves its nest leaves the egg or chick to the sun and to predators.
+faq:
+- q: When can you see flamingos in Madagascar?
+  a: At Tsimanampetsotsa, from April to October, in the dry season. They often keep far from the shore, so bring binoculars.
+- q: Where can I see Madagascar Fish Eagle?
+  a: On western lakes and mangroves, notably the Manambolomaty lakes near Antsalova. It is sometimes seen on Lake Ravelobe at Ankarafantsika. With about 120 pairs, nothing is guaranteed.
+- q: Can you see Madagascar Pochard?
+  a: Hardly. It lives on remote northern lakes monitored by conservation teams, plus a few birds at Lake Alaotra. It is not a species you can plan into a trip.
+- q: Are the Nosy Ve tropicbirds there all year?
+  a: Yes, a colony of Red-tailed Tropicbirds nests on the islet throughout the year. Walking around the island takes about an hour.
+sources:
+- name: BirdLife International, Madagascar Fish Eagle factsheet
+  url: https://datazone.birdlife.org/species/factsheet/madagascar-fish-eagle-haliaeetus-vociferoides/text
+- name: Durrell Wildlife Conservation Trust, Madagascar pochard
+  url: https://www.durrell.org/news/healthy-new-generation-of-worlds-rarest-duck-gives-fresh-hope-for-species-recovery/
+related:
+- preparer/birdwatching
+- preparer/oiseaux-a-voir
+- destinations/tsimanampetsotsa
+- destinations/mahavavy-kinkony
+- destinations/lac-alaotra
+- destinations/anakao
+- destinations/ankarafantsika

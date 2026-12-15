@@ -1,0 +1,109 @@
+template: article
+kicker: Plan your trip
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Plan
+  page: preparer
+name: Birdwatching
+title: 'Birdwatching in Madagascar: route, season, guides and binoculars'
+description: 'Planning a birding trip to Madagascar: the three forests to cover, the order of stops, the best season, choosing a bird guide and what gear to bring.'
+intro: About 310 bird species have been recorded in Madagascar, and nearly a third live nowhere else. To see them you need to cover three very different forests, in the east, the west and the southwest. The easiest route follows the RN7 south, and the west is reached by plane.
+facts_title: Key points
+facts:
+- label: Species recorded
+  value: About 310, nearly a third endemic
+- label: Families found only here
+  value: Mesites, ground-rollers, asities, tetrakas
+- label: Best time
+  value: September to November
+- label: Avoid
+  value: January to April, cyclone season
+- label: Suggested length
+  value: Two to three weeks for all three habitats
+sections:
+- heading: What birders come here for
+  paragraphs:
+  - Four bird families exist only in Madagascar. Mesites walk on the ground and barely fly. Ground-rollers look like rollers that chose life among the dead leaves. Asities are small understorey birds with blue or green wattles. Tetrakas are discreet songbirds, often green and yellow.
+  - Add the cuckoo-roller, alone in its family and shared with the Comoros, and the vangas, whose bills come in every shape. Each of these birds lives in a specific habitat, which is why you have to cross the island.
+- heading: The three forests to cover
+  paragraphs:
+  - The eastern rainforest holds the ground-rollers, Velvet Asity, Blue Coua and most of the vangas. Andasibe-Mantadia and Ranomafana are the two core sites. Masoala and Marojejy add Helmet Vanga, at the cost of several more days.
+  - The western dry forest is best seen at Ankarafantsika, near Mahajanga. Birders look for White-breasted Mesite, Van Dam's Vanga, Schlegel's Asity and three couas. The southwestern spiny forest, around Ifaty and Mangily, holds two birds many people put at the top of their list, Long-tailed Ground-roller and Subdesert Mesite.
+  table:
+    head:
+    - Site
+    - Habitat
+    - Target birds
+    - Time on site
+    rows:
+    - - Andasibe-Mantadia
+      - Rainforest
+      - Scaly and Pitta-like Ground-rollers, Velvet Asity, Nuthatch Vanga
+      - 2 to 3 days
+    - - Ranomafana
+      - Montane rainforest
+      - Rufous-headed Ground-roller, Red-fronted Coua, Brown Mesite
+      - 2 to 3 days
+    - - Zombitse
+      - Transitional dry forest
+      - Appert's Tetraka
+      - One morning
+    - - Ifaty and Mangily
+      - Spiny forest
+      - Long-tailed Ground-roller, Subdesert Mesite, Running Coua
+      - 2 days
+    - - Ankarafantsika
+      - Dry forest and lake
+      - White-breasted Mesite, Van Dam's Vanga, Schlegel's Asity
+      - 2 days
+- heading: In what order
+  paragraphs:
+  - The simplest route follows the RN7. You drive from Tana to Andasibe, come back through the capital, then head south to Ranomafana. The road continues towards Isalo and passes Zombitse, where one morning is enough for Appert's Tetraka. It ends in Toliara, an hour from Ifaty.
+  - For the west, the shortest way is the flight from Tana to Mahajanga, then two hours by road to Ankarafantsika. Put this stop at the start or end of the trip, so a domestic flight is never squeezed between two key sites. Delays are common.
+  bullets:
+  - 'Two weeks: Andasibe, Ranomafana, Zombitse, Ifaty'
+  - 'Three weeks: the same stops, plus Ankarafantsika and slack for flights'
+  - 'One month: add Masoala or Marojejy for Helmet Vanga'
+- heading: When to go
+  paragraphs:
+  - From September to November, birds sing and nest, and the heavy rains have not started. This is the period the African Bird Club recommends. For remote sites, aim for August and September, before the tracks get difficult.
+  - From January to April, cyclones and mud make several regions hard going. In June and July the forest is quieter. Nights are cool at Andasibe and Ranomafana, and some birds sing little.
+- heading: Guides, gear and rules
+  paragraphs:
+  - Hire a guide who knows birds. A good one recognises calls, knows where a given mesite is nesting this year and reads the understorey faster than you. In each park, ask for a bird specialist when you book. At Andasibe, the Mitsinjo association trains guides from the village and runs its own forest.
+  - Outings start at dawn. Between 6 and 9 am activity is high and the light is soft. Keep the afternoon for rest, then go out again late in the day and sometimes at night, for owls and scops owls.
+  bullets:
+  - 8x42 or 10x42 binoculars, more useful than a big telephoto lens in the rainforest
+  - A field guide, such as Sinclair and Langrand's
+  - A headlamp for night walks
+  - Neutral green or brown clothes, and shoes that cope with mud
+  - A notebook or the eBird app to log what you see
+tips:
+- kind: bonplan
+  text: Send your species list to the guide the day before. They will plan the outing around your priorities instead of following the usual loop.
+- kind: avoid
+  text: Playing recorded songs on a loop to draw a bird out. During the nesting season it disturbs the bird, and several parks advise against it.
+faq:
+- q: How many species can you see in two weeks?
+  a: It depends on the sites and the season. Covering the east and the southwest with good guides puts many of the commoner endemics within reach. Rare species such as Helmet Vanga need extra stops.
+- q: Should I book a bird guide in advance?
+  a: Yes, especially from September to November, when the best-known guides are in demand. Your hotel, the park office or your agency can contact them.
+- q: Can I go birding without a specialist tour?
+  a: Yes. With a driver-guide and local guides in each park, you will see plenty of birds on an ordinary trip. Just plan early-morning walks.
+- q: Which binoculars should I bring?
+  a: 8x42 or 10x42. In the rainforest the light is low and the birds are close. Brightness matters more than high magnification.
+sources:
+- name: African Bird Club, Madagascar
+  url: https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/
+- name: BirdLife International, South Malagasy spiny forests EBA
+  url: https://datazone.birdlife.org/eba/factsheet/113
+related:
+- nature/oiseaux
+- preparer/oiseaux-a-voir
+- preparer/oiseaux-d-eau
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/tulear-ifaty
+- destinations/ankarafantsika
+- preparer/vols-interieurs
