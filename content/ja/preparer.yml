@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを95のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを98のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -21,6 +21,15 @@ items:
 - name: "地域別の季節と健康"
   page: preparer/saisons-regions
   text: "地域ごとの天気、楽しみ方、季節によって気をつけたい病気。"
+- name: "水と食べもの"
+  page: preparer/eau-nourriture
+  text: "水道水、氷、ガルゴット、魚介類。安心して飲み食いできるものと、お腹を壊したときの対処法。"
+- name: "よくある詐欺"
+  page: preparer/arnaques
+  text: "ポーター、タクシー、路上両替、偽ガイド、モバイルマネーのSMS。よくある手口と防ぎ方。"
+- name: "電気と充電"
+  page: preparer/electricite
+  text: "コンセント、停電、発電機頼みのホテル。モバイルバッテリーで機器の充電を保つコツ。"
 - name: 12月・1月
   page: preparer/decembre-janvier
   text: 年末年始の旅：天気のよい地域、楽しみ方、避けたい場所。
