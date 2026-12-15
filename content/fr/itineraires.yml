@@ -1,13 +1,19 @@
 template: itineraries
 name: Itinéraires
-title: 'Itinéraires à Madagascar : de 7 à 21 jours | MadaTrust'
-description: 'Sept itinéraires jour par jour pour découvrir Madagascar, de 7 à 21 jours : RN7, grand Ouest, Nord, descente de la Tsiribihina, expédition au Makay et grand tour.'
+title: 'Itinéraires à Madagascar : de 2 à 21 jours | MadaTrust'
+description: 'Neuf itinéraires jour par jour pour découvrir Madagascar, de 2 à 21 jours : RN7, grand Ouest, Nord, descente de la Tsiribihina, expédition au Makay, côte Est, Antananarivo et grand tour.'
 kicker: Organiser son voyage
 breadcrumb:
 - name: Madagascar
   page: index
-intro: 'Madagascar est immense et les routes sont lentes : mieux vaut se limiter à une ou deux régions que courir tout le pays. Les sept itinéraires ci-dessous vont du plus court au plus complet. Chacun peut servir de base à votre demande de devis : les agences l''adaptent à vos dates, à votre budget et à votre rythme.'
+intro: 'Madagascar est immense et les routes sont lentes : mieux vaut se limiter à une ou deux régions que courir tout le pays. Les neuf itinéraires ci-dessous vont du plus court au plus complet. Chacun peut servir de base à votre demande de devis : les agences l''adaptent à vos dates, à votre budget et à votre rythme.'
 items:
+- name: "Antananarivo en 2 jours"
+  page: itineraires/tana-2-jours
+  length: "2 jours"
+  photo: destinations/antananarivo
+  route: "Haute-Ville · Analakely · Ambohimanga · Lemurs' Park"
+  text: "Le Rova, la Haute-Ville et les marchés, puis la colline royale d'Ambohimanga."
 - name: Lémuriens et baobabs
   page: itineraires/7-jours
   length: 7 jours
@@ -26,6 +32,12 @@ items:
   photo: destinations/tsingy-de-bemaraha
   route: Tana · Antsirabe · Miandrivazo · Tsiribihina · Tsingy · Morondava
   text: Le fleuve en pirogue, les Tsingy à pied, les baobabs pour finir.
+- name: "La côte Est en 10 jours"
+  page: itineraires/cote-est-10-jours
+  length: "10 jours"
+  photo: destinations/sainte-marie
+  route: "Tana · Andasibe · Pangalanes · Tamatave · Sainte-Marie"
+  text: "La forêt des indris, le canal des Pangalanes en bateau, puis Sainte-Marie."
 - name: Le Nord en 12 jours
   page: itineraires/nord-12-jours
   length: 12 jours
