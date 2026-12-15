@@ -1,0 +1,65 @@
+template: article
+kicker: Preparar el viaje
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Preparar
+  page: preparer
+name: Las aves que buscar
+title: 'Aves de Madagascar: las especies que buscar, bosque por bosque'
+description: 'Carracas terrestres, cúas, vangas, mesitos, asitis: las aves endémicas para su lista, los sitios donde los guías las encuentran y fotos para reconocerlas.'
+intro: Esta lista reúne las aves que los guías malgaches enseñan más a menudo a los viajeros, y algunas rarezas que justifican un desvío. Están ordenadas por bosque, porque en Madagascar cada medio tiene sus especies. Las fotos le ayudarán a reconocerlas sobre el terreno.
+facts_title: Lo esencial
+facts:
+- label: Selva húmeda (este)
+  value: Andasibe, Ranomafana, Masoala
+- label: Bosque seco (oeste)
+  value: Ankarafantsika, Kirindy
+- label: Bosque espinoso (suroeste)
+  value: Ifaty, Mangily, Zombitse
+- label: Momento del día
+  value: El amanecer, entre las 6 y las 9
+sections:
+- heading: Selva húmeda del este
+  paragraphs:
+  - El asiti aterciopelado es el emblema de Asity Madagascar, la asociación socia de BirdLife en la isla. El macho es negro, con una carúncula verde intenso sobre el ojo. Se ve en Andasibe y en Ranomafana, a menudo cerca de árboles en flor o con fruta.
+  - Las carracas terrestres son el gran acontecimiento de las mañanas en Mantadia y Ranomafana. La carraca terrestre pitoide, azul y rojiza, a veces se queda inmóvil en una rama baja. La escamosa, más rara, rebusca en el suelo. La de Crossley, de cabeza rojiza, se busca sobre todo en Ranomafana. El guía las localiza por el canto, y luego hay que esperar sin moverse.
+  - El cúa azul, todo azul con la piel desnuda alrededor del ojo, cruza el dosel saltando de rama en rama. El cúa de Reynaud, de frente rojiza, se queda en el sotobosque. Entre los vangas, el vanga azul y el vanga trepador, que sube por los troncos, se ven en Andasibe. El vanga de casco, con su enorme pico azul, exige una estancia en Masoala o Marojejy.
+- heading: Bosque seco del oeste
+  paragraphs:
+  - En Ankarafantsika, los senderos salen de la estación de Ampijoroa. El mesito pechiblanco vive allí en el suelo, en grupitos que caminan entre la hojarasca. El vanga de Van Dam, raro y localizado, y el asiti de Schlegel, con su antifaz verde y azul, están entre las especies que los ornitólogos vienen a buscar aquí.
+  - Los cúas son fáciles de ver en el oeste. El cúa de Coquerel y el cúa coronirrufo caminan por el suelo, el cúa crestado se queda en las ramas. El cúa gigante, el mayor de la familia, también se busca en Kirindy, cerca de Morondava. En los mismos bosques, el vanga picohoz hurga en la corteza con su largo pico curvo, en bandos ruidosos.
+  - El curol se ve tanto en los bosques secos como en los húmedos. Grande y cabezón, vuela despacio sobre los árboles lanzando un grito silbado. El macho es gris y la hembra rojiza y moteada.
+- heading: Bosque espinoso del suroeste
+  paragraphs:
+  - La carraca terrestre colilarga solo vive en el bosque de Mikea, una franja costera de unos 200 kilómetros entre los ríos Fiherenana y Mangoky. Los guías de Mangily, justo al norte de Ifaty, saben dónde encontrarla. Corre por el suelo entre los arbustos y suele cantar antes del amanecer.
+  - El mesito monias vive en el mismo bosque. Se desplaza en grupo y a veces se refugia en una rama baja cuando uno se acerca. El cúa corredor también frecuenta el bosque espinoso, y el cúa de Verreaux se busca más al sur, hacia Saint-Augustin y Tsimanampetsotsa.
+  - En la carretera del Isalo a Tuléar, el bosque de Zombitse alberga el tetraka de Appert, que solo vive en esta región. El circuito Ritikala, corto y fácil, suele bastar para verlo.
+- heading: Junto a las carreteras y en los pueblos
+  paragraphs:
+  - Algunas aves se ven sin entrar en un parque. El fodi rojo, endémico, se vuelve rojo intenso en época de cría y se posa en los arrozales. La abubilla de Madagascar camina por los jardines y los terrenos secos. El drongo crestado, negro con un pequeño copete, caza insectos desde un posadero.
+  - El martín pescador malgache, diminuto, azul y de pico rojo, acecha a orillas de ríos y arrozales, y el abejaruco malgache se posa en grupos en los cables eléctricos. Sobre los bosques, fíjese también en el gavilán culebrero de Madagascar, una rapaz gris que registra los huecos de los árboles con las patas.
+tips:
+- kind: bonplan
+  text: Pida al guía que escuche antes de buscar. Las carracas terrestres y los mesitos se encuentran primero de oído, y el guía sabrá hacia dónde caminar.
+- kind: avoid
+  text: Salir del sendero para acercarse a un ave en el suelo. La hará huir, y en el bosque espinoso los arbustos están llenos de pinchos.
+faq:
+- q: ¿Cuál es el ave más difícil de ver?
+  a: Entre las que se pueden buscar en un viaje, el vanga de casco, que obliga a ir a Masoala o Marojejy, y la carraca terrestre escamosa, discreta y poco común. Algunas especies muy raras casi nunca se dejan ver.
+- q: ¿Dónde ver la carraca terrestre colilarga?
+  a: En el bosque espinoso de Mikea, entre Tuléar y Morombe. La mayoría de los viajeros la busca en Mangily, al norte de Ifaty, con un guía local, temprano por la mañana.
+- q: ¿Son fáciles de ver los cúas?
+  a: La mayoría, sí. El cúa azul en el este, el cúa crestado y el cúa de Coquerel en el oeste se dejan ver a menudo. El cúa gigante pide algo más de paciencia.
+sources:
+- name: African Bird Club, Madagascar
+  url: https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/
+- name: BirdLife International, ficha de la carraca terrestre colilarga
+  url: https://datazone.birdlife.org/species/factsheet/long-tailed-ground-roller-uratelornis-chimaera/text
+related:
+- preparer/birdwatching
+- nature/oiseaux
+- preparer/oiseaux-d-eau
+- nature/foret-epineuse
+- destinations/zombitse
+- destinations/masoala
