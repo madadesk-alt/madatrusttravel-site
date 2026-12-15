@@ -1,0 +1,65 @@
+template: article
+kicker: Préparer son voyage
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Préparer
+  page: preparer
+name: Les oiseaux à chercher
+title: 'Oiseaux de Madagascar : les espèces à chercher, forêt par forêt'
+description: 'Brachyptérolles, couas, vangas, mésites, asités : les oiseaux endémiques à mettre sur votre liste, avec les sites où les guides les trouvent et des photos pour les reconnaître.'
+intro: Cette liste rassemble les oiseaux que les guides malgaches montrent le plus souvent aux voyageurs, et quelques raretés qui justifient un détour. Ils sont rangés par forêt, parce qu'à Madagascar chaque milieu a ses espèces. Les photos vous aideront à les reconnaître sur le terrain.
+facts_title: L'essentiel
+facts:
+- label: Forêt humide (Est)
+  value: Andasibe, Ranomafana, Masoala
+- label: Forêt sèche (Ouest)
+  value: Ankarafantsika, Kirindy
+- label: Forêt épineuse (Sud-Ouest)
+  value: Ifaty, Mangily, Zombitse
+- label: Moment de la journée
+  value: L'aube, entre 6 et 9 heures
+sections:
+- heading: Forêt humide de l'Est
+  paragraphs:
+  - L'asité velouté est le symbole d'Asity Madagascar, l'association partenaire de BirdLife sur l'île. Le mâle est noir, avec une caroncule vert vif au-dessus de l'œil. On le voit à Andasibe et à Ranomafana, souvent près des arbres en fleurs ou en fruits.
+  - Les brachyptérolles sont la grande affaire des matinées à Mantadia et à Ranomafana. Le brachyptérolle pittoïde, bleu et roux, se tient parfois immobile sur une branche basse. L'écailleux, plus rare, fouille le sol. Celui de Crossley, à tête rousse, se cherche surtout à Ranomafana. Le guide les repère à leur chant, puis il faut attendre sans bouger.
+  - Le coua bleu, tout bleu avec un tour de l'œil nu, traverse la canopée en sautant de branche en branche. Le coua de Reynaud, au front roux, reste dans le sous-bois. Côté vangas, le vanga bleu et le vanga sittelle, qui grimpe le long des troncs, se voient à Andasibe. Le vanga casqué, avec son énorme bec bleu, demande un séjour à Masoala ou à Marojejy.
+- heading: Forêt sèche de l'Ouest
+  paragraphs:
+  - À Ankarafantsika, les sentiers partent de la station d'Ampijoroa. La mésite variée y vit au sol, en petits groupes qui marchent dans les feuilles mortes. Le vanga de Van Dam, rare et localisé, et l'asité de Schlegel, au masque vert et bleu, font partie des espèces que les ornithologues viennent chercher ici.
+  - Les couas sont faciles à voir dans l'Ouest. Le coua de Coquerel et le coua à tête rousse marchent au sol, le coua huppé se tient dans les branches. Le coua géant, le plus grand de la famille, se cherche aussi à Kirindy, près de Morondava. Dans la même forêt, le falculie mantelé fouille l'écorce avec son long bec courbe, en bandes bruyantes.
+  - Le courol se voit dans les forêts sèches comme dans les forêts humides. Grand, avec une grosse tête, il vole lentement au-dessus des arbres en lançant un cri sifflé. Le mâle est gris, la femelle roux et tachetée.
+- heading: Forêt épineuse du Sud-Ouest
+  paragraphs:
+  - Le brachyptérolle à longue queue vit seulement dans la forêt de Mikea, une bande côtière d'environ 200 kilomètres entre les fleuves Fiherenana et Mangoky. Les guides de Mangily, juste au nord d'Ifaty, savent où le trouver. Il court au sol entre les buissons et chante souvent avant le lever du soleil.
+  - La mésite monias vit dans la même forêt. Elle se déplace en groupe et se réfugie parfois sur une branche basse quand on approche. Le coua coureur fréquente aussi la forêt épineuse, et le coua de Verreaux se cherche plus au sud, vers Saint-Augustin et Tsimanampetsotsa.
+  - Sur la route de l'Isalo à Tuléar, la forêt de Zombitse abrite le tétraka d'Appert, qui ne vit que dans cette région. Le circuit Ritikala, court et facile, suffit souvent pour le voir.
+- heading: Au bord des routes et dans les villages
+  paragraphs:
+  - Certains oiseaux se voient sans entrer dans un parc. Le foudi rouge, endémique, devient rouge vif en saison de reproduction et se pose dans les rizières. La huppe de Madagascar marche dans les jardins et les terrains secs. Le drongo malgache, noir avec une petite huppe, chasse les insectes depuis un perchoir.
+  - Le martin-pêcheur vintsi, minuscule, bleu avec un bec rouge, guette au bord des rivières et des rizières, et le guêpier de Madagascar se pose en groupes sur les fils électriques. Au-dessus des forêts, regardez aussi le gymnogène de Madagascar, un rapace gris qui fouille les trous des arbres avec ses pattes.
+tips:
+- kind: bonplan
+  text: Demandez au guide d'écouter avant de chercher. Les brachyptérolles et les mésites se trouvent d'abord à l'oreille, et le guide saura dans quelle direction marcher.
+- kind: avoid
+  text: Quitter le sentier pour s'approcher d'un oiseau au sol. Vous le ferez fuir, et dans la forêt épineuse, les buissons sont pleins d'épines.
+faq:
+- q: Quel est l'oiseau le plus difficile à voir ?
+  a: Parmi ceux que l'on peut chercher en voyage, le vanga casqué, qui demande d'aller à Masoala ou à Marojejy, et le brachyptérolle écailleux, discret et peu commun. Certaines espèces très rares ne se montrent presque jamais aux visiteurs.
+- q: Où voir le brachyptérolle à longue queue ?
+  a: Dans la forêt épineuse de Mikea, entre Tuléar et Morombe. La plupart des voyageurs le cherchent à Mangily, au nord d'Ifaty, avec un guide local, tôt le matin.
+- q: Les couas sont-ils faciles à voir ?
+  a: Oui, pour la plupart. Le coua bleu à l'est, le coua huppé et le coua de Coquerel à l'ouest se montrent souvent. Le coua géant demande un peu plus de patience.
+sources:
+- name: African Bird Club, Madagascar
+  url: https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/
+- name: BirdLife International, fiche du brachyptérolle à longue queue
+  url: https://datazone.birdlife.org/species/factsheet/long-tailed-ground-roller-uratelornis-chimaera/text
+related:
+- preparer/birdwatching
+- nature/oiseaux
+- preparer/oiseaux-d-eau
+- nature/foret-epineuse
+- destinations/zombitse
+- destinations/masoala
