@@ -1,0 +1,72 @@
+template: article
+kicker: "Reise vorbereiten"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Vorbereiten"
+  page: preparer
+name: "Wasser und Essen"
+title: "Essen und Trinken auf Madagaskar, ohne krank zu werden"
+description: "Leitungswasser, Eis, Rohkost, Garküchen, Meeresfrüchte: was man auf Madagaskar trinken und essen kann und was hilft, wenn der Magen rebelliert."
+intro: "Leitungswasser trinkt man auf Madagaskar nicht, auch nicht in Tana. Der Rest ist vor allem eine Frage der Gewohnheit: eine versiegelte Flasche, Gerichte, die dampfend heiß kommen, Obst, das Sie selbst schälen. Die meisten Reisenden, die krank werden, hatten einen mit Wasser gestreckten Saft oder einen rohen Salat. So vermeiden Sie das, ohne auf die madagassische Küche zu verzichten."
+facts_title: "Das Wichtigste"
+facts:
+- label: "Leitungswasser"
+  value: "Nie, auch nicht zum Zähneputzen"
+- label: "Unbedenklich zu trinken"
+  value: "Versiegeltes Flaschenwasser, Dosengetränke, heißer Tee oder Ranovola"
+- label: "Unbedenklich zu essen"
+  value: "Gekochte Gerichte, sehr heiß serviert, Schälobst, Brot, verpackte Kekse"
+- label: "Meiden"
+  value: "Eis unbekannter Herkunft, Rohkost, frische Säfte, rohe Muscheln"
+- label: "In die Reiseapotheke"
+  value: "Elektrolytpulver, Handdesinfektion, Entkeimungstabletten oder Filterflasche"
+sections:
+- heading: "Wasser: eine Regel ohne Ausnahme"
+  paragraphs:
+  - "Die britische Regierung sagt es ohne Umschweife: Leitungswasser auf Madagaskar ist nicht sicher. Trinken Sie Flaschenwasser oder abgekochtes Wasser und verzichten Sie auf Eis. Das gilt auch für die Zahnbürste. Stellen Sie eine offene Flasche neben das Waschbecken und machen Sie es sich zur Gewohnheit, auch in einem guten Hotel."
+  - "Flaschenwasser gibt es überall, vom kleinen Laden im Viertel bis zur Garküche an der Straße. Prüfen Sie vor dem Bezahlen, ob der Verschluss versiegelt ist. Es kommt vor, dass eine Flasche geöffnet und am Wasserhahn nachgefüllt wurde. An Busbahnhöfen und in Dörfern kaufen Sie besser verschlossene Packungen."
+  - "Auf Trekkingtouren oder abseits der Städte helfen Entkeimungstabletten oder eine Filterflasche. So hinterlassen Sie auch keine Dutzende Plastikflaschen in Gegenden, in denen niemand den Müll einsammelt. Wenn man Ihnen Ranovola serviert, das Reiswasser, das mit dem angerösteten Topfboden aufgekocht wird, trinken Sie es heiß: Es wurde gekocht und ist sicher."
+- heading: "Was man ohne Sorge isst"
+  photo: img/marche-legumes
+  paragraphs:
+  - "Die Regel ist einfach: heiß, gekocht und vor Ihren Augen zubereitet. Ein Romazava frisch aus dem Topf, Zebuspieße vom Holzkohlegrill, dampfender Reis, Mofo gasy, morgens frisch frittiert. Eine Garküche voller Madagassen, in der die Gerichte schnell weggehen, ist oft sicherer als ein leeres Restaurant, das sein Essen aufwärmt."
+  - "Obst, das Sie selbst schälen, ist unproblematisch. Mangos, Bananen, Litschis, Ananas, Orangen: schneiden oder schälen Sie sie selbst. Brot, Kekse und verpackte Lebensmittel sind ebenfalls sicher."
+  - "Vorsicht dagegen bei allem, was roh oder lauwarm ist. Salate, Rohkost und frische Kräuter werden mit Leitungswasser gewaschen. Frische Säfte und Smoothies werden oft mit Wasser oder Eis gestreckt. Der hausgemachte Joghurt, der am Straßenrand in Gläsern verkauft wird, schmeckt köstlich, steht aber manchmal stundenlang in der Sonne. Kaufen Sie ihn in einem Laden, der ihn kühlt."
+- heading: "Fisch, Meeresfrüchte und ein klares Verbot"
+  paragraphs:
+  - "An der Küste gehört der gegrillte Fang des Tages zu den besten Mahlzeiten der Reise. Gut gegarte Garnelen, Tintenfische und Langusten sind nicht riskanter als anderswo. Austern und rohe Muscheln essen Sie besser nur in einer seriösen Adresse, die sie am selben Tag einkauft."
+  - "Essen Sie niemals Meeresschildkröte, auch wenn man sie Ihnen in einem Dorf anbietet. Die Jagd auf Meeresschildkröten ist verboten, und ihr Fleisch hat auf Madagaskar schwere, manchmal tödliche Vergiftungen verursacht. Auch Haifleisch hat schon Massenvergiftungen ausgelöst. Wenn Ihnen ein Gericht zweifelhaft vorkommt, lehnen Sie höflich ab: Das nimmt Ihnen niemand übel."
+- heading: "Wenn der Magen rebelliert"
+  paragraphs:
+  - "Ein paar Tage Durchfall erwischen viele Reisende, auch vorsichtige. Am wichtigsten ist es, zu trinken. Lösen Sie Elektrolytpulver in Flaschenwasser auf und trinken Sie in kleinen Schlucken. Essen Sie weißen Reis, Bananen und Brot und lassen Sie Milch, Kaffee und Alkohol ein paar Tage weg."
+  - "Gehen Sie zum Arzt, wenn Sie Fieber haben, Blut im Stuhl ist oder es länger als drei Tage dauert. Ebenso, wenn Sie nichts mehr bei sich behalten, und sofort bei Kindern oder älteren Menschen. In Tana sind gute Kliniken leicht zu erreichen. Abseits der Städte rufen Sie Ihre Agentur oder Ihr Hotel an: Dort weiß man, wohin."
+  - "Fragen Sie vor der Abreise Ihren Arzt nach Impfungen gegen Hepatitis A und Typhus. Beide Krankheiten werden über Wasser und Lebensmittel übertragen, und die Gesundheitsbehörden empfehlen sie für Madagaskar."
+tips:
+- kind: bonplan
+  text: "Eine Filterflasche kostet so viel wie ein paar Tage Flaschenwasser und hält die ganze Reise. Auf Trekkingtouren im Andringitra oder im Makay ist sie sehr praktisch."
+- kind: avoid
+  text: "Ein Getränk ohne Eis bestellen und dann einen frischen Saft annehmen. Der Saft wird oft mit demselben Wasser zubereitet wie das Eis."
+faq:
+- q: "Kann ich mir mit Leitungswasser die Zähne putzen?"
+  a: "Lieber nicht. Manchmal reicht ein kleiner Schluck, um Durchfall auszulösen. Nehmen Sie Flaschenwasser."
+- q: "Ist das Eis in Hotels sicher?"
+  a: "In großen Hotels, die ihr Eis aus gefiltertem Wasser herstellen, oft ja. Anderswo wissen Sie nicht, woher das Wasser stammt. Im Zweifel lehnen Sie ab."
+- q: "Kann man in Garküchen essen?"
+  a: "Ja, wenn Sie heiße Gerichte direkt aus dem Topf wählen und die Garküche gut besucht ist. Meiden Sie Rohkost und kalte Saucen."
+- q: "Sollte ich Mittel gegen Durchfall mitnehmen?"
+  a: "Nehmen Sie Elektrolytpulver mit, das ist das Wichtigste. Alles andere besprechen Sie vor der Reise mit Ihrem Arzt: Manche Mittel sind bei Fieber nicht ratsam."
+- q: "Sind Milch und Joghurt sicher?"
+  a: "Industriell hergestellte, gekühlt verkaufte Produkte ja. Rohmilch und hausgemachter Joghurt, der in der Sonne stand, sind riskanter."
+sources:
+- name: "GOV.UK, Gesundheitshinweise für Madagaskar (englisch)"
+  url: https://www.gov.uk/foreign-travel-advice/madagascar/health
+- name: "CDC Yellow Book 2026, Vorsichtsmaßnahmen bei Wasser und Essen (englisch)"
+  url: https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/food-and-water-precautions-for-travelers.html
+related:
+- preparer/sante
+- preparer/gargotes
+- preparer/vegetarien-allergies
+- preparer/se-soigner
+- preparer/moins-de-dechets
+- culture/cuisine
