@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Quatre-vingt-quatorze guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Quatre-vingt-quinze guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -18,6 +18,9 @@ items:
 - name: Meilleure saison
   page: preparer/meilleure-saison
   text: 'Saison sèche, saison des pluies, cyclones et baleines : la bonne période selon les régions.'
+- name: "Saisons et santé par région"
+  page: preparer/saisons-regions
+  text: "Le temps qu'il fait dans chaque région, ce qu'on peut y faire et les maladies à surveiller selon la saison."
 - name: Décembre et janvier
   page: preparer/decembre-janvier
   text: 'Partir pour les fêtes : les régions où il fait beau, que faire et ce qu''il vaut mieux éviter.'
