@@ -1,0 +1,65 @@
+template: destination
+name: "红色石林"
+title: "伊罗多红色石林：迪耶戈以南的红色峡谷 | MadaTrust"
+description: "红色石林（Tsingy Rouges）实用指南：伊罗多河冲刷出的红土和砂岩尖峰，距迪耶戈-苏亚雷斯约两小时车程。四驱车交通、最佳季节和游览建议。"
+favourite: false
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "目的地"
+  page: destinations
+- name: "北部"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "红色石林最优价格"
+verdict: "这是一条由红土和红砂岩构成的峡谷，位于迪耶戈-苏亚雷斯以南约五十公里，由伊罗多河冲刷而成。侵蚀把岩石雕成了一根根砖红色的尖柱和薄刃。它和安卡拉纳、贝马拉哈的石林完全不同：这里的岩石松软易碎。半天就够，通常顺路去安卡拉纳或琥珀山时游览。"
+likes:
+- "岛上别处见不到的形状和颜色"
+- "很容易安排在迪耶戈和安卡拉纳之间"
+dislikes:
+- "最后几公里土路颠簸"
+- "景区几乎没有遮阴"
+sights:
+- name: "石林峡谷"
+  must: true
+  text: "红土尖柱密密排列在峡谷底部和两侧。"
+- name: "伊罗多河谷"
+  text: "冲刷出这片景观的河流，干燥的大地上只有河岸是绿的。"
+- name: "伊罗多村"
+  text: "景区附近的渔村，有些行程会经过这里。"
+tips:
+- kind: bonplan
+  text: "早点从迪耶戈出发。早晨的光线更柔和，还能在最热的时段之前走完。"
+- kind: avoid
+  text: "触摸或攀爬尖柱。岩石很软，一碰就掉渣，每次有人经过都会让景观受损。"
+getting_there:
+- how: "从迪耶戈-苏亚雷斯出发"
+  text: "沿6号国道南行，再转向东的土路。全程约两小时，其中土路约四十分钟，需要四驱车。"
+- how: "继续南下"
+  text: "可以和沿6号国道继续南下去安卡拉纳的行程结合。"
+facts:
+- label: "几天"
+  value: "半天"
+- label: "最佳季节"
+  value: "4月至11月旱季"
+- label: "进入"
+  value: "土路建议乘四驱车"
+related:
+- destinations/diego-suarez
+- destinations/ankarana
+- destinations/montagne-d-ambre
+- destinations/tsingy-de-bemaraha
+faq:
+- q: "它和贝马拉哈石林有什么不同？"
+  a: "贝马拉哈和安卡拉纳的石林是坚硬锋利的石灰岩，人在石林中穿行。红色石林则是红土和砂岩，一种被伊罗多河冲刷出来的软岩。游览靠步行，几乎全程在太阳底下。"
+- q: "需要多长时间？"
+  a: "从迪耶戈出发含路程半天。在景区走一两个小时就能看完各个观景点。"
+- q: "需要四驱车吗？"
+  a: "需要，最后几公里是土路，雨后尤其难走。大多数游客跟迪耶戈出发的旅行团前往。"
+- q: "什么时候去最好？"
+  a: "4月至11月的旱季。雨季土路可能很难通行。"
+sources:
+- name: "维基百科：Tsingy Rouge（英文）"
+  url: https://en.wikipedia.org/wiki/Tsingy_Rouge
+- name: "Evaneos：红色石林之旅（法文）"
+  url: https://www.evaneos.fr/madagascar/voyage/etape/7316-tsingy-rouges/
