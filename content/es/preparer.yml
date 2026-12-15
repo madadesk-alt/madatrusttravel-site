@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Noventa y cinco guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Noventa y ocho guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -21,6 +21,15 @@ items:
 - name: "Estaciones y salud por región"
   page: preparer/saisons-regions
   text: "El tiempo en cada región, qué hacer allí y qué enfermedades vigilar según la estación."
+- name: "Agua y comida"
+  page: preparer/eau-nourriture
+  text: "Agua del grifo, hielo, gargotes, marisco: qué se bebe y se come sin riesgo, y qué hacer si el estómago se resiente."
+- name: "Timos que evitar"
+  page: preparer/arnaques
+  text: "Maleteros, taxis, cambio en la calle, falsos guías, SMS de dinero móvil: las trampas habituales y cómo evitarlas."
+- name: "Electricidad y recarga"
+  page: preparer/electricite
+  text: "Enchufes, cortes de luz, hoteles con generador: mantener los aparatos cargados con una batería externa."
 - name: Diciembre y enero
   page: preparer/decembre-janvier
   text: 'Viajar en las fiestas: dónde hace buen tiempo, qué hacer y qué conviene evitar.'
