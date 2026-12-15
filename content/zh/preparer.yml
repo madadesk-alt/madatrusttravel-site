@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "九十四篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "九十五篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -18,6 +18,9 @@ items:
 - name: "最佳旅行时间"
   page: preparer/meilleure-saison
   text: "旱季、雨季、气旋和鲸鱼：每个地区的合适时间。"
+- name: "各地区的季节与健康"
+  page: preparer/saisons-regions
+  text: "各地区的天气、玩法，以及不同季节需要留意的疾病。"
 - name: "12月和1月"
   page: preparer/decembre-janvier
   text: "假期出行：哪里天气好、做什么、避开什么。"
