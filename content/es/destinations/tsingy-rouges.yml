@@ -1,0 +1,65 @@
+template: destination
+name: "Tsingy rojos"
+title: "Tsingy rojos de Irodo: el cañón rojo al sur de Diego | MadaTrust"
+description: "Guía práctica de los Tsingy rojos: agujas de laterita y arenisca excavadas por el río Irodo, a unas dos horas de Diego-Suarez. Acceso en 4x4, mejor época y consejos."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinos"
+  page: destinations
+- name: "El Norte"
+verified_on: "[FECHA]"
+verified_by: "[NOMBRE / AGENCIA]"
+quote_title: "Tsingy rojos al mejor precio"
+verdict: "Un cañón de laterita y arenisca roja, excavado por el río Irodo a unos cincuenta kilómetros al sur de Diego-Suarez. La erosión ha esculpido agujas y láminas de color rojo ladrillo. Estos tsingy no se parecen a los del Ankarana ni a los de Bemaraha: la roca es blanda y se desmenuza. Basta medio día, a menudo de camino al Ankarana o a la Montaña de Ámbar."
+likes:
+- "Formas y colores que no se ven en ningún otro lugar de la isla"
+- "Una excursión fácil de encajar entre Diego y el Ankarana"
+dislikes:
+- "Una pista llena de baches en los últimos kilómetros"
+- "Casi no hay sombra en el lugar"
+sights:
+- name: "El cañón de los tsingy"
+  must: true
+  text: "Agujas de laterita roja muy juntas, en el fondo y en las laderas del cañón."
+- name: "El valle del Irodo"
+  text: "El río que excavó el lugar, con sus orillas verdes en medio de un paisaje seco."
+- name: "El pueblo de Irodo"
+  text: "Un pueblo de pescadores cerca del lugar, por el que pasan algunas excursiones."
+tips:
+- kind: bonplan
+  text: "Salga temprano de Diego. La luz de la mañana es más suave y camina antes de las horas de más calor."
+- kind: avoid
+  text: "Tocar o trepar a las agujas. La roca es blanda y se desmorona, y el lugar se deteriora con cada visita."
+getting_there:
+- how: "Desde Diego-Suarez"
+  text: "por la RN6 hacia el sur y luego una pista hacia el este. Calcule unas dos horas, de ellas unos cuarenta minutos de pista, en 4x4."
+- how: "Hacia el sur"
+  text: "la visita se combina bien con la carretera al Ankarana, más al sur por la RN6."
+facts:
+- label: "Cuántos días"
+  value: "Medio día"
+- label: "Mejor época"
+  value: "De abril a noviembre, estación seca"
+- label: "Acceso"
+  value: "4x4 recomendado para la pista"
+related:
+- destinations/diego-suarez
+- destinations/ankarana
+- destinations/montagne-d-ambre
+- destinations/tsingy-de-bemaraha
+faq:
+- q: "¿Qué diferencia hay con los Tsingy de Bemaraha?"
+  a: "Los tsingy de Bemaraha y del Ankarana son de caliza dura y muy cortante, y se camina entre ellos. Los Tsingy rojos son de laterita y arenisca, una roca blanda que ha excavado el río Irodo. Se recorren a pie, casi siempre a pleno sol."
+- q: "¿Cuánto tiempo hace falta?"
+  a: "Medio día desde Diego, trayecto incluido. Allí basta con una o dos horas para ver los miradores."
+- q: "¿Hace falta un 4x4?"
+  a: "Sí, para la pista de los últimos kilómetros, sobre todo después de la lluvia. La mayoría de los visitantes llegan con una excursión organizada desde Diego."
+- q: "¿Cuándo ir?"
+  a: "En la estación seca, de abril a noviembre. En la estación de lluvias la pista puede complicarse."
+sources:
+- name: "Wikipedia: Tsingy Rouge (inglés)"
+  url: https://en.wikipedia.org/wiki/Tsingy_Rouge
+- name: "Evaneos: viaje a los Tsingy rojos (francés)"
+  url: https://www.evaneos.fr/madagascar/voyage/etape/7316-tsingy-rouges/
