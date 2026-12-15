@@ -1,13 +1,19 @@
 template: itineraries
 name: モデルコース
-title: マダガスカル旅行モデルコース：7〜21日 | MadaTrust
-description: マダガスカルを巡る7つの日程別モデルコース（7〜21日）：RN7、西部、北部、ツィリビヒナ川下り、マカイ探検、島を一周する大周遊。
+title: マダガスカル旅行モデルコース：2〜21日 | MadaTrust
+description: マダガスカルを巡る9つの日程別モデルコース（2〜21日）：RN7、西部、北部、ツィリビヒナ川下り、マカイ探検、東海岸、アンタナナリボ、島を一周する大周遊。
 kicker: 旅の計画
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: マダガスカルは広く、道路の移動には時間がかかります。国中を駆け回るより、1〜2つの地域に絞るのがおすすめです。下の7つのコースは、短いものから充実したものまで並んでいます。どれも見積もり依頼のたたき台になり、旅行会社が日程、予算、ペースに合わせて調整します。
+intro: マダガスカルは広く、道路の移動には時間がかかります。国中を駆け回るより、1〜2つの地域に絞るのがおすすめです。下の9つのコースは、短いものから充実したものまで並んでいます。どれも見積もり依頼のたたき台になり、旅行会社が日程、予算、ペースに合わせて調整します。
 items:
+- name: "アンタナナリボ2日間"
+  page: itineraires/tana-2-jours
+  length: "2日間"
+  photo: destinations/antananarivo
+  route: "旧市街 · アナラケリ · アンブヒマンガ · レムールズ・パーク"
+  text: "ロヴァ、旧市街、市場、そして王の丘アンブヒマンガ。"
 - name: キツネザルとバオバブ
   page: itineraires/7-jours
   length: 7日間
@@ -26,6 +32,12 @@ items:
   photo: destinations/tsingy-de-bemaraha
   route: タナ · アンツィラベ · ミアンドリバゾ · ツィリビヒナ · ツィンギ · ムルンダバ
   text: 丸木舟で川を下り、歩いてツィンギへ、最後はバオバブ。
+- name: "東海岸10日間"
+  page: itineraires/cote-est-10-jours
+  length: "10日間"
+  photo: destinations/sainte-marie
+  route: "タナ · アンダシベ · パンガラヌ運河 · タマタヴ · サント・マリー島"
+  text: "インドリの森、船で巡るパンガラヌ運河、そしてサント・マリー島。"
 - name: 北部12日間
   page: itineraires/nord-12-jours
   length: 12日間
