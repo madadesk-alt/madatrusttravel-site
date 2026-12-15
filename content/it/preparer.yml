@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Novantacinque guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Novantotto guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -21,6 +21,15 @@ items:
 - name: "Stagioni e salute per regione"
   page: preparer/saisons-regions
   text: "Il tempo in ogni regione, cosa fare e quali malattie tenere d'occhio a seconda della stagione."
+- name: "Acqua e cibo"
+  page: preparer/eau-nourriture
+  text: "Acqua del rubinetto, ghiaccio, gargote, frutti di mare: cosa si beve e si mangia senza rischi, e cosa fare se lo stomaco fa i capricci."
+- name: "Truffe da evitare"
+  page: preparer/arnaques
+  text: "Facchini, taxi, cambio per strada, finte guide, SMS di mobile money: le trappole comuni e come evitarle."
+- name: "Elettricità e ricarica"
+  page: preparer/electricite
+  text: "Prese, blackout, alberghi a generatore: tenere carichi gli apparecchi con un power bank."
 - name: Dicembre e gennaio
   page: preparer/decembre-janvier
   text: 'Partire durante le feste: dove fa bello, cosa fare e cosa evitare.'
