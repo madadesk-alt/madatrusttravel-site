@@ -1,0 +1,72 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan"
+  page: preparer
+name: "Water and food"
+title: "Eating and drinking in Madagascar without getting sick"
+description: "Tap water, ice, raw vegetables, street eateries, seafood: what you can safely eat and drink in Madagascar, and what to do if your stomach plays up."
+intro: "Tap water is not safe to drink in Madagascar, not even in Tana. The rest mostly takes a bit of method: a sealed bottle, dishes served piping hot, fruit you peel yourself. Most travellers who get sick had a juice cut with water or a raw salad. Here is how to avoid that without missing out on Malagasy food."
+facts_title: "Key points"
+facts:
+- label: "Tap water"
+  value: "Never, not even to brush your teeth"
+- label: "Safe to drink"
+  value: "Sealed bottled water, canned drinks, hot tea or ranovola"
+- label: "Safe to eat"
+  value: "Cooked dishes served piping hot, fruit you peel, bread, packaged biscuits"
+- label: "Avoid"
+  value: "Ice of unknown origin, raw vegetables, fresh juice, raw shellfish"
+- label: "In your kit"
+  value: "Oral rehydration salts, hand gel, purification tablets or a filter bottle"
+sections:
+- heading: "Water: the rule with no exceptions"
+  paragraphs:
+  - "The British government puts it plainly: tap water in Madagascar is unsafe. Drink bottled or boiled water and avoid ice. That goes for your toothbrush too. Keep an open bottle by the sink and make it a habit, even in a good hotel."
+  - "Bottled water is sold everywhere, from the corner shop to the roadside eatery. Check the cap is properly sealed before you pay. A bottle reopened and refilled at the tap does happen. At bus stations and in villages, buy sealed packs."
+  - "On a trek or in the bush, take purification tablets or a filter bottle. You will also avoid leaving dozens of plastic bottles behind, a real problem in areas where nothing gets collected. If you are served ranovola, the rice water boiled with the toasted bottom of the pot, drink it while it is hot: it has been boiled, so it is safe."
+- heading: "What you can eat without worry"
+  photo: img/marche-legumes
+  paragraphs:
+  - "The rule is simple: hot, cooked, and in front of you. A romazava straight from the pot, zebu skewers grilled over embers, steaming rice, mofo gasy fried that morning. A busy gargote full of Malagasy customers, where dishes turn over fast, is often safer than an empty restaurant reheating its food."
+  - "Fruit you peel yourself is fine. Mangoes, bananas, lychees, pineapples, oranges: cut or peel them yourself. Bread, biscuits and packaged products are safe too."
+  - "Be wary of anything raw or lukewarm. Salads, raw vegetables and fresh herbs are washed in tap water. Fresh juices and smoothies are often topped up with water or ice. Homemade yoghurt sold in jars by the roadside is delicious, but it sometimes sits in the sun for hours. Buy it from a shop that keeps it cold."
+- heading: "Fish, seafood and one firm ban"
+  paragraphs:
+  - "On the coast, the grilled catch of the day is one of the best meals of the trip. Well-cooked prawns, squid and lobster are no riskier than anywhere else. Skip oysters and raw shellfish unless the place is reputable and buys them the same day."
+  - "Never eat sea turtle, even if it is offered in a village. Hunting sea turtles is illegal, and in Madagascar their meat has caused serious, sometimes fatal, poisonings. Shark meat has also caused mass poisonings. If a dish looks doubtful, decline politely: nobody will hold it against you."
+- heading: "If your stomach plays up"
+  paragraphs:
+  - "A few days of diarrhoea hits many travellers, careful ones included. The priority is to drink. Mix oral rehydration salts into bottled water and sip it slowly. Eat white rice, bananas and bread, and leave milk, coffee and alcohol aside for a few days."
+  - "See a doctor if you have a fever, blood in your stools, or if it lasts more than three days. The same applies if you cannot keep anything down, and straight away for a child or an elderly person. In Tana, good clinics are easy to reach. In the bush, call your agency or your hotel: they will know where to go."
+  - "Before you leave, ask your doctor about vaccines against hepatitis A and typhoid. Both spread through water and food, and health authorities recommend them for Madagascar."
+tips:
+- kind: bonplan
+  text: "A filter bottle costs about as much as a few days of bottled water and lasts the whole trip. It is very handy on treks in Andringitra or the Makay."
+- kind: avoid
+  text: "Asking for no ice and then accepting a fresh juice. The juice is often made with the same water as the ice."
+faq:
+- q: "Can I brush my teeth with tap water?"
+  a: "Better not. A small sip is sometimes enough to set off diarrhoea. Use bottled water."
+- q: "Is hotel ice safe?"
+  a: "In large hotels that make ice from filtered water, often yes. Elsewhere you do not know where the water came from. If in doubt, say no."
+- q: "Can I eat in gargotes?"
+  a: "Yes, if you choose hot dishes straight from the pot in a busy place. Avoid raw vegetables and cold sauces."
+- q: "Should I bring medicine for diarrhoea?"
+  a: "Bring oral rehydration salts, which matter most. For anything else, ask your doctor before you go: some medicines are not advised if you have a fever."
+- q: "Are milk and yoghurt safe?"
+  a: "Factory products kept in the fridge, yes. Raw milk and homemade yoghurt left in the sun are riskier."
+sources:
+- name: "GOV.UK, health advice for Madagascar"
+  url: https://www.gov.uk/foreign-travel-advice/madagascar/health
+- name: "CDC Yellow Book 2026, food and water precautions"
+  url: https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/food-and-water-precautions-for-travelers.html
+related:
+- preparer/sante
+- preparer/gargotes
+- preparer/vegetarien-allergies
+- preparer/se-soigner
+- preparer/moins-de-dechets
+- culture/cuisine
