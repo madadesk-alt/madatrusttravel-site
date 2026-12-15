@@ -1,13 +1,19 @@
 template: itineraries
 name: 推荐路线
-title: 马达加斯加路线：7至21天 | MadaTrust
-description: 七条按日安排的马达加斯加路线，7至21天：7号国道、狂野西部、北部、齐里比希纳河之旅、马凯探险和环岛大线。
+title: 马达加斯加路线：2至21天 | MadaTrust
+description: 九条按日安排的马达加斯加路线，2至21天：7号国道、狂野西部、北部、齐里比希纳河之旅、马凯探险、东海岸、塔那那利佛和环岛大线。
 kicker: 规划您的旅行
 breadcrumb:
 - name: 马达加斯加
   page: index
-intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面七条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
+intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面九条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
 items:
+- name: "塔那那利佛2天"
+  page: itineraires/tana-2-jours
+  length: "2天"
+  photo: destinations/antananarivo
+  route: "上城 · 阿纳拉凯利 · 安布希曼加 · 狐猴公园"
+  text: "女王宫、上城和市场，再去安布希曼加皇家山丘。"
 - name: 狐猴与猴面包树
   page: itineraires/7-jours
   length: 7天
@@ -26,6 +32,12 @@ items:
   photo: destinations/tsingy-de-bemaraha
   route: 塔那 · 安齐拉贝 · 米安德里瓦祖 · 齐里比希纳 · 钦吉 · 穆龙达瓦
   text: 乘独木舟游河，徒步钦吉，最后以猴面包树收尾。
+- name: "东海岸10天"
+  page: itineraires/cote-est-10-jours
+  length: "10天"
+  photo: destinations/sainte-marie
+  route: "塔那 · 安达西贝 · 庞加兰运河 · 塔马塔夫 · 圣玛丽岛"
+  text: "大狐猴的森林、乘船游庞加兰运河，最后到圣玛丽岛。"
 - name: 北部12天
   page: itineraires/nord-12-jours
   length: 12天
