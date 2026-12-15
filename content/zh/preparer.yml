@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "九十一篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "九十四篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -234,6 +234,15 @@ items:
 - name: "青蛙"
   page: preparer/grenouilles
   text: "300多个物种：主要在夜间，去哪里、怎么看。"
+- name: "观鸟"
+  page: preparer/birdwatching
+  text: "要走的三种森林、行程顺序、季节、向导和望远镜。"
+- name: "值得寻找的鸟"
+  page: preparer/oiseaux-a-voir
+  text: "地三宝鸟、马岛鹃、钩嘴鵙和拟鹑：按森林列出的鸟种，附照片。"
+- name: "水鸟和海鸟"
+  page: preparer/oiseaux-d-eau
+  text: "火烈鸟、海雕、马岛鸭和鹲：在哪里、什么时候能看到。"
 - name: "红树林与海豚"
   page: preparer/mangroves-dauphins
   text: "鲸鱼季以外的海豚和红树林，从贝岛到马哈赞加。"
