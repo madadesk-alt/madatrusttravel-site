@@ -1,0 +1,65 @@
+template: destination
+name: "Tsingy Rouges"
+title: "Tsingy Rouges of Irodo: the red canyon south of Diego | MadaTrust"
+description: "Practical guide to the Tsingy Rouges: laterite and sandstone pinnacles carved by the Irodo river, about two hours from Diego-Suarez. 4x4 access, best season and tips."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "The North"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Tsingy Rouges at the best price"
+verdict: "A canyon of red laterite and sandstone, carved by the Irodo river about fifty kilometres south of Diego-Suarez. Erosion has shaped it into brick-red needles and blades. These tsingy look nothing like those of Ankarana or Bemaraha: the rock is soft and crumbly. Half a day is enough, often on the way to Ankarana or Montagne d'Ambre."
+likes:
+- "Shapes and colours you will not see anywhere else on the island"
+- "An easy trip to fit in between Diego and Ankarana"
+dislikes:
+- "A bumpy track for the last few kilometres"
+- "Almost no shade on site"
+sights:
+- name: "The tsingy canyon"
+  must: true
+  text: "Red laterite needles packed close together, at the bottom and along the sides of the canyon."
+- name: "The Irodo valley"
+  text: "The river that carved the site, with green banks in the middle of a dry landscape."
+- name: "Irodo village"
+  text: "A fishing village near the site that some excursions pass through."
+tips:
+- kind: bonplan
+  text: "Leave Diego early. The morning light is softer, and you walk before the hottest hours."
+- kind: avoid
+  text: "Touching or climbing the pinnacles. The rock is soft and crumbles, and the site wears away with every visit."
+getting_there:
+- how: "From Diego-Suarez"
+  text: "south on the RN6, then a track to the east. Allow about two hours, including some forty minutes of track, in a 4x4."
+- how: "Heading south"
+  text: "the visit fits well with the road to Ankarana, further south on the RN6."
+facts:
+- label: "How many days"
+  value: "Half a day"
+- label: "Best time"
+  value: "April to November, dry season"
+- label: "Access"
+  value: "4x4 advised for the track"
+related:
+- destinations/diego-suarez
+- destinations/ankarana
+- destinations/montagne-d-ambre
+- destinations/tsingy-de-bemaraha
+faq:
+- q: "How are they different from the Tsingy de Bemaraha?"
+  a: "The tsingy of Bemaraha and Ankarana are hard, razor-sharp limestone that you walk through. The Tsingy Rouges are laterite and sandstone, a soft rock hollowed out by the Irodo river. You explore it on foot, almost always in full sun."
+- q: "How much time do I need?"
+  a: "Half a day from Diego, travel included. On site, an hour or two is enough to see the viewpoints."
+- q: "Do I need a 4x4?"
+  a: "Yes, for the track over the last few kilometres, especially after rain. Most visitors come on an organised trip from Diego."
+- q: "When should I go?"
+  a: "In the dry season, from April to November. In the rainy season the track can get difficult."
+sources:
+- name: "Wikipedia: Tsingy Rouge"
+  url: https://en.wikipedia.org/wiki/Tsingy_Rouge
+- name: "Evaneos: Red Tsingy"
+  url: https://www.evaneos.com/madagascar/holidays/places/7316-red-tsingy

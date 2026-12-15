@@ -1,0 +1,65 @@
+template: destination
+name: "Lake Tritriva"
+title: "Lake Tritriva: the crater lake near Antsirabe | MadaTrust"
+description: "Practical guide to Lake Tritriva: a crater lake about 160 metres deep, the legend of the two lovers, the swimming ban, and how to get there from Antsirabe and Belazao."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "The Highlands"
+verified_on: "[DATE]"
+verified_by: "[NAME / AGENCY]"
+quote_title: "Lake Tritriva at the best price"
+verdict: "A small, dark green lake at the bottom of an old crater, about fifteen kilometres west of Antsirabe, past Lake Andraikiba. The water goes down to about 160 metres, and the lake is said to drop during the rainy season and rise again in the dry season. People come for the setting, for the legend of the two lovers and for the path along the water. Allow half a day from Antsirabe."
+likes:
+- "A striking site half an hour from Antsirabe"
+- "A real Malagasy legend, told on the spot"
+dislikes:
+- "A poor final stretch of track after rain"
+- "No swimming allowed"
+sights:
+- name: "The lake and the crater"
+  must: true
+  text: "Dark green water enclosed by rocky walls, seen from above and then from the shore."
+- name: "The lake path"
+  text: "A path goes down to the water and runs along the lake, with views of the crater walls."
+- name: "Lake Andraikiba"
+  text: "Another lake, larger and more open, on the road from Antsirabe."
+tips:
+- kind: bonplan
+  text: "Combine Tritriva with Lake Andraikiba and the rice terraces of Betafo on the same day: they are all on the same road."
+- kind: avoid
+  text: "Swimming. The lake is fady, meaning it is under a taboo, and swimming is forbidden."
+getting_there:
+- how: "From Antsirabe"
+  text: "west on the Betafo road, about 15 km. The last part is a track, easier in a 4x4 after rain."
+- how: "By public transport"
+  text: "taxi-brousse to Belazao, then walk the rest of the way."
+facts:
+- label: "How many days"
+  value: "Half a day from Antsirabe"
+- label: "Best time"
+  value: "All year, path safer from April to October"
+- label: "Swimming"
+  value: "Forbidden, the lake is fady"
+related:
+- destinations/antsirabe
+- destinations/betafo
+- destinations/ampefy
+- culture/fady
+faq:
+- q: "Can you swim in Lake Tritriva?"
+  a: "No. The lake is fady: a local taboo forbids swimming. Respect it, all the more so as the banks are steep and the water very deep."
+- q: "What is the legend of the lake?"
+  a: "The story goes that two young lovers, Rabeniomby and Ravolahanta, threw themselves into the lake together because their parents refused to let them marry. Guides and locals will tell you the story on the spot."
+- q: "Is it true that the lake rises in the dry season?"
+  a: "That is what people say: the level supposedly falls during the rains and rises again afterwards. The phenomenon, often put down to underground siphons, is part of the lake's mystery."
+- q: "How much time should I allow?"
+  a: "Half a day from Antsirabe."
+sources:
+- name: "Wikipedia: Lake Tritriva"
+  url: https://en.wikipedia.org/wiki/Lake_Tritriva
+- name: "MadaCamp: Tritriva"
+  url: https://madacamp.com/Tritriva
