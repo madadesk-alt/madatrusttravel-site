@@ -1,0 +1,70 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Electricidad y recarga"
+title: "Electricidad en Madagascar: enchufes, cortes de luz y batería externa"
+description: "Enchufes y voltaje, cortes programados de la Jirama, hoteles con generador: cómo mantener cargados el teléfono, la cámara y la linterna durante un viaje a Madagascar."
+intro: "Madagascar usa los mismos enchufes que Francia, así que la mayoría de los viajeros que vienen de España o del resto de la Europa continental no necesitan adaptador. El problema son los cortes de luz. Son frecuentes en Tana y en provincias, y muchos hoteles en zonas remotas solo encienden el generador por la noche. Una batería externa cargada lo resuelve casi todo, y allí se compra por muy poco."
+facts_title: "Lo esencial"
+facts:
+- label: "Voltaje"
+  value: "230 V, 50 Hz"
+- label: "Enchufes"
+  value: "Tipos C y E, como en España y Francia"
+- label: "Cortes de luz"
+  value: "Frecuentes, también en Tana"
+- label: "Imprescindible"
+  value: "Una batería externa cargada y una linterna frontal"
+- label: "En avión"
+  value: "Batería externa solo en cabina, nunca facturada"
+sections:
+- heading: "Enchufes y voltaje"
+  paragraphs:
+  - "Madagascar usa los enchufes franceses: el tipo C, de dos clavijas redondas, y el tipo E, con la clavija de tierra que sale de la toma de pared. La corriente es de 230 voltios y 50 hercios. Si viene de la Europa continental, sus cargadores se enchufan sin adaptador."
+  - "Si viene del Reino Unido, Suiza, América, Japón, China o el Golfo, lleve un adaptador universal. Para el voltaje, mire la etiqueta de sus cargadores: la mayoría de los de móvil y portátil indican «100-240 V» y funcionan en cualquier sitio. Un secador o una maquinilla pensados solo para 110 V se quemarán."
+  - "Una pequeña regleta resulta útil: las habitaciones suelen tener un solo enchufe libre, a veces mal situado."
+- heading: "Cortes y apagones programados"
+  paragraphs:
+  - "La Jirama, la compañía nacional de agua y electricidad, no produce lo suficiente para cubrir la demanda. Organiza a menudo cortes rotativos: cada barrio se queda sin luz por turnos, con frecuencia a las horas en que todo el mundo enciende a la vez. Todavía en julio de 2026, L'Express de Madagascar informaba de cortes rotativos en Tana y en otras ciudades."
+  - "Los buenos hoteles tienen un generador que toma el relevo en segundos o minutos. En los alojamientos pequeños y en zonas remotas, a veces el generador solo funciona unas horas por la noche, o todo va con energía solar. Pregunte al llegar a qué hora hay corriente y cárguelo todo entonces. El wifi suele caer con la electricidad."
+- heading: "La batería externa, su mejor aliada"
+  paragraphs:
+  - "Una batería externa, o power bank, permite recargar el teléfono, la batería de la cámara, la linterna frontal o el lector electrónico cuando los enchufes no dan nada. En un largo trayecto en taxi-brousse o en dos días de acampada en el Makay, a menudo es la única fuente de energía."
+  - "Puede llevarla desde casa o comprarla allí: se venden baratas en los mercados y en las tiendas de telefonía, tanto en Tana como en las ciudades de provincia. Pruébela delante del vendedor y, si puede, elija una marca conocida. En los modelos más baratos, la capacidad que indica la etiqueta a veces está muy por encima de la real."
+  - "Para un viaje de dos o tres semanas, una batería de 10 000 a 20 000 mAh suele bastar para un teléfono y algunos aparatos. Si hace muchas fotos, lleve también dos o tres baterías de repuesto para la cámara y cárguelas en cuanto vuelva la luz."
+- heading: "En avión y en trekking"
+  paragraphs:
+  - "Las baterías externas viajan en cabina, nunca en el equipaje facturado, y la regla es la misma en los vuelos interiores. Por encima de 100 Wh, unos 27 000 mAh, hace falta la autorización de la aerolínea. Algunas compañías prohíben además usarlas durante el vuelo: compruébelo antes de embarcar."
+  - "En un trekking de varios días, un pequeño panel solar plegable sujeto a la mochila recarga la batería mientras camina. Funciona sobre todo en el Oeste y el Sur, donde el cielo está despejado. Lleve también pilas de repuesto para la linterna frontal: en los pueblos anochece rápido y a menudo no hay alumbrado."
+tips:
+- kind: bonplan
+  text: "Enchúfelo todo en cuanto vuelva la luz, aunque solo esté a medio gastar. El próximo corte no avisa."
+- kind: avoid
+  text: "Contar con la toma USB de un taxi-brousse o de un barco. Cuando existe, rara vez funciona."
+faq:
+- q: "¿Hace falta adaptador para Madagascar?"
+  a: "No si viene de España, Francia o Alemania: los enchufes son los mismos. Sí si viene del Reino Unido, Suiza, América, Japón o China."
+- q: "¿Son frecuentes los cortes de luz?"
+  a: "Sí, en Tana y en provincias. Duran de unos minutos a unas horas. Los buenos hoteles tienen generador."
+- q: "¿Dónde comprar una batería externa en Madagascar?"
+  a: "En los mercados y en las tiendas de telefonía de cualquier ciudad. Es barata. Pruébela antes de pagar."
+- q: "¿Se puede llevar una batería externa en la maleta facturada?"
+  a: "No. Tiene que ir en el equipaje de mano, tanto en vuelos internacionales como interiores."
+- q: "¿Hay electricidad en los lodges de zonas remotas?"
+  a: "A menudo solo unas horas por la noche, con generador o paneles solares. Pregunte los horarios al llegar."
+sources:
+- name: "WorldStandards, enchufes y voltaje en Madagascar (inglés)"
+  url: https://www.worldstandards.eu/?p=10711
+- name: "L'Express de Madagascar, cortes rotativos en varias ciudades (julio de 2026, francés)"
+  url: https://www.lexpress.mg/2026/07/electricite-des-delestages-tournants.html
+related:
+- preparer/valise
+- preparer/telephone-internet
+- preparer/photographier
+- preparer/trekking
+- preparer/securite
+- preparer/vols-interieurs
