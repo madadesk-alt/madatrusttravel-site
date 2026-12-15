@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Noventa y una guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Noventa y cuatro guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -234,6 +234,15 @@ items:
 - name: "Las ranas"
   page: preparer/grenouilles
   text: "Más de 300 especies: dónde y cómo verlas, sobre todo de noche."
+- name: "La observación de aves"
+  page: preparer/birdwatching
+  text: "Los tres bosques que cubrir, el orden de las etapas, la época, el guía y los prismáticos."
+- name: "Las aves que buscar"
+  page: preparer/oiseaux-a-voir
+  text: "Carracas terrestres, cúas, vangas y mesitos: las especies bosque por bosque, con fotos."
+- name: "Aves acuáticas y marinas"
+  page: preparer/oiseaux-d-eau
+  text: "Flamencos, pigargo, cerceta de Bernier y rabijuncos: dónde y cuándo verlos."
 - name: "Manglares y delfines"
   page: preparer/mangroves-dauphins
   text: "Delfines y manglares fuera de la temporada de ballenas, de Nosy Be a Mahajanga."
