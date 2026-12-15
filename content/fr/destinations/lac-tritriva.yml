@@ -1,0 +1,65 @@
+template: destination
+name: "Le lac Tritriva"
+title: "Lac Tritriva : le lac de cratère près d'Antsirabe | MadaTrust"
+description: "Guide pratique du lac Tritriva : lac de cratère profond d'environ 160 mètres, légende des deux amants, interdiction de se baigner, accès depuis Antsirabe et Belazao."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "Les Hautes Terres"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Le lac Tritriva au meilleur prix"
+verdict: "Un petit lac vert sombre au fond d'un ancien cratère, à une quinzaine de kilomètres à l'ouest d'Antsirabe, après le lac Andraikiba. L'eau descend à environ 160 mètres de profondeur, et son niveau a la réputation de baisser pendant la saison des pluies pour remonter à la saison sèche. On vient pour le décor, pour la légende des deux amants et pour le sentier qui longe l'eau. Comptez une demi-journée depuis Antsirabe."
+likes:
+- "Un site saisissant à une demi-heure d'Antsirabe"
+- "Une vraie légende malgache, racontée sur place"
+dislikes:
+- "Une fin de piste mauvaise après la pluie"
+- "On ne peut pas s'y baigner"
+sights:
+- name: "Le lac et le cratère"
+  must: true
+  text: "Une eau vert sombre enfermée entre des parois rocheuses, à voir d'en haut puis depuis la rive."
+- name: "Le sentier du lac"
+  text: "Un chemin descend vers l'eau et longe le lac, avec la vue sur les parois du cratère."
+- name: "Le lac Andraikiba"
+  text: "Un autre lac, plus grand et plus ouvert, sur la route depuis Antsirabe."
+tips:
+- kind: bonplan
+  text: "Combinez Tritriva avec le lac Andraikiba et les rizières de Betafo dans la même journée : tout est sur la même route."
+- kind: avoid
+  text: "Se baigner. Le lac est fady, c'est-à-dire frappé d'un interdit, et la baignade y est interdite."
+getting_there:
+- how: "Depuis Antsirabe"
+  text: "vers l'ouest par la route de Betafo, environ 15 km. La dernière partie est une piste, plus facile en 4x4 après la pluie."
+- how: "En transport public"
+  text: "taxi-brousse jusqu'à Belazao, puis la fin du trajet à pied."
+facts:
+- label: "Combien de jours"
+  value: "Une demi-journée depuis Antsirabe"
+- label: "Meilleure période"
+  value: "Toute l'année, sentier plus sûr d'avril à octobre"
+- label: "Baignade"
+  value: "Interdite, le lac est fady"
+related:
+- destinations/antsirabe
+- destinations/betafo
+- destinations/ampefy
+- culture/fady
+faq:
+- q: "Peut-on se baigner dans le lac Tritriva ?"
+  a: "Non. Le lac est fady : un interdit local défend de s'y baigner. Respectez-le, d'autant que les bords sont abrupts et l'eau très profonde."
+- q: "Quelle est la légende du lac ?"
+  a: "On raconte que deux jeunes amants, Rabeniomby et Ravolahanta, se sont jetés ensemble dans le lac parce que leurs parents refusaient leur mariage. Les guides et les habitants vous la raconteront sur place."
+- q: "Est-il vrai que le niveau du lac monte en saison sèche ?"
+  a: "C'est ce qu'on rapporte : le niveau baisserait pendant les pluies et remonterait ensuite. Le phénomène, souvent attribué à des siphons souterrains, fait partie du mystère du lac."
+- q: "Combien de temps prévoir ?"
+  a: "Une demi-journée depuis Antsirabe."
+sources:
+- name: "Wikipedia : Lake Tritriva"
+  url: https://en.wikipedia.org/wiki/Lake_Tritriva
+- name: "MadaCamp : Tritriva"
+  url: https://madacamp.com/Tritriva

@@ -1,0 +1,65 @@
+template: destination
+name: "Tsingy rouges"
+title: "Tsingy rouges d'Irodo : le canyon rouge au sud de Diego | MadaTrust"
+description: "Guide pratique des Tsingy rouges : aiguilles de latérite et de grès creusées par la rivière Irodo, à environ deux heures de Diego-Suarez. Accès en 4x4, meilleure saison et conseils."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "Le Nord"
+verified_on: "[DATE]"
+verified_by: "[NOM / AGENCE]"
+quote_title: "Tsingy rouges au meilleur prix"
+verdict: "Un canyon de latérite et de grès rouge, creusé par la rivière Irodo à une cinquantaine de kilomètres au sud de Diego-Suarez. L'érosion y a sculpté des aiguilles et des lames rouge brique. Ces tsingy ne ressemblent pas à ceux de l'Ankarana ou de Bemaraha : la roche est tendre et friable. Une demi-journée suffit, souvent en route vers l'Ankarana ou la Montagne d'Ambre."
+likes:
+- "Des formes et des couleurs qu'on ne voit nulle part ailleurs sur l'île"
+- "Une sortie facile à caser entre Diego et l'Ankarana"
+dislikes:
+- "Une piste cahoteuse pour les derniers kilomètres"
+- "Presque pas d'ombre sur le site"
+sights:
+- name: "Le canyon des tsingy"
+  must: true
+  text: "Des aiguilles de latérite rouge serrées les unes contre les autres, au fond et sur les flancs du canyon."
+- name: "La vallée de l'Irodo"
+  text: "La rivière qui a creusé le site, avec ses rives vertes au milieu d'un paysage sec."
+- name: "Le village d'Irodo"
+  text: "Un village de pêcheurs près du site, que certaines excursions traversent."
+tips:
+- kind: bonplan
+  text: "Partez tôt de Diego. La lumière du matin est plus douce, et vous marchez avant les heures les plus chaudes."
+- kind: avoid
+  text: "Toucher ou escalader les aiguilles. La roche est tendre et s'effrite, et le site se dégrade à chaque passage."
+getting_there:
+- how: "Depuis Diego-Suarez"
+  text: "par la RN6 vers le sud, puis une piste vers l'est. Comptez environ deux heures, dont une quarantaine de minutes de piste, en 4x4."
+- how: "Vers le sud"
+  text: "la visite se combine bien avec la route vers l'Ankarana, plus au sud sur la RN6."
+facts:
+- label: "Combien de jours"
+  value: "Une demi-journée"
+- label: "Meilleure période"
+  value: "Avril à novembre, saison sèche"
+- label: "Accès"
+  value: "4x4 conseillé pour la piste"
+related:
+- destinations/diego-suarez
+- destinations/ankarana
+- destinations/montagne-d-ambre
+- destinations/tsingy-de-bemaraha
+faq:
+- q: "Quelle différence avec les Tsingy de Bemaraha ?"
+  a: "Les Tsingy de Bemaraha et de l'Ankarana sont en calcaire dur, très tranchant, et on marche dedans. Les Tsingy rouges sont faits de latérite et de grès, une roche tendre que la rivière Irodo a creusée. On le parcourt à pied, presque toujours en plein soleil."
+- q: "Combien de temps faut-il ?"
+  a: "Une demi-journée depuis Diego, trajet compris. Sur place, une heure ou deux suffisent pour faire le tour des points de vue."
+- q: "Faut-il un 4x4 ?"
+  a: "Oui pour la piste des derniers kilomètres, surtout après la pluie. La plupart des visiteurs viennent avec une excursion organisée depuis Diego."
+- q: "Quand y aller ?"
+  a: "Pendant la saison sèche, d'avril à novembre. En saison des pluies, la piste peut devenir difficile."
+sources:
+- name: "Wikipedia : Tsingy Rouge"
+  url: https://en.wikipedia.org/wiki/Tsingy_Rouge
+- name: "Evaneos : voyage aux Tsingy rouges"
+  url: https://www.evaneos.fr/madagascar/voyage/etape/7316-tsingy-rouges/
