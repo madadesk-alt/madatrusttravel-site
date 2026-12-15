@@ -387,3 +387,10 @@ html:lang(zh) h1, html:lang(zh) h2, html:lang(ar) h1, html:lang(ar) h2 { line-he
 .isle-links a { font-weight: 600; }
 .islands-cta { margin: 14px 0 0; }
 @media (max-width: 640px) { .isle { flex-direction: column; } .isle-gal .gal, .isle-photo { margin-left: 8px; } }
+
+/* Grille de photos dans les articles (oiseaux, etc.) */
+.gal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 6px 0 24px; }
+.gg-fig { margin: 0; }
+.gal-grid .gal-item { position: relative; inset: auto; aspect-ratio: 4 / 3; border-width: 3px; transform: none; }
+.gal-grid .gal-item:hover { transform: translateY(-2px); }
+.gg-fig figcaption { margin-top: 5px; font-size: 13px; line-height: 1.3; color: var(--muted, #5a6458); }
