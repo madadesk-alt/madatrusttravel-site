@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Quatre-vingt-quinze guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Quatre-vingt-dix-huit guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -21,6 +21,15 @@ items:
 - name: "Saisons et santé par région"
   page: preparer/saisons-regions
   text: "Le temps qu'il fait dans chaque région, ce qu'on peut y faire et les maladies à surveiller selon la saison."
+- name: "Eau et nourriture"
+  page: preparer/eau-nourriture
+  text: "Eau du robinet, glaçons, gargotes, fruits de mer : ce qu'on boit et mange sans risque, et que faire si le ventre se dérègle."
+- name: "Arnaques à éviter"
+  page: preparer/arnaques
+  text: "Porteurs, taxis, change dans la rue, faux guides, SMS de mobile money : les pièges courants et comment les éviter."
+- name: "Électricité et recharge"
+  page: preparer/electricite
+  text: "Prises, coupures de courant, hôtels sur groupe électrogène : garder ses appareils chargés, avec une batterie externe."
 - name: Décembre et janvier
   page: preparer/decembre-janvier
   text: 'Partir pour les fêtes : les régions où il fait beau, que faire et ce qu''il vaut mieux éviter.'
