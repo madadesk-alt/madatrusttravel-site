@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Fünfundneunzig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Achtundneunzig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -21,6 +21,15 @@ items:
 - name: "Jahreszeiten und Gesundheit nach Region"
   page: preparer/saisons-regions
   text: "Das Wetter in jeder Region, was man dort tun kann und welche Krankheiten je nach Jahreszeit zu beachten sind."
+- name: "Wasser und Essen"
+  page: preparer/eau-nourriture
+  text: "Leitungswasser, Eis, Garküchen, Meeresfrüchte: was man unbedenklich trinkt und isst und was hilft, wenn der Magen rebelliert."
+- name: "Betrugsmaschen"
+  page: preparer/arnaques
+  text: "Gepäckträger, Taxis, Geldwechsel auf der Straße, falsche Guides, Mobile-Money-SMS: die üblichen Fallen und wie man sie umgeht."
+- name: "Strom und Aufladen"
+  page: preparer/electricite
+  text: "Steckdosen, Stromausfälle, Hotels mit Generator: Geräte mit einer Powerbank geladen halten."
 - name: Dezember und Januar
   page: preparer/decembre-janvier
   text: 'Über die Feiertage reisen: wo gutes Wetter ist, was man unternehmen kann und was man besser auslässt.'
