@@ -1,0 +1,75 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Truffe da evitare"
+title: "Le truffe più comuni in Madagascar e come evitarle"
+description: "Facchini in aeroporto, taxi senza prezzo concordato, cambio per strada, finte guide, finti zaffiri, SMS di mobile money: le trappole più frequenti in Madagascar e come comportarsi."
+intro: "La grande maggioranza dei malgasci che incontrerete non ha alcuna intenzione di imbrogliarvi. Ma un visitatore straniero si nota da lontano, e alcuni trucchi si ripetono di continuo, soprattutto all'arrivo, nelle stazioni dei taxi-brousse e nei mercati di Tana. Conoscerli di solito basta per evitarli. Nessuno richiede di diffidare di tutti."
+facts_title: "L'essenziale"
+facts:
+- label: "Il momento più esposto"
+  value: "L'arrivo all'aeroporto di Ivato, stanchi e carichi"
+- label: "Taxi"
+  value: "Niente tassametro: fissate il prezzo prima di salire"
+- label: "Cambio"
+  value: "Solo in banca, ufficio di cambio o bancomat"
+- label: "Parchi nazionali"
+  value: "La guida viene assegnata all'ufficio d'accoglienza del parco"
+- label: "Mobile money"
+  value: "Non rimandate mai soldi dopo un SMS di «trasferimento per errore»"
+sections:
+- heading: "All'arrivo"
+  paragraphs:
+  - "Nella sala arrivi di Ivato, alcuni uomini si offrono di portare i bagagli o di trovarvi un taxi. Qualcuno vi prende la valigia di mano senza chiedere e poi pretende una somma alta. Le autorità belghe consigliano di dirigersi subito verso la propria agenzia o il proprio autista, senza affidare bagagli o documenti a sconosciuti."
+  - "La cosa più semplice è avere il transfer prenotato. Chiedete all'albergo o all'agenzia il nome dell'autista e il cartello che terrà in mano. Se qualcuno si presenta con un nome approssimativo o vi dice che il vostro autista «non è potuto venire», chiamate l'albergo prima di seguirlo. Se prendete un taxi, sceglietelo all'uscita e accordatevi sul prezzo prima di caricare i bagagli."
+- heading: "Taxi, stazioni e mercati"
+  photo: img/marche-parasols
+  paragraphs:
+  - "I taxi non hanno tassametro. Si tratta prima di salire e si ripete il prezzo ad alta voce, così entrambe le parti sono d'accordo. Lonely Planet riporta casi di viaggiatori a cui, all'arrivo e con tono minaccioso, è stato chiesto molto più del prezzo pattuito. Pagate con l'importo esatto e, se la situazione si scalda, scendete in un posto illuminato e frequentato."
+  - "Nelle stazioni dei taxi-brousse, i procacciatori vi agganciano all'ingresso per vendervi un posto. Comprate il biglietto allo sportello della cooperativa, annotate il numero del veicolo e tenete d'occhio le borse mentre le caricano sul tetto."
+  - "Al mercato, un prezzo più alto per uno straniero non è una truffa, è l'inizio della contrattazione. Sorridete e proponete il vostro prezzo. Nella folla di Analakely o del mercato di Andravoahangy, tenete telefono e soldi in una tasca chiusa. Diffidate di chi vi urta o vi parla molto da vicino: è il momento in cui un complice agisce."
+- heading: "Soldi, pietre e telefono"
+  paragraphs:
+  - "Non cambiate mai soldi per strada, per quanto vantaggioso sia il tasso. I trucchi classici sono il tasso falso annunciato a voce, la mazzetta ricontata davanti a voi da cui spariscono alcune banconote, e le banconote false. Bastano le banche, gli uffici di cambio dell'aeroporto e i bancomat."
+  - "Gli zaffiri e le altre pietre vendute per strada o all'uscita di Ilakaka sono spesso vetro o pietre trattate. Comprate solo da un commerciante che rilascia certificato e fattura, altrimenti avrete problemi alla dogana."
+  - "Se avete una SIM malgascia, potreste ricevere un SMS che annuncia un trasferimento di denaro arrivato per errore, seguito da una telefonata che vi chiede di restituirlo. Il primo SMS è falso: sul vostro conto non è arrivato nulla. Controllate il saldo dal menu ufficiale dell'operatore e non inviate niente."
+- heading: "Guide, escursioni e agenzie"
+  paragraphs:
+  - "Nei parchi nazionali la visita si fa con una guida autorizzata. La prendete all'ufficio d'accoglienza, dove sono esposti biglietto d'ingresso e tariffe. Una «guida» che vi avvicina in città e propone un'escursione dietro anticipo spesso non ha alcuna autorizzazione. E può sparire con i soldi."
+  - "Per un tour completo, scegliete un'agenzia autorizzata, con un indirizzo fisico e un contratto scritto. Pagate con bonifico intestato alla società, mai in contanti a un intermediario. Un'offerta molto più economica di tutte le altre deve farvi porre qualche domanda."
+- heading: "Se vi succede"
+  paragraphs:
+  - "Non litigate per una piccola somma. Annotate quello che potete (numero del taxi, luogo, ora) e avvisate l'albergo o l'agenzia: conoscono le soluzioni locali. La polizia risponde al 117. Per un passaporto perso o rubato, contattate l'ambasciata del vostro paese e fate denuncia al commissariato per l'assicurazione."
+tips:
+- kind: bonplan
+  text: "Tenete le banconote piccole separate dal resto dei soldi. Pagate taxi o facchino senza tirare fuori tutta la mazzetta, e non aspettate un resto che non arriva mai."
+- kind: avoid
+  text: "Seguire uno sconosciuto che dice di lavorare per il vostro albergo senza aver prima chiamato l'albergo. Una telefonata di trenta secondi evita quasi tutte le brutte sorprese."
+faq:
+- q: "Il Madagascar è un paese di truffe?"
+  a: "Non più di molte mete turistiche. Le trappole si concentrano in pochi luoghi: l'aeroporto, le stazioni dei taxi-brousse, i mercati di Tana e le zone delle pietre preziose."
+- q: "Quanto dare a un facchino in aeroporto?"
+  a: "Se accettate il suo aiuto, fissate la cifra prima che tocchi i bagagli. Altrimenti dite di no con cortesia e tenete una mano sulla valigia."
+- q: "Come riconoscere una guida ufficiale in un parco?"
+  a: "Vi viene assegnata all'ufficio d'accoglienza del parco, dopo il pagamento dell'ingresso. Ha un tesserino e voi ricevete una ricevuta."
+- q: "Si può cambiare denaro per strada a Tana?"
+  a: "No. Anche con un tasso molto vantaggioso, il rischio di ricevere meno del previsto o banconote false è reale. Usate banche, uffici di cambio o bancomat."
+- q: "Cosa fare se mi chiedono più del prezzo pattuito?"
+  a: "Ricordate con calma il prezzo fissato all'inizio e pagatelo. Se la situazione si fa tesa, scendete in un luogo frequentato e chiamate l'albergo."
+sources:
+- name: "Diplomazia belga, sicurezza generale in Madagascar (francese)"
+  url: https://diplomatie.belgium.be/fr/pays/madagascar/voyager-madagascar-conseils-aux-voyageurs/securite-generale-madagascar
+- name: "Lonely Planet, Madagascar: sicurezza (francese)"
+  url: https://www.lonelyplanet.fr/destinations/afrique/madagascar/securite-conseils-aux-voyageurs
+related:
+- preparer/securite
+- preparer/aeroport-ivato
+- preparer/argent
+- preparer/pourboires-marchandage
+- preparer/pierres-precieuses
+- preparer/payer-agence
+- preparer/taxi-brousse
