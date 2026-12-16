@@ -1,12 +1,12 @@
 template: itineraries
 name: Routen
 title: 'Madagaskar-Reiserouten: 2 bis 21 Tage | MadaTrust'
-description: 'Neun Routen Tag für Tag durch Madagaskar, von 2 bis 21 Tagen: die RN7, der große Westen, der Norden, die Fahrt auf dem Tsiribihina, eine Makay-Expedition, die Ostküste, Antananarivo und die große Rundreise.'
+description: 'Zehn Routen Tag für Tag durch Madagaskar, von 2 bis 21 Tagen: die RN7, der große Westen, der Norden, der tiefe Süden, die Fahrt auf dem Tsiribihina, eine Makay-Expedition, die Ostküste, Antananarivo und die große Rundreise.'
 kicker: Reise planen
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: 'Madagaskar ist riesig und die Straßen sind langsam: Beschränken Sie sich lieber auf ein oder zwei Regionen, statt durchs ganze Land zu hetzen. Die neun Routen unten reichen von der kürzesten bis zur umfassendsten. Jede taugt als Grundlage für Ihre Angebotsanfrage: Die Agenturen passen sie an Ihre Daten, Ihr Budget und Ihr Tempo an.'
+intro: 'Madagaskar ist riesig und die Straßen sind langsam: Beschränken Sie sich lieber auf ein oder zwei Regionen, statt durchs ganze Land zu hetzen. Die zehn Routen unten reichen von der kürzesten bis zur umfassendsten. Jede taugt als Grundlage für Ihre Angebotsanfrage: Die Agenturen passen sie an Ihre Daten, Ihr Budget und Ihr Tempo an.'
 items:
 - name: "Antananarivo in 2 Tagen"
   page: itineraires/tana-2-jours
@@ -20,6 +20,12 @@ items:
   photo: destinations/andasibe
   route: Tana · Andasibe · Morondava · Kirindy
   text: 'Ein erster Eindruck: der Wald der Indris, dann der Westen und die Baobab-Allee.'
+- name: "Der tiefe Süden in 8 Tagen"
+  page: itineraires/grand-sud-8-jours
+  length: "8 Tage"
+  photo: destinations/berenty
+  route: "Tana · Fort-Dauphin · Lokaro · Berenty · Sainte-Luce"
+  text: "Mit dem Flugzeug nach Fort-Dauphin, die Sifakas von Berenty, dann der Küstenwald von Sainte-Luce."
 - name: Die RN7 bis Isalo
   page: itineraires/10-jours
   length: 10 Tage
