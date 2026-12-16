@@ -10,6 +10,7 @@
 <h1 class="article-title">{{ page.name }}</h1>
 <p class="lead">{{ page.intro }}</p>
 <p class="muted small updated">{{ t.updated_text }}</p>
+{% if page.checked_on %}<p class="verified-badge">{{ t.sources_checked_on }} {{ page.checked_on }}</p>{% endif %}
 {% if page.verified_on and "[" not in page.verified_on %}<p class="verified-badge">{{ t.verified_on_by }} {{ page.verified_on }}, {{ page.verified_by }}</p>{% endif %}
 </div>
 </section>
