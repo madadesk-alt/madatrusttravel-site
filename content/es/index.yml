@@ -252,6 +252,8 @@ discover:
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
         - { page: culture/riz, size: 1 }
+        - { page: culture/vin, size: 1 }
+        - { page: culture/the-sahambavy, size: 1 }
     - title: "Fauna y flora"
       text: "Animales y plantas que no se ven en ningún otro lugar, y dónde observarlos."
       items:
@@ -272,6 +274,10 @@ discover:
         - { page: nature/orchidees-saison, size: 1 }
         - { page: nature/plantes-medicinales, size: 2 }
         - { page: nature/epices, size: 2 }
+        - { page: nature/indri, size: 2 }
+        - { page: nature/propitheques, size: 2 }
+        - { page: nature/tenrecs, size: 2 }
+        - { page: nature/ylang-ylang, size: 2 }
     - title: "Artesanía"
       text: "Los talleres que visitar, lo que se fabrica en ellos y lo que puede llevarse sin problemas en la aduana."
       items:

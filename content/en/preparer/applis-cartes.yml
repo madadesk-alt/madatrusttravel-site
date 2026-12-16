@@ -1,0 +1,56 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Apps and offline maps"
+title: "Useful apps for Madagascar: offline maps, translation and wildlife"
+description: "The apps to install before you go to Madagascar: maps that work with no signal, offline Malagasy translation, and tools to identify animals and plants."
+intro: "As soon as you leave the towns, the signal comes and goes. Your phone's GPS, though, works everywhere, even without data. You only need the right maps and the right language downloaded before you leave, on hotel or home wifi."
+"facts_title": "Key facts"
+facts:
+- label: "Maps"
+  value: "Organic Maps or Google Maps, downloaded in advance"
+- label: "Translation"
+  value: "Google Translate offers Malagasy offline"
+- label: "Wildlife"
+  value: "An identification app and a field guide"
+- label: "The rule"
+  value: "Download everything before leaving the wifi"
+sections:
+- heading: "Maps that work without signal"
+  paragraphs:
+  - "Organic Maps is free, ad-free and built on OpenStreetMap, a map made by volunteers. You download Madagascar once, then search and navigation work offline. In poorly mapped regions, OpenStreetMap is often more detailed than commercial maps."
+  - "Google Maps also lets you save an area offline. Remember to download every region you will cross, and to update the map before you leave."
+- heading: "Malagasy in your pocket"
+  paragraphs:
+  - "Google Translate offers Malagasy, and since 2023 you can download the language to translate without a connection. Open the app, choose Malagasy and tap the download button next to it. The translation is rough: for everyday phrases, learn a few words instead, people always appreciate it."
+- heading: "Before you go"
+  bullets:
+  - "Download maps and the language on wifi, keeping the app open until it finishes."
+  - "Save each hotel's address as a favourite in your map app."
+  - "A wildlife and plant identification app helps you put a name to a chameleon or an orchid. It usually needs a signal."
+  - "Take a power bank: GPS drains the phone fast on long drives."
+  - "Keep a paper map or a screenshot of the route, just in case."
+tips:
+- kind: bonplan
+  text: "In Organic Maps, mark your hotel, the bus station and the bank before you arrive: everything stays available offline."
+- kind: avoid
+  text: "Trusting the travel time your app works out: on Malagasy dirt roads you often need to double it."
+faq:
+- q: "Does GPS work without a SIM card?"
+  a: "Yes. The phone finds its position from satellites, with no data. It only needs a map already downloaded to show where you are."
+- q: "Do I need a local SIM card?"
+  a: "It is a good idea for messages and calls, but offline maps work without one. See our guide to SIM cards and internet."
+sources:
+- name: "Organic Maps on Google Play"
+  url: "https://play.google.com/store/apps/details?id=app.organicmaps"
+- name: "Google Translate Help: download languages to use offline"
+  url: "https://support.google.com/translate/answer/6142473"
+related:
+- preparer/telephone-internet
+- preparer/mots-malgaches
+- preparer/temps-de-trajet
+- preparer/langues

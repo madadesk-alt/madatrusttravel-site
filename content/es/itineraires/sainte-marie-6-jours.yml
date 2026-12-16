@@ -1,0 +1,62 @@
+template: itinerary
+name: "Sainte-Marie e Île aux Nattes en 6 días"
+title: "Sainte-Marie en 6 días: ballenas, Île aux Nattes y piscina natural | MadaTrust"
+description: "Un itinerario de 6 días en Sainte-Marie: ballenas jorobadas en temporada, Ambodifotatra y el cementerio de los piratas, la piscina natural de Ambodiatafana y dos noches en Île aux Nattes."
+kicker: "Itinerario · 6 días"
+photo: destinations/sainte-marie
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerarios"
+  page: itineraires
+intro: "Sainte-Marie es una isla larga y estrecha frente a la costa este, donde la gente se mueve en tuk-tuk, scooter o bicicleta. Seis días permiten ver el norte y el sur sin prisas y acabar con dos noches en Île aux Nattes, sin coches. De julio a septiembre, añada una salida en barco para ver las ballenas jorobadas."
+"quote_title": "Este itinerario al mejor precio"
+facts:
+- label: "Duración"
+  value: "6 días, 5 noches"
+- label: "Mejor época"
+  value: "Julio a septiembre para las ballenas; octubre a febrero para bañarse en el norte"
+- label: "Ritmo"
+  value: "Tranquilo, una salida al día"
+- label: "Transporte"
+  value: "Vuelo desde Tana, luego tuk-tuk, scooter y piragua"
+days:
+- days: '1'
+  title: "Llegada a la isla"
+  page: destinations/sainte-marie
+  text: "Vuelo desde Tana, una hora más o menos. Alojamiento en un hotel de la costa oeste, entre el aeropuerto y Ambodifotatra. Final del día en la playa."
+  night: "Sainte-Marie"
+- days: '2'
+  title: "Ambodifotatra y el cementerio de los piratas"
+  page: destinations/sainte-marie
+  text: "Por la mañana, el mercado y el puerto de Ambodifotatra, la capital de la isla, y su vieja iglesia. Luego el cementerio de los piratas, muy cerca, recuerdo de la época en que la isla servía de guarida. Por la tarde, de vuelta a la playa."
+  night: "Sainte-Marie"
+- days: '3'
+  title: "Ballenas, o día libre"
+  page: destinations/sainte-marie
+  text: "De julio a septiembre, salida en barco para ver ballenas jorobadas con un operador que respete las distancias de aproximación. Fuera de temporada, día libre: esnórquel, scooter o bicicleta por la costa."
+  night: "Sainte-Marie"
+- days: '4'
+  title: "El norte y la piscina natural"
+  page: destinations/sainte-marie
+  text: "Ruta hacia el norte hasta la piscina natural de Ambodiatafana, unas pozas de roca en la costa noreste. El lugar es sagrado: guía obligatorio y fady que respetar. De junio a septiembre el mar está demasiado bravo para bañarse."
+  night: "Sainte-Marie"
+- days: '5'
+  title: "Travesía a Île aux Nattes"
+  page: destinations/ile-aux-nattes
+  text: "Taxi o tuk-tuk hasta la punta sur, cerca del aeropuerto, y luego cinco a diez minutos de piragua. Tarde por el sendero que da casi toda la vuelta a la isla, entre playas y pueblos. Por la noche, los visitantes del día ya se han ido."
+  night: "Île aux Nattes"
+- days: '6'
+  title: "Laguna y salida"
+  page: destinations/ile-aux-nattes
+  text: "Baño y esnórquel en la laguna por la mañana, luego piragua y carretera al aeropuerto, muy cerca. Deje margen: los vuelos internos a veces cambian de horario."
+tips:
+- kind: bonplan
+  text: "Reserve la salida de ballenas nada más llegar en temporada alta: los buenos operadores se llenan pronto."
+- kind: avoid
+  text: "Subir a una piragua sobrecargada o cruzar de noche a Île aux Nattes con el canal agitado."
+related:
+- destinations/sainte-marie
+- destinations/ile-aux-nattes
+- nature/baleines
+- preparer/vols-interieurs

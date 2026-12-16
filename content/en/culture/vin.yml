@@ -1,0 +1,55 @@
+template: article
+kicker: "Culture"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Culture"
+name: "Malagasy wine"
+title: "Madagascar wine: the vineyards of Fianarantsoa and Ambalavao"
+description: "Yes, Madagascar makes wine. Where the highland vines came from, the estates around Fianarantsoa and Ambalavao, what ends up in the glass and how to taste."
+intro: "Between Fianarantsoa and Ambalavao you drive past rows of vines among the rice paddies. Malagasy wine surprises travellers, and it divides them: some find it rustic, others take it for what it is, a high-altitude country wine. The simplest thing is to go and taste it there."
+"facts_title": "Key facts"
+facts:
+- label: "Where"
+  value: "Betsileo country, around Fianarantsoa and Ambalavao"
+- label: "Area"
+  value: "About 3,000 ha, mostly in the highlands"
+- label: "Origin"
+  value: "Nineteenth-century missionaries"
+- label: "Known estates"
+  value: "Lazan'i Betsileo, Soavita, Clos Malaza, Lovasoa"
+sections:
+- heading: "Vines that came with the missionaries"
+  photo: destinations/fianarantsoa
+  paragraphs:
+  - "The vine arrived in the nineteenth century with missionaries, Jesuits among them, who needed altar wine. Production took off in the 1920s. In 1958 Cistercian monks founded the monastery of Maromby, near Fianarantsoa, which still makes wine."
+  - "Today vines cover about 3,000 hectares, mostly in the highlands. They benefit from the altitude, which keeps the nights cool."
+- heading: "The estates"
+  paragraphs:
+  - "The names you see most on labels are Lazan'i Betsileo, Soavita, Clos Malaza and Domaine de Lovasoa, all in the Fianarantsoa and Ambalavao area. They make reds, whites and rosés."
+  - "The industry remains fragile, up against imported wines and local difficulties. A few new producers are getting into it all the same."
+- heading: "Tasting on the spot"
+  bullets:
+  - "Some estates open their cellar for a visit and a tasting: ask in Fianarantsoa or Ambalavao."
+  - "A local bottle costs far less than an imported wine in a restaurant."
+  - "To bring a bottle home, put it in the hold, well protected."
+tips:
+- kind: bonplan
+  text: "Stop in Ambalavao on the way to Isalo: you can combine Antemoro paper, the zebu market and a tasting."
+- kind: avoid
+  text: "Judging all Malagasy wine on a bottle that has been open for days in a roadside eatery."
+faq:
+- q: "Is Malagasy wine good?"
+  a: "Opinions differ. These are simple wines, and they vary a lot from one estate to another. Taste before you buy."
+- q: "Can I visit a vineyard?"
+  a: "Yes, some estates in the Fianarantsoa and Ambalavao area receive visitors. It is best to call the day before."
+sources:
+- name: "L'Express de Madagascar: the future of Malagasy viticulture (in French)"
+  url: "https://lexpress.mg/28/05/2021/quel-avenir-pour-la-viticulture-malgache/"
+- name: "Rough Guides: central Madagascar"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/central-madagascar/peoples-highlands-vazimba-merina-betsileo/"
+related:
+- destinations/fianarantsoa
+- destinations/ambalavao
+- culture/the-sahambavy
+- preparer/boissons

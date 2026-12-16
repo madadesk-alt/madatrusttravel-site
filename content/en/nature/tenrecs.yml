@@ -1,0 +1,58 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Tenrecs"
+title: "Madagascar's tenrecs: not hedgehogs, not shrews"
+description: "What tenrecs are, the small mammals found almost only in Madagascar, how the streaked tenrec talks with its quills, and where you might meet one."
+intro: "People take them for hedgehogs, shrews or moles. Tenrecs are none of these. They are a family of their own, found almost only in Madagascar, and their closest relatives, distant ones, are elephants and aardvarks. Some have spines, others soft fur, and one of them makes noise with its back."
+"facts_title": "Key facts"
+facts:
+- label: "Family"
+  value: "Tenrecidae, almost all in Madagascar"
+- label: "Species"
+  value: "About thirty on the island"
+- label: "Strangest one"
+  value: "The streaked tenrec, which \"talks\" with its quills"
+- label: "When to see them"
+  value: "Hot, wet season, often at dusk"
+sections:
+- heading: "A family found nowhere else"
+  paragraphs:
+  - "Most tenrecs are endemic: they occur naturally only in Madagascar. The species look nothing alike. Hedgehog tenrecs are covered in spines and roll into a ball, yet they are only distantly related to European hedgehogs. Others look like shrews or moles, and a few live by the water."
+  - "They belong to the same large group of African mammals as elephants, aardvarks and manatees. They reached the island tens of millions of years ago and spread out into the roles that hedgehogs and shrews fill elsewhere."
+- heading: "The streaked tenrec and its singing back"
+  paragraphs:
+  - "The lowland streaked tenrec is black with yellow stripes and bristling with quills. It lives in the rainforests of the east and north, in small family groups that share a burrow, and digs in the soil for earthworms."
+  - "On its back, a few specialised quills form an organ that it rubs to make a high-pitched rattle. It is the only mammal known to communicate this way, as crickets do. The young use it to stay close to their mother when the group moves."
+- heading: "The big one: the trandraka"
+  paragraphs:
+  - "The tailless tenrec is the largest of the family. It spends the cool dry season torpid in a burrow and comes out again with the rains. It is hunted for meat in several regions, and you may see it offered at a country market."
+- heading: "Where to meet one"
+  bullets:
+  - "On a dusk or night walk at the edge of the rainforest, at Andasibe or Ranomafana for example."
+  - "Mostly in the hot, wet season, when they are active."
+  - "With a guide who knows the burrows and the spots where they forage."
+  - "Don't pick them up: the quills come loose and the animals stress easily."
+tips:
+- kind: bonplan
+  text: "Ask your night-walk guide whether they know a streaked tenrec burrow: in the rainy season your chances are good."
+- kind: avoid
+  text: "Buying or eating tenrec: hunting puts pressure on several species."
+faq:
+- q: "Are tenrecs hedgehogs?"
+  a: "No. Some look very much like them, but they belong to another branch of mammals, closer to elephants than to hedgehogs."
+- q: "Can you see them by day?"
+  a: "Sometimes, especially the streaked tenrec, which is also active in daytime. Dusk and night are still the best times."
+sources:
+- name: "Natural History Museum: the weird world of tenrecs"
+  url: "https://www.nhm.ac.uk/discover/the-weird-world-of-tenrecs.html"
+- name: "Animal Diversity Web: lowland streaked tenrec"
+  url: "https://animaldiversity.org/accounts/Hemicentetes_semispinosus/"
+related:
+- nature/lemuriens
+- nature/fossa
+- preparer/balades-de-nuit
+- destinations/andasibe

@@ -1,0 +1,62 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Sitios de la UNESCO"
+title: "Los sitios UNESCO de Madagascar: Tsingy, Ambohimanga y las selvas de Atsinanana"
+description: "Los tres bienes de Madagascar inscritos en el Patrimonio Mundial de la UNESCO, cómo y cuándo visitarlos, además de la artesanía zafimaniry y los sitios en espera."
+intro: "Madagascar tiene tres bienes en la lista del Patrimonio Mundial de la UNESCO: un bosque de piedra, una colina real y un conjunto de seis parques de selva húmeda. Los tres no piden el mismo viaje. Ambohimanga se visita en media jornada desde Tana; los Tsingy exigen varios días de pista."
+"facts_title": "Lo esencial"
+facts:
+- label: "Bienes inscritos"
+  value: "3: dos naturales, uno cultural"
+- label: "Lista indicativa"
+  value: "7 sitios en espera"
+- label: "Buena noticia"
+  value: "Las selvas de Atsinanana salieron de la lista en peligro en 2025"
+- label: "Patrimonio inmaterial"
+  value: "La artesanía de la madera zafimaniry"
+sections:
+- heading: "Los Tsingy de Bemaraha"
+  photo: destinations/tsingy-de-bemaraha
+  paragraphs:
+  - "Un bosque de agujas calizas en el oeste que se recorre por pasarelas, escaleras y cables. El parque solo abre en la estación seca, en general de mayo a mediados de noviembre, y se necesita una larga jornada de pista desde Morondava. Cuente al menos dos noches en Bekopaka."
+- heading: "La colina real de Ambohimanga"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "Una colina arbolada a unos 24 km al noreste de Tana, cuna del reino merina y lugar sagrado para los malgaches. Se visita el recinto real, sus puertas de piedra y el palacio de madera del rey. Es el único bien cultural de la lista y el más accesible: basta media jornada."
+- heading: "Las selvas húmedas de Atsinanana"
+  photo: destinations/masoala
+  paragraphs:
+  - "Un conjunto de seis parques nacionales a lo largo del este: Marojejy, Masoala, Zahamena, Ranomafana, Andringitra y Andohahela. Inscrito en 2007, el bien pasó a la lista del Patrimonio Mundial en Peligro en 2010 por el tráfico de palo de rosa y ébano. El Comité del Patrimonio Mundial lo retiró de esa lista en 2025, destacando los avances logrados."
+  - "Ranomafana es el más fácil de visitar, en la ruta del sur. Masoala y Marojejy exigen más tiempo y organización."
+- heading: "Y además"
+  bullets:
+  - "El saber hacer de la madera de los zafimaniry, cerca de Ambositra, está inscrito en el patrimonio cultural inmaterial de la UNESCO."
+  - "Otros siete sitios figuran en la lista indicativa de Madagascar, el paso previo a una posible inscripción."
+  - "Para la entrada a los parques, vea nuestra guía de tarifas de los parques nacionales."
+tips:
+- kind: bonplan
+  text: "Si solo tiene un día en Tana, Ambohimanga es el sitio UNESCO que menos carretera exige."
+- kind: avoid
+  text: "Planear los Tsingy en abril o en noviembre sin comprobar las pistas y si el parque está abierto."
+faq:
+- q: "¿Se pueden ver los tres en un solo viaje?"
+  a: "Sí, en unas tres semanas: Ambohimanga desde Tana, Ranomafana en la RN7 y luego los Tsingy por Morondava en la estación seca."
+- q: "¿Siguen en peligro las selvas de Atsinanana?"
+  a: "Desde 2025 ya no están en la lista del Patrimonio Mundial en Peligro, pero la UNESCO sigue vigilando su estado de conservación."
+sources:
+- name: "UNESCO: Madagascar y el Patrimonio Mundial (en francés)"
+  url: "https://whc.unesco.org/fr/etatsparties/mg/"
+- name: "UNESCO: decisión de 2025 sobre las selvas de Atsinanana (en francés)"
+  url: "https://whc.unesco.org/fr/decisions/8681"
+related:
+- destinations/tsingy-de-bemaraha
+- destinations/ambohimanga
+- destinations/ranomafana
+- artisanat/bois-zafimaniry
+- preparer/parcs-nationaux-tarifs
+"checked_on": "16 de diciembre de 2026"

@@ -1,0 +1,62 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Sites de l'UNESCO"
+title: "Les sites UNESCO de Madagascar : Tsingy, Ambohimanga et forêts de l'Atsinanana"
+description: "Les trois sites de Madagascar inscrits au patrimoine mondial de l'UNESCO, comment les visiter et à quelle saison, plus le savoir-faire zafimaniry et les sites en attente."
+intro: "Madagascar compte trois biens inscrits au patrimoine mondial de l'UNESCO : une forêt de pierre, une colline royale et un ensemble de six parcs de forêt humide. Les trois ne demandent pas le même voyage. Ambohimanga se visite en une demi-journée depuis Tana, les Tsingy demandent plusieurs jours de piste."
+"facts_title": "L'essentiel"
+facts:
+- label: "Biens inscrits"
+  value: "3 : deux naturels, un culturel"
+- label: "Liste indicative"
+  value: "7 sites en attente"
+- label: "Bonne nouvelle"
+  value: "Les forêts de l'Atsinanana sont sorties de la liste en péril en 2025"
+- label: "Patrimoine immatériel"
+  value: "Le savoir-faire du bois zafimaniry"
+sections:
+- heading: "Les Tsingy de Bemaraha"
+  photo: destinations/tsingy-de-bemaraha
+  paragraphs:
+  - "Une forêt de pics calcaires dans l'ouest, qu'on parcourt par des passerelles, des échelles et des câbles. Le parc n'ouvre qu'en saison sèche, en général de mai à mi-novembre, et il faut une longue journée de piste depuis Morondava. Comptez au moins deux nuits à Bekopaka."
+- heading: "La colline royale d'Ambohimanga"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "Une colline boisée à environ 24 km au nord-est de Tana, berceau du royaume merina et lieu sacré pour les Malgaches. On y visite l'enceinte royale, ses portes de pierre et le palais en bois du roi. C'est le seul bien culturel de la liste, et le plus facile d'accès : une demi-journée suffit."
+- heading: "Les forêts humides de l'Atsinanana"
+  photo: destinations/masoala
+  paragraphs:
+  - "Un ensemble de six parcs nationaux le long de l'est : Marojejy, Masoala, Zahamena, Ranomafana, Andringitra et Andohahela. Inscrit en 2007, le bien a été placé sur la liste du patrimoine en péril en 2010, à cause du trafic de bois de rose et d'ébène. Le Comité du patrimoine mondial l'a retiré de cette liste en 2025, en saluant les progrès réalisés."
+  - "Ranomafana est le plus simple à visiter, sur la route du sud. Masoala et Marojejy demandent plus de temps et d'organisation."
+- heading: "Et aussi"
+  bullets:
+  - "Le savoir-faire du bois des Zafimaniry, près d'Ambositra, est inscrit au patrimoine culturel immatériel de l'UNESCO."
+  - "Sept autres sites figurent sur la liste indicative de Madagascar, l'étape avant une éventuelle inscription."
+  - "Pour l'entrée dans les parcs, voir notre guide des tarifs des parcs nationaux."
+tips:
+- kind: bonplan
+  text: "Si vous n'avez qu'un jour à Tana, Ambohimanga est le site UNESCO qui demande le moins de route."
+- kind: avoid
+  text: "Prévoir les Tsingy en avril ou en novembre sans vérifier l'état des pistes et l'ouverture du parc."
+faq:
+- q: "Peut-on voir les trois sites en un seul voyage ?"
+  a: "Oui, en trois semaines environ : Ambohimanga depuis Tana, Ranomafana sur la RN7, puis les Tsingy par Morondava en saison sèche."
+- q: "Les forêts de l'Atsinanana sont-elles toujours en danger ?"
+  a: "Elles ne sont plus sur la liste du patrimoine en péril depuis 2025, mais l'UNESCO continue de suivre leur état de conservation."
+sources:
+- name: "UNESCO : Madagascar et le patrimoine mondial"
+  url: "https://whc.unesco.org/fr/etatsparties/mg/"
+- name: "UNESCO : décision de 2025 sur les forêts humides de l'Atsinanana"
+  url: "https://whc.unesco.org/fr/decisions/8681"
+related:
+- destinations/tsingy-de-bemaraha
+- destinations/ambohimanga
+- destinations/ranomafana
+- artisanat/bois-zafimaniry
+- preparer/parcs-nationaux-tarifs
+"checked_on": "16 décembre 2026"

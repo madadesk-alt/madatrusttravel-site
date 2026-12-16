@@ -1,0 +1,58 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Indri"
+title: "The indri, Madagascar's singing lemur: where to hear it"
+description: "The indri is the largest living lemur and its song carries more than two kilometres. How it lives, why it is critically endangered and where to hear it, above all at Andasibe."
+intro: "In the morning, in the forest at Andasibe, a wail rises through the trees and another group answers further off. Indris are singing. The babakoto, as it is called in Malagasy, is the largest lemur still alive. It lives in families, does not survive in captivity, and can only be seen in the eastern rainforests."
+"facts_title": "Key facts"
+facts:
+- label: "Size"
+  value: "64 to 72 cm without the tail, 6 to 9.5 kg"
+- label: "Status"
+  value: "Critically endangered (IUCN)"
+- label: "Its song"
+  value: "Carries over 2 km"
+- label: "Where to see it"
+  value: "Andasibe, Analamazaotra reserve"
+sections:
+- heading: "The largest of the lemurs"
+  paragraphs:
+  - "The indri has long legs, a short tail and black and white fur, darker or paler depending on the region. It moves by leaping from trunk to trunk with its body upright. It spends the day in the trees eating leaves, mostly young shoots, with some flowers, fruit and seeds."
+- heading: "A song to hold its territory"
+  photo: destinations/andasibe
+  paragraphs:
+  - "Indris live in small family groups. Each group sings in chorus to mark its territory, for forty-five seconds to more than three minutes. The song carries over two kilometres, sometimes further, and neighbouring groups reply."
+  - "Researchers have shown that these songs follow regular rhythms, like those of human music. You don't need to know that to get goosebumps."
+- heading: "Why it is threatened"
+  paragraphs:
+  - "The IUCN lists the indri as critically endangered. Its forest is shrinking under slash-and-burn farming, firewood cutting and logging. It is also hunted, despite the fady that protect it in many villages. Females give birth only once every two or three years, so a population takes a long time to recover."
+- heading: "Where to hear and see it"
+  bullets:
+  - "Analamazaotra reserve at Andasibe, about three hours' drive from Tana: several groups there are used to visitors."
+  - "The Mitsinjo community reserve and the Maromizaha forest, right next door."
+  - "Go early in the morning: that is when indris sing most."
+  - "Keep your distance and stay quiet when the group is in sight. A guide is required."
+tips:
+- kind: bonplan
+  text: "Sleep at Andasibe and enter the forest when it opens: you often hear the first songs before you see the group."
+- kind: avoid
+  text: "Places that offer caged indris or indris to touch: the indri does not survive in captivity."
+faq:
+- q: "Am I sure to see one at Andasibe?"
+  a: "Almost, if you go in the morning with a local guide. Habituated groups don't move far and the guides know where to find them."
+- q: "Why is it called babakoto?"
+  a: "That is its Malagasy name. Several legends make it an ancestor or a relative of humans, hence the fady that forbid hunting it."
+sources:
+- name: "Wikipedia: Indri"
+  url: "https://en.wikipedia.org/wiki/Indri"
+- name: "Lemur Conservation Network: indri fact sheet"
+  url: "https://www.lemurconservationnetwork.org/wordpress/wp-content/uploads/2023/09/LCN-Indri-FactSheet.pdf"
+related:
+- destinations/andasibe
+- nature/lemuriens
+- nature/propitheques
+- preparer/balades-de-nuit

@@ -1,0 +1,55 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "Vino malgache"
+title: "El vino de Madagascar: viñedos de Fianarantsoa y Ambalavao"
+description: "Sí, en Madagascar se hace vino. De dónde viene la vid de las Tierras Altas, las bodegas de Fianarantsoa y Ambalavao, qué hay en la copa y cómo probarlo."
+intro: "Entre Fianarantsoa y Ambalavao se pasa junto a hileras de viñas entre los arrozales. El vino malgache sorprende a los viajeros, y los divide: a unos les parece rústico, otros lo toman por lo que es, un vino de la tierra de altura. Lo más sencillo es ir a probarlo allí."
+"facts_title": "Lo esencial"
+facts:
+- label: "Dónde"
+  value: "País betsileo, alrededor de Fianarantsoa y Ambalavao"
+- label: "Superficie"
+  value: "Unas 3.000 ha, sobre todo en las Tierras Altas"
+- label: "Origen"
+  value: "Misioneros del siglo XIX"
+- label: "Bodegas conocidas"
+  value: "Lazan'i Betsileo, Soavita, Clos Malaza, Lovasoa"
+sections:
+- heading: "Una vid que llegó con los misioneros"
+  photo: destinations/fianarantsoa
+  paragraphs:
+  - "La vid llegó en el siglo XIX con misioneros, entre ellos jesuitas, que necesitaban vino de misa. La producción despegó en los años veinte. En 1958, unos monjes cistercienses fundaron el monasterio de Maromby, cerca de Fianarantsoa, que todavía hace vino."
+  - "Hoy las viñas ocupan unas 3.000 hectáreas, sobre todo en las Tierras Altas. Se benefician de la altitud, que mantiene frescas las noches."
+- heading: "Las bodegas"
+  paragraphs:
+  - "Los nombres que más se ven en las etiquetas son Lazan'i Betsileo, Soavita, Clos Malaza y el dominio de Lovasoa, todos en la zona de Fianarantsoa y Ambalavao. Hacen tintos, blancos y rosados."
+  - "El sector sigue siendo frágil, frente a los vinos importados y a dificultades locales. Aun así, algunos productores nuevos se están lanzando."
+- heading: "Probar sobre el terreno"
+  bullets:
+  - "Algunas bodegas abren su cava para una visita y una cata: pregunte en Fianarantsoa o en Ambalavao."
+  - "Una botella local cuesta mucho menos que un vino importado en un restaurante."
+  - "Para llevarse una botella, métala en la bodega del avión, bien protegida."
+tips:
+- kind: bonplan
+  text: "Pare en Ambalavao camino del Isalo: puede combinar papel antemoro, mercado de cebúes y una cata."
+- kind: avoid
+  text: "Juzgar todo el vino malgache por una botella abierta desde hace días en una casa de comidas."
+faq:
+- q: "¿El vino malgache es bueno?"
+  a: "Las opiniones están divididas. Son vinos sencillos y muy distintos de una bodega a otra. Pruebe antes de comprar."
+- q: "¿Se puede visitar un viñedo?"
+  a: "Sí, algunas bodegas de la zona de Fianarantsoa y Ambalavao reciben visitas. Mejor avisar el día antes."
+sources:
+- name: "L'Express de Madagascar: el futuro de la viticultura malgache (en francés)"
+  url: "https://lexpress.mg/28/05/2021/quel-avenir-pour-la-viticulture-malgache/"
+- name: "Rough Guides: el centro de Madagascar (en inglés)"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/central-madagascar/peoples-highlands-vazimba-merina-betsileo/"
+related:
+- destinations/fianarantsoa
+- destinations/ambalavao
+- culture/the-sahambavy
+- preparer/boissons

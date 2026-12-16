@@ -1,0 +1,58 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Pousse-pousse y tuk-tuks"
+title: "Pousse-pousse, ciclo-pousse y tuk-tuk en Madagascar: cómo funcionan"
+description: "Dónde coger un pousse-pousse, un ciclo-pousse o un tuk-tuk en Madagascar, cuánto cuesta, cómo pactar el precio y cómo tratar con justicia a los conductores."
+intro: "En Antsirabe esperan delante de cada hotel: carritos de colores de los que tira a pie un hombre, a menudo descalzo. En la costa, el pousse-pousse lleva bicicleta, y en todas partes ganan terreno los tuk-tuks. Para un trayecto por la ciudad es lo más barato, siempre que se fije el precio antes de subir."
+"facts_title": "Lo esencial"
+facts:
+- label: "Pousse-pousse"
+  value: "Sobre todo en Antsirabe, tirado a pie"
+- label: "Ciclo-pousse"
+  value: "Ciudades de la costa, como Tamatave"
+- label: "Tuk-tuk (bajaj)"
+  value: "Nosy Be, Sainte-Marie, Tamatave, Tuléar, Antsirabe y otras"
+- label: "La regla"
+  value: "Precio pactado antes de subir"
+sections:
+- heading: "El pousse-pousse de Antsirabe"
+  paragraphs:
+  - "Antsirabe es la capital del pousse-pousse, que también se llama posiposy. Circulan varios miles por la ciudad, llana y de avenidas anchas, lo que facilita el trabajo de quienes tiran. Están pintados de colores vivos y cada uno tiene su decoración. Para muchos hombres de la ciudad, es su sustento."
+- heading: "Ciclo-pousse y tuk-tuks"
+  paragraphs:
+  - "En la costa este, el pousse-pousse suele ser un triciclo a pedales, más práctico que decorado. Los tuk-tuks, triciclos a motor también llamados bajaj, se han extendido por las ciudades turísticas y los mercados. Los hay en Nosy Be, en Sainte-Marie, en Tamatave, en Tuléar, en Antsirabe, en Ambanja o en Sambava. Llevan a varios pasajeros y equipaje."
+- heading: "Cuánto pagar"
+  paragraphs:
+  - "A título orientativo, un trayecto en pousse-pousse cuesta unos 500 a 2.000 ariarys, algo más en ciclo-pousse, y de 2.000 a 5.000 ariarys en tuk-tuk para un recorrido más largo. De noche, con lluvia o con equipaje, el precio sube. Pregunte la tarifa en el hotel antes de salir."
+- heading: "Hacerlo bien"
+  bullets:
+  - "Fije el precio y el destino antes de subir, y lleve el importe exacto."
+  - "En una cuesta, bájese y camine al lado: se lo agradecerán."
+  - "No regatee hasta el último ariary: unos cientos de ariarys cuentan más para él que para usted."
+  - "Un pousse-pousse lleva como mucho a dos personas, sin bultos grandes."
+  - "En tuk-tuk, lleve la bolsa dentro y compruebe que el conductor conoce la dirección."
+tips:
+- kind: bonplan
+  text: "En Antsirabe, alquile un pousse-pousse por horas para recorrer la ciudad y la estación: suele ser más sencillo que varios trayectos sueltos."
+- kind: avoid
+  text: "Subir sin haber pactado el precio: la discusión a la llegada siempre acaba mal."
+faq:
+- q: "¿Está bien coger un pousse-pousse?"
+  a: "Las opiniones difieren, pero para quienes tiran es un ingreso. Si coge uno, pague un precio justo y bájese en las cuestas."
+- q: "¿Hay pousse-pousse en Tana?"
+  a: "Muy pocos. En Tana se circula más bien en taxi: vea nuestra guía para moverse por la capital."
+sources:
+- name: "Fairmoove: Antsirabe y sus pousse-pousse (en francés)"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau"
+- name: "Madamagazine: los tuk-tuks en Madagascar (en inglés)"
+  url: "https://www.madamagazine.com/en/?p=5202"
+related:
+- destinations/antsirabe
+- preparer/se-deplacer-tana
+- preparer/transports
+- preparer/pourboires-marchandage

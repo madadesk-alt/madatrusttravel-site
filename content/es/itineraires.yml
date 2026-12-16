@@ -1,12 +1,12 @@
 template: itineraries
 name: Itinerarios
 title: 'Itinerarios por Madagascar: de 2 a 21 días | MadaTrust'
-description: 'Once itinerarios día a día para descubrir Madagascar, de 2 a 21 días: la RN7, el gran Oeste, el Norte, el gran Sur, el descenso del Tsiribihina, una expedición al Makay, la costa Este, Antananarivo y la gran vuelta.'
+description: 'Doce itinerarios día a día para descubrir Madagascar, de 2 a 21 días: la RN7, el gran Oeste, el Norte, el gran Sur, el descenso del Tsiribihina, una expedición al Makay, la costa Este, Antananarivo y la gran vuelta.'
 kicker: Organizar el viaje
 breadcrumb:
 - name: Madagascar
   page: index
-intro: 'Madagascar es inmenso y las carreteras son lentas: más vale limitarse a una o dos regiones que recorrer todo el país a la carrera. Los once itinerarios siguientes van del más corto al más completo. Cada uno puede servir de base para su solicitud de presupuesto: las agencias lo adaptan a sus fechas, su presupuesto y su ritmo.'
+intro: 'Madagascar es inmenso y las carreteras son lentas: más vale limitarse a una o dos regiones que recorrer todo el país a la carrera. Los doce itinerarios siguientes van del más corto al más completo. Cada uno puede servir de base para su solicitud de presupuesto: las agencias lo adaptan a sus fechas, su presupuesto y su ritmo.'
 items:
 - name: "Antananarivo en 2 días"
   page: itineraires/tana-2-jours
@@ -74,3 +74,9 @@ items:
   photo: destinations/nosy-be
   route: "Monte Passot · Lokobe · Komba · Tanikely · Iranja · Sakatia"
   text: "Una semana tranquila en la costa oeste, con una isla o un bosque cada día."
+- name: "Sainte-Marie e Île aux Nattes en 6 días"
+  page: itineraires/sainte-marie-6-jours
+  length: "6 días"
+  photo: destinations/sainte-marie
+  route: "Ambodifotatra · Ballenas · Ambodiatafana · Île aux Nattes"
+  text: "El norte y el sur de Sainte-Marie, y luego dos noches en Île aux Nattes."

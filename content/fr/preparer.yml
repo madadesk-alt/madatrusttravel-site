@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent deux guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent cinq guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -90,6 +90,9 @@ items:
 - name: Téléphone et internet
   page: preparer/telephone-internet
   text: 'Les opérateurs, la carte SIM, l''eSIM, le mobile money et la couverture réseau.'
+- name: "Applis et cartes hors ligne"
+  page: preparer/applis-cartes
+  text: "Cartes hors ligne, malgache sans connexion et identification de la faune : à installer avant le départ."
 - name: Pourboires et marchandage
   page: preparer/pourboires-marchandage
   text: 'Combien donner au guide ou au restaurant, et comment négocier au marché sans vexer.'
@@ -243,6 +246,9 @@ items:
 - name: "Parcs nationaux : tarifs et règles"
   page: preparer/parcs-nationaux-tarifs
   text: "Prix d'entrée, guide obligatoire, paiement et règles à connaître."
+- name: "Sites de l'UNESCO"
+  page: preparer/sites-unesco
+  text: "Tsingy, Ambohimanga et forêts de l'Atsinanana : les trois sites, et comment les visiter."
 - name: "Réserves privées et fermes"
   page: preparer/reserves-privees
   text: "Ce qu'on y voit et comment choisir une réserve qui respecte les animaux."
@@ -291,6 +297,9 @@ items:
 - name: "Se déplacer à Tana"
   page: preparer/se-deplacer-tana
   text: "Taxis, applications, taxi-be et train urbain : circuler sans se faire piéger."
+- name: "Pousse-pousse et tuk-tuks"
+  page: preparer/pousse-pousse-tuk-tuk
+  text: "Pousse-pousse, cyclo-pousse et tuk-tuk : où les prendre, combien payer et comment bien faire."
 - name: "Voyager en tant que femme"
   page: preparer/voyager-en-tant-que-femme
   text: "Sécurité, tenue et bons réflexes pour les voyageuses."

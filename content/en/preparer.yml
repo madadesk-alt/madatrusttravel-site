@@ -6,7 +6,7 @@ kicker: Plan
 breadcrumb:
 - name: Madagascar
   page: index
-intro: A hundred and two guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
+intro: A hundred and five guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
 more: Read the guide
 items:
 - name: Visas and entry
@@ -90,6 +90,9 @@ items:
 - name: "Phone and internet"
   page: preparer/telephone-internet
   text: "Operators, SIM cards, eSIMs, mobile money and network coverage."
+- name: "Apps and offline maps"
+  page: preparer/applis-cartes
+  text: "Offline maps, Malagasy without a connection and wildlife ID: what to install before you go."
 - name: "Tipping and bargaining"
   page: preparer/pourboires-marchandage
   text: "How much to give a guide or a restaurant, and how to haggle at the market without offending."
@@ -243,6 +246,9 @@ items:
 - name: "National parks: fees and rules"
   page: preparer/parcs-nationaux-tarifs
   text: "Entry fees, compulsory guides, payment and the rules to know."
+- name: "UNESCO sites"
+  page: preparer/sites-unesco
+  text: "Tsingy, Ambohimanga and the Atsinanana rainforests: the three sites and how to visit them."
 - name: "Private reserves and farms"
   page: preparer/reserves-privees
   text: "What you will see and how to pick a reserve that treats animals well."
@@ -291,6 +297,9 @@ items:
 - name: "Getting around Tana"
   page: preparer/se-deplacer-tana
   text: "Taxis, apps, taxi-be and the urban train: getting around without getting caught out."
+- name: "Pousse-pousses and tuk-tuks"
+  page: preparer/pousse-pousse-tuk-tuk
+  text: "Pousse-pousse, cycle rickshaw and tuk-tuk: where to find them, what to pay and how to do it right."
 - name: "Travelling as a woman"
   page: preparer/voyager-en-tant-que-femme
   text: "Safety, clothing and good habits for women travellers."

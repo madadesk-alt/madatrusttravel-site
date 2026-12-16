@@ -1,0 +1,62 @@
+template: itinerary
+name: "Sainte-Marie and Île aux Nattes in 6 days"
+title: "Sainte-Marie in 6 days: whales, Île aux Nattes and the natural pool | MadaTrust"
+description: "A 6-day itinerary on Sainte-Marie: humpback whales in season, Ambodifotatra and the pirate cemetery, the Ambodiatafana natural pool and two nights on Île aux Nattes."
+kicker: "Itinerary · 6 days"
+photo: destinations/sainte-marie
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "Sainte-Marie is a long, narrow island off the east coast, where people get around by tuk-tuk, scooter or bicycle. Six days let you see the north and south without rushing, then finish with two nights on car-free Île aux Nattes. From July to September, add a boat trip for the humpback whales."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "6 days, 5 nights"
+- label: "Best time"
+  value: "July to September for whales; October to February for swimming in the north"
+- label: "Pace"
+  value: "Relaxed, one outing a day"
+- label: "Transport"
+  value: "Flight from Tana, then tuk-tuk, scooter and pirogue"
+days:
+- days: '1'
+  title: "Arrival on the island"
+  page: destinations/sainte-marie
+  text: "Flight from Tana, about an hour. Check in to a hotel on the west coast, between the airport and Ambodifotatra. End the day on the beach."
+  night: "Sainte-Marie"
+- days: '2'
+  title: "Ambodifotatra and the pirate cemetery"
+  page: destinations/sainte-marie
+  text: "In the morning, the market and harbour of Ambodifotatra, the main town, and its old church. Then the nearby pirate cemetery, a reminder of the days when the island was a hideout. Afternoon back at the beach."
+  night: "Sainte-Marie"
+- days: '3'
+  title: "Whales, or a free day"
+  page: destinations/sainte-marie
+  text: "From July to September, a boat trip to see humpback whales with an operator who respects approach distances. Out of season, a free day: snorkelling, or a scooter or bike ride along the coast."
+  night: "Sainte-Marie"
+- days: '4'
+  title: "The north and the natural pool"
+  page: destinations/sainte-marie
+  text: "Drive north to the Ambodiatafana natural pool, rock basins on the northeast coast. The site is sacred: a guide is required and the fady must be respected. From June to September the sea there is too rough for swimming."
+  night: "Sainte-Marie"
+- days: '5'
+  title: "Crossing to Île aux Nattes"
+  page: destinations/ile-aux-nattes
+  text: "Taxi or tuk-tuk to the southern tip, near the airport, then five to ten minutes by pirogue. Afternoon on the path that almost circles the island, past beaches and villages. In the evening the day visitors leave."
+  night: "Île aux Nattes"
+- days: '6'
+  title: "Lagoon and departure"
+  page: destinations/ile-aux-nattes
+  text: "Swimming and snorkelling in the lagoon in the morning, then pirogue and the short drive to the airport. Leave some margin: domestic flight times sometimes change."
+tips:
+- kind: bonplan
+  text: "Book your whale trip as soon as you arrive in high season: the good operators fill up fast."
+- kind: avoid
+  text: "Taking an overloaded pirogue, or crossing to Île aux Nattes at night when the channel is rough."
+related:
+- destinations/sainte-marie
+- destinations/ile-aux-nattes
+- nature/baleines
+- preparer/vols-interieurs

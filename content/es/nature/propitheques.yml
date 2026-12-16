@@ -1,0 +1,57 @@
+template: article
+kicker: "Fauna y flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna y flora"
+name: "Sifakas"
+title: "Los sifakas de Madagascar: los lémures que bailan"
+description: "Los sifakas cruzan el suelo a saltos de lado. Las especies, dónde ver el sifaka de Verreaux y los demás, y por qué todos están en peligro crítico."
+intro: "En el suelo, el sifaka de Verreaux se pone de pie, levanta los brazos y avanza a grandes saltos laterales. Parece que baila. En los árboles, el mismo animal salta varios metros de tronco en tronco. Los sifakas son primos del indri y, de una especie a otra, viven en casi toda la isla."
+"facts_title": "Lo esencial"
+facts:
+- label: "Familia"
+  value: "Indriidae, como el indri"
+- label: "Especies"
+  value: "Nueve, todas en peligro crítico"
+- label: "El más fácil de ver"
+  value: "El sifaka de Verreaux, en el sur"
+- label: "Tamaño"
+  value: "Unos 45 cm, y una cola más larga que el cuerpo"
+sections:
+- heading: "Saltadores que bailan en el suelo"
+  paragraphs:
+  - "Los sifakas pasan la vida en los árboles, agarrados en vertical, y saltan de un tronco a otro impulsándose con las patas. Cuando tienen que cruzar un terreno abierto, bajan y avanzan de pie, a saltitos laterales, con los brazos en alto para mantener el equilibrio. De ahí su apodo de lémures bailarines."
+  - "El nombre sifaka vendría de su grito de alarma, una especie de «shi-fak» que se oye cuando pasa una rapaz."
+- heading: "El sifaka de Verreaux"
+  photo: destinations/berenty
+  paragraphs:
+  - "Blanco y con un casquete marrón, vive en los bosques secos y espinosos del sur y del suroeste. Un adulto mide de 42 a 45 cm, con una cola de 56 a 60 cm, y pesa unos 3,5 kg. Es la especie que ve la mayoría de los viajeros, porque está acostumbrada a los visitantes en varias reservas accesibles."
+  - "En 2025 entró en la lista de los 25 primates más amenazados del mundo. Sus defensores esperan llamar la atención sobre los bosques secos de los que depende."
+- heading: "Dónde ver los distintos sifakas"
+  bullets:
+  - "Sifaka de Verreaux: Berenty, cerca de Fort-Dauphin, y también Kirindy, Isalo y Andohahela."
+  - "Sifaka de Coquerel: Ankarafantsika, cerca de la estación de Ampijoroa, en la carretera de Mahajanga."
+  - "Sifaka diademado: el parque de Mantadia, junto a Andasibe."
+  - "Sifaka de Milne-Edwards: Ranomafana."
+  - "Sifaka sedoso, uno de los lémures más raros: Marojejy, con varias noches en el bosque."
+tips:
+- kind: bonplan
+  text: "En Berenty, el baile se ve sobre todo a primera hora de la mañana y al final de la tarde, cuando los grupos cruzan los claros."
+- kind: avoid
+  text: "Dar de comer a los sifakas o atraerlos con fruta para la foto."
+faq:
+- q: "¿En qué se diferencian del indri?"
+  a: "Son de la misma familia, pero el indri es más grande, tiene una cola muy corta y canta. Los sifakas tienen la cola larga y no cantan."
+- q: "¿Hay que ir al sur para verlos?"
+  a: "No. El sifaka de Verreaux vive en el sur, pero otras especies viven en Ankarafantsika, Mantadia, Ranomafana o Marojejy."
+sources:
+- name: "Mongabay: el sifaka de Verreaux y los bosques secos (en inglés)"
+  url: "https://news.mongabay.com/short-article/2025/09/a-dancing-lemur-could-help-save-one-of-madagascars-most-endangered-ecosystems/"
+- name: "Wikipedia: el sifaka de Verreaux (en inglés)"
+  url: "https://en.wikipedia.org/wiki/Verreaux%27s_sifaka"
+related:
+- nature/lemuriens
+- nature/indri
+- destinations/berenty
+- destinations/ankarafantsika

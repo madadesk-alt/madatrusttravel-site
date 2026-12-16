@@ -1,0 +1,62 @@
+template: itinerary
+name: "Sainte-Marie et l'île aux Nattes en 6 jours"
+title: "Sainte-Marie en 6 jours : baleines, île aux Nattes et piscine naturelle | MadaTrust"
+description: "Un itinéraire de 6 jours à Sainte-Marie : baleines à bosse en saison, Ambodifotatra et le cimetière des pirates, piscine naturelle d'Ambodiatafana et deux nuits à l'île aux Nattes."
+kicker: "Itinéraire · 6 jours"
+photo: destinations/sainte-marie
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinéraires"
+  page: itineraires
+intro: "Sainte-Marie est une longue île étroite face à la côte est, où l'on circule en tuk-tuk, en scooter ou à vélo. Six jours permettent d'en voir le nord et le sud sans courir, puis de finir par deux nuits sur l'île aux Nattes, sans voiture. De juillet à septembre, ajoutez une sortie en mer pour les baleines à bosse."
+"quote_title": "Cet itinéraire au meilleur prix"
+facts:
+- label: "Durée"
+  value: "6 jours, 5 nuits"
+- label: "Meilleure période"
+  value: "Juillet à septembre pour les baleines ; octobre à février pour la baignade au nord"
+- label: "Rythme"
+  value: "Tranquille, une sortie par jour"
+- label: "Transports"
+  value: "Vol depuis Tana, puis tuk-tuk, scooter et pirogue"
+days:
+- days: '1'
+  title: "Arrivée sur l'île"
+  page: destinations/sainte-marie
+  text: "Vol depuis Tana, environ une heure. Installation dans un hôtel de la côte ouest, entre l'aéroport et Ambodifotatra. Fin de journée à la plage."
+  night: "Sainte-Marie"
+- days: '2'
+  title: "Ambodifotatra et le cimetière des pirates"
+  page: destinations/sainte-marie
+  text: "Le matin, le marché et le port d'Ambodifotatra, le chef-lieu, et sa vieille église. Puis le cimetière des pirates tout proche, souvenir de l'époque où l'île servait de repaire. L'après-midi, retour à la plage."
+  night: "Sainte-Marie"
+- days: '3'
+  title: "Les baleines, ou la journée libre"
+  page: destinations/sainte-marie
+  text: "De juillet à septembre, sortie en mer pour les baleines à bosse avec un opérateur qui respecte les distances d'approche. Hors saison, journée libre : snorkeling, scooter ou vélo le long de la côte."
+  night: "Sainte-Marie"
+- days: '4'
+  title: "Le nord et la piscine naturelle"
+  page: destinations/sainte-marie
+  text: "Route vers le nord jusqu'à la piscine naturelle d'Ambodiatafana, des bassins rocheux sur la côte nord-est. Le site est sacré : guide obligatoire et fady à respecter. De juin à septembre, la mer y est trop forte pour se baigner."
+  night: "Sainte-Marie"
+- days: '5'
+  title: "Traversée vers l'île aux Nattes"
+  page: destinations/ile-aux-nattes
+  text: "Taxi ou tuk-tuk jusqu'à la pointe sud, près de l'aéroport, puis cinq à dix minutes de pirogue. Après-midi sur le sentier qui fait presque le tour de l'île, entre plages et villages. Le soir, l'île se vide des visiteurs de la journée."
+  night: "Île aux Nattes"
+- days: '6'
+  title: "Lagon et départ"
+  page: destinations/ile-aux-nattes
+  text: "Baignade et snorkeling dans le lagon le matin, puis pirogue et route vers l'aéroport, tout proche. Gardez de la marge : les vols intérieurs changent parfois d'horaire."
+tips:
+- kind: bonplan
+  text: "Réservez la sortie baleines dès l'arrivée en haute saison : les bons opérateurs se remplissent vite."
+- kind: avoid
+  text: "Prendre une pirogue surchargée ou traverser de nuit vers l'île aux Nattes quand le chenal est agité."
+related:
+- destinations/sainte-marie
+- destinations/ile-aux-nattes
+- nature/baleines
+- preparer/vols-interieurs

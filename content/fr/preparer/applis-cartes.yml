@@ -1,0 +1,56 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Applis et cartes hors ligne"
+title: "Applis utiles à Madagascar : cartes hors ligne, traduction et nature"
+description: "Les applications à installer avant de partir à Madagascar : cartes qui marchent sans réseau, traduction en malgache hors ligne, identification des animaux et des plantes."
+intro: "Dès qu'on quitte les villes, le réseau devient capricieux. Le GPS du téléphone, lui, fonctionne partout, même sans données. Il suffit d'avoir téléchargé les bonnes cartes et la bonne langue avant de partir, sur le wifi de l'hôtel ou de la maison."
+"facts_title": "L'essentiel"
+facts:
+- label: "Cartes"
+  value: "Organic Maps ou Google Maps, téléchargées à l'avance"
+- label: "Traduction"
+  value: "Google Traduction propose le malgache hors ligne"
+- label: "Nature"
+  value: "Une appli d'identification et un guide de terrain"
+- label: "La règle"
+  value: "Tout télécharger avant de quitter le wifi"
+sections:
+- heading: "Des cartes qui marchent sans réseau"
+  paragraphs:
+  - "Organic Maps est gratuite, sans publicité, et repose sur OpenStreetMap, une carte faite par des bénévoles. On télécharge Madagascar une fois, puis la recherche et la navigation fonctionnent sans connexion. Dans les régions peu cartographiées, OpenStreetMap est souvent plus détaillée que les cartes commerciales."
+  - "Google Maps permet aussi d'enregistrer une zone hors ligne. Pensez à télécharger chaque région que vous traverserez, et à mettre la carte à jour avant le départ."
+- heading: "Le malgache dans la poche"
+  paragraphs:
+  - "Google Traduction propose le malgache, et depuis 2023 on peut télécharger la langue pour traduire sans connexion. Ouvrez l'appli, choisissez le malgache et touchez le bouton de téléchargement à côté. La traduction reste approximative : pour les phrases courantes, apprenez plutôt quelques mots, ça fait toujours plaisir."
+- heading: "Avant de partir"
+  bullets:
+  - "Téléchargez les cartes et la langue sur le wifi, l'appli ouverte jusqu'au bout."
+  - "Enregistrez l'adresse de chaque hôtel en favori dans l'appli de cartes."
+  - "Une appli d'identification de la faune et de la flore aide à mettre un nom sur un caméléon ou une orchidée. Elle demande en général du réseau."
+  - "Emportez une batterie externe : le GPS vide vite le téléphone sur les longues routes."
+  - "Gardez une carte papier ou une capture d'écran de l'itinéraire, au cas où."
+tips:
+- kind: bonplan
+  text: "Dans Organic Maps, marquez votre hôtel, la gare routière et la banque avant d'arriver : tout reste disponible sans réseau."
+- kind: avoid
+  text: "Compter sur le temps de trajet calculé par l'appli : sur les pistes malgaches, il faut souvent le doubler."
+faq:
+- q: "Le GPS marche-t-il sans carte SIM ?"
+  a: "Oui. Le téléphone se localise grâce aux satellites, sans données. Il lui faut seulement une carte déjà téléchargée pour afficher où vous êtes."
+- q: "Faut-il une carte SIM locale ?"
+  a: "C'est conseillé pour les messages et les appels, mais les cartes hors ligne fonctionnent sans. Voir notre guide sur la carte SIM et internet."
+sources:
+- name: "Organic Maps sur Google Play"
+  url: "https://play.google.com/store/apps/details?id=app.organicmaps"
+- name: "Aide Google Traduction : télécharger des langues pour une utilisation hors connexion"
+  url: "https://support.google.com/translate/answer/6142473"
+related:
+- preparer/telephone-internet
+- preparer/mots-malgaches
+- preparer/temps-de-trajet
+- preparer/langues
