@@ -1,12 +1,12 @@
 template: itineraries
 name: Itinéraires
 title: 'Itinéraires à Madagascar : de 2 à 21 jours | MadaTrust'
-description: 'Neuf itinéraires jour par jour pour découvrir Madagascar, de 2 à 21 jours : RN7, grand Ouest, Nord, descente de la Tsiribihina, expédition au Makay, côte Est, Antananarivo et grand tour.'
+description: 'Dix itinéraires jour par jour pour découvrir Madagascar, de 2 à 21 jours : RN7, grand Ouest, Nord, grand Sud, descente de la Tsiribihina, expédition au Makay, côte Est, Antananarivo et grand tour.'
 kicker: Organiser son voyage
 breadcrumb:
 - name: Madagascar
   page: index
-intro: 'Madagascar est immense et les routes sont lentes : mieux vaut se limiter à une ou deux régions que courir tout le pays. Les neuf itinéraires ci-dessous vont du plus court au plus complet. Chacun peut servir de base à votre demande de devis : les agences l''adaptent à vos dates, à votre budget et à votre rythme.'
+intro: 'Madagascar est immense et les routes sont lentes : mieux vaut se limiter à une ou deux régions que courir tout le pays. Les dix itinéraires ci-dessous vont du plus court au plus complet. Chacun peut servir de base à votre demande de devis : les agences l''adaptent à vos dates, à votre budget et à votre rythme.'
 items:
 - name: "Antananarivo en 2 jours"
   page: itineraires/tana-2-jours
@@ -20,6 +20,12 @@ items:
   photo: destinations/andasibe
   route: Tana · Andasibe · Morondava · Kirindy
   text: 'Une première découverte : la forêt des indris, puis l''Ouest et l''allée des Baobabs.'
+- name: "Le grand Sud en 8 jours"
+  page: itineraires/grand-sud-8-jours
+  length: "8 jours"
+  photo: destinations/berenty
+  route: "Tana · Fort-Dauphin · Lokaro · Berenty · Sainte-Luce"
+  text: "Fort-Dauphin en avion, les propithèques de Berenty, puis la forêt littorale de Sainte-Luce."
 - name: La RN7 jusqu'à l'Isalo
   page: itineraires/10-jours
   length: 10 jours
