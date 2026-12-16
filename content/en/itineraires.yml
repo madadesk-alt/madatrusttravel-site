@@ -1,12 +1,12 @@
 template: itineraries
 name: Itineraries
 title: 'Madagascar itineraries: 2 to 21 days | MadaTrust'
-description: 'Nine day-by-day itineraries to discover Madagascar, from 2 to 21 days: the RN7, the wild west, the North, the Tsiribihina river trip, a Makay expedition, the East coast, Antananarivo and a grand tour.'
+description: 'Ten day-by-day itineraries to discover Madagascar, from 2 to 21 days: the RN7, the wild west, the North, the Deep South, the Tsiribihina river trip, a Makay expedition, the East coast, Antananarivo and a grand tour.'
 kicker: Planning your trip
 breadcrumb:
 - name: Madagascar
   page: index
-intro: 'Madagascar is huge and the roads are slow: it is better to stick to one or two regions than to rush round the whole country. The nine itineraries below run from the shortest to the most complete. Each one can be the starting point for your quote request: the agencies adapt it to your dates, budget and pace.'
+intro: 'Madagascar is huge and the roads are slow: it is better to stick to one or two regions than to rush round the whole country. The ten itineraries below run from the shortest to the most complete. Each one can be the starting point for your quote request: the agencies adapt it to your dates, budget and pace.'
 items:
 - name: "Antananarivo in 2 days"
   page: itineraires/tana-2-jours
@@ -20,6 +20,12 @@ items:
   photo: destinations/andasibe
   route: Tana · Andasibe · Morondava · Kirindy
   text: 'A first taste: the indri forest, then the west and the Avenue of the Baobabs.'
+- name: "The Deep South in 8 days"
+  page: itineraires/grand-sud-8-jours
+  length: "8 days"
+  photo: destinations/berenty
+  route: "Tana · Fort-Dauphin · Lokaro · Berenty · Sainte-Luce"
+  text: "Fort-Dauphin by air, the sifakas of Berenty, then the coastal forest of Sainte-Luce."
 - name: The RN7 to Isalo
   page: itineraires/10-jours
   length: 10 days
