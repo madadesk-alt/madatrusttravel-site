@@ -9,7 +9,7 @@ hero:
   photo_note: "Foto real próximamente: avenida de los Baobabs"
 
 top:
-  title: "Las 10 experiencias imprescindibles"
+  title: "Las 12 experiencias imprescindibles"
   subtitle: "selección de la redacción"
   items:
     - title: "La avenida de los Baobabs"
@@ -32,14 +32,23 @@ top:
       text: "Senderismo y piscinas naturales."
     - title: "La RN7"
       text: "El gran clásico, de Tana a Tuléar."
+      page: itineraires/10-jours
     - title: "El mar Esmeralda"
       page: destinations/diego-suarez
       text: "Laguna turquesa frente a Diego."
     - title: "Ranomafana"
       text: "Selva húmeda y lémures."
+      page: destinations/ranomafana
     - title: "Los mercados de Tana"
       text: "Para entrar en la vida malgache."
 
+      page: preparer/marches
+    - title: "El descenso del Tsiribihina"
+      page: destinations/tsiribihina
+      text: "En piragua o en barcaza, durmiendo en vivac junto al río."
+    - title: "El banco de arena de Nosy Iranja"
+      page: destinations/nosy-iranja
+      text: "Dos islotes unidos por una lengua de arena, en barco desde Nosy Be."
 regions:
   title: "Destinos por región"
   all_label: "Todos los destinos"
@@ -242,6 +251,7 @@ discover:
         - { page: culture/messes-chorales, size: 2 }
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
+        - { page: culture/riz, size: 1 }
     - title: "Fauna y flora"
       text: "Animales y plantas que no se ven en ningún otro lugar, y dónde observarlos."
       items:
