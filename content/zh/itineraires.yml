@@ -1,12 +1,12 @@
 template: itineraries
 name: 推荐路线
 title: 马达加斯加路线：2至21天 | MadaTrust
-description: 十一条按日安排的马达加斯加路线，2至21天：7号国道、狂野西部、北部、南部、齐里比希纳河之旅、马凯探险、东海岸、塔那那利佛和环岛大线。
+description: 十二条按日安排的马达加斯加路线，2至21天：7号国道、狂野西部、北部、南部、齐里比希纳河之旅、马凯探险、东海岸、塔那那利佛和环岛大线。
 kicker: 规划您的旅行
 breadcrumb:
 - name: 马达加斯加
   page: index
-intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面十一条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
+intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面十二条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
 items:
 - name: "塔那那利佛2天"
   page: itineraires/tana-2-jours
@@ -74,3 +74,9 @@ items:
   photo: destinations/nosy-be
   route: "帕索山 · 洛科贝 · 科姆巴 · 塔尼凯利 · 伊兰贾 · 萨卡蒂亚"
   text: "住在西海岸，每天去一座岛或一片森林的悠闲一周。"
+- name: "圣玛丽岛与纳特岛6日游"
+  page: itineraires/sainte-marie-6-jours
+  length: "6天"
+  photo: destinations/sainte-marie
+  route: "安博迪福塔特拉 · 观鲸 · 安博迪亚塔法纳 · 纳特岛"
+  text: "游遍圣玛丽岛的北部和南部，再在纳特岛住两晚。"

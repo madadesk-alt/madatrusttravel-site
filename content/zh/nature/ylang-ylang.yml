@@ -1,0 +1,58 @@
+template: article
+kicker: "动物与植物"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "动物与植物"
+name: "依兰"
+title: "诺西贝的依兰：种植园、蒸馏坊与参观"
+description: "诺西贝为什么被称为“香水岛”：依兰花、采摘、蒸馏，如何参观蒸馏坊，以及购买精油的几点建议。"
+intro: "在诺西贝，有时还没看到依兰就先闻到了它。细长扭曲的黄色花朵垂挂在为方便采摘而修剪得很矮的树上。“香水岛”的名字就由此而来。您可以参观种植园，看蒸馏器运转，带一小瓶精油离开。"
+"facts_title": "要点"
+facts:
+- label: "植物"
+  value: "依兰（Cananga odorata），修剪成灌木状的乔木"
+- label: "诺西贝"
+  value: "约500公顷种植园"
+- label: "采摘"
+  value: "全年，清晨进行"
+- label: "参观"
+  value: "种植园、蒸馏器、闻香"
+sections:
+- heading: "来自亚洲的花"
+  photo: destinations/nosy-be
+  paragraphs:
+  - "依兰原产东南亚，二十世纪初被种到诺西贝，后来又扩展到对岸大岛上的安班贾一带。如果任其生长，树会长得很高。种植园里会把枝条压弯、修剪，让采花的妇女伸手就能够到花朵。"
+  - "如今岛内陆约有500公顷依兰种植园。依兰一年四季都开花，为采花的家庭带来稳定的收入。"
+- heading: "从花到油"
+  paragraphs:
+  - "采摘在清晨进行，这时香气最浓。花朵立刻送到蒸馏坊，用水蒸气把精油带出来。精油按先后分段收集：最先出来、最精细的部分供高级香水使用，后面的用于化妆品和肥皂。要得到一升精油，需要大量的花。"
+- heading: "参观蒸馏坊"
+  bullets:
+  - "诺西贝有几家小型蒸馏坊接待游客，通常还会带您在种植园里走一圈。"
+  - "早上去，能看到鲜花运到、蒸馏器开工。"
+  - "参观可以和帕索山或埃尔维尔市场安排在同一天。"
+  - "工作人员会让您闻不同分段的精油，这是理解价格差异的最好办法。"
+- heading: "购买精油"
+  paragraphs:
+  - "在蒸馏坊或标明植物名称和分段的商店购买。海滩上没有标签、特别便宜的精油往往掺了东西。坐飞机时，超过100毫升的瓶子要包好放进托运行李。"
+tips:
+- kind: bonplan
+  text: "先闻一朵新鲜的花，再闻“特级”精油，您就会明白调香师为什么看重它。"
+- kind: avoid
+  text: "把精油直接涂在皮肤上：一定要用植物油稀释。"
+faq:
+- q: "什么时候去种植园？"
+  a: "全年都可以，因为依兰一直在开花。想看采摘和蒸馏，早上最好。"
+- q: "依兰只长在诺西贝吗？"
+  a: "不是，安班贾一带以及科摩罗、马约特等周边岛屿也有种植。不过在诺西贝参观蒸馏坊最方便。"
+sources:
+- name: "Fairmoove：诺西贝的依兰（法文）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/societe-culture/artisanat/ylang-ylang"
+- name: "Vivy Travel：诺西贝的依兰（英文）"
+  url: "https://www.vivytravel.com/the-scent-of-an-island-ylang-ylang-in-nosy-be/"
+related:
+- destinations/nosy-be
+- nature/epices
+- nature/plantes-medicinales
+- preparer/rapporter-douane

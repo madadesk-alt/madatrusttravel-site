@@ -1,0 +1,55 @@
+template: article
+kicker: "文化"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "文化"
+name: "马达加斯加葡萄酒"
+title: "马达加斯加葡萄酒：菲亚纳兰楚阿和安巴拉瓦的葡萄园"
+description: "是的，马达加斯加也酿葡萄酒。高原葡萄的由来，菲亚纳兰楚阿和安巴拉瓦一带的酒庄，酒的风格，以及怎样品尝。"
+intro: "从菲亚纳兰楚阿到安巴拉瓦，路边稻田之间会出现一行行葡萄藤。马达加斯加葡萄酒让旅行者意外，评价也两极：有人觉得太粗犷，有人把它当作高海拔的地方酒来享受。最简单的办法是到当地亲口尝尝。"
+"facts_title": "要点"
+facts:
+- label: "产区"
+  value: "贝齐寮地区，菲亚纳兰楚阿和安巴拉瓦一带"
+- label: "面积"
+  value: "约3000公顷，主要在高原"
+- label: "起源"
+  value: "十九世纪的传教士"
+- label: "知名酒庄"
+  value: "拉赞尼贝齐寮、索阿维塔、克洛马拉扎、洛瓦索阿"
+sections:
+- heading: "随传教士而来的葡萄"
+  photo: destinations/fianarantsoa
+  paragraphs:
+  - "葡萄是十九世纪随传教士传入的，其中包括需要弥撒用酒的耶稣会士。二十世纪二十年代产量开始增长。1958年，熙笃会修士在菲亚纳兰楚阿附近创建了马隆比修道院，至今仍在酿酒。"
+  - "如今葡萄园约有3000公顷，大部分在高原上。海拔让夜晚保持凉爽，对葡萄有利。"
+- heading: "酒庄"
+  paragraphs:
+  - "酒标上最常见的名字是拉赞尼贝齐寮、索阿维塔、克洛马拉扎和洛瓦索阿酒庄，都在菲亚纳兰楚阿和安巴拉瓦一带。这里出产红葡萄酒、白葡萄酒和桃红葡萄酒。"
+  - "面对进口酒的竞争和本地的种种困难，这个行业依然脆弱。不过仍有一些新生产者在尝试。"
+- heading: "在当地品尝"
+  bullets:
+  - "有些酒庄开放酒窖供参观和品酒：可以在菲亚纳兰楚阿或安巴拉瓦打听。"
+  - "本地葡萄酒比餐厅里的进口酒便宜得多。"
+  - "想带一瓶回家，请包好放进托运行李。"
+tips:
+- kind: bonplan
+  text: "前往伊萨卢途中在安巴拉瓦停留：安特莫罗纸、瘤牛市场和品酒可以一并安排。"
+- kind: avoid
+  text: "凭小饭馆里一瓶开了好几天的酒，就给所有马达加斯加葡萄酒下结论。"
+faq:
+- q: "马达加斯加葡萄酒好喝吗？"
+  a: "看法不一。这些都是简单的酒，不同酒庄差别很大。买之前先尝一尝。"
+- q: "可以参观葡萄园吗？"
+  a: "可以，菲亚纳兰楚阿和安巴拉瓦一带有些酒庄接待游客。最好提前一天联系。"
+sources:
+- name: "L'Express de Madagascar：马达加斯加葡萄酒业的未来（法文）"
+  url: "https://lexpress.mg/28/05/2021/quel-avenir-pour-la-viticulture-malgache/"
+- name: "Rough Guides：马达加斯加中部（英文）"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/central-madagascar/peoples-highlands-vazimba-merina-betsileo/"
+related:
+- destinations/fianarantsoa
+- destinations/ambalavao
+- culture/the-sahambavy
+- preparer/boissons

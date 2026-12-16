@@ -1,0 +1,58 @@
+template: article
+kicker: "动物与植物"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "动物与植物"
+name: "大狐猴"
+title: "会唱歌的大狐猴：在马达加斯加哪里能听到"
+description: "大狐猴是现存体型最大的狐猴，歌声能传到两公里以外。它如何生活，为什么极度濒危，以及在哪里聆听，首选安达西贝。"
+intro: "清晨，在安达西贝的森林里，一声长长的鸣叫从树间升起，远处另一群随即应和。这是大狐猴在唱歌。马达加斯加语叫它巴巴科托，它是现存最大的狐猴，以家庭为单位生活，无法在圈养中存活，只能在东部雨林里见到。"
+"facts_title": "要点"
+facts:
+- label: "体型"
+  value: "不含尾巴64至72厘米，6至9.5公斤"
+- label: "保护状况"
+  value: "极度濒危（IUCN）"
+- label: "歌声"
+  value: "可传出2公里以上"
+- label: "观赏地点"
+  value: "安达西贝，阿纳拉马扎奥特拉保护区"
+sections:
+- heading: "最大的狐猴"
+  paragraphs:
+  - "大狐猴腿长尾短，毛色黑白相间，不同地区深浅不一。它挺直身体，在树干之间跳跃前进。白天在树上吃叶子，主要是嫩芽，也吃一些花、果实和种子。"
+- heading: "用歌声守护领地"
+  photo: destinations/andasibe
+  paragraphs:
+  - "大狐猴以小家庭群生活。每个群体齐声合唱来宣示领地，一次从四十五秒到三分钟以上不等。歌声能传到两公里以外，有时更远，邻近的群体会回应。"
+  - "研究人员发现，这些歌声遵循规律的节奏，和人类音乐相似。不过就算不知道这些，听到时您也会起一身鸡皮疙瘩。"
+- heading: "为何受到威胁"
+  paragraphs:
+  - "世界自然保护联盟将大狐猴列为极度濒危。刀耕火种、砍柴和伐木让它的森林不断缩小。尽管许多村庄有保护它的禁忌（法迪），它仍遭到捕猎。雌性每两到三年才生一胎，种群数量下降后需要很长时间才能恢复。"
+- heading: "在哪里听到和看到"
+  bullets:
+  - "安达西贝的阿纳拉马扎奥特拉保护区，离塔那那利佛约三小时车程，有几个群体已经习惯游客。"
+  - "紧邻的米钦焦社区保护区和马罗米扎哈森林。"
+  - "一大早出发：这是大狐猴唱得最多的时候。"
+  - "看到群体时保持距离、保持安静。必须由向导陪同。"
+tips:
+- kind: bonplan
+  text: "住在安达西贝，开门时就进森林：常常还没看到群体，就先听到第一阵歌声。"
+- kind: avoid
+  text: "展示笼养大狐猴或让人触摸的地方：大狐猴在圈养中无法存活。"
+faq:
+- q: "在安达西贝一定能看到吗？"
+  a: "早上跟当地向导去，基本能看到。习惯游客的群体活动范围不大，向导知道它们在哪儿。"
+- q: "为什么叫巴巴科托？"
+  a: "这是它的马达加斯加语名字。好几个传说把它视为人类的祖先或亲戚，所以有禁止猎杀它的禁忌。"
+sources:
+- name: "维基百科：大狐猴（英文）"
+  url: "https://en.wikipedia.org/wiki/Indri"
+- name: "Lemur Conservation Network：大狐猴资料卡（英文）"
+  url: "https://www.lemurconservationnetwork.org/wordpress/wp-content/uploads/2023/09/LCN-Indri-FactSheet.pdf"
+related:
+- destinations/andasibe
+- nature/lemuriens
+- nature/propitheques
+- preparer/balades-de-nuit

@@ -252,6 +252,8 @@ discover:
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
         - { page: culture/riz, size: 1 }
+        - { page: culture/vin, size: 1 }
+        - { page: culture/the-sahambavy, size: 1 }
     - title: "الحيوانات والنباتات"
       text: "حيوانات ونباتات لن تراها في أي مكان آخر، وأين تجدها."
       items:
@@ -272,6 +274,10 @@ discover:
         - { page: nature/orchidees-saison, size: 1 }
         - { page: nature/plantes-medicinales, size: 2 }
         - { page: nature/epices, size: 2 }
+        - { page: nature/indri, size: 2 }
+        - { page: nature/propitheques, size: 2 }
+        - { page: nature/tenrecs, size: 2 }
+        - { page: nature/ylang-ylang, size: 2 }
     - title: "الحرف"
       text: "ورش تستحق الزيارة، وما تصنعه، وما يمكنك حمله دون مشاكل في الجمارك."
       items:

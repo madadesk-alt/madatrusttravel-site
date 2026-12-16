@@ -1,0 +1,56 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "实用应用与离线地图"
+title: "马达加斯加实用应用：离线地图、翻译和自然观察"
+description: "去马达加斯加前要装的应用：没信号也能用的地图、离线马达加斯加语翻译，以及识别动植物的工具。"
+intro: "一离开城市，手机信号就时有时无。不过手机的GPS在哪里都能用，不需要流量。只要出发前在酒店或家里的Wi-Fi下，把需要的地图和语言下载好就行。"
+"facts_title": "要点"
+facts:
+- label: "地图"
+  value: "提前下载Organic Maps或谷歌地图"
+- label: "翻译"
+  value: "谷歌翻译支持离线马达加斯加语"
+- label: "自然观察"
+  value: "一个识别应用和一本野外图鉴"
+- label: "原则"
+  value: "离开Wi-Fi前全部下载好"
+sections:
+- heading: "没信号也能用的地图"
+  paragraphs:
+  - "Organic Maps免费、无广告，基于志愿者共同绘制的OpenStreetMap地图。下载一次马达加斯加地图，之后搜索和导航都能离线使用。在测绘较少的地区，OpenStreetMap往往比商业地图更详细。"
+  - "谷歌地图也能把某个区域保存为离线地图。记得把要经过的每个地区都下载下来，出发前再更新一次。"
+- heading: "把马达加斯加语装进口袋"
+  paragraphs:
+  - "谷歌翻译支持马达加斯加语，从2023年起可以下载语言包离线翻译。打开应用，选择马达加斯加语，点旁边的下载按钮即可。翻译只是大概意思：日常用语不如学几个词，对方总会很高兴。"
+- heading: "出发前"
+  bullets:
+  - "在Wi-Fi下载地图和语言，并保持应用打开直到下载完成。"
+  - "把每家酒店的地址存为地图应用里的收藏。"
+  - "动植物识别应用能帮您叫出变色龙或兰花的名字，但通常需要网络。"
+  - "带上充电宝：长途行车时GPS很耗电。"
+  - "备一张纸质地图或路线截图，以防万一。"
+tips:
+- kind: bonplan
+  text: "到达前在Organic Maps里标出酒店、汽车站和银行：没有信号也能随时查看。"
+- kind: avoid
+  text: "完全相信应用算出的行车时间：在马达加斯加的土路上，常常要翻一倍。"
+faq:
+- q: "没有SIM卡GPS能用吗？"
+  a: "能。手机靠卫星定位，不需要流量。只要事先下载好地图，就能显示您的位置。"
+- q: "需要买当地SIM卡吗？"
+  a: "发信息和打电话最好有一张，但离线地图没有也能用。请参阅我们的SIM卡与上网指南。"
+sources:
+- name: "Google Play上的Organic Maps"
+  url: "https://play.google.com/store/apps/details?id=app.organicmaps"
+- name: "谷歌翻译帮助：下载语言以便离线使用"
+  url: "https://support.google.com/translate/answer/6142473"
+related:
+- preparer/telephone-internet
+- preparer/mots-malgaches
+- preparer/temps-de-trajet
+- preparer/langues

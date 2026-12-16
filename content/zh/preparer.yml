@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百零二篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百零五篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -90,6 +90,9 @@ items:
 - name: "电话与网络"
   page: preparer/telephone-internet
   text: "运营商、SIM卡、eSIM、移动支付和网络覆盖。"
+- name: "实用应用与离线地图"
+  page: preparer/applis-cartes
+  text: "离线地图、无网马达加斯加语和动植物识别：出发前要装的应用。"
 - name: "小费与讲价"
   page: preparer/pourboires-marchandage
   text: "给向导或餐馆多少小费，以及如何在市场讲价而不冒犯人。"
@@ -243,6 +246,9 @@ items:
 - name: "国家公园：费用和规定"
   page: preparer/parcs-nationaux-tarifs
   text: "门票价格、必须请向导、付款方式和需要了解的规定。"
+- name: "联合国教科文组织遗产地"
+  page: preparer/sites-unesco
+  text: "钦吉、安布希曼加和阿齐纳纳纳雨林：三处遗产及参观方式。"
 - name: "私人保护区和动物农场"
   page: preparer/reserves-privees
   text: "能看到什么，以及如何选择善待动物的保护区。"
@@ -291,6 +297,9 @@ items:
 - name: "塔那那利佛市内交通"
   page: preparer/se-deplacer-tana
   text: "出租车、打车软件、小巴和城市火车：出行不踩坑。"
+- name: "人力车与嘟嘟车"
+  page: preparer/pousse-pousse-tuk-tuk
+  text: "人力车、三轮车和嘟嘟车：在哪坐、付多少、怎样做才得体。"
 - name: "女性旅行"
   page: preparer/voyager-en-tant-que-femme
   text: "给女性旅行者的安全、着装和注意事项。"

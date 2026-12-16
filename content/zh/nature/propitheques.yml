@@ -1,0 +1,57 @@
+template: article
+kicker: "动物与植物"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "动物与植物"
+name: "冕狐猴"
+title: "马达加斯加的冕狐猴：会跳舞的狐猴"
+description: "冕狐猴在地面上侧身跳跃前进。有哪些种类，在哪里能看到维氏冕狐猴和其他冕狐猴，以及为什么它们全部极度濒危。"
+intro: "落到地面时，维氏冕狐猴会站起身，举起双臂，大步侧身跳着前进，像在跳舞。到了树上，同一只动物能在树干之间一跃好几米。冕狐猴是大狐猴的表亲，不同的种类几乎分布在全岛各地。"
+"facts_title": "要点"
+facts:
+- label: "科"
+  value: "大狐猴科，和大狐猴相同"
+- label: "种类"
+  value: "九种，全部极度濒危"
+- label: "最容易看到的"
+  value: "南部的维氏冕狐猴"
+- label: "体型"
+  value: "约45厘米，尾巴比身体还长"
+sections:
+- heading: "在地上跳舞的跳跃高手"
+  paragraphs:
+  - "冕狐猴一生大多待在树上，竖直抱着树干，用后腿一蹬跳到下一棵树。需要穿过空地时，它们会下到地面，直立着向侧面跳跃，双臂高举保持平衡。“跳舞的狐猴”这个外号就是这么来的。"
+  - "据说“sifaka”这个名字来自它们的警报叫声，猛禽飞过时会听到类似“希-法克”的声音。"
+- heading: "维氏冕狐猴"
+  photo: destinations/berenty
+  paragraphs:
+  - "它全身白色，头顶一块棕色，生活在南部和西南部的干燥林和多刺林中。成年个体体长42至45厘米，尾长56至60厘米，体重约3.5公斤。几处交通方便的保护区里的维氏冕狐猴已习惯游客，所以大多数旅行者看到的就是这一种。"
+  - "2025年，它被列入“全球25种最濒危灵长类”名单。保护者希望借此让更多人关注它赖以生存的干燥森林。"
+- heading: "各种冕狐猴在哪里看"
+  bullets:
+  - "维氏冕狐猴：多凡堡附近的贝伦蒂，还有基林迪、伊萨卢和安多哈赫拉。"
+  - "科氏冕狐猴：安卡拉凡齐卡，在去马哈赞加路上的安皮乔罗阿站附近。"
+  - "冠冕狐猴：安达西贝旁边的曼塔迪亚国家公园。"
+  - "米氏冕狐猴：拉努马法纳。"
+  - "丝绒冕狐猴，最稀有的狐猴之一：马罗杰吉，需要在森林里住几晚。"
+tips:
+- kind: bonplan
+  text: "在贝伦蒂，清晨和傍晚群体穿过林间空地时，最容易看到它们“跳舞”。"
+- kind: avoid
+  text: "给冕狐猴喂食，或为了拍照用水果引诱它们。"
+faq:
+- q: "它们和大狐猴有什么不同？"
+  a: "同属一科，但大狐猴体型更大，尾巴很短，而且会唱歌。冕狐猴尾巴长，不唱歌。"
+- q: "一定要去南部才能看到吗？"
+  a: "不用。维氏冕狐猴在南部，其他种类生活在安卡拉凡齐卡、曼塔迪亚、拉努马法纳或马罗杰吉。"
+sources:
+- name: "Mongabay：维氏冕狐猴与干燥森林（英文）"
+  url: "https://news.mongabay.com/short-article/2025/09/a-dancing-lemur-could-help-save-one-of-madagascars-most-endangered-ecosystems/"
+- name: "维基百科：维氏冕狐猴（英文）"
+  url: "https://en.wikipedia.org/wiki/Verreaux%27s_sifaka"
+related:
+- nature/lemuriens
+- nature/indri
+- destinations/berenty
+- destinations/ankarafantsika

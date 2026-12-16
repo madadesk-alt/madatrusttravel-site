@@ -1,0 +1,58 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "人力车与嘟嘟车"
+title: "马达加斯加的人力车、三轮车和嘟嘟车：乘坐指南"
+description: "在马达加斯加哪里能坐到人力车（pousse-pousse）、脚踏三轮车或嘟嘟车，价格多少，怎么谈价，以及如何公平对待车夫。"
+intro: "在安齐拉贝，每家酒店门口都停着人力车：色彩鲜艳的车子，由一个男人徒步拉着跑，很多人光着脚。到了海边城市，人力车换成了脚踏车，而嘟嘟车则在各地越来越多。在城里短途出行，这是最便宜的方式，前提是上车前先谈好价钱。"
+"facts_title": "要点"
+facts:
+- label: "人力车"
+  value: "主要在安齐拉贝，人拉着跑"
+- label: "脚踏三轮车"
+  value: "塔马塔夫等沿海城市"
+- label: "嘟嘟车（bajaj）"
+  value: "诺西贝、圣玛丽岛、塔马塔夫、图莱亚尔、安齐拉贝等地"
+- label: "原则"
+  value: "上车前谈好价格"
+sections:
+- heading: "安齐拉贝的人力车"
+  paragraphs:
+  - "安齐拉贝是人力车之都，当地也叫posiposy。城市地势平坦、大道宽阔，车夫拉起来省力，因此有好几千辆在街上跑。车身漆成鲜艳的颜色，每辆都有自己的装饰。对城里许多男人来说，这是养家糊口的营生。"
+- heading: "脚踏三轮车和嘟嘟车"
+  paragraphs:
+  - "在东海岸，人力车往往是脚踏三轮车，实用多于装饰。嘟嘟车是一种机动三轮车，也叫bajaj，已经在旅游城镇和市场周边普及。在诺西贝、圣玛丽岛、塔马塔夫、图莱亚尔、安齐拉贝、安班贾和桑巴瓦都能见到，可以坐几个人，还能放行李。"
+- heading: "付多少钱"
+  paragraphs:
+  - "大致参考：人力车一趟约500至2000阿里亚里，脚踏三轮车稍贵，嘟嘟车跑远一点约2000至5000阿里亚里。晚上、下雨或带行李时价格会上涨。出门前可以先问问酒店行情。"
+- heading: "怎样做才得体"
+  bullets:
+  - "上车前谈好价格和目的地，准备好零钱。"
+  - "遇到上坡就下车跟着走，车夫会感激您。"
+  - "别砍价砍到最后一个阿里亚里：几百阿里亚里对他比对您重要得多。"
+  - "一辆人力车最多坐两个人，不带大件行李。"
+  - "坐嘟嘟车时把包放在车内，并确认司机知道地址。"
+tips:
+- kind: bonplan
+  text: "在安齐拉贝可以按小时包一辆人力车游览市区和火车站，往往比分开叫好几趟更方便。"
+- kind: avoid
+  text: "没谈好价格就上车：到了再争执，结果总不愉快。"
+faq:
+- q: "坐人力车合适吗？"
+  a: "看法不一，但对车夫来说这是收入。如果要坐，就付公道的价钱，上坡时下车。"
+- q: "塔那那利佛有人力车吗？"
+  a: "很少。在塔那那利佛出行多靠出租车，请参阅我们的首都交通指南。"
+sources:
+- name: "Fairmoove：安齐拉贝和它的人力车（法文）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/nationale-7/antsirabe-ville-eau"
+- name: "Madamagazine：马达加斯加的嘟嘟车（英文）"
+  url: "https://www.madamagazine.com/en/?p=5202"
+related:
+- destinations/antsirabe
+- preparer/se-deplacer-tana
+- preparer/transports
+- preparer/pourboires-marchandage

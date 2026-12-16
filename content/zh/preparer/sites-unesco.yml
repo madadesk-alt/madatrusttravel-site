@@ -1,0 +1,62 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "联合国教科文组织遗产地"
+title: "马达加斯加的世界遗产：钦吉、安布希曼加和阿齐纳纳纳雨林"
+description: "马达加斯加列入联合国教科文组织《世界遗产名录》的三处遗产，如何参观、什么季节去，以及扎菲马尼里木作技艺和预备名单上的遗产地。"
+intro: "马达加斯加有三处世界遗产：一片石林、一座王室山丘，以及由六个雨林国家公园组成的遗产群。它们需要的行程完全不同。安布希曼加从塔那那利佛出发半天就能看完，钦吉则要走好几天土路。"
+"facts_title": "要点"
+facts:
+- label: "已列入"
+  value: "3处：两处自然遗产，一处文化遗产"
+- label: "预备名单"
+  value: "7处等待申报"
+- label: "好消息"
+  value: "阿齐纳纳纳雨林已于2025年移出濒危名录"
+- label: "非物质文化遗产"
+  value: "扎菲马尼里木作技艺"
+sections:
+- heading: "贝马拉哈钦吉"
+  photo: destinations/tsingy-de-bemaraha
+  paragraphs:
+  - "位于西部的一片石灰岩尖峰林，要通过栈桥、梯子和钢缆穿行。公园只在旱季开放，通常是五月到十一月中旬，从穆龙达瓦出发要走一整天土路。在贝科帕卡至少住两晚。"
+- heading: "安布希曼加皇家山丘"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "一座林木葱郁的山丘，位于塔那那利佛东北约24公里，是梅里纳王国的发祥地，也是马达加斯加人的圣地。可以参观王室围地、石门和国王的木造宫殿。它是名录中唯一的文化遗产，也最容易到达，半天就够。"
+- heading: "阿齐纳纳纳雨林"
+  photo: destinations/masoala
+  paragraphs:
+  - "由东部六个国家公园组成：马罗杰吉、马苏阿拉、扎哈梅纳、拉努马法纳、安德林吉特拉和安多哈赫拉。2007年列入名录，2010年因花梨木和乌木走私被列入《濒危世界遗产名录》。2025年，世界遗产委员会肯定了取得的进展，将其移出濒危名录。"
+  - "最方便参观的是南下路上的拉努马法纳。马苏阿拉和马罗杰吉需要更多时间和准备。"
+- heading: "另外"
+  bullets:
+  - "安布西特拉附近扎菲马尼里人的木作知识与技艺，已列入联合国教科文组织非物质文化遗产。"
+  - "马达加斯加还有七处遗产地列在预备名单上，这是正式申报前的一步。"
+  - "国家公园门票请参阅我们的国家公园收费指南。"
+tips:
+- kind: bonplan
+  text: "如果在塔那那利佛只有一天，安布希曼加是车程最短的世界遗产。"
+- kind: avoid
+  text: "没确认道路状况和公园是否开放，就把钦吉安排在四月或十一月。"
+faq:
+- q: "一次旅行能看完三处吗？"
+  a: "可以，大约需要三周：从塔那那利佛去安布希曼加，沿7号国道到拉努马法纳，再在旱季经穆龙达瓦前往钦吉。"
+- q: "阿齐纳纳纳雨林还处于危险中吗？"
+  a: "自2025年起已不在濒危名录上，但联合国教科文组织仍在持续关注其保护状况。"
+sources:
+- name: "联合国教科文组织：马达加斯加与世界遗产（法文）"
+  url: "https://whc.unesco.org/fr/etatsparties/mg/"
+- name: "联合国教科文组织：2025年关于阿齐纳纳纳雨林的决定（法文）"
+  url: "https://whc.unesco.org/fr/decisions/8681"
+related:
+- destinations/tsingy-de-bemaraha
+- destinations/ambohimanga
+- destinations/ranomafana
+- artisanat/bois-zafimaniry
+- preparer/parcs-nationaux-tarifs
+"checked_on": "2026年12月16日"
