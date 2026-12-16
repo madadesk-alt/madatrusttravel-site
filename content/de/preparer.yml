@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Achtundneunzig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertzwei Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -24,6 +24,18 @@ items:
 - name: "Wasser und Essen"
   page: preparer/eau-nourriture
   text: "Leitungswasser, Eis, Garküchen, Meeresfrüchte: was man unbedenklich trinkt und isst und was hilft, wenn der Magen rebelliert."
+- name: "Lokale Getränke"
+  page: preparer/boissons
+  text: "THB, Bonbon Anglais, Reiswasser, Säfte und Rum: was man trinkt und was man meidet."
+- name: "Streetfood"
+  page: preparer/en-cas-de-rue
+  text: "Mofo Gasy, Koba, Sambos und Spieße: was man probiert und wie man den Stand wählt."
+- name: "Nachtwanderungen"
+  page: preparer/balades-de-nuit
+  text: "Wo man Mausmakis und Chamäleons im Lampenlicht sieht, und die Parkregeln."
+- name: "Madagassischer Kochkurs"
+  page: preparer/cours-de-cuisine
+  text: "Markt, Romazava, Varanga: wo man einen Kurs macht und was man vorher fragt."
 - name: "Betrugsmaschen"
   page: preparer/arnaques
   text: "Gepäckträger, Taxis, Geldwechsel auf der Straße, falsche Guides, Mobile-Money-SMS: die üblichen Fallen und wie man sie umgeht."

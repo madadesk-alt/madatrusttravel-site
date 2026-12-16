@@ -7,7 +7,7 @@ hero:
   search_placeholder: "Eine Region, ein Park, eine Idee … (z. B. Wale, Isalo)"
   photo_note: "Echtes Foto folgt: Baobab-Allee"
 top:
-  title: "10 Erlebnisse, die Sie nicht verpassen sollten"
+  title: "12 Erlebnisse, die Sie nicht verpassen sollten"
   subtitle: "ausgewählt von der Redaktion"
   items:
   - title: "Die Baobab-Allee"
@@ -30,13 +30,22 @@ top:
     text: "Wandern und Naturbecken."
   - title: "Die RN7"
     text: "Der große Klassiker, von Tana bis Tuléar."
+    page: "itineraires/10-jours"
   - title: "Das Smaragdmeer"
     page: "destinations/diego-suarez"
     text: "Eine türkisfarbene Lagune vor Diego."
   - title: "Ranomafana"
     text: "Regenwald und Lemuren."
+    page: "destinations/ranomafana"
   - title: "Die Märkte von Tana"
     text: "Ein erster Eindruck vom madagassischen Alltag."
+    page: "preparer/marches"
+  - title: "Die Fahrt auf dem Tsiribihina"
+    page: "destinations/tsiribihina"
+    text: "Im Einbaum oder auf dem Lastkahn, nachts im Zelt am Ufer."
+  - title: "Die Sandbank von Nosy Iranja"
+    page: "destinations/nosy-iranja"
+    text: "Zwei Inselchen, verbunden durch eine Sandzunge, per Boot ab Nosy Be."
 regions:
   title: "Reiseziele nach Region"
   all_label: "Alle Reiseziele"
@@ -237,6 +246,7 @@ discover:
         - { page: culture/messes-chorales, size: 2 }
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
+        - { page: culture/riz, size: 1 }
     - title: "Tier- und Pflanzenwelt"
       text: "Tiere und Pflanzen, die es nirgendwo sonst gibt, und wo man sie beobachtet."
       items:

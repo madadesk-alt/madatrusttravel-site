@@ -1,12 +1,12 @@
 template: itineraries
 name: Routen
 title: 'Madagaskar-Reiserouten: 2 bis 21 Tage | MadaTrust'
-description: 'Zehn Routen Tag für Tag durch Madagaskar, von 2 bis 21 Tagen: die RN7, der große Westen, der Norden, der tiefe Süden, die Fahrt auf dem Tsiribihina, eine Makay-Expedition, die Ostküste, Antananarivo und die große Rundreise.'
+description: 'Elf Routen Tag für Tag durch Madagaskar, von 2 bis 21 Tagen: die RN7, der große Westen, der Norden, der tiefe Süden, die Fahrt auf dem Tsiribihina, eine Makay-Expedition, die Ostküste, Antananarivo und die große Rundreise.'
 kicker: Reise planen
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: 'Madagaskar ist riesig und die Straßen sind langsam: Beschränken Sie sich lieber auf ein oder zwei Regionen, statt durchs ganze Land zu hetzen. Die zehn Routen unten reichen von der kürzesten bis zur umfassendsten. Jede taugt als Grundlage für Ihre Angebotsanfrage: Die Agenturen passen sie an Ihre Daten, Ihr Budget und Ihr Tempo an.'
+intro: 'Madagaskar ist riesig und die Straßen sind langsam: Beschränken Sie sich lieber auf ein oder zwei Regionen, statt durchs ganze Land zu hetzen. Die elf Routen unten reichen von der kürzesten bis zur umfassendsten. Jede taugt als Grundlage für Ihre Angebotsanfrage: Die Agenturen passen sie an Ihre Daten, Ihr Budget und Ihr Tempo an.'
 items:
 - name: "Antananarivo in 2 Tagen"
   page: itineraires/tana-2-jours
@@ -68,3 +68,9 @@ items:
   photo: destinations/morondava
   route: Andasibe · RN7 · Isalo · Ifaty · Morondava · Tsingy · Nosy Be
   text: Drei Wochen für Regenwald, Süden, Westen und Inseln.
+- name: "Nosy Be und seine Inseln in 7 Tagen"
+  page: itineraires/nosy-be-7-jours
+  length: "7 Tage"
+  photo: destinations/nosy-be
+  route: "Mont Passot · Lokobe · Komba · Tanikely · Iranja · Sakatia"
+  text: "Eine ruhige Woche an der Westküste, mit einer Insel oder einem Wald pro Tag."
