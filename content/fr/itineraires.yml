@@ -1,12 +1,12 @@
 template: itineraries
 name: Itinéraires
 title: 'Itinéraires à Madagascar : de 2 à 21 jours | MadaTrust'
-description: 'Dix itinéraires jour par jour pour découvrir Madagascar, de 2 à 21 jours : RN7, grand Ouest, Nord, grand Sud, descente de la Tsiribihina, expédition au Makay, côte Est, Antananarivo et grand tour.'
+description: 'Onze itinéraires jour par jour pour découvrir Madagascar, de 2 à 21 jours : RN7, grand Ouest, Nord, grand Sud, descente de la Tsiribihina, expédition au Makay, côte Est, Antananarivo et grand tour.'
 kicker: Organiser son voyage
 breadcrumb:
 - name: Madagascar
   page: index
-intro: 'Madagascar est immense et les routes sont lentes : mieux vaut se limiter à une ou deux régions que courir tout le pays. Les dix itinéraires ci-dessous vont du plus court au plus complet. Chacun peut servir de base à votre demande de devis : les agences l''adaptent à vos dates, à votre budget et à votre rythme.'
+intro: 'Madagascar est immense et les routes sont lentes : mieux vaut se limiter à une ou deux régions que courir tout le pays. Les onze itinéraires ci-dessous vont du plus court au plus complet. Chacun peut servir de base à votre demande de devis : les agences l''adaptent à vos dates, à votre budget et à votre rythme.'
 items:
 - name: "Antananarivo en 2 jours"
   page: itineraires/tana-2-jours
@@ -68,3 +68,9 @@ items:
   photo: destinations/morondava
   route: Andasibe · RN7 · Isalo · Ifaty · Morondava · Tsingy · Nosy Be
   text: Trois semaines pour voir la forêt, le Sud, l'Ouest et les îles.
+- name: "Nosy Be et ses îles en 7 jours"
+  page: itineraires/nosy-be-7-jours
+  length: "7 jours"
+  photo: destinations/nosy-be
+  route: "Mont Passot · Lokobe · Komba · Tanikely · Iranja · Sakatia"
+  text: "Une semaine posée sur la côte ouest, avec une île ou une forêt par jour."

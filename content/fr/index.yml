@@ -9,7 +9,7 @@ hero:
   photo_note: "Photo réelle à fournir : allée des Baobabs"
 
 top:
-  title: "Les 10 expériences à vivre"
+  title: "Les 12 expériences à vivre"
   subtitle: "sélection de la rédaction"
   items:
     - title: "L'allée des Baobabs"
@@ -32,14 +32,23 @@ top:
       text: "Randonnée et piscines naturelles."
     - title: "La RN7"
       text: "Le grand classique, de Tana à Tuléar."
+      page: itineraires/10-jours
     - title: "La mer d'Émeraude"
       page: destinations/diego-suarez
       text: "Lagon turquoise au large de Diego."
     - title: "Ranomafana"
       text: "Forêt humide et lémuriens."
+      page: destinations/ranomafana
     - title: "Les marchés de Tana"
       text: "Pour entrer dans la vie malgache."
 
+      page: preparer/marches
+    - title: "La descente de la Tsiribihina"
+      page: destinations/tsiribihina
+      text: "En pirogue ou en chaland, avec des nuits en bivouac sur la rive."
+    - title: "Le banc de sable de Nosy Iranja"
+      page: destinations/nosy-iranja
+      text: "Deux îlots reliés par une langue de sable, au départ de Nosy Be."
 regions:
   title: "Destinations par région"
   all_label: "Toutes les destinations"
@@ -242,6 +251,7 @@ discover:
         - { page: culture/messes-chorales, size: 2 }
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
+        - { page: culture/riz, size: 1 }
     - title: "Faune et flore"
       text: "Des animaux et des plantes qu'on ne voit nulle part ailleurs, et où les observer."
       items:
