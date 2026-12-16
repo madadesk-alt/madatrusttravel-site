@@ -1,0 +1,56 @@
+template: article
+kicker: "Kultur"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Kultur"
+name: "Der Reis"
+title: "Reis auf Madagaskar: Reisfelder, Jahreszeiten und Platz auf dem Teller"
+description: "Die Rolle des Reises auf Madagaskar: die Mahlzeiten, der Kalender der Reisfelder, wo man die schönsten Terrassen sieht und wie man sie respektiert."
+intro: "Auf Madagaskar isst man Reis morgens, mittags und abends. Madagassen verzehren etwa 125 kg pro Kopf und Jahr, einer der höchsten Werte der Welt. Die Reisfelder prägen auch die schönsten Landschaften des Hochlands, vom Braun der umgegrabenen Erde bis zum leuchtenden Grün der jungen Pflanzen."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Verbrauch"
+  value: "Etwa 125 kg pro Person und Jahr"
+- label: "Umpflanzen"
+  value: "November bis Dezember im Hochland"
+- label: "Grüne Felder"
+  value: "Januar bis März"
+- label: "Wo"
+  value: "Entlang der RN7, rund um Tana, am Alaotra-See"
+sections:
+- heading: "Reis zu jeder Mahlzeit"
+  paragraphs:
+  - "Morgens isst man Vary Sosoa, einen sehr weich gekochten, fast flüssigen Reis. Mittags und abends steht der Reis in der Mitte des Tellers, und alles, was dazu gereicht wird, Fleisch, Fisch, Blattgemüse oder Bohnen, heißt Laoka. Die Mahlzeit endet oft mit Ranon'apango, dem Wasser, das im Topf mit dem angerösteten Reis gekocht wurde."
+  - "Auf den Märkten sehen Sie auch roten Reis, Vary Mena, eine lokale Sorte."
+- heading: "Der Kalender der Reisfelder"
+  photo: img/rizieres-collines
+  paragraphs:
+  - "Im Hochland wird im September und Oktober gesät und im November und Dezember umgepflanzt, zu Beginn der Regenzeit. Die Felder wechseln von Braun zu zartem Grün und dann zu tiefem Grün. Der Reis der Hauptsaison wird gegen April und Mai geerntet."
+  - "Bleibt der Regen aus, verschiebt sich alles. In manchen Jahren konnte am Alaotra-See erst im Januar umgepflanzt werden."
+- heading: "Wo man die schönsten Reisfelder sieht"
+  paragraphs:
+  - "Terrassenfelder begleiten die RN7 zwischen Antsirabe, Ambositra und Fianarantsoa und umgeben Tana gleich hinter der Stadtgrenze. Im Osten ist der Alaotra-See die Reiskammer des Landes, mit einer riesigen Ebene aus Reisfeldern rund um den See."
+- heading: "Die Felder respektieren"
+  bullets:
+  - "Gehen Sie auf den Dämmen, nie ins Reisfeld."
+  - "Fragen Sie, bevor Sie Menschen bei der Arbeit fotografieren."
+  - "Für Fotos ist das Licht am Morgen oder späten Nachmittag ideal, von Januar bis März, wenn alles grün ist."
+tips:
+- kind: bonplan
+  text: "Bitten Sie Ihren Fahrer auf der RN7, an einer sicheren Stelle zu halten, um die Terrassen zu fotografieren, und nicht mitten in einer Kurve."
+- kind: avoid
+  text: "Für ein Foto ins Reisfeld steigen: Sie beschädigen Pflanzen und Damm."
+faq:
+- q: "Was ist Laoka?"
+  a: "Alles, was zum Reis gereicht wird: Fleisch, Fisch, Blattgemüse, Bohnen oder Soße."
+sources:
+- name: "Cirad: Reiskonsum auf Madagaskar (auf Französisch)"
+  url: "https://core.ac.uk/download/224137956.pdf"
+- name: "L'Express de Madagascar: die Reissaison im Hochland (auf Französisch)"
+  url: "https://www.lexpress.mg/2025/01/secheresse-linquietude-gagne-les.html"
+related:
+- culture/cuisine
+- preparer/boissons
+- destinations/lac-alaotra
+- itineraires/10-jours
