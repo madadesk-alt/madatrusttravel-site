@@ -1,0 +1,56 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "Il riso"
+title: "Il riso in Madagascar: risaie, stagioni e posto a tavola"
+description: "Il posto del riso in Madagascar: i pasti, il calendario delle risaie, dove vedere le terrazze più belle e come rispettarle."
+intro: "In Madagascar il riso si mangia a colazione, a pranzo e a cena. I malgasci ne consumano circa 125 kg a testa l'anno, uno dei valori più alti al mondo. Le risaie disegnano anche i paesaggi più belli degli Altopiani, dal marrone della terra rivoltata al verde vivo delle piantine."
+"facts_title": "L'essenziale"
+facts:
+- label: "Consumo"
+  value: "Circa 125 kg a persona l'anno"
+- label: "Trapianto"
+  value: "Novembre-dicembre sugli Altopiani"
+- label: "Risaie verdi"
+  value: "Da gennaio a marzo"
+- label: "Dove vederle"
+  value: "Lungo la RN7, attorno a Tana, al lago Alaotra"
+sections:
+- heading: "Il riso a ogni pasto"
+  paragraphs:
+  - "Al mattino si mangia il vary sosoa, un riso molto cotto, quasi liquido. A pranzo e a cena il riso sta al centro del piatto, e tutto ciò che lo accompagna, carne, pesce, verdure a foglia o fagioli, si chiama laoka. Il pasto finisce spesso con il ranon'apango, l'acqua bollita nella pentola dove il riso si è dorato."
+  - "Nei mercati vedrete anche il riso rosso, il vary mena, una varietà locale."
+- heading: "Il calendario delle risaie"
+  photo: img/rizieres-collines
+  paragraphs:
+  - "Sugli Altopiani la semina si fa a settembre-ottobre e il trapianto a novembre-dicembre, all'inizio della stagione delle piogge. Le risaie passano dal marrone al verde tenero, poi al verde intenso. Il riso della grande stagione si raccoglie verso aprile-maggio."
+  - "Quando le piogge tardano, tutto slitta. In certi anni, al lago Alaotra, il trapianto è potuto cominciare solo a gennaio."
+- heading: "Dove vedere le risaie più belle"
+  paragraphs:
+  - "Le risaie a terrazze accompagnano la RN7 tra Antsirabe, Ambositra e Fianarantsoa, e circondano Tana appena fuori città. A est, il lago Alaotra è il granaio di riso del paese, con un'immensa pianura di risaie attorno al lago."
+- heading: "Rispettare le risaie"
+  bullets:
+  - "Camminate sugli argini, mai dentro la risaia."
+  - "Chiedete prima di fotografare le persone al lavoro."
+  - "Per le foto, puntate sulla luce del mattino o del tardo pomeriggio, da gennaio a marzo, quando tutto è verde."
+tips:
+- kind: bonplan
+  text: "Sulla RN7, chiedete all'autista di fermarsi in un punto sicuro per fotografare le terrazze, non in mezzo a una curva."
+- kind: avoid
+  text: "Entrare in una risaia per una foto: si rovinano le piante e l'argine."
+faq:
+- q: "Che cos'è il laoka?"
+  a: "Tutto ciò che accompagna il riso: carne, pesce, verdure a foglia, fagioli o salsa."
+sources:
+- name: "Cirad: il consumo di riso in Madagascar (in francese)"
+  url: "https://core.ac.uk/download/224137956.pdf"
+- name: "L'Express de Madagascar: la stagione del riso sugli Altopiani (in francese)"
+  url: "https://www.lexpress.mg/2025/01/secheresse-linquietude-gagne-les.html"
+related:
+- culture/cuisine
+- preparer/boissons
+- destinations/lac-alaotra
+- itineraires/10-jours
