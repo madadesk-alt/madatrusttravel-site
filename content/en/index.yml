@@ -9,7 +9,7 @@ hero:
   photo_note: "Real photo to come: Avenue of the Baobabs"
 
 top:
-  title: "10 experiences not to miss"
+  title: "12 experiences not to miss"
   subtitle: "chosen by our editors"
   items:
     - title: "The Avenue of the Baobabs"
@@ -32,14 +32,23 @@ top:
       text: "Hiking and natural pools."
     - title: "The RN7"
       text: "The great classic, from Tana to Tuléar."
+      page: itineraires/10-jours
     - title: "The Emerald Sea"
       page: destinations/diego-suarez
       text: "A turquoise lagoon off Diego."
     - title: "Ranomafana"
       text: "Rainforest and lemurs."
+      page: destinations/ranomafana
     - title: "The markets of Tana"
       text: "A first taste of Malagasy life."
 
+      page: preparer/marches
+    - title: "Down the Tsiribihina River"
+      page: destinations/tsiribihina
+      text: "By pirogue or barge, camping on the riverbank at night."
+    - title: "The Nosy Iranja sandbar"
+      page: destinations/nosy-iranja
+      text: "Two islets joined by a strip of sand, a boat trip from Nosy Be."
 regions:
   title: "Destinations by region"
   all_label: "All destinations"
@@ -242,6 +251,7 @@ discover:
         - { page: culture/messes-chorales, size: 2 }
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
+        - { page: culture/riz, size: 1 }
     - title: "Wildlife and plants"
       text: "Animals and plants you won't see anywhere else, and where to find them."
       items:

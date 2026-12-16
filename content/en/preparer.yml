@@ -6,7 +6,7 @@ kicker: Plan
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ninety-eight guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
+intro: A hundred and two guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
 more: Read the guide
 items:
 - name: Visas and entry
@@ -24,6 +24,18 @@ items:
 - name: "Water and food"
   page: preparer/eau-nourriture
   text: "Tap water, ice, street eateries, seafood: what is safe to drink and eat, and what to do if your stomach plays up."
+- name: "Local drinks"
+  page: preparer/boissons
+  text: "THB, Bonbon Anglais, rice water, fresh juice and rum: what to drink, and what to avoid."
+- name: "Street food"
+  page: preparer/en-cas-de-rue
+  text: "Mofo gasy, koba, sambos and skewers: snacks to try and how to pick a vendor."
+- name: "Night walks"
+  page: preparer/balades-de-nuit
+  text: "Where to see mouse lemurs and chameleons by torchlight, and the park rules."
+- name: "Malagasy cooking class"
+  page: preparer/cours-de-cuisine
+  text: "Market, romazava, varanga: where to take a class and what to ask first."
 - name: "Scams to avoid"
   page: preparer/arnaques
   text: "Porters, taxis, street money changers, fake guides, mobile money texts: the common traps and how to avoid them."
