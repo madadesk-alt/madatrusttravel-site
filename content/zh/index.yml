@@ -9,7 +9,7 @@ hero:
   photo_note: "实拍照片即将上传：猴面包树大道"
 
 top:
-  title: "10个不可错过的体验"
+  title: "12个不可错过的体验"
   subtitle: "编辑精选"
   items:
     - title: "猴面包树大道"
@@ -32,14 +32,23 @@ top:
       text: "徒步和天然水池。"
     - title: "7号国道"
       text: "经典路线，从塔那到图莱亚尔。"
+      page: itineraires/10-jours
     - title: "翡翠海"
       page: destinations/diego-suarez
       text: "迪耶戈外海的碧绿泻湖。"
     - title: "拉努马法纳"
       text: "雨林和狐猴。"
+      page: destinations/ranomafana
     - title: "塔那的市场"
       text: "初尝马达加斯加生活。"
 
+      page: preparer/marches
+    - title: "齐里比希纳河之旅"
+      page: destinations/tsiribihina
+      text: "乘独木舟或驳船顺流而下，夜里在河岸露营。"
+    - title: "伊兰贾岛的沙洲"
+      page: destinations/nosy-iranja
+      text: "一条沙带连起两座小岛，从贝岛乘船前往。"
 regions:
   title: "按地区浏览目的地"
   all_label: "全部目的地"
@@ -242,6 +251,7 @@ discover:
         - { page: culture/messes-chorales, size: 2 }
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
+        - { page: culture/riz, size: 1 }
     - title: "动物与植物"
       text: "在别处见不到的动植物，以及在哪里找到它们。"
       items:

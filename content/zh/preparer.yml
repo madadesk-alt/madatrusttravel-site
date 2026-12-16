@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "九十八篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百零二篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -24,6 +24,18 @@ items:
 - name: "饮水与饮食"
   page: preparer/eau-nourriture
   text: "自来水、冰块、小饭馆、海鲜：哪些能放心吃喝，肠胃不适时怎么办。"
+- name: "当地饮品"
+  page: preparer/boissons
+  text: "THB、英国糖汽水、米汤、果汁和朗姆酒：可以喝什么，要避开什么。"
+- name: "街头小吃"
+  page: preparer/en-cas-de-rue
+  text: "莫富加西、科巴、桑博斯和烤串：值得尝的小吃和挑摊位的方法。"
+- name: "夜间徒步"
+  page: preparer/balades-de-nuit
+  text: "打着灯去哪里看鼠狐猴和变色龙，以及公园的规定。"
+- name: "马达加斯加烹饪课"
+  page: preparer/cours-de-cuisine
+  text: "逛市场、罗马扎瓦、瓦朗加：去哪里上课，事先要问什么。"
 - name: "常见骗局"
   page: preparer/arnaques
   text: "搬运工、出租车、街头换汇、假导游、手机钱包短信：常见陷阱和防范方法。"
