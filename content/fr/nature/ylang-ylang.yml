@@ -1,0 +1,58 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Ylang-ylang"
+title: "L'ylang-ylang de Nosy Be : plantations, distilleries et visites"
+description: "Pourquoi Nosy Be s'appelle l'île aux parfums : la fleur d'ylang-ylang, sa cueillette, la distillation et comment visiter une distillerie, avec quelques conseils pour acheter de l'huile."
+intro: "À Nosy Be, on sent parfois l'ylang-ylang avant de le voir. Les fleurs jaunes, longues et tordues, pendent d'arbres taillés bas pour la cueillette. C'est de là que vient le surnom de l'île aux parfums. On peut visiter une plantation, regarder tourner l'alambic et repartir avec un petit flacon."
+"facts_title": "L'essentiel"
+facts:
+- label: "La plante"
+  value: "Cananga odorata, un arbre taillé en buisson"
+- label: "À Nosy Be"
+  value: "Environ 500 ha de plantations"
+- label: "Récolte"
+  value: "Toute l'année, tôt le matin"
+- label: "La visite"
+  value: "Plantation, alambic et essai des huiles"
+sections:
+- heading: "Une fleur venue d'Asie"
+  photo: destinations/nosy-be
+  paragraphs:
+  - "L'ylang-ylang est originaire d'Asie du Sud-Est. Il a été planté à Nosy Be au début du XXe siècle, puis dans la région d'Ambanja, sur la Grande Terre en face. L'arbre pousserait très haut si on le laissait faire. Dans les plantations, on courbe et on taille les branches pour que les cueilleuses atteignent les fleurs à la main."
+  - "Les plantations couvrent aujourd'hui environ 500 hectares dans l'intérieur de l'île. L'arbre fleurit toute l'année, ce qui donne aux familles qui cueillent un revenu régulier."
+- heading: "De la fleur à l'huile"
+  paragraphs:
+  - "La cueillette se fait tôt le matin, quand le parfum est le plus fort. Les fleurs partent aussitôt à la distillerie, où la vapeur d'eau entraîne l'essence. L'huile est recueillie par fractions successives : les premières, les plus fines, vont à la parfumerie de luxe, les suivantes aux cosmétiques et aux savons. Il faut une grande quantité de fleurs pour obtenir un litre d'huile."
+- heading: "Visiter une distillerie"
+  bullets:
+  - "Plusieurs distilleries artisanales de Nosy Be reçoivent les visiteurs, souvent avec un tour de la plantation."
+  - "Venez le matin pour voir arriver les fleurs et tourner l'alambic."
+  - "La visite se combine bien avec le mont Passot ou le marché de Hell-Ville."
+  - "On vous fera sentir les différentes fractions : c'est le meilleur moyen de comprendre la différence de prix."
+- heading: "Acheter de l'huile essentielle"
+  paragraphs:
+  - "Achetez à la distillerie ou dans une boutique qui indique le nom de la plante et la fraction. Une huile très bon marché vendue sans étiquette au bord de la plage est souvent coupée. En avion, les flacons de plus de 100 ml voyagent en soute, bien emballés."
+tips:
+- kind: bonplan
+  text: "Demandez à sentir une fleur fraîche puis l'huile « extra » : vous comprendrez pourquoi les parfumeurs s'y intéressent."
+- kind: avoid
+  text: "Appliquer l'huile pure sur la peau : elle se dilue toujours dans une huile végétale."
+faq:
+- q: "Quand visiter les plantations ?"
+  a: "Toute l'année, puisque l'arbre fleurit en continu. Le matin est le meilleur moment pour voir la cueillette et la distillation."
+- q: "L'ylang-ylang ne pousse-t-il qu'à Nosy Be ?"
+  a: "Non, on le cultive aussi autour d'Ambanja et dans d'autres îles de la région, comme les Comores et Mayotte. Mais c'est à Nosy Be qu'il est le plus simple de visiter une distillerie."
+sources:
+- name: "Fairmoove : l'ylang-ylang de Nosy Be"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/societe-culture/artisanat/ylang-ylang"
+- name: "Vivy Travel : l'ylang-ylang à Nosy Be (en anglais)"
+  url: "https://www.vivytravel.com/the-scent-of-an-island-ylang-ylang-in-nosy-be/"
+related:
+- destinations/nosy-be
+- nature/epices
+- nature/plantes-medicinales
+- preparer/rapporter-douane

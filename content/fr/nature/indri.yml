@@ -1,0 +1,58 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Indri"
+title: "L'indri, le lémurien qui chante : où l'entendre à Madagascar"
+description: "L'indri est le plus grand lémurien vivant et son chant porte à plus de deux kilomètres. Comment il vit, pourquoi il est en danger critique et où l'entendre, à Andasibe surtout."
+intro: "Le matin, dans la forêt d'Andasibe, un cri monte entre les arbres, repris par un autre groupe plus loin. Ce sont des indris qui chantent. Le babakoto, son nom malgache, est le plus grand lémurien encore en vie. Il vit en famille, ne survit pas en captivité, et on ne peut le voir que dans les forêts humides de l'est."
+"facts_title": "L'essentiel"
+facts:
+- label: "Taille"
+  value: "64 à 72 cm sans la queue, 6 à 9,5 kg"
+- label: "Statut"
+  value: "En danger critique (UICN)"
+- label: "Son chant"
+  value: "Porte à plus de 2 km"
+- label: "Où le voir"
+  value: "Andasibe, réserve d'Analamazaotra"
+sections:
+- heading: "Le plus grand des lémuriens"
+  paragraphs:
+  - "L'indri a de longues jambes, une queue courte et un pelage noir et blanc, plus ou moins sombre selon les régions. Il se déplace en bondissant de tronc en tronc, le corps droit. Il passe ses journées dans les arbres à manger des feuilles, surtout des jeunes pousses, avec quelques fleurs, fruits et graines."
+- heading: "Un chant pour garder son territoire"
+  photo: destinations/andasibe
+  paragraphs:
+  - "Les indris vivent en petits groupes familiaux. Chaque groupe chante pour marquer son territoire, en chœur, pendant quarante-cinq secondes à plus de trois minutes. Le chant porte à plus de deux kilomètres, parfois davantage, et les groupes voisins répondent."
+  - "Les chercheurs ont montré que ces chants suivent des rythmes réguliers, comme ceux de la musique humaine. Vous n'avez pas besoin de le savoir pour en avoir la chair de poule."
+- heading: "Pourquoi il est menacé"
+  paragraphs:
+  - "L'UICN classe l'indri en danger critique d'extinction. Sa forêt recule sous les cultures sur brûlis, la coupe de bois et l'exploitation forestière. Il est aussi chassé, malgré les fady qui le protègent dans beaucoup de villages. Les femelles ne mettent bas qu'une fois tous les deux ou trois ans, si bien qu'une population met longtemps à se reconstituer."
+- heading: "Où l'entendre et le voir"
+  bullets:
+  - "La réserve d'Analamazaotra, à Andasibe, à environ trois heures de route de Tana : plusieurs groupes y sont habitués aux visiteurs."
+  - "La réserve communautaire de Mitsinjo et la forêt de Maromizaha, juste à côté."
+  - "Partez tôt le matin : c'est le moment où les indris chantent le plus."
+  - "Restez à distance et sans bruit quand le groupe est en vue. Le guide est obligatoire."
+tips:
+- kind: bonplan
+  text: "Dormez à Andasibe et entrez dans la forêt à l'ouverture : on entend souvent les premiers chants avant même de voir le groupe."
+- kind: avoid
+  text: "Les sites qui promettent des indris en cage ou à toucher : l'indri ne survit pas en captivité."
+faq:
+- q: "Est-on sûr d'en voir à Andasibe ?"
+  a: "Presque, si vous y allez le matin avec un guide local. Les groupes habitués se déplacent peu et les guides savent où les trouver."
+- q: "Pourquoi l'appelle-t-on babakoto ?"
+  a: "C'est son nom malgache. Plusieurs légendes en font un ancêtre ou un parent des hommes, d'où les fady qui interdisent de le chasser."
+sources:
+- name: "Wikipédia : l'indri (en anglais)"
+  url: "https://en.wikipedia.org/wiki/Indri"
+- name: "Lemur Conservation Network : fiche de l'indri (en anglais)"
+  url: "https://www.lemurconservationnetwork.org/wordpress/wp-content/uploads/2023/09/LCN-Indri-FactSheet.pdf"
+related:
+- destinations/andasibe
+- nature/lemuriens
+- nature/propitheques
+- preparer/balades-de-nuit

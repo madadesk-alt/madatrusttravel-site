@@ -1,0 +1,58 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Tenrecs"
+title: "Les tenrecs de Madagascar : ni hérissons ni musaraignes"
+description: "Qui sont les tenrecs, ces petits mammifères qu'on ne trouve qu'à Madagascar, comment le tenrec rayé communique avec ses piquants et où en croiser un."
+intro: "On les prend pour des hérissons, des musaraignes ou des taupes. Les tenrecs ne sont rien de tout cela. Ils forment une famille à part, presque entièrement propre à Madagascar, et leurs plus proches parents sont, de loin, les éléphants et les oryctéropes. Certains ont des piquants, d'autres un pelage doux, et l'un d'eux fait du bruit avec son dos."
+"facts_title": "L'essentiel"
+facts:
+- label: "Famille"
+  value: "Tenrecidae, propre à Madagascar"
+- label: "Espèces"
+  value: "Une trentaine sur l'île"
+- label: "Le plus étonnant"
+  value: "Le tenrec rayé, qui « parle » avec ses piquants"
+- label: "Quand les voir"
+  value: "Saison chaude et humide, souvent au crépuscule"
+sections:
+- heading: "Une famille qui n'existe nulle part ailleurs"
+  paragraphs:
+  - "La plupart des tenrecs sont endémiques : on ne les trouve naturellement qu'à Madagascar. Les espèces ne se ressemblent guère. Les tenrecs-hérissons ont le dos couvert de piquants et se roulent en boule, mais ils n'ont qu'une parenté lointaine avec les hérissons d'Europe. D'autres ressemblent à des musaraignes, à des taupes ou vivent au bord de l'eau."
+  - "Ils appartiennent au même grand groupe de mammifères africains que les éléphants, les oryctéropes et les lamantins. Arrivés sur l'île il y a des dizaines de millions d'années, ils s'y sont diversifiés en occupant les places que tiennent ailleurs les hérissons et les musaraignes."
+- heading: "Le tenrec rayé et son dos qui chante"
+  paragraphs:
+  - "Le tenrec rayé des basses terres est noir, strié de jaune, hérissé de piquants. Il vit dans les forêts humides de l'est et du nord, en petits groupes familiaux qui partagent un terrier, et fouille le sol à la recherche de vers de terre."
+  - "Sur son dos, quelques piquants spécialisés forment un organe qu'il frotte pour produire un crépitement aigu. C'est le seul mammifère connu pour communiquer de cette façon, comme le font les criquets. Les petits s'en servent pour rester avec leur mère quand le groupe se déplace."
+- heading: "Le grand tenrec, le trandraka"
+  paragraphs:
+  - "Le tenrec sans queue est le plus grand de la famille. Il passe la saison fraîche et sèche en torpeur dans un terrier et ressort avec les pluies. Il est chassé pour sa viande dans plusieurs régions, et vous le verrez peut-être proposé sur un marché de campagne."
+- heading: "Où en croiser un"
+  bullets:
+  - "Lors d'une sortie au crépuscule ou de nuit, en lisière des forêts humides comme à Andasibe ou Ranomafana."
+  - "Plutôt pendant la saison chaude et humide, quand ils sont actifs."
+  - "Avec un guide, qui connaît les terriers et les coins où ils fouillent."
+  - "Ne les prenez pas en main : leurs piquants se détachent et ils sont vite stressés."
+tips:
+- kind: bonplan
+  text: "Demandez au guide de votre sortie de nuit s'il connaît un terrier de tenrecs rayés : en saison des pluies, on a souvent sa chance."
+- kind: avoid
+  text: "Acheter ou manger du tenrec : la chasse pèse sur plusieurs espèces."
+faq:
+- q: "Les tenrecs sont-ils des hérissons ?"
+  a: "Non. Certains leur ressemblent beaucoup, mais ils appartiennent à une autre branche des mammifères, plus proche des éléphants que des hérissons."
+- q: "Peut-on en voir de jour ?"
+  a: "Parfois, surtout le tenrec rayé, actif aussi en journée. Mais le crépuscule et la nuit restent les meilleurs moments."
+sources:
+- name: "Natural History Museum : le monde étrange des tenrecs (en anglais)"
+  url: "https://www.nhm.ac.uk/discover/the-weird-world-of-tenrecs.html"
+- name: "Animal Diversity Web : le tenrec rayé des basses terres (en anglais)"
+  url: "https://animaldiversity.org/accounts/Hemicentetes_semispinosus/"
+related:
+- nature/lemuriens
+- nature/fossa
+- preparer/balades-de-nuit
+- destinations/andasibe
