@@ -178,11 +178,17 @@ prep:
   - title: "Budget"
     page: "preparer/budget"
     verified: "[DATUM]"
+  - title: "Geld und Umtausch"
+    page: "preparer/argent"
   - title: "Flüge und Verkehrsmittel"
     page: "preparer/transports"
   - title: "Sicherheit"
     page: "preparer/securite"
     verified: "[DATUM]"
+  - title: "Packliste"
+    page: "preparer/valise"
+  - title: "Wasser und Essen"
+    page: "preparer/eau-nourriture"
 favourites:
   title: "Unsere Favoriten"
   items:
