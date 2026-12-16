@@ -9,7 +9,7 @@ hero:
   photo_note: "Foto reale in arrivo: viale dei Baobab"
 
 top:
-  title: "Le 10 esperienze da vivere"
+  title: "Le 12 esperienze da vivere"
   subtitle: "scelte dalla redazione"
   items:
     - title: "Il viale dei Baobab"
@@ -32,14 +32,23 @@ top:
       text: "Trekking e piscine naturali."
     - title: "La RN7"
       text: "Il grande classico, da Tana a Tuléar."
+      page: itineraires/10-jours
     - title: "Il mare di Smeraldo"
       page: destinations/diego-suarez
       text: "Laguna turchese al largo di Diego."
     - title: "Ranomafana"
       text: "Foresta pluviale e lemuri."
+      page: destinations/ranomafana
     - title: "I mercati di Tana"
       text: "Per entrare nella vita malgascia."
 
+      page: preparer/marches
+    - title: "La discesa della Tsiribihina"
+      page: destinations/tsiribihina
+      text: "In piroga o in chiatta, con notti in bivacco sulla riva."
+    - title: "La lingua di sabbia di Nosy Iranja"
+      page: destinations/nosy-iranja
+      text: "Due isolotti uniti da una striscia di sabbia, in barca da Nosy Be."
 regions:
   title: "Destinazioni per regione"
   all_label: "Tutte le destinazioni"
@@ -242,6 +251,7 @@ discover:
         - { page: culture/messes-chorales, size: 2 }
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
+        - { page: culture/riz, size: 1 }
     - title: "Fauna e flora"
       text: "Animali e piante che non si vedono da nessun'altra parte, e dove osservarli."
       items:

@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Novantotto guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Centodue guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -24,6 +24,18 @@ items:
 - name: "Acqua e cibo"
   page: preparer/eau-nourriture
   text: "Acqua del rubinetto, ghiaccio, gargote, frutti di mare: cosa si beve e si mangia senza rischi, e cosa fare se lo stomaco fa i capricci."
+- name: "Bevande locali"
+  page: preparer/boissons
+  text: "THB, bonbon anglais, acqua di riso, succhi e rum: cosa bere e cosa evitare."
+- name: "Cibo di strada"
+  page: preparer/en-cas-de-rue
+  text: "Mofo gasy, koba, sambos e spiedini: cosa assaggiare e come scegliere il venditore."
+- name: "Passeggiate notturne"
+  page: preparer/balades-de-nuit
+  text: "Dove vedere microcebi e camaleonti alla luce della torcia, e le regole dei parchi."
+- name: "Corso di cucina malgascia"
+  page: preparer/cours-de-cuisine
+  text: "Mercato, romazava, varanga: dove seguire un corso e cosa chiedere prima."
 - name: "Truffe da evitare"
   page: preparer/arnaques
   text: "Facchini, taxi, cambio per strada, finte guide, SMS di mobile money: le trappole comuni e come evitarle."
