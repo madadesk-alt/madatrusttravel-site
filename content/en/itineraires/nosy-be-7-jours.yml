@@ -1,0 +1,67 @@
+template: itinerary
+name: "Nosy Be and its islands in 7 days"
+title: "Nosy Be in 7 days: Lokobe, Nosy Komba, Tanikely, Iranja and Sakatia | MadaTrust"
+description: "A 7-day itinerary on Nosy Be and the nearby islands: Mont Passot, Lokobe, Nosy Komba and Tanikely, Nosy Iranja and Nosy Sakatia."
+kicker: "Itinerary · 7 days"
+photo: destinations/nosy-be
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "Nosy Be suits a week without long drives. You stay in one place on the west coast, and each day a boat or a tuk-tuk takes you to an island, a forest or a reef. This itinerary mixes days at sea with quieter days, leaving time for the beach."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "7 days, 6 nights on the island"
+- label: "Best time"
+  value: "May to October, dry season"
+- label: "Pace"
+  value: "Relaxed, one outing a day"
+- label: "Transport"
+  value: "Flight from Tana, then boats and tuk-tuks"
+days:
+- days: '1'
+  title: "Arrival and sunset on Mont Passot"
+  page: destinations/nosy-be
+  text: "Flight from Tana, about 1 h 45, to Fascene airport. Check in on the west coast, around Ambatoloaka. In the late afternoon, head up Mont Passot, the island's highest point, for sunset over the crater lakes."
+  night: "Nosy Be"
+- days: '2'
+  title: "Lokobe forest"
+  page: destinations/lokobe
+  text: "Drive to the village of Ambatozavavy, then paddle by pirogue along the mangroves to Ampasipohy. Guided walk in the island's last primary forest, looking for black lemurs and chameleons. Lunch in the village. Leave early: the forest is livelier in the morning."
+  night: "Nosy Be"
+- days: '3'
+  title: "Nosy Tanikely and Nosy Komba"
+  page: destinations/nosy-tanikely
+  text: "A boat day combining both islands. In the morning, snorkel the Tanikely reef with the turtles, then climb to the lighthouse. In the afternoon, the village of Ampangorinana on Nosy Komba, with its embroidery and black lemurs."
+  night: "Nosy Be"
+- days: '4'
+  title: "Free day"
+  page: destinations/nosy-be
+  text: "A day without boats: the beach, a dive with a west-coast centre, or a tour of the island by scooter or taxi, with a stop in Hell-Ville and its market."
+  night: "Nosy Be"
+- days: '5'
+  title: "Nosy Iranja and its sandbar"
+  page: destinations/nosy-iranja
+  text: "Speedboat of about 1 to 1 h 30. Walk the sandbar that joins the two islets at low tide, then the fishing village and old lighthouse. If you can, pick a day when low tide falls around midday."
+  night: "Nosy Be"
+- days: '6'
+  title: "Nosy Sakatia and its turtles"
+  page: destinations/nosy-sakatia
+  text: "Short crossing from the west coast, five to fifteen minutes. Snorkel in Ambohibe Bay, where green turtles graze the seagrass, then walk between beaches and villages."
+  night: "Nosy Be"
+- days: '7'
+  title: "Departure"
+  page: destinations/nosy-be
+  text: "A last swim in the morning, then off to the airport. Leave some margin: domestic flight times sometimes change."
+tips:
+- kind: bonplan
+  text: "For excursions, team up with other travellers: the cost of a boat is shared. Check what's included before you pay."
+- kind: avoid
+  text: "Going out without life jackets, in an overloaded boat or in rough seas. The sea often picks up in the afternoon: go in the morning."
+related:
+- destinations/nosy-be
+- destinations/lokobe
+- destinations/nosy-iranja
+- preparer/bateaux-traversees
