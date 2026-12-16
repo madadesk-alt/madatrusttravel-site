@@ -181,11 +181,17 @@ prep:
     - title: "الميزانية"
       page: preparer/budget
       verified: "[DATE]"
+    - title: "المال والصرف"
+      page: preparer/argent
     - title: "الطيران والتنقل"
       page: preparer/transports
     - title: "الأمان"
       page: preparer/securite
       verified: "[DATE]"
+    - title: "ماذا تحمل في حقيبتك"
+      page: preparer/valise
+    - title: "الماء والطعام"
+      page: preparer/eau-nourriture
 
 favourites:
   title: "أماكننا المفضلة"
