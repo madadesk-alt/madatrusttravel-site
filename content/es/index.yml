@@ -181,11 +181,17 @@ prep:
     - title: "Presupuesto"
       page: preparer/budget
       verified: "[FECHA]"
+    - title: "Dinero y cambio"
+      page: preparer/argent
     - title: "Vuelos y transporte"
       page: preparer/transports
     - title: "Seguridad"
       page: preparer/securite
       verified: "[FECHA]"
+    - title: "La maleta"
+      page: preparer/valise
+    - title: "Agua y comida"
+      page: preparer/eau-nourriture
 
 favourites:
   title: "Nuestros favoritos"
