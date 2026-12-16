@@ -7,7 +7,7 @@ hero:
   search_placeholder: "地域、公園、アイデア…（例：クジラ、イサロ）"
   photo_note: "実際の写真は準備中：バオバブ並木"
 top:
-  title: "見逃せない10の体験"
+  title: "見逃せない12の体験"
   subtitle: "編集部セレクト"
   items:
   - title: "バオバブ並木"
@@ -30,13 +30,22 @@ top:
     text: "ハイキングと天然プール。"
   - title: "国道7号線"
     text: "タナからトゥリアラまで、定番中の定番。"
+    page: "itineraires/10-jours"
   - title: "エメラルド海"
     page: "destinations/diego-suarez"
     text: "ディエゴ沖のターコイズブルーの潟。"
   - title: "ラノマファナ"
     text: "熱帯雨林とキツネザル。"
+    page: "destinations/ranomafana"
   - title: "タナの市場"
     text: "マダガスカルの暮らしに初めて触れる。"
+    page: "preparer/marches"
+  - title: "ツィリビヒナ川下り"
+    page: "destinations/tsiribihina"
+    text: "丸木舟か平底船で川を下り、夜は川岸でキャンプ。"
+  - title: "ノシ・イランジャの砂州"
+    page: "destinations/nosy-iranja"
+    text: "砂の道でつながる2つの小島。ノシ・ベから船で。"
 regions:
   title: "地域別の旅先"
   all_label: "すべての旅先"
@@ -237,6 +246,7 @@ discover:
         - { page: culture/messes-chorales, size: 2 }
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
+        - { page: culture/riz, size: 1 }
     - title: "動植物"
       text: "ほかでは見られない動物と植物、そしてその観察場所。"
       items:

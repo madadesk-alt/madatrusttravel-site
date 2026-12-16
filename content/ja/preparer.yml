@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを98のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを102のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -24,6 +24,18 @@ items:
 - name: "水と食べもの"
   page: preparer/eau-nourriture
   text: "水道水、氷、ガルゴット、魚介類。安心して飲み食いできるものと、お腹を壊したときの対処法。"
+- name: "地元の飲み物"
+  page: preparer/boissons
+  text: "THB、ボンボン・アングレ、米の湯、ジュース、ラム酒：飲んでいいもの、避けたいもの。"
+- name: "屋台の軽食"
+  page: preparer/en-cas-de-rue
+  text: "モフ・ガシ、コバ、サンボス、串焼き：味わいたい軽食と店の選び方。"
+- name: "ナイトウォーク"
+  page: preparer/balades-de-nuit
+  text: "ライトの明かりでネズミキツネザルやカメレオンを見る場所と、公園のルール。"
+- name: "マダガスカル料理教室"
+  page: preparer/cours-de-cuisine
+  text: "市場、ロマザヴァ、ヴァランガ：料理教室の探し方と事前に聞くこと。"
 - name: "よくある詐欺"
   page: preparer/arnaques
   text: "ポーター、タクシー、路上両替、偽ガイド、モバイルマネーのSMS。よくある手口と防ぎ方。"
