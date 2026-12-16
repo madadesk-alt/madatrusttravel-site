@@ -1,12 +1,12 @@
 template: itineraries
 name: 推荐路线
 title: 马达加斯加路线：2至21天 | MadaTrust
-description: 九条按日安排的马达加斯加路线，2至21天：7号国道、狂野西部、北部、齐里比希纳河之旅、马凯探险、东海岸、塔那那利佛和环岛大线。
+description: 十条按日安排的马达加斯加路线，2至21天：7号国道、狂野西部、北部、南部、齐里比希纳河之旅、马凯探险、东海岸、塔那那利佛和环岛大线。
 kicker: 规划您的旅行
 breadcrumb:
 - name: 马达加斯加
   page: index
-intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面九条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
+intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面十条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
 items:
 - name: "塔那那利佛2天"
   page: itineraires/tana-2-jours
@@ -20,6 +20,12 @@ items:
   photo: destinations/andasibe
   route: 塔那 · 安达西贝 · 穆龙达瓦 · 基林迪
   text: 初次体验：大狐猴的森林，然后是西部和猴面包树大道。
+- name: "南部8天"
+  page: itineraires/grand-sud-8-jours
+  length: "8天"
+  photo: destinations/berenty
+  route: "塔那 · 多凡堡 · 洛卡罗 · 贝伦蒂 · 圣卢斯"
+  text: "飞往多凡堡，看贝伦蒂的冕狐猴，再去圣卢斯的海岸森林。"
 - name: 7号国道到伊萨卢
   page: itineraires/10-jours
   length: 10天
