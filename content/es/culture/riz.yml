@@ -1,0 +1,56 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "El arroz"
+title: "El arroz en Madagascar: arrozales, estaciones y lugar en la mesa"
+description: "El lugar del arroz en Madagascar: las comidas, el calendario de los arrozales, dónde ver las terrazas más bonitas y cómo respetarlas."
+intro: "En Madagascar, el arroz se come por la mañana, a mediodía y por la noche. Los malgaches consumen unos 125 kg por persona y año, una de las cifras más altas del mundo. Los arrozales dibujan además los paisajes más bonitos de las Tierras Altas, del marrón de la tierra removida al verde vivo de los brotes."
+"facts_title": "Lo esencial"
+facts:
+- label: "Consumo"
+  value: "Unos 125 kg por persona y año"
+- label: "Trasplante"
+  value: "Noviembre-diciembre en las Tierras Altas"
+- label: "Arrozales verdes"
+  value: "De enero a marzo"
+- label: "Dónde verlos"
+  value: "En la RN7, alrededor de Tana, en el lago Alaotra"
+sections:
+- heading: "El arroz en cada comida"
+  paragraphs:
+  - "Por la mañana se come el vary sosoa, un arroz muy cocido, casi líquido. A mediodía y por la noche, el arroz ocupa el centro del plato, y todo lo que lo acompaña, carne, pescado, hojas verdes o judías, se llama laoka. La comida suele terminar con el ranon'apango, el agua hervida en la olla donde se doró el arroz."
+  - "En los mercados también verá arroz rojo, el vary mena, una variedad local."
+- heading: "El calendario de los arrozales"
+  photo: img/rizieres-collines
+  paragraphs:
+  - "En las Tierras Altas, la siembra se hace en septiembre-octubre y el trasplante en noviembre-diciembre, al empezar la estación de lluvias. Los arrozales pasan del marrón al verde tierno y luego al verde intenso. El arroz de la gran estación se cosecha hacia abril-mayo."
+  - "Cuando las lluvias se retrasan, todo se desplaza. Algunos años, en el lago Alaotra, el trasplante no pudo empezar hasta enero."
+- heading: "Dónde ver los arrozales más bonitos"
+  paragraphs:
+  - "Los arrozales en terrazas acompañan la RN7 entre Antsirabe, Ambositra y Fianarantsoa, y rodean Tana nada más salir de la ciudad. Al este, el lago Alaotra es el granero de arroz del país, con una inmensa llanura de arrozales alrededor del lago."
+- heading: "Respetar los arrozales"
+  bullets:
+  - "Camine por los diques, nunca dentro del arrozal."
+  - "Pida permiso antes de fotografiar a la gente trabajando."
+  - "Para las fotos, busque la luz de la mañana o del final de la tarde, de enero a marzo, cuando todo está verde."
+tips:
+- kind: bonplan
+  text: "En la RN7, pida a su chófer que pare en un arcén seguro para fotografiar las terrazas, y no en plena curva."
+- kind: avoid
+  text: "Entrar en un arrozal para una foto: daña las plantas y el dique."
+faq:
+- q: "¿Qué es el laoka?"
+  a: "Todo lo que acompaña el arroz: carne, pescado, hojas verdes, judías o salsa."
+sources:
+- name: "Cirad: el consumo de arroz en Madagascar (en francés)"
+  url: "https://core.ac.uk/download/224137956.pdf"
+- name: "L'Express de Madagascar: la temporada del arroz en las Tierras Altas (en francés)"
+  url: "https://www.lexpress.mg/2025/01/secheresse-linquietude-gagne-les.html"
+related:
+- culture/cuisine
+- preparer/boissons
+- destinations/lac-alaotra
+- itineraires/10-jours
