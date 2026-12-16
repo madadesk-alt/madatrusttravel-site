@@ -1,0 +1,57 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Cours de cuisine malgache"
+title: "Prendre un cours de cuisine malgache à Madagascar"
+description: "Où et comment suivre un cours de cuisine malgache à Madagascar : visite du marché, plats appris et questions à poser avant de réserver."
+intro: "Un cours de cuisine, c'est la façon la plus simple d'entrer dans une cuisine malgache. On commence presque toujours au marché, on apprend à reconnaître les brèdes et les épices, puis on prépare le repas qu'on mange ensemble. À Tana comme à Nosy Be, des guides et des agences proposent ce genre de demi-journée."
+"facts_title": "L'essentiel"
+facts:
+- label: "Durée"
+  value: "Une demi-journée, marché compris"
+- label: "Où"
+  value: "Surtout Antananarivo et Nosy Be"
+- label: "Plats"
+  value: "Romazava, varanga, achards"
+- label: "Réserver"
+  value: "Par une agence, un guide agréé ou votre hôtel"
+sections:
+- heading: "Comment se passe un cours"
+  paragraphs:
+  - "La séance commence en général au marché. Le cuisinier ou le guide vous montre les brèdes, ces feuilles vertes qui parfument le romazava, le gingembre, les tomates et les petits piments. Ensuite, chacun met la main à la pâte, et tout le monde passe à table autour du plat préparé."
+- heading: "Les plats qu'on apprend"
+  paragraphs:
+  - "Le romazava, un bouillon de zébu aux brèdes, est le plat qu'on enseigne le plus souvent. Le varanga, du zébu effiloché puis frit, revient aussi. Les achards, légumes marinés au citron et au piment, complètent bien le repas. À Nosy Be, certaines matinées portent sur la cuisine sakalava de la région."
+- heading: "Où en trouver"
+  paragraphs:
+  - "À Antananarivo, des guides agréés proposent sur des plateformes de réservation une visite de marché suivie d'un cours, avec le romazava et le varanga au menu. Des agences de la capitale vendent aussi une demi-journée de cuisine et de dégustation. À Nosy Be, des voyagistes organisent des matinées de cuisine sakalava. Votre hôtel ou votre chauffeur-guide peut aussi connaître une famille qui reçoit des voyageurs."
+  - "Les prix varient beaucoup d'une formule à l'autre. Comparez ce qui est compris plutôt que le seul tarif."
+- heading: "Avant de réserver"
+  bullets:
+  - "Demandez ce qui est compris : transport, achats au marché, repas, boissons."
+  - "Vérifiez que l'eau utilisée pour la cuisine est filtrée ou bouillie."
+  - "Signalez vos allergies, surtout aux arachides et aux fruits de mer."
+  - "Demandez dans quelle langue se fait le cours."
+  - "Réservez quelques jours à l'avance."
+tips:
+- kind: bonplan
+  text: "Photographiez les ingrédients au marché : c'est la meilleure liste de courses pour refaire le plat chez vous."
+- kind: avoid
+  text: "Les formules où l'on regarde cuisiner sans jamais toucher une casserole : demandez si vous cuisinez vous-même."
+faq:
+- q: "Peut-on rapporter les épices ?"
+  a: "Les épices sèches bien emballées voyagent bien. Vérifiez les règles de votre pays dans notre guide sur la douane."
+sources:
+- name: "ToursByLocals : cours de cuisine et marché à Antananarivo (en anglais)"
+  url: "https://www.toursbylocals.com/tours/madagascar/antananarivo/tour-details/malagasy-cooking-class-and-market-visit-6afeaa37d44b9eb968a32ffc"
+- name: "SafariBookings : matinée de cuisine sakalava à Nosy Be (en anglais)"
+  url: "https://www.safaribookings.com/day/t120313"
+related:
+- culture/cuisine
+- preparer/marches
+- nature/epices
+- preparer/rapporter-douane

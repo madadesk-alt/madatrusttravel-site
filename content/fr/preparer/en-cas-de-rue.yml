@@ -1,0 +1,58 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "En-cas de rue"
+title: "Street food à Madagascar : mofo gasy, koba, sambos et brochettes"
+description: "Les en-cas de rue à goûter à Madagascar, du petit-déjeuner au soir, et comment choisir un vendeur sans risque pour le ventre."
+intro: "Dans les villes malgaches, on grignote à toute heure. Le matin, les galettes de riz sortent des moules sur le charbon. L'après-midi, un vendeur passe avec sa vitrine de beignets, et le soir les brochettes grillent au coin des rues. C'est bon marché, et c'est la meilleure façon de goûter la cuisine du pays."
+"facts_title": "L'essentiel"
+facts:
+- label: "Le matin"
+  value: "Mofo gasy et café"
+- label: "Dans la journée"
+  value: "Koba, sambos, beignets de banane"
+- label: "Le soir"
+  value: "Brochettes de zébu, les masikita"
+- label: "La règle"
+  value: "Chaud, cuit et préparé devant vous"
+sections:
+- heading: "Le matin : les mofo gasy"
+  paragraphs:
+  - "Le mofo gasy, littéralement « pain malgache », est une petite galette de farine de riz sucrée, cuite sur le charbon dans des moules graissés. Certaines vendeuses ajoutent du lait de coco. On les mange chaudes avec un café, au bord de la rue, avant d'attaquer la journée. Il existe aussi des versions salées et pimentées, les mofo sakay."
+- heading: "Dans la journée : koba, sambos et beignets"
+  paragraphs:
+  - "Si vous croisez un homme qui porte une vitrine en verre sur la tête, il vend sans doute des koba, des sambos ou des nems. Le koba est une pâte de riz, d'arachides et de banane, cuite dans une feuille de bananier et vendue en tranches. Les sambos sont les cousins malgaches des samoussas, farcis de viande ou de légumes. Les mofo akondro, des beignets de banane, complètent le tableau."
+- heading: "Le soir : les brochettes"
+  paragraphs:
+  - "Quand la nuit tombe, les grills s'allument au coin des rues. Les masikita sont de petites brochettes de zébu, en général trois morceaux de viande sur une pique en bois, grillés sur la braise et assaisonnés à la façon de chaque vendeur. On les mange seules ou avec un peu de rougail de tomate."
+- heading: "Bien choisir son vendeur"
+  bullets:
+  - "Prenez ce qui sort de l'huile ou de la braise sous vos yeux."
+  - "Choisissez un vendeur où les clients se pressent : la nourriture n'a pas le temps d'attendre."
+  - "Évitez ce qui a refroidi à l'air libre, et les sauces ou crudités ajoutées après cuisson."
+  - "Ayez de la petite monnaie en ariary : les vendeurs n'ont pas toujours de quoi rendre."
+  - "Allergie aux arachides : méfiez-vous du koba et de certaines sauces."
+tips:
+- kind: bonplan
+  text: "Les mofo gasy sont meilleurs tôt le matin, juste sortis du moule."
+- kind: avoid
+  text: "Les jus maison et les glaces artisanales vendus sur le trottoir."
+faq:
+- q: "La street food est-elle sûre ?"
+  a: "Oui, si elle est servie brûlante et cuite devant vous. Les ennuis viennent surtout des aliments qui ont attendu, des crudités et de l'eau."
+- q: "Que manger si l'on est végétarien ?"
+  a: "Mofo gasy, koba, beignets de banane et sambos aux légumes. Demandez « tsy misy hena », sans viande."
+sources:
+- name: "Alimentarium : la cuisine malgache (en anglais)"
+  url: "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+- name: "World Travel Guide : manger et boire à Madagascar (en anglais)"
+  url: "https://www.worldtravelguide.net/guides/africa/madagascar/food-and-drink"
+related:
+- preparer/gargotes
+- preparer/eau-nourriture
+- culture/cuisine
+- preparer/boissons
