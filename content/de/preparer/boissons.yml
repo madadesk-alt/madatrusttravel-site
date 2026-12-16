@@ -1,0 +1,57 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Lokale Getränke"
+title: "Was trinkt man auf Madagaskar: THB, Bonbon Anglais, Reiswasser und Rum"
+description: "Getränke, die Sie auf Madagaskar probieren sollten, und solche, die Sie meiden: THB-Bier, Bonbon-Anglais-Limonade, Reiswasser, Säfte, Kaffee, Rum und selbstgebrannter Schnaps."
+intro: "Auf Madagaskar trinkt man zum Essen Reiswasser, abends ein eiskaltes THB und morgens einen süßen Kaffee. Frische Säfte schmecken wunderbar, verlangen aber etwas Vorsicht. Beim Rum reicht die Spanne von der sorgfältig abgefüllten Flasche bis zum Dorfbrand. Hier steht, was es gibt und was Sie ohne Sorge trinken können."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Bier"
+  value: "THB, in Flaschen zu 33 oder 65 cl"
+- label: "Alkoholfrei"
+  value: "Bonbon Anglais, frische Säfte, Reiswasser"
+- label: "Wasser"
+  value: "Nur aus verschlossenen Flaschen, nie aus dem Hahn"
+- label: "Meiden"
+  value: "Selbstgebrannten Alkohol ohne Etikett"
+sections:
+- heading: "THB, das Bier des ganzen Landes"
+  paragraphs:
+  - "Das Three Horses Beer, kurz THB, entstand Ende der 1950er-Jahre in der Brauerei Star. Es ist ein leichtes Helles, eiskalt serviert, in Garküchen genauso wie in Hotels. Madagassen greifen oft zur großen 65-cl-Flasche, die pro Liter günstiger ist. Jedes Jahr werden rund 100 Millionen Flaschen abgefüllt, und fast alle werden auf der Insel getrunken."
+  - "Dieselbe Brauerei stellt Bonbon Anglais her, eine sehr süße Limonade, die nach Bonbons schmeckt. Man liebt sie oder findet sie zu süß, aber einmal sollte man sie probiert haben."
+- heading: "Ranon'apango, das Reiswasser"
+  paragraphs:
+  - "Am Topfboden setzt sich der Reis an und wird goldbraun. Man gießt Wasser darauf und lässt es aufkochen: Das ist Ranon'apango, lauwarm zum Ende der Mahlzeit serviert, in Familien und in vielen Hotely. Es schmeckt leicht nach geröstetem Reis. Da das Wasser gekocht hat, können Sie es ohne Bedenken trinken, wenn es direkt aus dem Topf kommt."
+- heading: "Säfte, Kaffee und Tee"
+  paragraphs:
+  - "Frische Säfte aus Stachelannone, Mango oder Maracuja sind ein Genuss. Das Risiko kommt vom zugegebenen Wasser und vom Eis. Bestellen Sie den Saft ohne Wasser und Eis, oder trinken Sie ihn in einem Hotel, das gefiltertes Wasser verwendet."
+  - "Den Kaffee, Kafe Gasy, trinkt man süß und heiß, schon frühmorgens in den Hotely. Kochend serviert, ist er unproblematisch."
+- heading: "Rum, Toaka Gasy und Zuckerrohrwein"
+  paragraphs:
+  - "Rhum arrangé, mit Früchten oder Gewürzen angesetzter Rum, gibt es überall, und er hat auf dieser Seite einen eigenen Ratgeber. Der traditionelle Schnaps heißt Toaka Gasy, madagassischer Rum. Er wird aus Zuckerrohr gebrannt, oft im Dorf, und bei Festen, Beschneidungen oder dem Famadihana getrunken. An der Ostküste macht man außerdem Betsabetsa, einen vergorenen Zuckerrohrwein, und anderswo Trembo, einen Palmwein."
+  - "Der freie Verkauf von Toaka Gasy ist weiterhin verboten, auch wenn auf Messen erste zertifizierte Versionen auftauchen. Bietet man Ihnen bei einem Fest davon an, genügt ein kleiner Schluck, um die Gastgeber zu ehren. Kaufen Sie keine Flaschen ohne Etikett am Straßenrand: Niemand weiß, wie und woraus dieser Alkohol gebrannt wurde."
+tips:
+- kind: bonplan
+  text: "Bestellen Sie zum Essen Ranon'apango statt Limonade: Es hat gekocht und passt gut zum Reis."
+- kind: avoid
+  text: "Eiswürfel und mit Leitungswasser gestreckte Säfte, vor allem an der Straße."
+faq:
+- q: "Kann man das Leitungswasser trinken?"
+  a: "Nein, nicht einmal in Tana. Trinken Sie Wasser aus verschlossenen Flaschen oder Ranon'apango, das gekocht hat."
+- q: "Ist THB stark?"
+  a: "Nein, es ist ein leichtes Helles. Es gibt auch eine stärkere Version, THB Special, mit 6,2 %."
+sources:
+- name: "L'Express de Madagascar: Bierproduktion der THB (auf Französisch)"
+  url: "https://www.lexpress.mg/2025/10/production-de-biere-madagascar-distance.html"
+- name: "Ethnobiology Letters: traditionelle alkoholische Getränke Madagaskars (auf Englisch)"
+  url: "https://ojs.ethnobiology.org/index.php/ebl/article/download/1874/1006?inline=1"
+related:
+- preparer/eau-nourriture
+- preparer/rhum-arrange
+- preparer/gargotes
+- culture/fruits

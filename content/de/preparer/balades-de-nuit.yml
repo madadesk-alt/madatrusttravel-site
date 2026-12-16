@@ -1,0 +1,60 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Nachtwanderungen"
+title: "Nachtwanderungen auf Madagaskar: wo man Mausmakis und Chamäleons sieht"
+description: "Wo Sie auf Madagaskar eine Nachtwanderung machen können, was Sie sehen, welche Regeln in den Nationalparks gelten und was Sie mitnehmen sollten."
+intro: "Mit Sonnenuntergang verändert sich der madagassische Wald. Chamäleons schlafen an den Zweigspitzen und sind leichter zu entdecken als bei Tag, und Mausmakis, die zu den kleinsten Primaten der Welt gehören, gehen auf Futtersuche. Eine Nachtwanderung dauert ein bis zwei Stunden, mit Guide und Stirnlampe."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Dauer"
+  value: "1 bis 2 Stunden, bei Einbruch der Dunkelheit"
+- label: "Guide"
+  value: "Pflicht"
+- label: "Wo"
+  value: "Am Rand der Parks oder in benachbarten Reservaten"
+- label: "Ausrüstung"
+  value: "Stirnlampe, lange Hose, geschlossene Schuhe"
+sections:
+- heading: "Was man nachts sieht"
+  paragraphs:
+  - "Chamäleons schlafen reglos, blass im Lampenlicht, oft auf Augenhöhe. Mausmakis, kaum größer als eine Maus, huschen durch die Zweige, und ihre Augen leuchten im Lichtkegel. Je nach Wald begegnen Ihnen auch Frösche, Geckos und Insekten, die tagsüber niemand bemerkt."
+- heading: "Die Regeln der Nationalparks"
+  paragraphs:
+  - "Nachtwanderungen sind im Nationalpark Andasibe-Mantadia selbst nicht erlaubt. Sie finden am Parkrand statt. Auch in Ranomafana führen die Guides die Nachttouren entlang der Parkgrenze. Überall ist ein lokaler Guide Pflicht."
+- heading: "Wo man nachts loszieht"
+  bullets:
+  - "Andasibe: am Parkrand, für Chamäleons, Frösche und Mausmakis."
+  - "Ranomafana: entlang der Parkgrenze, für Mausmakis und schlafende Chamäleons."
+  - "Ankarana im Norden: ein weiterer Wald, in dem man nach Mausmakis suchen kann."
+- heading: "Gut vorbereitet"
+  bullets:
+  - "Eine Stirnlampe und Ersatzbatterien."
+  - "Lange Hose, geschlossene Schuhe und Mückenschutz: Die Mücken sind auch unterwegs."
+  - "Fassen Sie die Tiere nicht an und halten Sie die Lampe nicht dauerhaft auf sie."
+  - "Kein Blitz aus nächster Nähe: Fragen Sie den Guide, wie Sie fotografieren sollen."
+  - "Buchen Sie die Tour am Nachmittag bei den Parkguides oder im Hotel."
+tips:
+- kind: bonplan
+  text: "Machen Sie die Nachtwanderung am Abend Ihrer Ankunft: Am nächsten Morgen sind Sie schon vor Ort, wenn die tagaktiven Lemuren unterwegs sind."
+- kind: avoid
+  text: "Nachts allein und ohne Guide in den Wald gehen."
+faq:
+- q: "Muss man gut zu Fuß sein?"
+  a: "Nein. Man geht langsam auf einer Piste oder einem Pfad, ein bis zwei Stunden lang."
+- q: "Können Kinder mitkommen?"
+  a: "Ja, wenn sie im Dunkeln laufen und leise sein mögen."
+sources:
+- name: "Generation Voyage: Besuch des Parks Andasibe-Mantadia (auf Französisch)"
+  url: "https://generationvoyage.fr/visiter-parc-national-andasibe-mantadia-faire-voir/"
+- name: "Le Routard: Nationalpark Ranomafana (auf Französisch)"
+  url: "https://www.routard.com/guide_voyage_lieu/5844-parc_national_de_ranomafana.htm"
+related:
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/ankarana
+- nature/cameleons

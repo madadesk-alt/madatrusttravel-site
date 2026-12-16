@@ -1,0 +1,57 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Madagassischer Kochkurs"
+title: "Einen madagassischen Kochkurs auf Madagaskar machen"
+description: "Wo und wie Sie einen madagassischen Kochkurs besuchen: Marktbesuch, Gerichte, die Sie lernen, und Fragen vor der Buchung."
+intro: "Ein Kochkurs ist der einfachste Weg in eine madagassische Küche. Er beginnt fast immer auf dem Markt, wo Sie Blattgemüse und Gewürze kennenlernen, danach kochen Sie das Essen, das alle gemeinsam essen. In Tana und auf Nosy Be bieten Guides und Agenturen solche Halbtage an."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Dauer"
+  value: "Ein halber Tag, Markt inklusive"
+- label: "Wo"
+  value: "Vor allem Antananarivo und Nosy Be"
+- label: "Gerichte"
+  value: "Romazava, Varanga, Achards"
+- label: "Buchen"
+  value: "Über eine Agentur, einen lizenzierten Guide oder Ihr Hotel"
+sections:
+- heading: "So läuft ein Kurs ab"
+  paragraphs:
+  - "Meist geht es auf dem Markt los. Der Koch oder Guide zeigt Ihnen die Brèdes, das Blattgemüse, das dem Romazava seinen Geschmack gibt, dazu Ingwer, Tomaten und kleine Chilis. Dann packt jeder mit an, und am Ende sitzt die Gruppe gemeinsam vor dem fertigen Gericht."
+- heading: "Was man lernt"
+  paragraphs:
+  - "Romazava, eine Zebubrühe mit Blattgemüse, wird am häufigsten unterrichtet. Auch Varanga, gezupftes und dann gebratenes Zebufleisch, kommt oft vor. Achards, in Zitrone und Chili eingelegtes Gemüse, ergänzen das Essen. Auf Nosy Be widmen sich manche Vormittage der Sakalava-Küche der Region."
+- heading: "Wo man einen Kurs findet"
+  paragraphs:
+  - "In Antananarivo bieten lizenzierte Guides auf Buchungsplattformen einen Marktbesuch mit anschließendem Kurs an, mit Romazava und Varanga auf dem Programm. Agenturen der Hauptstadt verkaufen auch einen halben Tag Kochen und Verkosten. Auf Nosy Be organisieren Reiseveranstalter Vormittage mit Sakalava-Küche. Ihr Hotel oder Ihr Fahrer-Guide kennt vielleicht auch eine Familie, die Reisende empfängt."
+  - "Die Preise schwanken stark je nach Angebot. Vergleichen Sie, was enthalten ist, nicht nur den Preis."
+- heading: "Vor der Buchung"
+  bullets:
+  - "Fragen Sie, was enthalten ist: Transport, Markteinkauf, Essen, Getränke."
+  - "Prüfen Sie, ob das Kochwasser gefiltert oder abgekocht ist."
+  - "Nennen Sie Allergien, vor allem gegen Erdnüsse und Meeresfrüchte."
+  - "Fragen Sie, in welcher Sprache der Kurs stattfindet."
+  - "Buchen Sie ein paar Tage im Voraus."
+tips:
+- kind: bonplan
+  text: "Fotografieren Sie die Zutaten auf dem Markt: Das ist die beste Einkaufsliste, um das Gericht zu Hause nachzukochen."
+- kind: avoid
+  text: "Angebote, bei denen Sie nur zusehen und keinen Topf anfassen: Fragen Sie, ob Sie selbst kochen."
+faq:
+- q: "Darf man Gewürze mitnehmen?"
+  a: "Gut verpackte getrocknete Gewürze reisen problemlos. Prüfen Sie die Regeln Ihres Landes in unserem Zoll-Ratgeber."
+sources:
+- name: "ToursByLocals: Kochkurs und Markt in Antananarivo (auf Englisch)"
+  url: "https://www.toursbylocals.com/tours/madagascar/antananarivo/tour-details/malagasy-cooking-class-and-market-visit-6afeaa37d44b9eb968a32ffc"
+- name: "SafariBookings: Sakalava-Kochvormittag auf Nosy Be (auf Englisch)"
+  url: "https://www.safaribookings.com/day/t120313"
+related:
+- culture/cuisine
+- preparer/marches
+- nature/epices
+- preparer/rapporter-douane

@@ -1,0 +1,58 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Streetfood"
+title: "Streetfood auf Madagaskar: Mofo Gasy, Koba, Sambos und Spieße"
+description: "Straßensnacks, die Sie auf Madagaskar probieren sollten, vom Frühstück bis zum Abend, und wie Sie einen Verkäufer wählen, ohne Ihren Magen zu riskieren."
+intro: "In Madagaskars Städten wird zu jeder Tageszeit genascht. Morgens kommen Reiskuchen aus den Formen über der Holzkohle. Nachmittags zieht ein Verkäufer mit seiner Vitrine voller Krapfen vorbei, und abends brutzeln an den Straßenecken die Spieße. Das ist günstig, und es ist der beste Weg, die Küche des Landes zu kosten."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Morgens"
+  value: "Mofo Gasy und Kaffee"
+- label: "Tagsüber"
+  value: "Koba, Sambos, Bananenkrapfen"
+- label: "Abends"
+  value: "Zebuspieße, die Masikita"
+- label: "Die Regel"
+  value: "Heiß, gegart und vor Ihren Augen zubereitet"
+sections:
+- heading: "Morgens: Mofo Gasy"
+  paragraphs:
+  - "Mofo Gasy, wörtlich „madagassisches Brot“, ist ein kleiner gesüßter Kuchen aus Reismehl, über Holzkohle in gefetteten Formen gebacken. Manche Verkäuferinnen geben Kokosmilch dazu. Man isst sie heiß zum Kaffee am Straßenrand, bevor der Tag losgeht. Es gibt auch herzhafte, scharfe Versionen, die Mofo Sakay."
+- heading: "Tagsüber: Koba, Sambos und Krapfen"
+  paragraphs:
+  - "Sehen Sie einen Mann mit einer Glasvitrine auf dem Kopf, verkauft er wahrscheinlich Koba, Sambos oder Frühlingsrollen. Koba ist eine Masse aus Reis, Erdnüssen und Banane, im Bananenblatt gegart und in Scheiben verkauft. Sambos sind die madagassischen Verwandten der Samosas, gefüllt mit Fleisch oder Gemüse. Mofo Akondro, Bananenkrapfen, runden das Angebot ab."
+- heading: "Abends: die Spieße"
+  paragraphs:
+  - "Wenn es dunkel wird, glühen an den Straßenecken die Grills. Masikita sind kleine Zebuspieße, meist drei Stück Fleisch auf einem Holzstäbchen, über der Glut gegrillt und nach Art des jeweiligen Verkäufers gewürzt. Man isst sie pur oder mit etwas Tomaten-Rougail."
+- heading: "Den richtigen Stand wählen"
+  bullets:
+  - "Nehmen Sie, was vor Ihren Augen aus dem Öl oder von der Glut kommt."
+  - "Wählen Sie einen Stand mit viel Kundschaft: Dort liegt nichts lange herum."
+  - "Meiden Sie, was an der Luft abgekühlt ist, und Soßen oder Rohkost, die nach dem Garen dazukommen."
+  - "Halten Sie kleine Ariary-Scheine bereit: Die Verkäufer haben nicht immer Wechselgeld."
+  - "Erdnussallergie: Vorsicht bei Koba und manchen Soßen."
+tips:
+- kind: bonplan
+  text: "Mofo Gasy schmecken frühmorgens am besten, frisch aus der Form."
+- kind: avoid
+  text: "Selbstgemachte Säfte und hausgemachtes Eis vom Gehweg."
+faq:
+- q: "Ist Streetfood sicher?"
+  a: "Ja, wenn es kochend heiß serviert und vor Ihnen zubereitet wird. Probleme machen vor allem Speisen, die herumgestanden haben, Rohkost und Wasser."
+- q: "Was essen Vegetarier?"
+  a: "Mofo Gasy, Koba, Bananenkrapfen und Gemüse-Sambos. Fragen Sie nach „tsy misy hena“, ohne Fleisch."
+sources:
+- name: "Alimentarium: die madagassische Küche (auf Englisch)"
+  url: "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+- name: "World Travel Guide: Essen und Trinken auf Madagaskar (auf Englisch)"
+  url: "https://www.worldtravelguide.net/guides/africa/madagascar/food-and-drink"
+related:
+- preparer/gargotes
+- preparer/eau-nourriture
+- culture/cuisine
+- preparer/boissons
