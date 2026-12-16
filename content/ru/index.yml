@@ -181,11 +181,17 @@ prep:
     - title: "Бюджет"
       page: preparer/budget
       verified: "[DATE]"
+    - title: "Деньги и обмен"
+      page: preparer/argent
     - title: "Перелёты и транспорт"
       page: preparer/transports
     - title: "Безопасность"
       page: preparer/securite
       verified: "[DATE]"
+    - title: "Что взять с собой"
+      page: preparer/valise
+    - title: "Вода и еда"
+      page: preparer/eau-nourriture
 
 favourites:
   title: "Наши любимые места"
