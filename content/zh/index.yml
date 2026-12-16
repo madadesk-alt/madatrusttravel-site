@@ -181,11 +181,17 @@ prep:
     - title: "预算"
       page: preparer/budget
       verified: "[DATE]"
+    - title: "货币与兑换"
+      page: preparer/argent
     - title: "机票与交通"
       page: preparer/transports
     - title: "安全"
       page: preparer/securite
       verified: "[DATE]"
+    - title: "行李清单"
+      page: preparer/valise
+    - title: "饮水与饮食"
+      page: preparer/eau-nourriture
 
 favourites:
   title: "我们的最爱"
