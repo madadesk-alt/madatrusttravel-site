@@ -46,10 +46,10 @@ same_as:
 # Pour mettre un autre article en avant : changer page, start, end et les textes.
 # Pour l'enlever : supprimer ce bloc (elle disparaît aussi seule après la date de fin).
 promo:
-  page: preparer/decembre-janvier
-  start: "2026-12-08"
+  page: culture/fruits
+  start: "2026-12-16"
   end: "2027-01-31"
-  photo: destinations/anakao
+  photo: img/mangues-anamakia
   label:
     fr: "À la une"
     en: "Featured"
@@ -61,15 +61,15 @@ promo:
     ru: "Рекомендуем"
     ar: "مختارات"
   text:
-    fr: "Partir pour les fêtes ? Où aller à Madagascar en décembre et janvier"
-    en: "Travelling over the holidays? Where to go in Madagascar in December and January"
-    it: "In viaggio per le feste? Dove andare in Madagascar a dicembre e gennaio"
-    es: "¿Viaja en las fiestas? Adónde ir en Madagascar en diciembre y enero"
-    de: "Über die Feiertage unterwegs? Wohin auf Madagaskar im Dezember und Januar"
-    ja: "年末年始の旅行に：12月・1月のマダガスカル、おすすめの行き先"
-    zh: "假期出游？12月和1月去马达加斯加哪里玩"
-    ru: "Едете на праздники? Куда отправиться на Мадагаскаре в декабре и январе"
-    ar: "مسافر في العطلات؟ إلى أين تذهب في مدغشقر في ديسمبر ويناير"
+    fr: "Litchis, mangues, ananas : les fruits à goûter à Madagascar en ce moment"
+    en: "Lychees, mangoes, pineapples: the fruit to try in Madagascar right now"
+    it: "Litchi, mango, ananas: la frutta da assaggiare ora in Madagascar"
+    es: "Lichis, mangos, piñas: las frutas que probar ahora en Madagascar"
+    de: "Litschis, Mangos, Ananas: Diese Früchte sollten Sie jetzt auf Madagaskar probieren"
+    ja: "ライチ、マンゴー、パイナップル：いまマダガスカルで味わいたい果物"
+    zh: "荔枝、芒果、菠萝：现在去马达加斯加可以尝的水果"
+    ru: "Личи, манго, ананасы: какие фрукты попробовать на Мадагаскаре сейчас"
+    ar: "ليتشي ومانغو وأناناس: فواكه تتذوقها في مدغشقر الآن"
   cta:
     fr: "Lire l'article"
     en: "Read the guide"
