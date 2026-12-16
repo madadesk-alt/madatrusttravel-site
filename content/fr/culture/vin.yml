@@ -1,0 +1,55 @@
+template: article
+kicker: "Culture"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Culture"
+name: "Vin malgache"
+title: "Le vin de Madagascar : vignobles de Fianarantsoa et d'Ambalavao"
+description: "Oui, on fait du vin à Madagascar. D'où vient la vigne des Hautes Terres, les domaines autour de Fianarantsoa et d'Ambalavao, ce qu'on trouve dans le verre et comment goûter."
+intro: "Entre Fianarantsoa et Ambalavao, on passe devant des rangs de vigne au milieu des rizières. Le vin malgache surprend les voyageurs, et il divise : certains le trouvent rustique, d'autres le prennent pour ce qu'il est, un vin de pays d'altitude. Le plus simple reste d'aller goûter sur place."
+"facts_title": "L'essentiel"
+facts:
+- label: "Où"
+  value: "Pays betsileo, autour de Fianarantsoa et d'Ambalavao"
+- label: "Surface"
+  value: "Environ 3 000 ha, surtout sur les Hautes Terres"
+- label: "Origine"
+  value: "Missionnaires du XIXe siècle"
+- label: "Domaines connus"
+  value: "Lazan'i Betsileo, Soavita, Clos Malaza, Lovasoa"
+sections:
+- heading: "Une vigne venue avec les missionnaires"
+  photo: destinations/fianarantsoa
+  paragraphs:
+  - "La vigne est arrivée au XIXe siècle avec des missionnaires, jésuites notamment, qui avaient besoin de vin de messe. La production a pris de l'ampleur dans les années 1920. En 1958, des moines cisterciens ont fondé le monastère de Maromby, près de Fianarantsoa, qui fait toujours du vin."
+  - "Aujourd'hui, la vigne couvre environ 3 000 hectares, surtout sur les Hautes Terres. Elle profite de l'altitude, qui garde des nuits fraîches."
+- heading: "Les domaines"
+  paragraphs:
+  - "Les noms qu'on voit le plus sur les étiquettes sont Lazan'i Betsileo, Soavita, Clos Malaza et le domaine de Lovasoa, tous dans la région de Fianarantsoa et d'Ambalavao. On y fait des rouges, des blancs et des rosés."
+  - "La filière reste fragile, face aux vins importés et à des difficultés locales. Quelques nouveaux producteurs s'y lancent malgré tout."
+- heading: "Goûter sur place"
+  bullets:
+  - "Certains domaines ouvrent leur chai pour une visite et une dégustation : renseignez-vous à Fianarantsoa ou à Ambalavao."
+  - "Une bouteille locale coûte bien moins cher qu'un vin importé au restaurant."
+  - "Pour rapporter une bouteille, mettez-la en soute, bien protégée."
+tips:
+- kind: bonplan
+  text: "Faites l'étape à Ambalavao sur la route de l'Isalo : on y combine papier antemoro, marché aux zébus et dégustation."
+- kind: avoid
+  text: "Juger tout le vin malgache sur une bouteille ouverte depuis des jours dans une gargote."
+faq:
+- q: "Le vin malgache est-il bon ?"
+  a: "Les avis sont partagés. Ce sont des vins simples, très différents d'un domaine à l'autre. Goûtez avant d'acheter."
+- q: "Peut-on visiter un vignoble ?"
+  a: "Oui, certains domaines de la région de Fianarantsoa et d'Ambalavao reçoivent les visiteurs. Il vaut mieux prévenir la veille."
+sources:
+- name: "L'Express de Madagascar : quel avenir pour la viticulture malgache ?"
+  url: "https://lexpress.mg/28/05/2021/quel-avenir-pour-la-viticulture-malgache/"
+- name: "Rough Guides : le centre de Madagascar (en anglais)"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/central-madagascar/peoples-highlands-vazimba-merina-betsileo/"
+related:
+- destinations/fianarantsoa
+- destinations/ambalavao
+- culture/the-sahambavy
+- preparer/boissons
