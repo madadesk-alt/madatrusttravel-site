@@ -1,0 +1,57 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Malagasy cooking class"
+title: "Taking a Malagasy cooking class in Madagascar"
+description: "Where and how to take a Malagasy cooking class: market visit, dishes you'll learn and what to ask before you book."
+intro: "A cooking class is the easiest way into a Malagasy kitchen. It almost always starts at the market, where you learn to recognise the greens and spices, then you cook the meal you eat together. In Tana and Nosy Be, guides and agencies offer this kind of half-day."
+"facts_title": "Key facts"
+facts:
+- label: "Length"
+  value: "Half a day, market included"
+- label: "Where"
+  value: "Mainly Antananarivo and Nosy Be"
+- label: "Dishes"
+  value: "Romazava, varanga, achards"
+- label: "Booking"
+  value: "Through an agency, a licensed guide or your hotel"
+sections:
+- heading: "How a class works"
+  paragraphs:
+  - "The session usually starts at the market. The cook or guide shows you the brèdes, the leafy greens that flavour romazava, along with ginger, tomatoes and small chillies. Then everyone gets cooking, and the group sits down together to eat the dish."
+- heading: "What you'll learn"
+  paragraphs:
+  - "Romazava, a zebu broth with greens, is the dish taught most often. Varanga, shredded then fried zebu, comes up a lot too. Achards, vegetables pickled with lemon and chilli, round out the meal. In Nosy Be, some mornings focus on the region's Sakalava cooking."
+- heading: "Where to find one"
+  paragraphs:
+  - "In Antananarivo, licensed guides offer a market visit followed by a class on booking platforms, with romazava and varanga on the menu. Agencies in the capital also sell a half-day of cooking and tasting. In Nosy Be, tour operators run Sakalava cooking mornings. Your hotel or driver-guide may also know a family that welcomes travellers."
+  - "Prices vary a lot from one option to the next. Compare what's included rather than the price alone."
+- heading: "Before you book"
+  bullets:
+  - "Ask what's included: transport, market shopping, the meal, drinks."
+  - "Check that the water used for cooking is filtered or boiled."
+  - "Mention any allergies, especially to peanuts and seafood."
+  - "Ask which language the class is taught in."
+  - "Book a few days ahead."
+tips:
+- kind: bonplan
+  text: "Photograph the ingredients at the market: it's the best shopping list for making the dish at home."
+- kind: avoid
+  text: "Classes where you watch someone cook without ever touching a pan: ask whether you'll cook yourself."
+faq:
+- q: "Can I take spices home?"
+  a: "Well-packed dried spices travel well. Check your country's rules in our customs guide."
+sources:
+- name: "ToursByLocals: cooking class and market visit in Antananarivo"
+  url: "https://www.toursbylocals.com/tours/madagascar/antananarivo/tour-details/malagasy-cooking-class-and-market-visit-6afeaa37d44b9eb968a32ffc"
+- name: "SafariBookings: Sakalava cooking morning in Nosy Be"
+  url: "https://www.safaribookings.com/day/t120313"
+related:
+- culture/cuisine
+- preparer/marches
+- nature/epices
+- preparer/rapporter-douane

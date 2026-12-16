@@ -1,0 +1,60 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Night walks"
+title: "Night walks in Madagascar: where to see mouse lemurs and chameleons"
+description: "Where to go on a night walk in Madagascar, what you'll see, national park rules and what to bring."
+intro: "The Malagasy forest changes once the sun goes down. Chameleons sleep at the tips of branches, easier to spot than by day, and mouse lemurs, among the smallest primates in the world, come out to feed. A night walk lasts an hour or two, with a guide and a head torch."
+"facts_title": "Key facts"
+facts:
+- label: "Length"
+  value: "1 to 2 hours, at nightfall"
+- label: "Guide"
+  value: "Required"
+- label: "Where"
+  value: "On the edge of parks or in nearby reserves"
+- label: "Gear"
+  value: "Head torch, long trousers, closed shoes"
+sections:
+- heading: "What you'll see"
+  paragraphs:
+  - "Chameleons sleep motionless, pale in the torchlight, often at eye level. Mouse lemurs, barely bigger than a mouse, dart through the branches, their eyes shining in the beam. Depending on the forest, you'll also find frogs, geckos and insects you never notice by day."
+- heading: "National park rules"
+  paragraphs:
+  - "Night walks aren't allowed inside Andasibe-Mantadia National Park. They take place on the edge of the park. In Ranomafana too, guides run night outings along the park boundary. Everywhere, a local guide is required."
+- heading: "Where to go"
+  bullets:
+  - "Andasibe: on the edge of the park, for chameleons, frogs and mouse lemurs."
+  - "Ranomafana: along the park boundary, for mouse lemurs and sleeping chameleons."
+  - "Ankarana, in the north: another forest where you can look for mouse lemurs."
+- heading: "Getting ready"
+  bullets:
+  - "A head torch, plus spare batteries."
+  - "Long trousers, closed shoes and repellent: the mosquitoes come out too."
+  - "Don't touch the animals or keep the torch fixed on them."
+  - "No flash at close range: ask your guide how to take photos."
+  - "Book in the afternoon, with the park guides or your hotel."
+tips:
+- kind: bonplan
+  text: "Do the night walk on the evening you arrive: you'll already be there for the morning visit, when the day-active lemurs are about."
+- kind: avoid
+  text: "Heading into the forest alone at night, without a guide."
+faq:
+- q: "Do you need to be fit?"
+  a: "No. You move slowly along a track or path for an hour or two."
+- q: "Can children come?"
+  a: "Yes, if they're happy to walk in the dark and stay quiet."
+sources:
+- name: "Generation Voyage: visiting Andasibe-Mantadia (in French)"
+  url: "https://generationvoyage.fr/visiter-parc-national-andasibe-mantadia-faire-voir/"
+- name: "Le Routard: Ranomafana National Park (in French)"
+  url: "https://www.routard.com/guide_voyage_lieu/5844-parc_national_de_ranomafana.htm"
+related:
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/ankarana
+- nature/cameleons

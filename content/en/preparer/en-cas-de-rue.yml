@@ -1,0 +1,58 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Street food"
+title: "Street food in Madagascar: mofo gasy, koba, sambos and skewers"
+description: "Street snacks to try in Madagascar, from breakfast to evening, and how to pick a vendor without upsetting your stomach."
+intro: "In Malagasy towns, people snack at all hours. In the morning, rice cakes come out of their moulds over charcoal. In the afternoon, a vendor walks by with a glass case of fritters, and in the evening skewers sizzle on street corners. It's cheap, and it's the best way to taste the country's cooking."
+"facts_title": "Key facts"
+facts:
+- label: "Morning"
+  value: "Mofo gasy and coffee"
+- label: "Daytime"
+  value: "Koba, sambos, banana fritters"
+- label: "Evening"
+  value: "Zebu skewers, called masikita"
+- label: "The rule"
+  value: "Hot, cooked and made in front of you"
+sections:
+- heading: "Morning: mofo gasy"
+  paragraphs:
+  - "Mofo gasy, literally \"Malagasy bread\", is a small sweetened rice-flour cake cooked over charcoal in greased moulds. Some vendors add coconut milk. People eat them hot with a coffee at the roadside before the day begins. There are savoury, spicy versions too, called mofo sakay."
+- heading: "Daytime: koba, sambos and fritters"
+  paragraphs:
+  - "If you see a man carrying a glass case on his head, he's probably selling koba, sambos or spring rolls. Koba is a paste of rice, peanuts and banana, cooked in a banana leaf and sold in slices. Sambos are the Malagasy cousins of samosas, filled with meat or vegetables. Mofo akondro, banana fritters, round out the choice."
+- heading: "Evening: skewers"
+  paragraphs:
+  - "As night falls, grills light up on street corners. Masikita are small zebu skewers, usually three pieces of meat on a wooden stick, grilled over embers and seasoned the way each vendor likes. Eat them on their own or with a little tomato rougail."
+- heading: "Picking a vendor"
+  bullets:
+  - "Choose food that comes out of the oil or off the embers in front of you."
+  - "Go where customers crowd: the food doesn't have time to sit around."
+  - "Skip anything that has cooled in the open air, and sauces or raw vegetables added after cooking."
+  - "Carry small ariary notes: vendors don't always have change."
+  - "Peanut allergy: watch out for koba and some sauces."
+tips:
+- kind: bonplan
+  text: "Mofo gasy are best early in the morning, straight out of the mould."
+- kind: avoid
+  text: "Home-made juice and ice cream sold on the pavement."
+faq:
+- q: "Is street food safe?"
+  a: "Yes, if it's served piping hot and cooked in front of you. Trouble mostly comes from food that has been left waiting, raw vegetables and water."
+- q: "What can vegetarians eat?"
+  a: "Mofo gasy, koba, banana fritters and vegetable sambos. Ask for \"tsy misy hena\", no meat."
+sources:
+- name: "Alimentarium: the delights of Malagasy cuisine"
+  url: "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+- name: "World Travel Guide: food and drink in Madagascar"
+  url: "https://www.worldtravelguide.net/guides/africa/madagascar/food-and-drink"
+related:
+- preparer/gargotes
+- preparer/eau-nourriture
+- culture/cuisine
+- preparer/boissons
