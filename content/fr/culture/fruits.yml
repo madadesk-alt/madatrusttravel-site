@@ -2,73 +2,98 @@ template: article
 name: "Calendrier des fruits"
 title: "Les fruits de Madagascar, saison par saison : litchis, mangues, ananas et autres"
 description: "Quels fruits goûter à Madagascar selon le mois de votre voyage : litchis, mangues, ananas, agrumes, fruits de la passion, corossols, et où les trouver."
-kicker: "Culture"
+kicker: Culture
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Culture"
+- name: Madagascar
+  page: index
+- name: Culture
 intro: "Les marchés malgaches ne manquent jamais de fruits. Les bananes, les papayes et les noix de coco se trouvent toute l'année, mais beaucoup d'autres fruits ne durent que quelques semaines. La grande saison va de la fin de l'hiver austral aux premières pluies, de septembre à janvier : c'est le moment des mangues, puis des litchis."
-
-facts_title: "L'essentiel"
+facts_title: L'essentiel
 facts:
-  - label: "Toute l'année"
-    value: "Bananes, papayes, noix de coco, ananas sur la côte est"
-  - label: "La grande saison"
-    value: "De septembre à janvier"
-  - label: "Les litchis"
-    value: "De fin novembre à janvier"
-  - label: "Les agrumes"
-    value: "Pendant l'hiver austral, de mai à août"
-  - label: "Où les trouver"
-    value: "Marchés et étals au bord des routes"
-
+- label: "Toute l'année"
+  value: "Bananes, papayes, noix de coco, ananas sur la côte est"
+- label: "La grande saison"
+  value: "De septembre à janvier"
+- label: "Les litchis"
+  value: "De fin novembre à janvier"
+- label: "Litchis 2026"
+  value: "2 200 ariary le kilo minimum payé au producteur"
+- label: "Les agrumes"
+  value: "Pendant l'hiver austral, de mai à août"
+- label: "Où les trouver"
+  value: "Marchés et étals au bord des routes"
+- label: "Dans la valise"
+  value: "Pas de fruits frais vers l'UE, sauf bananes, ananas, coco, dattes et durians"
 sections:
-  - heading: "Le calendrier, mois par mois"
-    paragraphs:
-      - "Les périodes varient d'une région à l'autre et d'une année à l'autre. Les fruits mûrissent en général plus tôt sur les côtes chaudes que sur les Hautes Terres. Ce tableau donne des repères pour les fruits les plus courants."
-    table:
-      head: ["Fruit", "Saison principale", "Où"]
-      rows:
-        - ["Litchis", "Fin novembre à janvier", "Côte est, autour de Tamatave, et Itasy"]
-        - ["Mangues", "Octobre à janvier", "Ouest, nord et côte est"]
-        - ["Ananas", "Presque toute l'année, surtout d'octobre à janvier", "Côte est, Hautes Terres"]
-        - ["Oranges, mandarines", "Mai à août", "Hautes Terres et côte est"]
-        - ["Fruits de la passion", "Plusieurs récoltes par an", "Partout"]
-        - ["Bananes, papayes, coco", "Toute l'année", "Partout, coco sur les côtes"]
-
-  - heading: "Les litchis, l'emblème de la fin d'année"
-    photo: "img/litchis"
-    caption: "Des litchis sur leurs branches. À Madagascar, on les vend en bottes ou en cagettes au bord des routes."
-    paragraphs:
-      - "Madagascar est l'un des grands exportateurs mondiaux de litchis. La récolte commence en général dans la seconde quinzaine de novembre sur la côte est, autour de Tamatave. En 2026, le Centre technique horticole de Tamatave l'annonçait entre le 19 et le 21 novembre. Pendant quelques semaines, on en trouve partout, par bottes accrochées aux étals et par cagettes au bord des routes."
-      - "Une bonne partie part en bateau vers l'Europe pour les fêtes de fin d'année. Sur place, ils coûtent beaucoup moins cher, et sont cueillis bien plus mûrs."
-
-  - heading: "Mangues et autres fruits de la saison chaude"
-    photo: "destinations/ambanja"
-    caption: "Des cabosses de cacao fraîchement récoltées, dans la région d'Ambanja."
-    paragraphs:
-      - "Les mangues arrivent avant les litchis, à partir d'octobre dans l'ouest et le nord. On en trouve de toutes tailles, des petites mangues filandreuses qu'on suce aux grosses mangues greffées. Les jacquiers, énormes fruits qui poussent directement sur le tronc, se vendent en tranches au marché."
-      - "Cherchez aussi les corossols et les pommes cannelle, à la chair blanche et sucrée, les goyaves, souvent transformées en confiture ou en jus, et sur la côte ouest, le fruit du baobab, au goût acidulé. Dans le nord, autour d'Ambanja, la vallée du Sambirano produit aussi du cacao, dont on peut goûter la pulpe blanche en visitant une plantation."
-
-  - heading: "L'hiver austral, saison des agrumes"
-    paragraphs:
-      - "De mai à août, quand il fait frais sur les Hautes Terres, les marchés se remplissent d'oranges et de mandarines. Les fruits tropicaux restent présents, mais en moins grande variété."
-
-  - heading: "Manger des fruits sans souci"
-    bullets:
-      - "Choisissez des fruits à peler : bananes, mangues, litchis, agrumes. Pelez-les vous-même."
-      - "Évitez les fruits déjà coupés vendus au bord de la route, sauf s'ils sont préparés devant vous avec un couteau propre."
-      - "Méfiez-vous des jus de fruits frais : ils sont souvent coupés avec de l'eau du robinet."
-      - "Rincez les fruits à l'eau en bouteille si vous mangez la peau."
-
+- heading: "Le calendrier, mois par mois"
+  paragraphs:
+  - "Les périodes varient d'une région à l'autre et d'une année à l'autre. Les fruits mûrissent en général plus tôt sur les côtes chaudes que sur les Hautes Terres. Ce tableau donne des repères pour les fruits les plus courants."
+  table:
+    head:
+    - Fruit
+    - "Saison principale"
+    - "Où"
+    rows:
+    - - Litchis
+      - "Fin novembre à janvier"
+      - "Côte est, autour de Tamatave, et Itasy"
+    - - Mangues
+      - "Octobre à janvier"
+      - "Ouest, nord et côte est"
+    - - Ananas
+      - "Presque toute l'année, surtout d'octobre à janvier"
+      - "Côte est, Hautes Terres"
+    - - "Oranges, mandarines"
+      - "Mai à août"
+      - "Hautes Terres et côte est"
+    - - "Fruits de la passion"
+      - "Plusieurs récoltes par an"
+      - Partout
+    - - "Bananes, papayes, coco"
+      - "Toute l'année"
+      - "Partout, coco sur les côtes"
+- heading: "Les litchis, l'emblème de la fin d'année"
+  photo: img/litchis
+  caption: "Des litchis sur leurs branches. À Madagascar, on les vend en bottes ou en cagettes au bord des routes."
+  paragraphs:
+  - "Madagascar est l'un des grands exportateurs mondiaux de litchis. La récolte commence en général dans la seconde quinzaine de novembre sur la côte est, autour de Tamatave. En 2026, le Centre technique horticole de Tamatave l'annonçait entre le 19 et le 21 novembre. Pendant quelques semaines, on en trouve partout, par bottes accrochées aux étals et par cagettes au bord des routes."
+  - "Une bonne partie part en bateau vers l'Europe pour les fêtes de fin d'année. Sur place, ils coûtent beaucoup moins cher, et sont cueillis bien plus mûrs."
+  - "Le prix des litchis change beaucoup d'une année à l'autre. Pour la campagne 2026, le prix minimum payé aux producteurs a été fixé à 2 200 ariary le kilo. Au marché, le kilo coûte plus cher."
+- heading: "Mangues et autres fruits de la saison chaude"
+  photo: img/mangues-anamakia
+  caption: "Une récolte de mangues dans les vergers d'Anamakia, près de Diego-Suarez."
+  paragraphs:
+  - "Les mangues arrivent avant les litchis, à partir d'octobre dans l'ouest et le nord. On en trouve de toutes tailles, des petites mangues filandreuses qu'on suce aux grosses mangues greffées. Les jacquiers, énormes fruits qui poussent directement sur le tronc, se vendent en tranches au marché."
+  - "Cherchez aussi les corossols et les pommes cannelle, à la chair blanche et sucrée, les goyaves, souvent transformées en confiture ou en jus, et sur la côte ouest, le fruit du baobab, au goût acidulé. Dans le nord, autour d'Ambanja, la vallée du Sambirano produit aussi du cacao, dont on peut goûter la pulpe blanche en visitant une plantation."
+- heading: "Les fruits des Hautes Terres"
+  paragraphs:
+  - "Le climat plus frais des Hautes Terres donne d'autres fruits. On y trouve des pommes, des fraises, des kakis et des pok-pok, le nom local du physalis : une petite baie orange, acidulée, cachée dans une enveloppe de papier. Le pok-pok se mange cru, mais on le trouve aussi en confiture."
+- heading: "L'hiver austral, saison des agrumes"
+  paragraphs:
+  - "De mai à août, quand il fait frais sur les Hautes Terres, les marchés se remplissent d'oranges et de mandarines. Les fruits tropicaux restent présents, mais en moins grande variété."
+- heading: "Rapporter des fruits en Europe"
+  paragraphs:
+  - "Laissez les litchis sur place. Pour entrer dans l'Union européenne avec des fruits frais, un voyageur doit présenter un certificat phytosanitaire, même pour une petite quantité. Cinq fruits seulement échappent à cette règle : les bananes, les ananas, les noix de coco, les dattes et les durians. Sans certificat, la douane saisit et détruit les fruits."
+  - "Pour rapporter le goût de Madagascar, prenez plutôt des confitures de pok-pok, de goyave ou de tamarin, ou des fruits séchés, rangés dans le bagage en soute. Si vous ne rentrez pas dans l'Union européenne, vérifiez les règles de votre pays avant le départ."
+- heading: "Manger des fruits sans souci"
+  bullets:
+  - "Choisissez des fruits à peler : bananes, mangues, litchis, agrumes. Pelez-les vous-même."
+  - "Évitez les fruits déjà coupés vendus au bord de la route, sauf s'ils sont préparés devant vous avec un couteau propre."
+  - "Méfiez-vous des jus de fruits frais : ils sont souvent coupés avec de l'eau du robinet."
+  - "Rincez les fruits à l'eau en bouteille si vous mangez la peau."
 sources:
-  - name: "AllAfrica : l'ouverture de la collecte du litchi annoncée"
-    url: "https://fr.allafrica.com/stories/202611100711.html"
-  - name: "Rove.me : la saison des fruits exotiques à Madagascar"
-    url: "https://rove.me/fr/to/madagascar/exotic-fruits-season"
-
+- name: "AllAfrica : l'ouverture de la collecte du litchi annoncée"
+  url: "https://fr.allafrica.com/stories/202611100711.html"
+- name: "Rove.me : la saison des fruits exotiques à Madagascar"
+  url: "https://rove.me/fr/to/madagascar/exotic-fruits-season"
+- name: "L'Express de Madagascar : le prix minimum du litchi fixé pour 2026"
+  url: "https://www.lexpress.mg/2026/11/filiere-litchi-le-prix-minimum-au.html"
+- name: "Douane française : rapporter des fruits et légumes d'un pays hors UE"
+  url: "https://www.douane.gouv.fr/demarche/vous-rapportez-des-vegetaux-fruits-et-legumes-en-provenance-dun-pays-non-membre-de-lunion"
 related:
-  - culture/cuisine
-  - nature/epices
-  - preparer/decembre-janvier
-  - destinations/tamatave
+- culture/cuisine
+- nature/epices
+- preparer/decembre-janvier
+- destinations/tamatave
+- preparer/marches
+- preparer/rapporter-douane
