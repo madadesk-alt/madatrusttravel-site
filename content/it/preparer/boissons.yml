@@ -1,0 +1,57 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Bevande locali"
+title: "Cosa bere in Madagascar: THB, bonbon anglais, acqua di riso e rum"
+description: "Le bevande da provare in Madagascar e quelle da evitare: birra THB, limonata bonbon anglais, acqua di riso, succhi, caffè, rum e alcolici artigianali."
+intro: "In Madagascar si beve acqua di riso a tavola, una THB ghiacciata la sera e un caffè zuccherato al mattino. I succhi di frutta sono buonissimi, ma chiedono un po' di prudenza. Il rum va dalla bottiglia curata all'alcol distillato in villaggio. Ecco cosa si trova, e cosa si può bere senza timori."
+"facts_title": "L'essenziale"
+facts:
+- label: "La birra"
+  value: "La THB, in bottiglie da 33 o 65 cl"
+- label: "Analcolici"
+  value: "Bonbon anglais, succhi freschi, acqua di riso"
+- label: "L'acqua"
+  value: "In bottiglia sigillata, mai dal rubinetto"
+- label: "Da evitare"
+  value: "L'alcol artigianale venduto senza etichetta"
+sections:
+- heading: "La THB, la birra di tutto il paese"
+  paragraphs:
+  - "La Three Horses Beer, per tutti la THB, è nata alla fine degli anni Cinquanta nelle Brasseries Star. È una bionda leggera, servita ghiacciata nelle trattorie di strada come negli hotel. I malgasci prendono spesso la bottiglia grande da 65 cl, più economica al litro. Se ne producono circa 100 milioni di bottiglie l'anno, e quasi tutte vengono bevute sull'isola."
+  - "Lo stesso birrificio produce il bonbon anglais, una limonata dolcissima che sa di caramella. O la si adora o la si trova stucchevole, ma va assaggiata almeno una volta."
+- heading: "Il ranon'apango, l'acqua di riso"
+  paragraphs:
+  - "Sul fondo della pentola, il riso si attacca e si dora. Si versa l'acqua e la si lascia bollire: è il ranon'apango, servito tiepido a fine pasto nelle famiglie e in molti hotely. Ha un leggero sapore di riso tostato. Poiché l'acqua ha bollito, lo si può bere senza timori se arriva direttamente dalla pentola."
+- heading: "Succhi, caffè e tè"
+  paragraphs:
+  - "I succhi freschi di guanabana, mango o frutto della passione sono un vero piacere. Il rischio viene dall'acqua aggiunta e dal ghiaccio. Chiedete il succo senza acqua né ghiaccio, oppure bevetelo in un hotel che usa acqua filtrata."
+  - "Il caffè, il kafe gasy, si beve zuccherato e bollente, fin dal mattino negli hotely. Servito bollente, non dà problemi."
+- heading: "Rum, toaka gasy e vini di canna"
+  paragraphs:
+  - "Il rhum arrangé, macerato con frutta o spezie, si trova ovunque e ha una sua guida su questo sito. L'alcol tradizionale si chiama toaka gasy, il rum malgascio. Si distilla dalla canna da zucchero, spesso nei villaggi, e si beve alle feste, alle circoncisioni o al famadihana. Sulla costa est si fa anche il betsabetsa, un vino di canna fermentato, e altrove il trembo, un vino di palma."
+  - "La vendita libera del toaka gasy resta vietata, anche se versioni certificate cominciano a comparire nelle fiere. Se ve lo offrono durante una festa, un piccolo sorso basta per fare onore ai padroni di casa. Non comprate bottiglie senza etichetta sul ciglio della strada: non si sa né come né con cosa sia stato fatto quell'alcol."
+tips:
+- kind: bonplan
+  text: "A tavola chiedete il ranon'apango invece di una bibita: ha bollito e accompagna bene il riso."
+- kind: avoid
+  text: "Il ghiaccio e i succhi allungati con acqua del rubinetto, soprattutto lungo la strada."
+faq:
+- q: "Si può bere l'acqua del rubinetto?"
+  a: "No, nemmeno a Tana. Bevete acqua in bottiglia sigillata, oppure ranon'apango, che ha bollito."
+- q: "La THB è forte?"
+  a: "No, è una bionda leggera. Esiste anche una versione più forte, la THB Special, al 6,2 %."
+sources:
+- name: "L'Express de Madagascar: la produzione di birra THB (in francese)"
+  url: "https://www.lexpress.mg/2025/10/production-de-biere-madagascar-distance.html"
+- name: "Ethnobiology Letters: le bevande alcoliche tradizionali malgasce (in inglese)"
+  url: "https://ojs.ethnobiology.org/index.php/ebl/article/download/1874/1006?inline=1"
+related:
+- preparer/eau-nourriture
+- preparer/rhum-arrange
+- preparer/gargotes
+- culture/fruits

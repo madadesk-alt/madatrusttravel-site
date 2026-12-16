@@ -1,0 +1,60 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Passeggiate notturne"
+title: "Passeggiate notturne in Madagascar: dove vedere microcebi e camaleonti"
+description: "Dove fare un'uscita notturna in Madagascar, cosa si vede, le regole dei parchi nazionali e l'attrezzatura da portare."
+intro: "La foresta malgascia cambia volto al tramonto. I camaleonti dormono in punta ai rami, più facili da vedere che di giorno, e i microcebi, tra i primati più piccoli del mondo, escono a cercare cibo. Un'uscita notturna dura un'ora o due, con una guida e una torcia frontale."
+"facts_title": "L'essenziale"
+facts:
+- label: "Durata"
+  value: "1-2 ore, al calar della notte"
+- label: "Guida"
+  value: "Obbligatoria"
+- label: "Dove"
+  value: "Ai margini dei parchi o nelle riserve vicine"
+- label: "Attrezzatura"
+  value: "Torcia frontale, pantaloni lunghi, scarpe chiuse"
+sections:
+- heading: "Cosa si vede di notte"
+  paragraphs:
+  - "I camaleonti dormono immobili, pallidi sotto la torcia, spesso all'altezza degli occhi. I microcebi, poco più grandi di un topo, sfrecciano tra i rami e i loro occhi brillano nel fascio di luce. A seconda della foresta si incontrano anche rane, gechi e insetti che di giorno non si notano."
+- heading: "Le regole dei parchi nazionali"
+  paragraphs:
+  - "Le passeggiate notturne non sono consentite all'interno del parco nazionale di Andasibe-Mantadia. Le uscite si fanno ai margini del parco. Anche a Ranomafana le guide organizzano le uscite notturne lungo il confine del parco. Ovunque, la guida locale è obbligatoria."
+- heading: "Dove fare un'uscita notturna"
+  bullets:
+  - "Andasibe: ai margini del parco, per camaleonti, rane e microcebi."
+  - "Ranomafana: lungo il confine del parco, per microcebi e camaleonti addormentati."
+  - "Ankarana, nel nord: un'altra foresta dove cercare i microcebi."
+- heading: "Prepararsi bene"
+  bullets:
+  - "Una torcia frontale e pile di ricambio."
+  - "Pantaloni lunghi, scarpe chiuse e repellente: escono anche le zanzare."
+  - "Non toccate gli animali e non tenete la luce puntata su di loro."
+  - "Niente flash a distanza ravvicinata: chiedete alla guida come fotografare."
+  - "Prenotate l'uscita nel pomeriggio, con le guide del parco o in hotel."
+tips:
+- kind: bonplan
+  text: "Fate l'uscita notturna la sera dell'arrivo: sarete già sul posto per la visita del mattino, quando i lemuri diurni sono attivi."
+- kind: avoid
+  text: "Entrare da soli nella foresta di notte, senza guida."
+faq:
+- q: "Bisogna essere allenati?"
+  a: "No. Si cammina piano, su una pista o un sentiero, per un'ora o due."
+- q: "I bambini possono venire?"
+  a: "Sì, se accettano di camminare al buio e di stare in silenzio."
+sources:
+- name: "Generation Voyage: visitare il parco di Andasibe-Mantadia (in francese)"
+  url: "https://generationvoyage.fr/visiter-parc-national-andasibe-mantadia-faire-voir/"
+- name: "Le Routard: il parco nazionale di Ranomafana (in francese)"
+  url: "https://www.routard.com/guide_voyage_lieu/5844-parc_national_de_ranomafana.htm"
+related:
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/ankarana
+- nature/cameleons

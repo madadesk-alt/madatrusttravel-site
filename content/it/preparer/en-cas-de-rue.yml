@@ -1,0 +1,58 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Cibo di strada"
+title: "Cibo di strada in Madagascar: mofo gasy, koba, sambos e spiedini"
+description: "Gli spuntini di strada da provare in Madagascar, dalla colazione alla sera, e come scegliere un venditore senza rischi per la pancia."
+intro: "Nelle città malgasce si sgranocchia a ogni ora. Al mattino le frittelle di riso escono dagli stampi sul carbone. Il pomeriggio passa un venditore con la sua vetrinetta di frittelle, e la sera gli spiedini sfrigolano agli angoli delle strade. Costa poco, ed è il modo migliore per assaggiare la cucina del paese."
+"facts_title": "L'essenziale"
+facts:
+- label: "Al mattino"
+  value: "Mofo gasy e caffè"
+- label: "Di giorno"
+  value: "Koba, sambos, frittelle di banana"
+- label: "La sera"
+  value: "Spiedini di zebù, i masikita"
+- label: "La regola"
+  value: "Caldo, cotto e preparato davanti a voi"
+sections:
+- heading: "Al mattino: i mofo gasy"
+  paragraphs:
+  - "Il mofo gasy, letteralmente «pane malgascio», è una piccola frittella di farina di riso zuccherata, cotta sul carbone in stampi unti. Alcune venditrici aggiungono latte di cocco. Si mangiano calde con un caffè, sul bordo della strada, prima di cominciare la giornata. Esistono anche versioni salate e piccanti, i mofo sakay."
+- heading: "Di giorno: koba, sambos e frittelle"
+  paragraphs:
+  - "Se incrociate un uomo con una vetrinetta di vetro sulla testa, probabilmente vende koba, sambos o involtini. Il koba è un impasto di riso, arachidi e banana, cotto in una foglia di banano e venduto a fette. I sambos sono i cugini malgasci dei samosa, ripieni di carne o verdure. I mofo akondro, frittelle di banana, completano l'offerta."
+- heading: "La sera: gli spiedini"
+  paragraphs:
+  - "Quando cala la notte, le griglie si accendono agli angoli delle strade. I masikita sono piccoli spiedini di zebù, di solito tre pezzi di carne su uno stecco di legno, grigliati sulla brace e conditi a modo di ciascun venditore. Si mangiano da soli o con un po' di rougail di pomodoro."
+- heading: "Scegliere bene il venditore"
+  bullets:
+  - "Prendete ciò che esce dall'olio o dalla brace sotto i vostri occhi."
+  - "Scegliete un banco affollato: il cibo non ha il tempo di aspettare."
+  - "Evitate ciò che si è raffreddato all'aria, e salse o verdure crude aggiunte dopo la cottura."
+  - "Tenete banconote piccole in ariary: i venditori non sempre hanno il resto."
+  - "Allergia alle arachidi: attenzione al koba e ad alcune salse."
+tips:
+- kind: bonplan
+  text: "I mofo gasy sono più buoni di prima mattina, appena usciti dallo stampo."
+- kind: avoid
+  text: "I succhi fatti in casa e i gelati artigianali venduti sul marciapiede."
+faq:
+- q: "Il cibo di strada è sicuro?"
+  a: "Sì, se è servito bollente e cotto davanti a voi. I problemi vengono soprattutto dai cibi che hanno aspettato, dalle verdure crude e dall'acqua."
+- q: "Cosa mangiare se si è vegetariani?"
+  a: "Mofo gasy, koba, frittelle di banana e sambos di verdure. Chiedete «tsy misy hena», senza carne."
+sources:
+- name: "Alimentarium: la cucina malgascia (in inglese)"
+  url: "https://www.alimentarium.org/en/story/delights-madagascan-cuisine"
+- name: "World Travel Guide: mangiare e bere in Madagascar (in inglese)"
+  url: "https://www.worldtravelguide.net/guides/africa/madagascar/food-and-drink"
+related:
+- preparer/gargotes
+- preparer/eau-nourriture
+- culture/cuisine
+- preparer/boissons
