@@ -9,7 +9,7 @@ hero:
   photo_note: "Настоящее фото скоро: Аллея баобабов"
 
 top:
-  title: "10 впечатлений, которые нельзя пропустить"
+  title: "12 впечатлений, которые нельзя пропустить"
   subtitle: "выбор редакции"
   items:
     - title: "Аллея баобабов"
@@ -32,14 +32,23 @@ top:
       text: "Походы и природные бассейны."
     - title: "Трасса RN7"
       text: "Великая классика, от Таны до Тулеара."
+      page: itineraires/10-jours
     - title: "Изумрудное море"
       page: destinations/diego-suarez
       text: "Бирюзовая лагуна у Диего."
     - title: "Раномафана"
       text: "Дождевой лес и лемуры."
+      page: destinations/ranomafana
     - title: "Рынки Таны"
       text: "Первое знакомство с мадагаскарской жизнью."
 
+      page: preparer/marches
+    - title: "Сплав по Цирибихине"
+      page: destinations/tsiribihina
+      text: "На пироге или барже, с ночёвками в палатке на берегу."
+    - title: "Песчаная коса Нуси-Иранджи"
+      page: destinations/nosy-iranja
+      text: "Два островка, соединённые полосой песка, на лодке с Нуси-Бе."
 regions:
   title: "Направления по регионам"
   all_label: "Все направления"
@@ -242,6 +251,7 @@ discover:
         - { page: culture/messes-chorales, size: 2 }
         - { page: culture/mora-mora, size: 1 }
         - { page: culture/fruits, size: 1 }
+        - { page: culture/riz, size: 1 }
     - title: "Животные и растения"
       text: "Животные и растения, которых больше нигде не увидеть, и где их найти."
       items:
