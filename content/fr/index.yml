@@ -181,11 +181,17 @@ prep:
     - title: "Budget"
       page: preparer/budget
       verified: "[DATE]"
+    - title: "Argent et change"
+      page: preparer/argent
     - title: "Vols et transports"
       page: preparer/transports
     - title: "Sécurité"
       page: preparer/securite
       verified: "[DATE]"
+    - title: "La valise"
+      page: preparer/valise
+    - title: "Eau et nourriture"
+      page: preparer/eau-nourriture
 
 favourites:
   title: "Nos coups de cœur"
