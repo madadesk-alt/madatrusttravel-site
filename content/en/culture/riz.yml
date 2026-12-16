@@ -1,0 +1,56 @@
+template: article
+kicker: "Culture"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Culture"
+name: "Rice"
+title: "Rice in Madagascar: paddy fields, seasons and meals"
+description: "The place of rice in Madagascar: meals, the paddy-field calendar, where to see the finest terraces and how to respect them."
+intro: "In Madagascar, rice is eaten morning, noon and night. Malagasy people eat around 125 kg each per year, one of the highest figures in the world. Paddy fields also shape the finest landscapes of the Highlands, from the brown of turned earth to the bright green of young shoots."
+"facts_title": "Key facts"
+facts:
+- label: "Consumption"
+  value: "About 125 kg per person per year"
+- label: "Transplanting"
+  value: "November to December in the Highlands"
+- label: "Green fields"
+  value: "January to March"
+- label: "Where to see them"
+  value: "Along the RN7, around Tana, at Lake Alaotra"
+sections:
+- heading: "Rice at every meal"
+  paragraphs:
+  - "In the morning, people eat vary sosoa, rice cooked until it's soft and almost liquid. At lunch and dinner, rice sits at the centre of the plate, and everything served with it, meat, fish, greens or beans, is called laoka. The meal often ends with ranon'apango, water boiled in the pot where the rice turned golden."
+  - "At markets you'll also see red rice, vary mena, a local variety."
+- heading: "The paddy-field calendar"
+  photo: img/rizieres-collines
+  paragraphs:
+  - "In the Highlands, seeds are sown in September and October and transplanted in November and December, as the rainy season begins. The fields go from brown to soft green, then deep green. The main-season rice is harvested around April and May."
+  - "When the rains are late, everything slips. Some years at Lake Alaotra, transplanting couldn't begin until January."
+- heading: "Where to see the finest paddy fields"
+  paragraphs:
+  - "Terraced paddies line the RN7 between Antsirabe, Ambositra and Fianarantsoa, and surround Tana as soon as you leave the city. In the east, Lake Alaotra is the country's rice bowl, with a vast plain of paddies around the lake."
+- heading: "Respecting the fields"
+  bullets:
+  - "Walk on the dykes, never in the paddy."
+  - "Ask before photographing people at work."
+  - "For photos, aim for morning or late-afternoon light, from January to March, when everything is green."
+tips:
+- kind: bonplan
+  text: "On the RN7, ask your driver to stop somewhere safe to photograph the terraces, rather than in the middle of a bend."
+- kind: avoid
+  text: "Stepping into a paddy for a photo: you damage the plants and the dyke."
+faq:
+- q: "What is laoka?"
+  a: "Everything served with the rice: meat, fish, greens, beans or sauce."
+sources:
+- name: "Cirad: rice consumption in Madagascar (in French)"
+  url: "https://core.ac.uk/download/224137956.pdf"
+- name: "L'Express de Madagascar: the rice season in the Highlands (in French)"
+  url: "https://www.lexpress.mg/2025/01/secheresse-linquietude-gagne-les.html"
+related:
+- culture/cuisine
+- preparer/boissons
+- destinations/lac-alaotra
+- itineraires/10-jours
