@@ -1,0 +1,56 @@
+template: article
+kicker: "Culture"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Culture"
+name: "Le riz"
+title: "Le riz à Madagascar : rizières, saisons et place à table"
+description: "La place du riz à Madagascar : les repas, le calendrier des rizières, où voir les plus belles terrasses et comment les respecter."
+intro: "À Madagascar, le riz se mange matin, midi et soir. Les Malgaches en consomment environ 125 kg par personne et par an, l'un des chiffres les plus élevés au monde. Les rizières dessinent aussi les plus beaux paysages des Hautes Terres, du brun de la terre retournée au vert vif des jeunes plants."
+"facts_title": "L'essentiel"
+facts:
+- label: "Consommation"
+  value: "Environ 125 kg par personne et par an"
+- label: "Repiquage"
+  value: "Novembre-décembre sur les Hautes Terres"
+- label: "Rizières vertes"
+  value: "De janvier à mars"
+- label: "Où les voir"
+  value: "Le long de la RN7, autour de Tana, au lac Alaotra"
+sections:
+- heading: "Le riz à chaque repas"
+  paragraphs:
+  - "Le matin, on mange le vary sosoa, un riz très cuit et presque liquide. À midi et le soir, le riz occupe le centre de l'assiette, et tout ce qui l'accompagne, viande, poisson, brèdes ou haricots, s'appelle le laoka. Le repas se termine souvent avec le ranon'apango, l'eau bouillie dans la marmite où le riz a doré."
+  - "Sur les marchés, vous verrez aussi du riz rouge, le vary mena, une variété locale."
+- heading: "Le calendrier des rizières"
+  photo: img/rizieres-collines
+  paragraphs:
+  - "Sur les Hautes Terres, les semis se font en septembre-octobre et le repiquage en novembre-décembre, au début de la saison des pluies. Les rizières passent du brun au vert tendre, puis au vert profond. Le riz de la grande saison se récolte vers avril-mai."
+  - "Quand les pluies tardent, tout glisse. Certaines années, au lac Alaotra, le repiquage n'a pu commencer qu'en janvier."
+- heading: "Où voir les plus belles rizières"
+  paragraphs:
+  - "Les rizières en terrasses accompagnent la RN7 entre Antsirabe, Ambositra et Fianarantsoa, et entourent Tana dès la sortie de la ville. À l'est, le lac Alaotra est le grenier à riz du pays, avec une immense plaine de rizières autour du lac."
+- heading: "Respecter les rizières"
+  bullets:
+  - "Marchez sur les diguettes, jamais dans la rizière."
+  - "Demandez avant de photographier les gens au travail."
+  - "Pour les photos, visez la lumière du matin ou de fin d'après-midi, de janvier à mars, quand tout est vert."
+tips:
+- kind: bonplan
+  text: "Sur la RN7, demandez à votre chauffeur de s'arrêter sur un bas-côté sûr pour photographier les terrasses, plutôt qu'au milieu d'un virage."
+- kind: avoid
+  text: "Entrer dans une rizière pour une photo : vous abîmez les plants et la diguette."
+faq:
+- q: "Qu'est-ce que le laoka ?"
+  a: "C'est tout ce qui accompagne le riz : viande, poisson, brèdes, haricots ou sauce."
+sources:
+- name: "Cirad : la consommation de riz à Madagascar"
+  url: "https://core.ac.uk/download/224137956.pdf"
+- name: "L'Express de Madagascar : la saison du riz sur les Hautes Terres"
+  url: "https://www.lexpress.mg/2025/01/secheresse-linquietude-gagne-les.html"
+related:
+- culture/cuisine
+- preparer/boissons
+- destinations/lac-alaotra
+- itineraires/10-jours
