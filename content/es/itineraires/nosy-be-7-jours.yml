@@ -1,0 +1,67 @@
+template: itinerary
+name: "Nosy Be y sus islas en 7 días"
+title: "Nosy Be en 7 días: Lokobe, Nosy Komba, Tanikely, Iranja y Sakatia | MadaTrust"
+description: "Un itinerario de 7 días por Nosy Be y las islas vecinas: monte Passot, Lokobe, Nosy Komba y Tanikely, Nosy Iranja y Nosy Sakatia."
+kicker: "Itinerario · 7 días"
+photo: destinations/nosy-be
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerarios"
+  page: itineraires
+intro: "Nosy Be se presta a una semana sin largas carreteras. Se duerme en el mismo sitio, en la costa oeste, y cada día un barco o un tuk-tuk lleva a una isla, un bosque o un arrecife. Este itinerario alterna días en el mar y días tranquilos, para dejar tiempo a la playa."
+"quote_title": "Este itinerario al mejor precio"
+facts:
+- label: "Duración"
+  value: "7 días, 6 noches en la isla"
+- label: "Mejor época"
+  value: "De mayo a octubre, estación seca"
+- label: "Ritmo"
+  value: "Tranquilo, una salida al día"
+- label: "Transporte"
+  value: "Vuelo desde Tana, luego barcos y tuk-tuks"
+days:
+- days: '1'
+  title: "Llegada y puesta de sol en el monte Passot"
+  page: destinations/nosy-be
+  text: "Vuelo desde Tana, unas 1 h 45, hasta el aeropuerto de Fascene. Instalación en la costa oeste, hacia Ambatoloaka. Al final de la tarde, subida al monte Passot, el punto más alto de la isla, para la puesta de sol sobre los lagos de cráter."
+  night: "Nosy Be"
+- days: '2'
+  title: "El bosque de Lokobe"
+  page: destinations/lokobe
+  text: "Carretera hasta el pueblo de Ambatozavavy y piragua a lo largo del manglar hasta Ampasipohy. Caminata guiada por el último bosque primario de la isla, en busca de lémures negros y camaleones. Comida en el pueblo. Salga temprano: el bosque está más vivo por la mañana."
+  night: "Nosy Be"
+- days: '3'
+  title: "Nosy Tanikely y Nosy Komba"
+  page: destinations/nosy-tanikely
+  text: "Un día en barco que combina las dos islas. Por la mañana, esnórquel en el arrecife de Tanikely con las tortugas y subida al faro. Por la tarde, el pueblo de Ampangorinana en Nosy Komba, sus bordados y sus lémures negros."
+  night: "Nosy Be"
+- days: '4'
+  title: "Día libre"
+  page: destinations/nosy-be
+  text: "Un día sin barco: playa, buceo con un centro de la costa oeste, o vuelta a la isla en scooter o en taxi, pasando por Hell-Ville y su mercado."
+  night: "Nosy Be"
+- days: '5'
+  title: "Nosy Iranja y su banco de arena"
+  page: destinations/nosy-iranja
+  text: "Lancha rápida de 1 h a 1 h 30. Paseo por el banco de arena que une los dos islotes con la marea baja, luego el pueblo de pescadores y el viejo faro. Si puede, elija un día en que la marea baja caiga a mediodía."
+  night: "Nosy Be"
+- days: '6'
+  title: "Nosy Sakatia y sus tortugas"
+  page: destinations/nosy-sakatia
+  text: "Corta travesía desde la costa oeste, de cinco a quince minutos. Esnórquel en la bahía de Ambohibe, donde las tortugas verdes pastan en las praderas marinas, y paseo a pie entre playas y pueblos."
+  night: "Nosy Be"
+- days: '7'
+  title: "Salida"
+  page: destinations/nosy-be
+  text: "Último baño por la mañana y camino al aeropuerto. Deje margen: los horarios de los vuelos internos cambian a veces."
+tips:
+- kind: bonplan
+  text: "Para las excursiones, júntese con otros viajeros: el precio del barco se comparte. Pregunte qué incluye antes de pagar."
+- kind: avoid
+  text: "Salir sin chalecos salvavidas, en un barco sobrecargado o con mar fuerte. El mar suele picarse por la tarde: salga por la mañana."
+related:
+- destinations/nosy-be
+- destinations/lokobe
+- destinations/nosy-iranja
+- preparer/bateaux-traversees
