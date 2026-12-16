@@ -1,0 +1,57 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Bebidas locales"
+title: "Qué beber en Madagascar: THB, bonbon anglais, agua de arroz y ron"
+description: "Las bebidas que probar en Madagascar y las que evitar: cerveza THB, limonada bonbon anglais, agua de arroz, zumos, café, ron y alcoholes caseros."
+intro: "En Madagascar se bebe agua de arroz en la mesa, una THB bien fría por la noche y un café dulce por la mañana. Los zumos de fruta son deliciosos, pero piden algo de prudencia. El ron va de la botella cuidada al alcohol destilado en la aldea. Esto es lo que encontrará, y lo que puede beber sin miedo."
+"facts_title": "Lo esencial"
+facts:
+- label: "La cerveza"
+  value: "La THB, en botellas de 33 o 65 cl"
+- label: "Sin alcohol"
+  value: "Bonbon anglais, zumos, agua de arroz"
+- label: "El agua"
+  value: "Embotellada y precintada, nunca del grifo"
+- label: "Evitar"
+  value: "El alcohol casero vendido sin etiqueta"
+sections:
+- heading: "La THB, la cerveza de todo el país"
+  paragraphs:
+  - "La Three Horses Beer, que todos llaman THB, nació a finales de los años cincuenta en las Brasseries Star. Es una rubia ligera, servida muy fría tanto en los puestos de comida como en los hoteles. Los malgaches suelen pedir la botella grande de 65 cl, más barata por litro. Se producen unos 100 millones de botellas al año, y casi todas se beben en la isla."
+  - "La misma cervecera fabrica el bonbon anglais, una limonada muy dulce con sabor a caramelo. O encanta o empalaga, pero hay que probarla una vez."
+- heading: "El ranon'apango, el agua de arroz"
+  paragraphs:
+  - "En el fondo de la olla, el arroz se pega y se dora. Se vierte agua y se deja hervir: es el ranon'apango, servido tibio al final de la comida en las casas y en muchos hotely. Tiene un ligero sabor a arroz tostado. Como el agua ha hervido, se puede beber sin miedo si sale directamente de la olla."
+- heading: "Zumos, café y té"
+  paragraphs:
+  - "Los zumos frescos de guanábana, mango o maracuyá son un placer. El riesgo está en el agua que se les añade y en el hielo. Pida el zumo sin agua ni hielo, o tómelo en un hotel que use agua filtrada."
+  - "El café, el kafe gasy, se toma dulce y muy caliente, desde temprano en los hotely. Servido hirviendo, no da problemas."
+- heading: "Ron, toaka gasy y vinos de caña"
+  paragraphs:
+  - "El ron arreglado, macerado con frutas o especias, se encuentra en todas partes y tiene su propia guía en este sitio. El alcohol tradicional se llama toaka gasy, el ron malgache. Se destila de la caña de azúcar, a menudo en las aldeas, y se bebe en las fiestas, las circuncisiones o el famadihana. En la costa este también se hace el betsabetsa, un vino de caña fermentado, y en otras zonas el trembo, un vino de palma."
+  - "La venta libre del toaka gasy sigue prohibida, aunque empiezan a verse versiones certificadas en las ferias. Si se lo ofrecen en una fiesta, un pequeño sorbo basta para honrar a sus anfitriones. No compre botellas sin etiqueta al borde de la carretera: no se sabe cómo ni con qué se hizo ese alcohol."
+tips:
+- kind: bonplan
+  text: "En la mesa, pida ranon'apango en lugar de un refresco: ha hervido y acompaña bien el arroz."
+- kind: avoid
+  text: "El hielo y los zumos alargados con agua del grifo, sobre todo en la carretera."
+faq:
+- q: "¿Se puede beber el agua del grifo?"
+  a: "No, ni siquiera en Tana. Beba agua embotellada y precintada, o ranon'apango, que ha hervido."
+- q: "¿Es fuerte la THB?"
+  a: "No, es una rubia ligera. Existe también una versión más fuerte, la THB Special, de 6,2 %."
+sources:
+- name: "L'Express de Madagascar: la producción de cerveza THB (en francés)"
+  url: "https://www.lexpress.mg/2025/10/production-de-biere-madagascar-distance.html"
+- name: "Ethnobiology Letters: las bebidas alcohólicas tradicionales malgaches (en inglés)"
+  url: "https://ojs.ethnobiology.org/index.php/ebl/article/download/1874/1006?inline=1"
+related:
+- preparer/eau-nourriture
+- preparer/rhum-arrange
+- preparer/gargotes
+- culture/fruits
