@@ -1,0 +1,60 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "夜间徒步"
+title: "马达加斯加夜间徒步：在哪里看鼠狐猴和变色龙"
+description: "在马达加斯加哪里可以参加夜间观察，能看到什么，国家公园的规定，以及需要带什么。"
+intro: "太阳落山后，马达加斯加的森林换了一副模样。变色龙在枝头睡觉，比白天更容易找到；鼠狐猴是世界上最小的灵长类之一，此时出来觅食。夜间徒步一般一两个小时，由向导带领，戴着头灯走。"
+"facts_title": "要点"
+facts:
+- label: "时长"
+  value: "天黑时出发，1至2小时"
+- label: "向导"
+  value: "必须"
+- label: "地点"
+  value: "公园边缘或附近的保护区"
+- label: "装备"
+  value: "头灯、长裤、包头鞋"
+sections:
+- heading: "夜里能看到什么"
+  paragraphs:
+  - "变色龙一动不动地睡着，在灯光下颜色发白，常常就在眼睛的高度。鼠狐猴只比老鼠大一点，在枝间飞快穿梭，眼睛在光束里闪闪发亮。不同的森林里，还能遇到青蛙、壁虎和白天注意不到的昆虫。"
+- heading: "国家公园的规定"
+  paragraphs:
+  - "安达西贝-曼塔迪亚国家公园内不允许夜间徒步，活动在公园边缘进行。在拉努马法纳，向导也是在公园边界一带组织夜间观察。无论在哪里，都必须有当地向导陪同。"
+- heading: "去哪里夜游"
+  bullets:
+  - "安达西贝：公园边缘，看变色龙、青蛙和鼠狐猴。"
+  - "拉努马法纳：公园边界一带，看鼠狐猴和熟睡的变色龙。"
+  - "北部的安卡拉纳：另一片可以寻找鼠狐猴的森林。"
+- heading: "做好准备"
+  bullets:
+  - "一盏头灯，外加备用电池。"
+  - "长裤、包头鞋和驱蚊液：蚊子也会出来。"
+  - "不要触碰动物，也不要一直用灯照着它们。"
+  - "不要近距离开闪光灯，拍照方法可以问向导。"
+  - "下午就在公园向导处或酒店预约。"
+tips:
+- kind: bonplan
+  text: "抵达当晚就去夜游：第二天早上日行性狐猴活跃时，您已经在当地了。"
+- kind: avoid
+  text: "夜里没有向导独自进入森林。"
+faq:
+- q: "需要体力好吗？"
+  a: "不需要。沿着土路或小径慢慢走一两个小时。"
+- q: "孩子能参加吗？"
+  a: "可以，只要他们愿意在黑暗中走路并保持安静。"
+sources:
+- name: "Generation Voyage：游览安达西贝-曼塔迪亚公园（法语）"
+  url: "https://generationvoyage.fr/visiter-parc-national-andasibe-mantadia-faire-voir/"
+- name: "Le Routard：拉努马法纳国家公园（法语）"
+  url: "https://www.routard.com/guide_voyage_lieu/5844-parc_national_de_ranomafana.htm"
+related:
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/ankarana
+- nature/cameleons
