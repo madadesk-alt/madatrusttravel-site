@@ -1,0 +1,67 @@
+template: itinerary
+name: "Nosy Be und seine Inseln in 7 Tagen"
+title: "Nosy Be in 7 Tagen: Lokobe, Nosy Komba, Tanikely, Iranja und Sakatia | MadaTrust"
+description: "Eine 7-Tage-Route auf Nosy Be und den Nachbarinseln: Mont Passot, Lokobe, Nosy Komba und Tanikely, Nosy Iranja und Nosy Sakatia."
+kicker: "Reiseroute · 7 Tage"
+photo: destinations/nosy-be
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Nosy Be eignet sich für eine Woche ohne lange Fahrten. Sie wohnen an einem Ort an der Westküste, und jeden Tag bringt Sie ein Boot oder ein Tuk-Tuk zu einer Insel, einem Wald oder einem Riff. Die Route wechselt zwischen Tagen auf dem Meer und ruhigen Tagen, damit Zeit für den Strand bleibt."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "7 Tage, 6 Nächte auf der Insel"
+- label: "Beste Reisezeit"
+  value: "Mai bis Oktober, Trockenzeit"
+- label: "Tempo"
+  value: "Gemächlich, ein Ausflug pro Tag"
+- label: "Verkehrsmittel"
+  value: "Flug ab Tana, dann Boote und Tuk-Tuks"
+days:
+- days: '1'
+  title: "Ankunft und Sonnenuntergang am Mont Passot"
+  page: destinations/nosy-be
+  text: "Flug ab Tana, etwa 1 Std. 45, zum Flughafen Fascene. Unterkunft an der Westküste, Richtung Ambatoloaka. Am späten Nachmittag hinauf zum Mont Passot, dem höchsten Punkt der Insel, zum Sonnenuntergang über den Kraterseen."
+  night: "Nosy Be"
+- days: '2'
+  title: "Der Wald von Lokobe"
+  page: destinations/lokobe
+  text: "Fahrt bis zum Dorf Ambatozavavy, dann mit der Piroge an den Mangroven entlang nach Ampasipohy. Geführte Wanderung im letzten Primärwald der Insel, auf der Suche nach Mohrenmakis und Chamäleons. Mittagessen im Dorf. Brechen Sie früh auf: Morgens ist im Wald mehr los."
+  night: "Nosy Be"
+- days: '3'
+  title: "Nosy Tanikely und Nosy Komba"
+  page: destinations/nosy-tanikely
+  text: "Ein Bootstag, der beide Inseln verbindet. Vormittags Schnorcheln am Riff von Tanikely mit den Schildkröten, dann hinauf zum Leuchtturm. Nachmittags das Dorf Ampangorinana auf Nosy Komba mit seinen Stickereien und Mohrenmakis."
+  night: "Nosy Be"
+- days: '4'
+  title: "Freier Tag"
+  page: destinations/nosy-be
+  text: "Ein Tag ohne Boot: Strand, Tauchen mit einer Basis an der Westküste oder eine Inselrundfahrt mit Roller oder Taxi, mit Halt in Hell-Ville und seinem Markt."
+  night: "Nosy Be"
+- days: '5'
+  title: "Nosy Iranja und die Sandbank"
+  page: destinations/nosy-iranja
+  text: "Schnellboot, etwa 1 bis 1,5 Stunden. Spaziergang über die Sandbank, die bei Ebbe die beiden Inselchen verbindet, dann das Fischerdorf und der alte Leuchtturm. Wählen Sie möglichst einen Tag, an dem die Ebbe um die Mittagszeit fällt."
+  night: "Nosy Be"
+- days: '6'
+  title: "Nosy Sakatia und ihre Schildkröten"
+  page: destinations/nosy-sakatia
+  text: "Kurze Überfahrt von der Westküste, fünf bis fünfzehn Minuten. Schnorcheln in der Bucht von Ambohibe, wo Suppenschildkröten im Seegras weiden, danach ein Spaziergang zwischen Stränden und Dörfern."
+  night: "Nosy Be"
+- days: '7'
+  title: "Abreise"
+  page: destinations/nosy-be
+  text: "Ein letztes Bad am Morgen, dann zum Flughafen. Planen Sie Puffer ein: Inlandsflüge ändern manchmal ihre Zeiten."
+tips:
+- kind: bonplan
+  text: "Tun Sie sich für Ausflüge mit anderen Reisenden zusammen: Die Kosten für das Boot werden geteilt. Klären Sie vor dem Bezahlen, was enthalten ist."
+- kind: avoid
+  text: "Ohne Schwimmwesten, in einem überladenen Boot oder bei rauer See fahren. Das Meer frischt oft nachmittags auf: Fahren Sie morgens."
+related:
+- destinations/nosy-be
+- destinations/lokobe
+- destinations/nosy-iranja
+- preparer/bateaux-traversees
