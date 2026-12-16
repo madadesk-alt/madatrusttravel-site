@@ -1,0 +1,62 @@
+template: itinerary
+name: "Sainte-Marie und Île aux Nattes in 6 Tagen"
+title: "Sainte-Marie in 6 Tagen: Wale, Île aux Nattes und Naturpool | MadaTrust"
+description: "Eine 6-tägige Route auf Sainte-Marie: Buckelwale in der Saison, Ambodifotatra und der Piratenfriedhof, der Naturpool von Ambodiatafana und zwei Nächte auf der Île aux Nattes."
+kicker: "Reiseroute · 6 Tage"
+photo: destinations/sainte-marie
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Sainte-Marie ist eine lange, schmale Insel vor der Ostküste, auf der man mit Tuk-Tuk, Roller oder Fahrrad unterwegs ist. Sechs Tage reichen, um Norden und Süden ohne Eile zu sehen und mit zwei Nächten auf der autofreien Île aux Nattes abzuschließen. Von Juli bis September kommt eine Bootsfahrt zu den Buckelwalen dazu."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "6 Tage, 5 Nächte"
+- label: "Beste Zeit"
+  value: "Juli bis September für Wale; Oktober bis Februar zum Baden im Norden"
+- label: "Tempo"
+  value: "Entspannt, ein Ausflug pro Tag"
+- label: "Verkehrsmittel"
+  value: "Flug ab Tana, dann Tuk-Tuk, Roller und Piroge"
+days:
+- days: '1'
+  title: "Ankunft auf der Insel"
+  page: destinations/sainte-marie
+  text: "Flug ab Tana, etwa eine Stunde. Einchecken in einem Hotel an der Westküste, zwischen Flughafen und Ambodifotatra. Den Tag am Strand ausklingen lassen."
+  night: "Sainte-Marie"
+- days: '2'
+  title: "Ambodifotatra und der Piratenfriedhof"
+  page: destinations/sainte-marie
+  text: "Vormittags Markt und Hafen von Ambodifotatra, dem Hauptort, und seine alte Kirche. Dann der nahe Piratenfriedhof, Erinnerung an die Zeit, als die Insel ein Versteck war. Nachmittags zurück an den Strand."
+  night: "Sainte-Marie"
+- days: '3'
+  title: "Wale oder freier Tag"
+  page: destinations/sainte-marie
+  text: "Von Juli bis September eine Bootsfahrt zu den Buckelwalen mit einem Anbieter, der die Annäherungsabstände einhält. Außerhalb der Saison ein freier Tag: Schnorcheln, Roller oder Fahrrad entlang der Küste."
+  night: "Sainte-Marie"
+- days: '4'
+  title: "Der Norden und der Naturpool"
+  page: destinations/sainte-marie
+  text: "Fahrt nach Norden zum Naturpool von Ambodiatafana, Felsbecken an der Nordostküste. Der Ort ist heilig: Guide Pflicht, Fady beachten. Von Juni bis September ist das Meer dort zu rau zum Baden."
+  night: "Sainte-Marie"
+- days: '5'
+  title: "Überfahrt zur Île aux Nattes"
+  page: destinations/ile-aux-nattes
+  text: "Taxi oder Tuk-Tuk bis zur Südspitze nahe dem Flughafen, dann fünf bis zehn Minuten mit der Piroge. Nachmittags auf dem Pfad, der fast um die ganze Insel führt, vorbei an Stränden und Dörfern. Abends sind die Tagesgäste weg."
+  night: "Île aux Nattes"
+- days: '6'
+  title: "Lagune und Abreise"
+  page: destinations/ile-aux-nattes
+  text: "Morgens Baden und Schnorcheln in der Lagune, dann Piroge und die kurze Fahrt zum Flughafen. Planen Sie Puffer ein: Inlandsflüge ändern manchmal ihre Zeiten."
+tips:
+- kind: bonplan
+  text: "Buchen Sie in der Hochsaison die Walbeobachtung gleich nach der Ankunft: Die guten Anbieter sind schnell voll."
+- kind: avoid
+  text: "In eine überladene Piroge steigen oder nachts bei rauem Kanal zur Île aux Nattes übersetzen."
+related:
+- destinations/sainte-marie
+- destinations/ile-aux-nattes
+- nature/baleines
+- preparer/vols-interieurs

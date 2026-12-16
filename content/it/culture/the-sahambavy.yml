@@ -1,0 +1,53 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "Il tè di Sahambavy"
+title: "Sahambavy, l'unica piantagione di tè del Madagascar"
+description: "Vicino a Fianarantsoa, Sahambavy è l'unica piantagione di tè dell'isola. Che cosa si vede, la visita alla fabbrica e la degustazione, e come arrivarci in auto o in treno."
+intro: "Una ventina di chilometri a est di Fianarantsoa, le colline si coprono di piante di tè tagliate a siepe, di un verde vivissimo. È Sahambavy, «il campo delle donne», l'unica piantagione di tè del Madagascar. Ci si passa mezza giornata, tra i campi, la fabbrica e la degustazione."
+"facts_title": "L'essenziale"
+facts:
+- label: "Dove"
+  value: "Circa 20 km a est di Fianarantsoa"
+- label: "Fondata"
+  value: "Nel 1969"
+- label: "Superficie"
+  value: "Diverse centinaia di ettari"
+- label: "La visita"
+  value: "Campi, fabbrica, degustazione"
+sections:
+- heading: "Una piantagione unica"
+  paragraphs:
+  - "La piantagione è nata a partire dal 1969 con talee di tè arrivate dal Kenya. Si estende su diverse centinaia di ettari, una parte coltivata dai contadini del villaggio. I malgasci bevono poco tè, quindi una piccola parte della produzione basta per il paese. Il resto viene esportato."
+- heading: "La visita"
+  paragraphs:
+  - "Si comincia dai campi, dove si vede la raccolta delle foglie giovani. Poi si passa alla fabbrica, dove le foglie vengono appassite, arrotolate, fermentate ed essiccate. La visita finisce con una degustazione: tè nero corposo e versioni aromatizzate alla vaniglia o allo zenzero. Si può comprare sul posto."
+- heading: "Come arrivarci"
+  bullets:
+  - "In auto: circa 40 km da Fianarantsoa, perché la strada fa un giro largo."
+  - "In treno: Sahambavy è una stazione della linea Fianarantsoa-Costa Est, quindi può essere una tappa verso Manakara."
+  - "Il lago di Sahambavy, lì accanto, si presta a una pausa."
+  - "Calcolate mezza giornata e controllate gli orari di visita prima di partire."
+tips:
+- kind: bonplan
+  text: "Abbinate la piantagione a una giornata dei vini intorno a Fianarantsoa: sono nella stessa zona."
+- kind: avoid
+  text: "Arrivare all'ora di pranzo senza aver controllato gli orari della fabbrica."
+faq:
+- q: "Il tè di Sahambavy si trova in città?"
+  a: "Si trova nei negozi di Tana e di Fianarantsoa, ma la scelta è più ampia alla piantagione."
+- q: "Ci si può andare in treno?"
+  a: "Sì, Sahambavy è sulla linea Fianarantsoa-Costa Est. Gli orari del treno sono irregolari: controllateli il giorno prima."
+sources:
+- name: "Le Routard: le piantagioni di tè di Sahambavy (in francese)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"
+- name: "Rough Guides: il Madagascar centrale (in inglese)"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/central-madagascar/peoples-highlands-vazimba-merina-betsileo/"
+related:
+- destinations/fianarantsoa
+- preparer/train-fce
+- culture/vin
+- preparer/boissons

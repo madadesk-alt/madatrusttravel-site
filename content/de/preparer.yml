@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Hundertzwei Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertfünf Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -90,6 +90,9 @@ items:
 - name: "Telefon und Internet"
   page: preparer/telephone-internet
   text: "SIM-Karte, eSIM, Netzabdeckung und WLAN vor Ort."
+- name: "Apps und Offline-Karten"
+  page: preparer/applis-cartes
+  text: "Offline-Karten, Madagassisch ohne Netz und Tierbestimmung: was man vor der Reise installiert."
 - name: "Trinkgeld und Handeln"
   page: preparer/pourboires-marchandage
   text: "Wie viel geben und wann auf dem Markt verhandeln."
@@ -243,6 +246,9 @@ items:
 - name: "Nationalparks: Gebühren und Regeln"
   page: preparer/parcs-nationaux-tarifs
   text: "Eintrittspreise, Pflichtguide, Bezahlung und die wichtigsten Regeln."
+- name: "UNESCO-Stätten"
+  page: preparer/sites-unesco
+  text: "Tsingy, Ambohimanga und die Regenwälder von Atsinanana: die drei Stätten und wie man sie besucht."
 - name: "Privatreservate und Farmen"
   page: preparer/reserves-privees
   text: "Was man sieht und wie man ein tierfreundliches Reservat wählt."
@@ -291,6 +297,9 @@ items:
 - name: "Unterwegs in Tana"
   page: preparer/se-deplacer-tana
   text: "Taxis, Apps, Taxi-be und Stadtbahn: unterwegs, ohne übers Ohr gehauen zu werden."
+- name: "Pousse-Pousse und Tuk-Tuks"
+  page: preparer/pousse-pousse-tuk-tuk
+  text: "Pousse-Pousse, Fahrradrikscha und Tuk-Tuk: wo man sie findet, was man zahlt und wie man es richtig macht."
 - name: "Als Frau reisen"
   page: preparer/voyager-en-tant-que-femme
   text: "Sicherheit, Kleidung und gute Gewohnheiten für reisende Frauen."

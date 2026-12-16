@@ -1,0 +1,58 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Tenrec"
+title: "I tenrec del Madagascar: né ricci né toporagni"
+description: "Che cosa sono i tenrec, piccoli mammiferi che vivono quasi solo in Madagascar, come il tenrec striato comunica con gli aculei e dove incontrarne uno."
+intro: "Li si scambia per ricci, toporagni o talpe. I tenrec non sono niente di tutto questo. Formano una famiglia a sé, quasi esclusiva del Madagascar, e i loro parenti più stretti, per quanto lontani, sono gli elefanti e gli oritteropi. Alcuni hanno aculei, altri un pelo morbido, e uno fa rumore con la schiena."
+"facts_title": "L'essenziale"
+facts:
+- label: "Famiglia"
+  value: "Tenrecidae, quasi tutta in Madagascar"
+- label: "Specie"
+  value: "Una trentina sull'isola"
+- label: "Il più curioso"
+  value: "Il tenrec striato, che «parla» con gli aculei"
+- label: "Quando vederli"
+  value: "Stagione calda e umida, spesso al crepuscolo"
+sections:
+- heading: "Una famiglia che non esiste altrove"
+  paragraphs:
+  - "La maggior parte dei tenrec è endemica: vive in natura solo in Madagascar. Le specie si somigliano poco. I tenrec riccio hanno il dorso coperto di aculei e si arrotolano a palla, ma sono solo lontani parenti dei ricci europei. Altri somigliano a toporagni o talpe, e qualcuno vive vicino all'acqua."
+  - "Appartengono allo stesso grande gruppo di mammiferi africani di elefanti, oritteropi e lamantini. Arrivati sull'isola decine di milioni di anni fa, si sono diversificati occupando i ruoli che altrove spettano a ricci e toporagni."
+- heading: "Il tenrec striato e la sua schiena che canta"
+  paragraphs:
+  - "Il tenrec striato di pianura è nero con strisce gialle e irto di aculei. Vive nelle foreste umide dell'est e del nord, in piccoli gruppi familiari che condividono una tana, e scava nel terreno in cerca di lombrichi."
+  - "Sul dorso, alcuni aculei speciali formano un organo che l'animale sfrega per produrre un crepitio acuto. È l'unico mammifero noto che comunica in questo modo, come i grilli. I piccoli lo usano per restare vicini alla madre quando il gruppo si sposta."
+- heading: "Il più grande: il trandraka"
+  paragraphs:
+  - "Il tenrec comune, senza coda, è il più grande della famiglia. Passa la stagione fresca e secca in letargo in una tana e riemerge con le piogge. In diverse regioni viene cacciato per la carne, e potreste vederlo in vendita in qualche mercato di campagna."
+- heading: "Dove incontrarne uno"
+  bullets:
+  - "Durante un'uscita al crepuscolo o di notte, ai margini delle foreste umide, per esempio ad Andasibe o Ranomafana."
+  - "Soprattutto nella stagione calda e umida, quando sono attivi."
+  - "Con una guida che conosce le tane e i punti dove cercano cibo."
+  - "Non prendeteli in mano: gli aculei si staccano e gli animali si stressano facilmente."
+tips:
+- kind: bonplan
+  text: "Chiedete alla guida dell'uscita notturna se conosce una tana di tenrec striati: nella stagione delle piogge le probabilità sono buone."
+- kind: avoid
+  text: "Comprare o mangiare tenrec: la caccia pesa su diverse specie."
+faq:
+- q: "I tenrec sono ricci?"
+  a: "No. Alcuni ci somigliano molto, ma appartengono a un altro ramo dei mammiferi, più vicino agli elefanti che ai ricci."
+- q: "Si possono vedere di giorno?"
+  a: "A volte, soprattutto il tenrec striato, attivo anche di giorno. Il crepuscolo e la notte restano comunque i momenti migliori."
+sources:
+- name: "Natural History Museum: lo strano mondo dei tenrec (in inglese)"
+  url: "https://www.nhm.ac.uk/discover/the-weird-world-of-tenrecs.html"
+- name: "Animal Diversity Web: il tenrec striato di pianura (in inglese)"
+  url: "https://animaldiversity.org/accounts/Hemicentetes_semispinosus/"
+related:
+- nature/lemuriens
+- nature/fossa
+- preparer/balades-de-nuit
+- destinations/andasibe

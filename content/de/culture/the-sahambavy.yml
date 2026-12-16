@@ -1,0 +1,53 @@
+template: article
+kicker: "Kultur"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Kultur"
+name: "Tee aus Sahambavy"
+title: "Sahambavy, die einzige Teeplantage Madagaskars"
+description: "Bei Fianarantsoa liegt Sahambavy, die einzige Teeplantage der Insel. Was man dort sieht, Fabrikbesuch und Verkostung, und wie man mit Auto oder Zug hinkommt."
+intro: "Rund zwanzig Kilometer östlich von Fianarantsoa sind die Hügel mit Teesträuchern bedeckt, zu Hecken geschnitten und leuchtend grün. Das ist Sahambavy, „das Feld der Frauen“, die einzige Teeplantage Madagaskars. Man verbringt dort einen halben Tag zwischen Feldern, Fabrik und Verkostung."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Wo"
+  value: "Rund 20 km östlich von Fianarantsoa"
+- label: "Gegründet"
+  value: '1969'
+- label: "Fläche"
+  value: "Mehrere hundert Hektar"
+- label: "Der Besuch"
+  value: "Felder, Fabrik, Verkostung"
+sections:
+- heading: "Eine einzigartige Plantage"
+  paragraphs:
+  - "Die Plantage entstand ab 1969 mit Teestecklingen aus Kenia. Sie erstreckt sich über mehrere hundert Hektar, ein Teil davon wird von Bauern aus dem Dorf bewirtschaftet. Madagassen trinken wenig Tee, deshalb reicht ein kleiner Teil der Ernte für das Land. Der Rest geht in den Export."
+- heading: "Der Besuch"
+  paragraphs:
+  - "Man beginnt auf den Feldern, wo die jungen Blätter gepflückt werden. Dann geht es in die Fabrik, wo die Blätter welken, gerollt, fermentiert und getrocknet werden. Am Ende steht eine Verkostung: kräftiger Schwarztee und Varianten mit Vanille oder Ingwer. Man kann vor Ort kaufen."
+- heading: "Anreise"
+  bullets:
+  - "Mit dem Auto: rund 40 km ab Fianarantsoa, weil die Straße einen Umweg macht."
+  - "Mit dem Zug: Sahambavy ist ein Bahnhof der Strecke Fianarantsoa-Ostküste und damit ein möglicher Halt auf dem Weg nach Manakara."
+  - "Der See von Sahambavy gleich nebenan lädt zu einer Pause ein."
+  - "Planen Sie einen halben Tag ein und prüfen Sie vorher die Besuchszeiten."
+tips:
+- kind: bonplan
+  text: "Verbinden Sie die Plantage mit einem Weintag rund um Fianarantsoa: Beides liegt in derselben Gegend."
+- kind: avoid
+  text: "Zur Mittagszeit ankommen, ohne die Öffnungszeiten der Fabrik geprüft zu haben."
+faq:
+- q: "Gibt es den Tee aus Sahambavy auch in der Stadt?"
+  a: "Man findet ihn in Läden in Tana und Fianarantsoa, die Auswahl ist auf der Plantage aber größer."
+- q: "Kann man mit dem Zug hin?"
+  a: "Ja, Sahambavy liegt an der Strecke Fianarantsoa-Ostküste. Die Fahrzeiten sind unregelmäßig: Prüfen Sie sie am Vortag."
+sources:
+- name: "Le Routard: die Teeplantagen von Sahambavy (auf Französisch)"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/sahambavy"
+- name: "Rough Guides: Zentralmadagaskar (auf Englisch)"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/central-madagascar/peoples-highlands-vazimba-merina-betsileo/"
+related:
+- destinations/fianarantsoa
+- preparer/train-fce
+- culture/vin
+- preparer/boissons

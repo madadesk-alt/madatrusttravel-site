@@ -1,0 +1,57 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Sifakas"
+title: "Die Sifakas Madagaskars: die tanzenden Lemuren"
+description: "Sifakas überqueren den Boden in seitlichen Sprüngen. Die Arten, wo man den Larvensifaka und die anderen sieht, und warum alle vom Aussterben bedroht sind."
+intro: "Am Boden richtet sich der Larvensifaka auf, hebt die Arme und hüpft in großen seitlichen Sätzen voran. Es sieht aus, als würde er tanzen. In den Bäumen springt dasselbe Tier mehrere Meter von Stamm zu Stamm. Sifakas sind Vettern des Indri, und die eine oder andere Art lebt in fast jedem Teil der Insel."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Familie"
+  value: "Indriidae, wie der Indri"
+- label: "Arten"
+  value: "Neun, alle vom Aussterben bedroht"
+- label: "Am leichtesten zu sehen"
+  value: "Der Larvensifaka im Süden"
+- label: "Größe"
+  value: "Etwa 45 cm, der Schwanz länger als der Körper"
+sections:
+- heading: "Springer, die am Boden tanzen"
+  paragraphs:
+  - "Sifakas verbringen ihr Leben in den Bäumen, senkrecht festgeklammert, und springen mit kräftigen Beinstößen von Stamm zu Stamm. Müssen sie offenes Gelände überqueren, kommen sie herunter und hüpfen aufrecht seitwärts, die Arme zum Ausbalancieren erhoben. Daher ihr Spitzname tanzende Lemuren."
+  - "Der Name Sifaka soll von ihrem Warnruf stammen, einer Art „schi-fak“, die man hört, wenn ein Greifvogel vorbeifliegt."
+- heading: "Der Larvensifaka"
+  photo: destinations/berenty
+  paragraphs:
+  - "Weiß mit brauner Kappe, lebt er in den Trocken- und Dornwäldern des Südens und Südwestens. Erwachsene messen 42 bis 45 cm, dazu 56 bis 60 cm Schwanz, und wiegen um die 3,5 kg. Diese Art sehen die meisten Reisenden, weil sie in mehreren gut erreichbaren Reservaten an Besucher gewöhnt ist."
+  - "2025 kam er auf die Liste der 25 am stärksten bedrohten Primaten der Welt. Seine Fürsprecher hoffen, damit auf die Trockenwälder aufmerksam zu machen, von denen er abhängt."
+- heading: "Wo man die verschiedenen Sifakas sieht"
+  bullets:
+  - "Larvensifaka: Berenty bei Fort-Dauphin, außerdem Kirindy, Isalo und Andohahela."
+  - "Kronensifaka: Ankarafantsika, nahe der Station Ampijoroa an der Straße nach Mahajanga."
+  - "Diademsifaka: der Nationalpark Mantadia neben Andasibe."
+  - "Milne-Edwards-Sifaka: Ranomafana."
+  - "Seidensifaka, einer der seltensten Lemuren: Marojejy, mit mehreren Nächten im Wald."
+tips:
+- kind: bonplan
+  text: "In Berenty sieht man den Tanz vor allem früh morgens und am späten Nachmittag, wenn die Gruppen die Lichtungen queren."
+- kind: avoid
+  text: "Sifakas füttern oder für ein Foto mit Obst anlocken."
+faq:
+- q: "Was unterscheidet sie vom Indri?"
+  a: "Sie gehören zur selben Familie, aber der Indri ist größer, hat einen sehr kurzen Schwanz und singt. Sifakas haben einen langen Schwanz und singen nicht."
+- q: "Muss ich in den Süden, um sie zu sehen?"
+  a: "Nein. Der Larvensifaka lebt im Süden, andere Arten aber in Ankarafantsika, Mantadia, Ranomafana oder Marojejy."
+sources:
+- name: "Mongabay: der Larvensifaka und die Trockenwälder (auf Englisch)"
+  url: "https://news.mongabay.com/short-article/2025/09/a-dancing-lemur-could-help-save-one-of-madagascars-most-endangered-ecosystems/"
+- name: "Wikipedia: Larvensifaka (auf Englisch)"
+  url: "https://en.wikipedia.org/wiki/Verreaux%27s_sifaka"
+related:
+- nature/lemuriens
+- nature/indri
+- destinations/berenty
+- destinations/ankarafantsika

@@ -1,0 +1,55 @@
+template: article
+kicker: "Kultur"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Kultur"
+name: "Madagassischer Wein"
+title: "Wein aus Madagaskar: die Weinberge von Fianarantsoa und Ambalavao"
+description: "Ja, auf Madagaskar wird Wein gemacht. Woher die Reben des Hochlands kommen, die Weingüter um Fianarantsoa und Ambalavao, was ins Glas kommt und wie man probiert."
+intro: "Zwischen Fianarantsoa und Ambalavao fährt man an Rebzeilen mitten zwischen Reisfeldern vorbei. Madagassischer Wein überrascht Reisende und spaltet sie: Den einen ist er zu rustikal, die anderen nehmen ihn als das, was er ist, einen Landwein aus dem Hochland. Am einfachsten probiert man ihn vor Ort."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Wo"
+  value: "Betsileo-Land, um Fianarantsoa und Ambalavao"
+- label: "Fläche"
+  value: "Rund 3.000 ha, vor allem im Hochland"
+- label: "Herkunft"
+  value: "Missionare des 19. Jahrhunderts"
+- label: "Bekannte Güter"
+  value: "Lazan'i Betsileo, Soavita, Clos Malaza, Lovasoa"
+sections:
+- heading: "Reben, die mit den Missionaren kamen"
+  photo: destinations/fianarantsoa
+  paragraphs:
+  - "Die Rebe kam im 19. Jahrhundert mit Missionaren, darunter Jesuiten, die Messwein brauchten. In den 1920er-Jahren nahm die Produktion Fahrt auf. 1958 gründeten Zisterziensermönche das Kloster Maromby bei Fianarantsoa, das bis heute Wein macht."
+  - "Heute stehen Reben auf rund 3.000 Hektar, vor allem im Hochland. Sie profitieren von der Höhe, die die Nächte kühl hält."
+- heading: "Die Weingüter"
+  paragraphs:
+  - "Die Namen, die man am häufigsten auf Etiketten sieht, sind Lazan'i Betsileo, Soavita, Clos Malaza und die Domaine de Lovasoa, alle in der Gegend von Fianarantsoa und Ambalavao. Sie machen Rot-, Weiß- und Roséweine."
+  - "Die Branche bleibt fragil, zwischen Importweinen und Schwierigkeiten vor Ort. Ein paar neue Erzeuger wagen sich trotzdem daran."
+- heading: "Vor Ort probieren"
+  bullets:
+  - "Manche Güter öffnen ihren Keller für eine Besichtigung und Verkostung: Fragen Sie in Fianarantsoa oder Ambalavao nach."
+  - "Eine einheimische Flasche kostet weit weniger als ein Importwein im Restaurant."
+  - "Wer eine Flasche mitnehmen will, packt sie gut geschützt ins Aufgabegepäck."
+tips:
+- kind: bonplan
+  text: "Halten Sie auf dem Weg zum Isalo in Ambalavao: Dort lassen sich Antemoro-Papier, Zebumarkt und eine Weinprobe verbinden."
+- kind: avoid
+  text: "Den ganzen madagassischen Wein nach einer Flasche beurteilen, die seit Tagen in einer Garküche offen steht."
+faq:
+- q: "Ist madagassischer Wein gut?"
+  a: "Die Meinungen gehen auseinander. Es sind einfache Weine, die von Gut zu Gut sehr verschieden ausfallen. Probieren Sie vor dem Kauf."
+- q: "Kann man ein Weingut besichtigen?"
+  a: "Ja, einige Güter um Fianarantsoa und Ambalavao empfangen Besucher. Am besten meldet man sich am Vortag an."
+sources:
+- name: "L'Express de Madagascar: die Zukunft des madagassischen Weinbaus (auf Französisch)"
+  url: "https://lexpress.mg/28/05/2021/quel-avenir-pour-la-viticulture-malgache/"
+- name: "Rough Guides: Zentralmadagaskar (auf Englisch)"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/central-madagascar/peoples-highlands-vazimba-merina-betsileo/"
+related:
+- destinations/fianarantsoa
+- destinations/ambalavao
+- culture/the-sahambavy
+- preparer/boissons

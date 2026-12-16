@@ -1,0 +1,56 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "App e mappe offline"
+title: "App utili in Madagascar: mappe offline, traduzione e natura"
+description: "Le app da installare prima di partire per il Madagascar: mappe che funzionano senza rete, traduzione in malgascio offline e riconoscimento di animali e piante."
+intro: "Appena si lasciano le città, la rete va e viene. Il GPS del telefono invece funziona ovunque, anche senza dati. Basta aver scaricato le mappe e la lingua giuste prima di partire, con il wifi dell'hotel o di casa."
+"facts_title": "L'essenziale"
+facts:
+- label: "Mappe"
+  value: "Organic Maps o Google Maps, scaricate in anticipo"
+- label: "Traduzione"
+  value: "Google Traduttore offre il malgascio offline"
+- label: "Natura"
+  value: "Un'app di riconoscimento e una guida da campo"
+- label: "La regola"
+  value: "Scaricare tutto prima di lasciare il wifi"
+sections:
+- heading: "Mappe che funzionano senza rete"
+  paragraphs:
+  - "Organic Maps è gratuita, senza pubblicità, e si basa su OpenStreetMap, una mappa fatta da volontari. Si scarica il Madagascar una volta, poi ricerca e navigazione funzionano senza connessione. Nelle regioni poco mappate, OpenStreetMap è spesso più dettagliata delle mappe commerciali."
+  - "Anche Google Maps permette di salvare una zona offline. Ricordatevi di scaricare ogni regione che attraverserete e di aggiornare la mappa prima di partire."
+- heading: "Il malgascio in tasca"
+  paragraphs:
+  - "Google Traduttore offre il malgascio e, dal 2023, si può scaricare la lingua per tradurre senza connessione. Aprite l'app, scegliete il malgascio e toccate il pulsante di download accanto. La traduzione resta approssimativa: per le frasi di tutti i giorni, meglio imparare qualche parola, fa sempre piacere."
+- heading: "Prima di partire"
+  bullets:
+  - "Scaricate mappe e lingua con il wifi, tenendo l'app aperta fino alla fine."
+  - "Salvate l'indirizzo di ogni hotel tra i preferiti dell'app di mappe."
+  - "Un'app di riconoscimento di fauna e flora aiuta a dare un nome a un camaleonte o a un'orchidea. Di solito serve la rete."
+  - "Portate un power bank: il GPS scarica in fretta il telefono nei lunghi tragitti."
+  - "Tenete una mappa di carta o uno screenshot del percorso, non si sa mai."
+tips:
+- kind: bonplan
+  text: "In Organic Maps segnate hotel, stazione dei bus e banca prima di arrivare: tutto resta disponibile senza rete."
+- kind: avoid
+  text: "Fidarvi dei tempi di percorrenza calcolati dall'app: sulle piste malgasce spesso vanno raddoppiati."
+faq:
+- q: "Il GPS funziona senza SIM?"
+  a: "Sì. Il telefono si localizza grazie ai satelliti, senza dati. Gli serve solo una mappa già scaricata per mostrare dove siete."
+- q: "Serve una SIM locale?"
+  a: "È consigliata per messaggi e chiamate, ma le mappe offline funzionano anche senza. Vedete la nostra guida su SIM e internet."
+sources:
+- name: "Organic Maps su Google Play"
+  url: "https://play.google.com/store/apps/details?id=app.organicmaps"
+- name: "Guida di Google Traduttore: scaricare le lingue da usare offline"
+  url: "https://support.google.com/translate/answer/6142473"
+related:
+- preparer/telephone-internet
+- preparer/mots-malgaches
+- preparer/temps-de-trajet
+- preparer/langues

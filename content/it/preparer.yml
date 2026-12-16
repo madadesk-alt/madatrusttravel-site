@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Centodue guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Centocinque guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -90,6 +90,9 @@ items:
 - name: "Telefono e internet"
   page: preparer/telephone-internet
   text: "Gli operatori, la SIM, la eSIM, il mobile money e la copertura di rete."
+- name: "App e mappe offline"
+  page: preparer/applis-cartes
+  text: "Mappe offline, malgascio senza connessione e riconoscimento della fauna: cosa installare prima di partire."
 - name: "Mance e contrattazione"
   page: preparer/pourboires-marchandage
   text: "Quanto dare alla guida o al ristorante, e come contrattare al mercato senza offendere."
@@ -243,6 +246,9 @@ items:
 - name: "Parchi nazionali: tariffe e regole"
   page: preparer/parcs-nationaux-tarifs
   text: "Prezzi d'ingresso, guida obbligatoria, pagamento e regole da conoscere."
+- name: "Siti UNESCO"
+  page: preparer/sites-unesco
+  text: "Tsingy, Ambohimanga e foreste di Atsinanana: i tre siti e come visitarli."
 - name: "Riserve private e fattorie"
   page: preparer/reserves-privees
   text: "Cosa si vede e come scegliere una riserva che rispetta gli animali."
@@ -291,6 +297,9 @@ items:
 - name: "Muoversi a Tana"
   page: preparer/se-deplacer-tana
   text: "Taxi, app, taxi-be e treno urbano: muoversi senza cadere in trappola."
+- name: "Pousse-pousse e tuk-tuk"
+  page: preparer/pousse-pousse-tuk-tuk
+  text: "Pousse-pousse, ciclo-pousse e tuk-tuk: dove prenderli, quanto pagare e come comportarsi."
 - name: "Viaggiare da donna"
   page: preparer/voyager-en-tant-que-femme
   text: "Sicurezza, abbigliamento e buone abitudini per le viaggiatrici."

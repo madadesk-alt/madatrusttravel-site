@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを102のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを105のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -90,6 +90,9 @@ items:
 - name: "電話とインターネット"
   page: preparer/telephone-internet
   text: "SIMカード、eSIM、電波状況、現地のWi-Fi。"
+- name: "アプリとオフライン地図"
+  page: preparer/applis-cartes
+  text: "オフライン地図、通信なしのマダガスカル語、動植物の識別：出発前に入れておくアプリ。"
 - name: "チップと値段交渉"
   page: preparer/pourboires-marchandage
   text: "いくら渡すか、市場でいつ交渉するか。"
@@ -243,6 +246,9 @@ items:
 - name: "国立公園：料金とルール"
   page: preparer/parcs-nationaux-tarifs
   text: "入園料、ガイド同行義務、支払い方法、知っておくべきルール。"
+- name: "ユネスコ世界遺産"
+  page: preparer/sites-unesco
+  text: "ツィンギ、アンブヒマンガ、アツィナナナの雨林：3つの遺産と訪ね方。"
 - name: "私設保護区と動物園"
   page: preparer/reserves-privees
   text: "見られる動物と、動物を大切にする保護区の選び方。"
@@ -291,6 +297,9 @@ items:
 - name: "タナでの移動"
   page: preparer/se-deplacer-tana
   text: "タクシー、アプリ、タクシーブス、都市鉄道：だまされずに移動するには。"
+- name: "プスプスとトゥクトゥク"
+  page: preparer/pousse-pousse-tuk-tuk
+  text: "プスプス、シクロ、トゥクトゥク：乗れる場所、料金、上手な乗り方。"
 - name: "女性の旅"
   page: preparer/voyager-en-tant-que-femme
   text: "女性旅行者のための安全、服装、心得。"

@@ -1,0 +1,56 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Apps und Offline-Karten"
+title: "Nützliche Apps für Madagaskar: Offline-Karten, Übersetzung und Natur"
+description: "Die Apps, die man vor der Madagaskar-Reise installiert: Karten, die ohne Netz funktionieren, Madagassisch offline übersetzen und Tiere und Pflanzen bestimmen."
+intro: "Sobald man die Städte verlässt, kommt und geht das Netz. Das GPS des Handys dagegen funktioniert überall, auch ohne Daten. Man muss nur vor der Abreise die richtigen Karten und die richtige Sprache heruntergeladen haben, im WLAN des Hotels oder zu Hause."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Karten"
+  value: "Organic Maps oder Google Maps, vorher heruntergeladen"
+- label: "Übersetzung"
+  value: "Google Übersetzer bietet Madagassisch offline"
+- label: "Natur"
+  value: "Eine Bestimmungs-App und ein Feldführer"
+- label: "Die Regel"
+  value: "Alles herunterladen, bevor man das WLAN verlässt"
+sections:
+- heading: "Karten, die ohne Netz funktionieren"
+  paragraphs:
+  - "Organic Maps ist kostenlos, werbefrei und beruht auf OpenStreetMap, einer von Freiwilligen erstellten Karte. Man lädt Madagaskar einmal herunter, danach funktionieren Suche und Navigation offline. In wenig kartierten Regionen ist OpenStreetMap oft genauer als kommerzielle Karten."
+  - "Auch Google Maps kann ein Gebiet offline speichern. Laden Sie jede Region herunter, die Sie durchqueren, und aktualisieren Sie die Karte vor der Abreise."
+- heading: "Madagassisch in der Tasche"
+  paragraphs:
+  - "Google Übersetzer bietet Madagassisch an, und seit 2023 kann man die Sprache herunterladen, um ohne Verbindung zu übersetzen. Öffnen Sie die App, wählen Sie Madagassisch und tippen Sie auf das Download-Symbol daneben. Die Übersetzung bleibt ungefähr: Für Alltagssätze lernen Sie besser ein paar Wörter, darüber freut man sich immer."
+- heading: "Vor der Abreise"
+  bullets:
+  - "Karten und Sprache im WLAN herunterladen und die App bis zum Ende offen lassen."
+  - "Die Adresse jedes Hotels in der Karten-App als Favorit speichern."
+  - "Eine App zur Bestimmung von Tieren und Pflanzen hilft, einem Chamäleon oder einer Orchidee einen Namen zu geben. Sie braucht meist Netz."
+  - "Eine Powerbank mitnehmen: Das GPS leert den Akku auf langen Fahrten schnell."
+  - "Eine Papierkarte oder einen Screenshot der Route behalten, für alle Fälle."
+tips:
+- kind: bonplan
+  text: "Markieren Sie in Organic Maps vor der Ankunft Hotel, Busbahnhof und Bank: Alles bleibt ohne Netz verfügbar."
+- kind: avoid
+  text: "Sich auf die Fahrzeit der App verlassen: Auf madagassischen Pisten muss man sie oft verdoppeln."
+faq:
+- q: "Funktioniert GPS ohne SIM-Karte?"
+  a: "Ja. Das Handy bestimmt seine Position über Satelliten, ohne Daten. Es braucht nur eine bereits geladene Karte, um anzuzeigen, wo Sie sind."
+- q: "Brauche ich eine lokale SIM-Karte?"
+  a: "Für Nachrichten und Anrufe ist sie zu empfehlen, Offline-Karten funktionieren aber auch ohne. Siehe unseren Ratgeber zu SIM-Karte und Internet."
+sources:
+- name: "Organic Maps bei Google Play"
+  url: "https://play.google.com/store/apps/details?id=app.organicmaps"
+- name: "Google Übersetzer-Hilfe: Sprachen für die Offline-Nutzung herunterladen"
+  url: "https://support.google.com/translate/answer/6142473"
+related:
+- preparer/telephone-internet
+- preparer/mots-malgaches
+- preparer/temps-de-trajet
+- preparer/langues

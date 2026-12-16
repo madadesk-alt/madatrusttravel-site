@@ -1,0 +1,62 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "UNESCO-Stätten"
+title: "Die UNESCO-Stätten Madagaskars: Tsingy, Ambohimanga und die Regenwälder von Atsinanana"
+description: "Die drei Welterbestätten Madagaskars, wie und wann man sie besucht, dazu das Holzhandwerk der Zafimaniry und die Stätten auf der Warteliste."
+intro: "Madagaskar hat drei Stätten auf der UNESCO-Welterbeliste: einen Steinwald, einen Königshügel und eine Gruppe von sechs Regenwaldparks. Sie verlangen nicht dieselbe Reise. Ambohimanga besucht man in einem halben Tag von Tana aus, für die Tsingy braucht man mehrere Tage Piste."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Eingetragene Stätten"
+  value: "3: zwei Natur-, eine Kulturstätte"
+- label: "Tentativliste"
+  value: "7 Stätten in Warteposition"
+- label: "Gute Nachricht"
+  value: "Die Regenwälder von Atsinanana stehen seit 2025 nicht mehr auf der Roten Liste"
+- label: "Immaterielles Erbe"
+  value: "Das Holzhandwerk der Zafimaniry"
+sections:
+- heading: "Tsingy de Bemaraha"
+  photo: destinations/tsingy-de-bemaraha
+  paragraphs:
+  - "Ein Wald aus Kalksteinnadeln im Westen, den man über Stege, Leitern und Seile durchquert. Der Park öffnet nur in der Trockenzeit, meist von Mai bis Mitte November, und von Morondava braucht man einen langen Tag auf der Piste. Planen Sie mindestens zwei Nächte in Bekopaka ein."
+- heading: "Der Königshügel von Ambohimanga"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "Ein bewaldeter Hügel rund 24 km nordöstlich von Tana, Wiege des Merina-Königreichs und heiliger Ort für die Madagassen. Man besichtigt die königliche Anlage, ihre Steintore und den Holzpalast des Königs. Es ist die einzige Kulturstätte der Liste und am leichtesten zu erreichen: Ein halber Tag genügt."
+- heading: "Die Regenwälder von Atsinanana"
+  photo: destinations/masoala
+  paragraphs:
+  - "Eine Gruppe von sechs Nationalparks entlang des Ostens: Marojejy, Masoala, Zahamena, Ranomafana, Andringitra und Andohahela. 2007 eingetragen, kam die Stätte 2010 wegen des Handels mit Rosenholz und Ebenholz auf die Liste des gefährdeten Welterbes. 2025 hat das Welterbekomitee sie von dieser Liste genommen und die Fortschritte gewürdigt."
+  - "Ranomafana ist am einfachsten zu besuchen, an der Straße nach Süden. Masoala und Marojejy erfordern mehr Zeit und Planung."
+- heading: "Außerdem"
+  bullets:
+  - "Das Holzhandwerk der Zafimaniry bei Ambositra gehört zum immateriellen Kulturerbe der UNESCO."
+  - "Sieben weitere Stätten stehen auf Madagaskars Tentativliste, der Vorstufe zu einer möglichen Eintragung."
+  - "Zu den Parkeintritten siehe unseren Ratgeber zu den Gebühren der Nationalparks."
+tips:
+- kind: bonplan
+  text: "Wer nur einen Tag in Tana hat: Ambohimanga ist die UNESCO-Stätte mit der kürzesten Anfahrt."
+- kind: avoid
+  text: "Die Tsingy im April oder November einplanen, ohne Pisten und Parköffnung zu prüfen."
+faq:
+- q: "Kann man alle drei auf einer Reise sehen?"
+  a: "Ja, in etwa drei Wochen: Ambohimanga von Tana aus, Ranomafana an der RN7, dann die Tsingy über Morondava in der Trockenzeit."
+- q: "Sind die Regenwälder von Atsinanana noch gefährdet?"
+  a: "Seit 2025 stehen sie nicht mehr auf der Liste des gefährdeten Welterbes, die UNESCO beobachtet ihren Erhaltungszustand aber weiter."
+sources:
+- name: "UNESCO: Madagaskar und das Welterbe (auf Französisch)"
+  url: "https://whc.unesco.org/fr/etatsparties/mg/"
+- name: "UNESCO: Entscheidung von 2025 zu den Regenwäldern von Atsinanana (auf Französisch)"
+  url: "https://whc.unesco.org/fr/decisions/8681"
+related:
+- destinations/tsingy-de-bemaraha
+- destinations/ambohimanga
+- destinations/ranomafana
+- artisanat/bois-zafimaniry
+- preparer/parcs-nationaux-tarifs
+"checked_on": "16. Dezember 2026"

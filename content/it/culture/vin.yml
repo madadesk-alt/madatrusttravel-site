@@ -1,0 +1,55 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "Vino malgascio"
+title: "Il vino del Madagascar: i vigneti di Fianarantsoa e Ambalavao"
+description: "Sì, in Madagascar si fa il vino. Da dove viene la vite degli Altopiani, le tenute intorno a Fianarantsoa e Ambalavao, che cosa c'è nel bicchiere e come assaggiarlo."
+intro: "Tra Fianarantsoa e Ambalavao si passa accanto a filari di vite in mezzo alle risaie. Il vino malgascio sorprende i viaggiatori, e li divide: c'è chi lo trova rustico e chi lo prende per quello che è, un vino di casa d'altura. La cosa più semplice è andare ad assaggiarlo sul posto."
+"facts_title": "L'essenziale"
+facts:
+- label: "Dove"
+  value: "Paese betsileo, intorno a Fianarantsoa e Ambalavao"
+- label: "Superficie"
+  value: "Circa 3.000 ha, soprattutto sugli Altopiani"
+- label: "Origine"
+  value: "Missionari dell'Ottocento"
+- label: "Tenute note"
+  value: "Lazan'i Betsileo, Soavita, Clos Malaza, Lovasoa"
+sections:
+- heading: "Una vite arrivata con i missionari"
+  photo: destinations/fianarantsoa
+  paragraphs:
+  - "La vite è arrivata nell'Ottocento con alcuni missionari, tra cui dei gesuiti, che avevano bisogno di vino da messa. La produzione è decollata negli anni Venti. Nel 1958 dei monaci cistercensi hanno fondato il monastero di Maromby, vicino a Fianarantsoa, che fa ancora vino."
+  - "Oggi la vite copre circa 3.000 ettari, soprattutto sugli Altopiani. Approfitta dell'altitudine, che mantiene fresche le notti."
+- heading: "Le tenute"
+  paragraphs:
+  - "I nomi che si vedono più spesso sulle etichette sono Lazan'i Betsileo, Soavita, Clos Malaza e il domaine de Lovasoa, tutti nella zona di Fianarantsoa e Ambalavao. Producono rossi, bianchi e rosati."
+  - "Il settore resta fragile, tra vini importati e difficoltà locali. Qualche nuovo produttore ci prova comunque."
+- heading: "Assaggiare sul posto"
+  bullets:
+  - "Alcune tenute aprono la cantina per una visita e una degustazione: informatevi a Fianarantsoa o ad Ambalavao."
+  - "Una bottiglia locale costa molto meno di un vino importato al ristorante."
+  - "Per portarne a casa una bottiglia, mettetela in stiva, ben protetta."
+tips:
+- kind: bonplan
+  text: "Fate tappa ad Ambalavao sulla strada per l'Isalo: potete abbinare carta antemoro, mercato degli zebù e degustazione."
+- kind: avoid
+  text: "Giudicare tutto il vino malgascio da una bottiglia aperta da giorni in una trattoria."
+faq:
+- q: "Il vino malgascio è buono?"
+  a: "I pareri sono divisi. Sono vini semplici, molto diversi da una tenuta all'altra. Assaggiate prima di comprare."
+- q: "Si può visitare un vigneto?"
+  a: "Sì, alcune tenute della zona di Fianarantsoa e Ambalavao ricevono visitatori. Meglio avvisare il giorno prima."
+sources:
+- name: "L'Express de Madagascar: il futuro della viticoltura malgascia (in francese)"
+  url: "https://lexpress.mg/28/05/2021/quel-avenir-pour-la-viticulture-malgache/"
+- name: "Rough Guides: il Madagascar centrale (in inglese)"
+  url: "https://www.roughguides.com/destinations/africa/madagascar/central-madagascar/peoples-highlands-vazimba-merina-betsileo/"
+related:
+- destinations/fianarantsoa
+- destinations/ambalavao
+- culture/the-sahambavy
+- preparer/boissons

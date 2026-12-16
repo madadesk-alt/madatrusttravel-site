@@ -1,0 +1,56 @@
+template: article
+kicker: "旅の準備"
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅の準備"
+  page: preparer
+name: "アプリとオフライン地図"
+title: "マダガスカルで役立つアプリ：オフライン地図、翻訳、自然観察"
+description: "マダガスカルへ行く前に入れておきたいアプリ：電波がなくても使える地図、オフラインのマダガスカル語翻訳、動植物の名前を調べるツール。"
+intro: "町を離れると、電波は入ったり入らなかったりします。それでもスマートフォンのGPSは、データ通信がなくてもどこでも使えます。出発前に、ホテルや自宅のWi-Fiで必要な地図と言語をダウンロードしておくだけです。"
+"facts_title": "基本情報"
+facts:
+- label: "地図"
+  value: "Organic MapsかGoogleマップを事前にダウンロード"
+- label: "翻訳"
+  value: "Google翻訳はマダガスカル語をオフラインで使える"
+- label: "自然観察"
+  value: "識別アプリと野外図鑑"
+- label: "鉄則"
+  value: "Wi-Fiを離れる前にすべてダウンロード"
+sections:
+- heading: "電波なしで使える地図"
+  paragraphs:
+  - "Organic Mapsは無料・広告なしで、ボランティアが作る地図OpenStreetMapをもとにしています。マダガスカルの地図を一度ダウンロードすれば、検索もナビもオフラインで使えます。地図の整備が進んでいない地域では、OpenStreetMapのほうが商用地図より詳しいこともよくあります。"
+  - "Googleマップでも、エリアを指定してオフライン保存ができます。通過する地域をすべてダウンロードし、出発前に地図を更新しておきましょう。"
+- heading: "ポケットにマダガスカル語を"
+  paragraphs:
+  - "Google翻訳はマダガスカル語に対応しており、2023年からは言語をダウンロードしてオフラインで翻訳できるようになりました。アプリを開いてマダガスカル語を選び、横のダウンロードボタンを押すだけです。翻訳はあくまで大まか。日常のあいさつは、いくつか単語を覚えるほうが喜ばれます。"
+- heading: "出発前に"
+  bullets:
+  - "地図と言語はWi-Fiにつないだ状態で、完了するまでアプリを開いたままダウンロード。"
+  - "宿泊する各ホテルの住所を地図アプリのお気に入りに保存。"
+  - "動植物の識別アプリがあれば、カメレオンやランの名前を調べられます。ただし多くは電波が必要です。"
+  - "モバイルバッテリーを持参。長距離移動ではGPSで電池がすぐ減ります。"
+  - "念のため、紙の地図かルートのスクリーンショットを用意。"
+tips:
+- kind: bonplan
+  text: "到着前にOrganic Mapsでホテル、バスターミナル、銀行に印をつけておけば、電波がなくてもすべて確認できます。"
+- kind: avoid
+  text: "アプリが出す所要時間をうのみにすること。マダガスカルの未舗装路では倍かかることも珍しくありません。"
+faq:
+- q: "SIMカードなしでもGPSは使える？"
+  a: "はい。スマートフォンは衛星を使って位置を割り出すので、データ通信は不要です。現在地を表示するには、地図をダウンロードしておく必要があります。"
+- q: "現地のSIMカードは必要？"
+  a: "メッセージや通話のためにはあると便利ですが、オフライン地図はなくても使えます。SIMカードとインターネットのガイドもご覧ください。"
+sources:
+- name: "Google Play：Organic Maps"
+  url: "https://play.google.com/store/apps/details?id=app.organicmaps"
+- name: "Google翻訳ヘルプ：オフラインで使う言語をダウンロードする"
+  url: "https://support.google.com/translate/answer/6142473"
+related:
+- preparer/telephone-internet
+- preparer/mots-malgaches
+- preparer/temps-de-trajet
+- preparer/langues

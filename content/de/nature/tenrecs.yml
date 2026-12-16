@@ -1,0 +1,58 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Tenreks"
+title: "Die Tenreks Madagaskars: weder Igel noch Spitzmäuse"
+description: "Was Tenreks sind, die kleinen Säugetiere, die fast nur auf Madagaskar leben, wie der Streifentenrek mit seinen Stacheln kommuniziert und wo man einem begegnet."
+intro: "Man hält sie für Igel, Spitzmäuse oder Maulwürfe. Tenreks sind nichts davon. Sie bilden eine eigene Familie, die fast nur auf Madagaskar vorkommt, und ihre nächsten Verwandten, wenn auch entfernte, sind Elefanten und Erdferkel. Manche tragen Stacheln, andere weiches Fell, und einer macht mit dem Rücken Geräusche."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Familie"
+  value: "Tenrecidae, fast ganz auf Madagaskar"
+- label: "Arten"
+  value: "Rund dreißig auf der Insel"
+- label: "Der seltsamste"
+  value: "Der Streifentenrek, der mit seinen Stacheln „spricht“"
+- label: "Wann man sie sieht"
+  value: "Heiße Regenzeit, oft in der Dämmerung"
+sections:
+- heading: "Eine Familie, die es sonst nirgends gibt"
+  paragraphs:
+  - "Die meisten Tenreks sind endemisch: Sie kommen von Natur aus nur auf Madagaskar vor. Die Arten sehen sich kaum ähnlich. Igeltenreks haben einen Stachelrücken und rollen sich zur Kugel ein, sind mit europäischen Igeln aber nur entfernt verwandt. Andere ähneln Spitzmäusen oder Maulwürfen, einige leben am Wasser."
+  - "Sie gehören zur selben großen Gruppe afrikanischer Säugetiere wie Elefanten, Erdferkel und Seekühe. Vor Dutzenden Millionen Jahren kamen sie auf die Insel und besetzten dort die Rollen, die anderswo Igel und Spitzmäuse spielen."
+- heading: "Der Streifentenrek und sein singender Rücken"
+  paragraphs:
+  - "Der Tiefland-Streifentenrek ist schwarz mit gelben Streifen und voller Stacheln. Er lebt in den Regenwäldern des Ostens und Nordens, in kleinen Familiengruppen mit gemeinsamem Bau, und wühlt im Boden nach Regenwürmern."
+  - "Auf seinem Rücken bilden einige besondere Stacheln ein Organ, das er aneinanderreibt, um ein hohes Knistern zu erzeugen. Er ist das einzige bekannte Säugetier, das sich so verständigt, so wie Grillen. Die Jungen nutzen es, um bei der Mutter zu bleiben, wenn die Gruppe unterwegs ist."
+- heading: "Der Große: der Trandraka"
+  paragraphs:
+  - "Der Große Tenrek, ohne Schwanz, ist der größte der Familie. Die kühle Trockenzeit verbringt er in Starre in einem Bau und kommt mit dem Regen wieder hervor. In mehreren Regionen wird er wegen seines Fleisches gejagt, und vielleicht sehen Sie ihn auf einem Landmarkt angeboten."
+- heading: "Wo man einem begegnet"
+  bullets:
+  - "Bei einem Gang in der Dämmerung oder nachts am Rand der Regenwälder, etwa in Andasibe oder Ranomafana."
+  - "Vor allem in der heißen Regenzeit, wenn sie aktiv sind."
+  - "Mit einem Guide, der die Baue und die Stellen kennt, an denen sie nach Futter suchen."
+  - "Nehmen Sie sie nicht in die Hand: Die Stacheln lösen sich, und die Tiere geraten schnell in Stress."
+tips:
+- kind: bonplan
+  text: "Fragen Sie den Guide Ihrer Nachtwanderung, ob er einen Bau von Streifentenreks kennt: In der Regenzeit stehen die Chancen gut."
+- kind: avoid
+  text: "Tenrek kaufen oder essen: Die Jagd setzt mehreren Arten zu."
+faq:
+- q: "Sind Tenreks Igel?"
+  a: "Nein. Manche sehen ihnen sehr ähnlich, gehören aber zu einem anderen Zweig der Säugetiere, der den Elefanten näher steht als den Igeln."
+- q: "Sieht man sie auch tagsüber?"
+  a: "Manchmal, vor allem den Streifentenrek, der auch am Tag aktiv ist. Dämmerung und Nacht sind trotzdem die besten Zeiten."
+sources:
+- name: "Natural History Museum: die seltsame Welt der Tenreks (auf Englisch)"
+  url: "https://www.nhm.ac.uk/discover/the-weird-world-of-tenrecs.html"
+- name: "Animal Diversity Web: der Tiefland-Streifentenrek (auf Englisch)"
+  url: "https://animaldiversity.org/accounts/Hemicentetes_semispinosus/"
+related:
+- nature/lemuriens
+- nature/fossa
+- preparer/balades-de-nuit
+- destinations/andasibe

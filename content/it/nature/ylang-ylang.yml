@@ -1,0 +1,58 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Ylang-ylang"
+title: "L'ylang-ylang di Nosy Be: piantagioni, distillerie e visite"
+description: "Perché Nosy Be si chiama l'isola dei profumi: il fiore di ylang-ylang, la raccolta, la distillazione e come visitare una distilleria, con qualche consiglio per comprare l'olio."
+intro: "A Nosy Be a volte si sente l'ylang-ylang prima di vederlo. I fiori gialli, lunghi e contorti, pendono da alberi potati bassi per la raccolta. Da qui il soprannome di isola dei profumi. Si può visitare una piantagione, vedere l'alambicco al lavoro e ripartire con una boccetta."
+"facts_title": "L'essenziale"
+facts:
+- label: "La pianta"
+  value: "Cananga odorata, un albero potato a cespuglio"
+- label: "A Nosy Be"
+  value: "Circa 500 ha di piantagioni"
+- label: "Raccolta"
+  value: "Tutto l'anno, all'alba"
+- label: "La visita"
+  value: "Piantagione, alambicco e prova degli oli"
+sections:
+- heading: "Un fiore venuto dall'Asia"
+  photo: destinations/nosy-be
+  paragraphs:
+  - "L'ylang-ylang è originario del Sud-est asiatico. È stato piantato a Nosy Be all'inizio del Novecento, poi nella regione di Ambanja, sulla terraferma di fronte. Lasciato libero, l'albero crescerebbe altissimo. Nelle piantagioni i rami vengono piegati e potati perché le raccoglitrici arrivino ai fiori con la mano."
+  - "Oggi le piantagioni coprono circa 500 ettari nell'interno dell'isola. L'albero fiorisce tutto l'anno, il che dà alle famiglie che raccolgono un reddito regolare."
+- heading: "Dal fiore all'olio"
+  paragraphs:
+  - "La raccolta si fa all'alba, quando il profumo è più forte. I fiori vanno subito in distilleria, dove il vapore acqueo trascina via l'essenza. L'olio si raccoglie in frazioni successive: le prime, le più fini, vanno alla profumeria di lusso, le seguenti a cosmetici e saponi. Serve una grande quantità di fiori per ottenere un litro d'olio."
+- heading: "Visitare una distilleria"
+  bullets:
+  - "Diverse distillerie artigianali di Nosy Be accolgono i visitatori, spesso con un giro della piantagione."
+  - "Andate al mattino per vedere arrivare i fiori e funzionare l'alambicco."
+  - "La visita si abbina bene al monte Passot o al mercato di Hell-Ville."
+  - "Vi faranno annusare le diverse frazioni: il modo migliore per capire la differenza di prezzo."
+- heading: "Comprare l'olio essenziale"
+  paragraphs:
+  - "Comprate in distilleria o in un negozio che indica il nome della pianta e la frazione. L'olio molto economico venduto senza etichetta sulla spiaggia è spesso tagliato. In aereo, i flaconi oltre i 100 ml vanno in stiva, ben imballati."
+tips:
+- kind: bonplan
+  text: "Chiedete di annusare un fiore fresco e poi l'olio «extra»: capirete perché interessa ai profumieri."
+- kind: avoid
+  text: "Applicare l'olio puro sulla pelle: va sempre diluito in un olio vegetale."
+faq:
+- q: "Quando visitare le piantagioni?"
+  a: "Tutto l'anno, perché l'albero fiorisce di continuo. Il mattino è il momento migliore per vedere raccolta e distillazione."
+- q: "L'ylang-ylang cresce solo a Nosy Be?"
+  a: "No, si coltiva anche intorno ad Ambanja e in altre isole della regione, come le Comore e Mayotte. Ma è a Nosy Be che è più facile visitare una distilleria."
+sources:
+- name: "Fairmoove: l'ylang-ylang di Nosy Be (in francese)"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/societe-culture/artisanat/ylang-ylang"
+- name: "Vivy Travel: l'ylang-ylang a Nosy Be (in inglese)"
+  url: "https://www.vivytravel.com/the-scent-of-an-island-ylang-ylang-in-nosy-be/"
+related:
+- destinations/nosy-be
+- nature/epices
+- nature/plantes-medicinales
+- preparer/rapporter-douane
