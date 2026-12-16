@@ -1,0 +1,56 @@
+template: article
+kicker: "文化"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "文化"
+name: "稻米"
+title: "马达加斯加的稻米：稻田、季节和餐桌"
+description: "稻米在马达加斯加的地位：一日三餐、稻田的农时、哪里能看到最美的梯田，以及如何尊重稻田。"
+intro: "在马达加斯加，早中晚都吃米饭。当地人每人每年吃掉约125公斤大米，是世界上最高的数字之一。稻田也勾勒出高原最美的风景，从翻过的褐色泥土，到秧苗的嫩绿。"
+"facts_title": "要点"
+facts:
+- label: "消费量"
+  value: "每人每年约125公斤"
+- label: "插秧"
+  value: "高原地区11至12月"
+- label: "稻田最绿"
+  value: "1至3月"
+- label: "观赏地点"
+  value: "7号国道沿线、塔那周边、阿劳特拉湖"
+sections:
+- heading: "每餐都有米饭"
+  paragraphs:
+  - "早上吃瓦里苏苏阿（vary sosoa），一种煮得很软、近乎稀粥的米饭。中午和晚上，米饭放在盘子正中，配饭的一切，无论是肉、鱼、叶菜还是豆子，都叫“劳卡”（laoka）。饭后常会喝一碗拉农阿潘古，也就是在锅巴上煮开的米汤。"
+  - "在市场上还能看到当地的红米，叫瓦里梅纳（vary mena）。"
+- heading: "稻田的农时"
+  photo: img/rizieres-collines
+  paragraphs:
+  - "在高原地区，9至10月播种，11至12月雨季开始时插秧。稻田从褐色变成嫩绿，再变成深绿。正季的稻谷在4至5月前后收割。"
+  - "雨水一来晚，一切都会推迟。有些年份，阿劳特拉湖一带直到1月才能插秧。"
+- heading: "哪里能看到最美的稻田"
+  paragraphs:
+  - "梯田沿着7号国道分布在安齐拉贝、安博西特拉和菲亚纳兰楚阿之间，塔那那利佛一出城就被稻田环绕。东部的阿劳特拉湖是全国的粮仓，湖边是一望无际的稻田平原。"
+- heading: "尊重稻田"
+  bullets:
+  - "走在田埂上，不要踩进稻田。"
+  - "拍摄劳作的人之前先征得同意。"
+  - "拍照最好选1至3月稻田全绿时，在清晨或傍晚的光线下。"
+tips:
+- kind: bonplan
+  text: "在7号国道上，请司机在安全的路边停车拍梯田，不要停在弯道中间。"
+- kind: avoid
+  text: "为了拍照走进稻田：会踩坏秧苗和田埂。"
+faq:
+- q: "“劳卡”是什么？"
+  a: "就是配米饭吃的一切：肉、鱼、叶菜、豆子或酱汁。"
+sources:
+- name: "Cirad：马达加斯加的稻米消费（法语）"
+  url: "https://core.ac.uk/download/224137956.pdf"
+- name: "L'Express de Madagascar：高原地区的稻作季节（法语）"
+  url: "https://www.lexpress.mg/2025/01/secheresse-linquietude-gagne-les.html"
+related:
+- culture/cuisine
+- preparer/boissons
+- destinations/lac-alaotra
+- itineraires/10-jours
