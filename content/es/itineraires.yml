@@ -1,12 +1,12 @@
 template: itineraries
 name: Itinerarios
 title: 'Itinerarios por Madagascar: de 2 a 21 días | MadaTrust'
-description: 'Nueve itinerarios día a día para descubrir Madagascar, de 2 a 21 días: la RN7, el gran Oeste, el Norte, el descenso del Tsiribihina, una expedición al Makay, la costa Este, Antananarivo y la gran vuelta.'
+description: 'Diez itinerarios día a día para descubrir Madagascar, de 2 a 21 días: la RN7, el gran Oeste, el Norte, el gran Sur, el descenso del Tsiribihina, una expedición al Makay, la costa Este, Antananarivo y la gran vuelta.'
 kicker: Organizar el viaje
 breadcrumb:
 - name: Madagascar
   page: index
-intro: 'Madagascar es inmenso y las carreteras son lentas: más vale limitarse a una o dos regiones que recorrer todo el país a la carrera. Los nueve itinerarios siguientes van del más corto al más completo. Cada uno puede servir de base para su solicitud de presupuesto: las agencias lo adaptan a sus fechas, su presupuesto y su ritmo.'
+intro: 'Madagascar es inmenso y las carreteras son lentas: más vale limitarse a una o dos regiones que recorrer todo el país a la carrera. Los diez itinerarios siguientes van del más corto al más completo. Cada uno puede servir de base para su solicitud de presupuesto: las agencias lo adaptan a sus fechas, su presupuesto y su ritmo.'
 items:
 - name: "Antananarivo en 2 días"
   page: itineraires/tana-2-jours
@@ -20,6 +20,12 @@ items:
   photo: destinations/andasibe
   route: Tana · Andasibe · Morondava · Kirindy
   text: 'Un primer descubrimiento: el bosque de los indris, luego el Oeste y la avenida de los Baobabs.'
+- name: "El gran Sur en 8 días"
+  page: itineraires/grand-sud-8-jours
+  length: "8 días"
+  photo: destinations/berenty
+  route: "Tana · Fort-Dauphin · Lokaro · Berenty · Sainte-Luce"
+  text: "Fort-Dauphin en avión, los sifakas de Berenty y el bosque litoral de Sainte-Luce."
 - name: La RN7 hasta el Isalo
   page: itineraires/10-jours
   length: 10 días
