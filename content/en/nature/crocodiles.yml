@@ -1,0 +1,59 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Crocodiles"
+title: "Crocodiles in Madagascar: where to see them and how to stay safe"
+description: "The Nile crocodile is the island's largest predator. Where you can see it (Ankarafantsika, Ankarana, the sacred lake of Anivorano), what it means to Malagasy people, and precautions near water."
+intro: "People often forget it, but Madagascar's biggest predator isn't the fossa: it's the Nile crocodile. It lives in rivers, lakes and marshes, mostly in the west and north. Villagers fear it, and many respect it too, sometimes as an ancestor."
+"facts_title": "Key facts"
+facts:
+- label: "Species"
+  value: "Nile crocodile (Crocodylus niloticus)"
+- label: "Status in Madagascar"
+  value: "Declining in many former haunts"
+- label: "Most surprising"
+  value: "The cave crocodiles of Ankarana"
+- label: "The rule"
+  value: "No swimming in fresh water without local advice"
+sections:
+- heading: "A big predator, rarely seen"
+  paragraphs:
+  - "The Nile crocodile hunts fish, birds and mammals in rivers, lakes and wetlands. Malagasy populations are sometimes classed as a subspecies of their own. Their numbers have fallen sharply, and the crocodile is now considered threatened in Madagascar."
+  - "Yet it remains dangerous where it lives. In many lakeside villages, people say someone was killed recently. Accidents mostly happen to those washing clothes, fishing or wading across."
+- heading: "The cave crocodiles of Ankarana"
+  photo: destinations/ankarana
+  paragraphs:
+  - "In Ankarana Reserve, in the north, crocodiles live in the underground rivers of the caves. It's very unusual behaviour that fascinates scientists. You won't see them on a standard visit, but they are part of the massif's legend."
+- heading: "Where to see them"
+  bullets:
+  - "Lake Ravelobe at Ankarafantsika, near Mahajanga: you often see them from the shore or by boat, with the guide."
+  - "The sacred lake of Anivorano Nord, on the road to Diego-Suarez: the crocodiles there are fady; you pay the entry fee at the market office and a villager takes you."
+- heading: "Good habits near water"
+  bullets:
+  - "Don't swim in rivers, lakes and marshes without asking local people."
+  - "Keep away from the edge, especially at dusk and at night."
+  - "Don't camp right by the water on a river trip."
+  - "Respect the fady: at Anivorano, the crocodiles must not be disturbed or hunted."
+tips:
+- kind: bonplan
+  text: "At Anivorano, villagers tell the legend of the lake: ask for it, it's a fine story."
+- kind: avoid
+  text: "Visiting a \"crocodile farm\" expecting wild animals: they are farmed."
+faq:
+- q: "Are there crocodiles in the sea?"
+  a: "Not in open sea, but they can turn up in estuaries and mangroves. Ask before swimming near a river mouth."
+- q: "Why are the Anivorano crocodiles sacred?"
+  a: "According to legend, they are the inhabitants of a drowned village. They have been fady ever since, and must not be hunted or disturbed."
+sources:
+- name: "Wild Madagascar: crocodiles of Madagascar"
+  url: "https://wildmadagascar.org/wildlife/crocodiles.html"
+- name: "Madamagazine: the sacred lake of Anivorano"
+  url: "https://www.madamagazine.com/en/?p=2456"
+related:
+- destinations/ankarafantsika
+- destinations/ankarana
+- nature/animaux-dangereux
+- preparer/baignade

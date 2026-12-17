@@ -1,0 +1,55 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Maki catta"
+title: "Le maki catta, le lémurien à queue rayée : où le voir à Madagascar"
+description: "Le maki catta est le lémurien le plus connu au monde, et il est menacé. Comment il vit, pourquoi sa queue rayée compte tant, et où le voir dans le sud : Isalo, Anja, Berenty."
+intro: "Avec sa queue annelée noir et blanc dressée comme un drapeau, le maki catta est le lémurien que tout le monde reconnaît. On le croit très commun, parce qu'on le voit dans tous les zoos. Dans la nature, il vit seulement dans le sud et le sud-ouest de l'île, et ses populations ont beaucoup reculé."
+"facts_title": "L'essentiel"
+facts:
+- label: "Nom scientifique"
+  value: "Lemur catta"
+- label: "Poids"
+  value: "3 à 3,5 kg"
+- label: "Statut"
+  value: "En danger (UICN)"
+- label: "Où le voir"
+  value: "Isalo, Anja, Berenty, Tsimanampetsotsa"
+sections:
+- heading: "Un lémurien qui vit au sol"
+  paragraphs:
+  - "Le maki catta a à peu près la taille d'un chat. C'est le plus terrestre des lémuriens : il passe beaucoup de temps au sol, dans les forêts sèches, les forêts-galeries le long des rivières et même entre les rochers. Il mange des fruits, en particulier les figues, des jeunes feuilles, des fleurs et de l'écorce."
+  - "Les groupes sont dirigés par les femelles. Quand ils se déplacent, les makis tiennent leur queue levée, ce qui aide le groupe à rester ensemble. Le matin, ils s'assoient au soleil, bras écartés, pour se réchauffer : la scène préférée des photographes."
+- heading: "Pourquoi il est menacé"
+  paragraphs:
+  - "Le maki catta est classé en danger par l'UICN. Ses forêts reculent, il est chassé et des petits sont capturés pour être vendus comme animaux de compagnie. Selon des études publiées en 2016 et 2017, il en resterait seulement quelques milliers dans la nature, un chiffre discuté par d'autres chercheurs. Tous s'accordent sur un fort recul."
+- heading: "Où le voir"
+  bullets:
+  - "Le parc de l'Isalo, notamment dans le canyon des Makis, où les groupes sont habitués aux visiteurs."
+  - "La réserve communautaire d'Anja, près d'Ambalavao, gérée par les villageois, sur la route de l'Isalo."
+  - "La réserve de Berenty, près de Fort-Dauphin."
+  - "Le parc de Tsimanampetsotsa, au sud de Tuléar, au bord d'un lac salé."
+  photo: destinations/isalo
+tips:
+- kind: bonplan
+  text: "À Anja, l'entrée finance directement le village : c'est l'une des visites les plus simples et les plus utiles de la RN7."
+- kind: avoid
+  text: "Les lieux où l'on pose un maki sur vos épaules contre un billet : ces animaux sont souvent capturés dans la nature."
+faq:
+- q: "Le maki catta est-il facile à voir ?"
+  a: "Oui, dans les bons endroits. À Anja, à l'Isalo ou à Berenty, les groupes habitués se laissent observer de près, presque à coup sûr."
+- q: "Peut-on le toucher ou le nourrir ?"
+  a: "Non. Un maki nourri devient dépendant et peut mordre. Gardez vos distances et laissez faire le guide."
+sources:
+- name: "Mongabay : le maki catta en danger (en anglais)"
+  url: "https://news.mongabay.com/2017/03/will-madagascar-lose-its-most-iconic-primate"
+- name: "Discover Wildlife : faits sur le maki catta (en anglais)"
+  url: "https://www.discoverwildlife.com/wildlife/mammals/facts-about-ring-tailed-lemurs"
+related:
+- nature/lemuriens
+- destinations/isalo
+- destinations/berenty
+- preparer/lemuriens-apprivoises

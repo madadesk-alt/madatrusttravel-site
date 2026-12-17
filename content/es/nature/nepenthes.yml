@@ -1,0 +1,56 @@
+template: article
+kicker: "Fauna y flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna y flora"
+name: "Nepentes"
+title: "El nepente, la planta carnívora de Madagascar: dónde verlo"
+description: "Madagascar tiene dos especies de nepentes, plantas carnívoras en forma de jarra. Cómo atrapan insectos y dónde verlas alrededor de Fort-Dauphin y en el canal de Pangalanes."
+intro: "En los bordes de las carreteras de Fort-Dauphin, en los pantanos y en las colinas rojas cuelgan unas curiosas jarras verdes y amarillas con tapa. Son nepentes, plantas carnívoras. Atraen a los insectos con su néctar, los hacen resbalar hasta el fondo y los digieren."
+"facts_title": "Lo esencial"
+facts:
+- label: "Especies"
+  value: "Dos en Madagascar"
+- label: "La más extendida"
+  value: "Nepenthes madagascariensis, en la costa este"
+- label: "Una primicia"
+  value: "El primer nepente descrito, en 1658"
+- label: "Dónde verlo"
+  value: "Alrededor de Fort-Dauphin, canal de Pangalanes"
+sections:
+- heading: "Una trampa en forma de jarra"
+  photo: img/nepenthes-palmarium
+  paragraphs:
+  - "El nepente es una planta trepadora cuyas hojas terminan en una jarra. El borde es resbaladizo y dulce: el insecto atraído por el néctar cae en un líquido del fondo y allí se digiere. La planta obtiene así el nitrógeno que falta en los suelos pobres donde crece."
+  - "Algunas arañitas viven dentro de las jarras y aprovechan las presas. La planta florece en septiembre y octubre."
+- heading: "Dos especies malgaches"
+  paragraphs:
+  - "Nepenthes madagascariensis crece a lo largo de la costa este y se vuelve muy común en el sur, alrededor de Fort-Dauphin. Le gustan los pantanos cerca del mar, pero también crece en colinas erosionadas. Fue el primer nepente descrito por los europeos: Étienne de Flacourt, gobernador de Fort-Dauphin, lo menciona en 1658."
+  - "Nepenthes masoalensis es mucho más raro. Solo se conoce en el este, en la península de Masoala y en la región del monte Ambato, a baja altitud."
+- heading: "Dónde verlo"
+  bullets:
+  - "Alrededor de Fort-Dauphin: en los bordes de las carreteras, las colinas y los pantanos, a menudo sin buscarlo."
+  - "En el Palmarium, en el canal de Pangalanes, donde las jarras crecen junto a los senderos."
+  - "Pregunte al guía en Nahampoana o de camino a Lokaro."
+  - "No arranque las jarras ni se las lleve: la exportación de nepentes está regulada."
+tips:
+- kind: bonplan
+  text: "Mire dentro de una jarra abierta: a menudo se ven hormigas e insectillos en plena digestión."
+- kind: avoid
+  text: "Echar agua o meter un dedo en la jarra: el líquido es necesario para la planta."
+faq:
+- q: "¿Es peligroso el nepente para las personas?"
+  a: "No. Solo atrapa pequeños insectos y no pica."
+- q: "¿Puedo llevarme semillas?"
+  a: "Los nepentes están protegidos por la convención CITES. Sin permiso de exportación, no se lleve ni plantas ni semillas."
+sources:
+- name: "Wikipedia: Nepenthes madagascariensis (en inglés)"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_madagascariensis"
+- name: "Wikipedia: Nepenthes masoalensis (en inglés)"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_masoalensis"
+related:
+- destinations/fort-dauphin
+- destinations/canal-des-pangalanes
+- nature/orchidees
+- itineraires/fort-dauphin-6-jours

@@ -1,0 +1,59 @@
+template: article
+kicker: "Fauna y flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna y flora"
+name: "Ranas"
+title: "Las ranas de Madagascar: mantelas, rana tomate y ranas arborícolas"
+description: "Madagascar alberga cientos de especies de ranas, casi todas exclusivas de la isla. La mantela dorada, la rana tomate, las ranas de ojos de joya y dónde verlas."
+intro: "Se viene a Madagascar por los lémures y los camaleones, y muchas veces uno se va deslumbrado por las ranas. Naranja vivo, rojo tomate, verdes con ojos dorados: la isla tiene cientos de especies, casi todas endémicas. Un paseo nocturno bajo la lluvia basta para ver una docena."
+"facts_title": "Lo esencial"
+facts:
+- label: "Especies"
+  value: "Varios cientos, casi todas endémicas"
+- label: "La más famosa"
+  value: "La mantela dorada, de 2 a 2,6 cm"
+- label: "La más redonda"
+  value: "La rana tomate, cerca de Maroantsetra"
+- label: "Mejor momento"
+  value: "Las noches de la estación de lluvias"
+sections:
+- heading: "Las mantelas, pequeñas joyas tóxicas"
+  paragraphs:
+  - "Las mantelas son ranitas terrestres, activas de día y de colores vivos. Se conocen unas diecisiete especies, todas malgaches. Su piel contiene toxinas que las hacen desagradables para los depredadores, como las ranas venenosas de Sudamérica, a las que se parecen sin estar emparentadas."
+  - "La mantela dorada mide de 2 a 2,6 cm y vive en unos pocos pantanos de pandanos por encima de 900 metros, alrededor de Andasibe y Moramanga. Está en peligro crítico, amenazada por la pérdida de hábitat y el comercio de mascotas."
+- heading: "La rana tomate y las ranas arborícolas"
+  photo: destinations/maroantsetra
+  paragraphs:
+  - "La rana tomate es redonda y de un rojo intenso, como su nombre indica. Vive en la región de Maroantsetra, en el noreste, donde a veces se la ve en cunetas y jardines durante la estación de lluvias."
+  - "Las ranas arborícolas del género Boophis, llamadas ranas de ojos de joya, tienen grandes ojos brillantes y una piel a menudo decorada. Se encuentran de noche sobre las hojas junto a los arroyos, en Andasibe o Ranomafana."
+- heading: "Una amenaza llegada de Asia"
+  paragraphs:
+  - "El sapo asiático, que llegó por el puerto de Tamatave hacia 2010, se ha extendido por la costa este. Es tóxico, y casi ningún animal malgache resiste su veneno. Los científicos siguen de cerca su avance."
+- heading: "Dónde y cómo verlas"
+  bullets:
+  - "Paseo nocturno en Andasibe o Ranomafana, mejor después de un chaparrón."
+  - "Una linterna frontal y un guía que conozca los arroyos."
+  - "No las toque: lo que lleva en las manos, crema solar o repelente, les hace daño, y algunas tienen la piel tóxica."
+  - "Quédese en el sendero para no aplastar huevos ni renacuajos."
+tips:
+- kind: bonplan
+  text: "Pida al guía que le haga escuchar los cantos: a menudo se oyen decenas de ranas antes de ver una."
+- kind: avoid
+  text: "Comprar una rana o un objeto que la contenga: el comercio es una de las grandes amenazas para las mantelas."
+faq:
+- q: "¿Son peligrosas las ranas malgaches?"
+  a: "No, si no se las toca. Las toxinas de las mantelas sirven para disuadir a los depredadores, no para atacar."
+- q: "¿Cuál es la mejor estación?"
+  a: "La estación cálida y húmeda, de noviembre a marzo, cuando cantan y se reproducen."
+sources:
+- name: "Wild Madagascar: las ranas de Madagascar (en inglés)"
+  url: "https://wildmadagascar.org/wildlife/frogs.html"
+- name: "Mongabay: el sapo asiático amenaza la fauna malgache (en inglés)"
+  url: "https://news.mongabay.com/2018/07/madagascars-native-fauna-defenseless-against-toxic-invasive-toads/"
+related:
+- destinations/andasibe
+- preparer/balades-de-nuit
+- nature/cameleons
+- nature/geckos-serpents

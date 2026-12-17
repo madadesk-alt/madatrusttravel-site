@@ -1,0 +1,56 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Népenthès"
+title: "Le népenthès, la plante carnivore de Madagascar : où le voir"
+description: "Madagascar a deux espèces de népenthès, des plantes carnivores en forme d'urne. Comment elles piègent les insectes, où les voir autour de Fort-Dauphin et sur le canal des Pangalanes."
+intro: "Au bord des routes de Fort-Dauphin, dans les marais et sur les collines rouges, pendent de drôles d'urnes vertes et jaunes munies d'un couvercle. Ce sont des népenthès, des plantes carnivores. Elles attirent les insectes avec leur nectar, les font glisser au fond et les digèrent."
+"facts_title": "L'essentiel"
+facts:
+- label: "Espèces"
+  value: "Deux à Madagascar"
+- label: "La plus répandue"
+  value: "Nepenthes madagascariensis, sur la côte est"
+- label: "Une première"
+  value: "Le premier népenthès jamais décrit, en 1658"
+- label: "Où le voir"
+  value: "Autour de Fort-Dauphin, canal des Pangalanes"
+sections:
+- heading: "Un piège en forme d'urne"
+  photo: img/nepenthes-palmarium
+  paragraphs:
+  - "Le népenthès est une plante grimpante dont les feuilles se terminent par une urne. Le bord est glissant et sucré : l'insecte attiré par le nectar tombe dans un liquide au fond et y est digéré. La plante en tire l'azote qui manque dans les sols pauvres où elle pousse."
+  - "Certaines petites araignées vivent dans les urnes et profitent des proies. La plante fleurit en septembre et octobre."
+- heading: "Deux espèces malgaches"
+  paragraphs:
+  - "Nepenthes madagascariensis pousse le long de la côte est et devient très commun au sud, autour de Fort-Dauphin. Il aime les marais près de la mer, mais on le trouve aussi sur les collines érodées. C'est le premier népenthès décrit par les Européens : Étienne de Flacourt, gouverneur de Fort-Dauphin, le mentionne en 1658."
+  - "Nepenthes masoalensis est beaucoup plus rare. On ne le connaît que dans l'est, sur la péninsule de Masoala et dans la région du mont Ambato, à basse altitude."
+- heading: "Où le voir"
+  bullets:
+  - "Autour de Fort-Dauphin : sur les bords de route, les collines et les marais, souvent sans même chercher."
+  - "Au Palmarium, sur le canal des Pangalanes, où les urnes poussent près des sentiers."
+  - "Demandez au guide à Nahampoana ou lors de la route vers Lokaro."
+  - "Ne cueillez pas les urnes et n'en rapportez pas : l'exportation des népenthès est réglementée."
+tips:
+- kind: bonplan
+  text: "Regardez à l'intérieur d'une urne ouverte : on y voit souvent des fourmis et des petits insectes en train d'être digérés."
+- kind: avoid
+  text: "Verser de l'eau ou glisser un doigt dans l'urne : le liquide est nécessaire à la plante."
+faq:
+- q: "Le népenthès est-il dangereux pour l'homme ?"
+  a: "Non. Il ne piège que de petits insectes et ne pique pas."
+- q: "Peut-on en rapporter des graines ?"
+  a: "Les népenthès sont protégés par la convention CITES. Sans permis d'exportation, n'emportez ni plante, ni graine."
+sources:
+- name: "Wikipédia : Nepenthes madagascariensis (en anglais)"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_madagascariensis"
+- name: "Wikipédia : Nepenthes masoalensis (en anglais)"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_masoalensis"
+related:
+- destinations/fort-dauphin
+- destinations/canal-des-pangalanes
+- nature/orchidees
+- itineraires/fort-dauphin-6-jours

@@ -1,0 +1,59 @@
+template: article
+kicker: "Fauna y flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna y flora"
+name: "Animales peligrosos"
+title: "Animales peligrosos en Madagascar: lo que de verdad hay que temer"
+description: "¿Hay animales peligrosos o venenosos en Madagascar? Serpientes, arañas, escorpiones, cocodrilos, animales marinos y perros: el riesgo real y los gestos sencillos para evitarlo."
+intro: "Buena noticia: Madagascar no tiene grandes fieras ni serpientes mortales en tierra firme. El fosa no ataca a las personas, y los lémures tampoco. Los riesgos reales son más pequeños y más corrientes: un mosquito, un perro, un baño en un río. Aquí va, por orden, lo que merece su atención."
+"facts_title": "Lo esencial"
+facts:
+- label: "Serpientes terrestres"
+  value: "Ninguna supone un peligro serio"
+- label: "El peligro n.º 1"
+  value: "Los mosquitos (paludismo, dengue)"
+- label: "En agua dulce"
+  value: "Cocodrilos y bilharziosis"
+- label: "Tras una mordedura de perro"
+  value: "Atención médica el mismo día"
+sections:
+- heading: "Las serpientes: casi todas inofensivas"
+  paragraphs:
+  - "La isla tiene más de 80 especies de serpientes y ninguna supone un peligro serio para las personas. No hay cobras, ni mambas, ni víboras. Las pocas especies venenosas de tierra tienen los colmillos al fondo de la boca: para inyectar veneno tendrían que morder durante mucho rato. Una mordedura duele e hincha, pero rara vez es grave."
+  - "En el mar viven dos serpientes marinas muy venenosas. No son agresivas y los accidentes son rarísimos. Basta con no tocarlas."
+- heading: "Arañas, escorpiones y escolopendras"
+  paragraphs:
+  - "La viuda negra malgache, una arañita negra con manchas rojas, es la única araña que conviene temer de verdad: su picadura, rara, puede ser grave y requiere ir al médico. Las grandes arañas del bosque, como la nefila, impresionan pero son inofensivas."
+  - "En el sur y el oeste, los escorpiones salen de noche y las escolopendras se esconden bajo piedras y maderas. Su picadura duele mucho, pero rara vez es grave en un adulto sano. Sacuda los zapatos por la mañana y no levante piedras con las manos desnudas."
+- heading: "En el agua"
+  paragraphs:
+  - "El cocodrilo del Nilo vive en algunos ríos y lagos. No se bañe en agua dulce sin preguntar a la gente del lugar, tanto más cuanto que allí también hay bilharziosis. En el mar, el riesgo viene sobre todo de las corrientes, los erizos y el pez piedra, escondido en el fondo de las lagunas. Los tiburones apenas son un problema en las lagunas protegidas por un arrecife."
+- heading: "Los riesgos reales del día a día"
+  bullets:
+  - "Los mosquitos: existen el paludismo y el dengue. Repelente, manga larga por la tarde, mosquitera y tratamiento preventivo según su médico."
+  - "Los perros callejeros: hay rabia. Tras una mordedura o un arañazo, lave mucho rato con agua y jabón y vaya al médico el mismo día."
+  - "Los lémures a los que se da de comer: un lémur acostumbrado a la comida puede morder. No les dé nada."
+  - "Los cebúes en la carretera y en los pueblos: déjeles espacio."
+tips:
+- kind: bonplan
+  text: "Lleve un pequeño botiquín: antiséptico, tiritas, un antihistamínico y unas pinzas para astillas y garrapatas."
+- kind: avoid
+  text: "Bañarse en un río o un lago sin preguntar: los cocodrilos y la bilharziosis no se ven desde la orilla."
+faq:
+- q: "¿Hay serpientes venenosas en Madagascar?"
+  a: "Algunas, pero ninguna serpiente terrestre es peligrosa para las personas. Solo dos serpientes marinas son muy venenosas, y no son agresivas."
+- q: "¿Es peligroso el fosa?"
+  a: "No. Es el mayor carnívoro de la isla, pero caza lémures y huye de las personas."
+sources:
+- name: "Wild Madagascar: las serpientes de Madagascar (en inglés)"
+  url: "https://wildmadagascar.org/wildlife/snakes.html"
+- name: "CDC: consejos de salud para Madagascar (en inglés)"
+  url: "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+related:
+- preparer/petites-betes
+- preparer/baignade
+- nature/geckos-serpents
+- nature/crocodiles
+- preparer/sante

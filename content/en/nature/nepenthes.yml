@@ -1,0 +1,56 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Pitcher plants"
+title: "Madagascar's pitcher plant, a carnivorous plant: where to see it"
+description: "Madagascar has two species of Nepenthes, carnivorous plants shaped like jugs. How they trap insects, and where to see them around Fort-Dauphin and on the Pangalanes Canal."
+intro: "Along the roads around Fort-Dauphin, in marshes and on red hillsides, hang odd green and yellow jugs with lids. These are pitcher plants, carnivorous plants. They lure insects with nectar, make them slip to the bottom and digest them."
+"facts_title": "Key facts"
+facts:
+- label: "Species"
+  value: "Two in Madagascar"
+- label: "Most widespread"
+  value: "Nepenthes madagascariensis, on the east coast"
+- label: "A first"
+  value: "The first Nepenthes ever described, in 1658"
+- label: "Where to see it"
+  value: "Around Fort-Dauphin, Pangalanes Canal"
+sections:
+- heading: "A jug-shaped trap"
+  photo: img/nepenthes-palmarium
+  paragraphs:
+  - "Nepenthes is a climbing plant whose leaves end in a pitcher. The rim is slippery and sweet: an insect drawn by the nectar falls into a liquid at the bottom and is digested. The plant gets the nitrogen missing from the poor soils where it grows."
+  - "Some small spiders live in the pitchers and share the prey. The plant flowers in September and October."
+- heading: "Two Malagasy species"
+  paragraphs:
+  - "Nepenthes madagascariensis grows along the east coast and becomes very common in the south, around Fort-Dauphin. It likes marshes near the sea but also grows on eroded hills. It was the first pitcher plant described by Europeans: Étienne de Flacourt, governor of Fort-Dauphin, mentioned it in 1658."
+  - "Nepenthes masoalensis is much rarer. It is known only from the east, on the Masoala Peninsula and around Mount Ambato, at low altitude."
+- heading: "Where to see it"
+  bullets:
+  - "Around Fort-Dauphin: on roadsides, hills and in marshes, often without even looking."
+  - "At the Palmarium on the Pangalanes Canal, where pitchers grow near the paths."
+  - "Ask the guide at Nahampoana or on the way to Lokaro."
+  - "Don't pick the pitchers or take any home: export of Nepenthes is regulated."
+tips:
+- kind: bonplan
+  text: "Look inside an open pitcher: you often see ants and small insects being digested."
+- kind: avoid
+  text: "Pouring water or poking a finger into the pitcher: the liquid matters to the plant."
+faq:
+- q: "Is the pitcher plant dangerous to people?"
+  a: "No. It only traps small insects and doesn't sting."
+- q: "Can I bring seeds home?"
+  a: "Pitcher plants are protected under CITES. Without an export permit, take neither plants nor seeds."
+sources:
+- name: "Wikipedia: Nepenthes madagascariensis"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_madagascariensis"
+- name: "Wikipedia: Nepenthes masoalensis"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_masoalensis"
+related:
+- destinations/fort-dauphin
+- destinations/canal-des-pangalanes
+- nature/orchidees
+- itineraires/fort-dauphin-6-jours

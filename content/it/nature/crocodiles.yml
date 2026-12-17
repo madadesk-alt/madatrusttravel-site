@@ -1,0 +1,59 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Coccodrilli"
+title: "I coccodrilli del Madagascar: dove vederli e come restare prudenti"
+description: "Il coccodrillo del Nilo è il più grande predatore dell'isola. Dove si vede (Ankarafantsika, Ankarana, lago sacro di Anivorano), cosa rappresenta per i malgasci e le precauzioni vicino all'acqua."
+intro: "Spesso lo si dimentica, ma il più grande predatore del Madagascar non è il fossa: è il coccodrillo del Nilo. Vive nei fiumi, nei laghi e nelle paludi, soprattutto nell'ovest e nel nord. Gli abitanti dei villaggi lo temono, e molti lo rispettano anche, a volte come un antenato."
+"facts_title": "L'essenziale"
+facts:
+- label: "Specie"
+  value: "Coccodrillo del Nilo (Crocodylus niloticus)"
+- label: "Stato in Madagascar"
+  value: "In calo in molti dei suoi vecchi habitat"
+- label: "La cosa più sorprendente"
+  value: "I coccodrilli delle grotte dell'Ankarana"
+- label: "La regola"
+  value: "Niente bagni in acqua dolce senza consiglio locale"
+sections:
+- heading: "Un grande predatore, raro da vedere"
+  paragraphs:
+  - "Il coccodrillo del Nilo caccia pesci, uccelli e mammiferi in fiumi, laghi e zone umide. Le popolazioni malgasce sono a volte considerate una sottospecie a sé. Sono molto diminuite, e oggi il coccodrillo è considerato minacciato in Madagascar."
+  - "Resta però pericoloso dove vive. In molti villaggi sulle rive dei laghi la gente racconta che qualcuno è stato ucciso di recente. Gli incidenti capitano soprattutto a chi lava i panni, pesca o attraversa a guado."
+- heading: "I coccodrilli delle grotte dell'Ankarana"
+  photo: destinations/ankarana
+  paragraphs:
+  - "Nella riserva dell'Ankarana, al nord, alcuni coccodrilli vivono nei fiumi sotterranei delle grotte. È un comportamento molto insolito, che interessa molto gli scienziati. Non si vedono durante una visita normale, ma fanno parte della leggenda del massiccio."
+- heading: "Dove osservarli"
+  bullets:
+  - "Il lago Ravelobe ad Ankarafantsika, vicino a Mahajanga: spesso si vedono dalla riva o in barca, con la guida."
+  - "Il lago sacro di Anivorano Nord, sulla strada per Diego-Suarez: qui i coccodrilli sono fady; si paga l'ingresso all'ufficio del mercato e un abitante vi accompagna."
+- heading: "Le buone abitudini vicino all'acqua"
+  bullets:
+  - "Non fate il bagno in fiumi, laghi e paludi senza chiedere agli abitanti."
+  - "State lontani dalla riva, soprattutto al crepuscolo e di notte."
+  - "Non campeggiate proprio accanto all'acqua durante una discesa del fiume."
+  - "Rispettate i fady: ad Anivorano non si disturbano né si cacciano i coccodrilli."
+tips:
+- kind: bonplan
+  text: "Ad Anivorano gli abitanti raccontano la leggenda del lago: chiedetela, è una bella storia."
+- kind: avoid
+  text: "Visitare una «fattoria dei coccodrilli» pensando di vedere animali selvatici: sono animali d'allevamento."
+faq:
+- q: "Ci sono coccodrilli in mare?"
+  a: "Non in mare aperto, ma possono comparire negli estuari e nelle mangrovie. Informatevi prima di fare il bagno vicino a una foce."
+- q: "Perché i coccodrilli di Anivorano sono sacri?"
+  a: "Secondo la leggenda, sarebbero gli abitanti di un villaggio sommerso. Da allora sono fady e non si devono cacciare né disturbare."
+sources:
+- name: "Wild Madagascar: i coccodrilli del Madagascar (in inglese)"
+  url: "https://wildmadagascar.org/wildlife/crocodiles.html"
+- name: "Madamagazine: il lago sacro di Anivorano (in inglese)"
+  url: "https://www.madamagazine.com/en/?p=2456"
+related:
+- destinations/ankarafantsika
+- destinations/ankarana
+- nature/animaux-dangereux
+- preparer/baignade

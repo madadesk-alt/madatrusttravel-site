@@ -1,0 +1,59 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Rane"
+title: "Le rane del Madagascar: mantelle, rana pomodoro e raganelle"
+description: "Il Madagascar ospita centinaia di specie di rane, quasi tutte esclusive dell'isola. La mantella dorata, la rana pomodoro, le raganelle dagli occhi di gioiello e dove vederle."
+intro: "Si va in Madagascar per i lemuri e i camaleonti, e spesso si riparte incantati dalle rane. Arancione vivo, rosso pomodoro, verdi con gli occhi dorati: l'isola ne conta centinaia di specie, quasi tutte endemiche. Basta un'uscita notturna sotto la pioggia per vederne una decina."
+"facts_title": "L'essenziale"
+facts:
+- label: "Specie"
+  value: "Diverse centinaia, quasi tutte endemiche"
+- label: "La più famosa"
+  value: "La mantella dorata, 2-2,6 cm"
+- label: "La più rotonda"
+  value: "La rana pomodoro, vicino a Maroantsetra"
+- label: "Momento migliore"
+  value: "Le notti della stagione delle piogge"
+sections:
+- heading: "Le mantelle, piccoli gioielli tossici"
+  paragraphs:
+  - "Le mantelle sono piccole rane terrestri, attive di giorno, dai colori vivaci. Se ne conoscono circa diciassette specie, tutte malgasce. La loro pelle contiene tossine che le rendono sgradevoli ai predatori, come le rane velenose del Sud America, a cui somigliano senza esserne parenti."
+  - "La mantella dorata misura 2-2,6 cm e vive in poche paludi a pandano oltre i 900 metri, intorno ad Andasibe e Moramanga. È in pericolo critico, minacciata dalla perdita dell'habitat e dal commercio di animali da compagnia."
+- heading: "La rana pomodoro e le raganelle"
+  photo: destinations/maroantsetra
+  paragraphs:
+  - "La rana pomodoro è rotonda e rosso vivo, come dice il nome. Vive nella regione di Maroantsetra, a nord-est, dove a volte la si incontra nei fossi e nei giardini durante la stagione delle piogge."
+  - "Le raganelle del genere Boophis, dette rane dagli occhi di gioiello, hanno grandi occhi lucenti e una pelle spesso decorata. Si trovano di notte sulle foglie lungo i ruscelli, ad Andasibe o a Ranomafana."
+- heading: "Una minaccia arrivata dall'Asia"
+  paragraphs:
+  - "Il rospo asiatico, arrivato dal porto di Tamatave intorno al 2010, si è diffuso sulla costa est. È tossico, e quasi nessun animale malgascio resiste al suo veleno. Gli scienziati ne seguono da vicino l'avanzata."
+- heading: "Dove e come vederle"
+  bullets:
+  - "Uscita notturna ad Andasibe o a Ranomafana, meglio dopo un acquazzone."
+  - "Una frontale e una guida che conosca i ruscelli."
+  - "Non toccatele: quello che avete sulle mani, crema solare o repellente, fa loro male, e alcune hanno la pelle tossica."
+  - "Restate sul sentiero per non schiacciare uova e girini."
+tips:
+- kind: bonplan
+  text: "Chiedete alla guida di farvi ascoltare i canti: spesso si sentono decine di rane prima di vederne una."
+- kind: avoid
+  text: "Comprare una rana o un oggetto che la contenga: il commercio è una delle grandi minacce per le mantelle."
+faq:
+- q: "Le rane malgasce sono pericolose?"
+  a: "No, se non le si tocca. Le tossine delle mantelle servono a scoraggiare i predatori, non ad attaccare."
+- q: "Qual è la stagione migliore?"
+  a: "La stagione calda e umida, da novembre a marzo, quando cantano e si riproducono."
+sources:
+- name: "Wild Madagascar: le rane del Madagascar (in inglese)"
+  url: "https://wildmadagascar.org/wildlife/frogs.html"
+- name: "Mongabay: il rospo asiatico minaccia la fauna malgascia (in inglese)"
+  url: "https://news.mongabay.com/2018/07/madagascars-native-fauna-defenseless-against-toxic-invasive-toads/"
+related:
+- destinations/andasibe
+- preparer/balades-de-nuit
+- nature/cameleons
+- nature/geckos-serpents

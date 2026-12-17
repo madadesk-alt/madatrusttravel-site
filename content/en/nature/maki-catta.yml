@@ -1,0 +1,55 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Ring-tailed lemur"
+title: "The ring-tailed lemur: where to see it in Madagascar"
+description: "The ring-tailed lemur is the world's best-known lemur, and it is endangered. How it lives, why its striped tail matters, and where to see it in the south: Isalo, Anja, Berenty."
+intro: "With its black-and-white ringed tail held up like a flag, the ring-tailed lemur is the lemur everyone recognises. People think it's very common, because every zoo has some. In the wild it lives only in the south and southwest of the island, and its numbers have fallen a long way."
+"facts_title": "Key facts"
+facts:
+- label: "Scientific name"
+  value: "Lemur catta"
+- label: "Weight"
+  value: "3 to 3.5 kg"
+- label: "Status"
+  value: "Endangered (IUCN)"
+- label: "Where to see it"
+  value: "Isalo, Anja, Berenty, Tsimanampetsotsa"
+sections:
+- heading: "A lemur that lives on the ground"
+  paragraphs:
+  - "The ring-tailed lemur is about the size of a house cat. It's the most terrestrial of the lemurs: it spends a lot of time on the ground, in dry forest, gallery forest along rivers and even among rocks. It eats fruit, figs above all, young leaves, flowers and bark."
+  - "Groups are led by females. When they move, ring-tailed lemurs hold their tails up, which helps keep the group together. In the morning they sit in the sun, arms spread, to warm up: photographers' favourite scene."
+- heading: "Why it is threatened"
+  paragraphs:
+  - "The IUCN lists the ring-tailed lemur as endangered. Its forests are shrinking, it is hunted, and young ones are captured to be sold as pets. Studies published in 2016 and 2017 suggested only a few thousand remain in the wild, a figure other researchers dispute. All agree on a steep decline."
+- heading: "Where to see it"
+  bullets:
+  - "Isalo National Park, especially Canyon des Makis, where groups are used to visitors."
+  - "Anja community reserve near Ambalavao, run by villagers, on the road to Isalo."
+  - "Berenty Reserve, near Fort-Dauphin."
+  - "Tsimanampetsotsa National Park, south of Tuléar, beside a salt lake."
+  photo: destinations/isalo
+tips:
+- kind: bonplan
+  text: "At Anja the entry fee goes straight to the village: one of the simplest and most worthwhile stops on the RN7."
+- kind: avoid
+  text: "Places where a lemur is put on your shoulders for a tip: these animals are often taken from the wild."
+faq:
+- q: "Is the ring-tailed lemur easy to see?"
+  a: "Yes, in the right places. At Anja, Isalo or Berenty, habituated groups let you watch them up close, almost guaranteed."
+- q: "Can I touch or feed it?"
+  a: "No. A fed lemur becomes dependent and can bite. Keep your distance and follow the guide."
+sources:
+- name: "Mongabay: will Madagascar lose its most iconic primate?"
+  url: "https://news.mongabay.com/2017/03/will-madagascar-lose-its-most-iconic-primate"
+- name: "Discover Wildlife: facts about ring-tailed lemurs"
+  url: "https://www.discoverwildlife.com/wildlife/mammals/facts-about-ring-tailed-lemurs"
+related:
+- nature/lemuriens
+- destinations/isalo
+- destinations/berenty
+- preparer/lemuriens-apprivoises

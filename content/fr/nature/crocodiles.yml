@@ -1,0 +1,59 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Crocodiles"
+title: "Les crocodiles de Madagascar : où les voir et comment rester prudent"
+description: "Le crocodile du Nil est le plus grand prédateur de l'île. Où on le voit (Ankarafantsika, Ankarana, lac sacré d'Anivorano), ce qu'il représente pour les Malgaches et les précautions près de l'eau."
+intro: "On l'oublie souvent, mais le plus grand prédateur de Madagascar n'est pas le fossa : c'est le crocodile du Nil. Il vit dans les rivières, les lacs et les marais, surtout dans l'ouest et le nord. Les villageois le craignent, et beaucoup le respectent aussi, parfois comme un ancêtre."
+"facts_title": "L'essentiel"
+facts:
+- label: "Espèce"
+  value: "Crocodile du Nil (Crocodylus niloticus)"
+- label: "Statut à Madagascar"
+  value: "En recul dans beaucoup de ses anciens habitats"
+- label: "Le plus étonnant"
+  value: "Les crocodiles des grottes de l'Ankarana"
+- label: "La règle"
+  value: "Pas de baignade en eau douce sans avis local"
+sections:
+- heading: "Un grand prédateur, rare à voir"
+  paragraphs:
+  - "Le crocodile du Nil chasse poissons, oiseaux et mammifères dans les rivières, les lacs et les zones humides. Les populations malgaches sont parfois rattachées à une sous-espèce propre à l'île. Elles ont beaucoup diminué, et le crocodile est aujourd'hui considéré comme menacé à Madagascar."
+  - "Il reste pourtant dangereux là où il vit. Dans de nombreux villages au bord des lacs, les habitants racontent qu'une personne a été tuée récemment. Les accidents arrivent surtout à ceux qui lavent le linge, pêchent ou traversent à gué."
+- heading: "Les crocodiles des grottes de l'Ankarana"
+  photo: destinations/ankarana
+  paragraphs:
+  - "Dans la réserve de l'Ankarana, au nord, des crocodiles vivent dans les rivières souterraines des grottes. C'est un comportement très inhabituel, qui intéresse beaucoup les scientifiques. On ne les voit pas lors d'une visite classique, mais ils font partie de la légende du massif."
+- heading: "Où les observer"
+  bullets:
+  - "Le lac Ravelobe, à Ankarafantsika, près de Mahajanga : on les voit souvent depuis la rive ou en bateau, avec le guide."
+  - "Le lac sacré d'Anivorano Nord, sur la route de Diego-Suarez : les crocodiles y sont fady, on paie l'entrée au bureau du marché et un villageois vous accompagne."
+- heading: "Les bons réflexes près de l'eau"
+  bullets:
+  - "Ne vous baignez pas dans les rivières, les lacs et les marais sans l'avis des habitants."
+  - "Restez à distance du bord, surtout au crépuscule et la nuit."
+  - "Ne campez pas tout près de l'eau lors d'une descente de fleuve."
+  - "Respectez les fady : à Anivorano, on ne dérange pas et on ne chasse pas les crocodiles."
+tips:
+- kind: bonplan
+  text: "À Anivorano, les villageois racontent la légende du lac : demandez-la, c'est une belle histoire."
+- kind: avoid
+  text: "Visiter une « ferme aux crocodiles » en pensant voir des animaux sauvages : ce sont des animaux d'élevage."
+faq:
+- q: "Y a-t-il des crocodiles en mer ?"
+  a: "Pas en pleine mer, mais on peut en croiser dans les estuaires et les mangroves. Renseignez-vous avant de vous baigner près d'une embouchure."
+- q: "Pourquoi les crocodiles d'Anivorano sont-ils sacrés ?"
+  a: "Selon la légende, ils seraient les habitants d'un village englouti. Ils sont fady depuis, et on ne doit ni les chasser ni les déranger."
+sources:
+- name: "Wild Madagascar : les crocodiles de Madagascar (en anglais)"
+  url: "https://wildmadagascar.org/wildlife/crocodiles.html"
+- name: "Madamagazine : le lac sacré d'Anivorano (en anglais)"
+  url: "https://www.madamagazine.com/en/?p=2456"
+related:
+- destinations/ankarafantsika
+- destinations/ankarana
+- nature/animaux-dangereux
+- preparer/baignade

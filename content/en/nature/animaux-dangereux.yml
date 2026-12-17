@@ -1,0 +1,59 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Dangerous animals"
+title: "Dangerous animals in Madagascar: what you really need to watch for"
+description: "Are there dangerous or venomous animals in Madagascar? Snakes, spiders, scorpions, crocodiles, sea creatures and dogs: the real risk, and simple ways to avoid it."
+intro: "Good news: Madagascar has no big predators and no deadly land snakes. The fossa doesn't attack people, and neither do lemurs. The real risks are smaller and more ordinary: a mosquito, a dog, a swim in a river. Here, in order, is what deserves your attention."
+"facts_title": "Key facts"
+facts:
+- label: "Land snakes"
+  value: "None poses a serious danger"
+- label: "Real danger no. 1"
+  value: "Mosquitoes (malaria, dengue)"
+- label: "In fresh water"
+  value: "Crocodiles and bilharzia"
+- label: "After a dog bite"
+  value: "Treatment the same day"
+sections:
+- heading: "Snakes: almost all harmless"
+  paragraphs:
+  - "The island has more than 80 snake species, and none poses a serious danger to people. There are no cobras, mambas or vipers. The few venomous species on land have their fangs at the back of the mouth: to inject venom they would have to bite for a long time. A bite hurts and swells but is rarely serious."
+  - "At sea, two highly venomous sea snakes live in Malagasy waters. They aren't aggressive and accidents are very rare. Just don't touch them."
+- heading: "Spiders, scorpions and centipedes"
+  paragraphs:
+  - "The Malagasy black widow, a small black spider with red markings, is the only spider really worth worrying about: its bite is rare but can be serious and needs a doctor. The big forest spiders, such as the golden orb-weaver, look impressive but are harmless."
+  - "In the south and west, scorpions come out at night and centipedes hide under stones and wood. Their sting is very painful but rarely serious for a healthy adult. Shake out your shoes in the morning and don't lift stones with bare hands."
+- heading: "In the water"
+  paragraphs:
+  - "Nile crocodiles live in some rivers and lakes. Don't swim in fresh water without asking local people, all the more so because bilharzia is present there too. At sea, the risk comes mostly from currents, sea urchins and the stonefish hidden on lagoon floors. Sharks are hardly a problem in lagoons protected by a reef."
+- heading: "The real everyday risks"
+  bullets:
+  - "Mosquitoes: malaria and dengue exist. Repellent, long sleeves in the evening, a mosquito net, and preventive treatment as your doctor advises."
+  - "Stray dogs: rabies is present. After a bite or scratch, wash for a long time with soap and water and see a doctor the same day."
+  - "Lemurs that are fed: a lemur used to food can bite. Don't give them anything."
+  - "Zebus on the road and in villages: give them room."
+tips:
+- kind: bonplan
+  text: "Pack a small kit: antiseptic, plasters, an antihistamine and tweezers for splinters and ticks."
+- kind: avoid
+  text: "Swimming in a river or lake without asking local people: crocodiles and bilharzia can't be seen from the bank."
+faq:
+- q: "Are there venomous snakes in Madagascar?"
+  a: "A few, but no land snake is dangerous to people. Only two sea snakes are highly venomous, and they aren't aggressive."
+- q: "Is the fossa dangerous?"
+  a: "No. It's the island's largest carnivore, but it hunts lemurs and avoids people."
+sources:
+- name: "Wild Madagascar: snakes of Madagascar"
+  url: "https://wildmadagascar.org/wildlife/snakes.html"
+- name: "CDC: travel health advice for Madagascar"
+  url: "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+related:
+- preparer/petites-betes
+- preparer/baignade
+- nature/geckos-serpents
+- nature/crocodiles
+- preparer/sante

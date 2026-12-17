@@ -1,0 +1,56 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Nepente"
+title: "La nepente, la pianta carnivora del Madagascar: dove vederla"
+description: "Il Madagascar ha due specie di nepente, piante carnivore a forma di urna. Come catturano gli insetti e dove vederle intorno a Fort-Dauphin e sul canale dei Pangalanes."
+intro: "Ai bordi delle strade di Fort-Dauphin, nelle paludi e sulle colline rosse pendono strane urne verdi e gialle con un coperchio. Sono nepenti, piante carnivore. Attirano gli insetti con il nettare, li fanno scivolare sul fondo e li digeriscono."
+"facts_title": "L'essenziale"
+facts:
+- label: "Specie"
+  value: "Due in Madagascar"
+- label: "La più diffusa"
+  value: "Nepenthes madagascariensis, sulla costa est"
+- label: "Un primato"
+  value: "La prima nepente mai descritta, nel 1658"
+- label: "Dove vederla"
+  value: "Intorno a Fort-Dauphin, canale dei Pangalanes"
+sections:
+- heading: "Una trappola a forma di urna"
+  photo: img/nepenthes-palmarium
+  paragraphs:
+  - "La nepente è una pianta rampicante le cui foglie terminano con un'urna. Il bordo è scivoloso e zuccherino: l'insetto attirato dal nettare cade in un liquido sul fondo e viene digerito. Così la pianta ricava l'azoto che manca nei suoli poveri dove cresce."
+  - "Alcuni piccoli ragni vivono nelle urne e approfittano delle prede. La pianta fiorisce a settembre e ottobre."
+- heading: "Due specie malgasce"
+  paragraphs:
+  - "Nepenthes madagascariensis cresce lungo la costa est e diventa molto comune al sud, intorno a Fort-Dauphin. Ama le paludi vicino al mare, ma si trova anche sulle colline erose. È la prima nepente descritta dagli europei: Étienne de Flacourt, governatore di Fort-Dauphin, la cita nel 1658."
+  - "Nepenthes masoalensis è molto più rara. È nota solo nell'est, sulla penisola di Masoala e nella regione del monte Ambato, a bassa quota."
+- heading: "Dove vederla"
+  bullets:
+  - "Intorno a Fort-Dauphin: ai bordi delle strade, sulle colline e nelle paludi, spesso senza neanche cercarla."
+  - "Al Palmarium, sul canale dei Pangalanes, dove le urne crescono vicino ai sentieri."
+  - "Chiedete alla guida a Nahampoana o lungo la strada per Lokaro."
+  - "Non raccogliete le urne e non portatele via: l'esportazione delle nepenti è regolamentata."
+tips:
+- kind: bonplan
+  text: "Guardate dentro un'urna aperta: spesso si vedono formiche e piccoli insetti in piena digestione."
+- kind: avoid
+  text: "Versare acqua o infilare un dito nell'urna: il liquido serve alla pianta."
+faq:
+- q: "La nepente è pericolosa per l'uomo?"
+  a: "No. Cattura solo piccoli insetti e non punge."
+- q: "Posso portare a casa dei semi?"
+  a: "Le nepenti sono protette dalla convenzione CITES. Senza permesso di esportazione, non portate via né piante né semi."
+sources:
+- name: "Wikipedia: Nepenthes madagascariensis (in inglese)"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_madagascariensis"
+- name: "Wikipedia: Nepenthes masoalensis (in inglese)"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_masoalensis"
+related:
+- destinations/fort-dauphin
+- destinations/canal-des-pangalanes
+- nature/orchidees
+- itineraires/fort-dauphin-6-jours
