@@ -1,0 +1,62 @@
+template: itinerary
+name: "Fort-Dauphin and Berenty in 6 days"
+title: "Fort-Dauphin in 6 days: Lokaro, Berenty and Andohahela | MadaTrust"
+description: "A 6-day itinerary in the Anosy region: Lokaro bay, Nahampoana reserve, two days at Berenty with its sifakas, and the spiny forest of Andohahela."
+kicker: "Itinerary · 6 days"
+photo: destinations/fort-dauphin
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "Fort-Dauphin, in the far southeast, is reachable in practice only by plane. In return, within a small radius you find beaches, rainforest, spiny forest and the dancing lemurs of Berenty. Six days let you see it all without rushing, with two nights in the reserve."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "6 days, 5 nights"
+- label: "Best time"
+  value: "April to December, outside cyclone season"
+- label: "Pace"
+  value: "Moderate, one long drive there and back to Berenty"
+- label: "Transport"
+  value: "Flight from Tana, then car with driver and boat"
+days:
+- days: '1'
+  title: "Arrival and Nahampoana"
+  page: destinations/fort-dauphin
+  text: "Flight from Tana, about two hours. In the afternoon, Nahampoana reserve near town: lemurs, chameleons, tortoises and a botanical garden on easy trails."
+  night: "Fort-Dauphin"
+- days: '2'
+  title: "Lokaro bay"
+  page: destinations/fort-dauphin
+  text: "A day at Lokaro, north of town, by boat or 4x4 depending on the sea: beaches, dunes, turquoise water and lunch there. Back in the late afternoon."
+  night: "Fort-Dauphin"
+- days: '3'
+  title: "Road to Berenty"
+  page: destinations/berenty
+  text: "About 90 km west, three to four hours' drive. The landscape changes suddenly: after the mountains, the spiny forest and its Didiereaceae. Arrive at the reserve, first walk in the late afternoon and a night walk."
+  night: "Berenty"
+- days: '4'
+  title: "Berenty"
+  page: destinations/berenty
+  text: "Morning in the tamarind gallery forest along the Mandrare: ring-tailed lemurs, brown lemurs and Verreaux's sifakas crossing the clearings in sideways leaps. In the afternoon, the spiny forest plot."
+  night: "Berenty"
+- days: '5'
+  title: "Back via Andohahela"
+  page: destinations/andohahela
+  text: "On the way back, stop at the Ihazofotsy or Tsimelahy sector of Andohahela National Park, depending on the road: spiny forest, triangle palms. Night in Fort-Dauphin."
+  night: "Fort-Dauphin"
+- days: '6'
+  title: "Departure"
+  page: destinations/fort-dauphin
+  text: "Free morning in town or on Libanona beach, then flight to Tana. Leave some margin: flights from the south are sometimes rescheduled."
+tips:
+- kind: bonplan
+  text: "Add two or three nights at Sainte-Luce if you have time: littoral forest and, from June to November, whales offshore."
+- kind: avoid
+  text: "Coming from January to March: it is cyclone season, and the road to Berenty can be cut."
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+- destinations/andohahela
+- destinations/sainte-luce

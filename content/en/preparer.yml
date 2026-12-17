@@ -6,7 +6,7 @@ kicker: Plan
 breadcrumb:
 - name: Madagascar
   page: index
-intro: A hundred and five guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
+intro: A hundred and seven guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
 more: Read the guide
 items:
 - name: Visas and entry
@@ -63,6 +63,9 @@ items:
 - name: Money and exchange
   page: preparer/argent
   text: The ariary, where to change money, ATMs, cards and how much cash to carry.
+- name: "Paying by phone"
+  page: preparer/mobile-money
+  text: "MVola, Orange Money, Airtel Money: what you need to pay by phone, and good habits."
 - name: Ariary or Malagasy franc?
   page: preparer/ariary-franc-malgache
   text: 'Why prices are still quoted in francs, and how not to pay five times too much.'
@@ -138,6 +141,9 @@ items:
 - name: "The last night before your flight"
   page: preparer/derniere-nuit-tana
   text: "Sleeping near Ivato, enjoying Tana and leaving in time for a late flight."
+- name: "Day trips from Tana"
+  page: preparer/excursions-depuis-tana
+  text: "Ambohimanga, Lemurs' Park, Mantasoa, Ampefy: where to go with a free day in Tana."
 - name: "Hotels: what to expect"
   page: preparer/hotels
   text: "Hot water, power cuts, mosquito nets: what you get at each budget."

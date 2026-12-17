@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Centocinque guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Centosette guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -63,6 +63,9 @@ items:
 - name: Denaro e cambio
   page: preparer/argent
   text: L'ariary, dove cambiare, bancomat, carte e quanti contanti portare.
+- name: "Pagare con il telefono"
+  page: preparer/mobile-money
+  text: "MVola, Orange Money, Airtel Money: cosa serve per pagare con il telefono e le buone abitudini."
 - name: Ariary o franco malgascio?
   page: preparer/ariary-franc-malgache
   text: 'Perché i prezzi si dicono ancora in franchi, e come non pagare cinque volte di più.'
@@ -138,6 +141,9 @@ items:
 - name: "L'ultima notte prima del volo"
   page: preparer/derniere-nuit-tana
   text: "Dormire vicino a Ivato, godersi Tana e partire in tempo per un volo serale."
+- name: "Escursioni da Tana"
+  page: preparer/excursions-depuis-tana
+  text: "Ambohimanga, Lemurs' Park, Mantasoa, Ampefy: dove andare con un giorno libero a Tana."
 - name: "Gli hotel, cosa aspettarsi"
   page: preparer/hotels
   text: "Acqua calda, blackout, zanzariera: cosa si trova a seconda del budget."

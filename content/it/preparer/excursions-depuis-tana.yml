@@ -1,0 +1,58 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Escursioni da Tana"
+title: "Escursioni di un giorno da Antananarivo: dove andare con un giorno libero"
+description: "Un giorno o due a Tana prima di un volo? Ambohimanga, Lemurs' Park, Mantasoa, Ambatolampy, Ampefy: tempi di strada, cosa vedere e consigli per scegliere."
+intro: "Molti viaggiatori passano un giorno in più a Tana all'inizio o alla fine del viaggio, con un volo presto o tardi. Invece di restare in città, si può uscire sugli Altopiani. Il vero problema non è la distanza ma il traffico per uscire dalla capitale: partite presto e scegliete una sola meta."
+"facts_title": "L'essenziale"
+facts:
+- label: "La più vicina"
+  value: "Ambohimanga, circa 24 km"
+- label: "Per vedere i lemuri"
+  value: "Lemurs' Park, circa 22 km"
+- label: "Per un lago"
+  value: "Mantasoa, 1 h 30-2 h"
+- label: "La regola"
+  value: "Partire presto, una sola meta"
+sections:
+- heading: "Ambohimanga, la collina reale"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "A circa 24 km a nord-est, la collina sacra dei re merina, patrimonio mondiale dell'UNESCO. Si visitano il recinto, le porte di pietra e il palazzo di legno, con vista sulle risaie. Basta mezza giornata, e si può abbinare alla città alta di Tana."
+- heading: "Lemurs' Park"
+  paragraphs:
+  - "Un parco botanico privato di circa 5 ettari, una ventina di chilometri a ovest sulla RN1. Nove specie di lemuri vivono in libertà. Non è una foresta selvaggia, ma è una soluzione onesta se non avete tempo per un parco nazionale. Il parco organizza anche il trasporto da Tana, su prenotazione."
+- heading: "Mantasoa e il suo lago"
+  photo: destinations/mantasoa
+  paragraphs:
+  - "A est, a un'ora e mezza o due di strada, il lago di Mantasoa e la casa di Jean Laborde, l'industriale che qui fabbricava attrezzi e cannoni per la regina nell'Ottocento. Si passeggia e si pranza in riva al lago. È anche una meta del fine settimana per gli abitanti di Tana."
+- heading: "Ambatolampy e Ampefy"
+  photo: destinations/ampefy
+  paragraphs:
+  - "A sud, sulla RN7, Ambatolampy è a circa due ore: si vedono colare le pentole in alluminio riciclato, con la foresta di Manjakatompo accanto. A ovest, Ampefy e il lago Itasy sono a 2 h 30-3 h: cascate della Lily, geyser di Analavory. Si può fare in giornata, ma una notte sul posto è più piacevole."
+tips:
+- kind: bonplan
+  text: "Partite prima delle 7: evitate gli ingorghi in uscita da Tana e rientrate prima di quelli serali."
+- kind: avoid
+  text: "Programmare un'escursione lontana il giorno di un volo internazionale: tenete almeno tre ore di margine per arrivare a Ivato."
+faq:
+- q: "Si può andare ad Andasibe in giornata?"
+  a: "È possibile ma lungo: circa tre ore di strada per tratta. Meglio dormire lì una notte per sentire gli indri al mattino."
+- q: "Serve un autista?"
+  a: "È la soluzione più semplice. I taxi-brousse servono queste città, ma non sempre i siti stessi, e gli orari sono incerti."
+sources:
+- name: "Lonely Planet: Lemurs' Park (in inglese)"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/lemurs-park/a/poi-sig/1523875/1331309"
+- name: "UNESCO: la collina reale di Ambohimanga (in francese)"
+  url: "https://whc.unesco.org/fr/list/950"
+related:
+- destinations/ambohimanga
+- destinations/mantasoa
+- destinations/ampefy
+- preparer/derniere-nuit-tana
+- preparer/lemuriens-apprivoises

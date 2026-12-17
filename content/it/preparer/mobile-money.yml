@@ -1,0 +1,62 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Pagare con il telefono"
+title: "MVola, Orange Money, Airtel Money: pagare con il telefono in Madagascar"
+description: "Come funziona il mobile money in Madagascar, cosa serve per usarlo in viaggio, come ricaricare, pagare un autista o un hotel ed evitare errori."
+intro: "In Madagascar molte persone non hanno un conto in banca, ma quasi tutti hanno un telefono. Con il telefono si pagano il taxi, il negozio, la bolletta della luce o la guida. Per un viaggiatore non è indispensabile, ma è comodo per pagare un autista, mandare un acconto o non girare con grosse mazzette di banconote."
+"facts_title": "L'essenziale"
+facts:
+- label: "I tre servizi"
+  value: "MVola (Yas), Orange Money, Airtel Money"
+- label: "Cosa serve"
+  value: "Una SIM malgascia a vostro nome"
+- label: "Pagare un negozio MVola"
+  value: "Senza costi per il cliente dal 2026"
+- label: "L'abitudine"
+  value: "Conservare l'SMS di conferma"
+sections:
+- heading: "Come funziona"
+  paragraphs:
+  - "Ogni operatore ha il suo portafoglio: MVola con Yas, Orange Money con Orange, Airtel Money con Airtel. Il conto è legato al vostro numero. Si usa con un codice breve digitato sulla tastiera o con l'app, e ogni operazione si conferma con un codice segreto."
+  - "Per aprirlo serve una SIM locale, comprata in negozio con il passaporto. Di solito il conto mobile money si attiva contemporaneamente. Con una eSIM straniera non avrete accesso."
+- heading: "Mettere soldi sul conto"
+  paragraphs:
+  - "La cosa più semplice è passare da un agente: questi chioschi con i colori dell'operatore sono ovunque, fino nei villaggi. Consegnate le banconote e l'agente accredita il conto. Per prelevare è il contrario. Nei posti piccoli l'agente non sempre ha abbastanza contanti o credito: meglio farlo in città."
+  - "MVola e Orange Money permettono anche di ricaricare dall'estero con carta bancaria sui loro siti, pagando una commissione. Controllate l'importo al momento del pagamento."
+- heading: "Pagare e inviare"
+  paragraphs:
+  - "Per pagare inserite il numero della persona o del negozio, l'importo in ariary e il codice. Entrambi ricevete un SMS. Da ottobre 2026 MVola non fa più pagare costi al cliente quando paga un esercente affiliato. Tra privati si applica una piccola percentuale, e anche il prelievo in contanti costa qualcosa a chi riceve."
+  - "Restate con lo stesso operatore della persona che pagate: un invio da Orange Money a MVola è possibile, ma costa di più."
+- heading: "Le buone abitudini"
+  bullets:
+  - "Controllate due volte il numero prima di confermare: un invio al numero sbagliato è difficile da recuperare."
+  - "Conservate ogni SMS di conferma: è la vostra ricevuta."
+  - "Cambiate il codice segreto predefinito appena aperto il conto."
+  - "Chiedete prima se l'autista o l'hotel preferiscono che copriate voi i costi di prelievo."
+  - "Tenete sempre dei contanti: nei mercati, in campagna e quando cade la rete funzionano solo le banconote."
+tips:
+- kind: bonplan
+  text: "Per un autista o una guida prenotati a distanza, un acconto via mobile money evita un bonifico internazionale lento e costoso."
+- kind: avoid
+  text: "Accettare un prestito proposto dall'app, o dare il codice segreto a qualcuno che vi sta «aiutando»."
+faq:
+- q: "Posso usarlo senza SIM malgascia?"
+  a: "No. Il conto è legato a un numero locale. La SIM costa poco e si compra in pochi minuti con il passaporto."
+- q: "Gli hotel accettano il mobile money?"
+  a: "Sempre di più, soprattutto le piccole strutture e le guide indipendenti. Chiedete numero e operatore prima di pagare."
+sources:
+- name: "Mind of a Hitchhiker: soldi in Madagascar, Orange Money e MVola (in inglese)"
+  url: "https://mindofahitchhiker.com/?p=18145"
+- name: "AllAfrica: MVola elimina i costi di pagamento presso gli esercenti (in francese)"
+  url: "https://fr.allafrica.com/stories/202610060455.html"
+related:
+- preparer/argent
+- preparer/telephone-internet
+- preparer/ariary-franc-malgache
+- preparer/pourboires-marchandage
+"checked_on": "17 dicembre 2026"

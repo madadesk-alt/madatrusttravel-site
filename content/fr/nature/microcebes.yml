@@ -1,0 +1,55 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Microcèbes"
+title: "Les microcèbes, les plus petits primates du monde : où les voir à Madagascar"
+description: "Les microcèbes sont des lémuriens de quelques dizaines de grammes, actifs la nuit. Qui ils sont, le microcèbe de Berthe de Kirindy, et comment les repérer lors d'une sortie nocturne."
+intro: "Dans le faisceau d'une lampe, deux petits yeux orange brillent dans un buisson, puis disparaissent. C'est un microcèbe. Ces lémuriens tiennent dans le creux de la main et ne sortent que la nuit. Le plus petit d'entre eux, le microcèbe de Berthe, pèse autour de 30 grammes : c'est le plus petit primate connu."
+"facts_title": "L'essentiel"
+facts:
+- label: "Genre"
+  value: "Microcebus, plus d'une vingtaine d'espèces"
+- label: "Le record"
+  value: "Microcèbe de Berthe, environ 30 g"
+- label: "Activité"
+  value: "Nocturne"
+- label: "Où les voir"
+  value: "Sorties de nuit, presque partout dans l'île"
+sections:
+- heading: "Des lémuriens de poche"
+  paragraphs:
+  - "Les microcèbes vivent dans toutes les forêts de l'île, humides comme sèches. Grâce aux analyses génétiques, on en a décrit beaucoup de nouvelles espèces ces dernières décennies, qui se ressemblent tellement que seuls les spécialistes les distinguent."
+  - "Ils mangent des fruits, des fleurs, de la gomme d'arbre, des insectes et les gouttes sucrées que laissent certains insectes. Pour économiser leur énergie, beaucoup tombent chaque jour dans une sorte de torpeur, leur température baissant pendant quelques heures."
+- heading: "Le microcèbe de Berthe, champion du monde"
+  paragraphs:
+  - "Découvert en 1992 dans la forêt de Kirindy, près de Morondava, il mesure 9 à 11 cm sans la queue et pèse en moyenne 30 grammes. Il porte le nom de Berthe Rakotosamimanana, primatologue malgache. Il vit seul, dort dans les enchevêtrements de lianes et se reproduit une fois par an, en novembre."
+  - "Il ne vit que dans quelques forêts sèches du Menabe, qui reculent vite. Dans la même forêt vit le microcèbe gris, environ deux fois plus gros."
+- heading: "Où et comment les voir"
+  bullets:
+  - "Sur une balade de nuit avec un guide : Kirindy, Berenty, Andasibe, Ranomafana, Sainte-Luce et bien d'autres."
+  - "Cherchez le reflet orange des yeux à hauteur de buisson : leurs yeux renvoient la lumière de la lampe."
+  - "Ne gardez pas la lampe braquée sur l'animal et n'utilisez pas le flash à répétition."
+  - "Ne laissez pas un guide les attirer avec de la banane ou du miel pour la photo."
+tips:
+- kind: bonplan
+  text: "Une lampe frontale à lumière rouge dérange moins les animaux et suffit pour marcher."
+- kind: avoid
+  text: "Les sorties où l'on appâte les microcèbes avec des fruits : cela change leur comportement."
+faq:
+- q: "Est-ce sûr d'en voir un ?"
+  a: "Pas garanti, mais fréquent sur une sortie de nuit d'une heure ou deux avec un bon guide, surtout en saison chaude."
+- q: "Peut-on les photographier ?"
+  a: "Oui, de loin et sans flash répété. Un téléphone donne rarement une bonne image : profitez surtout du moment."
+sources:
+- name: "Wikipédia : le microcèbe de Berthe (en anglais)"
+  url: "https://en.wikipedia.org/wiki/Madame_Berthe%27s_mouse_lemur"
+- name: "Animal Diversity Web : Microcebus berthae (en anglais)"
+  url: "https://animaldiversity.org/accounts/Microcebus_berthae/"
+related:
+- preparer/balades-de-nuit
+- nature/lemuriens
+- nature/foret-de-kirindy
+- destinations/berenty

@@ -1,0 +1,58 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Day trips from Tana"
+title: "Day trips from Antananarivo: where to go with a free day"
+description: "A day or two in Tana before a flight? Ambohimanga, Lemurs' Park, Mantasoa, Ambatolampy, Ampefy: driving times, what's there and tips for choosing."
+intro: "Many travellers spend an extra day in Tana at the start or end of a trip, with an early or late flight. Rather than staying in town, you can get out into the highlands. The real issue isn't distance but the traffic jams leaving the capital: set off early and pick just one destination."
+"facts_title": "Key facts"
+facts:
+- label: "Closest"
+  value: "Ambohimanga, about 24 km"
+- label: "To see lemurs"
+  value: "Lemurs' Park, about 22 km"
+- label: "For a lake"
+  value: "Mantasoa, 1.5 to 2 hours"
+- label: "The rule"
+  value: "Leave early, one destination only"
+sections:
+- heading: "Ambohimanga, the royal hill"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "About 24 km northeast, the sacred hill of the Merina kings, a UNESCO World Heritage site. You visit the enclosure, the stone gates and the wooden palace, with a view over the rice fields. Half a day is enough, and you can combine it with Tana's upper town."
+- heading: "Lemurs' Park"
+  paragraphs:
+  - "A private botanical park of about 5 hectares, some twenty kilometres west on the RN1. Nine lemur species roam freely. It isn't wild forest, but it is an honest option if you have no time to visit a national park. The park also arranges transport from Tana, booked in advance."
+- heading: "Mantasoa and its lake"
+  photo: destinations/mantasoa
+  paragraphs:
+  - "To the east, an hour and a half to two hours' drive, Lake Mantasoa and the house of Jean Laborde, the industrialist who made tools and cannons here for the queen in the 19th century. You walk, and have lunch by the water. It is also a weekend spot for people from Tana."
+- heading: "Ambatolampy and Ampefy"
+  photo: destinations/ampefy
+  paragraphs:
+  - "To the south on the RN7, Ambatolampy is about two hours away: you can watch pots being cast from recycled aluminium, with Manjakatompo forest nearby. To the west, Ampefy and Lake Itasy are 2.5 to 3 hours away: the Lily falls and the Analavory geysers. It can be done in a day, but a night there is more pleasant."
+tips:
+- kind: bonplan
+  text: "Leave before 7am: you miss the traffic out of Tana and get back before the evening jams."
+- kind: avoid
+  text: "Planning a far-off trip on the day of an international flight: keep at least three hours' margin to reach Ivato."
+faq:
+- q: "Can I visit Andasibe as a day trip?"
+  a: "It's possible but long: about three hours' drive each way. Better to stay a night and hear the indris in the morning."
+- q: "Do I need a driver?"
+  a: "It's the simplest option. Taxi-brousses serve these towns, but not always the sites themselves, and departure times are uncertain."
+sources:
+- name: "Lonely Planet: Lemurs' Park"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/lemurs-park/a/poi-sig/1523875/1331309"
+- name: "UNESCO: Royal Hill of Ambohimanga"
+  url: "https://whc.unesco.org/fr/list/950"
+related:
+- destinations/ambohimanga
+- destinations/mantasoa
+- destinations/ampefy
+- preparer/derniere-nuit-tana
+- preparer/lemuriens-apprivoises

@@ -1,0 +1,55 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Mouse lemurs"
+title: "Mouse lemurs, the world's smallest primates: where to see them in Madagascar"
+description: "Mouse lemurs are lemurs weighing a few dozen grams that come out at night. Who they are, Madame Berthe's mouse lemur of Kirindy, and how to spot them on a night walk."
+intro: "In the beam of a torch, two small orange eyes shine in a bush, then vanish. It's a mouse lemur. These lemurs fit in the palm of your hand and only come out at night. The smallest of them, Madame Berthe's mouse lemur, weighs around 30 grams: the smallest primate known."
+"facts_title": "Key facts"
+facts:
+- label: "Genus"
+  value: "Microcebus, more than twenty species"
+- label: "The record"
+  value: "Madame Berthe's mouse lemur, about 30 g"
+- label: "Active"
+  value: "At night"
+- label: "Where to see them"
+  value: "Night walks, almost everywhere on the island"
+sections:
+- heading: "Pocket-sized lemurs"
+  paragraphs:
+  - "Mouse lemurs live in every kind of forest on the island, wet and dry. Thanks to genetic studies, many new species have been described in recent decades, and they look so alike that only specialists can tell them apart."
+  - "They eat fruit, flowers, tree gum, insects and the sugary drops some insects leave behind. To save energy, many slip into a kind of torpor every day, their body temperature dropping for a few hours."
+- heading: "Madame Berthe's mouse lemur, world champion"
+  paragraphs:
+  - "Discovered in 1992 in Kirindy Forest near Morondava, it measures 9 to 11 cm without the tail and weighs 30 grams on average. It is named after Berthe Rakotosamimanana, a Malagasy primatologist. It lives alone, sleeps in tangles of vines and breeds once a year, in November."
+  - "It lives only in a few dry forests in the Menabe region, which are shrinking fast. The grey mouse lemur, about twice its size, shares the same forest."
+- heading: "Where and how to see them"
+  bullets:
+  - "On a night walk with a guide: Kirindy, Berenty, Andasibe, Ranomafana, Sainte-Luce and many more."
+  - "Look for the orange glow of eyes at bush height: their eyes reflect the torchlight."
+  - "Don't keep the beam fixed on the animal and don't fire the flash again and again."
+  - "Don't let a guide lure them with banana or honey for a photo."
+tips:
+- kind: bonplan
+  text: "A head torch with a red light disturbs animals less and is enough to walk by."
+- kind: avoid
+  text: "Night walks where mouse lemurs are baited with fruit: it changes their behaviour."
+faq:
+- q: "Am I sure to see one?"
+  a: "Not guaranteed, but common on a one or two hour night walk with a good guide, especially in the hot season."
+- q: "Can I photograph them?"
+  a: "Yes, from a distance and without repeated flash. A phone rarely gets a good picture: mostly, enjoy the moment."
+sources:
+- name: "Wikipedia: Madame Berthe's mouse lemur"
+  url: "https://en.wikipedia.org/wiki/Madame_Berthe%27s_mouse_lemur"
+- name: "Animal Diversity Web: Microcebus berthae"
+  url: "https://animaldiversity.org/accounts/Microcebus_berthae/"
+related:
+- preparer/balades-de-nuit
+- nature/lemuriens
+- nature/foret-de-kirindy
+- destinations/berenty

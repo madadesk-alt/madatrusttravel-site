@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ciento cinco guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Ciento siete guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -63,6 +63,9 @@ items:
 - name: Dinero y cambio
   page: preparer/argent
   text: El ariary, dónde cambiar, cajeros, tarjetas y cuánto efectivo llevar.
+- name: "Pagar con el móvil"
+  page: preparer/mobile-money
+  text: "MVola, Orange Money, Airtel Money: qué hace falta para pagar con el móvil y buenos hábitos."
 - name: ¿Ariary o franco malgache?
   page: preparer/ariary-franc-malgache
   text: 'Por qué los precios se siguen diciendo en francos y cómo no pagar cinco veces más.'
@@ -138,6 +141,9 @@ items:
 - name: "La última noche antes del vuelo"
   page: preparer/derniere-nuit-tana
   text: "Dormir cerca de Ivato, aprovechar Tana y salir a tiempo para un vuelo tardío."
+- name: "Excursiones desde Tana"
+  page: preparer/excursions-depuis-tana
+  text: "Ambohimanga, Lemurs' Park, Mantasoa, Ampefy: adónde ir con un día libre en Tana."
 - name: "Los hoteles, qué esperar"
   page: preparer/hotels
   text: "Agua caliente, cortes de luz, mosquitera: lo que hay según el presupuesto."

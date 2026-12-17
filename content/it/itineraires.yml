@@ -1,12 +1,12 @@
 template: itineraries
 name: Itinerari
 title: 'Itinerari in Madagascar: da 2 a 21 giorni | MadaTrust'
-description: 'Dodici itinerari giorno per giorno per scoprire il Madagascar, da 2 a 21 giorni: la RN7, il grande Ovest, il Nord, il grande Sud, la discesa della Tsiribihina, una spedizione al Makay, la costa Est, Antananarivo e il grande giro.'
+description: 'Tredici itinerari giorno per giorno per scoprire il Madagascar, da 2 a 21 giorni: la RN7, il grande Ovest, il Nord, il grande Sud, la discesa della Tsiribihina, una spedizione al Makay, la costa Est, Antananarivo e il grande giro.'
 kicker: Organizzare il viaggio
 breadcrumb:
 - name: Madagascar
   page: index
-intro: 'Il Madagascar è immenso e le strade sono lente: meglio limitarsi a una o due regioni che correre per tutto il paese. I dodici itinerari qui sotto vanno dal più breve al più completo. Ognuno può fare da base per la vostra richiesta di preventivo: le agenzie lo adattano alle vostre date, al budget e al ritmo.'
+intro: 'Il Madagascar è immenso e le strade sono lente: meglio limitarsi a una o due regioni che correre per tutto il paese. I tredici itinerari qui sotto vanno dal più breve al più completo. Ognuno può fare da base per la vostra richiesta di preventivo: le agenzie lo adattano alle vostre date, al budget e al ritmo.'
 items:
 - name: "Antananarivo in 2 giorni"
   page: itineraires/tana-2-jours
@@ -80,3 +80,9 @@ items:
   photo: destinations/sainte-marie
   route: "Ambodifotatra · Balene · Ambodiatafana · Île aux Nattes"
   text: "Il nord e il sud di Sainte-Marie, poi due notti a Île aux Nattes."
+- name: "Fort-Dauphin e Berenty in 6 giorni"
+  page: itineraires/fort-dauphin-6-jours
+  length: "6 giorni"
+  photo: destinations/fort-dauphin
+  route: "Nahampoana · Lokaro · Berenty · Andohahela"
+  text: "Spiagge, foresta pluviale e foresta spinosa intorno a Fort-Dauphin, con due notti a Berenty."

@@ -1,0 +1,62 @@
+template: itinerary
+name: "Fort-Dauphin y Berenty en 6 días"
+title: "Fort-Dauphin en 6 días: Lokaro, Berenty y Andohahela | MadaTrust"
+description: "Un itinerario de 6 días por el Anosy: la bahía de Lokaro, la reserva de Nahampoana, dos días en Berenty con sus sifakas y el bosque espinoso de Andohahela."
+kicker: "Itinerario · 6 días"
+photo: destinations/fort-dauphin
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerarios"
+  page: itineraires
+intro: "A Fort-Dauphin, en el extremo sureste, en la práctica solo se llega en avión. A cambio, en un radio pequeño hay playas, selva húmeda, bosque espinoso y los lémures que bailan de Berenty. Seis días permiten verlo todo sin prisas, durmiendo dos noches en la reserva."
+"quote_title": "Este itinerario al mejor precio"
+facts:
+- label: "Duración"
+  value: "6 días, 5 noches"
+- label: "Mejor época"
+  value: "Abril a diciembre, fuera de la temporada de ciclones"
+- label: "Ritmo"
+  value: "Moderado, un trayecto largo de ida y vuelta a Berenty"
+- label: "Transporte"
+  value: "Vuelo desde Tana, luego coche con chófer y barco"
+days:
+- days: '1'
+  title: "Llegada y Nahampoana"
+  page: destinations/fort-dauphin
+  text: "Vuelo desde Tana, unas dos horas. Por la tarde, la reserva de Nahampoana, junto a la ciudad: lémures, camaleones, tortugas y jardín botánico por senderos fáciles."
+  night: "Fort-Dauphin"
+- days: '2'
+  title: "La bahía de Lokaro"
+  page: destinations/fort-dauphin
+  text: "Día en Lokaro, al norte de la ciudad, en barco o en 4x4 según el mar: playas, dunas, agua turquesa y comida allí. Vuelta al final de la tarde."
+  night: "Fort-Dauphin"
+- days: '3'
+  title: "Ruta a Berenty"
+  page: destinations/berenty
+  text: "Unos 90 km al oeste, de tres a cuatro horas de carretera. El paisaje cambia de golpe: tras las montañas, el bosque espinoso y sus didiereáceas. Llegada a la reserva, primer paseo al final de la tarde y salida nocturna."
+  night: "Berenty"
+- days: '4'
+  title: "Berenty"
+  page: destinations/berenty
+  text: "Mañana en el bosque de galería de tamarindos, junto al Mandrare: lémures de cola anillada, lémures pardos y sifakas de Verreaux cruzando los claros a saltos laterales. Por la tarde, la parcela de bosque espinoso."
+  night: "Berenty"
+- days: '5'
+  title: "Regreso por Andohahela"
+  page: destinations/andohahela
+  text: "De vuelta, parada en el sector de Ihazofotsy o de Tsimelahy del parque de Andohahela, según el estado de la pista: bosque espinoso, palmeras triángulo. Noche en Fort-Dauphin."
+  night: "Fort-Dauphin"
+- days: '6'
+  title: "Salida"
+  page: destinations/fort-dauphin
+  text: "Mañana libre en la ciudad o en la playa de Libanona, luego vuelo a Tana. Deje margen: los vuelos del sur a veces cambian de horario."
+tips:
+- kind: bonplan
+  text: "Añada dos o tres noches en Sainte-Luce si tiene tiempo: bosque litoral y, de junio a noviembre, ballenas mar adentro."
+- kind: avoid
+  text: "Ir de enero a marzo: es la temporada de ciclones y la pista a Berenty puede cortarse."
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+- destinations/andohahela
+- destinations/sainte-luce

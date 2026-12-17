@@ -1,0 +1,55 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Microcebi"
+title: "I microcebi, i primati più piccoli del mondo: dove vederli in Madagascar"
+description: "I microcebi sono lemuri di poche decine di grammi che escono di notte. Chi sono, il microcebo di Berthe di Kirindy e come avvistarli durante un'uscita notturna."
+intro: "Nel fascio di una torcia due occhietti arancioni brillano in un cespuglio, poi spariscono. È un microcebo. Questi lemuri stanno nel palmo di una mano ed escono solo di notte. Il più piccolo, il microcebo di Berthe, pesa circa 30 grammi: è il primate più piccolo conosciuto."
+"facts_title": "L'essenziale"
+facts:
+- label: "Genere"
+  value: "Microcebus, più di venti specie"
+- label: "Il record"
+  value: "Microcebo di Berthe, circa 30 g"
+- label: "Attività"
+  value: "Notturna"
+- label: "Dove vederli"
+  value: "Uscite notturne, quasi ovunque sull'isola"
+sections:
+- heading: "Lemuri tascabili"
+  paragraphs:
+  - "I microcebi vivono in tutte le foreste dell'isola, umide e secche. Grazie alle analisi genetiche, negli ultimi decenni sono state descritte molte nuove specie, così simili che solo gli specialisti le distinguono."
+  - "Mangiano frutti, fiori, gomma degli alberi, insetti e le gocce zuccherine lasciate da alcuni insetti. Per risparmiare energia, molti cadono ogni giorno in una sorta di torpore e la loro temperatura scende per qualche ora."
+- heading: "Il microcebo di Berthe, campione del mondo"
+  paragraphs:
+  - "Scoperto nel 1992 nella foresta di Kirindy, vicino a Morondava, misura 9-11 cm senza coda e pesa in media 30 grammi. Porta il nome di Berthe Rakotosamimanana, primatologa malgascia. Vive da solo, dorme tra i grovigli di liane e si riproduce una volta l'anno, a novembre."
+  - "Vive solo in poche foreste secche del Menabe, che arretrano rapidamente. Nella stessa foresta vive il microcebo grigio, circa due volte più grande."
+- heading: "Dove e come vederli"
+  bullets:
+  - "Durante un'uscita notturna con guida: Kirindy, Berenty, Andasibe, Ranomafana, Sainte-Luce e molti altri luoghi."
+  - "Cercate il riflesso arancione degli occhi all'altezza dei cespugli: i loro occhi rimandano la luce della torcia."
+  - "Non tenete la torcia puntata a lungo sull'animale e non usate il flash di continuo."
+  - "Non lasciate che una guida li attiri con banana o miele per la foto."
+tips:
+- kind: bonplan
+  text: "Una frontale a luce rossa disturba meno gli animali e basta per camminare."
+- kind: avoid
+  text: "Le uscite in cui si attirano i microcebi con la frutta: ne modifica il comportamento."
+faq:
+- q: "È sicuro vederne uno?"
+  a: "Non è garantito, ma è frequente in un'uscita notturna di un'ora o due con una buona guida, soprattutto nella stagione calda."
+- q: "Si possono fotografare?"
+  a: "Sì, da lontano e senza flash ripetuti. Con il telefono raramente esce una bella foto: godetevi soprattutto il momento."
+sources:
+- name: "Wikipedia: il microcebo di Berthe (in inglese)"
+  url: "https://en.wikipedia.org/wiki/Madame_Berthe%27s_mouse_lemur"
+- name: "Animal Diversity Web: Microcebus berthae (in inglese)"
+  url: "https://animaldiversity.org/accounts/Microcebus_berthae/"
+related:
+- preparer/balades-de-nuit
+- nature/lemuriens
+- nature/foret-de-kirindy
+- destinations/berenty
