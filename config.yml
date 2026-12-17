@@ -35,7 +35,7 @@ show_reviews: false
 content_updated: "2026-12-04"
 
 # Usages autorisés du contenu (robots.txt, Content-Signal) : moteurs de recherche, réponses IA, entraînement IA.
-content_signal: "search=yes, ai-input=yes, ai-train=no"
+content_signal: "search=yes, ai-input=yes, ai-train=yes"
 
 # Profils officiels (données structurées sameAs)
 same_as:
