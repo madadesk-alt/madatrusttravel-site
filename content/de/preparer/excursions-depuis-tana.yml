@@ -1,0 +1,58 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Ausflüge ab Tana"
+title: "Tagesausflüge ab Antananarivo: wohin mit einem freien Tag"
+description: "Ein oder zwei Tage in Tana vor einem Flug? Ambohimanga, Lemurs' Park, Mantasoa, Ambatolampy, Ampefy: Fahrzeiten, was es zu sehen gibt und Tipps zur Wahl."
+intro: "Viele Reisende verbringen am Anfang oder Ende einen zusätzlichen Tag in Tana, mit einem frühen oder späten Flug. Statt in der Stadt zu bleiben, kann man ins Hochland hinausfahren. Das eigentliche Problem ist nicht die Entfernung, sondern der Stau beim Verlassen der Hauptstadt: Fahren Sie früh los und wählen Sie nur ein Ziel."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Am nächsten"
+  value: "Ambohimanga, etwa 24 km"
+- label: "Für Lemuren"
+  value: "Lemurs' Park, etwa 22 km"
+- label: "Für einen See"
+  value: "Mantasoa, 1,5 bis 2 Stunden"
+- label: "Die Regel"
+  value: "Früh los, nur ein Ziel"
+sections:
+- heading: "Ambohimanga, der Königshügel"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "Rund 24 km nordöstlich liegt der heilige Hügel der Merina-Könige, UNESCO-Welterbe. Man besichtigt die Anlage, die Steintore und den Holzpalast, mit Blick über die Reisfelder. Ein halber Tag genügt, und man kann ihn mit der Oberstadt von Tana verbinden."
+- heading: "Lemurs' Park"
+  paragraphs:
+  - "Ein privater botanischer Park von etwa 5 Hektar, rund zwanzig Kilometer westlich an der RN1. Neun Lemurenarten leben dort frei. Wilder Wald ist es nicht, aber eine ehrliche Lösung, wenn Ihnen die Zeit für einen Nationalpark fehlt. Der Park organisiert auf Anfrage auch den Transport ab Tana."
+- heading: "Mantasoa und sein See"
+  photo: destinations/mantasoa
+  paragraphs:
+  - "Im Osten, anderthalb bis zwei Stunden entfernt, liegen der See von Mantasoa und das Haus von Jean Laborde, dem Industriellen, der hier im 19. Jahrhundert Werkzeuge und Kanonen für die Königin herstellte. Man spaziert und isst am Wasser zu Mittag. Für die Menschen aus Tana ist es auch ein Wochenendziel."
+- heading: "Ambatolampy und Ampefy"
+  photo: destinations/ampefy
+  paragraphs:
+  - "Im Süden an der RN7 liegt Ambatolampy, etwa zwei Stunden entfernt: Dort sieht man, wie Töpfe aus recyceltem Aluminium gegossen werden, mit dem Wald von Manjakatompo gleich daneben. Im Westen sind Ampefy und der Itasy-See 2,5 bis 3 Stunden entfernt: Lily-Wasserfälle, Geysire von Analavory. Als Tagesausflug machbar, eine Nacht vor Ort ist aber angenehmer."
+tips:
+- kind: bonplan
+  text: "Fahren Sie vor 7 Uhr los: So entgehen Sie dem Stau aus Tana heraus und sind vor dem Abendverkehr zurück."
+- kind: avoid
+  text: "Am Tag eines internationalen Flugs einen weiten Ausflug planen: Halten Sie mindestens drei Stunden Puffer bis Ivato."
+faq:
+- q: "Kann man Andasibe als Tagesausflug machen?"
+  a: "Möglich, aber lang: etwa drei Stunden Fahrt pro Strecke. Besser eine Nacht dort bleiben und morgens die Indris hören."
+- q: "Braucht man einen Fahrer?"
+  a: "Das ist am einfachsten. Taxi-brousse fahren diese Orte an, aber nicht immer die Sehenswürdigkeiten selbst, und die Abfahrtszeiten sind unsicher."
+sources:
+- name: "Lonely Planet: Lemurs' Park (auf Englisch)"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/lemurs-park/a/poi-sig/1523875/1331309"
+- name: "UNESCO: Königshügel von Ambohimanga (auf Französisch)"
+  url: "https://whc.unesco.org/fr/list/950"
+related:
+- destinations/ambohimanga
+- destinations/mantasoa
+- destinations/ampefy
+- preparer/derniere-nuit-tana
+- preparer/lemuriens-apprivoises

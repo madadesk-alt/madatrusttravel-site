@@ -1,0 +1,62 @@
+template: itinerary
+name: "多凡堡与贝伦蒂6日游"
+title: "多凡堡6日游：洛卡罗、贝伦蒂和安多哈赫拉 | MadaTrust"
+description: "阿诺西地区6天行程：洛卡罗湾、纳汉普阿纳保护区、在有冕狐猴的贝伦蒂待两天，以及安多哈赫拉的多刺森林。"
+kicker: "行程 · 6天"
+photo: destinations/fort-dauphin
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "多凡堡位于东南端，实际上只能坐飞机去。好处是，在不大的范围里就有海滩、雨林、多刺森林，以及贝伦蒂会跳舞的狐猴。六天时间可以从容看完，在保护区里住两晚。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "6天5晚"
+- label: "最佳时间"
+  value: "四月至十二月，避开气旋季"
+- label: "节奏"
+  value: "适中，往返贝伦蒂一趟长途"
+- label: "交通"
+  value: "从塔那那利佛乘飞机，之后包车加船"
+days:
+- days: '1'
+  title: "抵达和纳汉普阿纳"
+  page: destinations/fort-dauphin
+  text: "从塔那那利佛飞约两小时。下午去城边的纳汉普阿纳保护区：好走的小路上能看到狐猴、变色龙、陆龟和植物园。"
+  night: "多凡堡"
+- days: '2'
+  title: "洛卡罗湾"
+  page: destinations/fort-dauphin
+  text: "在城北的洛卡罗玩一天，视海况坐船或乘四驱车前往：海滩、沙丘、碧蓝的海水，在当地吃午饭。傍晚返回。"
+  night: "多凡堡"
+- days: '3'
+  title: "前往贝伦蒂"
+  page: destinations/berenty
+  text: "向西约90公里，车程三到四小时。翻过山后景色骤变，出现多刺森林和龙树科植物。抵达保护区，傍晚第一次散步，晚上夜游。"
+  night: "贝伦蒂"
+- days: '4'
+  title: "贝伦蒂"
+  page: destinations/berenty
+  text: "上午在曼德拉雷河畔的罗望子长廊林：环尾狐猴、褐狐猴，还有侧身跳着穿过空地的维氏冕狐猴。下午去多刺森林区。"
+  night: "贝伦蒂"
+- days: '5'
+  title: "经安多哈赫拉返回"
+  page: destinations/andohahela
+  text: "回程途中视路况在安多哈赫拉国家公园的伊哈佐福齐或齐梅拉希片区停留：多刺森林、三角椰子。住多凡堡。"
+  night: "多凡堡"
+- days: '6'
+  title: "离开"
+  page: destinations/fort-dauphin
+  text: "上午在城里或利巴诺纳海滩自由活动，然后飞回塔那那利佛。请留出余量：南部航班有时会改时间。"
+tips:
+- kind: bonplan
+  text: "时间充裕的话，在圣卢斯加住两三晚：海岸森林，六月至十一月还能看到近海的鲸。"
+- kind: avoid
+  text: "一月至三月前往：那是气旋季，去贝伦蒂的路可能中断。"
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+- destinations/andohahela
+- destinations/sainte-luce

@@ -1,0 +1,58 @@
+template: article
+kicker: "旅の準備"
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅の準備"
+  page: preparer
+name: "タナからの日帰り旅行"
+title: "アンタナナリボからの日帰り旅行：空いた1日の過ごし方"
+description: "フライト前にタナで1〜2日？アンブヒマンガ、レムールズパーク、マンタソア、アンバトランピ、アンペフィ。所要時間、見どころ、選び方のコツ。"
+intro: "旅の始めや終わりに、早朝便や夜の便の都合でタナにもう1日いる旅行者は多いものです。町にとどまる代わりに、高地へ出かけることができます。問題は距離より、首都を出るまでの渋滞。朝早く出発し、行き先は一つに絞りましょう。"
+"facts_title": "基本情報"
+facts:
+- label: "最も近い"
+  value: "アンブヒマンガ、約24km"
+- label: "キツネザルを見るなら"
+  value: "レムールズパーク、約22km"
+- label: "湖なら"
+  value: "マンタソア、1時間半〜2時間"
+- label: "鉄則"
+  value: "早朝出発、行き先は一つ"
+sections:
+- heading: "王の丘アンブヒマンガ"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "北東約24km、メリナ王たちの聖なる丘で、ユネスコ世界遺産です。囲い地、石の門、木造の王宮を見学し、田んぼを見渡せます。半日あれば十分で、タナの旧市街と組み合わせることもできます。"
+- heading: "レムールズパーク"
+  paragraphs:
+  - "国道1号線沿い、西へ20kmほどにある約5ヘクタールの私設植物園です。9種のキツネザルが放し飼いで暮らしています。野生の森ではありませんが、国立公園へ行く時間がない人には誠実な選択肢です。予約すればタナからの送迎も手配してくれます。"
+- heading: "マンタソアと湖"
+  photo: destinations/mantasoa
+  paragraphs:
+  - "東へ車で1時間半〜2時間。マンタソア湖と、19世紀にここで女王のために道具や大砲を作った実業家ジャン・ラボルドの家があります。散歩をして、湖畔で昼食を。タナの人たちの週末の行楽地でもあります。"
+- heading: "アンバトランピとアンペフィ"
+  photo: destinations/ampefy
+  paragraphs:
+  - "南の国道7号線沿い、約2時間のアンバトランピでは、リサイクルアルミで鍋を鋳造する様子が見られ、近くにはマンジャカトンプの森があります。西のアンペフィとイタシ湖までは2時間半〜3時間。リリーの滝やアナラボリの間欠泉があります。日帰りもできますが、1泊するほうが快適です。"
+tips:
+- kind: bonplan
+  text: "朝7時前に出発すれば、タナを出る渋滞を避け、夕方の渋滞の前に戻れます。"
+- kind: avoid
+  text: "国際線に乗る日に遠出を計画すること。イヴァト空港まで最低3時間の余裕を。"
+faq:
+- q: "アンダシベへ日帰りできる？"
+  a: "できなくはありませんが長旅です。片道約3時間。1泊して、朝にインドリの歌を聞くほうがおすすめです。"
+- q: "運転手は必要？"
+  a: "それがいちばん簡単です。タクシーブルースはこれらの町へ行きますが、見どころまで行くとは限らず、時間も不確かです。"
+sources:
+- name: "Lonely Planet：レムールズパーク（英語）"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/lemurs-park/a/poi-sig/1523875/1331309"
+- name: "ユネスコ：アンブヒマンガの丘の王領地（フランス語）"
+  url: "https://whc.unesco.org/fr/list/950"
+related:
+- destinations/ambohimanga
+- destinations/mantasoa
+- destinations/ampefy
+- preparer/derniere-nuit-tana
+- preparer/lemuriens-apprivoises

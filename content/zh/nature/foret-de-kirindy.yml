@@ -1,0 +1,58 @@
+template: article
+kicker: "动物与植物"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "动物与植物"
+name: "基林迪森林"
+title: "基林迪森林：在穆龙达瓦附近看马岛獴和狐猴"
+description: "穆龙达瓦以北的基林迪森林是看马岛獴（fossa）的最佳地点。怎么去，白天和夜里能看到什么，什么时候去。"
+intro: "基林迪是一片干燥林，地势平坦，旱季时看起来有些灰扑扑，从穆龙达瓦往北走土路一两个小时就到。乍一看没什么特别。但正是在这里的营地周围，最有机会遇见岛上的大型捕食者马岛獴。到了夜里，森林里满是小狐猴。"
+"facts_title": "要点"
+facts:
+- label: "位置"
+  value: "穆龙达瓦东北约50至65公里"
+- label: "性质"
+  value: "由CNFEREF管理的森林保护区"
+- label: "面积"
+  value: "约12500公顷"
+- label: "最佳时间"
+  value: "旱季，五月至十月"
+sections:
+- heading: "一片科研森林"
+  paragraphs:
+  - "基林迪是一处私营干燥林保护区，由林业培训与研究中心CNFEREF管理。科学家在这里工作了很久，所以动物相当习惯人。不要把它和更南边的基林迪-米特亚国家公园混淆。"
+  - "这里有八种狐猴，包括维氏冕狐猴和世界最小的灵长类贝氏鼠狐猴。运气好的话还能看到只生活在这一地区的巨跳鼠。"
+- heading: "马岛獴"
+  paragraphs:
+  - "马岛獴是马达加斯加最大的食肉动物，样子像一只棕色、身段灵活的猫。在大多数森林里几乎见不到它。在基林迪，它白天黑夜都常在营地和旅舍附近出没。不能保证，但这里的机会最大。"
+- heading: "怎么去"
+  photo: destinations/morondava
+  paragraphs:
+  - "从穆龙达瓦出发走土路一到一个半小时，路况差时更久。途中经过猴面包树大道，去程或回程都可以看。基林迪在前往贝马拉哈钦吉的路上，许多旅行者会在途中住一晚。"
+- heading: "在当地"
+  bullets:
+  - "住在保护区的旅舍或附近：夜游是重头戏。"
+  - "必须请保护区向导，到达时预约。"
+  - "带头灯、好鞋和驱蚊液。"
+  - "雨季时道路难走，森林的部分区域不易进入。"
+tips:
+- kind: bonplan
+  text: "住一晚吧：夜游能看到鼠狐猴、鼬狐猴，有时还有在这个时间捕猎的马岛獴。"
+- kind: avoid
+  text: "在两段行程之间顶着正午的炎热匆匆走一圈。"
+faq:
+- q: "基林迪和基林迪-米特亚是同一个地方吗？"
+  a: "不是。基林迪森林是穆龙达瓦东北的森林保护区，基林迪-米特亚是更南边的国家公园，景观也不同。"
+- q: "可以一日往返吗？"
+  a: "从穆龙达瓦可以，但会错过最精彩的夜游。"
+sources:
+- name: "Lonely Planet：基林迪森林保护区（英文）"
+  url: "https://www.lonelyplanet.com/madagascar/western-madagascar/reserve-forestiere-de-kirindy/attractions/reserve-forestiere-de-kirindy/a/poi-sig/1525152/355412"
+- name: "Fairmoove：基林迪保护区、夜间游览与马岛獴（法文）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/ouest-mada/kirindy-fossa"
+related:
+- destinations/morondava
+- nature/fossa
+- nature/microcebes
+- destinations/tsingy-de-bemaraha

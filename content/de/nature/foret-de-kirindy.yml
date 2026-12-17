@@ -1,0 +1,58 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Wald von Kirindy"
+title: "Wald von Kirindy: Fossa und Lemuren bei Morondava sehen"
+description: "Der Wald von Kirindy nördlich von Morondava ist der beste Ort, um die Fossa zu sehen. Anreise, was man tags und nachts sieht, und wann man hinfährt."
+intro: "Kirindy ist ein Trockenwald, flach und in der Trockenzeit eher grau, ein bis zwei Stunden Piste nördlich von Morondava. Auf den ersten Blick nichts Spektakuläres. Doch hier, rund um das Camp, hat man die besten Chancen, der Fossa zu begegnen, dem großen Raubtier der Insel. Nachts füllt sich der Wald mit kleinen Lemuren."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Wo"
+  value: "Etwa 50 bis 65 km nordöstlich von Morondava"
+- label: "Status"
+  value: "Waldreservat, verwaltet vom CNFEREF"
+- label: "Fläche"
+  value: "Etwa 12.500 ha"
+- label: "Beste Zeit"
+  value: "Trockenzeit, Mai bis Oktober"
+sections:
+- heading: "Ein Forschungswald"
+  paragraphs:
+  - "Kirindy ist ein privates Trockenwaldreservat, verwaltet von einem Ausbildungs- und Forschungszentrum für Forstwirtschaft, dem CNFEREF. Hier arbeiten seit langem Forscher, deshalb sind die Tiere recht an Menschen gewöhnt. Nicht zu verwechseln mit dem Nationalpark Kirindy Mitea weiter südlich."
+  - "Hier leben acht Lemurenarten, darunter der Larvensifaka und der Berthe-Mausmaki, der kleinste Primat der Welt. Mit Glück sieht man auch die Riesenspringratte, die nur in dieser Region vorkommt."
+- heading: "Die Fossa"
+  paragraphs:
+  - "Die Fossa ist das größte Raubtier Madagaskars, eine Art braune, geschmeidige Katze. In den meisten Wäldern sieht man sie fast nie. In Kirindy kommt sie regelmäßig am Camp und an der Lodge vorbei, tags wie nachts. Garantiert ist es nie, aber hier sind die Chancen am besten."
+- heading: "Anreise"
+  photo: destinations/morondava
+  paragraphs:
+  - "Rechnen Sie mit einer bis anderthalb Stunden Piste ab Morondava, je nach Zustand oft mehr. Unterwegs liegt die Baobab-Allee, die Sie auf der Hin- oder Rückfahrt sehen können. Kirindy liegt an der Strecke zu den Tsingy de Bemaraha, und viele Reisende halten dort für eine Nacht."
+- heading: "Vor Ort"
+  bullets:
+  - "Übernachten Sie vor Ort, in der Lodge des Reservats oder in der Nähe: Die Nachtwanderung ist der Höhepunkt."
+  - "Ein Guide des Reservats ist Pflicht; man bucht ihn bei der Ankunft."
+  - "Nehmen Sie Stirnlampe, gute Schuhe und Mückenschutz mit."
+  - "In der Regenzeit wird die Piste schwierig und Teile des Waldes sind schlechter erreichbar."
+tips:
+- kind: bonplan
+  text: "Bleiben Sie eine Nacht: Die Nachtwanderung zeigt Mausmakis, Wieselmakis und manchmal die Fossa, die um diese Zeit jagt."
+- kind: avoid
+  text: "Kirindy im Eiltempo zwischen zwei Etappen besuchen, in der Mittagshitze."
+faq:
+- q: "Sind Kirindy und Kirindy Mitea dasselbe?"
+  a: "Nein. Der Wald von Kirindy ist ein Waldreservat nordöstlich von Morondava. Kirindy Mitea ist ein Nationalpark weiter südlich, mit anderen Landschaften."
+- q: "Geht es als Tagesausflug?"
+  a: "Ja, ab Morondava, aber dann verpassen Sie die Nachtwanderung, die beste Zeit."
+sources:
+- name: "Lonely Planet: Réserve Forestière de Kirindy (auf Englisch)"
+  url: "https://www.lonelyplanet.com/madagascar/western-madagascar/reserve-forestiere-de-kirindy/attractions/reserve-forestiere-de-kirindy/a/poi-sig/1525152/355412"
+- name: "Fairmoove: Reservat Kirindy, Nachtsafari und Fossa (auf Französisch)"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/ouest-mada/kirindy-fossa"
+related:
+- destinations/morondava
+- nature/fossa
+- nature/microcebes
+- destinations/tsingy-de-bemaraha

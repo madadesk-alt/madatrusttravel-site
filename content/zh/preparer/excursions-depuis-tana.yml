@@ -1,0 +1,58 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "塔那那利佛一日游"
+title: "塔那那利佛一日游：多出一天去哪里"
+description: "航班前在塔那那利佛有一两天空闲？安布希曼加、狐猴公园、曼塔苏阿、安巴托兰皮、安佩菲：车程、看点和选择建议。"
+intro: "很多旅行者在行程开始或结束时，因为早班或晚班飞机，要在塔那那利佛多待一天。与其待在城里，不如去高原走走。真正的问题不是距离，而是出城时的堵车：早点出发，只选一个目的地。"
+"facts_title": "要点"
+facts:
+- label: "最近"
+  value: "安布希曼加，约24公里"
+- label: "看狐猴"
+  value: "狐猴公园，约22公里"
+- label: "看湖"
+  value: "曼塔苏阿，1.5至2小时"
+- label: "原则"
+  value: "早出发，只去一个地方"
+sections:
+- heading: "王室山丘安布希曼加"
+  photo: destinations/ambohimanga
+  paragraphs:
+  - "东北约24公里，是梅里纳国王们的圣山，也是联合国教科文组织世界遗产。可以参观王室围地、石门和木造宫殿，眺望稻田。半天就够，还能和塔那那利佛上城一起安排。"
+- heading: "狐猴公园（Lemurs' Park）"
+  paragraphs:
+  - "一座约5公顷的私人植物园，在西边约二十公里的1号国道旁。九种狐猴在园中自由生活。这不是野生森林，但如果没时间去国家公园，这是个实在的选择。公园也可以预约从塔那那利佛接送。"
+- heading: "曼塔苏阿和湖"
+  photo: destinations/mantasoa
+  paragraphs:
+  - "往东车程一个半到两个小时，有曼塔苏阿湖和让·拉博尔德故居。十九世纪，这位实业家在这里为女王制造工具和大炮。可以散步，在湖边吃午饭。这里也是塔那那利佛人周末休闲的地方。"
+- heading: "安巴托兰皮和安佩菲"
+  photo: destinations/ampefy
+  paragraphs:
+  - "往南沿7号国道约两小时到安巴托兰皮，可以看用回收铝浇铸锅具，旁边还有曼扎卡通普森林。往西到安佩菲和伊塔西湖要两个半到三个小时，有百合瀑布和阿纳拉沃里间歇泉。一天可以往返，但住一晚更舒服。"
+tips:
+- kind: bonplan
+  text: "早上7点前出发：避开出城的拥堵，还能在晚高峰前回来。"
+- kind: avoid
+  text: "在搭国际航班当天安排远途出游：去伊瓦图机场至少留出三个小时。"
+faq:
+- q: "能一日往返安达西贝吗？"
+  a: "可以，但很累：单程约三小时车程。最好住一晚，第二天早上听大狐猴唱歌。"
+- q: "需要司机吗？"
+  a: "这样最省事。丛林出租车能到这些城镇，但不一定到景点，发车时间也不确定。"
+sources:
+- name: "Lonely Planet：狐猴公园（英文）"
+  url: "https://www.lonelyplanet.com/madagascar/attractions/lemurs-park/a/poi-sig/1523875/1331309"
+- name: "联合国教科文组织：安布希曼加皇家山丘（法文）"
+  url: "https://whc.unesco.org/fr/list/950"
+related:
+- destinations/ambohimanga
+- destinations/mantasoa
+- destinations/ampefy
+- preparer/derniere-nuit-tana
+- preparer/lemuriens-apprivoises

@@ -1,12 +1,12 @@
 template: itineraries
 name: Routen
 title: 'Madagaskar-Reiserouten: 2 bis 21 Tage | MadaTrust'
-description: 'Zwölf Routen Tag für Tag durch Madagaskar, von 2 bis 21 Tagen: die RN7, der große Westen, der Norden, der tiefe Süden, die Fahrt auf dem Tsiribihina, eine Makay-Expedition, die Ostküste, Antananarivo und die große Rundreise.'
+description: 'Dreizehn Routen Tag für Tag durch Madagaskar, von 2 bis 21 Tagen: die RN7, der große Westen, der Norden, der tiefe Süden, die Fahrt auf dem Tsiribihina, eine Makay-Expedition, die Ostküste, Antananarivo und die große Rundreise.'
 kicker: Reise planen
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: 'Madagaskar ist riesig und die Straßen sind langsam: Beschränken Sie sich lieber auf ein oder zwei Regionen, statt durchs ganze Land zu hetzen. Die zwölf Routen unten reichen von der kürzesten bis zur umfassendsten. Jede taugt als Grundlage für Ihre Angebotsanfrage: Die Agenturen passen sie an Ihre Daten, Ihr Budget und Ihr Tempo an.'
+intro: 'Madagaskar ist riesig und die Straßen sind langsam: Beschränken Sie sich lieber auf ein oder zwei Regionen, statt durchs ganze Land zu hetzen. Die dreizehn Routen unten reichen von der kürzesten bis zur umfassendsten. Jede taugt als Grundlage für Ihre Angebotsanfrage: Die Agenturen passen sie an Ihre Daten, Ihr Budget und Ihr Tempo an.'
 items:
 - name: "Antananarivo in 2 Tagen"
   page: itineraires/tana-2-jours
@@ -80,3 +80,9 @@ items:
   photo: destinations/sainte-marie
   route: "Ambodifotatra · Wale · Ambodiatafana · Île aux Nattes"
   text: "Norden und Süden von Sainte-Marie, dann zwei Nächte auf der Île aux Nattes."
+- name: "Fort-Dauphin und Berenty in 6 Tagen"
+  page: itineraires/fort-dauphin-6-jours
+  length: "6 Tage"
+  photo: destinations/fort-dauphin
+  route: "Nahampoana · Lokaro · Berenty · Andohahela"
+  text: "Strände, Regenwald und Dornwald rund um Fort-Dauphin, mit zwei Nächten in Berenty."

@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを105のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを107のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -63,6 +63,9 @@ items:
 - name: お金と両替
   page: preparer/argent
   text: アリアリ、両替の場所、ATM、カード、用意する現金の額。
+- name: "スマホで支払う"
+  page: preparer/mobile-money
+  text: "MVola、Orange Money、Airtel Money：スマホで払うために必要なものと覚えておきたいこと。"
 - name: アリアリ？ それともマダガスカル・フラン？
   page: preparer/ariary-franc-malgache
   text: '今もフランで値段を言われる理由と、5倍払わないためのコツ。'
@@ -138,6 +141,9 @@ items:
 - name: "出発前の最後の夜"
   page: preparer/derniere-nuit-tana
   text: "イヴァト近くに泊まり、タナを楽しみ、遅い便に間に合うように出る。"
+- name: "タナからの日帰り旅行"
+  page: preparer/excursions-depuis-tana
+  text: "アンブヒマンガ、レムールズパーク、マンタソア、アンペフィ：タナで空いた1日の行き先。"
 - name: "ホテルで期待できること"
   page: preparer/hotels
   text: "お湯、停電、蚊帳。予算ごとに何があるか。"

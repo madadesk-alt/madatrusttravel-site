@@ -1,0 +1,55 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Mausmakis"
+title: "Mausmakis, die kleinsten Primaten der Welt: wo man sie auf Madagaskar sieht"
+description: "Mausmakis sind nachtaktive Lemuren von wenigen Dutzend Gramm. Wer sie sind, der Berthe-Mausmaki aus Kirindy und wie man sie bei einer Nachtwanderung entdeckt."
+intro: "Im Schein der Taschenlampe leuchten zwei kleine orange Augen in einem Busch auf und verschwinden wieder. Ein Mausmaki. Diese Lemuren passen in eine Handfläche und kommen nur nachts heraus. Der kleinste von ihnen, der Berthe-Mausmaki, wiegt um die 30 Gramm: der kleinste bekannte Primat."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Gattung"
+  value: "Microcebus, mehr als zwanzig Arten"
+- label: "Der Rekord"
+  value: "Berthe-Mausmaki, etwa 30 g"
+- label: "Aktiv"
+  value: "Nachts"
+- label: "Wo man sie sieht"
+  value: "Nachtwanderungen, fast überall auf der Insel"
+sections:
+- heading: "Lemuren im Taschenformat"
+  paragraphs:
+  - "Mausmakis leben in allen Wäldern der Insel, feuchten wie trockenen. Dank genetischer Analysen wurden in den letzten Jahrzehnten viele neue Arten beschrieben, die sich so ähneln, dass nur Fachleute sie unterscheiden."
+  - "Sie fressen Früchte, Blüten, Baumharz, Insekten und die süßen Tropfen, die manche Insekten hinterlassen. Um Energie zu sparen, fallen viele täglich in eine Art Starre, ihre Körpertemperatur sinkt für einige Stunden."
+- heading: "Der Berthe-Mausmaki, Weltmeister"
+  paragraphs:
+  - "1992 im Wald von Kirindy bei Morondava entdeckt, misst er ohne Schwanz 9 bis 11 cm und wiegt im Schnitt 30 Gramm. Benannt ist er nach Berthe Rakotosamimanana, einer madagassischen Primatologin. Er lebt allein, schläft in Lianengewirr und pflanzt sich einmal im Jahr fort, im November."
+  - "Er lebt nur in wenigen Trockenwäldern der Region Menabe, die schnell schrumpfen. Im selben Wald lebt der Graue Mausmaki, etwa doppelt so groß."
+- heading: "Wo und wie man sie sieht"
+  bullets:
+  - "Bei einer Nachtwanderung mit Guide: Kirindy, Berenty, Andasibe, Ranomafana, Sainte-Luce und vielerorts sonst."
+  - "Achten Sie auf orange leuchtende Augen in Buschhöhe: Ihre Augen werfen das Lampenlicht zurück."
+  - "Halten Sie den Lichtstrahl nicht dauernd auf das Tier und blitzen Sie nicht ständig."
+  - "Lassen Sie nicht zu, dass ein Guide sie für ein Foto mit Banane oder Honig anlockt."
+tips:
+- kind: bonplan
+  text: "Eine Stirnlampe mit Rotlicht stört die Tiere weniger und reicht zum Gehen."
+- kind: avoid
+  text: "Touren, bei denen Mausmakis mit Obst angefüttert werden: Das verändert ihr Verhalten."
+faq:
+- q: "Sieht man sicher einen?"
+  a: "Nicht garantiert, aber häufig bei einer ein- bis zweistündigen Nachtwanderung mit gutem Guide, besonders in der heißen Jahreszeit."
+- q: "Kann man sie fotografieren?"
+  a: "Ja, aus der Distanz und ohne Dauerblitz. Mit dem Handy gelingt selten ein gutes Bild: Genießen Sie vor allem den Moment."
+sources:
+- name: "Wikipedia: Berthe-Mausmaki (auf Englisch)"
+  url: "https://en.wikipedia.org/wiki/Madame_Berthe%27s_mouse_lemur"
+- name: "Animal Diversity Web: Microcebus berthae (auf Englisch)"
+  url: "https://animaldiversity.org/accounts/Microcebus_berthae/"
+related:
+- preparer/balades-de-nuit
+- nature/lemuriens
+- nature/foret-de-kirindy
+- destinations/berenty

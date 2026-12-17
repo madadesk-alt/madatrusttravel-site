@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百零五篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百零七篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -63,6 +63,9 @@ items:
 - name: "货币与兑换"
   page: preparer/argent
   text: "阿里亚里、在哪里换钱、取款机、银行卡以及带多少现金。"
+- name: "用手机付款"
+  page: preparer/mobile-money
+  text: "MVola、Orange Money、Airtel Money：用手机付款需要什么，以及好习惯。"
 - name: "阿里亚里还是马达加斯加法郎？"
   page: preparer/ariary-franc-malgache
   text: "为什么价格仍用法郎报价，以及如何避免多付五倍。"
@@ -138,6 +141,9 @@ items:
 - name: "起飞前的最后一夜"
   page: preparer/derniere-nuit-tana
   text: "住在伊瓦图附近，逛逛塔那，准时出发赶晚班飞机。"
+- name: "塔那那利佛一日游"
+  page: preparer/excursions-depuis-tana
+  text: "安布希曼加、狐猴公园、曼塔苏阿、安佩菲：在塔那那利佛多出一天去哪里。"
 - name: "酒店：能期待什么"
   page: preparer/hotels
   text: "热水、停电、蚊帐：不同预算能住到什么。"

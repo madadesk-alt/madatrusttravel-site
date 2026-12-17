@@ -1,0 +1,62 @@
+template: itinerary
+name: "Fort-Dauphin und Berenty in 6 Tagen"
+title: "Fort-Dauphin in 6 Tagen: Lokaro, Berenty und Andohahela | MadaTrust"
+description: "Eine 6-tägige Route in der Region Anosy: Bucht von Lokaro, Reservat Nahampoana, zwei Tage in Berenty mit seinen Sifakas und der Dornwald von Andohahela."
+kicker: "Reiseroute · 6 Tage"
+photo: destinations/fort-dauphin
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Fort-Dauphin im äußersten Südosten erreicht man praktisch nur mit dem Flugzeug. Dafür findet man auf engem Raum Strände, Regenwald, Dornwald und die tanzenden Lemuren von Berenty. Sechs Tage reichen, um alles ohne Hetze zu sehen, mit zwei Nächten im Reservat."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "6 Tage, 5 Nächte"
+- label: "Beste Zeit"
+  value: "April bis Dezember, außerhalb der Zyklonsaison"
+- label: "Tempo"
+  value: "Mäßig, eine lange Fahrt hin und zurück nach Berenty"
+- label: "Verkehrsmittel"
+  value: "Flug ab Tana, dann Auto mit Fahrer und Boot"
+days:
+- days: '1'
+  title: "Ankunft und Nahampoana"
+  page: destinations/fort-dauphin
+  text: "Flug ab Tana, etwa zwei Stunden. Nachmittags das Reservat Nahampoana nahe der Stadt: Lemuren, Chamäleons, Schildkröten und botanischer Garten auf leichten Wegen."
+  night: "Fort-Dauphin"
+- days: '2'
+  title: "Die Bucht von Lokaro"
+  page: destinations/fort-dauphin
+  text: "Ein Tag in Lokaro nördlich der Stadt, je nach Meer mit dem Boot oder im 4x4: Strände, Dünen, türkisfarbenes Wasser und Mittagessen vor Ort. Rückkehr am späten Nachmittag."
+  night: "Fort-Dauphin"
+- days: '3'
+  title: "Fahrt nach Berenty"
+  page: destinations/berenty
+  text: "Etwa 90 km nach Westen, drei bis vier Stunden Fahrt. Die Landschaft ändert sich schlagartig: Nach den Bergen kommen Dornwald und Didiereaceen. Ankunft im Reservat, erster Gang am späten Nachmittag und Nachtwanderung."
+  night: "Berenty"
+- days: '4'
+  title: "Berenty"
+  page: destinations/berenty
+  text: "Morgens im Tamarinden-Galeriewald am Mandrare: Kattas, Braune Makis und Larvensifakas, die in seitlichen Sprüngen die Lichtungen queren. Nachmittags die Dornwaldparzelle."
+  night: "Berenty"
+- days: '5'
+  title: "Zurück über Andohahela"
+  page: destinations/andohahela
+  text: "Auf dem Rückweg Halt im Sektor Ihazofotsy oder Tsimelahy des Nationalparks Andohahela, je nach Pistenzustand: Dornwald, Dreieckspalmen. Nacht in Fort-Dauphin."
+  night: "Fort-Dauphin"
+- days: '6'
+  title: "Abreise"
+  page: destinations/fort-dauphin
+  text: "Freier Vormittag in der Stadt oder am Strand von Libanona, dann Flug nach Tana. Planen Sie Puffer ein: Flüge aus dem Süden werden manchmal verschoben."
+tips:
+- kind: bonplan
+  text: "Hängen Sie zwei oder drei Nächte in Sainte-Luce an, wenn Sie Zeit haben: Küstenwald und von Juni bis November Wale vor der Küste."
+- kind: avoid
+  text: "Von Januar bis März anreisen: Dann ist Zyklonsaison, und die Piste nach Berenty kann unterbrochen sein."
+related:
+- destinations/fort-dauphin
+- destinations/berenty
+- destinations/andohahela
+- destinations/sainte-luce

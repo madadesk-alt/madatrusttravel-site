@@ -1,12 +1,12 @@
 template: itineraries
 name: 推荐路线
 title: 马达加斯加路线：2至21天 | MadaTrust
-description: 十二条按日安排的马达加斯加路线，2至21天：7号国道、狂野西部、北部、南部、齐里比希纳河之旅、马凯探险、东海岸、塔那那利佛和环岛大线。
+description: 十三条按日安排的马达加斯加路线，2至21天：7号国道、狂野西部、北部、南部、齐里比希纳河之旅、马凯探险、东海岸、塔那那利佛和环岛大线。
 kicker: 规划您的旅行
 breadcrumb:
 - name: 马达加斯加
   page: index
-intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面十二条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
+intro: 马达加斯加很大，道路很慢：与其匆忙跑遍全国，不如只选一两个地区。下面十三条路线从最短排到最完整。每条都可以作为您申请报价的起点：旅行社会根据您的日期、预算和节奏进行调整。
 items:
 - name: "塔那那利佛2天"
   page: itineraires/tana-2-jours
@@ -80,3 +80,9 @@ items:
   photo: destinations/sainte-marie
   route: "安博迪福塔特拉 · 观鲸 · 安博迪亚塔法纳 · 纳特岛"
   text: "游遍圣玛丽岛的北部和南部，再在纳特岛住两晚。"
+- name: "多凡堡与贝伦蒂6日游"
+  page: itineraires/fort-dauphin-6-jours
+  length: "6天"
+  photo: destinations/fort-dauphin
+  route: "纳汉普阿纳 · 洛卡罗 · 贝伦蒂 · 安多哈赫拉"
+  text: "多凡堡周边的海滩、雨林和多刺森林，在贝伦蒂住两晚。"

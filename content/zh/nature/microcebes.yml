@@ -1,0 +1,55 @@
+template: article
+kicker: "动物与植物"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "动物与植物"
+name: "鼠狐猴"
+title: "世界最小的灵长类鼠狐猴：在马达加斯加哪里能看到"
+description: "鼠狐猴是只有几十克重、夜间活动的狐猴。它们是什么，基林迪的贝氏鼠狐猴，以及夜游时怎样找到它们。"
+intro: "手电光里，灌木丛中亮起两只橙色的小眼睛，随即消失不见。那是一只鼠狐猴。它们能放在手心里，只在夜里出来。其中最小的贝氏鼠狐猴，体重约30克，是已知最小的灵长类动物。"
+"facts_title": "要点"
+facts:
+- label: "属"
+  value: "鼠狐猴属，二十多种"
+- label: "纪录"
+  value: "贝氏鼠狐猴，约30克"
+- label: "活动时间"
+  value: "夜间"
+- label: "哪里能看到"
+  value: "夜游时，几乎全岛都有"
+sections:
+- heading: "口袋大小的狐猴"
+  paragraphs:
+  - "鼠狐猴生活在岛上各种森林里，湿润的、干燥的都有。借助基因分析，近几十年描述了许多新物种，它们长得太像，只有专家才分得清。"
+  - "它们吃果实、花、树胶、昆虫，还有某些昆虫留下的甜液。为了节省能量，许多鼠狐猴每天都会进入一种蛰伏状态，体温下降几个小时。"
+- heading: "世界冠军：贝氏鼠狐猴"
+  paragraphs:
+  - "1992年在穆龙达瓦附近的基林迪森林被发现，不含尾巴体长9到11厘米，平均体重30克。它以马达加斯加灵长类学家贝尔特·拉科托萨米马纳纳的名字命名。它独居，睡在藤蔓缠结处，每年十一月繁殖一次。"
+  - "它只生活在梅纳贝地区少数几片干燥林中，而这些森林正在迅速缩小。同一片森林里还有灰鼠狐猴，体型约为它的两倍。"
+- heading: "在哪里、怎样看"
+  bullets:
+  - "跟向导夜游：基林迪、贝伦蒂、安达西贝、拉努马法纳、圣卢斯等许多地方。"
+  - "在灌木高度寻找橙色反光的眼睛：它们的眼睛会反射手电光。"
+  - "不要一直用光照着动物，也不要反复开闪光灯。"
+  - "不要让向导为了拍照用香蕉或蜂蜜引诱它们。"
+tips:
+- kind: bonplan
+  text: "带红光的头灯对动物干扰更小，走路也够用。"
+- kind: avoid
+  text: "用水果引诱鼠狐猴的夜游：这会改变它们的行为。"
+faq:
+- q: "一定能看到吗？"
+  a: "不能保证，但跟好向导夜游一两个小时，尤其在炎热季节，经常能看到。"
+- q: "可以拍照吗？"
+  a: "可以，远距离拍，不要连续闪光。手机很难拍出好照片，更重要的是享受那一刻。"
+sources:
+- name: "维基百科：贝氏鼠狐猴（英文）"
+  url: "https://en.wikipedia.org/wiki/Madame_Berthe%27s_mouse_lemur"
+- name: "Animal Diversity Web：Microcebus berthae（英文）"
+  url: "https://animaldiversity.org/accounts/Microcebus_berthae/"
+related:
+- preparer/balades-de-nuit
+- nature/lemuriens
+- nature/foret-de-kirindy
+- destinations/berenty

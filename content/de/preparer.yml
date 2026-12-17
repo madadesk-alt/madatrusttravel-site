@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Hundertfünf Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertsieben Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -63,6 +63,9 @@ items:
 - name: Geld und Umtausch
   page: preparer/argent
   text: Der Ariary, wo Sie tauschen, Geldautomaten, Karten und wie viel Bargeld nötig ist.
+- name: "Mit dem Handy bezahlen"
+  page: preparer/mobile-money
+  text: "MVola, Orange Money, Airtel Money: was man zum Bezahlen per Handy braucht, und gute Gewohnheiten."
 - name: Ariary oder madagassischer Franc?
   page: preparer/ariary-franc-malgache
   text: 'Warum Preise noch in Francs genannt werden und wie Sie nicht das Fünffache zahlen.'
@@ -138,6 +141,9 @@ items:
 - name: "Die letzte Nacht vor dem Flug"
   page: preparer/derniere-nuit-tana
   text: "In der Nähe von Ivato schlafen, Tana genießen und rechtzeitig zum späten Flug aufbrechen."
+- name: "Ausflüge ab Tana"
+  page: preparer/excursions-depuis-tana
+  text: "Ambohimanga, Lemurs' Park, Mantasoa, Ampefy: wohin mit einem freien Tag in Tana."
 - name: "Hotels: was Sie erwartet"
   page: preparer/hotels
   text: "Warmwasser, Stromausfälle, Moskitonetz: was es in welcher Preisklasse gibt."

@@ -1,0 +1,58 @@
+template: article
+kicker: "動植物"
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "動植物"
+name: "キリンディの森"
+title: "キリンディの森：ムルンダヴァ近くでフォッサとキツネザルを見る"
+description: "ムルンダヴァの北にあるキリンディの森は、フォッサを見るのに最適な場所です。行き方、昼と夜に見られるもの、ベストシーズン。"
+intro: "キリンディは、ムルンダヴァの北へ未舗装路で1〜2時間の乾燥林です。平坦で、乾季には少し灰色がかって見えます。一見すると地味な森ですが、キャンプのまわりは、島最大の捕食者フォッサに出会える可能性が最も高い場所。夜になると、森は小さなキツネザルでいっぱいになります。"
+"facts_title": "基本情報"
+facts:
+- label: "場所"
+  value: "ムルンダヴァの北東約50〜65km"
+- label: "管理"
+  value: "CNFEREFが運営する森林保護区"
+- label: "面積"
+  value: "約12,500ha"
+- label: "ベストシーズン"
+  value: "乾季の5月〜10月"
+sections:
+- heading: "研究の森"
+  paragraphs:
+  - "キリンディは、林業研修・研究センターCNFEREFが管理する私設の乾燥林保護区です。長年研究者が活動してきたため、動物たちは人にかなり慣れています。さらに南にあるキリンディ・ミテア国立公園とは別の場所です。"
+  - "ベローシファカや、世界最小の霊長類マダム・ベルテネズミキツネザルなど、8種のキツネザルがいます。運がよければ、この地域にしかいないオオアシネズミも見られます。"
+- heading: "フォッサ"
+  paragraphs:
+  - "フォッサはマダガスカル最大の肉食動物で、茶色くしなやかなネコのような姿をしています。たいていの森ではほとんど見られませんが、キリンディではキャンプやロッジの近くを昼夜を問わずよく通ります。保証はできませんが、可能性はここがいちばんです。"
+- heading: "行き方"
+  photo: destinations/morondava
+  paragraphs:
+  - "ムルンダヴァから未舗装路で1時間〜1時間半、道の状態によってはもっとかかります。途中にバオバブ並木があり、行きか帰りに寄れます。キリンディはベマラハのツィンギへ向かう道沿いにあるので、途中で1泊する旅行者も多くいます。"
+- heading: "現地で"
+  bullets:
+  - "保護区のロッジか近くの宿に泊まりましょう。ナイトウォークが最大の見どころです。"
+  - "保護区のガイドが必須。到着時に手配します。"
+  - "ヘッドランプ、歩きやすい靴、虫よけを持参。"
+  - "雨季は道が悪くなり、森の一部に入りにくくなります。"
+tips:
+- kind: bonplan
+  text: "1泊しましょう。ナイトウォークではネズミキツネザルやイタチキツネザル、ときにはこの時間に狩りをするフォッサも見られます。"
+- kind: avoid
+  text: "移動の合間に、真昼の暑さの中で慌ただしく立ち寄ること。"
+faq:
+- q: "キリンディとキリンディ・ミテアは同じ？"
+  a: "いいえ。キリンディの森はムルンダヴァ北東の森林保護区、キリンディ・ミテアはさらに南の国立公園で、景色も違います。"
+- q: "日帰りできる？"
+  a: "ムルンダヴァからなら可能ですが、いちばんの見どころのナイトウォークを逃してしまいます。"
+sources:
+- name: "Lonely Planet：キリンディ森林保護区（英語）"
+  url: "https://www.lonelyplanet.com/madagascar/western-madagascar/reserve-forestiere-de-kirindy/attractions/reserve-forestiere-de-kirindy/a/poi-sig/1525152/355412"
+- name: "Fairmoove：キリンディ保護区、夜のサファリとフォッサ（フランス語）"
+  url: "https://www.fairmoove.fr/guide-voyage/madagascar/ou-aller/ouest-mada/kirindy-fossa"
+related:
+- destinations/morondava
+- nature/fossa
+- nature/microcebes
+- destinations/tsingy-de-bemaraha
