@@ -1,0 +1,56 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Kannenpflanzen"
+title: "Die Kannenpflanze, die fleischfressende Pflanze Madagaskars: wo man sie sieht"
+description: "Madagaskar hat zwei Arten von Kannenpflanzen (Nepenthes), fleischfressende Pflanzen in Krugform. Wie sie Insekten fangen und wo man sie bei Fort-Dauphin und am Pangalanes-Kanal sieht."
+intro: "An den Straßen um Fort-Dauphin, in Sümpfen und auf roten Hügeln hängen seltsame grün-gelbe Krüge mit Deckel. Das sind Kannenpflanzen, fleischfressende Pflanzen. Sie locken Insekten mit Nektar an, lassen sie auf den Grund rutschen und verdauen sie."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Arten"
+  value: "Zwei auf Madagaskar"
+- label: "Die häufigste"
+  value: "Nepenthes madagascariensis, an der Ostküste"
+- label: "Eine Premiere"
+  value: "Die erste je beschriebene Kannenpflanze, 1658"
+- label: "Wo man sie sieht"
+  value: "Um Fort-Dauphin, Pangalanes-Kanal"
+sections:
+- heading: "Eine Falle in Krugform"
+  photo: img/nepenthes-palmarium
+  paragraphs:
+  - "Die Kannenpflanze ist eine Kletterpflanze, deren Blätter in einer Kanne enden. Der Rand ist glatt und süß: Ein vom Nektar angelocktes Insekt fällt in eine Flüssigkeit am Grund und wird verdaut. So holt sich die Pflanze den Stickstoff, der in den armen Böden fehlt, auf denen sie wächst."
+  - "Einige kleine Spinnen leben in den Kannen und profitieren von der Beute. Die Pflanze blüht im September und Oktober."
+- heading: "Zwei madagassische Arten"
+  paragraphs:
+  - "Nepenthes madagascariensis wächst entlang der Ostküste und wird im Süden, um Fort-Dauphin, sehr häufig. Sie mag Sümpfe nahe am Meer, wächst aber auch auf erodierten Hügeln. Es war die erste von Europäern beschriebene Kannenpflanze: Étienne de Flacourt, Gouverneur von Fort-Dauphin, erwähnt sie 1658."
+  - "Nepenthes masoalensis ist viel seltener. Man kennt sie nur aus dem Osten, auf der Halbinsel Masoala und in der Gegend des Mont Ambato, in geringer Höhe."
+- heading: "Wo man sie sieht"
+  bullets:
+  - "Um Fort-Dauphin: an Straßenrändern, auf Hügeln und in Sümpfen, oft ohne zu suchen."
+  - "Im Palmarium am Pangalanes-Kanal, wo die Kannen nahe an den Wegen wachsen."
+  - "Fragen Sie den Guide in Nahampoana oder auf dem Weg nach Lokaro."
+  - "Pflücken Sie keine Kannen und nehmen Sie keine mit: Die Ausfuhr von Nepenthes ist geregelt."
+tips:
+- kind: bonplan
+  text: "Schauen Sie in eine offene Kanne: Oft sieht man Ameisen und kleine Insekten, die gerade verdaut werden."
+- kind: avoid
+  text: "Wasser in die Kanne gießen oder einen Finger hineinstecken: Die Flüssigkeit ist für die Pflanze wichtig."
+faq:
+- q: "Ist die Kannenpflanze für Menschen gefährlich?"
+  a: "Nein. Sie fängt nur kleine Insekten und sticht nicht."
+- q: "Darf ich Samen mitnehmen?"
+  a: "Kannenpflanzen sind durch das CITES-Abkommen geschützt. Ohne Ausfuhrgenehmigung nehmen Sie weder Pflanzen noch Samen mit."
+sources:
+- name: "Wikipedia: Nepenthes madagascariensis (auf Englisch)"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_madagascariensis"
+- name: "Wikipedia: Nepenthes masoalensis (auf Englisch)"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_masoalensis"
+related:
+- destinations/fort-dauphin
+- destinations/canal-des-pangalanes
+- nature/orchidees
+- itineraires/fort-dauphin-6-jours

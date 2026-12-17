@@ -1,0 +1,59 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Gefährliche Tiere"
+title: "Gefährliche Tiere auf Madagaskar: wovor man sich wirklich hüten sollte"
+description: "Gibt es gefährliche oder giftige Tiere auf Madagaskar? Schlangen, Spinnen, Skorpione, Krokodile, Meerestiere und Hunde: das echte Risiko und einfache Wege, es zu vermeiden."
+intro: "Gute Nachricht: Madagaskar hat weder große Raubtiere noch tödliche Landschlangen. Die Fossa greift keine Menschen an, die Lemuren auch nicht. Die echten Risiken sind kleiner und alltäglicher: eine Mücke, ein Hund, ein Bad im Fluss. Hier, der Reihe nach, was Ihre Aufmerksamkeit verdient."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Landschlangen"
+  value: "Keine ist ernsthaft gefährlich"
+- label: "Gefahr Nr. 1"
+  value: "Mücken (Malaria, Dengue)"
+- label: "Im Süßwasser"
+  value: "Krokodile und Bilharziose"
+- label: "Nach einem Hundebiss"
+  value: "Behandlung am selben Tag"
+sections:
+- heading: "Schlangen: fast alle harmlos"
+  paragraphs:
+  - "Die Insel hat mehr als 80 Schlangenarten, und keine ist für Menschen ernsthaft gefährlich. Es gibt weder Kobras noch Mambas noch Vipern. Die wenigen giftigen Landarten haben ihre Giftzähne hinten im Maul: Um Gift zu spritzen, müssten sie lange zubeißen. Ein Biss schmerzt und schwillt an, ist aber selten ernst."
+  - "Im Meer leben zwei hochgiftige Seeschlangen. Sie sind nicht aggressiv, Unfälle sind sehr selten. Fassen Sie sie einfach nicht an."
+- heading: "Spinnen, Skorpione und Hundertfüßer"
+  paragraphs:
+  - "Die madagassische Schwarze Witwe, eine kleine schwarze Spinne mit roten Flecken, ist die einzige Spinne, vor der man sich wirklich hüten sollte: Ihr seltener Biss kann ernst sein und gehört zum Arzt. Die großen Waldspinnen wie die Seidenspinne sehen beeindruckend aus, sind aber harmlos."
+  - "Im Süden und Westen kommen nachts Skorpione heraus, Hundertfüßer verstecken sich unter Steinen und Holz. Ihr Stich ist sehr schmerzhaft, für gesunde Erwachsene aber selten ernst. Schütteln Sie morgens die Schuhe aus und heben Sie keine Steine mit bloßen Händen hoch."
+- heading: "Im Wasser"
+  paragraphs:
+  - "Nilkrokodile leben in manchen Flüssen und Seen. Baden Sie nicht im Süßwasser, ohne Einheimische zu fragen, zumal dort auch Bilharziose vorkommt. Im Meer kommt das Risiko vor allem von Strömungen, Seeigeln und dem Steinfisch, der sich auf dem Grund der Lagunen versteckt. Haie sind in riffgeschützten Lagunen kaum ein Thema."
+- heading: "Die echten Alltagsrisiken"
+  bullets:
+  - "Mücken: Malaria und Dengue gibt es. Mückenschutz, abends lange Ärmel, Moskitonetz und Prophylaxe nach Rat Ihres Arztes."
+  - "Streunende Hunde: Tollwut kommt vor. Nach einem Biss oder Kratzer lange mit Wasser und Seife waschen und noch am selben Tag zum Arzt."
+  - "Gefütterte Lemuren: Ein an Futter gewöhnter Lemur kann beißen. Geben Sie ihnen nichts."
+  - "Zebus auf der Straße und in Dörfern: Lassen Sie ihnen Platz."
+tips:
+- kind: bonplan
+  text: "Packen Sie ein kleines Set ein: Desinfektionsmittel, Pflaster, ein Antihistaminikum und eine Pinzette für Splitter und Zecken."
+- kind: avoid
+  text: "In einem Fluss oder See baden, ohne Einheimische zu fragen: Krokodile und Bilharziose sieht man vom Ufer aus nicht."
+faq:
+- q: "Gibt es Giftschlangen auf Madagaskar?"
+  a: "Ein paar, aber keine Landschlange ist für Menschen gefährlich. Nur zwei Seeschlangen sind hochgiftig, und sie sind nicht aggressiv."
+- q: "Ist die Fossa gefährlich?"
+  a: "Nein. Sie ist das größte Raubtier der Insel, jagt aber Lemuren und meidet Menschen."
+sources:
+- name: "Wild Madagascar: Schlangen auf Madagaskar (auf Englisch)"
+  url: "https://wildmadagascar.org/wildlife/snakes.html"
+- name: "CDC: Gesundheitshinweise für Madagaskar (auf Englisch)"
+  url: "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+related:
+- preparer/petites-betes
+- preparer/baignade
+- nature/geckos-serpents
+- nature/crocodiles
+- preparer/sante

@@ -1,0 +1,59 @@
+template: article
+kicker: "动物与植物"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "动物与植物"
+name: "鳄鱼"
+title: "马达加斯加的鳄鱼：在哪里看，以及如何保持安全"
+description: "尼罗鳄是岛上最大的捕食者。在哪里能看到（安卡拉凡齐卡、安卡拉纳、阿尼沃拉努圣湖），它对马达加斯加人意味着什么，以及水边的注意事项。"
+intro: "人们常常忘了：马达加斯加最大的捕食者不是马岛獴，而是尼罗鳄。它生活在河流、湖泊和沼泽中，主要在西部和北部。村民们怕它，很多人也敬它，有时把它当作祖先。"
+"facts_title": "要点"
+facts:
+- label: "物种"
+  value: "尼罗鳄（Crocodylus niloticus）"
+- label: "在马达加斯加的状况"
+  value: "在许多原有栖息地数量下降"
+- label: "最令人惊奇"
+  value: "安卡拉纳洞穴里的鳄鱼"
+- label: "原则"
+  value: "没有当地人建议不在淡水中游泳"
+sections:
+- heading: "难得一见的大型捕食者"
+  paragraphs:
+  - "尼罗鳄在河流、湖泊和湿地捕食鱼、鸟和哺乳动物。马达加斯加的种群有时被归为一个独立亚种。它们的数量大幅减少，如今在马达加斯加被视为受威胁物种。"
+  - "但在它生活的地方，它依然危险。在许多湖边村庄，村民会说最近有人遇难。出事的多是洗衣服、捕鱼或涉水过河的人。"
+- heading: "安卡拉纳洞穴里的鳄鱼"
+  photo: destinations/ankarana
+  paragraphs:
+  - "在北部的安卡拉纳保护区，有鳄鱼生活在洞穴的地下河里。这对鳄鱼来说是极不寻常的行为，很受科学家关注。普通参观看不到它们，但它们是这片山地传说的一部分。"
+- heading: "在哪里观察"
+  bullets:
+  - "马哈赞加附近安卡拉凡齐卡的拉韦洛贝湖：跟着向导，常能在岸边或船上看到。"
+  - "去迪耶果-苏亚雷斯路上的北阿尼沃拉努圣湖：这里的鳄鱼受禁忌（法迪）保护；在市场的办公室买票，由一位村民陪同前往。"
+- heading: "水边的好习惯"
+  bullets:
+  - "没问过当地人，不要在河流、湖泊和沼泽中游泳。"
+  - "远离水边，尤其是黄昏和夜间。"
+  - "沿河漂流时不要紧挨着水扎营。"
+  - "尊重法迪：在阿尼沃拉努，不能打扰或捕猎鳄鱼。"
+tips:
+- kind: bonplan
+  text: "在阿尼沃拉努，村民会讲湖的传说：问问看，这是个很美的故事。"
+- kind: avoid
+  text: "去“鳄鱼养殖场”以为能看到野生动物：那里的是养殖的鳄鱼。"
+faq:
+- q: "海里有鳄鱼吗？"
+  a: "远海没有，但河口和红树林里可能出现。在河口附近游泳前先问清楚。"
+- q: "为什么阿尼沃拉努的鳄鱼是神圣的？"
+  a: "传说它们是一个被淹没村庄的村民所化。从那以后它们就成了法迪，不能捕猎也不能打扰。"
+sources:
+- name: "Wild Madagascar：马达加斯加的鳄鱼（英文）"
+  url: "https://wildmadagascar.org/wildlife/crocodiles.html"
+- name: "Madamagazine：阿尼沃拉努圣湖（英文）"
+  url: "https://www.madamagazine.com/en/?p=2456"
+related:
+- destinations/ankarafantsika
+- destinations/ankarana
+- nature/animaux-dangereux
+- preparer/baignade

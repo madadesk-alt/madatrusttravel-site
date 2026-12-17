@@ -1,0 +1,56 @@
+template: article
+kicker: "動植物"
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "動植物"
+name: "ウツボカズラ"
+title: "マダガスカルの食虫植物ウツボカズラ：見られる場所"
+description: "マダガスカルには、つぼの形をした食虫植物ウツボカズラが2種あります。虫を捕らえる仕組みと、フォール・ドーファン周辺やパンガラヌ運河で見られる場所。"
+intro: "フォール・ドーファン周辺の道ばたや湿地、赤い丘に、ふた付きの緑と黄色の不思議なつぼがぶら下がっています。食虫植物のウツボカズラです。蜜で虫をおびき寄せ、底まで滑り落とし、消化してしまいます。"
+"facts_title": "基本情報"
+facts:
+- label: "種の数"
+  value: "マダガスカルに2種"
+- label: "最も広く分布"
+  value: "Nepenthes madagascariensis（東海岸）"
+- label: "世界初"
+  value: "1658年、最初に記録されたウツボカズラ"
+- label: "見られる場所"
+  value: "フォール・ドーファン周辺、パンガラヌ運河"
+sections:
+- heading: "つぼ形のわな"
+  photo: img/nepenthes-palmarium
+  paragraphs:
+  - "ウツボカズラはつる植物で、葉の先がつぼ（捕虫袋）になっています。縁は滑りやすく甘い蜜があり、誘われた虫は底の液体に落ちて消化されます。こうして、生えている貧しい土地に足りない窒素を得ているのです。"
+  - "捕虫袋の中にすみ、獲物を横取りする小さなクモもいます。花は9月と10月に咲きます。"
+- heading: "マダガスカルの2種"
+  paragraphs:
+  - "Nepenthes madagascariensisは東海岸沿いに生え、南のフォール・ドーファン周辺ではとてもよく見られます。海に近い湿地を好みますが、浸食された丘にも生えます。ヨーロッパ人が最初に記録したウツボカズラで、フォール・ドーファンの総督エティエンヌ・ド・フラクールが1658年に記しています。"
+  - "Nepenthes masoalensisはずっと珍しく、東部のマソアラ半島とアンバト山周辺の低地でしか知られていません。"
+- heading: "見られる場所"
+  bullets:
+  - "フォール・ドーファン周辺：道ばた、丘、湿地で、探さなくても目に入ることがよくあります。"
+  - "パンガラヌ運河のパルマリウム。遊歩道の近くに捕虫袋が見られます。"
+  - "ナハンプアナやロカロへ向かう途中で、ガイドに聞いてみましょう。"
+  - "捕虫袋を摘んだり持ち帰ったりしないこと。ウツボカズラの輸出は規制されています。"
+tips:
+- kind: bonplan
+  text: "開いた捕虫袋の中をのぞいてみましょう。消化中のアリや小さな虫が見えることがよくあります。"
+- kind: avoid
+  text: "捕虫袋に水を注いだり指を入れたりすること。中の液体は植物にとって大切です。"
+faq:
+- q: "ウツボカズラは人に危険？"
+  a: "いいえ。小さな虫を捕らえるだけで、刺すこともありません。"
+- q: "種を持ち帰れる？"
+  a: "ウツボカズラはワシントン条約（CITES）で保護されています。輸出許可がなければ、植物も種も持ち出さないでください。"
+sources:
+- name: "Wikipedia：Nepenthes madagascariensis（英語）"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_madagascariensis"
+- name: "Wikipedia：Nepenthes masoalensis（英語）"
+  url: "https://en.wikipedia.org/wiki/Nepenthes_masoalensis"
+related:
+- destinations/fort-dauphin
+- destinations/canal-des-pangalanes
+- nature/orchidees
+- itineraires/fort-dauphin-6-jours

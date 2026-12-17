@@ -1,0 +1,55 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Katta"
+title: "Der Katta, der Lemur mit dem Ringelschwanz: wo man ihn auf Madagaskar sieht"
+description: "Der Katta ist der bekannteste Lemur der Welt, und er ist stark gefährdet. Wie er lebt, warum sein geringelter Schwanz so wichtig ist und wo man ihn im Süden sieht: Isalo, Anja, Berenty."
+intro: "Mit seinem schwarz-weiß geringelten Schwanz, hochgereckt wie eine Fahne, ist der Katta der Lemur, den jeder erkennt. Man hält ihn für sehr häufig, weil er in jedem Zoo lebt. In freier Natur kommt er nur im Süden und Südwesten der Insel vor, und seine Bestände sind stark geschrumpft."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Wissenschaftlicher Name"
+  value: "Lemur catta"
+- label: "Gewicht"
+  value: "3 bis 3,5 kg"
+- label: "Status"
+  value: "Stark gefährdet (IUCN)"
+- label: "Wo man ihn sieht"
+  value: "Isalo, Anja, Berenty, Tsimanampetsotsa"
+sections:
+- heading: "Ein Lemur, der am Boden lebt"
+  paragraphs:
+  - "Der Katta ist etwa so groß wie eine Hauskatze. Er ist der bodenständigste aller Lemuren: Er verbringt viel Zeit am Boden, in Trockenwäldern, Galeriewäldern an Flüssen und sogar zwischen Felsen. Er frisst Früchte, vor allem Feigen, junge Blätter, Blüten und Rinde."
+  - "Die Gruppen werden von Weibchen angeführt. Wenn sie unterwegs sind, halten Kattas den Schwanz hoch, das hält die Gruppe zusammen. Morgens sitzen sie mit ausgebreiteten Armen in der Sonne, um sich aufzuwärmen: die Lieblingsszene der Fotografen."
+- heading: "Warum er bedroht ist"
+  paragraphs:
+  - "Die IUCN stuft den Katta als stark gefährdet ein. Seine Wälder schrumpfen, er wird gejagt, und Jungtiere werden gefangen und als Haustiere verkauft. Nach 2016 und 2017 veröffentlichten Studien gäbe es nur noch wenige Tausend in freier Natur, eine Zahl, die andere Forscher anzweifeln. Einig sind sich alle über einen starken Rückgang."
+- heading: "Wo man ihn sieht"
+  bullets:
+  - "Der Nationalpark Isalo, besonders der Canyon des Makis, wo die Gruppen an Besucher gewöhnt sind."
+  - "Das Gemeindereservat Anja bei Ambalavao, von Dorfbewohnern geführt, an der Strecke zum Isalo."
+  - "Das Reservat Berenty bei Fort-Dauphin."
+  - "Der Nationalpark Tsimanampetsotsa südlich von Tuléar, an einem Salzsee."
+  photo: destinations/isalo
+tips:
+- kind: bonplan
+  text: "In Anja geht der Eintritt direkt an das Dorf: einer der einfachsten und sinnvollsten Stopps an der RN7."
+- kind: avoid
+  text: "Orte, an denen man Ihnen gegen einen Schein einen Katta auf die Schultern setzt: Diese Tiere stammen oft aus der Wildnis."
+faq:
+- q: "Ist der Katta leicht zu sehen?"
+  a: "Ja, an den richtigen Orten. In Anja, im Isalo oder in Berenty lassen sich gewöhnte Gruppen aus der Nähe beobachten, fast garantiert."
+- q: "Darf man ihn anfassen oder füttern?"
+  a: "Nein. Ein gefütterter Lemur wird abhängig und kann beißen. Halten Sie Abstand und folgen Sie dem Guide."
+sources:
+- name: "Mongabay: verliert Madagaskar seinen bekanntesten Primaten? (auf Englisch)"
+  url: "https://news.mongabay.com/2017/03/will-madagascar-lose-its-most-iconic-primate"
+- name: "Discover Wildlife: Fakten über den Katta (auf Englisch)"
+  url: "https://www.discoverwildlife.com/wildlife/mammals/facts-about-ring-tailed-lemurs"
+related:
+- nature/lemuriens
+- destinations/isalo
+- destinations/berenty
+- preparer/lemuriens-apprivoises

@@ -1,0 +1,55 @@
+template: article
+kicker: "动物与植物"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "动物与植物"
+name: "环尾狐猴"
+title: "环尾狐猴：在马达加斯加哪里能看到"
+description: "环尾狐猴是世界上最有名的狐猴，也是濒危物种。它怎样生活，为什么那条环纹尾巴那么重要，以及在南部哪里能看到：伊萨卢、安贾、贝伦蒂。"
+intro: "黑白相间的环纹尾巴像旗子一样竖着，环尾狐猴是人人都认得的狐猴。因为每个动物园都有，大家以为它很常见。可在野外，它只生活在岛的南部和西南部，数量已经大幅减少。"
+"facts_title": "要点"
+facts:
+- label: "学名"
+  value: "Lemur catta"
+- label: "体重"
+  value: "3至3.5公斤"
+- label: "保护状况"
+  value: "濒危（IUCN）"
+- label: "观赏地点"
+  value: "伊萨卢、安贾、贝伦蒂、齐马南佩索察"
+sections:
+- heading: "生活在地面上的狐猴"
+  paragraphs:
+  - "环尾狐猴大约有家猫那么大。它是最喜欢在地面活动的狐猴：在干燥林、河边的长廊林，甚至岩石之间，都花很多时间待在地上。它吃果实（尤其是无花果）、嫩叶、花和树皮。"
+  - "群体由雌性领导。移动时，环尾狐猴把尾巴高高竖起，这有助于群体不走散。早上它们张开双臂坐着晒太阳取暖，这是摄影师最爱的画面。"
+- heading: "为什么受到威胁"
+  paragraphs:
+  - "世界自然保护联盟把环尾狐猴列为濒危。它的森林在减少，它被猎杀，幼崽被抓去当宠物卖。根据2016年和2017年发表的研究，野外可能只剩几千只，不过这个数字也有其他研究者提出异议。大家都认同的是数量大幅下降。"
+- heading: "在哪里看"
+  bullets:
+  - "伊萨卢国家公园，尤其是狐猴峡谷，那里的群体已经习惯游客。"
+  - "安巴拉瓦附近的安贾社区保护区，由村民管理，就在去伊萨卢的路上。"
+  - "多凡堡附近的贝伦蒂保护区。"
+  - "图莱亚尔以南、盐湖边的齐马南佩索察国家公园。"
+  photo: destinations/isalo
+tips:
+- kind: bonplan
+  text: "安贾的门票直接给村子：这是7号国道上最简单也最有意义的一站。"
+- kind: avoid
+  text: "付钱就把狐猴放到你肩上的地方：这些动物往往是从野外抓来的。"
+faq:
+- q: "环尾狐猴容易看到吗？"
+  a: "在合适的地方很容易。在安贾、伊萨卢或贝伦蒂，习惯人的群体可以近距离观察，几乎一定能看到。"
+- q: "可以摸或喂吗？"
+  a: "不可以。被投喂的狐猴会产生依赖，还可能咬人。保持距离，听向导安排。"
+sources:
+- name: "Mongabay：环尾狐猴面临危机（英文）"
+  url: "https://news.mongabay.com/2017/03/will-madagascar-lose-its-most-iconic-primate"
+- name: "Discover Wildlife：环尾狐猴小知识（英文）"
+  url: "https://www.discoverwildlife.com/wildlife/mammals/facts-about-ring-tailed-lemurs"
+related:
+- nature/lemuriens
+- destinations/isalo
+- destinations/berenty
+- preparer/lemuriens-apprivoises

@@ -1,0 +1,59 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Frösche"
+title: "Die Frösche Madagaskars: Mantellas, Tomatenfrosch und Baumfrösche"
+description: "Madagaskar beherbergt Hunderte Froscharten, fast alle nur hier. Der Goldfröschchen genannte Mantella, der Tomatenfrosch, die Baumfrösche mit Juwelenaugen und wo man sie sieht."
+intro: "Man kommt wegen der Lemuren und Chamäleons nach Madagaskar und fährt oft begeistert von den Fröschen wieder ab. Leuchtend orange, tomatenrot, grün mit goldenen Augen: Die Insel hat Hunderte Arten, fast alle endemisch. Eine Nachtwanderung im Regen reicht, um ein Dutzend zu sehen."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Arten"
+  value: "Mehrere Hundert, fast alle endemisch"
+- label: "Der bekannteste"
+  value: "Das Goldfröschchen, 2 bis 2,6 cm"
+- label: "Der rundeste"
+  value: "Der Tomatenfrosch bei Maroantsetra"
+- label: "Beste Zeit"
+  value: "Nächte in der Regenzeit"
+sections:
+- heading: "Mantellas, kleine giftige Juwelen"
+  paragraphs:
+  - "Mantellas sind kleine, am Boden lebende Frösche, tagaktiv und bunt. Man kennt etwa siebzehn Arten, alle madagassisch. Ihre Haut enthält Giftstoffe, die sie für Fressfeinde unangenehm machen, ähnlich den Pfeilgiftfröschen Südamerikas, denen sie gleichen, ohne mit ihnen verwandt zu sein."
+  - "Das Goldfröschchen (Mantella aurantiaca) misst 2 bis 2,6 cm und lebt in wenigen Pandanus-Sümpfen oberhalb von 900 Metern rund um Andasibe und Moramanga. Es ist vom Aussterben bedroht, durch Lebensraumverlust und den Heimtierhandel."
+- heading: "Tomatenfrosch und Baumfrösche"
+  photo: destinations/maroantsetra
+  paragraphs:
+  - "Der Tomatenfrosch ist rund und leuchtend rot, wie sein Name sagt. Er lebt in der Gegend von Maroantsetra im Nordosten, wo man ihm in der Regenzeit manchmal in Gräben und Gärten begegnet."
+  - "Die Baumfrösche der Gattung Boophis, die Juwelenaugen-Frösche, haben große glänzende Augen und oft gemusterte Haut. Man findet sie nachts auf Blättern an Bächen, in Andasibe oder Ranomafana."
+- heading: "Eine Bedrohung aus Asien"
+  paragraphs:
+  - "Die Asiatische Kröte kam um 2010 über den Hafen von Tamatave und hat sich an der Ostküste ausgebreitet. Sie ist giftig, und fast kein madagassisches Tier verträgt ihr Gift. Forscher verfolgen ihre Ausbreitung genau."
+- heading: "Wo und wie man sie sieht"
+  bullets:
+  - "Nachtwanderung in Andasibe oder Ranomafana, am besten nach einem Schauer."
+  - "Eine Stirnlampe und ein Guide, der die Bäche kennt."
+  - "Fassen Sie sie nicht an: Was an Ihren Händen ist, Sonnencreme oder Mückenschutz, schadet ihnen, und manche haben giftige Haut."
+  - "Bleiben Sie auf dem Weg, um keine Eier und Kaulquappen zu zertreten."
+tips:
+- kind: bonplan
+  text: "Bitten Sie den Guide, Ihnen die Rufe zu zeigen: Oft hört man Dutzende Frösche, bevor man einen sieht."
+- kind: avoid
+  text: "Einen Frosch oder einen Gegenstand mit einem Frosch kaufen: Der Handel ist eine der größten Gefahren für Mantellas."
+faq:
+- q: "Sind madagassische Frösche gefährlich?"
+  a: "Nein, solange man sie nicht anfasst. Die Gifte der Mantellas sollen Fressfeinde abschrecken, nicht angreifen."
+- q: "Welche Jahreszeit ist am besten?"
+  a: "Die heiße Regenzeit von November bis März, wenn sie rufen und sich fortpflanzen."
+sources:
+- name: "Wild Madagascar: Frösche auf Madagaskar (auf Englisch)"
+  url: "https://wildmadagascar.org/wildlife/frogs.html"
+- name: "Mongabay: die giftige Asiatische Kröte bedroht Madagaskars Fauna (auf Englisch)"
+  url: "https://news.mongabay.com/2018/07/madagascars-native-fauna-defenseless-against-toxic-invasive-toads/"
+related:
+- destinations/andasibe
+- preparer/balades-de-nuit
+- nature/cameleons
+- nature/geckos-serpents

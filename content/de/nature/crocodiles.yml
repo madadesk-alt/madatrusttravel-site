@@ -1,0 +1,59 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Krokodile"
+title: "Krokodile auf Madagaskar: wo man sie sieht und wie man vorsichtig bleibt"
+description: "Das Nilkrokodil ist das größte Raubtier der Insel. Wo man es sieht (Ankarafantsika, Ankarana, heiliger See von Anivorano), was es für Madagassen bedeutet und Vorsicht am Wasser."
+intro: "Man vergisst es oft, aber das größte Raubtier Madagaskars ist nicht die Fossa, sondern das Nilkrokodil. Es lebt in Flüssen, Seen und Sümpfen, vor allem im Westen und Norden. Die Dorfbewohner fürchten es, und viele verehren es auch, manchmal als Vorfahren."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Art"
+  value: "Nilkrokodil (Crocodylus niloticus)"
+- label: "Status auf Madagaskar"
+  value: "In vielen früheren Lebensräumen im Rückgang"
+- label: "Am erstaunlichsten"
+  value: "Die Höhlenkrokodile der Ankarana"
+- label: "Die Regel"
+  value: "Kein Bad im Süßwasser ohne Rat von Einheimischen"
+sections:
+- heading: "Ein großes Raubtier, selten zu sehen"
+  paragraphs:
+  - "Das Nilkrokodil jagt Fische, Vögel und Säugetiere in Flüssen, Seen und Feuchtgebieten. Die madagassischen Bestände werden manchmal als eigene Unterart geführt. Sie sind stark zurückgegangen, und das Krokodil gilt auf Madagaskar heute als bedroht."
+  - "Dort, wo es lebt, bleibt es trotzdem gefährlich. In vielen Dörfern an Seen erzählen die Menschen, dass kürzlich jemand getötet wurde. Unfälle treffen vor allem Menschen, die Wäsche waschen, fischen oder durch eine Furt gehen."
+- heading: "Die Höhlenkrokodile der Ankarana"
+  photo: destinations/ankarana
+  paragraphs:
+  - "Im Reservat Ankarana im Norden leben Krokodile in den unterirdischen Flüssen der Höhlen. Ein sehr ungewöhnliches Verhalten, das Forscher stark interessiert. Bei einem normalen Besuch sieht man sie nicht, aber sie gehören zur Legende des Massivs."
+- heading: "Wo man sie beobachten kann"
+  bullets:
+  - "Der Ravelobe-See in Ankarafantsika bei Mahajanga: Man sieht sie oft vom Ufer oder vom Boot aus, mit dem Guide."
+  - "Der heilige See von Anivorano Nord an der Straße nach Diego-Suarez: Die Krokodile sind dort fady; man zahlt den Eintritt im Büro am Markt, und ein Dorfbewohner begleitet einen."
+- heading: "Gute Gewohnheiten am Wasser"
+  bullets:
+  - "Baden Sie nicht in Flüssen, Seen und Sümpfen, ohne Einheimische zu fragen."
+  - "Halten Sie Abstand zum Ufer, vor allem in der Dämmerung und nachts."
+  - "Zelten Sie bei einer Flussfahrt nicht direkt am Wasser."
+  - "Achten Sie die Fady: In Anivorano werden die Krokodile weder gestört noch gejagt."
+tips:
+- kind: bonplan
+  text: "In Anivorano erzählen die Dorfbewohner die Legende des Sees: Fragen Sie danach, es ist eine schöne Geschichte."
+- kind: avoid
+  text: "Eine „Krokodilfarm“ besuchen und dort wilde Tiere erwarten: Es sind Zuchttiere."
+faq:
+- q: "Gibt es Krokodile im Meer?"
+  a: "Nicht auf offener See, aber in Flussmündungen und Mangroven können sie auftauchen. Erkundigen Sie sich, bevor Sie nahe einer Mündung baden."
+- q: "Warum sind die Krokodile von Anivorano heilig?"
+  a: "Der Legende nach sind sie die Bewohner eines versunkenen Dorfes. Seither sind sie fady und dürfen weder gejagt noch gestört werden."
+sources:
+- name: "Wild Madagascar: Krokodile auf Madagaskar (auf Englisch)"
+  url: "https://wildmadagascar.org/wildlife/crocodiles.html"
+- name: "Madamagazine: der heilige See von Anivorano (auf Englisch)"
+  url: "https://www.madamagazine.com/en/?p=2456"
+related:
+- destinations/ankarafantsika
+- destinations/ankarana
+- nature/animaux-dangereux
+- preparer/baignade
