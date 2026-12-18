@@ -1,0 +1,80 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Visumgebühren ab 2027"
+title: "Visum Madagaskar: Botschaft in Frankreich erhöht Gebühren ab 1. Januar 2027"
+description: "Ab 1. Januar 2027 kostet ein Visum der Botschaft Madagaskars in Frankreich für 15 Tage 58 € statt 14 €. Was sich ändert, was nicht (E-Visum, Visum bei Ankunft) und wie Sie weniger zahlen."
+intro: "Schlechte Nachricht für alle, die ihr Visum in Paris beantragen: Ab 1. Januar 2027 verlangt die Botschaft Madagaskars in Frankreich neue Gebühren, drei- bis viermal so hoch wie bisher. Gute Nachricht für alle anderen: E-Visum und Visum bei Ankunft sind nicht betroffen, zumindest vorerst."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Datum"
+  value: "Anträge ab 1. Januar 2027"
+- label: "Betroffen"
+  value: "Visum der Botschaft Madagaskars in Frankreich"
+- label: "15 Tage"
+  value: "58 € statt 14 €"
+- label: "Bisher nicht betroffen"
+  value: "E-Visum und Visum bei Ankunft"
+sections:
+- heading: "Die neuen Gebühren der Botschaft"
+  paragraphs:
+  - "Die Botschaft hat die neue Tabelle am 2. Dezember 2026 veröffentlicht. Sie gilt für Anträge, die ab 1. Januar 2027 gestellt werden. Gezahlt wird bar oder per Scheck an die Botschaft. Wird das Visum abgelehnt, gibt es kein Geld zurück."
+  table:
+    head:
+    - "Aufenthaltsdauer"
+    - "Bis 31. Dezember 2026"
+    - "Ab 1. Januar 2027"
+    rows:
+    - - "Bis 15 Tage"
+      - "14 €"
+      - "58 €"
+    - - "16 Tage bis 1 Monat"
+      - "23 €"
+      - "66 €"
+    - - "1 bis 2 Monate"
+      - "28 €"
+      - "71 €"
+    - - "2 bis 3 Monate"
+      - "39 €"
+      - "82 €"
+    - - "Umwandelbares Visum"
+      - "nicht angegeben"
+      - "82 €"
+- heading: "Woher die Erhöhung kommt"
+  paragraphs:
+  - "Sie geht auf das Nachtragshaushaltsgesetz 2026 zurück (Gesetz Nr. 2026-004 vom 16. Juli 2026), das die Visumgebühren im Steuergesetzbuch neu regelt. Das Gesetz legt sie in Ariary fest: 270.000 Ar bis 15 Tage, 309.000 Ar bis einen Monat, 335.000 Ar bis zwei Monate und 387.000 Ar bis drei Monate. Auch das umwandelbare Visum für alle, die sich niederlassen wollen, steigt auf 82 €."
+  - "Dasselbe Gesetz befreit Kreuzfahrtpassagiere von den Visumgebühren."
+- heading: "Was sich vorerst nicht ändert"
+  bullets:
+  - "Das E-Visum, online beantragt auf evisamada-mg.com: Stand 18. Dezember 2026 ist keine Erhöhung angekündigt. Es kostet weiterhin 30 € bis 15 Tage, 35 € bis 30 Tage, 40 € bis 60 Tage und 50 € bis 90 Tage."
+  - "Das Visum bei Ankunft am Flughafen: Auch hier ist zu diesem Datum keine Erhöhung bekannt."
+  - "Die anderen Botschaften und Konsulate Madagaskars haben bisher keine neuen Gebühren veröffentlicht. Wer dort beantragt, fragt vor dem Bezahlen nach."
+- heading: "Was das für Sie bedeutet"
+  paragraphs:
+  - "Für eine normale Urlaubsreise bleibt das E-Visum am einfachsten: Es ist jetzt deutlich günstiger als das Botschaftsvisum, und Sie sparen sich den Schalter. Die Botschaft ist vor allem für umwandelbare Visa und Sonderfälle wichtig."
+  - "Wer in Paris beantragen wollte, sollte das bis 31. Dezember 2026 tun oder auf das E-Visum umsteigen. Die erste Erhöhung dieses Jahres kam am 16. Februar 2026: Damals stieg das 15-Tage-E-Visum von 10 € auf 30 €."
+tips:
+- kind: bonplan
+  text: "Beantragen Sie das E-Visum ein bis zwei Wochen vor dem Abflug auf dem offiziellen Portal: Für Urlauber ist es derzeit die günstigste Lösung."
+- kind: avoid
+  text: "Vermittlerseiten, die eigene Servicegebühren auf den Visumpreis aufschlagen. Nur das offizielle Portal verlangt den Grundpreis."
+faq:
+- q: "Wird mein E-Visum 2027 teurer?"
+  a: "Stand 18. Dezember 2026 ist keine Erhöhung des E-Visums angekündigt. Die neuen Gebühren betreffen Visa der Botschaft Madagaskars in Frankreich. Wir aktualisieren diese Seite, sobald sich etwas ändert."
+- q: "Ich habe mein Visum schon: Muss ich nachzahlen?"
+  a: "Die neuen Gebühren gelten für Anträge ab 1. Januar 2027. Ein vorher beantragtes Visum wird zum alten Tarif berechnet."
+sources:
+- name: "VisasNews: Madagaskar erhöht ab 1. Januar 2027 die Konsulargebühren deutlich (auf Englisch)"
+  url: "https://visasnews.com/en/madagascar-to-sharply-increase-consular-visa-fees-starting-january-1-2027/"
+- name: "Midi Madagasikara: neue Visumgebühren ab 1. Januar 2027 (auf Französisch)"
+  url: "https://midi-madagasikara.mg/visas-dentree-a-madagascar-de-nouveaux-tarifs-a-partir-du-1er-janvier-2027/"
+related:
+- preparer/visa
+- preparer/budget
+- preparer/arnaques
+- preparer/argent
+"checked_on": "18. Dezember 2026"

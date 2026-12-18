@@ -6,12 +6,15 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Centosette guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Centotto guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
   page: preparer/visa
   text: Visto all'arrivo o online, prezzo, documenti da presentare e passaporto.
+- name: "Aumento del visto nel 2027"
+  page: preparer/visa-2027
+  text: "Le tariffe dell'ambasciata in Francia aumentano dal 1° gennaio 2027, ma non l'e-visa."
 - name: Salute e malaria
   page: preparer/sante
   text: 'Vaccini, malaria, acqua, cure sul posto e assicurazione: cosa prevedere.'

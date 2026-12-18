@@ -1,0 +1,80 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Subida del visado en 2027"
+title: "Visado de Madagascar: las tarifas de la embajada en Francia suben el 1 de enero de 2027"
+description: "A partir del 1 de enero de 2027, el visado de la embajada de Madagascar en Francia pasa de 14 € a 58 € para 15 días. Qué cambia, qué no (e-visa, visado a la llegada) y cómo pagar menos."
+intro: "Mala noticia para quien tramita el visado en París: a partir del 1 de enero de 2027, la embajada de Madagascar en Francia aplica nuevas tarifas, entre tres y cuatro veces más caras. Buena noticia para los demás: el e-visa y el visado a la llegada no se ven afectados, al menos por ahora."
+"facts_title": "Lo esencial"
+facts:
+- label: "Fecha"
+  value: "Solicitudes presentadas desde el 1 de enero de 2027"
+- label: "Afectado"
+  value: "Visado de la embajada de Madagascar en Francia"
+- label: "15 días"
+  value: "58 € en lugar de 14 €"
+- label: "No afectados por ahora"
+  value: "E-visa y visado a la llegada"
+sections:
+- heading: "Las nuevas tarifas de la embajada"
+  paragraphs:
+  - "La embajada publicó la nueva tabla el 2 de diciembre de 2026. Se aplica a las solicitudes presentadas desde el 1 de enero de 2027. Las tasas se pagan en efectivo o con cheque a nombre de la embajada, y no se devuelven si el visado se deniega."
+  table:
+    head:
+    - "Duración de la estancia"
+    - "Hasta el 31 de diciembre de 2026"
+    - "Desde el 1 de enero de 2027"
+    rows:
+    - - "Hasta 15 días"
+      - "14 €"
+      - "58 €"
+    - - "16 días a 1 mes"
+      - "23 €"
+      - "66 €"
+    - - "1 a 2 meses"
+      - "28 €"
+      - "71 €"
+    - - "2 a 3 meses"
+      - "39 €"
+      - "82 €"
+    - - "Visado transformable"
+      - "no indicado"
+      - "82 €"
+- heading: "De dónde viene la subida"
+  paragraphs:
+  - "Procede de la ley de presupuestos rectificativa de 2026 (ley n.º 2026-004 del 16 de julio de 2026), que revisa las tasas de visado en el código tributario. La ley las fija en ariary: 270 000 Ar hasta 15 días, 309 000 Ar hasta un mes, 335 000 Ar hasta dos meses y 387 000 Ar hasta tres meses. El visado transformable, para quien quiere instalarse, también sube a 82 €."
+  - "La misma ley exime de tasas de visado a los pasajeros de cruceros."
+- heading: "Lo que no cambia, por ahora"
+  bullets:
+  - "El e-visa, solicitado en línea en evisamada-mg.com: ninguna subida anunciada a 18 de diciembre de 2026. Sigue costando 30 € hasta 15 días, 35 € hasta 30 días, 40 € hasta 60 días y 50 € hasta 90 días."
+  - "El visado a la llegada, en el aeropuerto: tampoco se ha detectado ninguna subida a esa fecha."
+  - "Las demás embajadas y consulados de Madagascar no han publicado nuevas tarifas por ahora. Si tramita el visado en uno de ellos, consúltelo antes de pagar."
+- heading: "Qué significa para usted"
+  paragraphs:
+  - "Para un viaje turístico normal, lo más sencillo sigue siendo el e-visa: ahora es bastante más barato que el visado de la embajada y evita la ventanilla. La embajada sirve sobre todo para los visados transformables y los casos especiales."
+  - "Si pensaba presentar la solicitud en París, hágalo antes del 31 de diciembre de 2026 o pase al e-visa. La primera subida del año fue el 16 de febrero de 2026: el e-visa de 15 días pasó entonces de 10 € a 30 €."
+tips:
+- kind: bonplan
+  text: "Solicite el e-visa en el portal oficial una o dos semanas antes de salir: hoy es la opción más barata para un viaje turístico."
+- kind: avoid
+  text: "Las webs intermediarias que suman sus gastos de gestión al precio del visado. Solo el portal oficial aplica la tarifa base."
+faq:
+- q: "¿Mi e-visa costará más en 2027?"
+  a: "A 18 de diciembre de 2026 no se ha anunciado ninguna subida del e-visa. Las nuevas tarifas publicadas afectan a los visados de la embajada de Madagascar en Francia. Actualizaremos esta página si cambia."
+- q: "Ya tengo el visado: ¿tengo que pagar la diferencia?"
+  a: "Las nuevas tarifas se aplican a las solicitudes presentadas desde el 1 de enero de 2027. Un visado solicitado antes se paga a la tarifa anterior."
+sources:
+- name: "VisasNews: Madagascar subirá con fuerza sus tasas de visado consular el 1 de enero de 2027 (en inglés)"
+  url: "https://visasnews.com/en/madagascar-to-sharply-increase-consular-visa-fees-starting-january-1-2027/"
+- name: "Midi Madagasikara: nuevas tarifas de visado a partir del 1 de enero de 2027 (en francés)"
+  url: "https://midi-madagasikara.mg/visas-dentree-a-madagascar-de-nouveaux-tarifs-a-partir-du-1er-janvier-2027/"
+related:
+- preparer/visa
+- preparer/budget
+- preparer/arnaques
+- preparer/argent
+"checked_on": "18 de diciembre de 2026"

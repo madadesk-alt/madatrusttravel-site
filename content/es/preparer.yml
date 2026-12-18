@@ -6,12 +6,15 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ciento siete guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Ciento ocho guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
   page: preparer/visa
   text: Visado a la llegada o en línea, su precio, los documentos y el pasaporte.
+- name: "Subida del visado en 2027"
+  page: preparer/visa-2027
+  text: "Las tarifas de la embajada en Francia suben el 1 de enero de 2027, pero no el e-visa."
 - name: Salud y malaria
   page: preparer/sante
   text: 'Vacunas, malaria, agua, atención médica y seguro: qué prever.'

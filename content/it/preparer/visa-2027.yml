@@ -1,0 +1,80 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Aumento del visto nel 2027"
+title: "Visto Madagascar: le tariffe dell'ambasciata in Francia aumentano dal 1° gennaio 2027"
+description: "Dal 1° gennaio 2027 il visto rilasciato dall'ambasciata del Madagascar in Francia passa da 14 € a 58 € per 15 giorni. Cosa cambia, cosa no (e-visa, visto all'arrivo) e come pagare meno."
+intro: "Brutta notizia per chi fa il visto a Parigi: dal 1° gennaio 2027 l'ambasciata del Madagascar in Francia applica nuove tariffe, da tre a quattro volte più care. Buona notizia per tutti gli altri: l'e-visa e il visto all'arrivo non sono toccati, almeno per ora."
+"facts_title": "L'essenziale"
+facts:
+- label: "Data"
+  value: "Domande presentate dal 1° gennaio 2027"
+- label: "Interessato"
+  value: "Visto dell'ambasciata del Madagascar in Francia"
+- label: "15 giorni"
+  value: "58 € invece di 14 €"
+- label: "Non toccati per ora"
+  value: "E-visa e visto all'arrivo"
+sections:
+- heading: "Le nuove tariffe dell'ambasciata"
+  paragraphs:
+  - "L'ambasciata ha pubblicato la nuova tabella il 2 dicembre 2026. Vale per le domande presentate dal 1° gennaio 2027. I diritti si pagano in contanti o con assegno intestato all'ambasciata, e non vengono rimborsati se il visto è rifiutato."
+  table:
+    head:
+    - "Durata del soggiorno"
+    - "Fino al 31 dicembre 2026"
+    - "Dal 1° gennaio 2027"
+    rows:
+    - - "Fino a 15 giorni"
+      - "14 €"
+      - "58 €"
+    - - "Da 16 giorni a 1 mese"
+      - "23 €"
+      - "66 €"
+    - - "Da 1 a 2 mesi"
+      - "28 €"
+      - "71 €"
+    - - "Da 2 a 3 mesi"
+      - "39 €"
+      - "82 €"
+    - - "Visto trasformabile"
+      - "non indicato"
+      - "82 €"
+- heading: "Da dove viene l'aumento"
+  paragraphs:
+  - "Deriva dalla legge di bilancio rettificativa per il 2026 (legge n. 2026-004 del 16 luglio 2026), che rivede i diritti di visto nel codice tributario. La legge li fissa in ariary: 270.000 Ar fino a 15 giorni, 309.000 Ar fino a un mese, 335.000 Ar fino a due mesi e 387.000 Ar fino a tre mesi. Anche il visto trasformabile, per chi vuole stabilirsi, sale a 82 €."
+  - "La stessa legge esenta dai diritti di visto i passeggeri delle crociere."
+- heading: "Cosa non cambia, per ora"
+  bullets:
+  - "L'e-visa, da richiedere online su evisamada-mg.com: nessun aumento annunciato al 18 dicembre 2026. Costa sempre 30 € fino a 15 giorni, 35 € fino a 30 giorni, 40 € fino a 60 giorni e 50 € fino a 90 giorni."
+  - "Il visto all'arrivo, in aeroporto: nessun aumento individuato a quella data."
+  - "Le altre ambasciate e consolati del Madagascar non hanno pubblicato nuove tariffe finora. Se passate da uno di loro, verificate prima di pagare."
+- heading: "Cosa cambia per voi"
+  paragraphs:
+  - "Per un normale viaggio turistico l'e-visa resta la scelta più semplice: ora costa molto meno del visto dell'ambasciata e vi evita lo sportello. L'ambasciata serve soprattutto per i visti trasformabili e i casi particolari."
+  - "Se pensavate di presentare la domanda a Parigi, fatelo entro il 31 dicembre 2026 oppure passate all'e-visa. Il primo aumento dell'anno risale al 16 febbraio 2026: l'e-visa di 15 giorni era passato da 10 € a 30 €."
+tips:
+- kind: bonplan
+  text: "Richiedete l'e-visa sul portale ufficiale una o due settimane prima della partenza: oggi è la formula più economica per un viaggio turistico."
+- kind: avoid
+  text: "I siti intermediari che aggiungono le loro spese di servizio al prezzo del visto. Solo il portale ufficiale applica la tariffa base."
+faq:
+- q: "Il mio e-visa costerà di più nel 2027?"
+  a: "Al 18 dicembre 2026 non è stato annunciato alcun aumento dell'e-visa. Le nuove tariffe riguardano i visti rilasciati dall'ambasciata del Madagascar in Francia. Aggiorneremo questa pagina se cambia qualcosa."
+- q: "Ho già il visto: devo pagare la differenza?"
+  a: "Le nuove tariffe valgono per le domande presentate dal 1° gennaio 2027. Un visto richiesto prima si paga alla vecchia tariffa."
+sources:
+- name: "VisasNews: il Madagascar aumenterà fortemente i diritti di visto consolare dal 1° gennaio 2027 (in inglese)"
+  url: "https://visasnews.com/en/madagascar-to-sharply-increase-consular-visa-fees-starting-january-1-2027/"
+- name: "Midi Madagasikara: nuove tariffe dei visti dal 1° gennaio 2027 (in francese)"
+  url: "https://midi-madagasikara.mg/visas-dentree-a-madagascar-de-nouveaux-tarifs-a-partir-du-1er-janvier-2027/"
+related:
+- preparer/visa
+- preparer/budget
+- preparer/arnaques
+- preparer/argent
+"checked_on": "18 dicembre 2026"

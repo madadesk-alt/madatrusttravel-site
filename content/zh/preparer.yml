@@ -6,12 +6,15 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百零七篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百零八篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
   page: preparer/visa
   text: "落地签或电子签、价格、需出示的文件和护照要求。"
+- name: "2027年签证涨价"
+  page: preparer/visa-2027
+  text: "驻法国大使馆的签证费2027年1月1日起上调，电子签证不变。"
 - name: "健康与疟疾"
   page: preparer/sante
   text: "疫苗、疟疾、饮水、医疗和保险：需要准备什么。"

@@ -6,12 +6,15 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent sept guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent huit guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
   page: preparer/visa
   text: Le visa à l'arrivée ou en ligne, son prix, les documents à présenter et le passeport.
+- name: "Hausse du visa en 2027"
+  page: preparer/visa-2027
+  text: "Les tarifs de l'ambassade en France augmentent au 1er janvier 2027, mais pas l'e-visa."
 - name: Santé et paludisme
   page: preparer/sante
   text: 'Vaccins, paludisme, eau, soins sur place et assurance : ce qu''il faut prévoir.'

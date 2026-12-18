@@ -6,12 +6,15 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Hundertsieben Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertacht Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
   page: preparer/visa
   text: Visum bei Ankunft oder online, Preis, nötige Dokumente und Reisepass.
+- name: "Visumgebühren ab 2027"
+  page: preparer/visa-2027
+  text: "Die Botschaft in Frankreich erhöht ab 1. Januar 2027 ihre Gebühren, das E-Visum bleibt gleich."
 - name: Gesundheit und Malaria
   page: preparer/sante
   text: 'Impfungen, Malaria, Wasser, ärztliche Versorgung und Versicherung: was Sie einplanen.'

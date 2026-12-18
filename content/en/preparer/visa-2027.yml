@@ -1,0 +1,80 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "2027 visa fee rise"
+title: "Madagascar visa: embassy fees in France go up on 1 January 2027"
+description: "From 1 January 2027, a visa from the Embassy of Madagascar in France rises from €14 to €58 for 15 days. What changes, what doesn't (e-visa, visa on arrival) and how to pay less."
+intro: "Bad news if you get your visa in Paris: from 1 January 2027, the Embassy of Madagascar in France charges new fees, three to four times higher. Good news for everyone else: the e-visa and the visa on arrival are not affected, at least for now."
+"facts_title": "Key facts"
+facts:
+- label: "Date"
+  value: "Applications filed from 1 January 2027"
+- label: "Affected"
+  value: "Visas from the Embassy of Madagascar in France"
+- label: "15 days"
+  value: "€58 instead of €14"
+- label: "Not affected so far"
+  value: "E-visa and visa on arrival"
+sections:
+- heading: "The embassy's new fees"
+  paragraphs:
+  - "The embassy published the new schedule on 2 December 2026. It applies to applications filed from 1 January 2027. Fees are paid in cash or by cheque to the embassy, in euros, and are not refunded if the visa is refused."
+  table:
+    head:
+    - "Length of stay"
+    - "Until 31 December 2026"
+    - "From 1 January 2027"
+    rows:
+    - - "Up to 15 days"
+      - "€14"
+      - "€58"
+    - - "16 days to 1 month"
+      - "€23"
+      - "€66"
+    - - "1 to 2 months"
+      - "€28"
+      - "€71"
+    - - "2 to 3 months"
+      - "€39"
+      - "€82"
+    - - "Convertible visa"
+      - "not stated"
+      - "€82"
+- heading: "Where the rise comes from"
+  paragraphs:
+  - "It follows the amended 2026 budget law (Law No. 2026-004 of 16 July 2026), which revises visa fees in the tax code. The law sets them in ariary: 270,000 Ar up to 15 days, 309,000 Ar up to a month, 335,000 Ar up to two months and 387,000 Ar up to three months. The convertible visa, for people planning to settle, also goes up to €82."
+  - "The same law exempts cruise passengers from visa fees."
+- heading: "What doesn't change, for now"
+  bullets:
+  - "The e-visa, applied for online at evisamada-mg.com: no rise announced as of 18 December 2026. It still costs $35 up to 15 days, $40 up to 30 days, $45 up to 60 days and $55 up to 90 days."
+  - "The visa on arrival at the airport: no rise identified as of that date either."
+  - "Madagascar's other embassies and consulates have not published new fees so far. If you apply through one of them, check with it before paying."
+- heading: "What it means for you"
+  paragraphs:
+  - "For an ordinary holiday, the e-visa is still the easiest option: it is now much cheaper than an embassy visa, and you skip the counter. The embassy is mainly useful for convertible visas and special cases."
+  - "If you planned to apply in Paris, do it before 31 December 2026 or switch to the e-visa. This year's first rise came on 16 February 2026, when the 15-day e-visa went from $10 to $35."
+tips:
+- kind: bonplan
+  text: "Apply for the e-visa on the official portal one to two weeks before you fly: it's currently the cheapest option for a holiday."
+- kind: avoid
+  text: "Middleman websites that add their own service fee on top of the visa price. Only the official portal charges the base fee."
+faq:
+- q: "Will my e-visa cost more in 2027?"
+  a: "As of 18 December 2026, no e-visa rise has been announced. The new fees apply to visas issued by the Embassy of Madagascar in France. We'll update this page if that changes."
+- q: "I already have my visa: do I pay the difference?"
+  a: "The new fees apply to applications filed from 1 January 2027. A visa applied for before that date is charged at the old rate."
+sources:
+- name: "VisasNews: Madagascar to sharply increase consular visa fees starting January 1, 2027"
+  url: "https://visasnews.com/en/madagascar-to-sharply-increase-consular-visa-fees-starting-january-1-2027/"
+- name: "Midi Madagasikara: new entry visa fees from 1 January 2027 (in French)"
+  url: "https://midi-madagasikara.mg/visas-dentree-a-madagascar-de-nouveaux-tarifs-a-partir-du-1er-janvier-2027/"
+related:
+- preparer/visa
+- preparer/budget
+- preparer/arnaques
+- preparer/argent
+"checked_on": "18 December 2026"
