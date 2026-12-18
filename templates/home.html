@@ -42,14 +42,6 @@
 {% if page.regions.all_label and link(lang, 'destinations') %}<p class="regions-all"><a class="card-more" href="{{ link(lang, 'destinations') }}">{{ page.regions.all_label }} {{ '←' if lang == 'ar' else '→' }}</a></p>{% endif %}
 </div>
 <div class="split-side side-stack">
-<aside class="box">
-<p class="box-title">{{ page.prep.title }}</p>
-<ul class="plain rows">
-{% for p in page.prep['items'] %}
-<li><span>{% if p.page and link(lang, p.page) %}<a href="{{ link(lang, p.page) }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>{% if p.verified and "[" not in p.verified %}<span class="small muted">{{ t.verified_on }} {{ p.verified }}</span>{% endif %}</li>
-{% endfor %}
-</ul>
-</aside>
 {% set promo = config.promo %}{% if promo and link(lang, promo.page) %}
 <style>.side-stack{align-self:stretch;display:flex;flex-direction:column;gap:20px}.promo-box{flex:1;display:flex;flex-direction:column;padding:0;overflow:hidden;border:2px solid var(--laterite);text-decoration:none;color:inherit}.promo-photo{position:relative;flex:1;min-height:96px;background:var(--sand)}@media(max-width:900px){.promo-photo{min-height:180px}}.promo-photo .ph-img{z-index:0}.promo-photo .ph-credit{z-index:1}.promo-body{padding:16px 22px 18px}.promo-label{display:inline-block;margin:0 0 8px;font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--laterite);padding:2px 8px;border-radius:3px}.promo-title{margin:0 0 10px;font-family:var(--cond);font-weight:800;font-size:25px;line-height:1.12;text-transform:uppercase;color:var(--forest)}.promo-box:hover .promo-title{color:var(--laterite)}</style>
 <a class="box promo-box" href="{{ link(lang, promo.page) }}" data-start="{{ promo.start }}" data-end="{{ promo.end }}">
@@ -58,6 +50,14 @@
 </a>
 <script>(function(){var b=document.querySelector('.promo-box'),d=new Date().toISOString().slice(0,10);if(b&&(d<b.dataset.start||d>b.dataset.end))b.remove()})();</script>
 {% endif %}
+<aside class="box">
+<p class="box-title">{{ page.prep.title }}</p>
+<ul class="plain rows">
+{% for p in page.prep['items'] %}
+<li><span>{% if p.page and link(lang, p.page) %}<a href="{{ link(lang, p.page) }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>{% if p.verified and "[" not in p.verified %}<span class="small muted">{{ t.verified_on }} {{ p.verified }}</span>{% endif %}</li>
+{% endfor %}
+</ul>
+</aside>
 </div>
 </section>
 
