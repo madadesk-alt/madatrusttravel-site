@@ -1,0 +1,67 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Best wildlife destination"
+title: "Madagascar named best wildlife destination by Matador Network"
+description: "Travel magazine Matador Network has named Madagascar its Best Wildlife Destination. What tipped the choice, the parks it recommends and how to make the most of them on the ground."
+intro: "On 1 December 2026, the American travel magazine Matador Network named Madagascar its \"Best Wildlife Destination\". Its readers had picked the island too, in their own vote. Namibia, southern Sri Lanka, Alaska and Spain's Irati forest were among the other finalists."
+"facts_title": "Key facts"
+facts:
+- label: "Award"
+  value: "Best Wildlife Destination, Matador Network"
+- label: "Announced"
+  value: "1 December 2026"
+- label: "Readers' vote"
+  value: "Madagascar came first there too"
+- label: "Lemurs"
+  value: "103 of 107 species threatened"
+sections:
+- heading: "Why Madagascar"
+  photo: destinations/andasibe
+  paragraphs:
+  - "Matador runs through the numbers behind the island's reputation. About 90% of its 1,314 native vertebrates live nowhere else, and so do 82% of its plants. Nearly half the world's chameleons are here, and at least six of the eight baobab species grow only in Madagascar."
+  - "The magazine doesn't skip the other side: 103 of the 107 surviving lemur species are threatened, and about a third are critically endangered."
+- heading: "What changed in 2026"
+  bullets:
+  - "On 15 June 2026 the government created the Tsinjoarivo-Ambalaomby Protected Area: nearly 66,000 acres of montane forest, home to the diademed sifaka and Sibree's dwarf lemur, both critically endangered."
+  - "In July the Ambanitaza Biocultural Landscape in the northeast protected about 12,000 more acres of lemur and fossa habitat, at the request of the villages around it."
+  - "In 2025 three new marine protected areas were created, including the whale shark waters off Nosy Be."
+  - "Ethiopian Airlines now flies daily between Addis Ababa and Nosy Be, according to Matador."
+- heading: "The places Matador picks"
+  bullets:
+  - "Andasibe-Mantadia, a few hours from Tana: the call of the indri."
+  - "Ranomafana: the golden bamboo lemur."
+  - "Kirindy, in the west: night walks, mouse lemurs, and the fossa, easiest to see from October to December."
+  - "Masoala, in the northeast: fly to Maroantsetra, then 1.5 to 2 hours by boat. Red ruffed lemurs, humpback whales from June to September."
+  - "Nosy Be for whale sharks, September to December, and Sainte-Marie for humpbacks, June to September."
+  photo: nature/fossa
+- heading: "The villages that benefit"
+  paragraphs:
+  - "Matador stresses one point: half of national park entrance fees go to neighbouring communities. It gives two examples. At Anja, near Ambalavao, ticket sales pay 85 village guides and spotters, and the ring-tailed lemur population has grown from about 80 to 350. In Andasibe, the Mitsinjo association, founded in 1999, runs its own forest and a breeding centre for golden mantella frogs."
+  - "For travellers it comes down to this: hiring a licensed local guide, required in almost every protected area, also pays the people who look after the forest."
+tips:
+- kind: bonplan
+  text: "To see many species, combine two habitats: an eastern rainforest (Andasibe or Ranomafana) and a western dry forest (Kirindy). The animals are different."
+- kind: avoid
+  text: "Thinking one park is enough: many species live in a single region, and the parks are days apart by road."
+faq:
+- q: "What is Matador Network?"
+  a: "An American online travel magazine. Its yearly awards name one destination per category, chosen by the editors, while readers vote separately."
+- q: "When should I go for wildlife?"
+  a: "The dry season, roughly April to November, is the most comfortable. Timing depends on the animal: humpbacks June to September, whale sharks September to December, fossa easiest October to December."
+sources:
+- name: "Matador Network: 2026 Best Wildlife Destination: Madagascar"
+  url: "https://matadornetwork.com/read/matador-network-awards-2026-wildlife-destination-madagascar/"
+- name: "Rainforest Trust: Madagascar designates the Tsinjoarivo-Ambalaomby Protected Area"
+  url: "https://www.rainforesttrust.org/our-impact/rainforest-news/madagascar-designates-protected-landscape-in-tsinjoarivos-montane-rainforest/"
+related:
+- nature/lemuriens
+- destinations/andasibe
+- destinations/ranomafana
+- nature/foret-de-kirindy
+- destinations/masoala
+- preparer/parcs-nationaux-tarifs
+"checked_on": "18 December 2026"

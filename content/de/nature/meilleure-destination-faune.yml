@@ -1,0 +1,67 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Bestes Tierreiseziel"
+title: "Matador Network kürt Madagaskar zum besten Reiseziel für Tierbeobachtung"
+description: "Das Reisemagazin Matador Network hat Madagaskar zum besten Reiseziel für Tierbeobachtung gekürt. Was den Ausschlag gab, welche Parks es empfiehlt und wie Sie vor Ort davon profitieren."
+intro: "Am 1. Dezember 2026 hat das amerikanische Reisemagazin Matador Network Madagaskar zur \"Best Wildlife Destination\" gekürt, seinem besten Reiseziel für Tierbeobachtung. Auch die Leser hatten die Insel in ihrer eigenen Abstimmung auf Platz eins gewählt. Zu den weiteren Finalisten gehörten Namibia, der Süden Sri Lankas, Alaska und der Irati-Wald in Spanien."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Auszeichnung"
+  value: "Bestes Tierreiseziel, Matador Network"
+- label: "Bekannt gegeben"
+  value: "1. Dezember 2026"
+- label: "Leserwahl"
+  value: "Auch dort Madagaskar vorn"
+- label: "Lemuren"
+  value: "103 von 107 Arten bedroht"
+sections:
+- heading: "Warum Madagaskar"
+  photo: destinations/andasibe
+  paragraphs:
+  - "Matador nennt die Zahlen, die den Ruf der Insel ausmachen. Rund 90 % ihrer 1.314 heimischen Wirbeltiere leben nirgendwo sonst, ebenso 82 % der Pflanzen. Fast die Hälfte aller Chamäleons der Welt lebt hier, und mindestens sechs der acht Baobab-Arten wachsen nur auf Madagaskar."
+  - "Die Kehrseite verschweigt das Magazin nicht: 103 der 107 noch lebenden Lemurenarten sind bedroht, etwa ein Drittel vom Aussterben bedroht."
+- heading: "Was sich 2026 geändert hat"
+  bullets:
+  - "Am 15. Juni 2026 hat der Staat das Schutzgebiet Tsinjoarivo-Ambalaomby geschaffen: fast 66.000 Acres (rund 26.600 Hektar) Bergwald, in dem der Diademsifaka und der Sibree-Katzenmaki leben, beide vom Aussterben bedroht."
+  - "Im Juli schützte die biokulturelle Landschaft Ambanitaza im Nordosten weitere rund 12.000 Acres Lebensraum von Lemuren und Fossas, auf Initiative der umliegenden Dörfer."
+  - "2025 entstanden drei neue Meeresschutzgebiete, darunter die Walhaigewässer vor Nosy Be."
+  - "Laut Matador fliegt Ethiopian Airlines inzwischen täglich zwischen Addis Abeba und Nosy Be."
+- heading: "Die Orte, die Matador empfiehlt"
+  bullets:
+  - "Andasibe-Mantadia, wenige Stunden von Tana: der Gesang des Indri."
+  - "Ranomafana: der Goldene Bambuslemur."
+  - "Kirindy im Westen: Nachtwanderungen, Mausmakis und die Fossa, am leichtesten von Oktober bis Dezember zu sehen."
+  - "Masoala im Nordosten: Flug nach Maroantsetra, dann 1,5 bis 2 Stunden mit dem Boot. Rote Varis, Buckelwale von Juni bis September."
+  - "Nosy Be für Walhaie von September bis Dezember, Sainte-Marie für Buckelwale von Juni bis September."
+  photo: nature/fossa
+- heading: "Die Dörfer, die davon leben"
+  paragraphs:
+  - "Matador betont einen Punkt: Die Hälfte der Eintrittsgelder der Nationalparks geht an die umliegenden Gemeinden. Zwei Beispiele nennt das Magazin. In Anja bei Ambalavao bezahlt der Ticketverkauf 85 Guides und Spurenleser aus dem Dorf, und der Bestand an Kattas ist von etwa 80 auf 350 Tiere gewachsen. In Andasibe betreibt der 1999 gegründete Verein Mitsinjo einen eigenen Wald und eine Zuchtstation für Goldfröschchen."
+  - "Für Reisende heißt das: Wer einen lizenzierten lokalen Guide nimmt, in fast allen Schutzgebieten Pflicht, bezahlt damit auch die Menschen, die den Wald schützen."
+tips:
+- kind: bonplan
+  text: "Wer viele Arten sehen will, kombiniert zwei Lebensräume: einen Regenwald im Osten (Andasibe oder Ranomafana) und einen Trockenwald im Westen (Kirindy). Dort leben andere Tiere."
+- kind: avoid
+  text: "Zu glauben, ein Park reiche: Viele Arten leben nur in einer Region, und zwischen den Parks liegen Tage auf der Straße."
+faq:
+- q: "Was ist Matador Network?"
+  a: "Ein amerikanisches Online-Reisemagazin. Seine jährlichen Preise küren pro Kategorie ein Reiseziel, das die Redaktion auswählt; die Leser stimmen getrennt ab."
+- q: "Wann reist man für Tierbeobachtung?"
+  a: "Die Trockenzeit, etwa von April bis November, ist am angenehmsten. Es hängt vom Tier ab: Buckelwale Juni bis September, Walhaie September bis Dezember, die Fossa am besten Oktober bis Dezember."
+sources:
+- name: "Matador Network: 2026 Best Wildlife Destination: Madagascar (auf Englisch)"
+  url: "https://matadornetwork.com/read/matador-network-awards-2026-wildlife-destination-madagascar/"
+- name: "Rainforest Trust: Gründung des Schutzgebiets Tsinjoarivo-Ambalaomby (auf Englisch)"
+  url: "https://www.rainforesttrust.org/our-impact/rainforest-news/madagascar-designates-protected-landscape-in-tsinjoarivos-montane-rainforest/"
+related:
+- nature/lemuriens
+- destinations/andasibe
+- destinations/ranomafana
+- nature/foret-de-kirindy
+- destinations/masoala
+- preparer/parcs-nationaux-tarifs
+"checked_on": "18. Dezember 2026"

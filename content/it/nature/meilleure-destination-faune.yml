@@ -1,0 +1,67 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Miglior destinazione per la fauna"
+title: "Il Madagascar eletto miglior destinazione per la fauna da Matador Network"
+description: "La rivista di viaggi Matador Network ha nominato il Madagascar miglior destinazione per la fauna. Cosa ha pesato nella scelta, i parchi che consiglia e come goderseli sul posto."
+intro: "Il 1° dicembre 2026 la rivista di viaggi americana Matador Network ha nominato il Madagascar \"Best Wildlife Destination\", la sua migliore destinazione per osservare la fauna. Anche i lettori avevano scelto l'isola, nel loro voto. Tra gli altri finalisti c'erano la Namibia, il sud dello Sri Lanka, l'Alaska e la foresta di Irati, in Spagna."
+"facts_title": "L'essenziale"
+facts:
+- label: "Riconoscimento"
+  value: "Miglior destinazione per la fauna, Matador Network"
+- label: "Annunciato il"
+  value: "1° dicembre 2026"
+- label: "Voto dei lettori"
+  value: "Madagascar primo anche lì"
+- label: "Lemuri"
+  value: "103 specie su 107 minacciate"
+sections:
+- heading: "Perché il Madagascar"
+  photo: destinations/andasibe
+  paragraphs:
+  - "Matador ricorda i numeri che fanno la fama dell'isola. Circa il 90% dei suoi 1.314 vertebrati nativi non vive da nessun'altra parte, come l'82% delle sue piante. Qui c'è quasi la metà dei camaleonti del mondo, e almeno sei delle otto specie di baobab crescono solo in Madagascar."
+  - "La rivista non nasconde l'altra faccia: 103 delle 107 specie di lemuri sopravvissute sono minacciate, e circa un terzo è in pericolo critico."
+- heading: "Cosa è cambiato nel 2026"
+  bullets:
+  - "Il 15 giugno 2026 lo Stato ha creato l'area protetta di Tsinjoarivo-Ambalaomby: quasi 66.000 acri (circa 26.600 ettari) di foresta montana dove vivono il sifaka diademato e il lemure nano di Sibree, entrambi in pericolo critico."
+  - "A luglio il paesaggio bioculturale di Ambanitaza, nel nord-est, ha protetto altri 12.000 acri circa di habitat di lemuri e fossa, su iniziativa dei villaggi vicini."
+  - "Nel 2025 sono nate tre nuove aree marine protette, tra cui le acque degli squali balena al largo di Nosy Be."
+  - "Secondo Matador, Ethiopian Airlines collega ora ogni giorno Addis Abeba e Nosy Be."
+- heading: "I luoghi citati da Matador"
+  bullets:
+  - "Andasibe-Mantadia, a poche ore da Tana: il canto dell'indri."
+  - "Ranomafana: il lemure dorato del bambù."
+  - "Kirindy, a ovest: passeggiate notturne, microcebi e il fossa, più facile da vedere da ottobre a dicembre."
+  - "Masoala, a nord-est: volo fino a Maroantsetra, poi da 1 ora e mezza a 2 ore di barca. Vari rossi, megattere da giugno a settembre."
+  - "Nosy Be per gli squali balena, da settembre a dicembre, e Sainte-Marie per le balene, da giugno a settembre."
+  photo: nature/fossa
+- heading: "I villaggi che ne beneficiano"
+  paragraphs:
+  - "Matador insiste su un punto: metà dei biglietti d'ingresso ai parchi nazionali va alle comunità vicine. Fa due esempi. Ad Anja, vicino ad Ambalavao, la vendita dei biglietti paga 85 guide e avvistatori del villaggio, e la popolazione di lemuri catta è passata da circa 80 a 350. Ad Andasibe l'associazione Mitsinjo, nata nel 1999, gestisce una propria foresta e un centro di allevamento di mantelle dorate."
+  - "Per il viaggiatore la conseguenza è semplice: prendere una guida locale autorizzata, obbligatoria in quasi tutte le aree protette, significa anche pagare chi custodisce la foresta."
+tips:
+- kind: bonplan
+  text: "Per vedere molte specie, unite due ambienti: una foresta umida dell'est (Andasibe o Ranomafana) e una foresta secca dell'ovest (Kirindy). Gli animali non sono gli stessi."
+- kind: avoid
+  text: "Pensare che basti un parco: molte specie vivono in una sola regione, e tra un parco e l'altro ci sono giorni di strada."
+faq:
+- q: "Cos'è Matador Network?"
+  a: "Una rivista di viaggi online americana. I suoi premi annuali scelgono una destinazione per categoria, decisa dalla redazione, mentre i lettori votano a parte."
+- q: "Quando partire per la fauna?"
+  a: "La stagione secca, più o meno da aprile a novembre, è la più comoda. Dipende dall'animale: balene da giugno a settembre, squali balena da settembre a dicembre, fossa più visibile da ottobre a dicembre."
+sources:
+- name: "Matador Network: 2026 Best Wildlife Destination: Madagascar (in inglese)"
+  url: "https://matadornetwork.com/read/matador-network-awards-2026-wildlife-destination-madagascar/"
+- name: "Rainforest Trust: istituzione dell'area protetta di Tsinjoarivo-Ambalaomby (in inglese)"
+  url: "https://www.rainforesttrust.org/our-impact/rainforest-news/madagascar-designates-protected-landscape-in-tsinjoarivos-montane-rainforest/"
+related:
+- nature/lemuriens
+- destinations/andasibe
+- destinations/ranomafana
+- nature/foret-de-kirindy
+- destinations/masoala
+- preparer/parcs-nationaux-tarifs
+"checked_on": "18 dicembre 2026"
