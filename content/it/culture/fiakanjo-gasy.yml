@@ -1,0 +1,70 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "Fiakanjo gasy, l'abito malgascio"
+title: "Fiakanjo gasy: l'abito tradizionale malgascio, ogni venerdì"
+description: "Lamba, malabary, soga, cappello di paglia: l'abito tradizionale malgascio, cosa significa il modo di portare il lamba e il venerdì in abito malgascio nella pubblica amministrazione dal 2026."
+intro: "Fiakanjo gasy è il modo malgascio di vestirsi. A lungo riservato a feste e cerimonie, l'abito tradizionale torna in ufficio: dal 31 luglio 2026 i dipendenti della pubblica amministrazione devono indossarlo ogni venerdì. Se siete in Madagascar di venerdì, lo vedrete nei ministeri e negli uffici pubblici."
+"facts_title": "L'essenziale"
+facts:
+- label: "Termine malgascio"
+  value: "Fiakanjo gasy (modo malgascio di vestirsi)"
+- label: "Pezzo chiave"
+  value: "Il lamba, una stola bianca di cotone o seta"
+- label: "Venerdì"
+  value: "Abito malgascio obbligatorio negli uffici pubblici dal 31 luglio 2026"
+- label: "Budget"
+  value: "Malabary 35.000 Ar, lamba 55.000 Ar, cappello 15.000 Ar"
+sections:
+- heading: "I pezzi dell'abito"
+  bullets:
+  - "Il lamba, una grande stola quasi sempre bianca, a volte beige, di tela o di seta. È il pezzo che dà senso al resto."
+  - "Per gli uomini: il malabary, una lunga tunica, oppure camicia e pantaloni in soga, una tela locale, con cappello di paglia e il lamba sulle spalle."
+  - "Per le donne: un abito in soga o in seta selvatica, o un lambahoany, con cappello o un lamba di seta."
+  - "Ogni regione ha le sue varianti: abito plissettato a quadri nell'Alaotra-Mangoro, tunica decorata con un aloalo, il palo funerario scolpito del sud, o il lamba firake degli antandroy."
+  photo: culture/hira-gasy
+- heading: "Il lamba ha il suo linguaggio"
+  photo: artisanat/soie
+  paragraphs:
+  - "Il modo di portare il lamba dice qualcosa. Drappeggiato ampio, con una o due spalle scoperte, esprime gioia o civetteria. Avvolto sulla testa ripara dal sole; tirato sul corpo, dal freddo. Annodato in vita, accompagna il lavoro o la danza. In lutto copre completamente le due spalle, con un lembo sotto il braccio. Le giovani madri lo usano per portare il bambino, e serve anche da sudario."
+  - "Oggi le donne lo portano meno, soprattutto in città. In campagna, uomini anziani lo indossano ancora ogni giorno, con un cappello di paglia di riso."
+- heading: "Il venerdì in abito malgascio"
+  paragraphs:
+  - "Un decreto adottato in Consiglio dei ministri il 17 luglio 2026 impone ai dipendenti della pubblica amministrazione l'abito malgascio ogni venerdì. Il primo venerdì è stato il 31 luglio 2026. Il testo parla di abiti che valorizzano l'identità del Madagascar o le particolarità delle sue regioni, tradizionali o modernizzati, con tessuti, fibre, motivi o ornamenti malgasci."
+  - "Le divise restano obbligatorie quando il lavoro lo richiede, per sicurezza o igiene. All'inizio non tutti si sono adeguati: alcuni hanno messo solo un lamba sopra l'abito, altri aspettavano istruzioni dal proprio servizio."
+  - "Il decreto riguarda la pubblica amministrazione. Non impone nulla alle aziende private, né ovviamente ai visitatori."
+- heading: "Quanto costa"
+  paragraphs:
+  - "Ad Antananarivo un funzionario citava ad agosto 2026 circa 35.000 Ar per un malabary, 55.000 Ar per un lamba e 15.000 Ar per un cappello. Un abito in soga costa almeno 60.000 Ar, una camicia circa 50.000 Ar e un completo da uomo circa 75.000 Ar. Per molti dipendenti è una spesa pesante, e alcuni si fanno cucire l'abito su misura dalla sarta."
+- heading: "Per chi viaggia"
+  bullets:
+  - "Di venerdì, prendetevi il tempo di guardare gli abiti per strada: è l'occasione per vedere varianti regionali che altrimenti si vedono solo alle feste."
+  - "Un lamba di seta o di cotone è un bel ricordo, utile anche come sciarpa. Vedete le nostre pagine sulla seta selvatica e sul lambahoany per sceglierlo bene."
+  - "Non siete tenuti a vestirvi alla malgascia, ma farlo a un matrimonio o a una festa a cui siete invitati è di solito molto apprezzato."
+tips:
+- kind: bonplan
+  text: "Per un lamba di seta selvatica, comprate direttamente dalle tessitrici degli Altipiani: pagate il lavoro al giusto prezzo e sapete cosa comprate."
+- kind: avoid
+  text: "Portare il lamba come in lutto, le due spalle coperte e un lembo sotto il braccio, a una festa. Chiedete che vi mostrino come indossarlo."
+faq:
+- q: "I turisti devono vestirsi alla malgascia il venerdì?"
+  a: "No. L'obbligo riguarda i dipendenti della pubblica amministrazione."
+- q: "Cosa significa fiakanjo gasy?"
+  a: "Fiakanjo è il modo di vestirsi e gasy significa malgascio. Si dice anche «abito malgascio»."
+sources:
+- name: "RFI via AllAfrica: primo venerdì di abito tradizionale obbligatorio (31 luglio 2026, in francese)"
+  url: "https://fr.allafrica.com/stories/202607310079.html"
+- name: "L'Express de Madagascar: gli abiti tradizionali tornano nella funzione pubblica (agosto 2026, in francese)"
+  url: "https://www.lexpress.mg/2026/08/fonction-publique-les-tenues.html"
+- name: "L'Express de Madagascar: il lamba in tutte le sue forme (2023, in francese)"
+  url: "https://lexpress.mg/29/08/2023/le-lamba-sous-toutes-ses-formes-et-utilisations/"
+related:
+- culture/randrana
+- artisanat/lambahoany
+- artisanat/soie
+- preparer/s-habiller
+- culture/peuples
+"checked_on": "18 dicembre 2026"

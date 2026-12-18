@@ -1,0 +1,65 @@
+template: article
+kicker: "Culture"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Culture"
+name: "Randrana, les tresses malgaches"
+title: "Randrana : les tresses et coiffures traditionnelles de Madagascar"
+description: "Le randrana, la tresse malgache, disait autrefois l'âge, la région et le deuil. Les noms des coiffures, ce qu'elles signifiaient, les croyances qui les entourent et où les voir aujourd'hui."
+intro: "Randrana, c'est le mot malgache pour la tresse. Pendant longtemps, une coiffure disait beaucoup de celle qui la portait : son âge, sa région, une fête en cours ou un deuil. Les noms ont parfois été oubliés, mais les tresses, elles, sont partout, et elles reviennent même à la mode."
+"facts_title": "L'essentiel"
+facts:
+- label: "Mot malgache"
+  value: "Randrana (tresse)"
+- label: "Rôle"
+  value: "Dire l'âge, la région, la fête ou le deuil"
+- label: "Hommes"
+  value: "Tresses abandonnées dans les Hautes Terres avant 1914"
+- label: "Où les voir"
+  value: "Partout, surtout les jours de fête et le vendredi"
+sections:
+- heading: "Une coiffure qui parle"
+  paragraphs:
+  - "Chaque groupe avait ses tresses, avec des noms à lui. Chez les Merina des Hautes Terres, on cite le bango an-katoka, le difisesy, le kirozaroza, le lakolosy, le lambomiditra, le randramadinika et le tanaivoho. Les Antemoro du Sud-Est ont leurs propres noms, les Betsileo une longue liste à eux."
+  - "Le nom d'un peuple en garde même la trace : Bezanozano, les habitants de la région de Moramanga, veut dire « beaucoup de petites tresses »."
+- heading: "Une tresse pour chaque moment"
+  bullets:
+  - "Les petites filles portaient le lambomiditra."
+  - "Les adolescentes et les femmes, le tanaivoho, apparu chez les Merina après 1868."
+  - "Lors d'une circoncision, toutes les femmes d'une même famille se coiffaient de la même façon, en difisesy ou en randramadinika."
+  - "Pour le deuil, il existait des coiffures à part, comme le kisotry, et une veuve devait porter le bango tokana."
+  - "Il y avait aussi des coiffures de fête et des coiffures de tous les jours, comme le bango."
+- heading: "Et les hommes ?"
+  paragraphs:
+  - "Les hommes aussi se tressaient les cheveux. Des voyageurs européens du XVIIe siècle décrivent des hommes de la côte Est aux nombreuses petites tresses, et, dans le Sud-Est, des cheveux enduits d'huile. Chez les Merina, ces coiffures masculines disparaissent après la mort de la reine Rasoherina, en 1868. Avant la guerre de 1914, les Merina et la plupart des Betsileo les avaient abandonnées. Dans d'autres régions, on pouvait encore deviner l'origine de quelqu'un à sa seule coiffure."
+- heading: "Les croyances autour des cheveux"
+  paragraphs:
+  - "Plusieurs fady, ces interdits malgaches, touchent aux cheveux. On ne se tresse pas la nuit. On ne se coupe pas les cheveux le jour de son anniversaire. On ne remercie pas celle qui vous coiffe. Et partager ses cheveux en six ou huit tresses est fady."
+  - "Ces règles varient selon les familles et les régions. Si une coiffeuse refuse un merci, c'est peut-être de là que ça vient."
+- heading: "Où voir des randrana aujourd'hui"
+  paragraphs:
+  - "Les tresses fines se voient partout, et plus encore les jours de fête. On en voit maintenant aussi le vendredi : depuis le 31 juillet 2026, les agents de l'État s'habillent en tenue malgache ce jour-là, et certaines femmes se tressent pour l'occasion."
+  - "Si vous voulez photographier une coiffure, demandez d'abord : un sourire et un geste vers l'appareil suffisent en général."
+tips:
+- kind: bonplan
+  text: "Si vous voulez vous faire tresser, demandez aux femmes de votre hôtel ou de votre guide qui coiffe dans le quartier. Prévoyez du temps : une tête de petites tresses prend plusieurs heures."
+- kind: avoid
+  text: "Remercier trop chaleureusement votre coiffeuse si elle semble gênée : dans certaines familles, c'est fady. Un sourire et le paiement suffisent."
+faq:
+- q: "Que veut dire randrana ?"
+  a: "C'est le mot malgache pour la tresse. Il sert aussi dans le nom de certaines coiffures, comme le randramadinika."
+- q: "Un étranger peut-il porter des tresses malgaches ?"
+  a: "Oui, et c'est souvent bien vu quand on le fait avec une coiffeuse locale. Évitez seulement les coiffures liées au deuil, si on vous les signale."
+sources:
+- name: "Midi Madagasikara : autour de la tresse traditionnelle malgache et ses significations (2016)"
+  url: "https://midi-madagasikara.mg/autour-de-tresse-traditionnelle-malgache-significations/"
+- name: "Encyclopedia.com : Malagasy (les Bezanozano, en anglais)"
+  url: "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malagasy"
+related:
+- culture/fiakanjo-gasy
+- culture/masonjoany
+- culture/fady
+- culture/peuples
+- culture/circoncision
+"checked_on": "18 décembre 2026"
