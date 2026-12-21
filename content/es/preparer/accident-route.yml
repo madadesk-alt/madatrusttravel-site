@@ -1,0 +1,70 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Avería o accidente en carretera"
+title: "Avería o accidente en carretera en Madagascar: qué hacer"
+description: "Un pinchazo en una pista, la avería de un taxi-brousse, un golpe o un accidente más grave: qué hacer en la carretera en Madagascar, a quién llamar, cómo funcionan los atestados con la gendarmería y qué cubre el seguro."
+intro: "En las carreteras malgaches, una avería casi forma parte del viaje: un neumático que revienta en la pista de Morondava, un taxi-brousse parado dos horas en el arcén de la RN7. Los accidentes son más raros, pero las carreteras son estrechas, están mal iluminadas y se comparten con carretas, cebúes y peatones. Esto es lo que hay que hacer en ambos casos, con calma."
+"facts_title": "Lo esencial"
+facts:
+- label: "Policía"
+  value: '117'
+- label: "Primera llamada"
+  value: "Tu chófer o tu agencia, luego tu asistencia"
+- label: "Atestado"
+  value: "Lo hace la gendarmería o la policía, apunta el número"
+- label: "Regla de oro"
+  value: "No viajar de noche"
+sections:
+- heading: "Una avería: paciencia y agua"
+  paragraphs:
+  - "Los chóferes malgaches suelen ser excelentes mecánicos improvisados, y la mayoría de averías se arreglan en el sitio o en el pueblo siguiente. Tu papel: quedarte al borde de la carretera, lejos del tráfico, con agua y algo de comer. Lleva siempre en la mochila de día una botella llena, una linterna frontal, el móvil cargado y una batería externa."
+  - "En taxi-brousse, una avería puede durar horas. Si se alarga, pregunta al chófer si puedes subir a otro vehículo de la misma cooperativa, ya que en principio ya has pagado. Si se hace de noche, no te vayas a pie: un pueblo o un puesto de comida cercano es más seguro que la carretera."
+  photo: destinations/morondava
+- heading: "Un accidente: los primeros minutos"
+  paragraphs:
+  - "Ponte a salvo, lejos de los vehículos que siguen pasando. Si hay heridos, no los muevas salvo peligro inmediato, como un incendio. Llama a la policía al 117, luego a tu agencia y a la asistencia de tu seguro de viaje: es ella la que organiza la atención seria y, si hace falta, una evacuación a Tana o al extranjero."
+  - "Fuera de las ciudades, los servicios de emergencia tardan o no llegan. Suelen ayudar primero los vecinos, y la gendarmería viene después a levantar atestado. Apunta el lugar exacto (carretera, punto kilométrico o pueblo), la hora y las matrículas, y haz fotos si la situación lo permite."
+  bullets:
+  - "Número de la policía: 117"
+  - "El número de tu asistencia, que figura en la póliza"
+  - "Fotos de los vehículos y de la carretera"
+  - "Nombre del puesto de gendarmería y número del atestado"
+- heading: "Si conduces tú"
+  paragraphs:
+  - "Tras un accidente con un peatón o una moto, la gente puede juntarse muy rápido y los ánimos calentarse. La prensa malgache lo cuenta con frecuencia: tras un accidente grave, la gendarmería suele llevar al conductor al puesto más cercano para protegerlo. No te vayas: acude a la gendarmería o espera a las fuerzas del orden, y llama a la empresa de alquiler."
+  - "Es una de las razones por las que la mayoría de viajeros elige coche con chófer. Si algo pasa, él habla con las autoridades en malgache, y la agencia gestiona el seguro del vehículo."
+- heading: "Seguro, papeles y atención médica"
+  paragraphs:
+  - "Antes de salir, comprueba que tu seguro de viaje cubre los gastos médicos y la repatriación, y que la empresa de alquiler asegura bien el vehículo y a sus pasajeros. Tras el accidente, pide una copia, o al menos el número, del atestado de la gendarmería o la policía: sin él, al seguro le costará reembolsar. Guarda todos los recibos de atención y transporte."
+  - "Para un herido, aunque parezca leve, mejor una clínica de Tana o de una ciudad grande que un dispensario rural. Tu asistencia puede decirte adónde ir."
+- heading: "Reducir los riesgos"
+  paragraphs:
+  - "Los consejos oficiales coinciden: carreteras en mal estado, sin iluminación, vehículos mal mantenidos, peatones y animales en la calzada. No viajes de noche, ni en coche ni en taxi-brousse. Elige una cooperativa de taxi-brousse conocida. En temporada de lluvias, infórmate del estado de puentes y pistas antes de salir."
+tips:
+- kind: bonplan
+  text: "Antes de salir, guarda en el móvil el número de tu asistencia, el de tu agencia y el 117, y apúntalos también en un papel dentro del pasaporte."
+- kind: avoid
+  text: "Pedir al chófer que vaya más rápido o que siga de noche para ganar una hora. La mayoría de accidentes graves en zonas rurales ocurren después del anochecer."
+faq:
+- q: "¿Quién paga si el taxi-brousse se avería?"
+  a: "La cooperativa y el chófer. No pagas tu plaza dos veces si te pasan a otro vehículo de la misma compañía. Guarda el billete."
+- q: "¿Hay que llamar a la embajada tras un accidente?"
+  a: "Para un accidente grave, con heridos o un procedimiento judicial, sí: tu embajada o consulado puede ayudarte a contactar con tu familia y darte una lista de médicos. Para un simple golpe, bastan tu agencia y tu seguro."
+sources:
+- name: "France Diplomatie: consejos a los viajeros para Madagascar"
+  url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+- name: "Gobierno de Canadá: consejos para viajar a Madagascar, seguridad vial"
+  url: "https://voyage.gc.ca/destinations/madagascar"
+related:
+- preparer/securite
+- preparer/location-voiture
+- preparer/chauffeur-guide
+- preparer/taxi-brousse
+- preparer/se-soigner
+- preparer/assurance-voyage
+"checked_on": "21 de diciembre de 2026"

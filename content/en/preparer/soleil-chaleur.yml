@@ -1,0 +1,66 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Sun and heat in Madagascar"
+title: "Sun, heat and dehydration in Madagascar: staying safe without spoiling the trip"
+description: "Sunburn on the southern beaches, humid heat on the east coast, deceptive sun in the Highlands: where the sun is strongest in Madagascar, how to protect yourself and how to spot heat exhaustion."
+intro: "Madagascar lies in the tropics, and the sun is stronger than you expect, even at 20 °C in the Highlands. Sunburn often strikes on the first beach day or during a long hike in Isalo. The heat is also more tiring than people think, especially after hours on the road. A few simple habits keep you from losing a day in bed."
+"facts_title": "Key facts"
+facts:
+- label: "Hours to avoid"
+  value: "11 am to 3 pm in full sun"
+- label: "Most exposed"
+  value: "South-west, Isalo, beaches and boat trips"
+- label: "Deceptive"
+  value: "Highlands: cool air, strong sun"
+- label: "Drink"
+  value: "Bottled or treated water, often, before you feel thirsty"
+sections:
+- heading: "Where the sun is strongest"
+  paragraphs:
+  - "The south-west, from Morondava to Toliara, Ifaty and Anakao, is the driest and sunniest region. On the water, in a pirogue or snorkelling, reflection off the sea adds to the exposure. In Isalo, hikes cross shadeless plateaus and the rock throws back the heat."
+  - "In the Highlands, in Tana, Antsirabe or Fianarantsoa, the air is cool, sometimes cold in the morning. That is where many travellers get caught out: you don't feel the burn while walking, and by evening your nose and neck are red. On the east coast, it is mostly the humidity that wears you down."
+  photo: destinations/tulear-ifaty
+- heading: "Everyday protection"
+  bullets:
+  - "A wide-brimmed hat, sunglasses with real UV filtering and a high-factor sunscreen, reapplied often and after every swim."
+  - "A UV shirt for snorkelling: your back and the backs of your thighs burn in twenty minutes at the surface."
+  - "Loose, light clothes in cotton or linen. Drying off properly after a shower or a swim limits the skin irritation caused by humid heat."
+  - "Buy sunscreen before you leave: you can find it in Tana and the beach resorts, but choice is limited and prices are high."
+- heading: "Drinking and eating in the heat"
+  paragraphs:
+  - "Drink before you feel thirsty, especially on long road days and hikes. Allow at least 2 litres of water per person for a walk in Isalo, more in high summer. Sealed bottles are sold everywhere in towns; in the bush, a filter bottle or purification tablets will do."
+  - "Oral rehydration sachets take up little space and also help with diarrhoea. On the road, fresh coconuts and roadside fruit help too, as long as you peel them yourself."
+- heading: "Recognising heat exhaustion"
+  paragraphs:
+  - "Headache, nausea, extreme tiredness, very hot skin, cramps: these signs need taking seriously. Move the person into shade or somewhere ventilated, give small sips of water and cool them with water on the skin. If they become confused, stop sweating or lose consciousness, it is a medical emergency: get to a health centre as fast as possible."
+  - "Children, older people and those on certain treatments, for blood pressure for example, are more vulnerable. Talk to your doctor before you go."
+- heading: "Adapting your schedule"
+  paragraphs:
+  - "Start early. In Isalo and at Ankarana, guides set off around 7 am to finish the big climbs before noon. Keep the middle of the day for lunch, a nap or the pool, and start again around 3:30 pm. It is also the lemurs' rhythm: they are most active in the morning and late afternoon."
+tips:
+- kind: bonplan
+  text: "Keep a small bottle of sunscreen, a foldable hat and two rehydration sachets in your daypack. You will use them almost every day, from the RN7 to the southern beaches."
+- kind: avoid
+  text: "Starting a hike of several hours in Isalo at 11 am. You would spend the hottest hours on a plateau with no shade."
+faq:
+- q: "Is it hot all year?"
+  a: "On the coasts, yes. In the Highlands, mornings and evenings from June to August are cold, around 10 °C or less in Tana and Antsirabe. The sun stays strong during the day, even when you're wearing a fleece."
+- q: "Is sunscreen enough?"
+  a: "No. It goes with a hat, sunglasses and shade during the hot hours. And it needs reapplying often, especially after swimming."
+sources:
+- name: "Le Routard: health and safety in Madagascar"
+  url: "https://www.routard.com/fr/guide/a/sante-et-securite/afrique/madagascar"
+- name: "Institut Pasteur de Lille: risks and precautions with heat and sun (French High Council for Public Health guidance)"
+  url: "https://pasteur-lille.fr/chaleur_soleil_et_froid"
+related:
+- preparer/sante
+- preparer/eau-nourriture
+- preparer/valise
+- preparer/s-habiller
+- preparer/baignade
+"checked_on": "21 December 2026"

@@ -1,0 +1,59 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Flying a drone in Madagascar"
+title: "Drones in Madagascar: mandatory permits and the rules in 2026"
+description: "Can you fly a drone on holiday in Madagascar? Under regulation RAM 10.000, every flight, even for leisure, needs prior authorisation from the Civil Aviation of Madagascar. What that means for travellers."
+intro: "The tsingy from above, the Avenue of the Baobabs at sunset: it is easy to see why people pack a drone. But the rules in Madagascar have tightened. In April 2026, the Civil Aviation of Madagascar publicly reminded everyone that every drone flight, professional, commercial or leisure, must be authorised in advance. For most travellers, the real question becomes: do I bring the drone at all?"
+"facts_title": "Key facts"
+facts:
+- label: "Authority"
+  value: "Aviation Civile de Madagascar (ACM)"
+- label: "Regulation"
+  value: "RAM 10.000"
+- label: "Leisure flying"
+  value: "Prior authorisation required"
+- label: "National parks"
+  value: "Park manager's consent on top of ACM's"
+sections:
+- heading: "What the rule says today"
+  paragraphs:
+  - "Drones are governed by the Malagasy aviation regulation RAM 10.000. In a public notice in April 2026, the ACM stressed one point: any use, including leisure, needs prior authorisation issued by the ACM. It also reminded users that flying without one exposes them to administrative, civil and criminal penalties."
+  - "For a few years you could read that small drones under 250 grams were tolerated without paperwork. That is no longer what the ACM puts forward: its 2026 notice mentions no weight exemption. A mini travel drone is therefore no guarantee."
+- heading: "The waiting time is the real problem"
+  paragraphs:
+  - "You apply to the ACM with a file: your identity, the drone model, the places and dates of flight. Malagasy professionals themselves complain about the waiting times, to the point of publicly asking for a lighter procedure. For a two-week traveller, a last-minute request has little chance of coming through in time."
+  - "If you are set on filming, apply several months before departure, or go through a local agency used to these files. The service is paid, so ask in writing what is included."
+- heading: "Parks, villages and sacred places"
+  paragraphs:
+  - "In national parks and protected areas you also need the consent of the manager, usually Madagascar National Parks. Without that paper, guides will ask you to put the drone away. Elsewhere, common sense adds to the law: you don't fly over a tomb, a ceremony, a village or a house without the residents' agreement. A drone over a famadihana can cause real anger."
+  - "Also keep well away from airports, official buildings and military sites. The ACM notice came right after several drones were seen over the presidential residence, and the subject is sensitive."
+- heading: "So, do you bring it?"
+  paragraphs:
+  - "Without written authorisation from the ACM, the simplest option is to leave the drone at home. We found no official text on what customs does with an undeclared drone on arrival, and travellers report very different experiences. Better not to gamble your equipment on it."
+  - "If you do have authorisation, travel with a printed copy, plus the receipts for the drone and batteries. Lithium batteries go in the cabin, according to your airline's rules."
+tips:
+- kind: bonplan
+  text: "For aerial images without the hassle, some agencies in Tana work with local pilots who already hold permits. Ask whether a session can be added to your trip."
+- kind: avoid
+  text: "Taking off \"just for two minutes\" over a village or a park. The penalties are heavy, and the residents' trust is even harder to repair."
+faq:
+- q: "My drone weighs under 250 grams. Do I need a permit?"
+  a: "According to the ACM's April 2026 notice, yes: any drone use must be authorised in advance, and no weight exemption is mentioned. The looser rules you read on older websites are no longer reliable."
+- q: "How far ahead should I apply?"
+  a: "The ACM publishes no guaranteed timeframe, and professionals complain about the wait. Allow several weeks at the very least, and preferably several months."
+sources:
+- name: "Newsmada: drone use, the ACM restates the rules (April 2026)"
+  url: "https://newsmada.com/2026/04/18/usage-des-drones-lacm-rappelle-les-regles/"
+- name: "L'Express de Madagascar: drone professionals and the ACM (April 2026)"
+  url: "https://www.lexpress.mg/2026/04/securite-aerienne-les-professionnels-du.html"
+related:
+- preparer/photographier
+- preparer/parcs-nationaux-tarifs
+- preparer/rapporter-douane
+- preparer/valise
+"checked_on": "21 December 2026"

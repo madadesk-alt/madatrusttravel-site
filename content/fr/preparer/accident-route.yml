@@ -1,0 +1,70 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Panne ou accident sur la route"
+title: "Panne ou accident sur la route à Madagascar : les bons réflexes"
+description: "Crevaison sur une piste, panne de taxi-brousse, accrochage ou accident plus grave : ce qu'il faut faire sur la route à Madagascar, qui appeler, comment se passent les constats avec la gendarmerie et ce que couvre l'assurance."
+intro: "Sur les routes malgaches, une panne fait presque partie du voyage : un pneu qui lâche sur la piste de Morondava, un taxi-brousse arrêté deux heures au bord de la RN7. L'accident est plus rare, mais les routes sont étroites, mal éclairées et partagées avec les charrettes, les zébus et les piétons. Voici quoi faire dans les deux cas, en gardant la tête froide."
+"facts_title": "L'essentiel"
+facts:
+- label: "Police"
+  value: '117'
+- label: "Premier appel"
+  value: "Votre chauffeur ou votre agence, puis votre assistance"
+- label: "Constat"
+  value: "Par la gendarmerie ou la police, notez le numéro"
+- label: "Règle d'or"
+  value: "Ne pas rouler de nuit"
+sections:
+- heading: "Une panne : patience et eau"
+  paragraphs:
+  - "Les chauffeurs malgaches sont souvent d'excellents mécaniciens de fortune, et la plupart des pannes se règlent sur place ou au village suivant. Votre rôle : rester au bord de la route, du côté opposé à la circulation, avec de l'eau et de quoi grignoter. Gardez toujours dans le sac de jour une gourde pleine, une lampe frontale, un téléphone chargé et une batterie externe."
+  - "En taxi-brousse, une panne peut durer des heures. Si elle s'éternise, demandez au chauffeur s'il peut vous faire monter dans un autre véhicule de la même coopérative, le prix étant en principe déjà payé. Si la nuit tombe, ne partez pas à pied : un village ou une gargote à proximité est plus sûr que la route."
+  photo: destinations/morondava
+- heading: "Un accident : les premières minutes"
+  paragraphs:
+  - "Mettez-vous en sécurité, loin des véhicules qui continuent de passer. S'il y a des blessés, ne les déplacez pas, sauf danger immédiat comme un incendie. Appelez la police au 117, puis votre agence et votre assurance assistance : c'est elle qui organise les soins sérieux et, si besoin, une évacuation vers Tana ou à l'étranger."
+  - "Hors des villes, les secours sont lents, voire absents. Ce sont souvent les habitants qui aident en premier, et la gendarmerie qui vient ensuite faire les constatations. Notez le lieu exact (route, point kilométrique ou village), l'heure, les immatriculations, et prenez des photos si la situation le permet."
+  bullets:
+  - "Numéro de la police : 117"
+  - "Numéro de votre assistance, inscrit sur votre contrat"
+  - "Photos des véhicules et de la route"
+  - "Nom de la brigade de gendarmerie et numéro du procès-verbal"
+- heading: "Si vous conduisez vous-même"
+  paragraphs:
+  - "En cas d'accident avec un piéton ou un deux-roues, la foule peut se former très vite et la colère monter. La presse malgache le rapporte régulièrement : après un accident grave, la gendarmerie conduit souvent le conducteur à la brigade la plus proche pour le protéger. Ne fuyez pas : rendez-vous à la gendarmerie ou attendez les forces de l'ordre, et appelez votre loueur."
+  - "C'est l'une des raisons pour lesquelles la plupart des voyageurs choisissent une voiture avec chauffeur. En cas de problème, c'est lui qui parle aux autorités, en malgache, et l'agence qui gère l'assurance du véhicule."
+- heading: "Assurance, papiers et soins"
+  paragraphs:
+  - "Vérifiez avant le départ que votre assurance voyage couvre les frais médicaux et le rapatriement, et que votre loueur assure bien le véhicule et ses passagers. Après l'accident, demandez une copie ou au moins le numéro du procès-verbal de la gendarmerie ou de la police : sans lui, l'assurance aura du mal à rembourser. Gardez tous les reçus de soins et de transport."
+  - "Pour un blessé, même léger en apparence, une consultation dans une clinique de Tana ou d'une grande ville vaut mieux qu'un dispensaire de brousse. Votre assistance peut vous dire où aller."
+- heading: "Réduire les risques"
+  paragraphs:
+  - "Les conseils officiels se rejoignent : routes en mauvais état, éclairage absent, véhicules mal entretenus, piétons et animaux sur la chaussée. Ne roulez pas de nuit, ni en voiture, ni en taxi-brousse. Choisissez une coopérative de taxi-brousse reconnue. Pendant la saison des pluies, renseignez-vous sur l'état des ponts et des pistes avant de partir."
+tips:
+- kind: bonplan
+  text: "Enregistrez avant le départ le numéro de votre assistance, celui de votre agence et le 117 dans votre téléphone, et notez-les aussi sur un papier dans le passeport."
+- kind: avoid
+  text: "Dire au chauffeur de rouler plus vite ou de continuer de nuit pour gagner une heure. La plupart des accidents graves en brousse ont lieu après la tombée du jour."
+faq:
+- q: "Qui paie la réparation si le taxi-brousse tombe en panne ?"
+  a: "La coopérative et le chauffeur. Vous ne payez pas une deuxième fois votre place si l'on vous fait monter dans un autre véhicule de la même compagnie. Gardez votre ticket."
+- q: "Faut-il appeler l'ambassade après un accident ?"
+  a: "Pour un accident grave, avec des blessés ou une procédure judiciaire, oui : votre ambassade ou votre consulat peut vous aider à joindre vos proches et vous donner une liste de médecins. Pour un simple accrochage, votre agence et votre assurance suffisent."
+sources:
+- name: "France Diplomatie : conseils aux voyageurs pour Madagascar"
+  url: "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/"
+- name: "Gouvernement du Canada : conseils aux voyageurs pour Madagascar, sécurité routière"
+  url: "https://voyage.gc.ca/destinations/madagascar"
+related:
+- preparer/securite
+- preparer/location-voiture
+- preparer/chauffeur-guide
+- preparer/taxi-brousse
+- preparer/se-soigner
+- preparer/assurance-voyage
+"checked_on": "21 décembre 2026"

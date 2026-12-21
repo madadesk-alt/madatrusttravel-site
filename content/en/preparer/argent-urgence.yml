@@ -1,0 +1,67 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Getting emergency money"
+title: "Out of money in Madagascar: how to receive cash in an emergency"
+description: "Card swallowed, stolen or blocked, cash lost: how to receive money fast in Madagascar through Western Union, MoneyGram or mobile money, what to bring to the counter and what your consulate can do."
+intro: "The ATM kept your card, your wallet vanished in a taxi-be, or your bank blocked a payment it found suspicious. In Madagascar, where almost everything is still paid in cash, this quickly becomes urgent. Fortunately a friend or relative can send you money within hours, and there are counters well beyond Tana."
+"facts_title": "Key facts"
+facts:
+- label: "Fastest"
+  value: "A transfer from someone at home, cash the same day"
+- label: "At the counter"
+  value: "Passport and transfer number"
+- label: "Where to collect"
+  value: "Western Union and MoneyGram agents, often inside banks"
+- label: "Other option"
+  value: "Receive it on an MVola, Orange Money or Airtel Money wallet"
+sections:
+- heading: "First, block what needs blocking"
+  paragraphs:
+  - "If your card was stolen or lost, cancel it with your bank straight away. Save the card-cancellation number in your phone and on paper before you leave home. If an ATM simply swallowed it, go back to the bank branch during opening hours with your passport: you can sometimes get it back, but rarely the same day."
+  - "Report a theft to the police or the gendarmerie too. Write down the report number: your bank and your insurer will ask for it."
+- heading: "Western Union and MoneyGram"
+  paragraphs:
+  - "This is the simplest option. Your contact sends the money from the app, the website or an agent, and gets a tracking number. At Western Union it is called the MTCN. You then go to an agent in Madagascar with that number and your passport, and leave with ariary. Both networks work with local banks, which gives them counters in Tana and in the larger provincial towns such as Antsirabe or Tamatave."
+  - "The sender's name, your name and the country must be entered exactly as on your documents. One letter wrong in your name and the counter can refuse to pay. Opening hours are bank hours: weekdays, Saturday morning at some branches, rarely Sunday."
+  bullets:
+  - "Your original passport, not a photocopy"
+  - "The transfer number and the exact amount expected"
+  - "The sender's name as they typed it"
+  - "If your passport was stolen: the loss report or the emergency document from your consulate"
+- heading: "Mobile money, if you have a Malagasy SIM"
+  paragraphs:
+  - "Western Union can also send straight to an MVola, Orange Money or Airtel Money wallet. If you bought a local SIM and activated the account with your passport, the money lands on your phone. You can then cash it out at an agent, found on almost every shopping street, or pay the hotel or driver directly."
+  - "Limits are lower than at the counter, and a brand-new account may be capped. For a large amount, the counter is safer."
+- heading: "What your consulate can do"
+  paragraphs:
+  - "A consulate does not lend money like a bank. It can tell you which ways of receiving money are reliable locally, contact your family if you can't, and issue a travel document if your papers disappeared along with the money. For French citizens, the French embassy in Antananarivo is the first contact in real difficulty; other nationalities should check their own embassy or honorary consul."
+- heading: "Scams to avoid"
+  paragraphs:
+  - "Never give your transfer numbers or mobile money codes to anyone who asks for them, even someone claiming to be a bank employee or a police officer. Be wary of strangers offering to collect the money for you. And if a message from a \"relative\" asks you to send money urgently, call that person before you pay anything."
+tips:
+- kind: bonplan
+  text: "Before you travel, leave a copy of your passport and your list of useful numbers with someone at home. On the day you need it, they can send a transfer in ten minutes without asking you questions."
+- kind: avoid
+  text: "Travelling with a single bank card. Take two, from two different banks if possible, and keep them in separate places."
+faq:
+- q: "How long does it take to receive the money?"
+  a: "A transfer for cash pickup is often available within minutes or a few hours, during agent opening hours. An ordinary bank transfer to a Malagasy account takes days: it is no use in an emergency."
+- q: "Can I collect the money without a passport?"
+  a: "Usually not. If your passport was stolen, first get a document from your consulate, then ask the agent which ID they accept before your contact sends the money."
+sources:
+- name: "Western Union: send money to Madagascar, cash pickup and mobile wallets"
+  url: "https://www.westernunion.com/fr/fr/send-money-to-madagascar.html"
+- name: "MoneyGram: send and receive money in Madagascar"
+  url: "https://www.moneygram.com/r/mg/en"
+related:
+- preparer/argent
+- preparer/mobile-money
+- preparer/passeport-perdu
+- preparer/arnaques
+- preparer/budget
+"checked_on": "21 December 2026"
