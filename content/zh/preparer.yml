@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百一十二篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百一十七篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -18,6 +18,9 @@ items:
 - name: "健康与疟疾"
   page: preparer/sante
   text: "疫苗、疟疾、饮水、医疗和保险：需要准备什么。"
+- name: "马达加斯加的阳光与炎热"
+  page: preparer/soleil-chaleur
+  text: "阳光最强的地方、防护方法、中暑信号。"
 - name: "最佳旅行时间"
   page: preparer/meilleure-saison
   text: "旱季、雨季、气旋和鲸鱼：每个地区的合适时间。"
@@ -66,6 +69,9 @@ items:
 - name: "货币与兑换"
   page: preparer/argent
   text: "阿里亚里、在哪里换钱、取款机、银行卡以及带多少现金。"
+- name: "紧急收款"
+  page: preparer/argent-urgence
+  text: "西联汇款、速汇金、移动支付：几小时内拿到现金。"
 - name: "用手机付款"
   page: preparer/mobile-money
   text: "MVola、Orange Money、Airtel Money：用手机付款需要什么，以及好习惯。"
@@ -78,6 +84,9 @@ items:
 - name: "安全"
   page: preparer/securite
   text: "在城市、公路和敏感地区需要采取的预防措施。"
+- name: "路上抛锚或发生事故"
+  page: preparer/accident-route
+  text: "抛锚、剐蹭或事故：打给谁、事故记录、保险。"
 - name: "毒品与法律"
   page: preparer/drogue-loi
   text: "大麻、硬性毒品、阿拉伯茶、药品：法律规定与刑罚。"
@@ -111,6 +120,9 @@ items:
 - name: "尊重地拍照"
   page: preparer/photographier
   text: "人物、墓葬、仪式、公园和无人机：您需要知道的事。"
+- name: "在马达加斯加飞无人机"
+  page: preparer/drone
+  text: "即使娱乐飞行，也须民航局许可。"
 - name: 需要几天？
   page: preparer/combien-de-jours
   text: 7天、10天、15天或21天能看什么，以及白白浪费时间的错误。
@@ -141,6 +153,9 @@ items:
 - name: "抵达伊瓦图机场"
   page: preparer/aeroport-ivato
   text: "签证、换汇、SIM卡和出租车：到机场后的第一个小时，夜里也不慌。"
+- name: "抵达时行李丢失或延误"
+  page: preparer/bagages-perdus
+  text: "在伊瓦图登记、7天与21天期限、可报销的费用。"
 - name: "起飞前的最后一夜"
   page: preparer/derniere-nuit-tana
   text: "住在伊瓦图附近，逛逛塔那，准时出发赶晚班飞机。"
