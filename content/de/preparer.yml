@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Hundertzwölf Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertsiebzehn Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -18,6 +18,9 @@ items:
 - name: Gesundheit und Malaria
   page: preparer/sante
   text: 'Impfungen, Malaria, Wasser, ärztliche Versorgung und Versicherung: was Sie einplanen.'
+- name: "Sonne und Hitze in Madagaskar"
+  page: preparer/soleil-chaleur
+  text: "Wo die Sonne am stärksten ist, wie man sich schützt, Zeichen des Hitzschlags."
 - name: Beste Reisezeit
   page: preparer/meilleure-saison
   text: 'Trockenzeit, Regenzeit, Zyklone und Wale: die richtige Zeit für jede Region.'
@@ -66,6 +69,9 @@ items:
 - name: Geld und Umtausch
   page: preparer/argent
   text: Der Ariary, wo Sie tauschen, Geldautomaten, Karten und wie viel Bargeld nötig ist.
+- name: "Geld im Notfall erhalten"
+  page: preparer/argent-urgence
+  text: "Western Union, MoneyGram, Mobile Money: Bargeld in wenigen Stunden."
 - name: "Mit dem Handy bezahlen"
   page: preparer/mobile-money
   text: "MVola, Orange Money, Airtel Money: was man zum Bezahlen per Handy braucht, und gute Gewohnheiten."
@@ -78,6 +84,9 @@ items:
 - name: Sicherheit
   page: preparer/securite
   text: Die Vorsichtsmaßnahmen in Städten, auf Straßen und in heiklen Regionen.
+- name: "Panne oder Unfall unterwegs"
+  page: preparer/accident-route
+  text: "Panne, Blechschaden oder Unfall: wen anrufen, Protokoll, Versicherung."
 - name: "Drogen und Gesetz"
   page: preparer/drogue-loi
   text: "Cannabis, harte Drogen, Khat, Medikamente: was das Gesetz sagt und was Ihnen droht."
@@ -111,6 +120,9 @@ items:
 - name: "Menschen und heilige Orte fotografieren"
   page: preparer/photographier
   text: "Erlaubnis fragen, Gräber, Zeremonien und Drohnen."
+- name: "Drohne fliegen in Madagaskar"
+  page: preparer/drone
+  text: "Genehmigung der Zivilluftfahrt Pflicht, auch privat."
 - name: Wie viele Tage?
   page: preparer/combien-de-jours
   text: 'Was man in 7, 10, 15 oder 21 Tagen sehen kann, und die Fehler, die Tage kosten.'
@@ -141,6 +153,9 @@ items:
 - name: "Ankunft in Ivato"
   page: preparer/aeroport-ivato
   text: "Visum, Geldwechsel, SIM-Karte und Taxi: die erste Stunde am Flughafen, auch nachts."
+- name: "Gepäck verloren oder verspätet bei der Ankunft"
+  page: preparer/bagages-perdus
+  text: "Die Meldung in Ivato, die Fristen von 7 und 21 Tagen und was erstattet wird."
 - name: "Die letzte Nacht vor dem Flug"
   page: preparer/derniere-nuit-tana
   text: "In der Nähe von Ivato schlafen, Tana genießen und rechtzeitig zum späten Flug aufbrechen."

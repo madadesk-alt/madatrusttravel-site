@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Centododici guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Centodiciassette guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -18,6 +18,9 @@ items:
 - name: Salute e malaria
   page: preparer/sante
   text: 'Vaccini, malaria, acqua, cure sul posto e assicurazione: cosa prevedere.'
+- name: "Sole e caldo in Madagascar"
+  page: preparer/soleil-chaleur
+  text: "Dove il sole picchia di più, come proteggersi, i segni del colpo di calore."
 - name: Periodo migliore
   page: preparer/meilleure-saison
   text: 'Stagione secca, stagione delle piogge, cicloni e balene: il periodo giusto per ogni regione.'
@@ -66,6 +69,9 @@ items:
 - name: Denaro e cambio
   page: preparer/argent
   text: L'ariary, dove cambiare, bancomat, carte e quanti contanti portare.
+- name: "Ricevere denaro in emergenza"
+  page: preparer/argent-urgence
+  text: "Western Union, MoneyGram, mobile money: contanti in poche ore."
 - name: "Pagare con il telefono"
   page: preparer/mobile-money
   text: "MVola, Orange Money, Airtel Money: cosa serve per pagare con il telefono e le buone abitudini."
@@ -78,6 +84,9 @@ items:
 - name: Sicurezza
   page: preparer/securite
   text: Le precauzioni da prendere in città, sulle strade e nelle regioni sensibili.
+- name: "Guasto o incidente in strada"
+  page: preparer/accident-route
+  text: "Guasto, urto o incidente: chi chiamare, il verbale, l'assicurazione."
 - name: "Droga e legge"
   page: preparer/drogue-loi
   text: "Cannabis, droghe pesanti, khat, farmaci: cosa dice la legge e cosa si rischia."
@@ -111,6 +120,9 @@ items:
 - name: "Fotografare con rispetto"
   page: preparer/photographier
   text: "Le persone, le tombe, le cerimonie, i parchi e i droni: cosa sapere."
+- name: "Far volare un drone in Madagascar"
+  page: preparer/drone
+  text: "Autorizzazione dell'Aviazione civile obbligatoria, anche per svago."
 - name: Quanti giorni?
   page: preparer/combien-de-jours
   text: 'Cosa si può vedere in 7, 10, 15 o 21 giorni, e gli errori che fanno perdere giorni.'
@@ -141,6 +153,9 @@ items:
 - name: "Arrivare a Ivato"
   page: preparer/aeroport-ivato
   text: "Visto, cambio, SIM e taxi: la prima ora in aeroporto, anche di notte."
+- name: "Bagaglio smarrito o in ritardo all'arrivo"
+  page: preparer/bagages-perdus
+  text: "La denuncia a Ivato, i termini di 7 e 21 giorni e cosa viene rimborsato."
 - name: "L'ultima notte prima del volo"
   page: preparer/derniere-nuit-tana
   text: "Dormire vicino a Ivato, godersi Tana e partire in tempo per un volo serale."

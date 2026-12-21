@@ -1,0 +1,59 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Drohne fliegen in Madagaskar"
+title: "Drohnen in Madagaskar: Pflichtgenehmigung und Regeln 2026"
+description: "Darf man im Urlaub in Madagaskar eine Drohne fliegen? Nach der Verordnung RAM 10.000 braucht jeder Flug, auch privat, eine vorherige Genehmigung der madagassischen Zivilluftfahrtbehörde. Was das für Reisende bedeutet."
+intro: "Die Tsingy von oben, die Baobab-Allee im Abendlicht: Man versteht den Wunsch, eine Drohne mitzunehmen. Doch in Madagaskar sind die Regeln strenger geworden. Im April 2026 erinnerte die Zivilluftfahrtbehörde öffentlich daran, dass jeder Drohnenflug, ob beruflich, gewerblich oder privat, vorab genehmigt werden muss. Für die meisten Reisenden lautet die eigentliche Frage daher: Nehme ich die Drohne überhaupt mit?"
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Behörde"
+  value: "Aviation Civile de Madagascar (ACM)"
+- label: "Verordnung"
+  value: "RAM 10.000"
+- label: "Privat"
+  value: "Vorherige Genehmigung Pflicht"
+- label: "Nationalparks"
+  value: "Zustimmung der Parkverwaltung zusätzlich zur ACM"
+sections:
+- heading: "Was heute gilt"
+  paragraphs:
+  - "Drohnen regelt die madagassische Luftfahrtverordnung RAM 10.000. In einer öffentlichen Mitteilung vom April 2026 betonte die ACM einen Punkt: Jede Nutzung, auch zur Freizeit, braucht eine vorherige Genehmigung durch sie. Wer ohne fliegt, riskiert verwaltungs-, zivil- und strafrechtliche Sanktionen."
+  - "Einige Jahre lang hieß es, kleine Drohnen unter 250 Gramm würden ohne Formalitäten geduldet. Das stellt die ACM heute nicht mehr heraus: Ihre Mitteilung von 2026 nennt keine Gewichtsausnahme. Eine Mini-Reisedrohne ist also keine Garantie."
+- heading: "Die Wartezeit ist das eigentliche Problem"
+  paragraphs:
+  - "Der Antrag geht mit Unterlagen an die ACM: Ihre Identität, das Drohnenmodell, Orte und Daten der Flüge. Selbst madagassische Profis klagen über die Wartezeiten und haben öffentlich ein einfacheres Verfahren gefordert. Bei einer zweiwöchigen Reise hat ein Antrag in letzter Minute kaum Chancen, rechtzeitig durchzugehen."
+  - "Wenn Sie unbedingt filmen wollen, stellen Sie den Antrag mehrere Monate vor der Abreise oder lassen Sie ihn von einer lokalen Agentur stellen, die solche Verfahren kennt. Der Service kostet Geld; lassen Sie sich schriftlich geben, was enthalten ist."
+- heading: "Parks, Dörfer und heilige Orte"
+  paragraphs:
+  - "In Nationalparks und Schutzgebieten brauchen Sie zusätzlich die Zustimmung der Verwaltung, meist Madagascar National Parks. Ohne dieses Papier bitten die Guides Sie, die Drohne wegzupacken. Anderswo kommt zum Gesetz der gesunde Menschenverstand: Man überfliegt kein Grab, keine Zeremonie, kein Dorf und kein Haus ohne Einverständnis der Bewohner. Eine Drohne über einem Famadihana kann echten Zorn auslösen."
+  - "Halten Sie außerdem großen Abstand zu Flughäfen, Regierungsgebäuden und militärischen Anlagen. Die Mitteilung der ACM kam kurz nachdem mehrere Drohnen über der Präsidentenresidenz gesichtet worden waren, das Thema ist heikel."
+- heading: "Also: mitnehmen oder nicht?"
+  paragraphs:
+  - "Ohne schriftliche Genehmigung der ACM lassen Sie die Drohne am einfachsten zu Hause. Wir haben keinen offiziellen Text dazu gefunden, wie der Zoll bei der Ankunft mit einer nicht angemeldeten Drohne umgeht, und Reisende berichten sehr Unterschiedliches. Setzen Sie Ihre Ausrüstung lieber nicht aufs Spiel."
+  - "Haben Sie eine Genehmigung, reisen Sie mit einem Ausdruck sowie den Rechnungen für Drohne und Akkus. Lithium-Akkus gehören nach den Regeln Ihrer Airline ins Handgepäck."
+tips:
+- kind: bonplan
+  text: "Für Luftaufnahmen ohne Aufwand arbeiten einige Agenturen in Tana mit einheimischen Piloten, die bereits eine Genehmigung haben. Fragen Sie, ob sich ein Termin in Ihre Rundreise einbauen lässt."
+- kind: avoid
+  text: "„Nur zwei Minuten“ über einem Dorf oder Park aufsteigen. Die Strafen sind hoch, und das Vertrauen der Bewohner ist noch schwerer wiederherzustellen."
+faq:
+- q: "Meine Drohne wiegt unter 250 Gramm. Brauche ich eine Genehmigung?"
+  a: "Laut der Mitteilung der ACM vom April 2026 ja: Jede Drohnennutzung muss vorab genehmigt werden, eine Gewichtsausnahme wird nicht genannt. Lockerere Regeln auf älteren Websites sind nicht mehr verlässlich."
+- q: "Wie früh muss ich den Antrag stellen?"
+  a: "Die ACM veröffentlicht keine garantierte Bearbeitungszeit, und Profis klagen über das Warten. Rechnen Sie mit mindestens mehreren Wochen, besser mehreren Monaten."
+sources:
+- name: "Newsmada: Drohnennutzung, die ACM erinnert an die Regeln (April 2026)"
+  url: "https://newsmada.com/2026/04/18/usage-des-drones-lacm-rappelle-les-regles/"
+- name: "L'Express de Madagascar: Drohnenprofis und die ACM (April 2026)"
+  url: "https://www.lexpress.mg/2026/04/securite-aerienne-les-professionnels-du.html"
+related:
+- preparer/photographier
+- preparer/parcs-nationaux-tarifs
+- preparer/rapporter-douane
+- preparer/valise
+"checked_on": "21. Dezember 2026"

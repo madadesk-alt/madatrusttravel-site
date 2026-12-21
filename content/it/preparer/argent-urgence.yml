@@ -1,0 +1,67 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Ricevere denaro in emergenza"
+title: "Senza soldi in Madagascar: come ricevere denaro in emergenza"
+description: "Carta trattenuta, rubata o bloccata, contanti persi: come ricevere denaro in fretta in Madagascar con Western Union, MoneyGram o mobile money, cosa portare allo sportello e cosa può fare il consolato."
+intro: "Il bancomat si è tenuto la carta, il portafoglio è sparito in un taxi-be, o la banca ha bloccato un pagamento che le sembrava sospetto. In Madagascar, dove quasi tutto si paga ancora in contanti, diventa subito urgente. Per fortuna qualcuno da casa può mandarti denaro in poche ore, e ci sono sportelli anche fuori da Tana."
+"facts_title": "L'essenziale"
+facts:
+- label: "Il più rapido"
+  value: "Un invio da casa, contanti in giornata"
+- label: "Allo sportello"
+  value: "Passaporto e numero del trasferimento"
+- label: "Dove ritirare"
+  value: "Agenti Western Union e MoneyGram, spesso dentro le banche"
+- label: "Altra possibilità"
+  value: "Ricevere su un portafoglio MVola, Orange Money o Airtel Money"
+sections:
+- heading: "Prima di tutto, bloccare il necessario"
+  paragraphs:
+  - "Se la carta è stata rubata o persa, bloccala subito con la tua banca. Salva il numero per il blocco nel telefono e su carta prima di partire. Se il bancomat l'ha solo trattenuta, torna in filiale negli orari di apertura con il passaporto: a volte si recupera, ma raramente in giornata."
+  - "Un furto va denunciato anche al commissariato o alla gendarmeria. Annota il numero della denuncia: te lo chiederanno banca e assicurazione."
+- heading: "Western Union e MoneyGram"
+  paragraphs:
+  - "È la soluzione più semplice. Chi ti aiuta invia il denaro dall'app, dal sito o da un agente, e riceve un numero di tracciamento. Da Western Union si chiama MTCN. Poi vai da un agente in Madagascar con quel numero e il passaporto, ed esci con gli ariary. Le due reti lavorano con banche locali, quindi hanno sportelli a Tana e nelle città più grandi della provincia, come Antsirabe o Tamatave."
+  - "Il nome del mittente, il tuo e il paese vanno scritti esattamente come sui documenti. Una lettera in più nel tuo nome e lo sportello può rifiutare il pagamento. Gli orari sono quelli delle banche: nei giorni feriali, il sabato mattina in alcune filiali, raramente la domenica."
+  bullets:
+  - "Passaporto originale, non una fotocopia"
+  - "Numero del trasferimento e importo esatto atteso"
+  - "Nome del mittente come l'ha digitato"
+  - "Se il passaporto è stato rubato: la denuncia di smarrimento o il documento provvisorio del consolato"
+- heading: "Il mobile money, se hai una SIM malgascia"
+  paragraphs:
+  - "Western Union permette anche di inviare direttamente su un portafoglio MVola, Orange Money o Airtel Money. Se hai comprato una SIM locale e attivato il conto con il passaporto, il denaro arriva sul telefono. Poi lo ritiri da un agente, presente in quasi ogni via commerciale, o paghi direttamente l'hotel o l'autista."
+  - "I limiti sono più bassi che allo sportello, e un conto appena aperto può essere limitato. Per una somma importante, lo sportello resta più sicuro."
+- heading: "Cosa può fare il consolato"
+  paragraphs:
+  - "Il consolato non presta denaro come una banca. Può indicarti i modi affidabili per ricevere denaro sul posto, contattare la tua famiglia se tu non puoi e rilasciarti un documento di viaggio se i documenti sono spariti insieme ai soldi. Prima di partire, verifica quale ambasciata o console onorario rappresenta il tuo paese in Madagascar."
+- heading: "Le truffe da evitare"
+  paragraphs:
+  - "Non dare mai i numeri dei trasferimenti né i codici del mobile money a chi te li chiede, anche se dice di essere un impiegato di banca o un poliziotto. Diffida degli sconosciuti che si offrono di ritirare il denaro al posto tuo. E se un messaggio di un «parente» chiede a te di mandare soldi d'urgenza, chiama quella persona prima di pagare qualsiasi cosa."
+tips:
+- kind: bonplan
+  text: "Prima di partire, lascia a una persona di fiducia una copia del passaporto e l'elenco dei numeri utili. Il giorno che servirà, potrà fare l'invio in dieci minuti senza farti domande."
+- kind: avoid
+  text: "Viaggiare con una sola carta. Portane due, di due banche diverse se possibile, e tienile separate."
+faq:
+- q: "Quanto tempo ci vuole per ricevere il denaro?"
+  a: "Un invio per ritiro in contanti è spesso disponibile in pochi minuti o poche ore, negli orari di apertura. Un bonifico classico su un conto malgascio richiede giorni: in emergenza non serve."
+- q: "Posso ritirare senza passaporto?"
+  a: "Di solito no. Se ti è stato rubato, fatti prima rilasciare un documento dal consolato, poi chiedi all'agente quale documento accetta prima che ti mandino il denaro."
+sources:
+- name: "Western Union: inviare denaro in Madagascar, ritiro in contanti e portafogli mobili"
+  url: "https://www.westernunion.com/fr/fr/send-money-to-madagascar.html"
+- name: "MoneyGram: inviare e ricevere denaro in Madagascar"
+  url: "https://www.moneygram.com/r/mg/en"
+related:
+- preparer/argent
+- preparer/mobile-money
+- preparer/passeport-perdu
+- preparer/arnaques
+- preparer/budget
+"checked_on": "21 dicembre 2026"

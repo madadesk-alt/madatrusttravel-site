@@ -1,0 +1,68 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Bagaglio smarrito o in ritardo all'arrivo"
+title: "Bagaglio smarrito, in ritardo o danneggiato in Madagascar: cosa fare all'arrivo"
+description: "La valigia non è uscita sul nastro a Ivato, o è arrivata danneggiata? La denuncia da fare prima di lasciare l'aeroporto, i termini per il reclamo, cosa rimborsa la compagnia e come continuare il viaggio senza bagaglio."
+intro: "Il nastro si ferma a Ivato e la tua valigia non c'è. Succede soprattutto dopo una coincidenza stretta a Parigi, Addis Abeba, Nairobi o Mauritius. La maggior parte dei bagagli in ritardo arriva con un volo successivo, in uno-tre giorni. La cosa più importante si fa prima di passare la dogana."
+"facts_title": "L'essenziale"
+facts:
+- label: "Prima di uscire"
+  value: "Denuncia al banco bagagli dell'aeroporto"
+- label: "Bagaglio danneggiato"
+  value: "Reclamo scritto entro 7 giorni"
+- label: "Bagaglio in ritardo"
+  value: "Reclamo scritto entro 21 giorni"
+- label: "Considerato perso"
+  value: "Dopo 21 giorni senza notizie"
+sections:
+- heading: "Prima di lasciare la sala bagagli"
+  paragraphs:
+  - "Vai al banco bagagli della compagnia che ha operato il tuo ultimo volo, prima di passare la dogana. Una volta fuori, rientrare è molto difficile. Ti consegnano un rapporto di irregolarità, spesso chiamato PIR, con un numero di pratica. Conservalo con cura: senza, nessun reclamo va a buon fine."
+  - "Descrivi la valigia con precisione (colore, marca, nastro, etichetta) e soprattutto indica l'indirizzo dove sarai nei giorni seguenti. Se il mattino dopo parti sulla RN7, dillo: nessuno te la consegnerà all'Isalo. Dai l'indirizzo dell'hotel a Tana per l'ultima notte, o quello della tua agenzia."
+  bullets:
+  - "Il numero di pratica del rapporto"
+  - "Una foto dell'etichetta bagaglio, quella attaccata al biglietto o alla carta d'imbarco"
+  - "Un numero malgascio o WhatsApp dove trovarti"
+  - "Il nome dell'addetto al banco e l'ora"
+- heading: "I termini da conoscere"
+  paragraphs:
+  - "Per i voli internazionali, nella maggior parte dei casi valgono le regole della Convenzione di Montreal. Un bagaglio danneggiato va segnalato per iscritto alla compagnia entro 7 giorni dalla riconsegna. Per un bagaglio in ritardo, il reclamo scritto va inviato entro 21 giorni dal giorno in cui ti è stato restituito. Se dopo 21 giorni la valigia non è arrivata, è considerata persa e chiedi il rimborso del contenuto."
+  - "Alcune compagnie rientrano ancora nella vecchia Convenzione di Varsavia, con termini più brevi: 14 giorni per un ritardo. La convenzione applicabile è indicata sul biglietto; nel dubbio, tieni conto del termine più breve. Il rapporto fatto in aeroporto non sostituisce il reclamo scritto: invialo comunque, con il modulo online della compagnia o per posta, indicando il numero di pratica."
+- heading: "Gli acquisti di prima necessità"
+  paragraphs:
+  - "Nell'attesa puoi comprare lo stretto necessario: spazzolino, biancheria, una maglietta, crema solare, un caricatore. Conserva ogni scontrino e fotografalo. La compagnia rimborsa queste spese se restano ragionevoli. Alcune danno un piccolo kit al banco, ma non sono obbligate."
+  - "A Tana, i supermercati e i negozi di Analakely o Ankorondrano risolvono bene vestiti e igiene. I farmaci con ricetta sono più difficili da sostituire: per questo devono sempre viaggiare nel bagaglio a mano."
+- heading: "Seguire la pratica sul posto"
+  paragraphs:
+  - "I bagagli ritrovati arrivano spesso con il volo del giorno dopo, alla stessa ora. La consegna in hotel non è garantita fuori da Tana. Se sei ancora in città, spesso è più rapido tornare tu stesso a Ivato con il numero di pratica, o mandarci l'autista con una delega firmata e una copia del passaporto."
+  - "Sollecita ogni giorno per telefono o sul sito di tracciamento della compagnia. Se il viaggio prevede un volo interno, avvisa anche il banco: una valigia può essere inoltrata a Nosy Be o a Fort Dauphin, ma qualcuno deve averlo chiesto."
+- heading: "La tua assicurazione può integrare"
+  paragraphs:
+  - "La compagnia risarcisce entro un tetto fissato dalla Convenzione di Montreal. Molte assicurazioni di viaggio e carte di credito di fascia alta versano anche una somma per un bagaglio in ritardo di oltre qualche ora. Leggi la polizza: ha un suo termine di denuncia, a volte più breve di quello della compagnia."
+tips:
+- kind: bonplan
+  text: "Metti nel bagaglio a mano un cambio, i farmaci, una frontale e un costume. Se la valigia tarda due giorni, parti lo stesso."
+- kind: avoid
+  text: "Uscire dall'aeroporto senza denuncia pensando di tornare il giorno dopo. Senza una pratica aperta il giorno stesso, la compagnia può respingere il reclamo."
+faq:
+- q: "La valigia arriva in ritardo ma sono già partito verso sud. Che faccio?"
+  a: "Chiedi che venga tenuta a Ivato o consegnata a un indirizzo fisso a Tana, presso l'agenzia o l'hotel di fine viaggio. La ritirerai al ritorno. Se ti serve davvero, a volte l'agenzia può spedirla con un volo interno o con una cooperativa di trasporto."
+- q: "Hanno tagliato il lucchetto e mancano oggetti. È un ritardo?"
+  a: "No, è un danno o un furto. Segnalalo al banco prima di uscire, fallo verbalizzare, poi invia il reclamo scritto entro 7 giorni. France Diplomatie segnala furti nei bagagli in stiva a Ivato: gli oggetti di valore restano nel bagaglio a mano."
+sources:
+- name: "Service-public.fr (governo francese): bagaglio smarrito, in ritardo o danneggiato"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F11370"
+- name: "Ministero dell'Economia francese: bagaglio perso o danneggiato, i tuoi diritti"
+  url: "https://www.economie.gouv.fr/particuliers/voyager-et-se-deplacer/bagage-perdu-endommage-quels-sont-vos-droits"
+related:
+- preparer/aeroport-ivato
+- preparer/vols-interieurs
+- preparer/valise
+- preparer/assurance-voyage
+- preparer/vols-decalage-horaire
+"checked_on": "21 dicembre 2026"

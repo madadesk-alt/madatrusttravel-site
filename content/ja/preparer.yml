@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを112のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを117のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -18,6 +18,9 @@ items:
 - name: 健康とマラリア
   page: preparer/sante
   text: 予防接種、マラリア、水、現地の医療、保険。準備しておくこと。
+- name: "マダガスカルの日差しと暑さ"
+  page: preparer/soleil-chaleur
+  text: "日差しが強い場所、身を守る方法、熱中症のサイン。"
 - name: ベストシーズン
   page: preparer/meilleure-saison
   text: 乾季、雨季、サイクロン、クジラ。地域ごとのベストシーズン。
@@ -66,6 +69,9 @@ items:
 - name: お金と両替
   page: preparer/argent
   text: アリアリ、両替の場所、ATM、カード、用意する現金の額。
+- name: "緊急時の送金の受け取り"
+  page: preparer/argent-urgence
+  text: "ウエスタンユニオン、マネーグラム、モバイルマネーで数時間で現金を。"
 - name: "スマホで支払う"
   page: preparer/mobile-money
   text: "MVola、Orange Money、Airtel Money：スマホで払うために必要なものと覚えておきたいこと。"
@@ -78,6 +84,9 @@ items:
 - name: 安全
   page: preparer/securite
   text: 都市、道路、注意が必要な地域で取るべき対策。
+- name: "道路での故障・事故"
+  page: preparer/accident-route
+  text: "故障、接触、事故：連絡先、事故記録、保険。"
 - name: "薬物と法律"
   page: preparer/drogue-loi
   text: "大麻、ハードドラッグ、カート、常備薬：法律の内容と刑罰。"
@@ -111,6 +120,9 @@ items:
 - name: "人と聖なる場所の撮影"
   page: preparer/photographier
   text: "許可の取り方、墓、儀式、ドローン。"
+- name: "マダガスカルでドローンを飛ばす"
+  page: preparer/drone
+  text: "趣味でも民間航空局の許可が必要です。"
 - name: 何日必要？
   page: preparer/combien-de-jours
   text: 7日、10日、15日、21日で見られるものと、日数を無駄にする失敗。
@@ -141,6 +153,9 @@ items:
 - name: "イヴァト空港に着いたら"
   page: preparer/aeroport-ivato
   text: "ビザ、両替、SIMカード、タクシー。夜でも安心の空港での最初の1時間。"
+- name: "到着時の手荷物紛失・遅延"
+  page: preparer/bagages-perdus
+  text: "イヴァトでの届け出、7日と21日の期限、払い戻しの対象。"
 - name: "出発前の最後の夜"
   page: preparer/derniere-nuit-tana
   text: "イヴァト近くに泊まり、タナを楽しみ、遅い便に間に合うように出る。"
