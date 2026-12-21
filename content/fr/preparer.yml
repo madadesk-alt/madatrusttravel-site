@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent huit guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent douze guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -150,12 +150,18 @@ items:
 - name: Les hôtels, à quoi s'attendre
   page: preparer/hotels
   text: 'Eau chaude, coupures de courant, moustiquaire : ce qu''on trouve selon le budget.'
+- name: "Où dormir à Tana"
+  page: preparer/ou-dormir-tana
+  text: "Isoraka, Haute-Ville, Ivandry ou Ivato : quel quartier pour quel voyage."
 - name: Dormir chez l'habitant
   page: preparer/chez-l-habitant
   text: 'Où et comment loger dans une famille, et les règles de politesse.'
 - name: Les vrais temps de trajet
   page: preparer/temps-de-trajet
   text: 'Combien d''heures entre les grandes étapes, et pourquoi tout prend plus longtemps.'
+- name: "La RN7 de Tana à Tuléar"
+  page: preparer/rn7
+  text: "Les étapes, le temps de route et l'état de la RN7 en 2026."
 - name: Peste, dengue, rougeole
   page: preparer/peste-dengue-rougeole
   text: 'Le risque réel pour un voyageur, et comment s''en protéger.'
@@ -171,6 +177,9 @@ items:
 - name: Cyclone pendant le voyage
   page: preparer/cyclone
   text: 'Saison, alertes et réflexes avant, pendant et après un cyclone.'
+- name: "Les routes en saison des pluies"
+  page: preparer/routes-saison-des-pluies
+  text: "Région par région, les routes qui passent et celles qui ferment de décembre à avril."
 - name: Grèves, coupures, pénuries
   page: preparer/imprevus
   text: 'Manifestations, délestages et carburant : voyager quand l''imprévu arrive.'
@@ -294,6 +303,9 @@ items:
 - name: "Les papiers à avoir sur soi"
   page: preparer/papiers-sur-soi
   text: "Passeport, copies et contrôles routiers : quoi garder sur soi."
+- name: "Passeport ou carte perdus ou volés"
+  page: preparer/passeport-perdu
+  text: "Les démarches dans l'ordre si vous perdez passeport, carte ou téléphone."
 - name: "Vols et décalage horaire"
   page: preparer/vols-decalage-horaire
   text: "Durée du vol, escales, décalage horaire, et arriver à Nosy Be ou Diego."

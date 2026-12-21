@@ -20,9 +20,12 @@
 
 <section class="wrap section">
 <div class="section-head"><h2>{{ page.top.title }}</h2><span>{{ page.top.subtitle }}</span></div>
-<ol class="top-list">
+{% set top_ph = {'itineraires/10-jours': 'destinations/isalo', 'preparer/marches': 'destinations/antananarivo'} %}
+<ol class="top-list has-thumbs">
 {% for item in page.top['items'] %}
-<li><span class="num">{{ loop.index }}</span><span><span class="item-title">{% if item.page and link(lang, item.page) %}<a href="{{ link(lang, item.page) }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</span><span class="muted">{{ item.text }}</span></span></li>
+{% set tph = photos.get(item.photo or top_ph.get(item.page) or item.page) if item.page else None %}
+{% set turl = link(lang, item.page) if item.page else None %}
+<li>{% if tph %}<span class="top-thumb">{% with ph = tph, eager = false, nocredit = true, sizes = "120px" %}{% include "photo.html" %}{% endwith %}<span class="num">{{ loop.index }}</span></span>{% else %}<span class="num">{{ loop.index }}</span>{% endif %}<span><span class="item-title">{% if turl %}<a href="{{ turl }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</span><span class="muted">{{ item.text }}</span></span></li>
 {% endfor %}
 </ol>
 </section>
@@ -30,9 +33,12 @@
 <section class="wrap section split">
 <div class="split-main">
 <div class="section-head"><h2>{{ page.regions.title }}</h2></div>
-<div class="regions">
+<div class="regions region-cards">
 {% for r in page.regions['items'] %}
-<div><p class="region-name">{{ r.name }}</p><ul class="plain">
+{% set rph = namespace(p=None) %}{% for d in r.places %}{% if not rph.p and d.page and photos.get(d.page) %}{% set rph.p = photos.get(d.page) %}{% endif %}{% endfor %}
+<div class="region-card">
+<div class="region-photo{{ ' has-photo' if rph.p }}">{% if rph.p %}{% with ph = rph.p, eager = false, nocredit = true, sizes = "(max-width: 700px) 100vw, 300px" %}{% include "photo.html" %}{% endwith %}{% endif %}<p class="region-name">{{ r.name }}</p></div>
+<ul class="plain">
 {% for d in r.places %}
 <li>{% if d.page and link(lang, d.page) %}<a href="{{ link(lang, d.page) }}">{{ d.name }}</a>{% else %}{{ d.name }}{% endif %}</li>
 {% endfor %}

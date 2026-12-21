@@ -1,0 +1,92 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "La RN7 de Tana a Tuléar"
+title: "La RN7 de Tana a Tuléar: etapas, tiempos de viaje y estado de la carretera"
+description: "La RN7 une Antananarivo y Tuléar en casi 950 km. Las etapas, el tiempo real entre ciudades, el estado de la carretera en 2026, gasolina, dinero y cuántos días prever."
+intro: "La RN7 es la carretera que casi todo el mundo recorre en un primer viaje. Sale de Antananarivo, cruza las Tierras Altas y baja hacia el sur seco hasta Tuléar, a casi 950 kilómetros. Sin paradas, son unas veinte horas al volante. De viaje, se recorre más bien en una semana o más, porque las etapas merecen la pena."
+"facts_title": "Lo esencial"
+facts:
+- label: "Distancia"
+  value: "Casi 950 km, de Tana a Tuléar"
+- label: "Tiempo al volante"
+  value: "Unas 19 a 23 horas en total"
+- label: "Duración aconsejada"
+  value: "7 a 12 días con las visitas"
+- label: "Mejor temporada"
+  value: "De mayo a noviembre"
+sections:
+- heading: "Las grandes etapas"
+  paragraphs:
+  - "Antsirabe, a 170 km de Tana, es la ciudad de los pousse-pousse y de los talleres de cuerno de cebú y piedras. Ambositra, 90 km más allá, es la capital de la artesanía de la madera, con la marquetería zafimaniry. Fianarantsoa, en el km 410, tiene un casco antiguo en lo alto y la estación del tren a Manakara. Ranomafana queda a dos horas de allí, fuera de la RN7, por su selva húmeda y el lémur dorado del bambú."
+  - "Más al sur, Ambalavao fabrica el papel antemoro, y la reserva comunitaria de Anja, al lado, alberga lémures de cola anillada. Luego el paisaje se abre en grandes llanuras hasta Ihosy y Ranohira, la puerta del Isalo, hacia el km 700. Los últimos 240 kilómetros bajan hasta Tuléar y el mar."
+  table:
+    head:
+    - "Tramo"
+    - "Distancia"
+    - "Tiempo al volante"
+    rows:
+    - - "Tana - Antsirabe"
+      - "170 km"
+      - "3 h 30 a 4 horas"
+    - - "Antsirabe - Ambositra"
+      - "90 km"
+      - "2 horas"
+    - - "Ambositra - Fianarantsoa"
+      - "150 km"
+      - "3 horas o más"
+    - - "Fianarantsoa - Ambalavao"
+      - "56 km"
+      - "1 hora a 1 h 30"
+    - - "Ambalavao - Ranohira (Isalo)"
+      - "240 km"
+      - "4 h 30 a 6 horas"
+    - - "Ranohira - Tuléar"
+      - "240 km"
+      - "4 h 30 a 5 h 30"
+  photo: destinations/isalo
+- heading: "El estado de la carretera en 2026"
+  paragraphs:
+  - "La RN7 está asfaltada de punta a punta, pero no es una autopista. El tramo Tana-Antsirabe es el mejor. Entre Ambositra y Fianarantsoa quedan tramos dañados, con grandes baches. Las obras de rehabilitación avanzan por partes, y una obra puede cortar la carretera unas horas."
+  - "Al final del recorrido, antes de Tuléar, varias fuentes señalan un asfalto muy deteriorado que hace caer la velocidad. En la práctica, cuente con una media de 40 a 50 km/h, y no conduzca nunca de noche: vehículos sin luces, cebúes en la calzada y baches invisibles."
+- heading: "Gasolina, dinero y teléfono"
+  bullets:
+  - "Llene el depósito en Antsirabe, Fianarantsoa e Ihosy: las gasolineras escasean entre Ihosy y Tuléar."
+  - "Saque dinero en Tana, Antsirabe o Fianarantsoa. Al sur de Ihosy, los cajeros son raros."
+  - "La cobertura móvil puede desaparecer entre Ihosy y Ranohira. Descargue un mapa sin conexión antes de salir."
+  - "El pago por móvil funciona sobre todo en las grandes ciudades. Lleve efectivo para los hoteles pequeños y las casas de comida."
+- heading: "Coche con conductor o taxi-brousse"
+  paragraphs:
+  - "La mayoría de los viajeros alquila un coche con conductor: se para donde quiere, y el conductor conoce los tramos difíciles. En taxi-brousse es mucho más barato pero mucho más lento. Las salidas son temprano, en general entre las 5 y las 7, desde la estación sur de Tana, en Fasan'ny Karana."
+  - "En 2026 se citan unos 8 000 a 10 000 Ar para Tana-Antsirabe, 35 000 Ar para Tana-Fianarantsoa y unos 80 000 Ar para Tana-Tuléar, con 18 a 24 horas de viaje. Los precios cambian con el combustible."
+- heading: "Cuántos días, y en qué sentido"
+  paragraphs:
+  - "En siete días se ve lo esencial, conduciendo mucho. Diez a doce días dejan tiempo para caminar por el Isalo y dormir una noche en Ranomafana. A menudo se hace la ruta de Tana a Tuléar y se vuelve en avión desde Tuléar: así no se repiten 950 kilómetros al revés."
+  - "Deje siempre un día de margen antes del vuelo de vuelta, sobre todo de diciembre a marzo, cuando las lluvias lo retrasan todo."
+tips:
+- kind: bonplan
+  text: "Haga la ruta hacia el sur y vuelva en avión desde Tuléar: gana dos días y termina junto al mar, en Ifaty o Anakao."
+- kind: avoid
+  text: "Prever más de seis horas de carretera al día. Entre pueblos, camiones y paradas para fotos, llegaría de noche."
+faq:
+- q: "¿La RN7 pasa por la avenida de los Baobabs?"
+  a: "No. La avenida de los Baobabs está cerca de Morondava, en la costa oeste. Se llega en avión o por la RN34 y la RN35 desde Antsirabe."
+- q: "¿Hace falta un 4x4 en la RN7?"
+  a: "La carretera está asfaltada; un coche normal pasa en temporada seca. Un 4x4 es más cómodo en los tramos dañados y en la temporada de lluvias, y es necesario para las pistas hacia los parques."
+sources:
+- name: "Mada360: la RN7 en 2026, estado de la carretera, etapas y tiempos (en francés)"
+  url: "https://www.mada360.mg/voyage-tourisme/rn7-madagascar-2026-etat-route-etapes-tana-tulear/"
+- name: "Mada360: las 5 carreteras nacionales más transitadas, balance 2026 (en francés)"
+  url: "https://www.mada360.mg/voyage-tourisme/5-routes-nationales-madagascar-etat-2026/"
+related:
+- preparer/temps-de-trajet
+- preparer/taxi-brousse
+- preparer/location-voiture
+- preparer/routes-saison-des-pluies
+- destinations/antsirabe
+- destinations/isalo
+"checked_on": "20 de diciembre de 2026"

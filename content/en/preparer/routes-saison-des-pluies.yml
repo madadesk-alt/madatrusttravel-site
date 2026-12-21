@@ -1,0 +1,70 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Roads in the rainy season"
+title: "Rainy season in Madagascar: which roads stay open"
+description: "From December to April, rain and cyclones cut some of Madagascar's roads. Region by region, what gets through, what doesn't, and how to adjust your route."
+intro: "From December to April, Madagascar has its rainy season, with cyclones possible mostly from January to March. Paved roads usually hold up. Dirt tracks turn to mud, ferries stop and bridges get washed away. Here's what to expect, region by region."
+"facts_title": "Key facts"
+facts:
+- label: "Rainy season"
+  value: "December to April, cyclones mostly January to March"
+- label: "Usually open"
+  value: "Highlands, RN7, RN2 and RN4"
+- label: "Often cut"
+  value: "RN5 north of Tamatave, tracks to the Tsingy and Belo"
+- label: "Rule"
+  value: "A spare day before every flight"
+sections:
+- heading: "Highlands and RN7: usually passable"
+  paragraphs:
+  - "The RN7 is the country's most reliable main road, even in the rainy season. Between Tana, Antsirabe, Ambositra and Fianarantsoa, the risk of closure is low. Heavy rain can still block the road for a few hours, and journeys take longer: the Ambalavao-Ihosy section sometimes deteriorates for a while."
+  - "No need to give up on the RN7 between December and March. Just plan shorter days and never drive at night."
+- heading: "The east: take care north of Tamatave"
+  paragraphs:
+  - "The RN2, from Tana to Tamatave, usually stays open, but landslides threaten some stretches, especially in the Mandraka forest. Expect delays of several hours after heavy rain."
+  - "North of Tamatave, the RN5 to Maroantsetra is the hardest road in the country. From December to April it's practically impassable. For Masoala and Maroantsetra at this time of year, flying is the only realistic option. The boat to Sainte-Marie, from Soanierana-Ivongo, stops when the sea is rough."
+  photo: destinations/maroantsetra
+- heading: "The west: the tracks close"
+  paragraphs:
+  - "This is the hardest-hit region. The track from Morondava to Bekopaka, for the Tsingy de Bemaraha, can only be driven in the dry season, usually May to November. The park itself only opens in the dry season, usually from May to mid-November, because the rains raise the Manambolo river. The track from Morondava to Belo-sur-Tsiribihina can be cut for several days."
+  - "Morondava and the Avenue of the Baobabs, on the other hand, stay reachable by plane from Tana."
+  photo: destinations/tsingy-de-bemaraha
+- heading: "The north and the south"
+  paragraphs:
+  - "In the north, the RN6 to Diego-Suarez is improving with roadworks and is usually passable, although some stretches between Ambanja and Diego are still hard going. The boat to Nosy Be from Ankify depends on the sea: rough water can suspend it for one to three days. In cyclone season, flying to Nosy Be is safer."
+  - "In the south, the RN13 between Ihosy and Fort-Dauphin needs a 4x4 all year round. It's best done from May to October only. In the rainy season, fly to Fort-Dauphin."
+- heading: "How to plan"
+  bullets:
+  - "Follow the forecasts on Météo Madagascar or Météo-France La Réunion, and your embassy's advice during a cyclone alert."
+  - "Keep a spare day before every flight, and two before your international flight."
+  - "In the west and on the north-east coast, replace long tracks with domestic flights."
+  - "Fuel stations can run dry after a cyclone: fill up whenever you can."
+  - "Ask your driver or agency the evening before: they know which bridge or ferry is causing trouble."
+tips:
+- kind: bonplan
+  text: "The rainy season is a good time for the RN7, the Highlands and Nosy Be by plane: fewer people, very green landscapes and often lower prices."
+- kind: avoid
+  text: "Booking the Tsingy de Bemaraha or a Tsiribihina river trip between December and March. The park and tracks are closed in most years."
+faq:
+- q: "Which months are riskiest?"
+  a: "January, February and March, when cyclones are most frequent and the rain is heaviest, especially on the east coast. April stays wet in some regions."
+- q: "Can you travel in Madagascar in the rainy season?"
+  a: "Yes, by adapting your route: the Highlands, the RN7, and flights to regions whose tracks close. Just avoid the west by track and the north-east coast by road."
+sources:
+- name: "France Diplomatie: travel advice for Madagascar, security (2026, in French)"
+  url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-securite"
+- name: "Voyagiste Madagascar: which roads flood in cyclone season, route by route (2026)"
+  url: "https://voyagiste-madagascar.com/which-madagascar-roads-flood-in-cyclone-season-2026-route-by-route-risk-guide/"
+related:
+- preparer/cyclone
+- preparer/temps-de-trajet
+- preparer/decembre-janvier
+- preparer/fevrier-mars
+- preparer/vols-interieurs
+- preparer/rn7
+"checked_on": "20 December 2026"

@@ -1,0 +1,71 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Pasaporte o tarjeta perdidos o robados"
+title: "Pasaporte, tarjeta o teléfono perdidos o robados en Madagascar: qué hacer"
+description: "Pasaporte perdido o robado, tarjeta bancaria tragada o robada, teléfono desaparecido: los trámites en orden en Madagascar, los números útiles y qué preparar antes de salir."
+intro: "Una bolsa olvidada en un taxi, un carterista en Analakely, un bolsillo vaciado en el mercado: pasa, y casi siempre en el peor momento. La buena noticia es que hay un procedimiento, y va mucho más rápido si se ha preparado antes de salir. Esto es lo que hay que hacer, en orden."
+"facts_title": "Lo esencial"
+facts:
+- label: "Policía y emergencias"
+  value: '117'
+- label: "Embajada de Francia"
+  value: "3, rue Jean-Jaurès, Ambatomena, Antananarivo"
+- label: "Centralita de la embajada francesa"
+  value: "+261 20 22 398 98"
+- label: "Preparar"
+  value: "Copias del pasaporte, números del banco y del seguro"
+sections:
+- heading: "Pasaporte perdido o robado: los pasos"
+  bullets:
+  - "Busque primero con calma: hotel, vehículo, último restaurante. Su conductor o su hotel pueden llamar por usted."
+  - "Denuncie la pérdida o el robo ante las autoridades locales, comisaría o gendarmería. Pida una copia de la denuncia: su embajada se la pedirá."
+  - "Contacte después con su embajada o consulado con esa denuncia, una foto de carné y una copia del pasaporte antiguo si la tiene."
+  - "Para volver, la embajada puede expedir, con urgencia y bajo condiciones, un salvoconducto válido solo para el regreso, o un pasaporte temporal si debe pasar por otro país. Los plazos varían: el consulado debe verificar antes su identidad."
+  - "Su visado malgache desaparece con el pasaporte. Pregunte a su embajada qué trámite hacer ante inmigración antes del día de salida."
+- heading: "Para los ciudadanos franceses"
+  paragraphs:
+  - "La embajada y el consulado general de Francia están en el 3, rue Jean-Jaurès, en Ambatomena, en el centro de Antananarivo. La centralita de la embajada es el +261 20 22 398 98. La embajada recuerda que tanto la pérdida como el robo se declaran primero ante las autoridades locales: comisaría, gendarmería o ministerio del Interior."
+  - "Un pasaporte encontrado después de la denuncia ya no debe usarse: queda anulado y señalado. Si lo encuentra, devuélvalo al consulado. Los viajeros de otras nacionalidades siguen el procedimiento de su propia embajada, a menudo parecido."
+- heading: "Tarjeta bancaria perdida, robada o tragada"
+  paragraphs:
+  - "Bloquéela enseguida, desde la aplicación de su banco o por su número de urgencia. Apunte ese número antes de salir: sin teléfono ni internet no lo encontrará."
+  - "Un cajero que se traga la tarjeta casi nunca la devuelve el mismo día. Bloquéela de todos modos, y viaje con dos tarjetas guardadas por separado. Es la mejor protección contra un día así."
+- heading: "Teléfono robado"
+  paragraphs:
+  - "Bloquee la tarjeta SIM con su operador y, si puede, borre el teléfono a distancia. Cambie las contraseñas del correo y del banco desde otro aparato. Si el teléfono sirve para validar pagos, avise también al banco."
+  - "Para el seguro, pida a la policía una denuncia de robo: la mayoría de las pólizas la exige."
+- heading: "Qué preparar antes de salir"
+  bullets:
+  - "Una fotocopia en color del pasaporte y del visado, guardada aparte, y una copia enviada a su propio correo."
+  - "Los números de urgencia de su banco, su seguro y su embajada, apuntados en papel."
+  - "Dos tarjetas bancarias, en dos bolsos distintos, y algo de efectivo de reserva."
+  - "Regístrese en el servicio para viajeros de su ministerio de Exteriores si existe, para que la embajada pueda localizarle."
+tips:
+- kind: bonplan
+  text: "En la ciudad, deje el pasaporte en la caja fuerte del hotel y salga con una copia. En carretera, lleve el original encima, en una funda cerrada."
+- kind: avoid
+  text: "Llevar pasaporte, tarjetas y teléfono en la misma bolsa. Un solo robo y desaparece todo a la vez."
+faq:
+- q: "¿A qué número llamar en caso de urgencia?"
+  a: "Al 117 para la policía y las emergencias. Lleve también el número de asistencia de su seguro y el de su embajada."
+- q: "¿Cuánto tarda un documento de regreso?"
+  a: "Depende de la embajada y de su caso. Avísela cuanto antes, y avise también a su aerolínea si la salida está cerca."
+sources:
+- name: "France Diplomatie: robo o pérdida de documentos en el extranjero (actualizado en 2026, en francés)"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/assistance-et-securite/vol-ou-perte-de-documents-a-l-etranger"
+- name: "Embajada de Francia en Madagascar: en caso de urgencia (en francés)"
+  url: "https://mg.diplomatie.gouv.fr/en-cas-durgence-et-de-difficulte"
+- name: "France Diplomatie: Francia y Madagascar, datos de la embajada (2026, en francés)"
+  url: "https://www.diplomatie.gouv.fr/en/information-by-country/madagascar/france-and-madagascar"
+related:
+- preparer/papiers-sur-soi
+- preparer/arnaques
+- preparer/securite
+- preparer/argent
+- preparer/assurance-voyage
+"checked_on": "20 de diciembre de 2026"

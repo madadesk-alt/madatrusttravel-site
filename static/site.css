@@ -394,3 +394,42 @@ html:lang(zh) h1, html:lang(zh) h2, html:lang(ar) h1, html:lang(ar) h2 { line-he
 .gal-grid .gal-item { position: relative; inset: auto; aspect-ratio: 4 / 3; border-width: 3px; transform: none; }
 .gal-grid .gal-item:hover { transform: translateY(-2px); }
 .gg-fig figcaption { margin-top: 5px; font-size: 13px; line-height: 1.3; color: var(--muted, #5a6458); }
+/* Accueil, embellissement déc. 2026 : vignettes, cartes de région, survol des photos (mêmes couleurs, mêmes polices) */
+.top-list.has-thumbs li { align-items: center; }
+.top-thumb { position: relative; flex: 0 0 auto; width: 76px; height: 76px; border-radius: 8px; overflow: hidden; background: var(--sand); }
+.top-thumb .ph-img { z-index: 0; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.top-thumb .num { position: absolute; z-index: 1; left: 0; bottom: 0; min-width: 28px; padding: 1px 6px 0; background: var(--paper); border-top-right-radius: 8px; font-size: 22px; line-height: 1.1; text-align: center; }
+[dir=rtl] .top-thumb .num { left: auto; right: 0; border-top-right-radius: 0; border-top-left-radius: 8px; }
+.top-list li:hover .top-thumb .ph-img { transform: scale(1.06); }
+.region-cards { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.region-card { background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.region-photo { position: relative; height: 104px; background: var(--forest); display: flex; align-items: flex-end; padding: 10px 14px; }
+.region-photo .ph-img { z-index: 0; }
+.region-photo.has-photo::after { content: ''; position: absolute; inset: 0; z-index: 0; background: linear-gradient(to top, rgba(28,42,34,.78), rgba(28,42,34,0) 70%); }
+.region-photo .region-name { position: relative; z-index: 1; margin: 0; color: #fff; }
+.region-card ul { padding: 10px 14px 14px; }
+.card .ph-img, .region-card .ph-img { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.card:hover .ph-img, .card:focus-visible .ph-img { transform: scale(1.04); }
+@media (max-width: 700px) {
+  .top-list.has-thumbs { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 8px; margin: 0 -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+  .top-list.has-thumbs li { flex: 0 0 78%; scroll-snap-align: start; flex-direction: column; align-items: stretch; border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 0 0 12px; overflow: hidden; }
+  .top-list.has-thumbs .top-thumb { width: 100%; height: 150px; border-radius: 0; }
+  .top-list.has-thumbs li > span:last-child { padding: 0 14px; }
+  .region-photo { height: 88px; }
+}
+@media (prefers-reduced-motion: reduce) { .top-thumb .ph-img, .card .ph-img, .region-card .ph-img { transition: none; } .top-list li:hover .top-thumb .ph-img, .card:hover .ph-img { transform: none; } }
+@media (max-width: 700px) { .region-card ul { columns: 2; column-gap: 16px; } .region-card li { break-inside: avoid; } }
+/* Finitions : FAQ, sélection, focus clavier, soulignements (couleurs existantes) */
+.faq details { transition: border-color .2s; }
+.faq details[open], .faq details:hover { border-color: var(--sand); }
+.faq summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ''; flex: 0 0 auto; width: 9px; height: 9px; border-right: 2px solid var(--laterite); border-bottom: 2px solid var(--laterite); transform: rotate(45deg) translateY(-3px); transition: transform .25s cubic-bezier(.2,.7,.2,1); }
+.faq details[open] summary::after { transform: rotate(225deg) translateY(-2px); }
+.faq details[open] summary { margin-bottom: 8px; color: var(--forest); }
+::selection { background: var(--laterite); color: #fff; }
+a { text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--laterite); outline-offset: 2px; }
+input, textarea, select { accent-color: var(--laterite); caret-color: var(--laterite); }
+@media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }

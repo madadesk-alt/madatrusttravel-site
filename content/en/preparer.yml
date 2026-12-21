@@ -6,7 +6,7 @@ kicker: Plan
 breadcrumb:
 - name: Madagascar
   page: index
-intro: A hundred and eight guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
+intro: A hundred and twelve guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
 more: Read the guide
 items:
 - name: Visas and entry
@@ -150,12 +150,18 @@ items:
 - name: "Hotels: what to expect"
   page: preparer/hotels
   text: "Hot water, power cuts, mosquito nets: what you get at each budget."
+- name: "Where to stay in Tana"
+  page: preparer/ou-dormir-tana
+  text: "Isoraka, Upper Town, Ivandry or Ivato: which area for which trip."
 - name: "Staying with a local family"
   page: preparer/chez-l-habitant
   text: "Where and how to stay with a family, and the rules of politeness."
 - name: "Real travel times"
   page: preparer/temps-de-trajet
   text: "How many hours between the main stops, and why everything takes longer."
+- name: "The RN7 from Tana to Tuléar"
+  page: preparer/rn7
+  text: "Stops, driving times and the state of the RN7 in 2026."
 - name: "Plague, dengue, measles"
   page: preparer/peste-dengue-rougeole
   text: "The real risk for a traveller, and how to protect yourself."
@@ -171,6 +177,9 @@ items:
 - name: "Cyclone during your trip"
   page: preparer/cyclone
   text: "Season, alerts and what to do before, during and after a cyclone."
+- name: "Roads in the rainy season"
+  page: preparer/routes-saison-des-pluies
+  text: "Region by region, the roads that stay open and the ones that close from December to April."
 - name: "Strikes, outages, shortages"
   page: preparer/imprevus
   text: "Protests, power cuts and fuel: travelling when the unexpected happens."
@@ -294,6 +303,9 @@ items:
 - name: "Documents to carry"
   page: preparer/papiers-sur-soi
   text: "Passport, copies and road checks: what to keep on you."
+- name: "Lost or stolen passport or card"
+  page: preparer/passeport-perdu
+  text: "The steps, in order, if you lose your passport, card or phone."
 - name: "Flights and time difference"
   page: preparer/vols-decalage-horaire
   text: "Flight time, stopovers, time difference, and flying into Nosy Be or Diego."

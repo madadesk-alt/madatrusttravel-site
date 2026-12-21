@@ -1,0 +1,71 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Lost or stolen passport or card"
+title: "Lost or stolen passport, bank card or phone in Madagascar: what to do"
+description: "Lost or stolen passport, a bank card swallowed or stolen, a missing phone: the steps to take in order in Madagascar, useful numbers and what to prepare before you leave."
+intro: "A bag left in a taxi, a pickpocket in Analakely, a pocket emptied at the market: it happens, and nearly always at the worst moment. The good news is that there's a set routine, and it goes much faster if you've prepared before leaving. Here's what to do, in order."
+"facts_title": "Key facts"
+facts:
+- label: "Police and emergencies"
+  value: '117'
+- label: "French embassy"
+  value: "3 rue Jean-Jaurès, Ambatomena, Antananarivo"
+- label: "French embassy switchboard"
+  value: "+261 20 22 398 98"
+- label: "Prepare"
+  value: "Passport copies, bank and insurance numbers"
+sections:
+- heading: "Lost or stolen passport: the steps"
+  bullets:
+  - "First, search calmly: hotel, vehicle, last restaurant. Your driver or hotel can make calls for you."
+  - "Report the loss or theft to the local authorities, police station or gendarmerie. Ask for a copy of the report: your embassy will want it."
+  - "Then contact your embassy or consulate with the report, a passport photo and a copy of the old passport if you have one."
+  - "To get home, embassies can issue, urgently and under conditions, an emergency travel document valid only for the trip home, or a temporary passport if you must travel through another country. Times vary: the consulate first has to check your identity."
+  - "Your Malagasy visa goes with the passport. Ask your embassy what you need to do with immigration before your departure day."
+- heading: "For French citizens"
+  paragraphs:
+  - "The French embassy and consulate general are at 3 rue Jean-Jaurès, Ambatomena, in central Antananarivo. The embassy switchboard is +261 20 22 398 98. The embassy points out that both loss and theft must first be reported to the local authorities: police station, gendarmerie or the Ministry of the Interior."
+  - "A passport found after it has been reported must no longer be used: it is cancelled and flagged. If you find it, hand it in to the consulate. Other nationalities should check their own embassy's procedure, which is often similar."
+- heading: "Lost, stolen or swallowed bank card"
+  paragraphs:
+  - "Block the card straight away, through your bank's app or emergency number. Write that number down before you leave: without a phone or internet, you won't find it."
+  - "An ATM that swallows a card almost never gives it back the same day. Block it anyway, and travel with two cards kept apart. That's the best protection against this kind of day."
+- heading: "Stolen phone"
+  paragraphs:
+  - "Block the SIM with your provider and, if you can, wipe the phone remotely. Change your email and banking passwords from another device. If your phone confirms card payments, tell your bank too."
+  - "For insurance, ask the police for a theft report: most policies require one."
+- heading: "What to prepare before leaving"
+  bullets:
+  - "A colour photocopy of your passport and visa, kept separately, and a copy emailed to yourself."
+  - "Emergency numbers for your bank, insurer and embassy, written on paper."
+  - "Two bank cards, in two different bags, and some cash in reserve."
+  - "Register with your foreign ministry's travel service if it has one (Fil d'Ariane for French citizens), so the embassy can reach you."
+tips:
+- kind: bonplan
+  text: "In town, leave your passport in the hotel safe and carry a copy. On the road, keep the original with you in a closed pouch."
+- kind: avoid
+  text: "Keeping passport, cards and phone in the same bag. One theft, and everything goes at once."
+faq:
+- q: "Which number do I call in an emergency?"
+  a: "117 for police and emergencies. Also keep your travel insurance assistance number and your embassy's number."
+- q: "How long does a travel document take?"
+  a: "It depends on the embassy and your case. Contact it as early as possible, and tell your airline too if your departure is close."
+sources:
+- name: "France Diplomatie: theft or loss of documents abroad (updated 2026, in French)"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/assistance-et-securite/vol-ou-perte-de-documents-a-l-etranger"
+- name: "French Embassy in Madagascar: emergencies and difficulties (in French)"
+  url: "https://mg.diplomatie.gouv.fr/en-cas-durgence-et-de-difficulte"
+- name: "France Diplomatie: France and Madagascar, embassy contact details (2026)"
+  url: "https://www.diplomatie.gouv.fr/en/information-by-country/madagascar/france-and-madagascar"
+related:
+- preparer/papiers-sur-soi
+- preparer/arnaques
+- preparer/securite
+- preparer/argent
+- preparer/assurance-voyage
+"checked_on": "20 December 2026"
