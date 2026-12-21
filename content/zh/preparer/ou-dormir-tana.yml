@@ -1,0 +1,70 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "在塔那住哪里"
+title: "在塔那住哪里：安塔那那利佛选哪个街区"
+description: "伊索拉卡、上城、阿纳拉凯利、伊万德里，还是伊瓦图机场附近：根据行程、预算和航班时间，选择安塔那那利佛的住宿街区。"
+intro: "塔那建在一片山丘上，什么时候都可能堵车。所以住在哪个街区比在别的城市更重要：它决定了你能不能走路去吃晚饭、去机场要多久、晚上是否安静。下面是大多数游客住的街区，以及各自适合什么人。"
+"facts_title": "要点"
+facts:
+- label: "第一次来"
+  value: "伊索拉卡"
+- label: "夜里到或早班机"
+  value: "机场附近的伊瓦图"
+- label: "机场到市中心"
+  value: "16到17公里，非高峰30到45分钟"
+- label: "晚上"
+  value: "即使很近也坐车"
+sections:
+- heading: "伊索拉卡：最方便的落脚点"
+  paragraphs:
+  - "伊索拉卡位于阿诺西湖和通往上城的坡道之间，地势比较平。这里中档酒店多，有几家大使馆，还有城里最靠得住的餐厅。晚上比下城安静、干净。"
+  - "第一次在塔那过夜选这里最合适：在酒店附近吃晚饭，早上坐出租车上鲁瓦（女王宫），司机也很容易来接你去安达西贝或安齐拉贝。旁边山丘上的法拉沃希特拉同样安静，风景很美。"
+  photo: destinations/antananarivo
+- heading: "上城：想要氛围就住这里"
+  paragraphs:
+  - "上城在最高的山脊上，围绕着鲁瓦，有小巷、老房子和俯瞰塔那最好的视野。这里多是小型民宿，大酒店很少。"
+  - "缺点是台阶陡、街道窄，拖着大箱子不方便。请先问酒店车能不能停在门口。"
+- heading: "阿纳拉凯利和下城：预算紧的选择"
+  paragraphs:
+  - "阿纳拉凯利是商业中心，有大市场、银行和小巴站。白天热闹，适合预算有限的人。"
+  - "晚上这是最需要小心的地方：市场周围扒手多，别拿着手机或相机走路。大多数游客只是路过，不在这里住。"
+- heading: "伊万德里：住宅区"
+  paragraphs:
+  - "伊万德里在市中心北边、马赛湖附近，是绿树多、安静的高档住宅区，很受外籍人士欢迎。这里有新酒店、餐厅和购物中心。离机场路比老城稍近，但走路去老城就太远了。"
+- heading: "伊瓦图：机场旁边"
+  paragraphs:
+  - "如果深夜到达或清早出发，就住在离航站楼几分钟的伊瓦图。很多酒店提供接送。这样不用夜里穿城，第二天去安达西贝、安齐拉贝或赶国内航班也不用堵车。"
+  - "这里没什么可看的，是中转，不是度假。"
+- heading: "几个好习惯"
+  bullets:
+  - "请酒店预订机场接送，约好具体时间。"
+  - "晚上出门坐出租车或让司机接送，哪怕只有几百米。"
+  - "去机场多留时间：早上30分钟的路，下午5点左右可能要一个多小时。"
+  - "出租车没有计价器，上车前讲好价格。"
+tips:
+- kind: bonplan
+  text: "夜里到达、第二天去安达西贝？住伊瓦图：少堵一小时车，晚上也睡得更安稳。"
+- kind: avoid
+  text: "打算晚上出去吃饭，却因为便宜住在阿纳拉凯利。省下的房费都花在出租车上了。"
+faq:
+- q: "机场到市中心要多久？"
+  a: "伊瓦图离市中心16到17公里。非高峰30到45分钟，傍晚最多要一个半小时。"
+- q: "塔那可以步行游览吗？"
+  a: "白天可以，在市中心和上城走走，穿适合爬台阶的鞋。晚上请坐车。"
+sources:
+- name: "Atlas Guide：安塔那那利佛旅行指南，街区介绍（2026年，法文）"
+  url: "https://www.atlas-guide.com/fr/africa/madagascar/antananarivo"
+- name: "Voyagiste Madagascar：Where to stay in Antananarivo（2026年，英文）"
+  url: "https://voyagiste-madagascar.com/where-to-stay-antananarivo/"
+related:
+- preparer/hotels
+- preparer/aeroport-ivato
+- preparer/derniere-nuit-tana
+- preparer/se-deplacer-tana
+- destinations/antananarivo
+"checked_on": "2026年12月20日"

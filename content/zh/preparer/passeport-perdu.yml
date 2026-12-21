@@ -1,0 +1,71 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "护照或银行卡丢失被盗"
+title: "在马达加斯加丢了护照、银行卡或手机怎么办"
+description: "护照丢失或被盗，银行卡被吞或被偷，手机不见了：在马达加斯加按顺序要办的手续、有用的电话号码，以及出发前要准备什么。"
+intro: "包落在出租车上，在阿纳拉凯利遇到扒手，在市场被掏了口袋：这些事会发生，而且几乎总在最糟的时候。好消息是，处理有固定的流程，出发前做好准备，办起来会快得多。下面按顺序说明该怎么做。"
+"facts_title": "要点"
+facts:
+- label: "警察和急救"
+  value: '117'
+- label: "法国驻马达加斯加大使馆"
+  value: "塔那那利佛 Ambatomena 区 Jean-Jaurès 街3号"
+- label: "法国大使馆总机"
+  value: "+261 20 22 398 98"
+- label: "提前准备"
+  value: "护照复印件、银行和保险电话"
+sections:
+- heading: "护照丢失或被盗：步骤"
+  bullets:
+  - "先冷静地找：酒店、车里、最后去的餐厅。司机或酒店可以帮你打电话。"
+  - "向当地警察局或宪兵队报案，说明丢失或被盗，并索取一份报案证明：大使馆会要。"
+  - "然后带着报案证明、证件照，以及旧护照复印件（如果有）联系本国大使馆或领事馆。"
+  - "为了回国，大使馆可以在紧急情况下、符合条件时签发只能用于回国的旅行证，或在需要经过第三国时签发临时护照。时间长短不一：领事馆要先核实你的身份。"
+  - "马达加斯加签证会随护照一起丢失。请向大使馆确认，离境前需要在移民部门办什么手续。"
+- heading: "法国公民（供参考）"
+  paragraphs:
+  - "法国大使馆和总领事馆位于塔那那利佛市中心 Ambatomena 区 Jean-Jaurès 街3号，大使馆总机 +261 20 22 398 98。大使馆提醒，无论丢失还是被盗，都要先向当地机关报案：警察局、宪兵队或内政部。"
+  - "报失后又找回的护照不能再用：它已被注销并登记。找到后请交还领事馆。其他国籍的游客请按本国大使馆的程序办理。中国在塔那那利佛设有大使馆。"
+- heading: "银行卡丢失、被盗或被吞"
+  paragraphs:
+  - "马上挂失，通过银行App或紧急电话办理。出发前把这个号码写在纸上：没有手机和网络时你会找不到。"
+  - "被取款机吞掉的卡几乎不会当天退还。无论如何先挂失，出行带两张卡分开放。这是应对这种日子最好的办法。"
+- heading: "手机被偷"
+  paragraphs:
+  - "联系运营商停用SIM卡，能的话远程清除手机数据。用别的设备修改邮箱和银行密码。如果手机用来确认付款，也要通知银行。"
+  - "为了保险理赔，请警察开一份被盗证明：大多数保险都需要。"
+- heading: "出发前要准备的"
+  bullets:
+  - "护照和签证的彩色复印件分开放，再发一份到自己的邮箱。"
+  - "把银行、保险公司和大使馆的紧急电话写在纸上。"
+  - "两张银行卡放在两个不同的包里，再带一些备用现金。"
+  - "如本国外交部有出行登记服务，请提前登记，方便大使馆联系你。"
+tips:
+- kind: bonplan
+  text: "在城里把护照锁在酒店保险箱，随身带复印件。路上则把原件带在身上，放进封口的证件袋。"
+- kind: avoid
+  text: "把护照、银行卡和手机放在同一个包里。一次被偷，全部丢光。"
+faq:
+- q: "紧急情况打什么电话？"
+  a: "警察和急救打117。也请记好旅行保险的救援电话和本国大使馆的电话。"
+- q: "回国证件要多久？"
+  a: "取决于大使馆和具体情况。尽早联系，如果出发日期临近，也要通知航空公司。"
+sources:
+- name: "France Diplomatie：在国外证件被盗或丢失（2026年更新，法文）"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/assistance-et-securite/vol-ou-perte-de-documents-a-l-etranger"
+- name: "法国驻马达加斯加大使馆：紧急情况（法文）"
+  url: "https://mg.diplomatie.gouv.fr/en-cas-durgence-et-de-difficulte"
+- name: "France Diplomatie：法国与马达加斯加，大使馆联系方式（2026年，法文）"
+  url: "https://www.diplomatie.gouv.fr/en/information-by-country/madagascar/france-and-madagascar"
+related:
+- preparer/papiers-sur-soi
+- preparer/arnaques
+- preparer/securite
+- preparer/argent
+- preparer/assurance-voyage
+"checked_on": "2026年12月20日"

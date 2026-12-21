@@ -1,0 +1,70 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "雨季路况"
+title: "马达加斯加雨季：哪些路还能走"
+description: "12月到4月，雨水和气旋会让马达加斯加部分道路中断。按地区说明哪些路能走、哪些走不了，以及怎样调整行程。"
+intro: "马达加斯加12月到4月是雨季，1月到3月尤其可能有气旋。柏油路一般撑得住，土路却会变成泥潭，渡船停航，有的桥被冲垮。下面按地区说明可能遇到的情况。"
+"facts_title": "要点"
+facts:
+- label: "雨季"
+  value: "12月到4月，气旋多在1月到3月"
+- label: "一般可通行"
+  value: "中部高原、RN7、RN2和RN4"
+- label: "经常中断"
+  value: "塔马塔夫以北的RN5，去钦吉和贝洛的土路"
+- label: "原则"
+  value: "每个航班前留一天余地"
+sections:
+- heading: "中部高原和RN7：一般能走"
+  paragraphs:
+  - "即使在雨季，RN7也是全国最可靠的干线公路。塔那、安齐拉贝、安布西特拉和菲亚纳兰楚阿之间封路的风险很低。不过大雨仍可能让路中断几个小时，行程也会变长：安巴拉瓦到伊霍西一段有时会暂时变差。"
+  - "12月到3月不必放弃RN7。只要缩短每天的行程，绝不夜间行车。"
+- heading: "东部：塔马塔夫以北要小心"
+  paragraphs:
+  - "塔那到塔马塔夫的RN2一般畅通，但部分路段有山体滑坡的风险，特别是曼德拉卡森林一带。大雨后可能延误几个小时。"
+  - "塔马塔夫以北通往马鲁安采特拉的RN5是全国最难走的路。12月到4月基本无法通行。这个季节去马索阿拉和马鲁安采特拉，唯一现实的办法是坐飞机。从苏阿尼耶拉纳-伊翁古去圣玛丽岛的船，海浪大时会停航。"
+  photo: destinations/maroantsetra
+- heading: "西部：土路关闭"
+  paragraphs:
+  - "这是受影响最大的地区。从穆龙达瓦到贝科帕卡（贝马拉哈钦吉）的土路只在旱季能走，一般是5月到11月。公园本身也只在旱季开放，一般是5月到11月中旬，因为雨水会让马南博洛河涨水。穆龙达瓦到贝洛-叙尔-齐里比希纳的路可能中断好几天。"
+  - "不过，穆龙达瓦和猴面包树大道仍然可以从塔那坐飞机到达。"
+  photo: destinations/tsingy-de-bemaraha
+- heading: "北部和南部"
+  paragraphs:
+  - "北部去迪耶果-苏瓦雷斯的RN6随着施工在改善，一般可以通行，但安班贾到迪耶果之间仍有难走的路段。从安基菲去诺西贝的船要看海况：风浪大时可能停航一到三天。气旋季节坐飞机去诺西贝更稳妥。"
+  - "南部伊霍西到多凡堡的RN13全年都需要四驱车，最好只在5月到10月走。雨季请坐飞机去多凡堡。"
+- heading: "如何安排"
+  bullets:
+  - "关注马达加斯加气象局或法国留尼汪气象局的预报，气旋预警时听从本国大使馆的提示。"
+  - "每个航班前留一天余地，国际航班前留两天。"
+  - "在西部和东北海岸，用国内航班代替长距离土路。"
+  - "气旋过后可能缺油：有机会就加满。"
+  - "前一天晚上问问司机或旅行社：他们知道哪座桥、哪个渡口有问题。"
+tips:
+- kind: bonplan
+  text: "雨季很适合走RN7、游中部高原、坐飞机去诺西贝：人少，景色一片翠绿，价格也常常更低。"
+- kind: avoid
+  text: "在12月到3月安排贝马拉哈钦吉或齐里比希纳河漂流。大多数年份公园和道路都关闭。"
+faq:
+- q: "哪几个月风险最大？"
+  a: "1月、2月和3月，气旋最多、雨最大，东海岸尤其如此。4月在部分地区仍然多雨。"
+- q: "雨季能去马达加斯加旅行吗？"
+  a: "可以，调整行程即可：以中部高原和RN7为主，土路关闭的地区坐飞机去。只需避开西部的土路和东北海岸的陆路。"
+sources:
+- name: "France Diplomatie：马达加斯加旅行建议，安全（2026年，法文）"
+  url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-securite"
+- name: "Voyagiste Madagascar：气旋季节哪些道路会中断，分线路指南（2026年，英文）"
+  url: "https://voyagiste-madagascar.com/which-madagascar-roads-flood-in-cyclone-season-2026-route-by-route-risk-guide/"
+related:
+- preparer/cyclone
+- preparer/temps-de-trajet
+- preparer/decembre-janvier
+- preparer/fevrier-mars
+- preparer/vols-interieurs
+- preparer/rn7
+"checked_on": "2026年12月20日"

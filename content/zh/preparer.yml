@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百零八篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百一十二篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -150,12 +150,18 @@ items:
 - name: "酒店：能期待什么"
   page: preparer/hotels
   text: "热水、停电、蚊帐：不同预算能住到什么。"
+- name: "在塔那住哪里"
+  page: preparer/ou-dormir-tana
+  text: "伊索拉卡、上城、伊万德里还是伊瓦图：哪种行程住哪里。"
 - name: "住在当地人家"
   page: preparer/chez-l-habitant
   text: "在哪里、怎样住进当地家庭，以及礼节规矩。"
 - name: "真实的路上时间"
   page: preparer/temps-de-trajet
   text: "主要站点之间要几个小时，以及为什么一切都更费时间。"
+- name: "7号国道：塔那到图莱亚尔"
+  page: preparer/rn7
+  text: "2026年RN7的站点、车程和路况。"
 - name: "鼠疫、登革热、麻疹"
   page: preparer/peste-dengue-rougeole
   text: "旅行者面临的真实风险，以及如何防护。"
@@ -171,6 +177,9 @@ items:
 - name: "旅途中遇到气旋"
   page: preparer/cyclone
   text: "季节、预警，以及气旋来临前、中、后该做什么。"
+- name: "雨季路况"
+  page: preparer/routes-saison-des-pluies
+  text: "按地区看12月到4月哪些路能走、哪些会关闭。"
 - name: "罢工、停电、短缺"
   page: preparer/imprevus
   text: "示威、限电和燃油：意外发生时怎样旅行。"
@@ -294,6 +303,9 @@ items:
 - name: "随身携带的证件"
   page: preparer/papiers-sur-soi
   text: "护照、复印件和公路检查：随身带什么。"
+- name: "护照或银行卡丢失被盗"
+  page: preparer/passeport-perdu
+  text: "丢了护照、银行卡或手机，按顺序该做什么。"
 - name: "航班与时差"
   page: preparer/vols-decalage-horaire
   text: "飞行时间、转机、时差，以及直飞贝岛或迭戈。"
