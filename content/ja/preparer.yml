@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを108のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを112のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -150,12 +150,18 @@ items:
 - name: "ホテルで期待できること"
   page: preparer/hotels
   text: "お湯、停電、蚊帳。予算ごとに何があるか。"
+- name: "タナで泊まるならどこ？"
+  page: preparer/ou-dormir-tana
+  text: "イソラカ、旧市街、イヴァンドゥリ、イヴァト：旅のスタイル別エリア選び。"
 - name: "民泊に泊まる"
   page: preparer/chez-l-habitant
   text: "家庭に泊まる場所と方法、そして礼儀のルール。"
 - name: "本当の移動時間"
   page: preparer/temps-de-trajet
   text: "主要な区間の所要時間と、何でも時間がかかる理由。"
+- name: "国道7号線（タナ〜トゥリアラ）"
+  page: preparer/rn7
+  text: "2026年のRN7：立ち寄り先、所要時間、道路状況。"
 - name: "ペスト、デング熱、はしか"
   page: preparer/peste-dengue-rougeole
   text: "旅行者にとっての実際のリスクと身の守り方。"
@@ -171,6 +177,9 @@ items:
 - name: "旅行中のサイクロン"
   page: preparer/cyclone
   text: "季節、警報、サイクロンの前・最中・後にすること。"
+- name: "雨季の道路事情"
+  page: preparer/routes-saison-des-pluies
+  text: "地域別に、12月〜4月も通れる道と閉ざされる道。"
 - name: "ストライキ、停電、品不足"
   page: preparer/imprevus
   text: "デモ、計画停電、燃料。予想外のことが起きたときの旅。"
@@ -294,6 +303,9 @@ items:
 - name: "携帯すべき書類"
   page: preparer/papiers-sur-soi
   text: "パスポート、コピー、道路の検問：身につけておくもの。"
+- name: "パスポートやカードの紛失・盗難"
+  page: preparer/passeport-perdu
+  text: "パスポート、カード、スマホをなくしたときの手続きを順番に。"
 - name: "フライトと時差"
   page: preparer/vols-decalage-horaire
   text: "飛行時間、乗り継ぎ、時差、ノシベやディエゴへの到着。"

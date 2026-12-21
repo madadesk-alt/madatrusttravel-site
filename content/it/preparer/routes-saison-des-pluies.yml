@@ -1,0 +1,70 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Le strade nella stagione delle piogge"
+title: "Stagione delle piogge in Madagascar: quali strade restano percorribili"
+description: "Da dicembre ad aprile, piogge e cicloni interrompono alcune strade del Madagascar. Regione per regione, cosa passa, cosa no e come adattare l'itinerario."
+intro: "Da dicembre ad aprile il Madagascar vive la stagione delle piogge, con cicloni possibili soprattutto da gennaio a marzo. Le strade asfaltate di solito reggono. Le piste invece diventano fango, i traghetti si fermano e qualche ponte viene portato via. Ecco cosa aspettarsi, regione per regione."
+"facts_title": "L'essenziale"
+facts:
+- label: "Stagione delle piogge"
+  value: "Da dicembre ad aprile, cicloni soprattutto da gennaio a marzo"
+- label: "Di solito aperte"
+  value: "Altipiani, RN7, RN2 e RN4"
+- label: "Spesso interrotte"
+  value: "RN5 a nord di Tamatave, piste per i Tsingy e Belo"
+- label: "Regola"
+  value: "Un giorno di margine prima di ogni volo"
+sections:
+- heading: "Altipiani e RN7: in genere percorribili"
+  paragraphs:
+  - "La RN7 è la grande strada più affidabile del Paese, anche nella stagione delle piogge. Tra Tana, Antsirabe, Ambositra e Fianarantsoa il rischio di interruzione è basso. Le piogge forti possono comunque bloccare la strada qualche ora, e i tragitti si allungano: il tratto Ambalavao-Ihosy a volte si degrada temporaneamente."
+  - "Non serve rinunciare alla RN7 tra dicembre e marzo. Prevedete tappe più brevi e non guidate mai di notte."
+- heading: "L'est: prudenza a nord di Tamatave"
+  paragraphs:
+  - "La RN2, da Tana a Tamatave, in genere resta aperta, ma le frane minacciano alcuni passaggi, soprattutto nella foresta della Mandraka. Mettete in conto ritardi di parecchie ore dopo forti piogge."
+  - "A nord di Tamatave, la RN5 verso Maroantsetra è la strada più difficile del Paese. Da dicembre ad aprile è praticamente impercorribile. Per Masoala e Maroantsetra in questa stagione l'aereo è l'unica soluzione realistica. La barca per Sainte-Marie, da Soanierana-Ivongo, si ferma col mare grosso."
+  photo: destinations/maroantsetra
+- heading: "L'ovest: le piste chiudono"
+  paragraphs:
+  - "È la regione più colpita. La pista da Morondava a Bekopaka, per i Tsingy di Bemaraha, è percorribile solo in stagione secca, di solito da maggio a novembre. Il parco stesso apre solo in stagione secca, di solito da maggio a metà novembre, perché le piogge fanno salire il Manambolo. La pista da Morondava a Belo-sur-Tsiribihina può restare interrotta per diversi giorni."
+  - "Morondava e il viale dei Baobab restano invece raggiungibili in aereo da Tana."
+  photo: destinations/tsingy-de-bemaraha
+- heading: "Il nord e il sud"
+  paragraphs:
+  - "Al nord, la RN6 verso Diego-Suarez migliora con i lavori e di solito è percorribile, anche se alcuni tratti tra Ambanja e Diego restano difficili. La barca per Nosy Be, da Ankify, dipende dal mare: il mare grosso può sospenderla da uno a tre giorni. In stagione ciclonica l'aereo per Nosy Be è più sicuro."
+  - "Al sud, la RN13 tra Ihosy e Fort-Dauphin richiede un 4x4 tutto l'anno. Meglio farla solo da maggio a ottobre. Nella stagione delle piogge prendete l'aereo per Fort-Dauphin."
+- heading: "Come organizzarsi"
+  bullets:
+  - "Seguite le previsioni su Météo Madagascar o Météo-France La Réunion, e le indicazioni della vostra ambasciata in caso di allerta ciclone."
+  - "Tenete un giorno di margine prima di ogni volo, e due prima del volo internazionale."
+  - "A ovest e sulla costa nord-est sostituite le lunghe piste con voli interni."
+  - "Dopo un ciclone può mancare il carburante: fate il pieno appena potete."
+  - "Chiedete all'autista o all'agenzia la sera prima: sanno quale ponte o traghetto crea problemi."
+tips:
+- kind: bonplan
+  text: "La stagione delle piogge è un buon momento per la RN7, gli Altipiani e Nosy Be in aereo: meno gente, paesaggi verdissimi e prezzi spesso più bassi."
+- kind: avoid
+  text: "Programmare i Tsingy di Bemaraha o la discesa dello Tsiribihina tra dicembre e marzo. Parco e piste sono chiusi quasi tutti gli anni."
+faq:
+- q: "Quali mesi sono più a rischio?"
+  a: "Gennaio, febbraio e marzo, quando i cicloni sono più frequenti e le piogge più forti, soprattutto sulla costa est. Aprile resta umido in alcune regioni."
+- q: "Si può viaggiare in Madagascar nella stagione delle piogge?"
+  a: "Sì, adattando l'itinerario: Altipiani, RN7 e voli per le regioni le cui piste chiudono. Evitate solo l'ovest su pista e la costa nord-est su strada."
+sources:
+- name: "France Diplomatie: consigli ai viaggiatori, Madagascar, sicurezza (2026, in francese)"
+  url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-securite"
+- name: "Voyagiste Madagascar: quali strade si interrompono nella stagione dei cicloni, strada per strada (2026, in inglese)"
+  url: "https://voyagiste-madagascar.com/which-madagascar-roads-flood-in-cyclone-season-2026-route-by-route-risk-guide/"
+related:
+- preparer/cyclone
+- preparer/temps-de-trajet
+- preparer/decembre-janvier
+- preparer/fevrier-mars
+- preparer/vols-interieurs
+- preparer/rn7
+"checked_on": "20 dicembre 2026"

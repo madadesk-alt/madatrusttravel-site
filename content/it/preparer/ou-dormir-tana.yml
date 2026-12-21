@@ -1,0 +1,70 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Dove dormire a Tana"
+title: "Dove dormire a Tana: quale quartiere scegliere ad Antananarivo"
+description: "Isoraka, la Città Alta, Analakely, Ivandry o vicino all'aeroporto di Ivato: quale quartiere scegliere per dormire ad Antananarivo secondo programma, budget e orario del volo."
+intro: "Tana si allarga su colline, con ingorghi a ogni ora. Per questo il quartiere dove dormite conta più che altrove: decide se potrete andare a cena a piedi, quanto ci vorrà per l'aeroporto e se la serata sarà tranquilla. Ecco i quartieri dove alloggia la maggior parte dei viaggiatori, e a chi si adatta ciascuno."
+"facts_title": "L'essenziale"
+facts:
+- label: "Primo soggiorno"
+  value: "Isoraka"
+- label: "Arrivo di notte o volo presto"
+  value: "Ivato, vicino all'aeroporto"
+- label: "Aeroporto - centro"
+  value: "16-17 km, 30-45 minuti fuori dall'ora di punta"
+- label: "La sera"
+  value: "Spostarsi in auto, anche per brevi tragitti"
+sections:
+- heading: "Isoraka, la base più pratica"
+  paragraphs:
+  - "Isoraka occupa una striscia di terreno abbastanza piana tra il lago Anosy e la salita verso la Città Alta. Ci sono molti hotel di fascia media, diverse ambasciate e i ristoranti più affidabili della città. La sera è più tranquilla e pulita della città bassa."
+  - "È la scelta giusta per una prima notte in città: cenate vicino all'hotel, salite al Rova in taxi la mattina, e l'autista vi recupera facilmente per partire verso Andasibe o Antsirabe. Faravohitra, sulla collina accanto, offre la stessa calma con belle viste."
+  photo: destinations/antananarivo
+- heading: "La Città Alta, per l'atmosfera"
+  paragraphs:
+  - "Sulla cresta più alta, intorno al Rova, la Città Alta ha i suoi vicoli, le case antiche e i panorami più belli su Tana. Ci sono soprattutto piccole guesthouse, raramente grandi hotel."
+  - "Il rovescio: scale ripide e strade strette, poco pratiche con una valigia pesante. Chiedete all'hotel se un'auto può fermarsi davanti."
+- heading: "Analakely e la città bassa, per budget ridotti"
+  paragraphs:
+  - "Analakely è il cuore commerciale, con il grande mercato, le banche e le fermate dei taxi-be. Di giorno è vivace e comodo per chi spende poco."
+  - "La sera è la zona che richiede più prudenza: i borseggiatori agiscono intorno al mercato, e si evita di camminare con il telefono o la macchina fotografica in mano. La maggior parte dei viaggiatori ci passa senza dormirci."
+- heading: "Ivandry, il quartiere residenziale"
+  paragraphs:
+  - "A nord del centro, vicino al lago Masay, Ivandry è un quartiere residenziale benestante, verde e tranquillo, apprezzato dagli espatriati. Ci sono hotel recenti, ristoranti e centri commerciali. È un po' più vicino alla strada dell'aeroporto rispetto al centro storico, ma lontano dalla città vecchia a piedi."
+- heading: "Ivato, vicino all'aeroporto"
+  paragraphs:
+  - "Se arrivate tardi la sera o partite presto la mattina, dormite a Ivato, a pochi minuti dal terminal. Molti hotel offrono la navetta. Evitate di attraversare la città di notte, e l'indomani partite per Andasibe, Antsirabe o un volo interno senza subire gli ingorghi."
+  - "Il quartiere non ha molto da vedere: è una tappa, non un soggiorno."
+- heading: "Le buone abitudini"
+  bullets:
+  - "Fate prenotare dall'hotel il transfer dall'aeroporto, con un orario preciso."
+  - "La sera spostatevi in taxi o con il vostro autista, anche per poche centinaia di metri."
+  - "Tenete margine per l'aeroporto: un tragitto di 30 minuti la mattina può richiedere più di un'ora verso le 17."
+  - "I taxi non hanno tassametro: fissate il prezzo prima di salire."
+tips:
+- kind: bonplan
+  text: "Arrivo di notte e partenza per Andasibe il giorno dopo? Dormite a Ivato: risparmiate un'ora di ingorghi e passate una notte più tranquilla."
+- kind: avoid
+  text: "Scegliere un hotel ad Analakely per il prezzo se pensate di uscire a cena. Risparmiate sulla camera e spendete in taxi."
+faq:
+- q: "Quanto ci vuole dall'aeroporto al centro?"
+  a: "Ivato è a 16-17 km dal centro. Contate 30-45 minuti fuori dall'ora di punta, e fino a un'ora e mezza nel tardo pomeriggio."
+- q: "Si può girare Tana a piedi?"
+  a: "Sì, di giorno, in centro e nella Città Alta, con buone scarpe per le scale. La sera prendete un'auto."
+sources:
+- name: "Atlas Guide: guida di Antananarivo, i quartieri (2026, in francese)"
+  url: "https://www.atlas-guide.com/fr/africa/madagascar/antananarivo"
+- name: "Voyagiste Madagascar: where to stay in Antananarivo (2026, in inglese)"
+  url: "https://voyagiste-madagascar.com/where-to-stay-antananarivo/"
+related:
+- preparer/hotels
+- preparer/aeroport-ivato
+- preparer/derniere-nuit-tana
+- preparer/se-deplacer-tana
+- destinations/antananarivo
+"checked_on": "20 dicembre 2026"

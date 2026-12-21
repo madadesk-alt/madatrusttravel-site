@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Hundertacht Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertzwölf Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -150,12 +150,18 @@ items:
 - name: "Hotels: was Sie erwartet"
   page: preparer/hotels
   text: "Warmwasser, Stromausfälle, Moskitonetz: was es in welcher Preisklasse gibt."
+- name: "Übernachten in Tana"
+  page: preparer/ou-dormir-tana
+  text: "Isoraka, Oberstadt, Ivandry oder Ivato: welches Viertel für welche Reise."
 - name: "Bei Einheimischen übernachten"
   page: preparer/chez-l-habitant
   text: "Wo und wie man bei einer Familie wohnt, und die Regeln der Höflichkeit."
 - name: "Die echten Fahrzeiten"
   page: preparer/temps-de-trajet
   text: "Wie viele Stunden zwischen den großen Etappen, und warum alles länger dauert."
+- name: "Die RN7 von Tana nach Tuléar"
+  page: preparer/rn7
+  text: "Etappen, Fahrzeiten und Zustand der RN7 im Jahr 2026."
 - name: "Pest, Dengue, Masern"
   page: preparer/peste-dengue-rougeole
   text: "Das tatsächliche Risiko für Reisende und wie man sich schützt."
@@ -171,6 +177,9 @@ items:
 - name: "Zyklon während der Reise"
   page: preparer/cyclone
   text: "Saison, Warnungen und was vor, während und nach einem Zyklon zu tun ist."
+- name: "Straßen in der Regenzeit"
+  page: preparer/routes-saison-des-pluies
+  text: "Region für Region: welche Straßen von Dezember bis April offen bleiben und welche schließen."
 - name: "Streiks, Ausfälle, Engpässe"
   page: preparer/imprevus
   text: "Demonstrationen, Stromabschaltungen und Treibstoff: reisen, wenn Unvorhergesehenes passiert."
@@ -294,6 +303,9 @@ items:
 - name: "Papiere, die man dabeihaben sollte"
   page: preparer/papiers-sur-soi
   text: "Pass, Kopien und Straßenkontrollen: was man dabeihaben sollte."
+- name: "Pass oder Karte verloren oder gestohlen"
+  page: preparer/passeport-perdu
+  text: "Die Schritte in der richtigen Reihenfolge, wenn Pass, Karte oder Handy weg sind."
 - name: "Flüge und Zeitverschiebung"
   page: preparer/vols-decalage-horaire
   text: "Flugdauer, Umstiege, Zeitverschiebung und Ankunft in Nosy Be oder Diego."

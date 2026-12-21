@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Centotto guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Centododici guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -150,12 +150,18 @@ items:
 - name: "Gli hotel, cosa aspettarsi"
   page: preparer/hotels
   text: "Acqua calda, blackout, zanzariera: cosa si trova a seconda del budget."
+- name: "Dove dormire a Tana"
+  page: preparer/ou-dormir-tana
+  text: "Isoraka, Città Alta, Ivandry o Ivato: quale quartiere per quale viaggio."
 - name: "Dormire in famiglia"
   page: preparer/chez-l-habitant
   text: "Dove e come alloggiare in una famiglia, e le regole di cortesia."
 - name: "I veri tempi di percorrenza"
   page: preparer/temps-de-trajet
   text: "Quante ore tra le grandi tappe, e perché tutto richiede più tempo."
+- name: "La RN7 da Tana a Tuléar"
+  page: preparer/rn7
+  text: "Tappe, tempi di guida e stato della RN7 nel 2026."
 - name: "Peste, dengue, morbillo"
   page: preparer/peste-dengue-rougeole
   text: "Il rischio reale per un viaggiatore, e come proteggersi."
@@ -171,6 +177,9 @@ items:
 - name: "Ciclone durante il viaggio"
   page: preparer/cyclone
   text: "Stagione, allerte e cosa fare prima, durante e dopo un ciclone."
+- name: "Le strade nella stagione delle piogge"
+  page: preparer/routes-saison-des-pluies
+  text: "Regione per regione, le strade che restano aperte e quelle che chiudono da dicembre ad aprile."
 - name: "Scioperi, blackout, penurie"
   page: preparer/imprevus
   text: "Manifestazioni, distacchi di corrente e carburante: viaggiare quando arriva l'imprevisto."
@@ -294,6 +303,9 @@ items:
 - name: "I documenti da avere con sé"
   page: preparer/papiers-sur-soi
   text: "Passaporto, copie e controlli stradali: cosa tenere con sé."
+- name: "Passaporto o carta persi o rubati"
+  page: preparer/passeport-perdu
+  text: "Le pratiche, in ordine, se perdete passaporto, carta o telefono."
 - name: "Voli e fuso orario"
   page: preparer/vols-decalage-horaire
   text: "Durata del volo, scali, fuso orario e arrivo a Nosy Be o Diego."

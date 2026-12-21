@@ -1,0 +1,71 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Pass oder Karte verloren oder gestohlen"
+title: "Pass, Bankkarte oder Handy in Madagaskar verloren oder gestohlen: was tun"
+description: "Pass verloren oder gestohlen, Bankkarte eingezogen oder gestohlen, Handy weg: die Schritte in der richtigen Reihenfolge in Madagaskar, nützliche Nummern und was Sie vor der Abreise vorbereiten sollten."
+intro: "Eine Tasche im Taxi vergessen, ein Taschendieb in Analakely, eine Hosentasche auf dem Markt geleert: Das passiert, und fast immer im ungünstigsten Moment. Die gute Nachricht: Es gibt einen festen Ablauf, und er geht viel schneller, wenn man ihn vor der Abreise vorbereitet hat. Hier, was zu tun ist, Schritt für Schritt."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Polizei und Notruf"
+  value: '117'
+- label: "Französische Botschaft"
+  value: "3, rue Jean-Jaurès, Ambatomena, Antananarivo"
+- label: "Zentrale der französischen Botschaft"
+  value: "+261 20 22 398 98"
+- label: "Vorbereiten"
+  value: "Passkopien, Nummern von Bank und Versicherung"
+sections:
+- heading: "Pass verloren oder gestohlen: die Schritte"
+  bullets:
+  - "Suchen Sie zuerst in Ruhe: Hotel, Fahrzeug, letztes Restaurant. Ihr Fahrer oder Hotel kann für Sie telefonieren."
+  - "Melden Sie Verlust oder Diebstahl bei den örtlichen Behörden, Polizei oder Gendarmerie. Lassen Sie sich eine Kopie der Anzeige geben: Ihre Botschaft wird sie verlangen."
+  - "Wenden Sie sich dann mit der Anzeige, einem Passfoto und einer Kopie des alten Passes, falls vorhanden, an Ihre Botschaft oder Ihr Konsulat."
+  - "Für die Heimreise kann die Botschaft im Notfall und unter Bedingungen ein Reisedokument nur für die Rückkehr ausstellen, oder einen vorläufigen Pass, wenn Sie über ein anderes Land reisen müssen. Die Fristen schwanken: Das Konsulat muss zuerst Ihre Identität prüfen."
+  - "Ihr madagassisches Visum verschwindet mit dem Pass. Fragen Sie Ihre Botschaft, was Sie vor dem Abreisetag bei der Einwanderungsbehörde erledigen müssen."
+- heading: "Für französische Staatsangehörige"
+  paragraphs:
+  - "Botschaft und Generalkonsulat Frankreichs liegen in der 3, rue Jean-Jaurès in Ambatomena, im Zentrum von Antananarivo. Die Zentrale der Botschaft ist unter +261 20 22 398 98 erreichbar. Die Botschaft weist darauf hin, dass Verlust wie Diebstahl zuerst bei den örtlichen Behörden gemeldet werden: Polizei, Gendarmerie oder Innenministerium."
+  - "Ein Pass, der nach der Meldung wieder auftaucht, darf nicht mehr benutzt werden: Er wird ungültig gemacht und gemeldet. Wenn Sie ihn finden, geben Sie ihn beim Konsulat ab. Reisende anderer Nationalitäten folgen dem Verfahren ihrer eigenen Botschaft, das oft ähnlich ist; Deutschland hat in Antananarivo eine Botschaft."
+- heading: "Bankkarte verloren, gestohlen oder eingezogen"
+  paragraphs:
+  - "Lassen Sie die Karte sofort sperren, über die App Ihrer Bank oder deren Notrufnummer. Notieren Sie diese Nummer vor der Abreise: Ohne Handy und Internet finden Sie sie nicht."
+  - "Ein Geldautomat, der eine Karte einzieht, gibt sie fast nie am selben Tag zurück. Sperren Sie sie trotzdem, und reisen Sie mit zwei Karten, getrennt aufbewahrt. Das ist der beste Schutz gegen so einen Tag."
+- heading: "Handy gestohlen"
+  paragraphs:
+  - "Sperren Sie die SIM-Karte beim Anbieter und löschen Sie das Handy, wenn möglich, aus der Ferne. Ändern Sie die Passwörter für E-Mail und Bank von einem anderen Gerät aus. Wenn Ihr Handy Zahlungen bestätigt, informieren Sie auch die Bank."
+  - "Für die Versicherung lassen Sie sich von der Polizei eine Diebstahlsanzeige geben: Die meisten Verträge verlangen sie."
+- heading: "Vor der Abreise vorbereiten"
+  bullets:
+  - "Eine Farbkopie von Pass und Visum, getrennt aufbewahrt, und eine Kopie an Ihre eigene E-Mail-Adresse."
+  - "Die Notfallnummern Ihrer Bank, Versicherung und Botschaft, auf Papier notiert."
+  - "Zwei Bankkarten in zwei verschiedenen Taschen und etwas Bargeld als Reserve."
+  - "Die Registrierung im Reisedienst Ihres Außenministeriums, etwa der Krisenvorsorgeliste Elefand für Deutsche, damit die Botschaft Sie erreichen kann."
+tips:
+- kind: bonplan
+  text: "Lassen Sie in der Stadt den Pass im Hotelsafe und nehmen Sie eine Kopie mit. Unterwegs tragen Sie das Original bei sich, in einer geschlossenen Hülle."
+- kind: avoid
+  text: "Pass, Karten und Handy in derselben Tasche tragen. Ein einziger Diebstahl, und alles ist auf einmal weg."
+faq:
+- q: "Welche Nummer wähle ich im Notfall?"
+  a: "Die 117 für Polizei und Rettung. Halten Sie auch die Notrufnummer Ihrer Reiseversicherung und die Ihrer Botschaft bereit."
+- q: "Wie lange dauert ein Ersatzdokument?"
+  a: "Das hängt von der Botschaft und Ihrem Fall ab. Melden Sie sich so früh wie möglich, und informieren Sie auch Ihre Fluggesellschaft, wenn die Abreise naht."
+sources:
+- name: "France Diplomatie: Diebstahl oder Verlust von Dokumenten im Ausland (aktualisiert 2026, auf Französisch)"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/assistance-et-securite/vol-ou-perte-de-documents-a-l-etranger"
+- name: "Französische Botschaft in Madagaskar: im Notfall (auf Französisch)"
+  url: "https://mg.diplomatie.gouv.fr/en-cas-durgence-et-de-difficulte"
+- name: "France Diplomatie: Frankreich und Madagaskar, Kontaktdaten der Botschaft (2026, auf Französisch)"
+  url: "https://www.diplomatie.gouv.fr/en/information-by-country/madagascar/france-and-madagascar"
+related:
+- preparer/papiers-sur-soi
+- preparer/arnaques
+- preparer/securite
+- preparer/argent
+- preparer/assurance-voyage
+"checked_on": "20. Dezember 2026"

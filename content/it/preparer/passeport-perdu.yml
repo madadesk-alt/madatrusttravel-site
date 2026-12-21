@@ -1,0 +1,71 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Passaporto o carta persi o rubati"
+title: "Passaporto, carta o telefono persi o rubati in Madagascar: cosa fare"
+description: "Passaporto perso o rubato, carta bancaria trattenuta o rubata, telefono sparito: le pratiche da fare in ordine in Madagascar, i numeri utili e cosa preparare prima di partire."
+intro: "Una borsa dimenticata in taxi, un borseggiatore ad Analakely, una tasca svuotata al mercato: succede, e quasi sempre nel momento peggiore. La buona notizia è che esiste una procedura, e va molto più veloce se l'avete preparata prima di partire. Ecco cosa fare, nell'ordine."
+"facts_title": "L'essenziale"
+facts:
+- label: "Polizia e soccorsi"
+  value: '117'
+- label: "Ambasciata di Francia"
+  value: "3, rue Jean-Jaurès, Ambatomena, Antananarivo"
+- label: "Centralino dell'ambasciata francese"
+  value: "+261 20 22 398 98"
+- label: "Da preparare"
+  value: "Copie del passaporto, numeri della banca e dell'assicurazione"
+sections:
+- heading: "Passaporto perso o rubato: le tappe"
+  bullets:
+  - "Cercate prima con calma: hotel, veicolo, ultimo ristorante. L'autista o l'hotel possono telefonare per voi."
+  - "Denunciate la perdita o il furto alle autorità locali, commissariato o gendarmeria. Chiedete una copia della denuncia: l'ambasciata ve la chiederà."
+  - "Contattate poi la vostra ambasciata o il consolato con la denuncia, una foto tessera e una copia del vecchio passaporto se l'avete."
+  - "Per rientrare, l'ambasciata può rilasciare, in urgenza e a certe condizioni, un documento valido solo per il ritorno, oppure un passaporto temporaneo se dovete passare da un altro Paese. I tempi variano: il consolato deve prima verificare la vostra identità."
+  - "Il visto malgascio sparisce con il passaporto. Chiedete alla vostra ambasciata quale pratica fare con l'immigrazione prima del giorno di partenza."
+- heading: "Per i cittadini francesi"
+  paragraphs:
+  - "L'ambasciata e il consolato generale di Francia si trovano al 3, rue Jean-Jaurès, ad Ambatomena, nel centro di Antananarivo. Il centralino dell'ambasciata è il +261 20 22 398 98. L'ambasciata ricorda che sia la perdita sia il furto si denunciano prima alle autorità locali: commissariato, gendarmeria o ministero dell'Interno."
+  - "Un passaporto ritrovato dopo la denuncia non va più usato: viene annullato e segnalato. Se lo ritrovate, riportatelo al consolato. I viaggiatori di altre nazionalità seguono la procedura della propria ambasciata, spesso simile."
+- heading: "Carta bancaria persa, rubata o trattenuta"
+  paragraphs:
+  - "Bloccatela subito, dall'app della banca o dal suo numero d'emergenza. Annotate quel numero prima di partire: senza telefono né internet non lo troverete."
+  - "Un bancomat che trattiene la carta quasi mai la restituisce in giornata. Bloccatela comunque, e viaggiate con due carte tenute separate. È la migliore protezione contro una giornata così."
+- heading: "Telefono rubato"
+  paragraphs:
+  - "Bloccate la SIM presso l'operatore e, se possibile, cancellate il telefono a distanza. Cambiate le password della posta e della banca da un altro dispositivo. Se il telefono serve a confermare i pagamenti, avvisate anche la banca."
+  - "Per l'assicurazione chiedete alla polizia una denuncia di furto: la maggior parte delle polizze la richiede."
+- heading: "Cosa preparare prima di partire"
+  bullets:
+  - "Una fotocopia a colori del passaporto e del visto, tenuta a parte, e una copia inviata alla vostra email."
+  - "I numeri d'emergenza della banca, dell'assicurazione e dell'ambasciata, scritti su carta."
+  - "Due carte bancarie, in due borse diverse, e un po' di contanti di riserva."
+  - "La registrazione sul servizio per viaggiatori del vostro ministero degli Esteri (Dove siamo nel mondo per gli italiani), così l'ambasciata può contattarvi."
+tips:
+- kind: bonplan
+  text: "In città lasciate il passaporto nella cassaforte dell'hotel e uscite con una copia. In viaggio tenete l'originale con voi, in una custodia chiusa."
+- kind: avoid
+  text: "Tenere passaporto, carte e telefono nella stessa borsa. Un solo furto e sparisce tutto insieme."
+faq:
+- q: "Che numero chiamare in emergenza?"
+  a: "Il 117 per polizia e soccorsi. Tenete anche il numero di assistenza dell'assicurazione e quello della vostra ambasciata."
+- q: "Quanto ci vuole per un documento di rientro?"
+  a: "Dipende dall'ambasciata e dal vostro caso. Avvisatela il prima possibile, e avvisate anche la compagnia aerea se la partenza è vicina."
+sources:
+- name: "France Diplomatie: furto o perdita di documenti all'estero (aggiornato 2026, in francese)"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/assistance-et-securite/vol-ou-perte-de-documents-a-l-etranger"
+- name: "Ambasciata di Francia in Madagascar: in caso di emergenza (in francese)"
+  url: "https://mg.diplomatie.gouv.fr/en-cas-durgence-et-de-difficulte"
+- name: "France Diplomatie: Francia e Madagascar, recapiti dell'ambasciata (2026, in francese)"
+  url: "https://www.diplomatie.gouv.fr/en/information-by-country/madagascar/france-and-madagascar"
+related:
+- preparer/papiers-sur-soi
+- preparer/arnaques
+- preparer/securite
+- preparer/argent
+- preparer/assurance-voyage
+"checked_on": "20 dicembre 2026"
