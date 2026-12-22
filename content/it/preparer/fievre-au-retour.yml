@@ -1,0 +1,71 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Febbre al ritorno dal Madagascar"
+title: "Ho la febbre dopo il ritorno dal Madagascar: cosa devo fare?"
+description: "Febbre, brividi o forte stanchezza nelle settimane dopo un viaggio in Madagascar: perché pensare alla malaria, quando andare dal medico, cosa dirgli e per quanto tempo restare attenti."
+intro: "Ho la febbre dopo il ritorno dal Madagascar: cosa devo fare? Andate dal medico il giorno stesso e ditegli da dove tornate. La malaria è presente in tutta l'isola, e i primi sintomi sembrano un'influenza o la stanchezza del viaggio. Si cura bene se presa in tempo."
+"facts_title": "L'essenziale"
+facts:
+- label: "Primo riflesso"
+  value: "Andare dal medico in fretta, senza aspettare che passi"
+- label: "Cosa dire al medico"
+  value: "«Torno dal Madagascar», con le date"
+- label: "Quanto sorvegliare"
+  value: "Soprattutto i 3 mesi dopo il ritorno, a volte di più"
+- label: "Primo esame"
+  value: "Esame del sangue per la malaria"
+sections:
+- heading: "Perché si pensa prima alla malaria"
+  paragraphs:
+  - "In Madagascar la malaria c'è in tutte le regioni, con un rischio più alto sulle coste. L'Istituto Pasteur lo ricorda: ogni febbre al ritorno da una zona tropicale va considerata una possibile malaria fino a prova contraria. I primi sintomi sono banali: febbre, brividi, mal di testa, dolori muscolari, a volte nausea o diarrea. Pensate a un'influenza, prendete del paracetamolo, e intanto passano le ore."
+  - "Una profilassi presa durante il viaggio riduce il rischio ma non lo annulla. Se l'avete presa, dite al medico il nome del farmaco, ma non usatela come motivo per aspettare."
+- heading: "Quando consultare, e dove"
+  paragraphs:
+  - "Il giorno stesso. Se il vostro medico non può ricevervi, andate al pronto soccorso o chiamate il 112. Anche gli ambulatori di medicina dei viaggi e delle malattie tropicali visitano chi ha la febbre al ritorno."
+  - "Il primo esame è un prelievo di sangue per cercare la malaria. Se il risultato è negativo ma la febbre continua, il medico può ripeterlo qualche ora dopo: un solo test non sempre basta."
+  bullets:
+  - "Il paese e le date esatte del soggiorno"
+  - "Le regioni attraversate, costa o Altopiani"
+  - "La profilassi presa, e se l'avete completata"
+  - "Punture di zanzara, bagni in acqua dolce, morsi di animali"
+- heading: "Per quanto tempo restare attenti"
+  paragraphs:
+  - "La maggior parte delle malarie dopo un viaggio compare entro 3 mesi. Alcune forme possono comparire più tardi, a volte mesi dopo. Mantenete il riflesso a lungo: se la febbre arriva a febbraio dopo un viaggio finito a novembre, parlate comunque del Madagascar al medico."
+  - "Continuate anche la profilassi dopo il ritorno per tutto il tempo prescritto."
+- heading: "Le altre cause possibili"
+  paragraphs:
+  - "La malaria non è l'unica possibilità. Anche la dengue, la febbre tifoide o un'infezione intestinale possono dare febbre al ritorno. Altri segnali richiedono una visita anche senza febbre: una diarrea che non passa, un'eruzione sulla pelle, una stanchezza insolita. Il medico farà la selezione con gli esami adatti."
+- heading: "I segnali d'urgenza"
+  paragraphs:
+  - "Chiamate subito i soccorsi se la persona diventa confusa, molto sonnolenta, respira a fatica, ha convulsioni, smette di bere o ha la pelle o gli occhi gialli. Se un bambino ha la febbre al ritorno, consultate ancora più in fretta."
+tips:
+- kind: bonplan
+  text: "Prima di rientrare, annotate nel telefono la data del ritorno e il nome della profilassi. Il giorno in cui servirà dal medico, avrete tutto a portata di mano."
+- kind: avoid
+  text: "Aspettare tre giorni con il paracetamolo pensando che sia la stanchezza del volo. La malaria può peggiorare in fretta."
+faq:
+- q: "Ho la febbre dopo il ritorno dal Madagascar: cosa devo fare?"
+  a: "Andate dal medico il giorno stesso e ditegli che tornate dal Madagascar. Prescriverà un esame del sangue per cercare la malaria. Se nessuno può visitarvi, andate al pronto soccorso."
+- q: "Ho preso la profilassi: posso avere comunque la malaria?"
+  a: "Sì. La profilassi riduce molto il rischio ma non lo elimina, soprattutto se avete saltato qualche dose o l'avete interrotta troppo presto. Una febbre al ritorno va controllata in ogni caso."
+- q: "Per quanto tempo dopo il ritorno bisogna stare attenti?"
+  a: "Soprattutto nei 3 mesi successivi, ma alcune forme compaiono più tardi. Se avete la febbre mesi dopo, parlate comunque del viaggio."
+sources:
+- name: "Istituto Pasteur: consigli di salute per chi viaggia, prima, durante e dopo il soggiorno"
+  url: "https://www.pasteur.fr/fr/centre-medical/vaccination/recommandations-generales"
+- name: "Vidal: bisogna andare dal medico dopo un viaggio?"
+  url: "https://www.vidal.fr/sante/voyage/retour-voyage/medecin-apres-voyage.html"
+- name: "La Revue du Praticien: febbre al ritorno nel bambino viaggiatore"
+  url: "https://www.larevuedupraticien.fr/article/fievre-au-retour-chez-lenfant-voyageur"
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/peste-dengue-rougeole
+- preparer/insectes
+- preparer/assurance-voyage
+"checked_on": "22 dicembre 2026"

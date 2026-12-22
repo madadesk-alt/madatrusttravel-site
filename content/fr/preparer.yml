@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent dix-huit guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent vingt guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -18,6 +18,9 @@ items:
 - name: Santé et paludisme
   page: preparer/sante
   text: 'Vaccins, paludisme, eau, soins sur place et assurance : ce qu''il faut prévoir.'
+- name: "Fièvre au retour de Madagascar"
+  page: preparer/fievre-au-retour
+  text: "Pourquoi penser au paludisme, quand consulter et quoi dire au médecin."
 - name: "Soleil et chaleur à Madagascar"
   page: preparer/soleil-chaleur
   text: "Où le soleil frappe le plus, comment s'en protéger, les signes du coup de chaleur."
@@ -69,6 +72,9 @@ items:
 - name: Argent et change
   page: preparer/argent
   text: L'ariary, où changer, les distributeurs, la carte bancaire et les espèces à prévoir.
+- name: "Quelle carte bancaire emporter"
+  page: preparer/carte-bancaire
+  text: "Visa ou Mastercard, Revolut ou Wise, frais et plafonds des distributeurs."
 - name: "Recevoir de l'argent en urgence"
   page: preparer/argent-urgence
   text: "Western Union, MoneyGram, mobile money : recevoir de l'argent en quelques heures."

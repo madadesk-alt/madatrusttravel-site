@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ciento dieciocho guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Ciento veinte guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -18,6 +18,9 @@ items:
 - name: Salud y malaria
   page: preparer/sante
   text: 'Vacunas, malaria, agua, atención médica y seguro: qué prever.'
+- name: "Fiebre al volver de Madagascar"
+  page: preparer/fievre-au-retour
+  text: "Por qué pensar en la malaria, cuándo consultar y qué decir al médico."
 - name: "Sol y calor en Madagascar"
   page: preparer/soleil-chaleur
   text: "Dónde pega más el sol, cómo protegerse, señales del golpe de calor."
@@ -69,6 +72,9 @@ items:
 - name: Dinero y cambio
   page: preparer/argent
   text: El ariary, dónde cambiar, cajeros, tarjetas y cuánto efectivo llevar.
+- name: "Qué tarjeta bancaria llevar"
+  page: preparer/carte-bancaire
+  text: "Visa o Mastercard, Revolut o Wise, comisiones y límites de los cajeros."
 - name: "Recibir dinero urgente"
   page: preparer/argent-urgence
   text: "Western Union, MoneyGram, dinero móvil: efectivo en pocas horas."

@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Centodiciotto guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Centoventi guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -18,6 +18,9 @@ items:
 - name: Salute e malaria
   page: preparer/sante
   text: 'Vaccini, malaria, acqua, cure sul posto e assicurazione: cosa prevedere.'
+- name: "Febbre al ritorno dal Madagascar"
+  page: preparer/fievre-au-retour
+  text: "Perché pensare alla malaria, quando consultare e cosa dire al medico."
 - name: "Sole e caldo in Madagascar"
   page: preparer/soleil-chaleur
   text: "Dove il sole picchia di più, come proteggersi, i segni del colpo di calore."
@@ -69,6 +72,9 @@ items:
 - name: Denaro e cambio
   page: preparer/argent
   text: L'ariary, dove cambiare, bancomat, carte e quanti contanti portare.
+- name: "Quale carta portare"
+  page: preparer/carte-bancaire
+  text: "Visa o Mastercard, Revolut o Wise, commissioni e limiti degli sportelli."
 - name: "Ricevere denaro in emergenza"
   page: preparer/argent-urgence
   text: "Western Union, MoneyGram, mobile money: contanti in poche ore."

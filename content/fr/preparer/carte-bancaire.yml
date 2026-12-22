@@ -1,0 +1,67 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Quelle carte bancaire emporter"
+title: "Revolut, Wise ou carte classique : quelle carte bancaire emporter à Madagascar ?"
+description: "Revolut, Wise, carte de votre banque, Visa ou Mastercard : quelles cartes fonctionnent dans les distributeurs malgaches, quels frais prévoir, et pourquoi il vaut mieux partir avec deux cartes."
+intro: "Revolut, Wise ou carte classique : quelle carte bancaire emporter à Madagascar ? Les trois marchent, à une condition : que ce soit une Visa, ou au moins que vous ayez aussi une Visa dans le portefeuille. Les distributeurs malgaches acceptent tous la Visa, beaucoup moins la Mastercard. Restent les frais, les plafonds et le distributeur qui refuse votre carte un jour ou l'autre."
+"facts_title": "L'essentiel"
+facts:
+- label: "Réseau le plus sûr"
+  value: "Visa"
+- label: "Retrait type"
+  value: "Souvent 400 000 Ar maximum par opération"
+- label: "Frais du distributeur"
+  value: "Souvent autour de 10 000 Ar par retrait, selon la banque"
+- label: "Conseil"
+  value: "Deux cartes, de deux banques, rangées séparément"
+sections:
+- heading: "Visa d'abord, Mastercard en secours"
+  paragraphs:
+  - "Les distributeurs des banques malgaches prennent la Visa presque partout. La Mastercard passe dans certains, pas dans d'autres : des voyageurs racontent par exemple des refus à la BNI et des retraits sans souci à la BFV-Société Générale. Le plus simple est d'avoir une carte de chaque réseau. Si l'une est refusée, l'autre passe souvent."
+  - "Pour payer par carte, ne comptez pas trop dessus. Les grands hôtels, quelques supermarchés et des agences de Tana l'acceptent. Partout ailleurs, on paie en ariary, en espèces ou par mobile money."
+- heading: "Revolut et Wise sur place"
+  paragraphs:
+  - "Les cartes Revolut et Wise fonctionnent dans les distributeurs malgaches, comme une carte classique du même réseau. Leur intérêt est le taux de change, souvent plus proche du taux réel que celui d'une banque traditionnelle. En revanche, chaque formule n'offre qu'un montant de retraits gratuits par mois : au-delà, des frais s'appliquent. Revolut ajoute aussi une majoration sur le change le week-end, selon votre formule. Regardez votre grille avant de partir."
+  - "Ces frais de la carte s'ajoutent à ceux du distributeur malgache, que Revolut ou Wise ne peuvent pas supprimer. Certains distributeurs ne prennent rien, mais la plupart des banques facturent autour de 10 000 Ar par retrait aux cartes étrangères."
+- heading: "Payer en ariary, toujours"
+  paragraphs:
+  - "Au distributeur ou au terminal de paiement, on vous propose parfois de payer « dans votre devise », en euros par exemple. Refusez et choisissez l'ariary. Sinon, c'est la banque malgache qui fixe le taux de change, et il est presque toujours moins bon que celui de votre carte."
+- heading: "Plafonds : retirer moins souvent, mais plus"
+  paragraphs:
+  - "Un retrait se limite souvent à 400 000 Ar par opération, parfois moins. Comme les frais du distributeur se paient à chaque opération, mieux vaut faire quelques gros retraits que beaucoup de petits, dans la limite de ce que vous êtes prêt à transporter. Vérifiez aussi votre plafond hebdomadaire à l'étranger auprès de votre banque avant de partir, surtout si vous réglez une partie du circuit sur place."
+  bullets:
+  - "Une carte Visa, plus une Mastercard ou une deuxième Visa d'une autre banque"
+  - "Le numéro pour faire opposition, noté hors du téléphone"
+  - "Des euros en espèces en réserve, en billets récents"
+  - "L'application de la carte installée et testée avant le départ"
+tips:
+- kind: bonplan
+  text: "Retirez à Tana ou dans une grande ville avant de partir en brousse. Dans les petites villes, le seul distributeur peut être en panne ou vide pendant plusieurs jours."
+- kind: avoid
+  text: "Partir avec une seule carte, même une Revolut ou une Wise. Si elle est bloquée après un paiement jugé suspect, il ne vous reste que vos espèces."
+faq:
+- q: "Revolut, Wise ou carte classique : quelle carte bancaire emporter à Madagascar ?"
+  a: "Une Visa avant tout, quelle que soit la banque. Revolut et Wise sont intéressantes pour le taux de change, à condition de rester dans les retraits gratuits de votre formule. Emportez une deuxième carte d'une autre banque en secours."
+- q: "Ma Mastercard marchera-t-elle à Madagascar ?"
+  a: "Dans certains distributeurs, oui, mais pas partout. Elle fait une bonne carte de secours, rarement une bonne carte principale."
+- q: "Faut-il choisir l'euro ou l'ariary au distributeur ?"
+  a: "L'ariary. Si vous acceptez la conversion en euros proposée par le distributeur, c'est la banque locale qui applique son taux, en général moins favorable."
+sources:
+- name: "ATM Fee Saver : espèces et distributeurs à Madagascar, cartes acceptées et plafonds"
+  url: "https://explore.atmfeesaver.com/blog/cash-and-atms-in-madagascar/"
+- name: "Wise : moyens de paiement à Madagascar"
+  url: "https://wise.com/gb/hub/payment-methods/madagascar"
+- name: "Lonely Planet : argent et devises à Madagascar"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/argent/devise"
+related:
+- preparer/argent
+- preparer/argent-urgence
+- preparer/mobile-money
+- preparer/budget
+- preparer/ariary-franc-malgache
+"checked_on": "22 décembre 2026"

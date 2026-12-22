@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Hundertachtzehn Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertzwanzig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -18,6 +18,9 @@ items:
 - name: Gesundheit und Malaria
   page: preparer/sante
   text: 'Impfungen, Malaria, Wasser, ärztliche Versorgung und Versicherung: was Sie einplanen.'
+- name: "Fieber nach der Rückkehr aus Madagaskar"
+  page: preparer/fievre-au-retour
+  text: "Warum man an Malaria denkt, wann zum Arzt und was Sie sagen sollten."
 - name: "Sonne und Hitze in Madagaskar"
   page: preparer/soleil-chaleur
   text: "Wo die Sonne am stärksten ist, wie man sich schützt, Zeichen des Hitzschlags."
@@ -69,6 +72,9 @@ items:
 - name: Geld und Umtausch
   page: preparer/argent
   text: Der Ariary, wo Sie tauschen, Geldautomaten, Karten und wie viel Bargeld nötig ist.
+- name: "Welche Bankkarte mitnehmen"
+  page: preparer/carte-bancaire
+  text: "Visa oder Mastercard, Revolut oder Wise, Automatengebühren und Limits."
 - name: "Geld im Notfall erhalten"
   page: preparer/argent-urgence
   text: "Western Union, MoneyGram, Mobile Money: Bargeld in wenigen Stunden."

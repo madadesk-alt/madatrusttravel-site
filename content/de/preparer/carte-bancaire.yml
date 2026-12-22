@@ -1,0 +1,67 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Welche Bankkarte mitnehmen"
+title: "Revolut, Wise oder Karte der Hausbank: Welche Bankkarte nach Madagaskar mitnehmen?"
+description: "Revolut, Wise, die Karte Ihrer Bank, Visa oder Mastercard: welche Karten an madagassischen Geldautomaten funktionieren, mit welchen Gebühren Sie rechnen müssen und warum Sie zwei Karten mitnehmen sollten."
+intro: "Revolut, Wise oder Karte der Hausbank: Welche Bankkarte nach Madagaskar mitnehmen? Alle drei funktionieren, unter einer Bedingung: Es sollte eine Visa sein, oder Sie haben zumindest auch eine Visa dabei. Madagassische Geldautomaten nehmen alle Visa, deutlich weniger Mastercard. Bleiben die Gebühren, die Limits und der Tag, an dem ein Automat Ihre Karte ablehnt."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Sicherstes Netz"
+  value: "Visa"
+- label: "Typische Abhebung"
+  value: "Oft höchstens 400 000 Ar pro Vorgang"
+- label: "Automatengebühr"
+  value: "Oft rund 10 000 Ar pro Abhebung, je nach Bank"
+- label: "Tipp"
+  value: "Zwei Karten von zwei Banken, getrennt aufbewahrt"
+sections:
+- heading: "Erst Visa, Mastercard als Reserve"
+  paragraphs:
+  - "Die Automaten madagassischer Banken nehmen Visa fast überall. Mastercard klappt an manchen, an anderen nicht: Reisende berichten etwa von Ablehnungen bei der BNI und problemlosen Abhebungen bei der BFV-Société Générale. Am einfachsten haben Sie eine Karte pro Netz. Wird eine abgelehnt, klappt die andere oft."
+  - "Auf Kartenzahlung sollten Sie nicht zu sehr setzen. Große Hotels, einige Supermärkte und manche Agenturen in Tana nehmen Karten. Sonst zahlen Sie in Ariary, bar oder per Mobile Money."
+- heading: "Revolut und Wise vor Ort"
+  paragraphs:
+  - "Revolut- und Wise-Karten funktionieren an madagassischen Automaten wie jede Karte desselben Netzes. Ihr Vorteil ist der Wechselkurs, meist näher am echten Kurs als bei einer klassischen Bank. Dafür enthält jedes Modell nur einen bestimmten Betrag an kostenlosen Abhebungen pro Monat; darüber fallen Gebühren an. Revolut berechnet am Wochenende zudem einen Aufschlag auf den Umtausch, je nach Modell. Prüfen Sie Ihr Preisverzeichnis vor der Abreise."
+  - "Diese Kartengebühren kommen zur Gebühr des madagassischen Automaten hinzu, die Revolut oder Wise nicht streichen können. Manche Automaten verlangen nichts, die meisten Banken berechnen ausländischen Karten aber rund 10 000 Ar pro Abhebung."
+- heading: "Immer in Ariary zahlen"
+  paragraphs:
+  - "Am Automaten oder Terminal wird manchmal angeboten, „in Ihrer Währung“ zu zahlen, etwa in Euro. Lehnen Sie ab und wählen Sie Ariary. Sonst legt die madagassische Bank den Kurs fest, und der ist fast immer schlechter als der Ihrer Karte."
+- heading: "Limits: seltener, aber mehr abheben"
+  paragraphs:
+  - "Eine Abhebung ist oft auf 400 000 Ar pro Vorgang begrenzt, manchmal weniger. Da die Automatengebühr pro Vorgang anfällt, sind wenige große Abhebungen besser als viele kleine, im Rahmen dessen, was Sie bei sich tragen möchten. Prüfen Sie vor der Reise auch Ihr Wochenlimit im Ausland bei Ihrer Bank, besonders wenn Sie einen Teil der Reise vor Ort bezahlen."
+  bullets:
+  - "Eine Visa-Karte, dazu eine Mastercard oder eine zweite Visa einer anderen Bank"
+  - "Die Sperrnummer, außerhalb des Handys notiert"
+  - "Etwas Euro in bar als Reserve, in neueren Scheinen"
+  - "Die App der Karte installiert und vor der Abreise getestet"
+tips:
+- kind: bonplan
+  text: "Heben Sie in Tana oder einer größeren Stadt ab, bevor Sie aufs Land fahren. In kleinen Orten kann der einzige Automat tagelang defekt oder leer sein."
+- kind: avoid
+  text: "Mit nur einer Karte reisen, auch wenn es eine Revolut oder Wise ist. Wird sie nach einer verdächtig wirkenden Zahlung gesperrt, bleibt Ihnen nur Ihr Bargeld."
+faq:
+- q: "Revolut, Wise oder Karte der Hausbank: Welche Bankkarte nach Madagaskar mitnehmen?"
+  a: "Vor allem eine Visa, egal von welcher Bank. Revolut und Wise lohnen sich wegen des Kurses, solange Sie im kostenlosen Abhebungsrahmen Ihres Modells bleiben. Nehmen Sie eine zweite Karte einer anderen Bank als Reserve mit."
+- q: "Funktioniert meine Mastercard in Madagaskar?"
+  a: "An manchen Automaten ja, aber nicht überall. Sie taugt gut als Reservekarte, selten als Hauptkarte."
+- q: "Euro oder Ariary am Automaten?"
+  a: "Ariary. Nehmen Sie die vom Automaten angebotene Umrechnung an, gilt der Kurs der örtlichen Bank, meist ein ungünstigerer."
+sources:
+- name: "ATM Fee Saver: Bargeld und Geldautomaten in Madagaskar, akzeptierte Karten und Limits"
+  url: "https://explore.atmfeesaver.com/blog/cash-and-atms-in-madagascar/"
+- name: "Wise: Zahlungsmittel in Madagaskar"
+  url: "https://wise.com/gb/hub/payment-methods/madagascar"
+- name: "Lonely Planet: Geld und Währung in Madagaskar"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/argent/devise"
+related:
+- preparer/argent
+- preparer/argent-urgence
+- preparer/mobile-money
+- preparer/budget
+- preparer/ariary-franc-malgache
+"checked_on": "22. Dezember 2026"

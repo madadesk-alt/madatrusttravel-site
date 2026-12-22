@@ -1,0 +1,67 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Quale carta portare"
+title: "Revolut, Wise o carta della vostra banca: quale carta portare in Madagascar?"
+description: "Revolut, Wise, carta della vostra banca, Visa o Mastercard: quali carte funzionano negli sportelli malgasci, quali costi aspettarsi e perché conviene partire con due carte."
+intro: "Revolut, Wise o carta della vostra banca: quale carta portare in Madagascar? Funzionano tutte e tre, a una condizione: che sia una Visa, o almeno che abbiate anche una Visa nel portafoglio. Gli sportelli malgasci accettano tutti la Visa, molti meno la Mastercard. Restano le commissioni, i limiti e il giorno in cui uno sportello rifiuta la carta."
+"facts_title": "L'essenziale"
+facts:
+- label: "Circuito più sicuro"
+  value: "Visa"
+- label: "Prelievo tipico"
+  value: "Spesso 400 000 Ar al massimo per operazione"
+- label: "Commissione dello sportello"
+  value: "Spesso circa 10 000 Ar a prelievo, secondo la banca"
+- label: "Consiglio"
+  value: "Due carte, di due banche, tenute separate"
+sections:
+- heading: "Prima la Visa, la Mastercard di riserva"
+  paragraphs:
+  - "Gli sportelli delle banche malgasce accettano la Visa quasi ovunque. La Mastercard passa in alcuni e non in altri: alcuni viaggiatori raccontano rifiuti alla BNI e prelievi senza problemi alla BFV-Société Générale. La soluzione più semplice è avere una carta per circuito. Se una viene rifiutata, l'altra spesso passa."
+  - "Non contate troppo sul pagamento con carta. La accettano i grandi hotel, qualche supermercato e alcune agenzie di Tana. Altrove si paga in ariary, in contanti o con il mobile money."
+- heading: "Revolut e Wise sul posto"
+  paragraphs:
+  - "Le carte Revolut e Wise funzionano negli sportelli malgasci come qualsiasi carta dello stesso circuito. Il loro vantaggio è il cambio, di solito più vicino al tasso reale di quello di una banca tradizionale. In compenso, ogni piano include solo un importo di prelievi gratuiti al mese; oltre, si pagano commissioni. Revolut aggiunge anche una maggiorazione sul cambio nel fine settimana, secondo il piano. Guardate le vostre tariffe prima di partire."
+  - "Queste commissioni della carta si sommano a quella dello sportello malgascio, che Revolut o Wise non possono togliere. Alcuni sportelli non chiedono nulla, ma la maggior parte delle banche applica circa 10 000 Ar a prelievo alle carte straniere."
+- heading: "Pagare sempre in ariary"
+  paragraphs:
+  - "Allo sportello o al terminale vi propongono a volte di pagare «nella vostra valuta», in euro per esempio. Rifiutate e scegliete l'ariary. Altrimenti è la banca malgascia a fissare il cambio, e quasi sempre è peggiore di quello della vostra carta."
+- heading: "Limiti: prelevare meno spesso, ma di più"
+  paragraphs:
+  - "Un prelievo è spesso limitato a 400 000 Ar per operazione, a volte meno. Dato che la commissione dello sportello si paga a ogni operazione, conviene fare pochi prelievi grossi invece di tanti piccoli, nei limiti di quanto siete disposti a portare con voi. Controllate anche con la banca il limite settimanale all'estero prima di partire, soprattutto se pagate una parte del viaggio sul posto."
+  bullets:
+  - "Una carta Visa, più una Mastercard o una seconda Visa di un'altra banca"
+  - "Il numero per bloccare la carta, annotato fuori dal telefono"
+  - "Qualche euro in contanti di riserva, in banconote recenti"
+  - "L'app della carta installata e provata prima di partire"
+tips:
+- kind: bonplan
+  text: "Prelevate a Tana o in una grande città prima di partire per la brousse. Nei piccoli centri, l'unico sportello può restare guasto o vuoto per giorni."
+- kind: avoid
+  text: "Partire con una sola carta, anche se Revolut o Wise. Se ve la bloccano dopo un pagamento giudicato sospetto, vi restano solo i contanti."
+faq:
+- q: "Revolut, Wise o carta della vostra banca: quale carta portare in Madagascar?"
+  a: "Prima di tutto una Visa, di qualunque banca. Revolut e Wise convengono per il cambio, se restate nei prelievi gratuiti del vostro piano. Portate una seconda carta di un'altra banca di riserva."
+- q: "La mia Mastercard funzionerà in Madagascar?"
+  a: "In alcuni sportelli sì, ma non ovunque. È una buona carta di riserva, raramente una buona carta principale."
+- q: "Allo sportello scelgo l'euro o l'ariary?"
+  a: "L'ariary. Se accettate la conversione proposta dallo sportello, la banca locale applica il suo cambio, di solito meno favorevole."
+sources:
+- name: "ATM Fee Saver: contanti e sportelli in Madagascar, carte accettate e limiti"
+  url: "https://explore.atmfeesaver.com/blog/cash-and-atms-in-madagascar/"
+- name: "Wise: metodi di pagamento in Madagascar"
+  url: "https://wise.com/gb/hub/payment-methods/madagascar"
+- name: "Lonely Planet: denaro e valuta in Madagascar"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/argent/devise"
+related:
+- preparer/argent
+- preparer/argent-urgence
+- preparer/mobile-money
+- preparer/budget
+- preparer/ariary-franc-malgache
+"checked_on": "22 dicembre 2026"
