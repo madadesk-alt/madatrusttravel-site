@@ -1,0 +1,67 @@
+template: article
+kicker: "旅の準備"
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅の準備"
+  page: preparer
+name: "持っていくべきカード"
+title: "Revolut、Wise、それとも普通のカード？マダガスカルに持っていくべきカードは"
+description: "Revolut、Wise、銀行のカード、VisaかMastercardか。マダガスカルのATMで使えるカード、かかる手数料、カードを2枚持っていくべき理由をまとめました。"
+intro: "Revolut、Wise、それとも普通のカード？マダガスカルに持っていくべきカードは、どれでも使えます。ただし条件が一つあります。Visaであること、少なくともVisaを1枚は持っていることです。マダガスカルのATMはすべてVisaに対応していますが、Mastercardが使えるところはずっと少なくなります。あとは手数料、引き出し上限、そしてATMにカードを断られる日への備えです。"
+"facts_title": "基本情報"
+facts:
+- label: "最も確実なブランド"
+  value: "Visa"
+- label: "1回の引き出し"
+  value: "上限40万アリアリが多い"
+- label: "ATM手数料"
+  value: "1回あたり1万アリアリ前後が多い（銀行による）"
+- label: "アドバイス"
+  value: "別々の銀行のカードを2枚、分けて持つ"
+sections:
+- heading: "まずVisa、予備にMastercard"
+  paragraphs:
+  - "マダガスカルの銀行ATMは、ほぼどこでもVisaが使えます。Mastercardは使えるATMと使えないATMがあり、たとえばBNIでは断られ、BFV-ソシエテ・ジェネラルでは問題なく引き出せたという旅行者の報告があります。いちばん簡単なのは、ブランドの違うカードを1枚ずつ持つことです。片方が断られても、もう片方が使えることがよくあります。"
+  - "カード払いはあまり当てにしないでください。使えるのは大きなホテル、一部のスーパー、タナのいくつかの旅行会社くらいです。それ以外は、現金かモバイルマネーでアリアリ払いです。"
+- heading: "RevolutとWiseの使い勝手"
+  paragraphs:
+  - "RevolutやWiseのカードは、同じブランドのほかのカードと同じようにマダガスカルのATMで使えます。利点は為替レートで、一般的な銀行より実勢レートに近いことが多いです。一方、どのプランも月ごとの無料引き出し額が決まっていて、それを超えると手数料がかかります。Revolutはプランによって週末の両替に上乗せもあります。出発前に料金表を確認しましょう。"
+  - "これらのカード側の手数料に、マダガスカルのATM側の手数料が加わります。こちらはRevolutやWiseでもなくせません。無料のATMもありますが、多くの銀行は海外カードに1回1万アリアリ前後を請求します。"
+- heading: "支払いは必ずアリアリで"
+  paragraphs:
+  - "ATMや決済端末で「自国通貨で払う」かどうか聞かれることがあります。断ってアリアリを選びましょう。そうしないとマダガスカルの銀行が決めたレートになり、ほとんどの場合カード会社のレートより不利です。"
+- heading: "上限：回数を減らして、まとめて引き出す"
+  paragraphs:
+  - "1回の引き出しは40万アリアリまでのことが多く、もっと少ないこともあります。ATM手数料は1回ごとにかかるので、持ち歩ける範囲で、少額を何度も引き出すより、まとめて数回にするほうが得です。出発前に、海外での週あたりの引き出し上限も銀行に確認しておきましょう。旅費の一部を現地で払う場合は特に大切です。"
+  bullets:
+  - "Visaカード1枚と、Mastercardか別の銀行のVisaをもう1枚"
+  - "カードの利用停止の電話番号（スマホ以外にもメモ）"
+  - "予備の現金（新しいお札で）"
+  - "出発前にインストールして動作確認したカードのアプリ"
+tips:
+- kind: bonplan
+  text: "地方へ出発する前に、タナや大きな町でお金を引き出しておきましょう。小さな町では、唯一のATMが何日も故障していたり、現金切れだったりします。"
+- kind: avoid
+  text: "RevolutやWiseでも、カード1枚だけで旅行すること。不審な取引と判断されて止められたら、手元の現金しか残りません。"
+faq:
+- q: "Revolut、Wise、それとも普通のカード？マダガスカルに持っていくべきカードは"
+  a: "どの銀行でもいいので、まずVisaを。RevolutとWiseは、プランの無料引き出し枠内で使えば為替レートの面でお得です。予備に別の銀行のカードをもう1枚持っていきましょう。"
+- q: "Mastercardはマダガスカルで使えますか？"
+  a: "使えるATMもありますが、どこでもではありません。予備としては便利ですが、メインには向きません。"
+- q: "ATMでは自国通貨とアリアリ、どちらを選ぶべき？"
+  a: "アリアリです。ATMが提案する換算を受け入れると、現地の銀行のレートが適用され、たいてい不利になります。"
+sources:
+- name: "ATM Fee Saver：マダガスカルの現金とATM、使えるカードと上限"
+  url: "https://explore.atmfeesaver.com/blog/cash-and-atms-in-madagascar/"
+- name: "Wise：マダガスカルの支払い方法"
+  url: "https://wise.com/gb/hub/payment-methods/madagascar"
+- name: "ロンリープラネット：マダガスカルのお金と通貨"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/argent/devise"
+related:
+- preparer/argent
+- preparer/argent-urgence
+- preparer/mobile-money
+- preparer/budget
+- preparer/ariary-franc-malgache
+"checked_on": "2026年12月22日"

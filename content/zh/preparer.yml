@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百一十八篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百二十篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -18,6 +18,9 @@ items:
 - name: "健康与疟疾"
   page: preparer/sante
   text: "疫苗、疟疾、饮水、医疗和保险：需要准备什么。"
+- name: "从马达加斯加回来后发烧"
+  page: preparer/fievre-au-retour
+  text: "为什么首先想到疟疾，何时就医，要告诉医生什么。"
 - name: "马达加斯加的阳光与炎热"
   page: preparer/soleil-chaleur
   text: "阳光最强的地方、防护方法、中暑信号。"
@@ -69,6 +72,9 @@ items:
 - name: "货币与兑换"
   page: preparer/argent
   text: "阿里亚里、在哪里换钱、取款机、银行卡以及带多少现金。"
+- name: "带哪张银行卡"
+  page: preparer/carte-bancaire
+  text: "Visa还是Mastercard，Revolut还是Wise，取款机手续费和上限。"
 - name: "紧急收款"
   page: preparer/argent-urgence
   text: "西联汇款、速汇金、移动支付：几小时内拿到现金。"

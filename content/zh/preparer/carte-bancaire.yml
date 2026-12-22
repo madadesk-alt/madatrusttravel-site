@@ -1,0 +1,67 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "带哪张银行卡"
+title: "Revolut、Wise还是普通银行卡：去马达加斯加该带哪张卡？"
+description: "Revolut、Wise、本国银行卡，Visa还是Mastercard：哪些卡能在马达加斯加的取款机上用，要付哪些手续费，为什么最好带两张卡。"
+intro: "Revolut、Wise还是普通银行卡：去马达加斯加该带哪张卡？三种都能用，但有一个条件：最好是Visa卡，或者至少钱包里还有一张Visa。马达加斯加的取款机都支持Visa，支持Mastercard的要少得多。剩下要考虑的，是手续费、取款上限，以及取款机哪天拒绝你的卡。"
+"facts_title": "要点"
+facts:
+- label: "最稳妥的卡组织"
+  value: "Visa"
+- label: "单次取款"
+  value: "通常最多40万阿里亚里"
+- label: "取款机手续费"
+  value: "通常每次约1万阿里亚里，视银行而定"
+- label: "建议"
+  value: "两张卡，来自两家银行，分开放"
+sections:
+- heading: "首选Visa，Mastercard备用"
+  paragraphs:
+  - "马达加斯加银行的取款机几乎都接受Visa。Mastercard有的能用，有的不能用：有游客说在BNI被拒，在BFV-法国兴业银行却顺利取到钱。最简单的办法是两个卡组织各带一张。一张被拒，另一张往往能用。"
+  - "不要太指望刷卡付款。只有大酒店、少数超市和塔那那利佛的一些旅行社收卡。其他地方都用阿里亚里付款，现金或移动支付。"
+- heading: "Revolut和Wise在当地的使用"
+  paragraphs:
+  - "Revolut和Wise的卡在马达加斯加取款机上的用法，和同一卡组织的其他卡一样。它们的优势是汇率，通常比传统银行更接近实际汇率。不过，每种套餐每月只有一定额度的免费取款，超过就要收费。Revolut还会根据套餐，在周末对换汇加收费用。出发前看清自己的收费标准。"
+  - "这些卡的费用之外，还要加上马达加斯加取款机自己的手续费，Revolut或Wise没法免掉。有些取款机不收费，但大多数银行对外国卡每次收约1万阿里亚里。"
+- heading: "始终用阿里亚里付款"
+  paragraphs:
+  - "在取款机或刷卡机上，有时会让你选择“用本国货币”付款。请拒绝，选择阿里亚里。否则汇率由马达加斯加的银行决定，几乎总是比你发卡行的汇率差。"
+- heading: "上限：少取几次，每次多取"
+  paragraphs:
+  - "单次取款通常最多40万阿里亚里，有时更少。取款机手续费按次收取，所以在你愿意随身携带的范围内，少取几次、每次多取，比多次小额取款划算。出发前也要向银行确认境外每周取款上限，尤其是部分行程费用要在当地支付的情况。"
+  bullets:
+  - "一张Visa卡，再加一张Mastercard或另一家银行的Visa"
+  - "挂失电话，记在手机以外的地方"
+  - "一些备用现金，最好是新钞"
+  - "出发前安装并测试过的银行卡应用"
+tips:
+- kind: bonplan
+  text: "去乡下之前，先在塔那那利佛或大城市取好钱。小城镇唯一的取款机可能好几天都坏着或没钱。"
+- kind: avoid
+  text: "只带一张卡出门，哪怕是Revolut或Wise。万一因为一笔被判为可疑的交易被冻结，你就只剩手上的现金了。"
+faq:
+- q: "Revolut、Wise还是普通银行卡：去马达加斯加该带哪张卡？"
+  a: "首先要有Visa，哪家银行都行。只要在套餐的免费取款额度内，Revolut和Wise的汇率更划算。再带一张其他银行的卡备用。"
+- q: "Mastercard在马达加斯加能用吗？"
+  a: "有些取款机可以，但不是所有地方都行。适合当备用卡，很少适合当主卡。"
+- q: "取款时选本国货币还是阿里亚里？"
+  a: "选阿里亚里。如果接受取款机提供的换算，就会按当地银行的汇率结算，通常更不划算。"
+sources:
+- name: "ATM Fee Saver：马达加斯加的现金和取款机、可用的卡和上限"
+  url: "https://explore.atmfeesaver.com/blog/cash-and-atms-in-madagascar/"
+- name: "Wise：马达加斯加的支付方式"
+  url: "https://wise.com/gb/hub/payment-methods/madagascar"
+- name: "Lonely Planet：马达加斯加的货币"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/argent/devise"
+related:
+- preparer/argent
+- preparer/argent-urgence
+- preparer/mobile-money
+- preparer/budget
+- preparer/ariary-franc-malgache
+"checked_on": "2026年12月22日"
