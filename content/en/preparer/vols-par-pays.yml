@@ -1,0 +1,120 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Flights to Madagascar from your country"
+title: "Flights to Madagascar from Europe, the United States, China or Japan: direct or with a stop?"
+description: "Is there a direct flight to Madagascar from your capital? Paris, London, Berlin, Madrid, Rome, New York, Washington, Tokyo, Beijing, Moscow, Dubai: how many flights you need and where to connect in 2026."
+intro: "Only one major capital outside the Indian Ocean and Africa has a nonstop flight to Antananarivo: Paris. Everywhere else you need at least one connection, sometimes two. Here, city by city, is how many flights to plan and which airports to connect through, based on the schedules published for 2026."
+"facts_title": "Key facts"
+facts:
+- label: "Only long-haul nonstop"
+  value: "Paris CDG with Air France, about 11 h"
+- label: "From the rest of Europe"
+  value: "2 flights (1 connection)"
+- label: "From the US, China, Japan"
+  value: "2 flights at least, often more"
+- label: "Main hubs"
+  value: "Paris, Istanbul, Addis Ababa, Dubai, Nairobi"
+sections:
+- heading: "The table, city by city"
+  paragraphs:
+  - "\"With a stop\" means the plane lands on the way but you stay on the same aircraft. The number of flights is the minimum on a single booking; from a smaller city, you often add a flight to reach the main airport."
+  table:
+    head:
+    - "Departure city"
+    - "Direct flight?"
+    - "Minimum flights"
+    - "Where to connect"
+    rows:
+    - - "Paris"
+      - "Yes, Air France from CDG"
+      - '1'
+      - "Also Corsair from Orly, stopping in Réunion"
+    - - "London, Brussels, Amsterdam"
+      - "No"
+      - '2'
+      - "Paris, Istanbul, Addis Ababa, Dubai, Nairobi"
+    - - "Berlin, Vienna, Rome, Madrid, Lisbon"
+      - "No"
+      - '2'
+      - "Paris, Istanbul, Addis Ababa, Dubai"
+    - - "Istanbul"
+      - "Turkish Airlines, stopping in Mauritius"
+      - '1'
+      - "Same aircraft"
+    - - "Moscow"
+      - "No"
+      - '2'
+      - "Dubai or Istanbul"
+    - - "Dubai"
+      - "Emirates, stopping in the Seychelles"
+      - '1'
+      - "Same aircraft"
+    - - "New York, Washington"
+      - "No"
+      - '2'
+      - "Addis Ababa, Paris, Istanbul, Dubai"
+    - - "Montreal, Toronto"
+      - "No"
+      - '2'
+      - "Paris, Addis Ababa"
+    - - "Tokyo"
+      - "No"
+      - "2, often 3"
+      - "Dubai, Istanbul, Paris, Addis Ababa"
+    - - "Beijing, Shanghai, Guangzhou"
+      - "No"
+      - '2'
+      - "Addis Ababa, Dubai, Istanbul, Nairobi"
+    - - "Johannesburg, Nairobi, Addis Ababa, Mauritius, Réunion"
+      - "Yes"
+      - '1'
+      - "Scheduled flights to Tana"
+- heading: "From France and the rest of Europe"
+  paragraphs:
+  - "Air France flies nonstop from Paris Charles de Gaulle to Antananarivo in just under 11 hours, with five flights a week from late June to late October 2026. Air Madagascar also sells seats on these flights as a codeshare: it no longer has long-haul aircraft of its own. Corsair flies from Orly with a stop in Réunion."
+  - "From London, Brussels, Berlin, Rome or Madrid there is no direct flight. Getting to Paris is often simplest, but Turkish Airlines via Istanbul, Ethiopian Airlines via Addis Ababa and Emirates via Dubai fly from almost every major European city on a single ticket. Expect roughly 15 to 22 hours door to door, depending on the connection."
+- heading: "From the United States and Canada"
+  paragraphs:
+  - "No direct flight links North America with Madagascar. You need at least two flights. The most common route is via Addis Ababa with Ethiopian Airlines, which serves several major US cities. Other options: a flight to Paris then Air France, or via Istanbul or Dubai."
+  - "From a city with no flight to these hubs, you will need a third flight. The trip rarely takes less than 24 hours, and leave a long enough layover: a delay over the Atlantic quickly costs you the connection."
+- heading: "From Japan and China"
+  paragraphs:
+  - "There is no scheduled nonstop flight between China and Madagascar. Beijing Capital Airlines had scheduled a one-off Beijing-Haikou-Antananarivo flight for 14 December 2026, then removed it from its schedule. From Guangzhou, Beijing or Shanghai, travellers usually connect in Addis Ababa with Ethiopian Airlines, or in Dubai, Istanbul or Nairobi."
+  - "From Tokyo, allow at least two flights, via Dubai, Istanbul, Paris or Addis Ababa. On some days the cheapest itinerary adds a third. The trip often takes more than 24 hours: a night's stopover can make the arrival much easier."
+- heading: "From Russia, the Gulf and the Middle East"
+  paragraphs:
+  - "From Moscow you need two flights, usually via Dubai or Istanbul. Emirates links Dubai with Antananarivo with a stop in the Seychelles, on the same aircraft; the last leg takes about 2 h 45. Turkish Airlines flies from Istanbul three times a week via Mauritius. From Riyadh, Cairo or Doha, you connect in Dubai, Istanbul or Addis Ababa."
+- heading: "What could change"
+  paragraphs:
+  - "The national airline, renamed Air Madagascar again in October 2026, says it is preparing a return to Marseille, Bangkok and China. For now these are only plans: its current fleet is made up of ATR turboprops. Always check the season's schedule when you book, as airlines add or drop frequencies every season."
+tips:
+- kind: bonplan
+  text: "If your trip starts in the north or on Nosy Be, look for a ticket that lands directly in Nosy Be via Addis Ababa or Réunion: you skip Tana and a domestic flight."
+- kind: avoid
+  text: "Buying two separate tickets with a short connection. If the first flight is late, the second airline has no obligation to wait for you or rebook you."
+faq:
+- q: "Is there a direct flight from London or Brussels to Madagascar?"
+  a: "No. From London or Brussels you need a connection, for example in Paris, Istanbul, Addis Ababa or Dubai."
+- q: "How many flights do I need from the United States?"
+  a: "At least two, connecting in Addis Ababa, Paris, Istanbul or Dubai. From a mid-sized city, often three."
+- q: "Is there a direct flight from China to Madagascar?"
+  a: "No scheduled flight as of December 2026. A one-off flight planned for 14 December 2026 from Beijing via Haikou was removed from the schedule."
+sources:
+- name: "Midi Madagasikara: Madagascar strengthens its air connections"
+  url: "https://midi-madagasikara.mg/destination-madagascar-renforcement-de-la-connectivite-aerienne/"
+- name: "AeroRoutes: Turkish Airlines Istanbul-Mauritius-Antananarivo flights (April 2026)"
+  url: "https://www.aeroroutes.com/eng/260416-tkjun26mru"
+- name: "AeroRoutes: Beijing Capital removes one-off Madagascar flight (December 2026)"
+  url: "https://www.aeroroutes.com/eng/261208-jddec26tnr"
+related:
+- preparer/vols-decalage-horaire
+- preparer/aeroport-ivato
+- preparer/visa
+- preparer/bagages-perdus
+- preparer/combiner-iles
+"checked_on": "22 December 2026"

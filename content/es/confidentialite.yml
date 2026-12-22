@@ -51,8 +51,8 @@ sections:
 
   - heading: "Cookies y servicios externos"
     paragraphs:
-      - "El sitio no utiliza ninguna cookie, ni publicitaria ni de medición de audiencia, por lo que no hay ningún aviso de cookies que aceptar. Para contar las visitas usamos Umami, una herramienta sin cookies: registra las páginas vistas, el país, el idioma y el sitio desde el que llega, sin identificarle."
-      - "Las fuentes tipográficas están alojadas en el propio sitio: su navegador no contacta con Google ni con ningún otro servicio de fuentes. Los álbumes de fotos se abren en el sitio, sin servicios externos."
+      - "El sitio carga Google Tag Manager, una herramienta de Google que sirve para instalar herramientas de medición de audiencia o de publicidad. Estas herramientas solo instalan cookies si hace clic en «Aceptar» en el aviso que aparece en su primera visita. Si hace clic en «Rechazar», no instalan cookies. Puede cambiar de opinión en cualquier momento con el enlace «Cookies» al pie de cada página. Para contar las visitas usamos también Umami, una herramienta sin cookies: registra las páginas vistas, el país, el idioma y el sitio del que viene, sin identificarle."
+      - "Las fuentes tipográficas están alojadas en el propio sitio, y los álbumes de fotos se abren en el sitio, sin servicio externo. En cambio, al cargar Google Tag Manager su navegador contacta con los servidores de Google, que reciben su dirección IP, como con cualquier página web."
 
   - heading: "Seguridad"
     paragraphs:

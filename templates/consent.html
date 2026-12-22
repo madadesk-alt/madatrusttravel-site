@@ -1,0 +1,27 @@
+{% set c = ct if ct is defined else t %}{% set priv = cpriv if cpriv is defined else link(lang, 'confidentialite') %}
+<div class="consent" id="consent" role="dialog" aria-live="polite" aria-label="{{ c.consent_more }}" hidden>
+<p class="consent-txt">{{ c.consent_txt }} <a href="{{ priv }}">{{ c.consent_more }}</a></p>
+<div class="consent-btns"><button type="button" class="consent-btn consent-no" data-consent="denied">{{ c.consent_no }}</button><button type="button" class="consent-btn consent-ok" data-consent="granted">{{ c.consent_ok }}</button></div>
+</div>
+<script>
+(function(){
+  var box = document.getElementById('consent');
+  if (!box) return;
+  var saved = null;
+  try { saved = localStorage.getItem('mt_consent'); } catch (e) {}
+  if (!saved) box.hidden = false;
+  function choose(v){
+    try { localStorage.setItem('mt_consent', v); } catch (e) {}
+    gtag('consent', 'update', {ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v});
+    dataLayer.push({event: 'consent_update', consent: v});
+    box.hidden = true;
+  }
+  box.addEventListener('click', function(e){
+    var b = e.target.closest('[data-consent]');
+    if (b) choose(b.getAttribute('data-consent'));
+  });
+  document.addEventListener('click', function(e){
+    if (e.target.closest('[data-consent-open]')) { box.hidden = false; var f = box.querySelector('.consent-ok'); if (f) f.focus(); }
+  });
+})();
+</script>

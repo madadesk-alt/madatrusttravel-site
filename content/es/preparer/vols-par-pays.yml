@@ -1,0 +1,120 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Vuelos a Madagascar desde su país"
+title: "Vuelos a Madagascar desde Europa, Estados Unidos, China o Japón: ¿directo o con escala?"
+description: "¿Hay vuelo directo a Madagascar desde su capital? París, Londres, Berlín, Madrid, Roma, Nueva York, Washington, Tokio, Pekín, Moscú, Dubái: cuántos vuelos hay que tomar y por dónde pasar en 2026."
+intro: "Solo una gran capital fuera del océano Índico y de África tiene vuelo sin escalas a Antananarivo: París. Desde cualquier otro lugar hace falta al menos una conexión, y a veces dos. Aquí tiene, ciudad por ciudad, cuántos vuelos prever y por qué aeropuertos pasar, según los horarios publicados para 2026."
+"facts_title": "Lo esencial"
+facts:
+- label: "Único directo de largo radio"
+  value: "París CDG con Air France, unas 11 h"
+- label: "Desde el resto de Europa"
+  value: "2 vuelos (1 conexión)"
+- label: "Desde EE. UU., China, Japón"
+  value: "2 vuelos como mínimo, a menudo más"
+- label: "Grandes nudos"
+  value: "París, Estambul, Adís Abeba, Dubái, Nairobi"
+sections:
+- heading: "La tabla, ciudad por ciudad"
+  paragraphs:
+  - "«Con parada» significa que el avión aterriza por el camino sin que usted cambie de aparato. El número de vuelos es el mínimo con una sola reserva; desde una ciudad más pequeña, suele añadirse un vuelo para llegar al gran aeropuerto."
+  table:
+    head:
+    - "Ciudad de salida"
+    - "¿Vuelo directo?"
+    - "Vuelos como mínimo"
+    - "Por dónde pasar"
+    rows:
+    - - "París"
+      - "Sí, Air France desde CDG"
+      - '1'
+      - "También Corsair desde Orly, con parada en La Reunión"
+    - - "Londres, Bruselas, Ámsterdam"
+      - "No"
+      - '2'
+      - "París, Estambul, Adís Abeba, Dubái, Nairobi"
+    - - "Berlín, Viena, Roma, Madrid, Lisboa"
+      - "No"
+      - '2'
+      - "París, Estambul, Adís Abeba, Dubái"
+    - - "Estambul"
+      - "Turkish Airlines, con parada en Mauricio"
+      - '1'
+      - "Sin cambiar de avión"
+    - - "Moscú"
+      - "No"
+      - '2'
+      - "Dubái o Estambul"
+    - - "Dubái"
+      - "Emirates, con parada en Seychelles"
+      - '1'
+      - "Sin cambiar de avión"
+    - - "Nueva York, Washington"
+      - "No"
+      - '2'
+      - "Adís Abeba, París, Estambul, Dubái"
+    - - "Montreal, Toronto"
+      - "No"
+      - '2'
+      - "París, Adís Abeba"
+    - - "Tokio"
+      - "No"
+      - "2, a menudo 3"
+      - "Dubái, Estambul, París, Adís Abeba"
+    - - "Pekín, Shanghái, Cantón"
+      - "No"
+      - '2'
+      - "Adís Abeba, Dubái, Estambul, Nairobi"
+    - - "Johannesburgo, Nairobi, Adís Abeba, Mauricio, La Reunión"
+      - "Sí"
+      - '1'
+      - "Vuelos regulares a Tana"
+- heading: "Desde Francia y el resto de Europa"
+  paragraphs:
+  - "Air France une París-Charles de Gaulle con Antananarivo sin escalas en poco menos de 11 horas, con cinco vuelos semanales entre finales de junio y finales de octubre de 2026. Air Madagascar también vende plazas en estos vuelos en código compartido: ya no tiene aviones de largo radio propios. Corsair sale de Orly con parada en La Reunión."
+  - "Desde Londres, Bruselas, Berlín, Roma o Madrid no hay vuelo directo. Lo más sencillo suele ser llegar a París, pero Turkish Airlines por Estambul, Ethiopian Airlines por Adís Abeba y Emirates por Dubái salen de casi todas las grandes ciudades europeas con un solo billete. Cuente en general entre 15 y 22 horas de puerta a puerta según la conexión."
+- heading: "Desde Estados Unidos y Canadá"
+  paragraphs:
+  - "Ningún vuelo directo une Norteamérica con Madagascar. Hacen falta al menos dos vuelos. La ruta más habitual pasa por Adís Abeba con Ethiopian Airlines, que vuela a varias grandes ciudades estadounidenses. Otras opciones: un vuelo a París y luego Air France, o por Estambul o Dubái."
+  - "Desde una ciudad sin vuelo a estos nudos, hará falta un tercer vuelo. El viaje rara vez dura menos de 24 horas, y deje una escala lo bastante larga: un retraso sobre el Atlántico hace perder la conexión enseguida."
+- heading: "Desde Japón y China"
+  paragraphs:
+  - "No hay vuelo regular sin escalas entre China y Madagascar. Beijing Capital Airlines había programado un vuelo único Pekín-Haikou-Antananarivo para el 14 de diciembre de 2026 y luego lo retiró de sus horarios. Desde Cantón, Pekín o Shanghái, se suele pasar por Adís Abeba con Ethiopian Airlines, o por Dubái, Estambul o Nairobi."
+  - "Desde Tokio, cuente al menos dos vuelos, por Dubái, Estambul, París o Adís Abeba. Según el día, el itinerario más barato añade un tercero. El viaje suele superar las 24 horas: una noche de escala puede hacer la llegada mucho más llevadera."
+- heading: "Desde Rusia, el Golfo y Oriente Próximo"
+  paragraphs:
+  - "Desde Moscú hacen falta dos vuelos, casi siempre por Dubái o Estambul. Emirates une Dubái con Antananarivo con parada en Seychelles, sin cambiar de avión; el último tramo dura unas 2 h 45. Turkish Airlines sale de Estambul tres veces por semana pasando por Mauricio. Desde Riad, El Cairo o Doha, se pasa por Dubái, Estambul o Adís Abeba."
+- heading: "Lo que podría cambiar"
+  paragraphs:
+  - "La compañía nacional, que volvió a llamarse Air Madagascar en octubre de 2026, dice preparar el regreso a Marsella, Bangkok y China. Por ahora son solo proyectos: su flota actual solo tiene turbohélices ATR. Compruebe siempre los horarios de la temporada al reservar, porque las aerolíneas añaden o quitan frecuencias cada temporada."
+tips:
+- kind: bonplan
+  text: "Si su circuito empieza en el norte o en Nosy Be, busque un billete que llegue directamente a Nosy Be por Adís Abeba o La Reunión: se ahorra Tana y un vuelo interior."
+- kind: avoid
+  text: "Comprar dos billetes separados con una conexión corta. Si el primer vuelo se retrasa, la segunda aerolínea no está obligada a esperarle ni a recolocarle."
+faq:
+- q: "¿Hay vuelo directo de Londres o Bruselas a Madagascar?"
+  a: "No. Desde Londres o Bruselas hace falta una conexión, por ejemplo en París, Estambul, Adís Abeba o Dubái."
+- q: "¿Cuántos vuelos hacen falta desde Estados Unidos?"
+  a: "Al menos dos, con conexión en Adís Abeba, París, Estambul o Dubái. Desde una ciudad mediana, a menudo tres."
+- q: "¿Existe vuelo directo China-Madagascar?"
+  a: "No hay vuelo regular en diciembre de 2026. Un vuelo único previsto el 14 de diciembre de 2026 desde Pekín vía Haikou se retiró de los horarios."
+sources:
+- name: "Midi Madagasikara: Madagascar refuerza su conectividad aérea"
+  url: "https://midi-madagasikara.mg/destination-madagascar-renforcement-de-la-connectivite-aerienne/"
+- name: "AeroRoutes: vuelos Estambul-Mauricio-Antananarivo de Turkish Airlines (abril de 2026)"
+  url: "https://www.aeroroutes.com/eng/260416-tkjun26mru"
+- name: "AeroRoutes: Beijing Capital retira su vuelo único a Madagascar (diciembre de 2026)"
+  url: "https://www.aeroroutes.com/eng/261208-jddec26tnr"
+related:
+- preparer/vols-decalage-horaire
+- preparer/aeroport-ivato
+- preparer/visa
+- preparer/bagages-perdus
+- preparer/combiner-iles
+"checked_on": "22 de diciembre de 2026"

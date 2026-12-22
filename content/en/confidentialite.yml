@@ -51,8 +51,8 @@ sections:
 
   - heading: "Cookies and outside services"
     paragraphs:
-      - "The site uses no cookies, for advertising or for audience measurement, so there is no cookie banner to accept. To count visits we use Umami, a cookie-free tool: it records the pages viewed, the country, the language and the site you came from, without identifying you."
-      - "Fonts are hosted on the site itself: your browser does not contact Google or any other font service. Photo albums open on the site, without any outside service."
+      - "The site loads Google Tag Manager, a Google tool used to install audience measurement or advertising tools. These tools only set cookies if you click \"Accept\" in the banner shown on your first visit. If you click \"Decline\", they set no cookies. You can change your mind at any time with the \"Cookies\" link at the bottom of every page. To count visits we also use Umami, a cookie-free tool: it records pages viewed, country, language and the site you came from, without identifying you."
+      - "Fonts are hosted on the site itself, and photo albums open on the site without any outside service. Loading Google Tag Manager, however, makes your browser contact Google's servers, which then receive your IP address, as with any web page."
 
   - heading: "Security"
     paragraphs:

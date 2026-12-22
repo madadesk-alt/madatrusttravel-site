@@ -1,0 +1,120 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Voli per il Madagascar dal vostro paese"
+title: "Voli per il Madagascar da Europa, Stati Uniti, Cina o Giappone: diretti o con scalo?"
+description: "C'è un volo diretto per il Madagascar dalla vostra capitale? Parigi, Londra, Berlino, Madrid, Roma, New York, Washington, Tokyo, Pechino, Mosca, Dubai: quanti voli servono e dove fare scalo nel 2026."
+intro: "Una sola grande capitale fuori dall'oceano Indiano e dall'Africa ha un volo senza scalo per Antananarivo: Parigi. Da tutte le altre serve almeno una coincidenza, a volte due. Ecco, città per città, quanti voli prevedere e da quali aeroporti passare, secondo gli orari pubblicati per il 2026."
+"facts_title": "L'essenziale"
+facts:
+- label: "Unico diretto a lungo raggio"
+  value: "Parigi CDG con Air France, circa 11 ore"
+- label: "Dal resto d'Europa"
+  value: "2 voli (1 coincidenza)"
+- label: "Da Stati Uniti, Cina, Giappone"
+  value: "Almeno 2 voli, spesso di più"
+- label: "Grandi hub"
+  value: "Parigi, Istanbul, Addis Abeba, Dubai, Nairobi"
+sections:
+- heading: "La tabella, città per città"
+  paragraphs:
+  - "«Con sosta» significa che l'aereo atterra lungo il percorso senza che cambiate velivolo. Il numero di voli è il minimo con un'unica prenotazione; da una città più piccola, spesso si aggiunge un volo per raggiungere il grande aeroporto."
+  table:
+    head:
+    - "Città di partenza"
+    - "Volo diretto?"
+    - "Voli minimi"
+    - "Dove fare scalo"
+    rows:
+    - - "Parigi"
+      - "Sì, Air France da CDG"
+      - '1'
+      - "Anche Corsair da Orly, con sosta alla Riunione"
+    - - "Londra, Bruxelles, Amsterdam"
+      - "No"
+      - '2'
+      - "Parigi, Istanbul, Addis Abeba, Dubai, Nairobi"
+    - - "Berlino, Vienna, Roma, Madrid, Lisbona"
+      - "No"
+      - '2'
+      - "Parigi, Istanbul, Addis Abeba, Dubai"
+    - - "Istanbul"
+      - "Turkish Airlines, con sosta a Mauritius"
+      - '1'
+      - "Senza cambiare aereo"
+    - - "Mosca"
+      - "No"
+      - '2'
+      - "Dubai o Istanbul"
+    - - "Dubai"
+      - "Emirates, con sosta alle Seychelles"
+      - '1'
+      - "Senza cambiare aereo"
+    - - "New York, Washington"
+      - "No"
+      - '2'
+      - "Addis Abeba, Parigi, Istanbul, Dubai"
+    - - "Montréal, Toronto"
+      - "No"
+      - '2'
+      - "Parigi, Addis Abeba"
+    - - "Tokyo"
+      - "No"
+      - "2, spesso 3"
+      - "Dubai, Istanbul, Parigi, Addis Abeba"
+    - - "Pechino, Shanghai, Canton"
+      - "No"
+      - '2'
+      - "Addis Abeba, Dubai, Istanbul, Nairobi"
+    - - "Johannesburg, Nairobi, Addis Abeba, Mauritius, Riunione"
+      - "Sì"
+      - '1'
+      - "Voli di linea per Tana"
+- heading: "Dall'Italia e dal resto d'Europa"
+  paragraphs:
+  - "Air France collega Parigi Charles de Gaulle ad Antananarivo senza scalo in poco meno di 11 ore, con cinque voli a settimana da fine giugno a fine ottobre 2026. Air Madagascar vende posti su questi voli in code-share: non ha più aerei a lungo raggio propri. Corsair parte da Orly con una sosta alla Riunione."
+  - "Da Roma, Milano, Londra, Berlino o Madrid non c'è volo diretto. Spesso la via più semplice è raggiungere Parigi, ma Turkish Airlines via Istanbul, Ethiopian Airlines via Addis Abeba ed Emirates via Dubai partono da quasi tutte le grandi città europee con un solo biglietto. Contate in genere tra 15 e 22 ore porta a porta, a seconda della coincidenza."
+- heading: "Dagli Stati Uniti e dal Canada"
+  paragraphs:
+  - "Nessun volo diretto collega il Nord America al Madagascar. Servono almeno due voli. La rotta più comune passa da Addis Abeba con Ethiopian Airlines, che serve diverse grandi città americane. Altre opzioni: un volo per Parigi e poi Air France, oppure via Istanbul o Dubai."
+  - "Da una città senza voli verso questi hub servirà un terzo volo. Il viaggio dura raramente meno di 24 ore, e lasciate uno scalo abbastanza lungo: un ritardo sull'Atlantico fa perdere in fretta la coincidenza."
+- heading: "Dal Giappone e dalla Cina"
+  paragraphs:
+  - "Non esiste un volo di linea senza scalo tra la Cina e il Madagascar. Beijing Capital Airlines aveva programmato un volo unico Pechino-Haikou-Antananarivo per il 14 dicembre 2026, poi l'ha tolto dagli orari. Da Canton, Pechino o Shanghai si passa di solito da Addis Abeba con Ethiopian Airlines, oppure da Dubai, Istanbul o Nairobi."
+  - "Da Tokyo contate almeno due voli, via Dubai, Istanbul, Parigi o Addis Abeba. In alcuni giorni l'itinerario più economico ne aggiunge un terzo. Il viaggio supera spesso le 24 ore: una notte di scalo può rendere l'arrivo molto più piacevole."
+- heading: "Dalla Russia, dal Golfo e dal Medio Oriente"
+  paragraphs:
+  - "Da Mosca servono due voli, quasi sempre via Dubai o Istanbul. Emirates collega Dubai ad Antananarivo con una sosta alle Seychelles, senza cambiare aereo; l'ultima tratta dura circa 2 ore e 45. Turkish Airlines parte da Istanbul tre volte a settimana passando per Mauritius. Da Riad, Il Cairo o Doha si passa da Dubai, Istanbul o Addis Abeba."
+- heading: "Cosa potrebbe cambiare"
+  paragraphs:
+  - "La compagnia nazionale, tornata a chiamarsi Air Madagascar nell'ottobre 2026, dice di preparare il ritorno verso Marsiglia, Bangkok e la Cina. Per ora sono solo progetti: la sua flotta attuale conta solo turboelica ATR. Controllate sempre gli orari della stagione al momento di prenotare, perché le compagnie aggiungono o tolgono frequenze ogni stagione."
+tips:
+- kind: bonplan
+  text: "Se il vostro itinerario inizia al nord o a Nosy Be, cercate un biglietto che arrivi direttamente a Nosy Be via Addis Abeba o la Riunione: evitate Tana e un volo interno."
+- kind: avoid
+  text: "Comprare due biglietti separati con una coincidenza breve. Se il primo volo ritarda, la seconda compagnia non ha alcun obbligo di aspettarvi né di riprotegervi."
+faq:
+- q: "C'è un volo diretto da Londra o Bruxelles per il Madagascar?"
+  a: "No. Da Londra o Bruxelles serve una coincidenza, per esempio a Parigi, Istanbul, Addis Abeba o Dubai."
+- q: "Quanti voli servono dagli Stati Uniti?"
+  a: "Almeno due, con coincidenza ad Addis Abeba, Parigi, Istanbul o Dubai. Da una città media, spesso tre."
+- q: "Esiste un volo diretto Cina-Madagascar?"
+  a: "Nessun volo di linea a dicembre 2026. Un volo unico previsto il 14 dicembre 2026 da Pechino via Haikou è stato tolto dagli orari."
+sources:
+- name: "Midi Madagasikara: il Madagascar rafforza i collegamenti aerei"
+  url: "https://midi-madagasikara.mg/destination-madagascar-renforcement-de-la-connectivite-aerienne/"
+- name: "AeroRoutes: voli Istanbul-Mauritius-Antananarivo di Turkish Airlines (aprile 2026)"
+  url: "https://www.aeroroutes.com/eng/260416-tkjun26mru"
+- name: "AeroRoutes: Beijing Capital ritira il volo unico per il Madagascar (dicembre 2026)"
+  url: "https://www.aeroroutes.com/eng/261208-jddec26tnr"
+related:
+- preparer/vols-decalage-horaire
+- preparer/aeroport-ivato
+- preparer/visa
+- preparer/bagages-perdus
+- preparer/combiner-iles
+"checked_on": "22 dicembre 2026"

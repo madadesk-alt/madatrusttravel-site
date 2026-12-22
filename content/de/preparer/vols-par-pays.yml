@@ -1,0 +1,120 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Flüge nach Madagaskar aus Ihrem Land"
+title: "Flüge nach Madagaskar aus Europa, den USA, China oder Japan: direkt oder mit Umstieg?"
+description: "Gibt es einen Direktflug nach Madagaskar aus Ihrer Hauptstadt? Paris, London, Berlin, Wien, Madrid, Rom, New York, Washington, Tokio, Peking, Moskau, Dubai: wie viele Flüge Sie brauchen und wo Sie 2026 umsteigen."
+intro: "Nur eine große Hauptstadt außerhalb des Indischen Ozeans und Afrikas hat einen Nonstopflug nach Antananarivo: Paris. Von überall sonst brauchen Sie mindestens einen Umstieg, manchmal zwei. Hier steht Stadt für Stadt, wie viele Flüge Sie einplanen und über welche Flughäfen es geht, nach den für 2026 veröffentlichten Flugplänen."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Einziger Langstrecken-Direktflug"
+  value: "Paris CDG mit Air France, etwa 11 Std."
+- label: "Aus dem übrigen Europa"
+  value: "2 Flüge (1 Umstieg)"
+- label: "Aus den USA, China, Japan"
+  value: "Mindestens 2 Flüge, oft mehr"
+- label: "Wichtigste Drehkreuze"
+  value: "Paris, Istanbul, Addis Abeba, Dubai, Nairobi"
+sections:
+- heading: "Die Tabelle, Stadt für Stadt"
+  paragraphs:
+  - "„Mit Zwischenlandung“ heißt: Das Flugzeug landet unterwegs, Sie bleiben aber in derselben Maschine. Die Zahl der Flüge ist das Minimum mit einer einzigen Buchung; aus einer kleineren Stadt kommt oft ein Zubringerflug zum großen Flughafen dazu."
+  table:
+    head:
+    - "Abflugort"
+    - "Direktflug?"
+    - "Mindestens Flüge"
+    - "Umsteigen in"
+    rows:
+    - - "Paris"
+      - "Ja, Air France ab CDG"
+      - '1'
+      - "Auch Corsair ab Orly, mit Zwischenlandung auf La Réunion"
+    - - "London, Brüssel, Amsterdam"
+      - "Nein"
+      - '2'
+      - "Paris, Istanbul, Addis Abeba, Dubai, Nairobi"
+    - - "Berlin, Wien, Rom, Madrid, Lissabon"
+      - "Nein"
+      - '2'
+      - "Paris, Istanbul, Addis Abeba, Dubai"
+    - - "Istanbul"
+      - "Turkish Airlines, Zwischenlandung auf Mauritius"
+      - '1'
+      - "In derselben Maschine"
+    - - "Moskau"
+      - "Nein"
+      - '2'
+      - "Dubai oder Istanbul"
+    - - "Dubai"
+      - "Emirates, Zwischenlandung auf den Seychellen"
+      - '1'
+      - "In derselben Maschine"
+    - - "New York, Washington"
+      - "Nein"
+      - '2'
+      - "Addis Abeba, Paris, Istanbul, Dubai"
+    - - "Montreal, Toronto"
+      - "Nein"
+      - '2'
+      - "Paris, Addis Abeba"
+    - - "Tokio"
+      - "Nein"
+      - "2, oft 3"
+      - "Dubai, Istanbul, Paris, Addis Abeba"
+    - - "Peking, Shanghai, Guangzhou"
+      - "Nein"
+      - '2'
+      - "Addis Abeba, Dubai, Istanbul, Nairobi"
+    - - "Johannesburg, Nairobi, Addis Abeba, Mauritius, La Réunion"
+      - "Ja"
+      - '1'
+      - "Linienflüge nach Tana"
+- heading: "Aus Deutschland, Österreich, der Schweiz und dem übrigen Europa"
+  paragraphs:
+  - "Air France fliegt nonstop von Paris-Charles-de-Gaulle nach Antananarivo, in knapp 11 Stunden, von Ende Juni bis Ende Oktober 2026 fünfmal pro Woche. Air Madagascar verkauft auf diesen Flügen ebenfalls Plätze im Codeshare: Eigene Langstreckenflugzeuge hat sie nicht mehr. Corsair startet in Orly mit Zwischenlandung auf La Réunion."
+  - "Aus Berlin, Wien, Zürich, London oder Madrid gibt es keinen Direktflug. Oft ist der Weg über Paris am einfachsten, doch Turkish Airlines über Istanbul, Ethiopian Airlines über Addis Abeba und Emirates über Dubai fliegen ab fast allen großen europäischen Städten mit einem einzigen Ticket. Rechnen Sie je nach Anschluss meist mit 15 bis 22 Stunden von Tür zu Tür."
+- heading: "Aus den USA und Kanada"
+  paragraphs:
+  - "Kein Direktflug verbindet Nordamerika mit Madagaskar. Sie brauchen mindestens zwei Flüge. Die häufigste Route führt mit Ethiopian Airlines über Addis Abeba, die mehrere große US-Städte anfliegt. Weitere Möglichkeiten: ein Flug nach Paris und weiter mit Air France, oder über Istanbul oder Dubai."
+  - "Aus einer Stadt ohne Flug zu diesen Drehkreuzen kommt ein dritter Flug dazu. Die Reise dauert selten weniger als 24 Stunden, und planen Sie genug Umsteigezeit ein: Eine Verspätung über dem Atlantik kostet schnell den Anschluss."
+- heading: "Aus Japan und China"
+  paragraphs:
+  - "Zwischen China und Madagaskar gibt es keinen planmäßigen Nonstopflug. Beijing Capital Airlines hatte für den 14. Dezember 2026 einen einmaligen Flug Peking-Haikou-Antananarivo angesetzt und ihn dann wieder aus dem Flugplan genommen. Aus Guangzhou, Peking oder Shanghai steigt man meist mit Ethiopian Airlines in Addis Abeba um, oder in Dubai, Istanbul oder Nairobi."
+  - "Ab Tokio brauchen Sie mindestens zwei Flüge, über Dubai, Istanbul, Paris oder Addis Abeba. An manchen Tagen kommt bei der günstigsten Verbindung ein dritter dazu. Die Reise dauert oft mehr als 24 Stunden: Eine Nacht beim Umstieg macht die Ankunft deutlich angenehmer."
+- heading: "Aus Russland, dem Golf und dem Nahen Osten"
+  paragraphs:
+  - "Ab Moskau brauchen Sie zwei Flüge, meist über Dubai oder Istanbul. Emirates verbindet Dubai mit Antananarivo mit Zwischenlandung auf den Seychellen, in derselben Maschine; das letzte Teilstück dauert etwa 2 Std. 45. Turkish Airlines fliegt dreimal pro Woche ab Istanbul über Mauritius. Aus Riad, Kairo oder Doha steigen Sie in Dubai, Istanbul oder Addis Abeba um."
+- heading: "Was sich ändern könnte"
+  paragraphs:
+  - "Die nationale Fluggesellschaft, seit Oktober 2026 wieder Air Madagascar, kündigt an, wieder Marseille, Bangkok und China anfliegen zu wollen. Bisher sind das nur Pläne: Ihre heutige Flotte besteht aus ATR-Turbopropmaschinen. Prüfen Sie beim Buchen immer den Flugplan der Saison, denn die Airlines ändern ihre Frequenzen jede Saison."
+tips:
+- kind: bonplan
+  text: "Beginnt Ihre Reise im Norden oder auf Nosy Be, suchen Sie ein Ticket, das über Addis Abeba oder La Réunion direkt auf Nosy Be landet: Sie sparen sich Tana und einen Inlandsflug."
+- kind: avoid
+  text: "Zwei getrennte Tickets mit knappem Umstieg kaufen. Hat der erste Flug Verspätung, muss die zweite Airline weder warten noch Sie umbuchen."
+faq:
+- q: "Gibt es einen Direktflug von London oder Brüssel nach Madagaskar?"
+  a: "Nein. Ab London oder Brüssel brauchen Sie einen Umstieg, zum Beispiel in Paris, Istanbul, Addis Abeba oder Dubai."
+- q: "Wie viele Flüge brauche ich aus den USA?"
+  a: "Mindestens zwei, mit Umstieg in Addis Abeba, Paris, Istanbul oder Dubai. Aus einer mittelgroßen Stadt oft drei."
+- q: "Gibt es einen Direktflug China-Madagaskar?"
+  a: "Im Dezember 2026 keinen Linienflug. Ein einmaliger Flug ab Peking über Haikou, geplant für den 14. Dezember 2026, wurde aus dem Flugplan genommen."
+sources:
+- name: "Midi Madagasikara: Madagaskar stärkt seine Flugverbindungen"
+  url: "https://midi-madagasikara.mg/destination-madagascar-renforcement-de-la-connectivite-aerienne/"
+- name: "AeroRoutes: Turkish Airlines, Flüge Istanbul-Mauritius-Antananarivo (April 2026)"
+  url: "https://www.aeroroutes.com/eng/260416-tkjun26mru"
+- name: "AeroRoutes: Beijing Capital streicht einmaligen Madagaskar-Flug (Dezember 2026)"
+  url: "https://www.aeroroutes.com/eng/261208-jddec26tnr"
+related:
+- preparer/vols-decalage-horaire
+- preparer/aeroport-ivato
+- preparer/visa
+- preparer/bagages-perdus
+- preparer/combiner-iles
+"checked_on": "22. Dezember 2026"

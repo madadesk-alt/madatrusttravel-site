@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent dix-sept guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent dix-huit guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -324,6 +324,9 @@ items:
 - name: "Vols et décalage horaire"
   page: preparer/vols-decalage-horaire
   text: "Durée du vol, escales, décalage horaire, et arriver à Nosy Be ou Diego."
+- name: "Vols pour Madagascar depuis votre pays"
+  page: preparer/vols-par-pays
+  text: "Vol direct ou non, combien de vols depuis Londres, New York, Tokyo, Pékin ou Moscou."
 - name: "Les incontournables"
   page: preparer/incontournables
   text: "Baobabs, Tsingy, Isalo, Andasibe, Nosy Be : les sites à voir et comment les combiner."

@@ -1,12 +1,15 @@
 <!doctype html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W5584JQ6"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  try { if (localStorage.getItem('mt_consent') === 'granted') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } catch (e) {}
   gtag('js', new Date());
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
 </script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W5584JQ6"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MadaTrust Travel: practical guide to Madagascar in nine languages</title>
@@ -76,9 +79,10 @@
 <ul>
 <li><a href="/about/">About us</a> · <a href="/en/contact/">Contact</a></li>
 <li>Email: <a href="mailto:contact@madatrusttravel.com">contact@madatrusttravel.com</a> · Phone: <a href="tel:+261320570603">+261 32 05 706 03</a></li>
-<li><a href="/en/mentions-legales/">Legal notice</a> · <a href="/en/confidentialite/">Privacy</a></li>
+<li><a href="/en/mentions-legales/">Legal notice</a> · <a href="/en/confidentialite/">Privacy</a> · <button type="button" class="consent-open" data-consent-open>Cookies</button></li>
 <li><a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">Sitemap</a> · <a href="/.well-known/mcp/server-card.json">MCP server</a></li>
 </ul>
 </main>
+{% with ct={"consent_txt":"We would like to measure site traffic with Google tools that set cookies. You can accept or decline: the site works the same either way.","consent_ok":"Accept","consent_no":"Decline","consent_more":"Learn more"}, cpriv="/en/confidentialite/" %}{% include "consent.html" %}{% endwith %}
 </body>
 </html>

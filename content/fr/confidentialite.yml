@@ -51,8 +51,8 @@ sections:
 
   - heading: "Cookies et services extérieurs"
     paragraphs:
-      - "Le site n'utilise aucun cookie, ni publicitaire ni de mesure d'audience. Il n'y a donc pas de bandeau cookies à accepter. Pour compter les visites, nous utilisons Umami, un outil sans cookies : il enregistre les pages vues, le pays, la langue et le site d'où vous venez, sans vous identifier."
-      - "Les polices de caractères sont hébergées sur le site lui-même : votre navigateur ne contacte ni Google ni aucun autre service de polices. Les albums photos s'ouvrent sur le site, sans service extérieur."
+      - "Le site charge Google Tag Manager, un outil de Google qui sert à installer des outils de mesure d'audience ou de publicité. Ces outils ne déposent de cookies que si vous cliquez sur « Accepter » dans le bandeau affiché lors de votre première visite. Si vous cliquez sur « Refuser », ils ne déposent pas de cookies. Vous pouvez changer d'avis à tout moment avec le lien « Cookies » en bas de chaque page. Pour compter les visites, nous utilisons aussi Umami, un outil sans cookies : il enregistre les pages vues, le pays, la langue et le site d'où vous venez, sans vous identifier."
+      - "Les polices de caractères sont hébergées sur le site lui-même, et les albums photos s'ouvrent sur le site, sans service extérieur. Le chargement de Google Tag Manager fait en revanche contacter les serveurs de Google par votre navigateur, qui reçoivent alors votre adresse IP, comme pour toute page web."
 
   - heading: "Sécurité"
     paragraphs:

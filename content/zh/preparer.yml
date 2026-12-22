@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百一十七篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百一十八篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -324,6 +324,9 @@ items:
 - name: "航班与时差"
   page: preparer/vols-decalage-horaire
   text: "飞行时间、转机、时差，以及直飞贝岛或迭戈。"
+- name: "从各国飞往马达加斯加"
+  page: preparer/vols-par-pays
+  text: "有无直飞，从伦敦、纽约、东京、北京或莫斯科要坐几段航班。"
 - name: "必看景点"
   page: preparer/incontournables
   text: "猴面包树、石林、伊萨卢、安达西贝、贝岛：必看景点及组合方式。"

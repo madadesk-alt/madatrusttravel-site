@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Hundertsiebzehn Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertachtzehn Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -324,6 +324,9 @@ items:
 - name: "Flüge und Zeitverschiebung"
   page: preparer/vols-decalage-horaire
   text: "Flugdauer, Umstiege, Zeitverschiebung und Ankunft in Nosy Be oder Diego."
+- name: "Flüge nach Madagaskar aus Ihrem Land"
+  page: preparer/vols-par-pays
+  text: "Direkt oder nicht, wie viele Flüge ab London, New York, Tokio, Peking oder Moskau."
 - name: "Die Highlights"
   page: preparer/incontournables
   text: "Baobabs, Tsingy, Isalo, Andasibe, Nosy Be: was man sehen sollte und wie man es kombiniert."
