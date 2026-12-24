@@ -1,0 +1,70 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "带着长期用药出行"
+title: "带着长期用药去马达加斯加：处方、用量、胰岛素"
+description: "糖尿病、高血压、长期治疗：如何把药带到马达加斯加，该请医生开什么样的处方，带多少，以及在炎热和停电的情况下如何让胰岛素保持低温。"
+intro: "如果你每天都要吃药，就默认当地买不到。塔那那利佛的药店还算可以，但不是每种成分都有，到了乡下常常什么都没有。所以一切都要在出发前和医生、药师一起准备好。"
+"facts_title": "要点"
+facts:
+- label: "处方"
+  value: "写通用名，尽量用英文"
+- label: "用量"
+  value: "整个行程，再加余量"
+- label: "放在哪里"
+  value: "随身携带，分成两份"
+- label: "胰岛素"
+  value: "绝不托运，当地冷藏"
+sections:
+- heading: "该请医生开的处方"
+  paragraphs:
+  - "请医生开一张写明有效成分名称，也就是国际非专利名（INN）的处方，不要只写商品名。即使当地没有这个品牌，马达加斯加的药师也认得成分名。法国外交部还建议尽量用英文开具。"
+  - "原件随身带，复印件另放一处，比如拍照存在手机里，再发一封邮件给自己。有些药品，比如麻醉药品或部分精神类药物，有特殊规定：出发前要查清楚。"
+- heading: "带多少，放哪里"
+  paragraphs:
+  - "带够整个行程的量，再多带几天，以防航班延误或遇上气旋。保留原包装：在海关少被盘问，说明书也在手边。"
+  - "Vidal（法国药品资料库）建议把药分成两份：一份放随身行李，一份放托运箱。一个包丢了，还有另一个。必不可少的药始终随身携带。"
+  bullets:
+  - "写通用名的处方，原件和复印件"
+  - "原包装和说明书"
+  - "一份随身，一份托运"
+  - "如果带注射器、针头或医疗设备，请带医生证明"
+- heading: "糖尿病和胰岛素"
+  paragraphs:
+  - "胰岛素要随身带上飞机，不能托运，托运舱里可能结冰。在法国，规定把它列为必需液体：你可以把它和血糖仪一起放在随身行李里，数量足够整个行程，机场不能拒绝。"
+  - "到了当地，主要的问题是炎热。不是每家酒店房间都有冰箱，停电也很常见。用保温包，或者用水就能重新激活的冷却袋，可以让正在使用的胰岛素笔在长途乘车的日子里保持在合适的温度。备用的笔可以请前台放进厨房的冰箱。"
+- heading: "如果在当地药用完了"
+  paragraphs:
+  - "带着写通用名的处方，去塔那那利佛或大城市的药店。加拿大和法国都提醒要警惕假药：不要在市场或路边买药，没有医生的建议不要换药。你的旅行保险救援服务也可以帮你找医生或诊所。"
+tips:
+- kind: bonplan
+  text: "把每盒药正反面都拍下来，拍清成分名和剂量。在药店里，给药师看照片比解释快得多。"
+- kind: avoid
+  text: "把所有药都放进托运行李。行李晚两天到，你就得不带药踏上7号国道。"
+faq:
+- q: "在马达加斯加能买到常用的药吗？"
+  a: "城市药店有很多药，但不是全部，而且很少是同一个品牌。把整个疗程的药从国内带去，并保留写通用名的处方，以备需要补买。"
+- q: "胰岛素可以随身带上飞机吗？"
+  a: "可以。胰岛素和血糖仪属于必需液体，凭本人姓名的处方可以放在随身行李里。"
+- q: "药品需要在海关申报吗？"
+  a: "个人治疗、正常用量的药，带好处方和原包装即可。麻醉药品和部分精神类药物，出发前要查清楚。"
+sources:
+- name: "Vidal：旅行中的药品"
+  url: "https://www.vidal.fr/sante/voyage/avant-voyage/medicaments-voyage.html"
+- name: "法国外交部：出国旅行健康须知"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/a4_cdcs_fiche-reflexes-a_-letranger_2023_v2-4_cle01df94.pdf"
+- name: "法国生态转型部：糖尿病患者在机场"
+  url: "https://www.ecologie.gouv.fr/sites/default/files/documents/guide_diabete_aeroport.pdf"
+- name: "加拿大政府：携带药品旅行"
+  url: "https://voyage.gc.ca/fr/voyager/sante-securite/medicament"
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/valise
+- preparer/fievre-au-retour
+"checked_on": "2026年12月24日"

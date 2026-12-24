@@ -1,0 +1,62 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "洗衣服"
+title: "在马达加斯加旅行时怎么洗衣服"
+description: "几乎没有自助洗衣店，酒店洗衣服务、洗衣妇、手洗，雨季晾干：在马达加斯加环游时如何保持衣服干净。"
+intro: "马达加斯加几乎找不到自助洗衣店。两三周的环游，有两个办法：交给酒店洗，或者自己洗。两种都行，只要留出晾干的时间，雨季尤其如此。"
+"facts_title": "要点"
+facts:
+- label: "自助洗衣店"
+  value: "几乎没有"
+- label: "最简单"
+  value: "酒店洗衣服务"
+- label: "需要时间"
+  value: "一天，雨季更久"
+- label: "乡下"
+  value: "手洗"
+sections:
+- heading: "酒店洗衣服务"
+  paragraphs:
+  - "大多数酒店，即使是简朴的，也能帮你洗衣服。大酒店有洗衣机，其他的常常交给洗衣妇。交衣服之前问清按件还是按袋收费，以及什么时候能拿回来。"
+  - "衣服常常是手洗、搓洗，然后在太阳下晒干。这样洗得干净，但会磨损娇贵的衣物，也会褪色。娇贵的衣服、丝绸和功能性服装还是自己留着。"
+- heading: "在行程中安排洗衣"
+  paragraphs:
+  - "在住两晚的酒店交洗：只住一晚可能晾不干。7号国道上，按你的节奏，安齐拉贝、拉努马法纳或伊萨卢都适合洗衣。雨季在东海岸或雨林里，衣服可能好几天都是潮的。"
+- heading: "自己洗"
+  paragraphs:
+  - "一块马赛皂或旅行洗衣液、一根弹力晾衣绳和几个夹子就够了。晚上洗，把衣服卷在毛巾里拧干，晾在遮蔽处。选速干的衣服：轻薄化纤、美利奴羊毛、亚麻。"
+  - "在乡下和村子里，不要直接在河里或泉水里用肥皂洗衣服：下游的人用这些水喝和做饭。有些地方还是 fady，也就是习俗禁忌之地：先问问导游。"
+  bullets:
+  - "旅行洗衣液或肥皂"
+  - "晾衣绳和几个夹子"
+  - "装湿衣服的防水袋"
+  - "速干衣服"
+tips:
+- kind: bonplan
+  text: "衣服比你想的少带一些，行程中安排在酒店洗两次。坐丛林出租车和小飞机时包会轻很多。"
+- kind: avoid
+  text: "不打招呼就把娇贵的衬衫或裙子交出去。手搓后在烈日下暴晒，可能洗坏或褪色。"
+faq:
+- q: "马达加斯加有洗衣店吗？"
+  a: "自助洗衣店很少。一般交给酒店洗，或者自己洗。"
+- q: "衣服多久能拿回来？"
+  a: "通常一天，雨季有时更久。在住两晚的酒店交洗。"
+- q: "衣服会洗坏吗？"
+  a: "手洗和日晒会磨损娇贵的面料，也会褪色。娇贵的衣服自己留着。"
+sources:
+- name: "Expat.com：关于马达加斯加洗衣店和洗衣妇的论坛"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/829707-ouverture-dune-laverie-automatique.html"
+- name: "Expat.com：关于马达加斯加洗衣妇的论坛"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/726780-lavandieres-gasy.html"
+related:
+- preparer/valise
+- preparer/s-habiller
+- preparer/hotels
+- preparer/rn7
+- preparer/meilleure-saison
+"checked_on": "2026年12月24日"

@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百二十篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百二十四篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -18,6 +18,9 @@ items:
 - name: "健康与疟疾"
   page: preparer/sante
   text: "疫苗、疟疾、饮水、医疗和保险：需要准备什么。"
+- name: "带着长期用药出行"
+  page: preparer/traitement-medical
+  text: "写通用名的处方、用量、在炎热中让胰岛素保持低温。"
 - name: "从马达加斯加回来后发烧"
   page: preparer/fievre-au-retour
   text: "为什么首先想到疟疾，何时就医，要告诉医生什么。"
@@ -99,6 +102,9 @@ items:
 - name: "行李清单"
   page: preparer/valise
   text: "衣物、药品、装备和证件：一份不遗漏的清单。"
+- name: "洗衣服"
+  page: preparer/linge
+  text: "酒店服务、洗衣妇、手洗和晾干。"
 - name: "带孩子旅行"
   page: preparer/en-famille
   text: "和孩子一起旅行：路线、健康、证件和孩子喜欢的活动。"
@@ -111,6 +117,9 @@ items:
 - name: "电话与网络"
   page: preparer/telephone-internet
   text: "运营商、SIM卡、eSIM、移动支付和网络覆盖。"
+- name: "手机丢失或被盗"
+  page: preparer/telephone-vole
+  text: "停用号码和移动钱包、报警、补办号码。"
 - name: "实用应用与离线地图"
   page: preparer/applis-cartes
   text: "离线地图、无网马达加斯加语和动植物识别：出发前要装的应用。"
@@ -222,6 +231,9 @@ items:
 - name: "可以带回什么"
   page: preparer/rapporter-douane
   text: "香草、宝石、木制品、现金：离境时的海关规定。"
+- name: "寄明信片或包裹"
+  page: preparer/courrier-colis
+  text: "明信片、纪念品包裹、时效和海关。"
 - name: "买香草"
   page: preparer/vanille
   text: "辨认好香草荚、价格、保存和海关。"

@@ -1,0 +1,65 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "寄明信片或包裹"
+title: "从马达加斯加寄明信片或包裹"
+description: "明信片、信件、一箱纪念品：如何通过 Paositra Malagasy 从马达加斯加寄信，哪些邮局收国际包裹，要等多久，以及哪些东西不能寄。"
+intro: "马达加斯加的邮政叫 Paositra Malagasy，一张明信片寄到欧洲常常要两到三周。纪念品包裹不是每个邮局都能寄，海关规定和你的行李箱一样。"
+"facts_title": "要点"
+facts:
+- label: "邮政"
+  value: "Paositra Malagasy"
+- label: "寄到欧洲"
+  value: "通常 2-3 周"
+- label: "国际包裹"
+  value: "只能在有海关的少数邮局寄"
+- label: "EMS 重量上限"
+  value: "30 公斤"
+sections:
+- heading: "明信片和信件"
+  paragraphs:
+  - "旅游城镇的书店、手工艺品店和酒店都卖明信片。邮票在邮局买：尽量在大城市寄，邮件发往塔那那利佛和机场更快。一张明信片的邮资是几千阿里亚里。"
+  - "寄到欧洲要两到三周，有时更久。如果想让明信片比你先到，第一周就写好寄出。"
+- heading: "寄一箱纪念品"
+  paragraphs:
+  - "Paositra Malagasy 有国际服务 EMS，可以寄信件、文件和 30 公斤以内的包裹。但不是所有邮局都能寄国际包裹：必须是有海关的邮局，全国只有几处。在塔那那利佛，打包之前先去邮政总局问清楚。"
+  - "DHL 等私营快递在塔那那利佛也有网点。速度更快，追踪更方便，但价格高得多。"
+  bullets:
+  - "包裹敞开，供海关检查"
+  - "写明内容和价值的清单"
+  - "你的护照"
+  - "需要证书的物品的发票和证书"
+- heading: "哪些东西不能寄"
+  paragraphs:
+  - "包裹和你的行李箱过同样的海关。禁止出口的东西，比如受保护物种、化石或没有文件的珍贵木材，邮寄也不行。香草、宝石和木雕需要同样的证书。《可以带回什么》这篇指南详细说明了这些规定。"
+- heading: "在马达加斯加收包裹"
+  paragraphs:
+  - "旅行期间让人往马达加斯加寄包裹，通常不是好主意。地址常常不准确，时间长，到达时可能还要付费和交税。如果需要什么东西，不如问问你的旅行社或酒店当地能不能买到。"
+tips:
+- kind: bonplan
+  text: "重的或易碎的纪念品，出发前比较一下航班加购行李和寄包裹的价格。加购行李往往更便宜，而且和你一起到。"
+- kind: avoid
+  text: "提前打包封好。到了邮局，多半会被要求打开检查。"
+faq:
+- q: "从马达加斯加寄明信片到欧洲要多久？"
+  a: "通常两到三周，有时更久。在大城市寄可以快几天。"
+- q: "可以在任何邮局寄包裹吗？"
+  a: "不行。国际包裹只能从少数有海关的邮局寄出。打包前先问清楚。"
+- q: "可以邮寄香草吗？"
+  a: "规定和行李一样，需要同样的文件。请向邮局和卖家确认需要什么。"
+sources:
+- name: "Annuaire.mg：Paositra Malagasy 国际业务与邮局"
+  url: "https://annuaire.mg/paositra/"
+- name: "Ship24：Paositra Malagasy 国际邮寄时效与资费"
+  url: "https://ship24.com/couriers/paositra-malagasy-tracking"
+related:
+- preparer/rapporter-douane
+- preparer/souvenirs
+- preparer/vanille
+- preparer/pierres-precieuses
+- preparer/budget
+"checked_on": "2026年12月24日"
