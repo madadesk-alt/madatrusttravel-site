@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ciento veinticuatro guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Ciento veintiséis guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -186,6 +186,12 @@ items:
 - name: "Dormir en casa de una familia"
   page: preparer/chez-l-habitant
   text: "Dónde y cómo alojarse con una familia, y las normas de cortesía."
+- name: "Invitado en una familia"
+  page: preparer/invite-repas
+  text: "Anunciarse, compartir el arroz, dar las gracias: las costumbres cuando le invitan."
+- name: "Turismo comunitario"
+  page: preparer/tourisme-communautaire
+  text: "Anja, Mitsinjo: lugares gestionados por los pueblos, donde su dinero se queda allí."
 - name: "Los tiempos de trayecto reales"
   page: preparer/temps-de-trajet
   text: "Cuántas horas entre las grandes etapas, y por qué todo tarda más."

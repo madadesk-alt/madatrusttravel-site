@@ -1,0 +1,68 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Zu Gast bei einer Familie"
+title: "Zum Essen bei einer madagassischen Familie: die Bräuche"
+description: "Ein Guide, Fahrer oder Freund lädt Sie zu sich ein? Wie man sich ankündigt, was man mitbringt, wie das Essen abläuft und wie man ohne Kränkung geht."
+intro: "Es kommt oft vor, dass ein Fahrer, ein Guide oder eine unterwegs getroffene Familie Sie zum Essen einlädt. Das ist ein Zeichen von Vertrauen. Ein paar einfache Bräuche helfen, Fettnäpfchen zu vermeiden, in der Stadt wie auf dem Land."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Bei der Ankunft"
+  value: "„Haody!“ vom Hof aus"
+- label: "Mitbringen"
+  value: "Ein kleines Geschenk: Kaffee, Zucker, Obst"
+- label: "Am Tisch"
+  value: "Warten, bis man zum Anfangen eingeladen wird"
+- label: "Beim Gehen"
+  value: "„Misaotra betsaka“, vielen Dank"
+sections:
+- heading: "Ankommen und sich ankündigen"
+  paragraphs:
+  - "Traditionell klopft man nicht immer an die Tür. Man kündigt sich vom Hof aus mit „Haody!“ an, und das Haus antwortet „Mandrosoa!“, herein. Ein madagassischer Ethnologe beschrieb diesen Brauch schon in den 1950er-Jahren, und man hört ihn auf dem Land noch heute."
+  - "Drinnen begrüßen Sie zuerst die Älteren. Lässt die Familie die Schuhe am Eingang, machen Sie es genauso. Wahrscheinlich bekommen Sie den besten Platz: Setzen Sie sich dorthin, wo man es Ihnen zeigt."
+- heading: "Das Essen, rund um den Reis"
+  paragraphs:
+  - "Der Reis steht in der Mitte, serviert mit einer oder mehreren Beilagen, dem Laoka: Blattgemüse, Bohnen, Fleisch oder Fisch. Warten Sie, bis man Sie einlädt anzufangen. In vielen Familien wird das Familienoberhaupt zuerst bedient und beginnt vor den anderen."
+  - "Man isst mit dem Löffel. Probieren Sie von allem ein wenig, auch nur eine kleine Menge: Ein Gericht rundweg abzulehnen, kann kränken. Haben Sie eine Allergie, eine Diät oder ein Fady zu beachten, sagen Sie es vor dem Essen, notfalls über Ihren Guide. Oft gibt es auch Ranovola, ein im Reistopf gekochtes Wasser mit leicht geröstetem Geschmack."
+- heading: "Was man besser vermeidet"
+  paragraphs:
+  - "Jede Familie kann eigene Fady haben, Verbote, die mit einem Lebensmittel, einer Geste oder einem Teil des Hauses verbunden sind. Fragen Sie Ihren Guide vor der Ankunft."
+  bullets:
+  - "Mit dem Finger auf jemanden zeigen, vor allem auf Ältere"
+  - "Das Innere oder Menschen ohne zu fragen fotografieren"
+  - "Die Einfachheit des Hauses kommentieren"
+  - "Das Essen wie im Restaurant bezahlen, wenn man als Freund eingeladen wurde"
+- heading: "Sich verabschieden"
+  paragraphs:
+  - "Man geht nicht abrupt. Danken Sie der Familie, ein paar Sätze genügen, und verabschieden Sie sich von den Älteren. Oft begleitet Sie jemand bis zum Tor oder bis ans Ende des Weges."
+  - "Haben Sie Fotos mit der Familie gemacht, bieten Sie an, sie per WhatsApp zu schicken, oder lassen Sie sie in der Stadt drucken und geben Sie sie Ihrem Guide. Familien freuen sich darüber oft mehr als über einen Gegenstand."
+tips:
+- kind: bonplan
+  text: "Lassen Sie sich vor der Ankunft von Ihrem Guide einen kurzen Dankessatz auf Madagassisch beibringen. Am Ende des Essens gesagt, bringt er den ganzen Tisch zum Lächeln."
+- kind: avoid
+  text: "Sagen, Sie hätten keinen Hunger, um einem Gericht auszuweichen. Nehmen Sie ein wenig und lassen Sie den Rest."
+faq:
+- q: "Was sagt man, wenn man in Madagaskar bei jemandem ankommt?"
+  a: "Traditionell kündigt man sich mit „Haody!“ an, und man antwortet Ihnen „Mandrosoa!“, herein. Danach begrüßt man zuerst die Älteren."
+- q: "Was bringt man mit, wenn man eingeladen ist?"
+  a: "Ein kleines nützliches Geschenk oder etwas zum Teilen: Kaffee, Zucker, Obst, Kekse für die Kinder. Geben Sie kein Geld, wenn man Sie als Freund einlädt."
+- q: "Darf man ein Gericht ablehnen?"
+  a: "Besser ein wenig probieren. Bei Allergie, Diät oder Fady sagen Sie es vor dem Essen."
+sources:
+- name: "Georges Ramamonjy, „De quelques attitudes et coutumes merina“, Mémoires de l'Institut scientifique de Madagascar, 1952 (französisch)"
+  url: "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers21-02/28195.pdf"
+- name: "Jean-Pierre Domenichini, „Pratiques culinaires et repas à Madagascar“, Revue historique de l'océan Indien, 2013 (französisch)"
+  url: "https://hal.univ-reunion.fr/hal-03419227v1/document"
+related:
+- preparer/chez-l-habitant
+- culture/fihavanana
+- culture/cuisine
+- culture/riz
+- preparer/mots-malgaches
+- culture/fady
+- preparer/vegetarien-allergies
+"checked_on": "24. Dezember 2026"

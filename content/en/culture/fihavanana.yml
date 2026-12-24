@@ -1,0 +1,67 @@
+template: article
+kicker: "Culture"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Culture"
+name: "Fihavanana"
+title: "Fihavanana: the idea behind Malagasy hospitality"
+description: "Fihavanana ties families, neighbours and ancestors together in Madagascar. What the word means, how people live it and what it changes for you."
+intro: "Travellers come home from Madagascar talking about the welcome. Behind that hospitality is a word you will hear often: fihavanana. It comes from havana, \"relative\", and no European language has an exact equivalent. People translate it as kinship, harmony, solidarity or good relations."
+"facts_title": "Key facts"
+facts:
+- label: "The word"
+  value: "From havana, \"relative\""
+- label: "What it covers"
+  value: "Mutual help, good relations, respect for elders"
+- label: "The proverb"
+  value: "Better to lose a little money than a little fihavanana"
+- label: "For you"
+  value: "Take your time, greet people, don't rush"
+sections:
+- heading: "What the word means"
+  paragraphs:
+  - "Fihavanana starts with the family, then reaches out to neighbours, friends, the village and even the ancestors. It is the idea that people live in peace because they owe each other something. Some writers compare it to ubuntu in southern Africa."
+  - "A proverb everyone knows puts it this way: \"Aleo very tsikalakalam-bola toy izay very tsikalakalam-pihavanana.\" Better to lose a little money than to lose a little fihavanana."
+- heading: "How people live it"
+  paragraphs:
+  - "In the countryside, fihavanana works like a set of rules everyone knows. The demographer Frédéric Sandron describes it as a system that shapes relations between people, how they behave and how they cope with hard times. Neighbours help each other plant rice or build a house, knowing they will get help in return."
+  - "A birth, a wedding or a funeral brings the whole neighbourhood together, and everyone contributes money, rice or work. Failing to tell someone about a ceremony, or staying away without a reason, can damage a relationship for a long time."
+- heading: "What it changes for you"
+  paragraphs:
+  - "You will often be offered a drink, the best chair, a place at the table. Take the time to respond to that welcome. Greet people before you ask for anything, even directions, and let the conversation settle in."
+  - "In the name of fihavanana, people also avoid open conflict. A blunt \"no\" is rare, and someone who raises their voice loses face more than they gain. If a price or a room does not suit you, talk it over calmly, with a smile, and go through your guide if needed."
+  bullets:
+  - "Greet before talking business"
+  - "Accept at least one drink when it is offered"
+  - "Stay calm when you negotiate"
+  - "Say thank you as you leave: \"Misaotra betsaka\""
+- heading: "A more complicated value than it seems"
+  paragraphs:
+  - "Fihavanana is often presented as a national, almost official value. Historians point out that the idea of a fihavanana shared by the whole island was largely built in the 20th century. In the south, among the Bara, people speak of filongoa for solidarity between relatives, and the national discourse carries little weight there."
+  - "In towns, with poverty and a more individual way of life, these ties loosen. The welcome you receive stays warm, but Malagasy people, like people everywhere, have their bonds, their tensions and their family quarrels."
+tips:
+- kind: bonplan
+  text: "Learn \"Misaotra betsaka\", thank you very much, and \"Veloma\", goodbye. Said at the right moment, these two phrases open more doors than a tip."
+- kind: avoid
+  text: "Raising your voice over a price or a room. You lose face, and often the argument too."
+faq:
+- q: "What does fihavanana mean?"
+  a: "The word comes from havana, \"relative\". It describes the bond of solidarity and good relations that links family, neighbours, the village and the ancestors."
+- q: "Does fihavanana explain Malagasy hospitality?"
+  a: "Largely. Receiving guests well, sharing and avoiding conflict are part of what fihavanana expects of everyone, including towards a visitor."
+- q: "How can I respect fihavanana when travelling?"
+  a: "Greet before you ask, accept at least a little of what you are offered, stay calm in discussions and say thank you when you leave."
+sources:
+- name: "Wikipedia: Fihavanana"
+  url: "https://en.wikipedia.org/wiki/Fihavanana"
+- name: "Frédéric Sandron, \"Le fihavanana à Madagascar\", Revue Tiers-Monde, 2008 (in French)"
+  url: "https://econpapers.repec.org/RePEc:cai:rtmarc:rtm_195_0507"
+related:
+- culture/kabary
+- culture/mora-mora
+- culture/fady
+- preparer/chez-l-habitant
+- culture/peuples
+- preparer/invite-repas
+"checked_on": "24 December 2026"

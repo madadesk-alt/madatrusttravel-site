@@ -1,0 +1,66 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Community tourism"
+title: "Community tourism in Madagascar: Anja, Mitsinjo and more"
+description: "Reserves run by villagers, guides from the village: how to travel in Madagascar so your money stays local, with Anja and Mitsinjo as examples."
+intro: "In several parts of Madagascar, local people manage the forest, train the guides and collect the entrance fees. Visiting these sites is the most direct way to let a village benefit from your trip. Two well-known examples sit on the classic routes: Anja on the RN7, and Mitsinjo in Andasibe."
+"facts_title": "Key facts"
+facts:
+- label: "The idea"
+  value: "A local association runs the site"
+- label: "Two examples"
+  value: "Anja (RN7) and Mitsinjo (Andasibe)"
+- label: "Where the money goes"
+  value: "Guides, patrols, replanting, village projects"
+- label: "How to visit"
+  value: "At the site entrance, or through your guide"
+sections:
+- heading: "Anja, the villagers' reserve on the RN7"
+  paragraphs:
+  - "Anja reserve lies beside the RN7, about fifteen kilometres south of Ambalavao, at the foot of three huge granite boulders. In 2001, after years of illegal logging, people from six villages set up the Anja Miray association to protect the forest."
+  - "Visitor money pays for patrols that watch the forest, wildlife counts and replanting. It also funds support for elderly and disabled villagers. In 2012 the project won the United Nations Equator Prize. You see free-roaming ring-tailed lemurs, caves and tombs, with a guide from the village."
+- heading: "Mitsinjo, the Andasibe guides' forest"
+  paragraphs:
+  - "Association Mitsinjo was founded in 1999 in Andasibe by local people who worked as guides. Since 2003 it has managed the former Analamazaotra forest station, right opposite the national park entrance, under a contract that runs until 2037."
+  - "All its members come from the area. Using nurseries of native trees, the association had replanted almost 500 hectares by the end of 2022, and indris have come back. It runs day and night walks, often quieter than in the neighbouring park. Ask at the desk whether you can plant a tree during your visit."
+- heading: "Spotting a genuine community project"
+  paragraphs:
+  - "Some sites call themselves \"community\" with little real link to the village. A few simple questions, asked at the entrance or of your guide, are usually enough to find out who benefits."
+  bullets:
+  - "Who runs the site: a village association, an NGO, a private owner?"
+  - "What does the entrance fee pay for?"
+  - "Are the guides from the village?"
+  - "Does the receipt carry the association's name?"
+- heading: "Going further: staying in the village"
+  paragraphs:
+  - "Around several community-run sites, families also host travellers overnight, arranged through a guide. You visit the forest by day and eat dinner with a village family in the evening. Our guide \"Staying with a local family\" explains how it works."
+tips:
+- kind: bonplan
+  text: "Stop at Anja on the same day as Ambalavao: the zebu market and the Antemoro paper workshop are a few minutes' drive away."
+- kind: avoid
+  text: "Following the first guide who approaches you in the car park. Pay at the association's desk and take the guide it assigns."
+faq:
+- q: "What is community tourism in Madagascar?"
+  a: "Sites run by local people, often a forest or reserve, where visitor money pays village guides, protection of the site and local projects."
+- q: "How much does a visit to Anja cost?"
+  a: "The price changes. You pay at the entrance, and the visit is with a village guide. Ask for the current price at the desk."
+- q: "Can you visit Mitsinjo at night?"
+  a: "Yes, the association runs night walks. Ask at its desk, opposite the entrance to Andasibe national park."
+sources:
+- name: "Futura-Sciences (AFP): Anja's ecotourism rewarded in Rio (in French)"
+  url: "https://www.futura-sciences.com/planete/actualites/developpement-durable-madagascar-nouveau-succes-ecotourisme-recompense-rio-39397/"
+- name: "Lemur Conservation Network: Association Mitsinjo"
+  url: "https://www.lemurconservationnetwork.org/organization/association-mitsinjo/"
+related:
+- destinations/ambalavao
+- destinations/andasibe
+- nature/maki-catta
+- preparer/chez-l-habitant
+- preparer/reserves-privees
+- preparer/volontariat
+"checked_on": "24 December 2026"

@@ -1,0 +1,66 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Gemeindetourismus"
+title: "Gemeindetourismus in Madagaskar: Anja, Mitsinjo und andere"
+description: "Von Dorfbewohnern geführte Reservate, Guides aus dem Dorf: So reisen Sie in Madagaskar, damit Ihr Geld vor Ort bleibt, mit Anja und Mitsinjo."
+intro: "In mehreren Regionen Madagaskars verwalten die Bewohner selbst den Wald, bilden die Guides aus und kassieren den Eintritt. Diese Orte zu besuchen ist der direkteste Weg, ein Dorf an Ihrer Reise teilhaben zu lassen. Zwei bekannte Beispiele liegen an den klassischen Routen: Anja an der RN7 und Mitsinjo in Andasibe."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Das Prinzip"
+  value: "Ein lokaler Verein führt den Ort"
+- label: "Zwei Beispiele"
+  value: "Anja (RN7) und Mitsinjo (Andasibe)"
+- label: "Wohin das Geld geht"
+  value: "Guides, Überwachung, Aufforstung, Dorfprojekte"
+- label: "Wie hinkommen"
+  value: "Am Eingang oder über Ihren Guide"
+sections:
+- heading: "Anja, das Reservat der Dorfbewohner an der RN7"
+  paragraphs:
+  - "Das Reservat Anja liegt an der RN7, etwa fünfzehn Kilometer südlich von Ambalavao, am Fuß von drei riesigen Granitfelsen. 2001, nach Jahren illegaler Abholzung, gründeten die Bewohner von sechs Dörfern den Verein Anja Miray, um den Wald zu schützen."
+  - "Das Geld der Besucher bezahlt Patrouillen, die den Wald überwachen, die Zählung der Tiere und die Aufforstung. Es finanziert auch eine Hilfe für ältere und behinderte Menschen im Dorf. 2012 erhielt das Projekt den Äquator-Preis der Vereinten Nationen. Mit einem Guide aus dem Dorf sehen Sie freilebende Kattas, Höhlen und Gräber."
+- heading: "Mitsinjo, der Wald der Guides von Andasibe"
+  paragraphs:
+  - "Der Verein Mitsinjo wurde 1999 in Andasibe von Bewohnern gegründet, die als Guides arbeiteten. Seit 2003 verwaltet er die ehemalige Forststation Analamazaotra, direkt gegenüber dem Eingang des Nationalparks, mit einem Vertrag bis 2037."
+  - "Alle Mitglieder stammen aus der Gegend. Mit Baumschulen heimischer Arten hatte der Verein bis Ende 2022 fast 500 Hektar wieder aufgeforstet, und die Indris sind zurückgekehrt. Er bietet Führungen bei Tag und bei Nacht an, oft ruhiger als im benachbarten Park. Fragen Sie am Empfang, ob Sie bei Ihrem Besuch einen Baum pflanzen können."
+- heading: "Ein echtes Gemeindeprojekt erkennen"
+  paragraphs:
+  - "Manche Orte nennen sich „gemeindebasiert“, ohne viel mit dem Dorf zu tun zu haben. Ein paar einfache Fragen am Eingang oder an Ihren Guide reichen meist, um zu wissen, wem der Ort nützt."
+  bullets:
+  - "Wer führt den Ort: ein Dorfverein, eine NGO, ein Privatmann?"
+  - "Wofür wird der Eintritt verwendet?"
+  - "Kommen die Guides aus dem Dorf?"
+  - "Trägt die Quittung den Namen des Vereins?"
+- heading: "Weiter gehen: im Dorf übernachten"
+  paragraphs:
+  - "Rund um mehrere von Bewohnern geführte Orte nehmen Familien Reisende auch über Nacht auf, vermittelt durch einen Guide. Tagsüber besuchen Sie den Wald, abends essen Sie mit einer Familie aus dem Dorf. Unser Ratgeber „Bei Einheimischen übernachten“ erklärt, wie das abläuft."
+tips:
+- kind: bonplan
+  text: "Halten Sie in Anja am selben Tag wie in Ambalavao: Der Zebumarkt und die Werkstatt für Antemoro-Papier sind nur wenige Fahrminuten entfernt."
+- kind: avoid
+  text: "Dem ersten Guide folgen, der Sie auf dem Parkplatz anspricht. Bezahlen Sie am Empfang des Vereins und nehmen Sie den Guide, den er Ihnen zuteilt."
+faq:
+- q: "Was ist Gemeindetourismus in Madagaskar?"
+  a: "Orte, die von den Bewohnern geführt werden, oft ein Wald oder ein Reservat, wo das Geld der Besucher die Guides aus dem Dorf, den Schutz des Ortes und lokale Projekte bezahlt."
+- q: "Was kostet der Besuch in Anja?"
+  a: "Der Preis ändert sich. Man zahlt am Eingang, und der Besuch erfolgt mit einem Guide aus dem Dorf. Fragen Sie am Empfang nach dem aktuellen Preis."
+- q: "Kann man Mitsinjo nachts besuchen?"
+  a: "Ja, der Verein bietet Nachtführungen an. Erkundigen Sie sich an seinem Empfang gegenüber dem Eingang des Nationalparks Andasibe."
+sources:
+- name: "Futura-Sciences (AFP): Anjas Ökotourismus in Rio ausgezeichnet (französisch)"
+  url: "https://www.futura-sciences.com/planete/actualites/developpement-durable-madagascar-nouveau-succes-ecotourisme-recompense-rio-39397/"
+- name: "Lemur Conservation Network: Association Mitsinjo (englisch)"
+  url: "https://www.lemurconservationnetwork.org/organization/association-mitsinjo/"
+related:
+- destinations/ambalavao
+- destinations/andasibe
+- nature/maki-catta
+- preparer/chez-l-habitant
+- preparer/reserves-privees
+- preparer/volontariat
+"checked_on": "24. Dezember 2026"
