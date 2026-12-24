@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百二十四篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百二十六篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -186,6 +186,12 @@ items:
 - name: "住在当地人家"
   page: preparer/chez-l-habitant
   text: "在哪里、怎样住进当地家庭，以及礼节规矩。"
+- name: "受邀到家里做客"
+  page: preparer/invite-repas
+  text: "通报来访、分享米饭、道谢：受邀做客的习俗。"
+- name: "社区旅游"
+  page: preparer/tourisme-communautaire
+  text: "安贾、米特辛朱：由村庄管理、让钱留在当地的地方。"
 - name: "真实的路上时间"
   page: preparer/temps-de-trajet
   text: "主要站点之间要几个小时，以及为什么一切都更费时间。"
