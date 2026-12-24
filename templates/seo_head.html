@@ -25,7 +25,7 @@
 {% set _ = _items.append({"@type": "ListItem", "position": _items|length + 1, "name": page.name}) %}
 {% set _ = _graph.append({"@type": "BreadcrumbList", "itemListElement": _items}) %}
 {% if page.template in ['article', 'destination', 'itinerary'] %}
-{% set _art = {"@type": "Article", "headline": page.title.split(' | ')[0], "description": page.description, "inLanguage": lang, "mainEntityOfPage": config.site_url ~ page.url, "image": _img, "author": {"@id": config.site_url ~ "/#org"}, "dateModified": config.content_updated, "publisher": _org} %}
+{% set _art = {"@type": "Article", "headline": page.title.split(' | ')[0], "description": page.description, "inLanguage": lang, "mainEntityOfPage": config.site_url ~ page.url, "image": _img, "author": {"@id": config.site_url ~ "/#org"}, "dateModified": page.lastmod, "publisher": _org} %}
 {% set _ = _graph.append(_art) %}
 {% endif %}
 {% if page.faq %}{% set _q = [] %}{% for f in page.faq %}{% set _ = _q.append({"@type": "Question", "name": f.q, "acceptedAnswer": {"@type": "Answer", "text": f.a}}) %}{% endfor %}{% set _ = _graph.append({"@type": "FAQPage", "mainEntity": _q}) %}{% endif %}
