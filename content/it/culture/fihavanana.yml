@@ -1,0 +1,67 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "Fihavanana"
+title: "Il fihavanana, la chiave dell'ospitalità malgascia"
+description: "Il fihavanana unisce famiglie, vicini e antenati in Madagascar. Che cosa significa la parola, come si vive ogni giorno e che cosa cambia per voi."
+intro: "I viaggiatori tornano dal Madagascar parlando dell'accoglienza. Dietro questa ospitalità c'è una parola che sentirete spesso: fihavanana. Viene da havana, «parente», e nessuna lingua europea ha un equivalente esatto. La si traduce con parentela, intesa, solidarietà o buon rapporto."
+"facts_title": "L'essenziale"
+facts:
+- label: "La parola"
+  value: "Viene da havana, «parente»"
+- label: "Che cosa comprende"
+  value: "Aiuto reciproco, buona intesa, rispetto per gli anziani"
+- label: "Il proverbio"
+  value: "Meglio perdere un po' di denaro che un po' di fihavanana"
+- label: "Per voi"
+  value: "Prendersi tempo, salutare, non avere fretta"
+sections:
+- heading: "Che cosa significa la parola"
+  paragraphs:
+  - "Il fihavanana parte dalla famiglia e si estende ai vicini, agli amici, al villaggio e perfino agli antenati. È l'idea che si vive in pace perché ognuno deve qualcosa agli altri. Alcuni autori lo accostano all'ubuntu dell'Africa australe."
+  - "Un proverbio che tutti conoscono lo dice così: «Aleo very tsikalakalam-bola toy izay very tsikalakalam-pihavanana». Meglio perdere un po' di denaro che perdere un po' di fihavanana."
+- heading: "Come si vive ogni giorno"
+  paragraphs:
+  - "Nelle campagne il fihavanana funziona come un insieme di regole che tutti conoscono. Il demografo Frédéric Sandron lo descrive come un sistema che regola i rapporti tra le persone, il modo di comportarsi e il modo di affrontare i momenti difficili. I vicini si aiutano a trapiantare il riso o a costruire una casa, sapendo che saranno aiutati a loro volta."
+  - "Una nascita, un matrimonio o un lutto riuniscono tutto il vicinato, e ognuno porta la sua parte, in denaro, in riso o in lavoro. Non avvisare qualcuno di una cerimonia, o non andarci senza motivo, può rovinare un rapporto a lungo."
+- heading: "Che cosa cambia per voi"
+  paragraphs:
+  - "Vi offriranno spesso da bere, la sedia migliore, un posto a tavola. Prendetevi il tempo di rispondere a questa accoglienza. Salutate prima di chiedere qualcosa, anche solo un'indicazione, e lasciate che la conversazione prenda il suo ritmo."
+  - "In nome del fihavanana si evita anche il conflitto aperto. Un «no» secco è raro, e chi alza la voce perde la faccia più di quanto guadagni. Se un prezzo o una camera non vi vanno bene, parlatene con calma, sorridendo, e passate dalla vostra guida se serve."
+  bullets:
+  - "Salutare prima di parlare di affari"
+  - "Accettare almeno da bere quando ve lo offrono"
+  - "Restare calmi in una trattativa"
+  - "Ringraziare quando ve ne andate: «Misaotra betsaka», grazie mille"
+- heading: "Un valore più sfumato di quanto si dica"
+  paragraphs:
+  - "Il fihavanana viene spesso presentato come un valore nazionale, quasi ufficiale. Alcuni storici ricordano che l'idea di un fihavanana comune a tutta l'isola si è costruita soprattutto nel Novecento. Nel Sud, presso i Bara, si parla piuttosto di filongoa per la solidarietà tra parenti, e il discorso nazionale vi ha poca eco."
+  - "In città, con la povertà e una vita più individuale, i legami si allentano. L'accoglienza che riceverete resta calorosa, ma i malgasci hanno, come ovunque, i loro legami, le loro tensioni e i loro litigi di famiglia."
+tips:
+- kind: bonplan
+  text: "Imparate «Misaotra betsaka», grazie mille, e «Veloma», arrivederci. Dette al momento giusto, queste due parole aprono più porte di una mancia."
+- kind: avoid
+  text: "Alzare la voce per risolvere una disputa su un prezzo o una camera. Perdete la faccia, e spesso anche la discussione."
+faq:
+- q: "Che cosa significa fihavanana?"
+  a: "La parola viene da havana, «parente». Indica il legame di solidarietà e buona intesa che unisce la famiglia, i vicini, il villaggio e gli antenati."
+- q: "Il fihavanana spiega l'ospitalità malgascia?"
+  a: "In gran parte. Accogliere bene, condividere ed evitare i conflitti fanno parte di ciò che il fihavanana si aspetta da ciascuno, anche verso un visitatore."
+- q: "Come rispettare il fihavanana in viaggio?"
+  a: "Salutate prima di chiedere, accettate almeno un po' di ciò che vi offrono, restate calmi nelle discussioni e ringraziate quando ve ne andate."
+sources:
+- name: "Wikipedia (in inglese): Fihavanana"
+  url: "https://en.wikipedia.org/wiki/Fihavanana"
+- name: "Frédéric Sandron, «Le fihavanana à Madagascar», Revue Tiers-Monde, 2008 (in francese)"
+  url: "https://econpapers.repec.org/RePEc:cai:rtmarc:rtm_195_0507"
+related:
+- culture/kabary
+- culture/mora-mora
+- culture/fady
+- preparer/chez-l-habitant
+- culture/peuples
+- preparer/invite-repas
+"checked_on": "24 dicembre 2026"

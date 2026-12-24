@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent vingt-quatre guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent vingt-six guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -186,6 +186,12 @@ items:
 - name: Dormir chez l'habitant
   page: preparer/chez-l-habitant
   text: 'Où et comment loger dans une famille, et les règles de politesse.'
+- name: "Invité dans une famille"
+  page: preparer/invite-repas
+  text: "S'annoncer, partager le riz, remercier : les usages quand on est invité."
+- name: "Tourisme communautaire"
+  page: preparer/tourisme-communautaire
+  text: "Anja, Mitsinjo : des sites gérés par les villages, où votre argent reste sur place."
 - name: Les vrais temps de trajet
   page: preparer/temps-de-trajet
   text: 'Combien d''heures entre les grandes étapes, et pourquoi tout prend plus longtemps.'

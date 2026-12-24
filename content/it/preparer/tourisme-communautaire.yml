@@ -1,0 +1,66 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Turismo comunitario"
+title: "Turismo comunitario in Madagascar: Anja, Mitsinjo e altri"
+description: "Riserve gestite dagli abitanti, guide del villaggio: come viaggiare in Madagascar perché il vostro denaro resti sul posto, con Anja e Mitsinjo."
+intro: "In diverse regioni del Madagascar sono gli abitanti stessi a gestire la foresta, formare le guide e incassare i biglietti d'ingresso. Visitare questi luoghi è il modo più diretto per far beneficiare un villaggio del vostro passaggio. Due esempi noti si trovano sugli itinerari classici: Anja, sulla RN7, e Mitsinjo, ad Andasibe."
+"facts_title": "L'essenziale"
+facts:
+- label: "Il principio"
+  value: "Un'associazione locale gestisce il sito"
+- label: "Due esempi"
+  value: "Anja (RN7) e Mitsinjo (Andasibe)"
+- label: "Dove vanno i soldi"
+  value: "Guide, sorveglianza, rimboschimento, progetti del villaggio"
+- label: "Come andarci"
+  value: "All'ingresso del sito o tramite la vostra guida"
+sections:
+- heading: "Anja, la riserva degli abitanti sulla RN7"
+  paragraphs:
+  - "La riserva di Anja si trova lungo la RN7, una quindicina di chilometri a sud di Ambalavao, ai piedi di tre enormi massi di granito. Nel 2001, dopo anni di tagli illegali, gli abitanti di sei villaggi hanno creato l'associazione Anja Miray per proteggerla."
+  - "I soldi delle visite pagano le pattuglie che sorvegliano la foresta, il censimento degli animali e il rimboschimento. Finanziano anche un aiuto per gli anziani e i disabili del villaggio. Nel 2012 il progetto ha ricevuto il Premio Equatore delle Nazioni Unite. Si vedono maki catta in libertà, grotte e tombe, con una guida del villaggio."
+- heading: "Mitsinjo, la foresta delle guide di Andasibe"
+  paragraphs:
+  - "L'associazione Mitsinjo è nata nel 1999 ad Andasibe, fondata da abitanti che lavoravano come guide. Dal 2003 gestisce l'ex stazione forestale di Analamazaotra, proprio di fronte all'ingresso del parco nazionale, con un contratto che dura fino al 2037."
+  - "Tutti i suoi membri sono della zona. Con vivai di alberi di specie locali, l'associazione aveva rimboschito quasi 500 ettari alla fine del 2022, e gli indri sono tornati. Organizza visite di giorno e di notte, spesso più tranquille che nel parco vicino. Chiedete all'accoglienza se potete piantare un albero durante la visita."
+- heading: "Riconoscere un vero progetto comunitario"
+  paragraphs:
+  - "Alcuni siti si definiscono «comunitari» senza un vero legame con il villaggio. Poche domande semplici, fatte all'ingresso o alla vostra guida, di solito bastano per capire a chi va il beneficio."
+  bullets:
+  - "Chi gestisce il sito: un'associazione del villaggio, una ONG, un privato?"
+  - "A che cosa serve il biglietto d'ingresso?"
+  - "Le guide sono del villaggio?"
+  - "La ricevuta porta il nome dell'associazione?"
+- heading: "Andare oltre: dormire al villaggio"
+  paragraphs:
+  - "Intorno a diversi siti gestiti dagli abitanti, alcune famiglie ospitano anche i viaggiatori per la notte, tramite una guida. Visitate la foresta di giorno e la sera cenate con una famiglia del villaggio. La nostra guida «Dormire presso le famiglie» spiega come funziona."
+tips:
+- kind: bonplan
+  text: "Fermatevi ad Anja lo stesso giorno di Ambalavao: il mercato degli zebù e il laboratorio della carta antemoro sono a pochi minuti d'auto."
+- kind: avoid
+  text: "Seguire la prima guida che vi avvicina al parcheggio. Pagate all'accoglienza dell'associazione e prendete la guida che vi assegna."
+faq:
+- q: "Che cos'è il turismo comunitario in Madagascar?"
+  a: "Sono siti gestiti dagli abitanti, spesso una foresta o una riserva, dove i soldi delle visite pagano le guide del villaggio, la protezione del sito e progetti locali."
+- q: "Quanto costa la visita di Anja?"
+  a: "Il prezzo cambia. Si paga all'ingresso e la visita si fa con una guida del villaggio. Chiedete il prezzo del giorno all'accoglienza."
+- q: "Si può visitare Mitsinjo di notte?"
+  a: "Sì, l'associazione propone visite notturne. Informatevi alla sua accoglienza, di fronte all'ingresso del parco nazionale di Andasibe."
+sources:
+- name: "Futura-Sciences (AFP): l'ecoturismo di Anja premiato a Rio (in francese)"
+  url: "https://www.futura-sciences.com/planete/actualites/developpement-durable-madagascar-nouveau-succes-ecotourisme-recompense-rio-39397/"
+- name: "Lemur Conservation Network: Association Mitsinjo (in inglese)"
+  url: "https://www.lemurconservationnetwork.org/organization/association-mitsinjo/"
+related:
+- destinations/ambalavao
+- destinations/andasibe
+- nature/maki-catta
+- preparer/chez-l-habitant
+- preparer/reserves-privees
+- preparer/volontariat
+"checked_on": "24 dicembre 2026"

@@ -1,0 +1,68 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Invité dans une famille"
+title: "Invité à manger dans une famille malgache : les usages"
+description: "Un guide, un chauffeur ou un ami vous invite chez lui ? Comment s'annoncer, quoi apporter, comment se passe le repas et comment repartir sans vexer."
+intro: "Il arrive souvent qu'un chauffeur, un guide ou une famille rencontrée en route vous invite à partager un repas. C'est une marque de confiance. Quelques usages simples évitent les maladresses, en ville comme au village."
+"facts_title": "L'essentiel"
+facts:
+- label: "En arrivant"
+  value: "« Haody ! » depuis la cour"
+- label: "À apporter"
+  value: "Un petit cadeau : café, sucre, fruits"
+- label: "À table"
+  value: "Attendre qu'on vous invite à commencer"
+- label: "En partant"
+  value: "« Misaotra betsaka », merci beaucoup"
+sections:
+- heading: "Arriver et s'annoncer"
+  paragraphs:
+  - "Traditionnellement, on ne frappe pas toujours à la porte. On s'annonce depuis la cour en disant « Haody ! », et la maison répond « Mandrosoa ! », entrez. Un ethnologue malgache décrivait déjà cet usage dans les années 1950, et on l'entend encore dans les campagnes."
+  - "À l'intérieur, saluez les aînés en premier. Si les gens de la maison laissent leurs chaussures à l'entrée, faites pareil. On vous donnera sans doute la meilleure place : asseyez-vous là où on vous l'indique."
+- heading: "Le repas, autour du riz"
+  paragraphs:
+  - "Le riz est au centre, servi avec un ou plusieurs accompagnements, le laoka : brèdes, haricots, viande ou poisson. Attendez qu'on vous invite à commencer. Dans beaucoup de familles, le chef de famille est servi en premier et commence avant les autres."
+  - "On mange à la cuillère. Goûtez un peu de tout, même en petite quantité : refuser net un plat peut vexer. Si vous avez une allergie, un régime ou un fady à respecter, dites-le avant le repas, par votre guide si besoin. Souvent, on sert aussi le ranovola, une eau bouillie dans la marmite du riz, au goût légèrement grillé."
+- heading: "Ce qu'il vaut mieux éviter"
+  paragraphs:
+  - "Chaque famille peut avoir ses propres fady, des interdits liés à un aliment, un geste ou un endroit de la maison. Posez la question à votre guide avant d'arriver."
+  bullets:
+  - "Montrer quelqu'un du doigt, surtout un aîné"
+  - "Photographier l'intérieur ou les gens sans demander"
+  - "Commenter la simplicité de la maison"
+  - "Payer le repas comme au restaurant quand on vous a invité en ami"
+- heading: "Prendre congé"
+  paragraphs:
+  - "On ne part pas brusquement. Remerciez la famille, quelques phrases suffisent, et dites au revoir aux aînés. Souvent, quelqu'un vous raccompagnera jusqu'au portail ou au bout du chemin."
+  - "Si vous avez pris des photos avec la famille, proposez de les envoyer par WhatsApp ou faites-les imprimer en ville pour les laisser à votre guide. Les familles y tiennent souvent plus qu'à un objet."
+tips:
+- kind: bonplan
+  text: "Demandez à votre guide de vous apprendre une petite phrase de remerciement en malgache avant d'arriver. Dite à la fin du repas, elle fera sourire toute la table."
+- kind: avoid
+  text: "Dire que vous n'avez pas faim pour éviter un plat. Prenez-en un peu, et laissez le reste."
+faq:
+- q: "Que dire en arrivant chez quelqu'un à Madagascar ?"
+  a: "On s'annonce traditionnellement par « Haody ! », et on vous répond « Mandrosoa ! », entrez. Saluez ensuite les aînés en premier."
+- q: "Que faut-il apporter quand on est invité ?"
+  a: "Un petit cadeau utile ou à partager : du café, du sucre, des fruits, des biscuits pour les enfants. Évitez de donner de l'argent quand on vous invite en ami."
+- q: "Peut-on refuser un plat ?"
+  a: "Mieux vaut goûter un peu. En cas d'allergie, de régime ou de fady, prévenez avant le repas."
+sources:
+- name: "Georges Ramamonjy, « De quelques attitudes et coutumes merina », Mémoires de l'Institut scientifique de Madagascar, 1952"
+  url: "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers21-02/28195.pdf"
+- name: "Jean-Pierre Domenichini, « Pratiques culinaires et repas à Madagascar », Revue historique de l'océan Indien, 2013"
+  url: "https://hal.univ-reunion.fr/hal-03419227v1/document"
+related:
+- preparer/chez-l-habitant
+- culture/fihavanana
+- culture/cuisine
+- culture/riz
+- preparer/mots-malgaches
+- culture/fady
+- preparer/vegetarien-allergies
+"checked_on": "24 décembre 2026"
