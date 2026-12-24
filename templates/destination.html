@@ -10,7 +10,7 @@
 <div class="dest-hero{{ ' has-photo' if ph }}">
 {% if ph %}{% with ph = ph, eager = true, sizes = "(max-width: 1240px) 100vw, 1200px" %}{% include "photo.html" %}{% endwith %}{% endif %}
 {% if page.favourite %}<span class="badge">{% include "heart.svg" %}{{ t.favourite_editors }}</span>{% endif %}
-<h1 class="hero-title">{{ page.name }}</h1>
+<h1 class="hero-title">{{ page.name }}{% if page.h1_sub %}<span class="sr">{{ page.h1_sep }}</span><span class="h1-sub">{{ page.h1_sub }}</span>{% endif %}</h1>
 
 </div>
 </section>
