@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを126のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを136のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -18,6 +18,9 @@ items:
 - name: 健康とマラリア
   page: preparer/sante
   text: 予防接種、マラリア、水、現地の医療、保険。準備しておくこと。
+- name: "マラリア"
+  page: preparer/paludisme
+  text: "どこで、いつ、どんな予防内服か、熱が出たらどうするか。"
 - name: "持病の薬を持って旅行する"
   page: preparer/traitement-medical
   text: "一般名の処方箋、持っていく量、暑さの中でインスリンを冷やす。"
@@ -108,9 +111,18 @@ items:
 - name: "子ども連れの旅"
   page: preparer/en-famille
   text: "健康、旅のペース、ルート、子ども向けの国立公園。"
+- name: "ペットと旅行する"
+  page: preparer/voyager-avec-animal
+  text: "マイクロチップ、狂犬病、輸入許可、帰国のための抗体検査。"
+- name: "妊娠中の旅行"
+  page: preparer/voyager-enceinte
+  text: "マラリア、使える予防薬、適した時期、無理のないルート。"
 - name: "ハネムーン"
   page: preparer/voyage-de-noces
   text: "ハネムーンにぴったりのビーチ、島、静かな宿。"
+- name: "マダガスカルで結婚する"
+  page: preparer/se-marier
+  text: "婚姻要件具備証明書、結婚公告、民事婚、登録。"
 - name: "ひとり旅"
   page: preparer/voyager-seul
   text: "ひとり旅のための安全、移動手段、出会い。"
@@ -144,6 +156,12 @@ items:
 - name: どの地域を選ぶ？
   page: preparer/quelle-region
   text: 中央高地、西部、東部、北部、島々。地域ごとの魅力と向いている人。
+- name: "ツィンギかイサロか"
+  page: preparer/tsingy-ou-isalo
+  text: "アクセス、季節、体力：二つの公園の選び方。"
+- name: "ノシベかサントマリーか"
+  page: preparer/nosy-be-ou-sainte-marie
+  text: "雰囲気、季節、クジラ、アクセス：二つの島の選び方。"
 - name: いつ予約する？
   page: preparer/quand-reserver
   text: 航空券、ロッジ、国内線、ドライバー。季節ごとの予約の目安。
@@ -159,6 +177,9 @@ items:
 - name: ドライバーなしでレンタカーを借りる
   page: preparer/location-voiture
   text: 免許、レンタカー会社、道路と安全。自分で運転する前に知っておきたいこと。
+- name: "運転免許"
+  page: preparer/permis-de-conduire
+  text: "旅行者か居住者か：どの免許、国際運転免許証、島でのスクーター。"
 - name: ほかの島と組み合わせる
   page: preparer/combiner-iles
   text: レユニオン、モーリシャス、マヨット、コモロ。航空便とうまくいく組み合わせ。
@@ -204,6 +225,9 @@ items:
 - name: "安全に泳ぐ"
   page: preparer/baignade
   text: "安全なラグーン、東海岸のサメ、ウニ、住血吸虫症。"
+- name: "美しいビーチ"
+  page: preparer/plus-belles-plages
+  text: "アンディラナ、ノシイランジャ、ナット島、アナカオ：どこへ、いつ行くか。"
 - name: "旅の小さな生き物"
   page: preparer/petites-betes
   text: "ヒル、サソリ、トコジラミ、蚊。正しい対処法。"
@@ -336,6 +360,12 @@ items:
 - name: "リモートワーク"
   page: preparer/teletravail
   text: "キャリア、スターリンク、停電：リモートワークができる場所。"
+- name: "マダガスカルに移住する"
+  page: preparer/s-installer
+  text: "転換可能ビザ、在留カード、期間、日々の暮らし。"
+- name: "土地を買う"
+  page: preparer/acheter-terrain
+  text: "購入禁止、99年の永借権、避けたい落とし穴。"
 - name: "タナ以外での医療"
   page: preparer/se-soigner
   text: "首都から離れたときの医療、薬局、救急セット、保険。"

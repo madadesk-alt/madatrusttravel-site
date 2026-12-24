@@ -1,0 +1,65 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Viaggiare in gravidanza"
+title: "Viaggiare in Madagascar in gravidanza: malaria, vaccini, strade"
+description: "Andare in Madagascar in gravidanza: che cosa dicono le autorità sanitarie, la malaria, il periodo migliore, le strade e le cure sul posto."
+intro: "Le autorità sanitarie francesi sconsigliano i viaggi in zone tropicali durante la gravidanza, soprattutto dove c'è la malaria. Il Madagascar è una di queste. Se il viaggio non può aspettare, preparatelo con il medico o l'ostetrica e adattate l'itinerario al vostro stato."
+"facts_title": "L'essenziale"
+facts:
+- label: "Parere ufficiale"
+  value: "Viaggio in zona tropicale sconsigliato"
+- label: "Periodo migliore"
+  value: "Tra la 12ª e la 28ª settimana"
+- label: "Rischio principale"
+  value: "La malaria, più grave in gravidanza"
+- label: "Da evitare"
+  value: "Immersioni, trekking, lunghe piste"
+sections:
+- heading: "Perché è sconsigliato"
+  paragraphs:
+  - "In gravidanza la malaria è più grave per la madre e per il bambino. L'Agenzia di sanità pubblica del Canada ricorda che aumenta il rischio di aborto spontaneo, morte in utero e decesso. E la malaria è presente in tutto il Madagascar, tutto l'anno."
+  - "Vidal riassume la posizione francese: i viaggi in zone tropicali sono sconsigliati in gravidanza. Se non si possono rimandare, servono una profilassi compatibile con la gravidanza e una protezione rigorosa dalle punture, soprattutto di notte."
+- heading: "Preparare il viaggio con il medico"
+  paragraphs:
+  - "Non tutti gli antimalarici vanno bene. La doxiciclina, per esempio, è controindicata dal secondo trimestre. Il medico sceglierà il trattamento e controllerà i vaccini, alcuni dei quali sono sconsigliati in gravidanza."
+  - "L'Institut Pasteur di Lille colloca il periodo migliore per viaggiare tra la 12ª e la 28ª settimana di amenorrea. I voli lunghi sono sconsigliati a fine gravidanza, e ogni compagnia aerea fissa i propri limiti: verificateli prima di prenotare."
+  bullets:
+  - "Il libretto della gravidanza, le ecografie e gli ultimi esami"
+  - "Un certificato medico di idoneità al volo"
+  - "Un'assicurazione che copra la gravidanza e il rimpatrio"
+  - "Il vostro gruppo sanguigno, annotato con i documenti"
+- heading: "Adattare l'itinerario"
+  paragraphs:
+  - "In Madagascar le distanze sono lunghe e le strade scuotono parecchio. Una giornata di pista verso gli Tsingy o ore di taxi-brousse stancano molto. Preferite tappe brevi, un autista e luoghi vicini a una città attrezzata. Evitate immersioni, escursioni impegnative e soggiorni sopra i 2.000 metri."
+- heading: "Curarsi sul posto"
+  paragraphs:
+  - "Le migliori cliniche private sono ad Antananarivo. Nell'interno, un parto prematuro o una complicazione può trovarsi a diverse ore dal primo reparto in grado di gestirli. Tenete con voi il numero dell'assistenza e individuate prima di partire la clinica più vicina a ogni tappa."
+tips:
+- kind: bonplan
+  text: "Per una prima visita in gravidanza, un viaggio breve tra Tana, Andasibe e una costa ben servita limita la fatica e tiene un ospedale raggiungibile in auto."
+- kind: avoid
+  text: "Partire senza chiedere per iscritto all'assicurazione se gravidanza e parto prematuro all'estero sono coperti."
+faq:
+- q: "Si può viaggiare in Madagascar in gravidanza?"
+  a: "Le autorità sanitarie lo sconsigliano a causa della malaria. Se il viaggio non può aspettare, preparatelo con il medico, che sceglierà una profilassi compatibile."
+- q: "Quale antimalarico in gravidanza?"
+  a: "Solo il medico può sceglierlo. Alcuni sono possibili, altri no: la doxiciclina è controindicata dal secondo trimestre."
+- q: "Qual è il periodo migliore per viaggiare in gravidanza?"
+  a: "Tra la 12ª e la 28ª settimana di amenorrea, secondo l'Institut Pasteur di Lille. Anche le compagnie aeree hanno i propri limiti."
+sources:
+- name: "Vidal: chemioprofilassi della malaria, da sapere (gravidanza) (in francese)"
+  url: "https://www.vidal.fr/recommandations/1470/paludisme_chimioprophylaxie/a_savoir/"
+- name: "Institut Pasteur di Lille: donne in gravidanza o in allattamento in viaggio (in francese)"
+  url: "https://pasteur-lille.fr/femmes_enceintes_ou_allaitantes"
+related:
+- preparer/sante
+- preparer/paludisme
+- preparer/en-famille
+- preparer/se-soigner
+- preparer/assurance-voyage
+"checked_on": "24 dicembre 2026"

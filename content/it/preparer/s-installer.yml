@@ -1,0 +1,63 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Trasferirsi in Madagascar"
+title: "Trasferirsi in Madagascar: visto, residenza, vita sul posto"
+description: "Vivere in Madagascar più di tre mesi: il visto trasformabile da chiedere prima di partire, la carta di residenza, i tempi e che cosa prevedere sul posto."
+intro: "Il visto turistico permette di restare in Madagascar al massimo tre mesi. Per viverci, che sia per lavorare, andare in pensione o investire, serve un altro percorso, che comincia prima della partenza. Tutto parte dal visto trasformabile."
+"facts_title": "L'essenziale"
+facts:
+- label: "Turista"
+  value: "Massimo 90 giorni"
+- label: "Per trasferirsi"
+  value: "Visto trasformabile, chiesto prima di partire"
+- label: "Sul posto"
+  value: "Carta di residenza, al ministero dell'Interno"
+- label: "Tempi"
+  value: "Da uno a due mesi, spesso di più"
+sections:
+- heading: "Il visto trasformabile"
+  paragraphs:
+  - "Un visto turistico non si trasforma in soggiorno lungo. Dal vostro paese bisogna chiedere un visto detto «trasformabile» all'ambasciata o al consolato del Madagascar, rientrando in una categoria: lavoratore, pensionato, investitore, coniuge, volontario. Ogni categoria ha la sua lista di documenti."
+  - "Questo visto d'ingresso vale circa un mese. Una volta in Madagascar, si deposita la pratica al ministero dell'Interno, ad Anosy, per trasformarlo in visto di lungo soggiorno con carta di residenza. France Volontaires indica che questo passaggio richiede da uno a due mesi, di più se la pratica è incompleta."
+- heading: "Preparare la pratica"
+  paragraphs:
+  - "I documenti cambiano secondo la categoria, ma alcuni tornano quasi sempre. Preparateli prima di partire: ottenere un documento del vostro paese dal Madagascar richiede tempo."
+  bullets:
+  - "Passaporto valido con pagine libere"
+  - "Certificati del casellario giudiziale recenti"
+  - "Prove di reddito, pensione, contratto o investimento"
+  - "Fototessere e prova dell'alloggio"
+- heading: "La vita sul posto"
+  paragraphs:
+  - "Ad Antananarivo molti espatriati vivono a Ivandry, Ambatobe o Ankorondrano, più vicini alle scuole internazionali e agli uffici. Sulla costa attirano anche Nosy Be, Tamatave, Diego o Fort-Dauphin. Le interruzioni di luce e acqua fanno parte della vita quotidiana, anche in città."
+  - "Pensate fin dall'inizio alla salute: un'assicurazione che copra l'evacuazione sanitaria, una clinica individuata e un piano per le cure che il Madagascar non offre. Registratevi presso la vostra ambasciata, utile in caso di crisi."
+tips:
+- kind: bonplan
+  text: "Venite prima da turisti per qualche settimana, se possibile nella stagione delle piogge. Saprete se la vita quotidiana fa per voi prima di avviare una pratica di residenza."
+- kind: avoid
+  text: "Arrivare con un visto turistico contando di regolarizzarvi sul posto. Senza visto trasformabile dovrete tornare a chiederlo nel vostro paese."
+faq:
+- q: "Si può trasformare un visto turistico in visto di lungo soggiorno in Madagascar?"
+  a: "No. Bisogna chiedere un visto trasformabile a un'ambasciata o a un consolato del Madagascar prima di partire, poi trasformarlo sul posto."
+- q: "Quanto tempo per la carta di residenza?"
+  a: "Contate da uno a due mesi dopo il deposito della pratica al ministero dell'Interno, spesso di più se manca un documento."
+- q: "Quali quartieri per vivere ad Antananarivo?"
+  a: "Molti espatriati scelgono Ivandry, Ambatobe o Ankorondrano, vicini alle scuole internazionali e agli uffici."
+sources:
+- name: "France Volontaires: scheda paese Madagascar (visto e carta di soggiorno) (in francese)"
+  url: "https://france-volontaires.org/wp-content/uploads/2022/07/france-volontaires.org-madagascar-fiche-ev-madagascar-2026.pdf"
+- name: "Expat.com: forum sul visto trasformabile e il lungo soggiorno in Madagascar (in francese)"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/491827-visa-longue-duree.html"
+related:
+- preparer/visa
+- preparer/teletravail
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/ou-dormir-tana
+- preparer/acheter-terrain
+"checked_on": "24 dicembre 2026"

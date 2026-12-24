@@ -1,0 +1,60 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Sposarsi in Madagascar"
+title: "Sposarsi in Madagascar con una persona malgascia: le pratiche"
+description: "Sposare una persona malgascia in Madagascar da cittadino francese: certificato di capacità matrimoniale, pubblicazioni, matrimonio civile e trascrizione."
+intro: "Un cittadino francese può sposarsi in Madagascar davanti all'ufficiale di stato civile malgascio. Perché il matrimonio sia riconosciuto in Francia bisogna seguire un ordine preciso: certificato di capacità matrimoniale prima della cerimonia, poi trascrizione. Contate diversi mesi e cominciate presto. I cittadini di altri paesi devono informarsi presso la propria ambasciata, perché le regole cambiano."
+"facts_title": "L'essenziale"
+facts:
+- label: "Prima"
+  value: "Certificato di capacità matrimoniale, al consolato"
+- label: "Le pubblicazioni"
+  value: "Affisse per 10 giorni"
+- label: "La cerimonia"
+  value: "Davanti all'ufficiale di stato civile malgascio"
+- label: "Dopo"
+  value: "Trascrizione al consolato di Francia"
+sections:
+- heading: "Prima del matrimonio: il certificato di capacità"
+  paragraphs:
+  - "Il coniuge francese deve chiedere un certificato di capacità matrimoniale, detto CCAM, all'ambasciata o al consolato di Francia del luogo del matrimonio, cioè il consolato di Francia ad Antananarivo. La pratica comprende in genere schede informative, atti di nascita e documenti d'identità dei due futuri sposi."
+  - "Le pubblicazioni sono obbligatorie per dieci giorni. Si fanno al comune di residenza in Francia, o al consolato se vivete all'estero. Il consolato può anche convocare gli sposi per un colloquio. Rilascia il certificato solo se il matrimonio rispetta le condizioni della legge francese."
+- heading: "Il matrimonio in Madagascar"
+  paragraphs:
+  - "Il matrimonio civile si celebra davanti all'ufficiale di stato civile del comune malgascio. Molte famiglie organizzano anche le tappe tradizionali: la presentazione delle famiglie e il vodiondry, il dono offerto alla famiglia della sposa. Contano molto per i parenti, ma solo il matrimonio civile ha valore legale."
+  - "Chiedete al comune malgascio l'elenco dei documenti richiesti al coniuge straniero, e fateli tradurre o legalizzare se lo chiede."
+- heading: "Dopo: la trascrizione"
+  paragraphs:
+  - "Perché il matrimonio produca effetti in Francia, fatelo trascrivere nei registri dello stato civile francese tramite il consolato di Francia. Riceverete poi un libretto di famiglia e un atto di matrimonio francese. La trascrizione conta anche per le pratiche successive, come un visto per il coniuge malgascio."
+  bullets:
+  - "Il CCAM, ottenuto prima della data del matrimonio"
+  - "L'atto di matrimonio malgascio, dopo la cerimonia"
+  - "Atti di nascita, documenti d'identità e prove di residenza dei due sposi"
+tips:
+- kind: bonplan
+  text: "Fissate la data del matrimonio solo quando avete in mano il certificato di capacità. I tempi del consolato variano molto da un periodo all'altro."
+- kind: avoid
+  text: "Sposarsi in Madagascar senza certificato di capacità. Il matrimonio resta valido sul posto, ma la trascrizione in Francia diventa più lunga e incerta."
+faq:
+- q: "Un francese può sposarsi in Madagascar?"
+  a: "Sì, davanti all'ufficiale di stato civile malgascio, dopo aver ottenuto un certificato di capacità matrimoniale dal consolato di Francia ad Antananarivo."
+- q: "Che cos'è il certificato di capacità matrimoniale?"
+  a: "È il documento con cui il consolato attesta, dopo le pubblicazioni, che il matrimonio rispetta la legge francese. Si chiede prima della cerimonia."
+- q: "Un matrimonio malgascio è riconosciuto in Francia?"
+  a: "Sì, una volta trascritto dal consolato nei registri dello stato civile francese."
+sources:
+- name: "Service-public.fr: matrimonio di un francese all'estero (in francese)"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21614"
+- name: "France Diplomatie: sposarsi all'estero (in francese)"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/vie-administrative-et-elections/etat-civil/se-marier-a-l-etranger"
+related:
+- culture/vodiondry
+- culture/fiakanjo-gasy
+- preparer/voyage-de-noces
+- preparer/s-installer
+"checked_on": "24 dicembre 2026"
