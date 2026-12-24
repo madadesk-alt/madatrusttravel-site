@@ -1,0 +1,62 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Voyager avec son animal"
+title: "Voyager à Madagascar avec son chien ou son chat"
+description: "Emmener son chien ou son chat à Madagascar : puce, vaccin contre la rage, permis d'importation, et surtout le titrage à faire avant le départ pour le retour."
+intro: "Emmener son chien ou son chat à Madagascar est possible, mais demande de l'avance. Il faut remplir les conditions d'entrée malgaches, et surtout préparer le retour dès le départ : sans titrage antirabique fait avant de partir, votre animal peut rester bloqué des mois."
+"facts_title": "L'essentiel"
+facts:
+- label: "Identification"
+  value: "Puce électronique"
+- label: "Vaccin"
+  value: "Rage, en cours de validité"
+- label: "À l'entrée"
+  value: "Certificat sanitaire et autorisation d'importation"
+- label: "Pour le retour en UE"
+  value: "Titrage antirabique, à faire avant le départ"
+sections:
+- heading: "Entrer à Madagascar avec un animal"
+  paragraphs:
+  - "Pour un chien ou un chat, Madagascar demande une identification par puce, une vaccination contre la rage, un certificat sanitaire récent établi par un vétérinaire, et une autorisation d'importation délivrée par les services vétérinaires malgaches. Sans cette autorisation, l'animal risque d'être placé en quarantaine à l'arrivée."
+  - "Les exigences et les délais peuvent changer. Avant de réserver, demandez la liste à jour à l'ambassade de Madagascar de votre pays, ou à la Direction des services vétérinaires à Antananarivo."
+- heading: "Préparer le retour, dès le départ"
+  paragraphs:
+  - "Madagascar n'est pas un pays indemne de rage. Pour rentrer en France ou dans l'Union européenne, votre animal doit avoir un titrage des anticorps antirabiques d'au moins 0,5 UI/ml. La prise de sang se fait au moins 30 jours après le vaccin, dans un laboratoire agréé par l'Union européenne."
+  - "Attention au délai de trois mois : un titrage fait à Madagascar oblige à attendre trois mois après la prise de sang avant de revenir. Fait avant le départ, dans l'Union européenne, il vous évite ce délai au retour, à condition que les rappels de vaccin restent à jour. Voyez votre vétérinaire au moins trois mois avant de partir."
+  bullets:
+  - "Puce électronique et passeport européen pour animaux"
+  - "Vaccin contre la rage à jour"
+  - "Titrage antirabique fait avant le départ"
+  - "Autorisation d'importation malgache et certificat sanitaire"
+- heading: "Sur place"
+  paragraphs:
+  - "La chaleur, les longues routes et les hôtels qui n'acceptent pas les animaux compliquent un circuit. Le chien doit rester tenu en laisse : les chiens errants sont nombreux et la rage circule. Repérez un vétérinaire en ville avant d'en avoir besoin."
+  - "Pour un voyage touristique de deux ou trois semaines, beaucoup de voyageurs font garder leur animal. Le voyage avec un animal se justifie surtout pour une installation longue."
+tips:
+- kind: bonplan
+  text: "Faites le titrage antirabique en même temps que le rappel de vaccin, trois mois avant le départ. Le résultat reste valable tant que les rappels sont faits à temps."
+- kind: avoid
+  text: "Partir sans titrage en comptant le faire sur place. Au retour, il faudrait attendre trois mois après la prise de sang avant de pouvoir rentrer."
+faq:
+- q: "Peut-on emmener son chien à Madagascar ?"
+  a: "Oui, avec une puce, un vaccin contre la rage, un certificat sanitaire et une autorisation d'importation malgache. Vérifiez la liste à jour auprès de l'ambassade."
+- q: "Que faut-il pour ramener un chien de Madagascar en France ?"
+  a: "La puce, le vaccin contre la rage, un titrage antirabique d'au moins 0,5 UI/ml dans un laboratoire agréé par l'UE, et un certificat sanitaire. Faites le titrage avant de partir."
+- q: "Pourquoi faire le titrage avant de partir ?"
+  a: "Fait dans l'Union européenne avant le départ, il évite le délai de trois mois imposé quand le titrage est fait dans un pays où circule la rage."
+sources:
+- name: "Service-public.fr : ramener un chien ou un chat de l'étranger"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F35788"
+- name: "Douane : vous voyagez avec un chien, un chat ou un furet"
+  url: "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-un-chien-chat-ou-furet"
+related:
+- preparer/rage-animaux
+- preparer/rapporter-douane
+- preparer/hotels
+- preparer/s-installer
+"checked_on": "24 décembre 2026"

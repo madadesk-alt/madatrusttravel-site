@@ -1,0 +1,61 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Permis de conduire"
+title: "Permis de conduire à Madagascar : touriste ou résident"
+description: "Conduire à Madagascar avec un permis étranger : ce qui suffit pour un séjour court, le permis international, et ce qui change si vous vous installez."
+intro: "Conduire soi-même à Madagascar reste rare chez les voyageurs : la plupart louent une voiture avec chauffeur. Si vous voulez prendre le volant, ou louer un scooter sur une île, il faut savoir quel permis emporter. La réponse dépend surtout de la durée de votre séjour et de votre statut, touriste ou résident."
+"facts_title": "L'essentiel"
+facts:
+- label: "Séjour court"
+  value: "Permis national, souvent accepté"
+- label: "Recommandé"
+  value: "Permis international en plus"
+- label: "Résident"
+  value: "Permis local à terme"
+- label: "Toujours sur vous"
+  value: "Permis, papiers du véhicule, assurance"
+sections:
+- heading: "Pour un séjour touristique"
+  paragraphs:
+  - "Hors de l'Espace économique européen, France Diplomatie indique qu'on peut en général conduire temporairement avec son permis français, pendant une durée allant de trois mois à un an selon les pays. Pour Madagascar, la fiche Conseils aux voyageurs précise ce qui s'applique : lisez-la avant de partir."
+  - "Le permis international est une traduction officielle de votre permis national, qu'il accompagne toujours. Beaucoup de loueurs le demandent, et il facilite les contrôles de police, nombreux sur les routes. En France, il se demande en ligne et il est gratuit : faites-le plusieurs semaines avant le départ."
+- heading: "Si vous vous installez"
+  paragraphs:
+  - "Le permis international n'est pas valable dans le pays où vous résidez, et sa durée de validité ne dépasse jamais trois ans. Une fois résident à Madagascar, il faudra à terme passer par les autorités malgaches pour obtenir un permis local. Les démarches et les pièces demandées changent : renseignez-vous auprès de l'administration malgache dès votre installation."
+  - "Avant de partir vous installer, demandez aussi un relevé d'informations restreint à votre préfecture ou en ligne. Ce document prouve vos droits à conduire et peut être exigé pour une conversion."
+- heading: "Scooter, quad et tuk-tuk sur les îles"
+  paragraphs:
+  - "À Nosy Be ou Sainte-Marie, on loue facilement un scooter ou un quad. Gardez votre permis sur vous, portez un casque, et vérifiez que la location comprend une assurance. En cas d'accident sans assurance, les frais et les complications peuvent vite dépasser le prix de la location."
+  bullets:
+  - "Permis national et permis international"
+  - "Carte grise, assurance et contrat de location"
+  - "Un casque pour le scooter, même pour un court trajet"
+tips:
+- kind: bonplan
+  text: "Prenez votre permis en photo, recto verso, avec le permis international. Lors d'un contrôle, si l'original est à l'hôtel, la photo aide souvent à régler les choses."
+- kind: avoid
+  text: "Rouler de nuit hors des villes. Charrettes sans éclairage, piétons et zébus sur la route rendent la conduite nocturne dangereuse."
+faq:
+- q: "Le permis français est-il valable à Madagascar ?"
+  a: "Pour un séjour touristique, il est en général accepté pendant une durée limitée. Un permis international en plus est recommandé et souvent demandé par les loueurs."
+- q: "Faut-il un permis international à Madagascar ?"
+  a: "Il est fortement conseillé. Il traduit votre permis, facilite les contrôles, et beaucoup de loueurs l'exigent."
+- q: "Que faire si je m'installe à Madagascar ?"
+  a: "Le permis international ne vaut pas dans le pays où vous résidez. Il faudra demander un permis local auprès des autorités malgaches."
+sources:
+- name: "France Diplomatie : quel permis pour conduire à l'étranger ?"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/el_permis_cle8123b8.pdf"
+- name: "France Diplomatie : le permis international"
+  url: "https://www.diplomatie.gouv.fr/fr/img/pdf/permis_international.pdf"
+related:
+- preparer/location-voiture
+- preparer/papiers-sur-soi
+- preparer/accident-route
+- preparer/moto-velo
+- preparer/s-installer
+"checked_on": "24 décembre 2026"

@@ -1,0 +1,65 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Nosy Be o Sainte-Marie?"
+title: "Nosy Be o Sainte-Marie: quale isola scegliere in Madagascar?"
+description: "Nosy Be o l'isola di Sainte-Marie per finire un viaggio in Madagascar? Stagione, balene, spiagge, atmosfera, accesso e budget."
+intro: "Nosy Be e Sainte-Marie sono le due isole dove la maggior parte dei viaggiatori conclude il soggiorno in Madagascar, e si somigliano poco. Nosy Be, a nord-ovest, è la più attrezzata e animata. Sainte-Marie, sulla costa est, è più tranquilla e selvaggia, con le balene in stagione."
+"facts_title": "L'essenziale"
+facts:
+- label: "Nosy Be"
+  value: "Nord-ovest, animata, molte escursioni"
+- label: "Sainte-Marie"
+  value: "Costa est, tranquilla, balene da luglio a settembre"
+- label: "Stagione secca"
+  value: "Da maggio a ottobre, per entrambe"
+- label: "Accesso"
+  value: "Volo da Tana, o barca per Sainte-Marie"
+sections:
+- heading: "Nosy Be, l'isola delle escursioni"
+  paragraphs:
+  - "Nosy Be è la grande isola turistica del nord-ovest, a circa 1 ora e 45 di volo da Tana. Ha la scelta più ampia di hotel, ristoranti e barche. Andilana, la sua spiaggia più nota, è piena di ristoranti e resort."
+  - "Ci si viene soprattutto per le gite: Nosy Iranja e il suo banco di sabbia, Nosy Tanikely per lo snorkeling, Nosy Komba e i suoi lemuri, la riserva di Lokobe. Il rovescio della medaglia è il movimento: strade piene di tuk-tuk a Hell-Ville e spiagge affollate in alta stagione."
+- heading: "Sainte-Marie, l'isola tranquilla"
+  paragraphs:
+  - "Sainte-Marie, o Nosy Boraha, è un'isola allungata al largo della costa est. Ci si arriva in aereo da Tana o in barca da Soanierana Ivongo. L'atmosfera è più calma: strade tranquille, piccole spiagge, il cimitero dei pirati e, a sud, l'Île aux Nattes, senza auto, raggiungibile in piroga."
+  - "Molti viaggiatori vengono per le megattere, che partoriscono e si accoppiano nel canale tra l'isola e la Grande Terra, all'incirca da luglio a settembre. La costa est riceve più pioggia tutto l'anno: anche in stagione secca, mettete in conto qualche acquazzone."
+- heading: "Quale scegliere?"
+  paragraphs:
+  - "Le due isole si visitano soprattutto da maggio a ottobre. Nella stagione delle piogge, da dicembre a marzo, il tempo è più incerto ovunque, e la stagione dei cicloni colpisce di più la costa est."
+  bullets:
+  - "Per le balene, da luglio a settembre: Sainte-Marie"
+  - "Per le uscite in barca e gli isolotti: Nosy Be"
+  - "Per la calma e le piccole strutture: Sainte-Marie e l'Île aux Nattes"
+  - "Per più hotel a ogni prezzo: Nosy Be"
+- heading: "E tutte e due?"
+  paragraphs:
+  - "Non esiste un collegamento diretto pratico tra le due isole: di solito si ripassa da Tana. Farle entrambe significa due voli interni e almeno una settimana in più. In un viaggio di due o tre settimane, meglio sceglierne una."
+tips:
+- kind: bonplan
+  text: "A Sainte-Marie, passate almeno una notte sull'Île aux Nattes. La sera, quando i gitanti se ne sono andati, l'isola è vostra."
+- kind: avoid
+  text: "Andare a Sainte-Marie ad agosto senza prenotazione: nella stagione delle balene, le strutture migliori sono piene settimane prima."
+faq:
+- q: "Nosy Be o Sainte-Marie, qual è la più bella?"
+  a: "Entrambe hanno belle spiagge. Nosy Be offre più escursioni e comfort, Sainte-Marie più calma e le balene da luglio a settembre."
+- q: "Quando andare a Sainte-Marie per vedere le balene?"
+  a: "All'incirca da luglio a settembre, quando le megattere sono nel canale di Sainte-Marie."
+- q: "Si possono fare Nosy Be e Sainte-Marie nello stesso viaggio?"
+  a: "Sì, ma di solito bisogna ripassare da Tana, con due voli interni. Contate almeno una settimana in più."
+sources:
+- name: "Rove.me: osservare le balene in Madagascar, stagione e accesso a Sainte-Marie (in francese)"
+  url: "https://rove.me/fr/to/madagascar/whale-watching"
+- name: "Lonely Planet: 9 delle spiagge più belle del Madagascar (in francese)"
+  url: "https://www.lonelyplanet.fr/article/9-des-plus-belles-plages-de-madagascar"
+related:
+- destinations/nosy-be
+- destinations/sainte-marie
+- destinations/ile-aux-nattes
+- nature/baleines
+- preparer/vols-interieurs
+"checked_on": "24 dicembre 2026"

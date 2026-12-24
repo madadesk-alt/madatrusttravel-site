@@ -1,0 +1,61 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Acheter un terrain"
+title: "Un étranger peut-il acheter un terrain à Madagascar ?"
+description: "La loi malgache interdit aux étrangers d'acheter un terrain, mais autorise le bail emphytéotique jusqu'à 99 ans. Ce que ça veut dire, et les pièges à éviter."
+intro: "Beaucoup de voyageurs tombent amoureux d'un bout de plage ou d'une colline et se demandent s'ils peuvent l'acheter. La réponse est non, pas en pleine propriété : la loi malgache réserve la propriété des terrains aux Malgaches. Il existe en revanche une solution de long terme, le bail emphytéotique."
+"facts_title": "L'essentiel"
+facts:
+- label: "Achat de terrain"
+  value: "Interdit aux étrangers"
+- label: "L'alternative"
+  value: "Bail emphytéotique"
+- label: "Durée maximale"
+  value: "99 ans, renouvelable"
+- label: "Indispensable"
+  value: "Notaire et vérification du titre foncier"
+sections:
+- heading: "Ce que dit la loi"
+  paragraphs:
+  - "La loi sur les investissements du 27 juillet 2023, qui a remplacé celle de 2008, maintient l'interdiction pour les étrangers d'acquérir une propriété foncière. Elle autorise en revanche le bail emphytéotique, d'une durée maximale de 99 ans."
+  - "Un bail emphytéotique n'est pas une vente. C'est une location de très longue durée, qui donne des droits étendus sur le terrain, comme celui d'y construire, mais le terrain reste au propriétaire malgache ou à l'État. Les règles détaillées, comme la durée minimale ou ce qui se passe à la fin du bail, se négocient dans le contrat."
+- heading: "Les montages risqués"
+  paragraphs:
+  - "Faute de pouvoir acheter, certains étrangers font acheter le terrain au nom d'un conjoint, d'un ami ou d'un employé malgache. Juridiquement, le terrain appartient alors à cette personne. En cas de séparation, de décès ou de désaccord, vous pouvez tout perdre, construction comprise."
+  - "Autre piège fréquent : le même terrain vendu ou loué à plusieurs personnes, ou un terrain sans titre foncier clair. Avant de verser le moindre ariary, faites vérifier la situation du terrain au service des Domaines et de la topographie."
+  bullets:
+  - "Vérifier le titre foncier et le nom du propriétaire"
+  - "Passer par un notaire, pas seulement par un intermédiaire"
+  - "Faire borner le terrain par un géomètre"
+  - "Ne jamais payer en espèces sans acte signé"
+- heading: "Avant de vous lancer"
+  paragraphs:
+  - "Ce guide donne des repères généraux, pas un conseil juridique. Pour un projet réel, consultez un notaire ou un avocat à Madagascar, qui connaît les textes en vigueur et les pratiques locales. Les règles peuvent aussi différer pour une société de droit malgache qui réalise un investissement."
+tips:
+- kind: bonplan
+  text: "Commencez par louer sur place quelques mois dans la région qui vous plaît. Vous verrez la saison des pluies, l'accès, les voisins, avant de vous engager pour des décennies."
+- kind: avoid
+  text: "Faire acheter le terrain au nom d'une personne malgache de confiance. La loi la considère comme seule propriétaire."
+faq:
+- q: "Un étranger peut-il acheter un terrain à Madagascar ?"
+  a: "Non. La loi interdit aux étrangers d'acquérir une propriété foncière. Ils peuvent signer un bail emphytéotique d'une durée maximale de 99 ans."
+- q: "Qu'est-ce qu'un bail emphytéotique ?"
+  a: "Une location de très longue durée, qui donne des droits étendus sur le terrain, mais sans en devenir propriétaire."
+- q: "Comment éviter les arnaques au terrain ?"
+  a: "Faites vérifier le titre foncier au service des Domaines, passez par un notaire, faites borner le terrain et ne payez jamais sans acte signé."
+sources:
+- name: "La Base Lextenso : Madagascar, la loi sur les investissements de 2023"
+  url: "https://www.labase-lextenso.fr/l-essentiel-droits-africains-des-affaires/2024-n2/madagascar-la-promotion-des-investissements-nationaux-et-etrangers-par-la-loi-sur-les-investissements-DAA202b7"
+- name: "UNEP LEAP : loi n° 2007-036 sur les investissements à Madagascar"
+  url: "https://leap.unep.org/en/countries/mg/national-legislation/loi-ndeg-2007-036-du-14-janvier-2008-sur-les-investissements"
+related:
+- preparer/s-installer
+- preparer/arnaques
+- preparer/teletravail
+- preparer/argent
+"checked_on": "24 décembre 2026"

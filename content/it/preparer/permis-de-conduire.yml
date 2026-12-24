@@ -1,0 +1,61 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Patente di guida"
+title: "Patente di guida in Madagascar: turista o residente"
+description: "Guidare in Madagascar con una patente straniera: che cosa basta per un soggiorno breve, il permesso internazionale e che cosa cambia se vi trasferite."
+intro: "Guidare da soli in Madagascar resta raro tra i viaggiatori: la maggior parte noleggia un'auto con autista. Se volete mettervi al volante, o noleggiare uno scooter su un'isola, conviene sapere quale patente portare. La risposta dipende soprattutto dalla durata del soggiorno e dal fatto di essere turisti o residenti."
+"facts_title": "L'essenziale"
+facts:
+- label: "Soggiorno breve"
+  value: "Patente nazionale, spesso accettata"
+- label: "Consigliato"
+  value: "Anche il permesso internazionale"
+- label: "Residente"
+  value: "Patente locale, prima o poi"
+- label: "Sempre con sé"
+  value: "Patente, documenti del veicolo, assicurazione"
+sections:
+- heading: "Per un soggiorno turistico"
+  paragraphs:
+  - "Fuori dallo Spazio economico europeo, il governo francese (France Diplomatie) indica che in genere si può guidare temporaneamente con una patente europea, da tre mesi a un anno secondo il paese. Leggete i consigli di viaggio del vostro paese per il Madagascar prima di partire."
+  - "Il permesso internazionale è una traduzione ufficiale della patente nazionale, che accompagna sempre. Molti noleggiatori lo chiedono, e facilita i controlli di polizia, frequenti sulle strade. Richiedetelo nel vostro paese qualche settimana prima della partenza."
+- heading: "Se vi trasferite"
+  paragraphs:
+  - "Il permesso internazionale non vale nel paese in cui risiedete, e la sua validità non supera mai tre anni. Una volta residenti in Madagascar, dovrete prima o poi ottenere una patente locale dalle autorità malgasce. Procedure e documenti cambiano: informatevi presso l'amministrazione malgascia appena arrivati."
+  - "Prima di trasferirvi, chiedete anche alla motorizzazione del vostro paese un estratto della vostra situazione di patente. Prova i vostri diritti di guida e può essere richiesto per una conversione."
+- heading: "Scooter, quad e tuk-tuk sulle isole"
+  paragraphs:
+  - "A Nosy Be o Sainte-Marie si noleggiano facilmente scooter e quad. Tenete la patente con voi, portate il casco e verificate che il noleggio includa l'assicurazione. Dopo un incidente senza assicurazione, spese e complicazioni possono superare di molto il prezzo del noleggio."
+  bullets:
+  - "Patente nazionale e permesso internazionale"
+  - "Libretto, assicurazione e contratto di noleggio"
+  - "Un casco per lo scooter, anche per un tragitto breve"
+tips:
+- kind: bonplan
+  text: "Fotografate la patente fronte e retro insieme al permesso internazionale. A un controllo, se l'originale è in hotel, la foto spesso aiuta a risolvere."
+- kind: avoid
+  text: "Guidare di notte fuori dalle città. Carretti senza luci, pedoni e zebù sulla strada rendono pericolosa la guida notturna."
+faq:
+- q: "Una patente straniera è valida in Madagascar?"
+  a: "Per un soggiorno turistico, la patente nazionale è in genere accettata per un periodo limitato. È consigliato anche il permesso internazionale, che molti noleggiatori richiedono."
+- q: "Serve il permesso internazionale in Madagascar?"
+  a: "È fortemente consigliato. Traduce la patente, facilita i controlli e molti noleggiatori lo esigono."
+- q: "E se mi trasferisco in Madagascar?"
+  a: "Il permesso internazionale non vale nel paese in cui si risiede. Dovrete chiedere una patente locale alle autorità malgasce."
+sources:
+- name: "France Diplomatie: quale patente per guidare all'estero? (in francese)"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/el_permis_cle8123b8.pdf"
+- name: "France Diplomatie: il permesso internazionale (in francese)"
+  url: "https://www.diplomatie.gouv.fr/fr/img/pdf/permis_international.pdf"
+related:
+- preparer/location-voiture
+- preparer/papiers-sur-soi
+- preparer/accident-route
+- preparer/moto-velo
+- preparer/s-installer
+"checked_on": "24 dicembre 2026"

@@ -1,0 +1,63 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Instalarse en Madagascar"
+title: "Instalarse en Madagascar: visado, tarjeta de residente, vida allí"
+description: "Vivir en Madagascar más de tres meses: el visado transformable que se pide antes de salir, la tarjeta de residente, los plazos y qué prever allí."
+intro: "El visado turístico permite quedarse en Madagascar tres meses como máximo. Para vivir allí, ya sea para trabajar, jubilarse o invertir, hay otro camino que empieza antes de salir. Todo comienza con el visado transformable."
+"facts_title": "Lo esencial"
+facts:
+- label: "Turista"
+  value: "90 días como máximo"
+- label: "Para instalarse"
+  value: "Visado transformable, pedido antes de salir"
+- label: "Allí"
+  value: "Tarjeta de residente, en el Ministerio del Interior"
+- label: "Plazo"
+  value: "De uno a dos meses, a menudo más"
+sections:
+- heading: "El visado transformable"
+  paragraphs:
+  - "Un visado turístico no se convierte en estancia larga. Desde su país, hay que pedir un visado llamado «transformable» en la embajada o consulado de Madagascar, dentro de una categoría: trabajador, jubilado, inversor, cónyuge, voluntario. Cada categoría tiene su lista de documentos."
+  - "Este visado de entrada vale aproximadamente un mes. Una vez en Madagascar, se presenta el expediente en el Ministerio del Interior, en Anosy, para convertirlo en visado de larga estancia con tarjeta de residente. France Volontaires indica que este paso tarda de uno a dos meses, más si el expediente está incompleto."
+- heading: "Preparar el expediente"
+  paragraphs:
+  - "Los documentos cambian según la categoría, pero algunos se repiten casi siempre. Prepárelos antes de salir: conseguir un documento de su país desde Madagascar lleva tiempo."
+  bullets:
+  - "Pasaporte válido con páginas libres"
+  - "Certificados de antecedentes penales recientes"
+  - "Justificantes de ingresos, pensión, contrato o inversión"
+  - "Fotos de carné y justificante de alojamiento"
+- heading: "La vida allí"
+  paragraphs:
+  - "En Antananarivo, muchos expatriados viven en Ivandry, Ambatobe o Ankorondrano, más cerca de los colegios internacionales y las oficinas. En la costa también atraen Nosy Be, Tamatave, Diego o Fort-Dauphin. Los cortes de luz y de agua forman parte del día a día, incluso en la ciudad."
+  - "Piense desde el principio en la salud: un seguro que cubra la evacuación sanitaria, una clínica localizada y un plan para los cuidados que Madagascar no ofrece. Inscríbase en su embajada, útil en caso de crisis."
+tips:
+- kind: bonplan
+  text: "Venga primero como turista unas semanas, si puede en temporada de lluvias. Sabrá si la vida diaria le conviene antes de lanzar un expediente de residente."
+- kind: avoid
+  text: "Llegar con visado turístico pensando regularizarse allí. Sin visado transformable, tendrá que volver a pedirlo en su país."
+faq:
+- q: "¿Se puede convertir un visado turístico en visado de larga estancia en Madagascar?"
+  a: "No. Hay que pedir un visado transformable en una embajada o consulado de Madagascar antes de salir y convertirlo allí."
+- q: "¿Cuánto tarda la tarjeta de residente?"
+  a: "Cuente de uno a dos meses tras presentar el expediente en el Ministerio del Interior, a menudo más si falta un documento."
+- q: "¿Qué barrios para vivir en Antananarivo?"
+  a: "Muchos expatriados eligen Ivandry, Ambatobe o Ankorondrano, cerca de los colegios internacionales y las oficinas."
+sources:
+- name: "France Volontaires: ficha país Madagascar (visado y tarjeta de residencia) (en francés)"
+  url: "https://france-volontaires.org/wp-content/uploads/2022/07/france-volontaires.org-madagascar-fiche-ev-madagascar-2026.pdf"
+- name: "Expat.com: foro sobre el visado transformable y la larga estancia en Madagascar (en francés)"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/491827-visa-longue-duree.html"
+related:
+- preparer/visa
+- preparer/teletravail
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/ou-dormir-tana
+- preparer/acheter-terrain
+"checked_on": "24 de diciembre de 2026"

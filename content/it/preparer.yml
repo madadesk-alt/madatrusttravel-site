@@ -6,7 +6,7 @@ kicker: Preparare
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Centoventisei guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
+intro: Centotrentasei guide per sistemare l'essenziale prima di partire. Cominciate da visto e salute, poi scegliete la stagione e fissate il budget. Il resto si legge nell'ordine che preferite.
 more: Leggi la guida
 items:
 - name: Visto e formalità
@@ -18,6 +18,9 @@ items:
 - name: Salute e malaria
   page: preparer/sante
   text: 'Vaccini, malaria, acqua, cure sul posto e assicurazione: cosa prevedere.'
+- name: "Malaria"
+  page: preparer/paludisme
+  text: "Dove, quando, quale profilassi e che cosa fare in caso di febbre."
 - name: "Viaggiare con una terapia medica"
   page: preparer/traitement-medical
   text: "Ricetta con il principio attivo, quantità, insulina al fresco nonostante il caldo."
@@ -108,9 +111,18 @@ items:
 - name: "In famiglia"
   page: preparer/en-famille
   text: "Viaggiare con i bambini: itinerario, salute, documenti e attività che piacciono ai piccoli."
+- name: "Viaggiare con il proprio animale"
+  page: preparer/voyager-avec-animal
+  text: "Microchip, rabbia, permesso di importazione e titolazione per il ritorno."
+- name: "Viaggiare in gravidanza"
+  page: preparer/voyager-enceinte
+  text: "Malaria, profilassi compatibile, periodo migliore e itinerario adattato."
 - name: "Viaggio di nozze"
   page: preparer/voyage-de-noces
   text: "Le isole, le combinazioni natura e mare, la stagione giusta e gli errori da evitare."
+- name: "Sposarsi in Madagascar"
+  page: preparer/se-marier
+  text: "Certificato di capacità, pubblicazioni, matrimonio civile malgascio e trascrizione."
 - name: "Viaggiare da soli"
   page: preparer/voyager-seul
   text: "Spostarsi, dividere le spese, restare prudenti e incontrare gente viaggiando da soli."
@@ -144,6 +156,12 @@ items:
 - name: Quale regione scegliere?
   page: preparer/quelle-region
   text: 'Altopiani, ovest, est, nord e isole: cosa offre ogni regione e per chi è adatta.'
+- name: "Tsingy o Isalo?"
+  page: preparer/tsingy-ou-isalo
+  text: "Accesso, stagione, fatica: come scegliere tra i due parchi."
+- name: "Nosy Be o Sainte-Marie?"
+  page: preparer/nosy-be-ou-sainte-marie
+  text: "Atmosfera, stagione, balene, accesso: come scegliere tra le due isole."
 - name: Quando prenotare?
   page: preparer/quand-reserver
   text: 'Volo, lodge, voli interni, autista: con quanto anticipo secondo la stagione.'
@@ -159,6 +177,9 @@ items:
 - name: Noleggiare un'auto senza autista
   page: preparer/location-voiture
   text: 'Patente, noleggiatori, strade e sicurezza: cosa sapere prima di guidare da soli.'
+- name: "Patente di guida"
+  page: preparer/permis-de-conduire
+  text: "Turista o residente: quale patente, permesso internazionale, scooter sulle isole."
 - name: Combinare con un'altra isola
   page: preparer/combiner-iles
   text: 'Riunione, Mauritius, Mayotte e le Comore: i collegamenti e le combinazioni che funzionano.'
@@ -204,6 +225,9 @@ items:
 - name: "Fare il bagno in sicurezza"
   page: preparer/baignade
   text: "Lagune sicure, squali della costa est, ricci e bilharziosi."
+- name: "Le spiagge più belle"
+  page: preparer/plus-belles-plages
+  text: "Andilana, Nosy Iranja, Île aux Nattes, Anakao: dove andare e quando."
 - name: "Le bestioline del viaggio"
   page: preparer/petites-betes
   text: "Sanguisughe, scorpioni, cimici dei letti e zanzare: i riflessi giusti."
@@ -336,6 +360,12 @@ items:
 - name: "Lavorare da remoto"
   page: preparer/teletravail
   text: "Operatori, Starlink, interruzioni: dove il lavoro a distanza regge."
+- name: "Trasferirsi in Madagascar"
+  page: preparer/s-installer
+  text: "Visto trasformabile, carta di residenza, tempi e vita quotidiana."
+- name: "Comprare un terreno"
+  page: preparer/acheter-terrain
+  text: "Divieto di acquisto, enfiteusi di 99 anni e trappole da evitare."
 - name: "Curarsi fuori da Tana"
   page: preparer/se-soigner
   text: "Cure, farmacie, kit e assicurazione lontano dalla capitale."

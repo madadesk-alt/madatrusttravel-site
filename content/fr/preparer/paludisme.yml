@@ -1,0 +1,68 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Paludisme"
+title: "Paludisme à Madagascar : risques, traitement préventif, gestes"
+description: "Le paludisme est présent dans tout Madagascar, toute l'année. Zones à risque, traitement préventif, moustiquaire, et que faire en cas de fièvre."
+intro: "Le paludisme est la principale maladie à prendre au sérieux avant un voyage à Madagascar. Il circule toute l'année et dans tout le pays, et la forme la plus fréquente est aussi la plus dangereuse. Il se prévient bien, avec un traitement préventif quand le médecin le prescrit, et protection contre les piqûres chaque soir."
+"facts_title": "L'essentiel"
+facts:
+- label: "Où"
+  value: "Dans tout le pays, surtout sur les côtes"
+- label: "Quand"
+  value: "Toute l'année"
+- label: "Parasite"
+  value: "Plasmodium falciparum, la forme grave"
+- label: "Prévention"
+  value: "Anti-moustiques, plus traitement si prescrit"
+sections:
+- heading: "Où et quand le risque existe"
+  paragraphs:
+  - "L'Institut Pasteur indique une transmission toute l'année dans l'ensemble du pays, avec Plasmodium falciparum comme parasite dominant. C'est celui qui donne les formes graves. Selon l'INSPQ au Québec, le risque touche les villes comme les campagnes, et il est plus élevé sur les côtes. Il est plus faible à Antananarivo, sans être nul."
+  - "Sur les Hautes Terres et sur la RN7, on rencontre moins de moustiques qu'à Nosy Be, Sainte-Marie, Morondava ou Tamatave. Mais un circuit classique passe presque toujours par une côte ou une zone basse, et c'est l'itinéraire complet qui compte pour le médecin."
+- heading: "Le traitement préventif"
+  paragraphs:
+  - "Le traitement préventif s'appelle la chimioprophylaxie. Il se prend sur ordonnance, et c'est le médecin qui choisit le médicament selon votre âge, votre santé, la durée du séjour et l'itinéraire. Les molécules utilisées pour Madagascar sont l'atovaquone-proguanil, la doxycycline ou la méfloquine. La chloroquine ne marche plus : le parasite y résiste."
+  - "Chaque médicament a son propre calendrier, avec un début avant le départ et une suite après le retour, d'une à quatre semaines selon la molécule. Suivez celui de votre ordonnance jusqu'au bout, même si vous n'avez vu aucun moustique. Les tisanes et gélules d'Artemisia ne protègent pas, rappelle Vidal."
+- heading: "Les gestes contre les piqûres"
+  paragraphs:
+  - "Les moustiques qui transmettent le paludisme piquent surtout entre le coucher du soleil et l'aube. La protection contre les piqûres reste indispensable, même avec un traitement préventif : aucun médicament ne protège à 100 %."
+  bullets:
+  - "Un répulsif adapté aux zones tropicales, sur la peau découverte, dès la fin d'après-midi"
+  - "Des vêtements longs et clairs le soir"
+  - "Une moustiquaire imprégnée pour dormir, la vôtre si l'hôtel n'en a pas"
+  - "Des serpentins ou un diffuseur sur la terrasse"
+- heading: "En cas de fièvre"
+  paragraphs:
+  - "Une fièvre pendant le voyage, ou dans les semaines et même les mois qui suivent le retour, doit faire penser au paludisme. Consultez vite, le jour même, et dites que vous revenez de Madagascar. Le diagnostic se fait par une prise de sang ou un test rapide."
+  - "Sur place, allez dans une clinique ou un centre de santé de ville, et appelez votre assistance. N'achetez pas de traitement au marché : les faux médicaments circulent. Notre guide sur la fièvre au retour explique quoi faire une fois rentré."
+tips:
+- kind: bonplan
+  text: "Emportez votre propre moustiquaire imprégnée légère. Les hôtels de brousse n'en ont pas toujours, ou elles sont trouées."
+- kind: avoid
+  text: "Arrêter le traitement préventif dès l'avion du retour. La fin du traitement, après le séjour, fait partie de la protection."
+faq:
+- q: "Y a-t-il du paludisme à Madagascar ?"
+  a: "Oui, dans tout le pays et toute l'année, surtout sur les côtes. Le risque est plus faible à Antananarivo, mais il existe."
+- q: "Faut-il un traitement préventif contre le paludisme pour Madagascar ?"
+  a: "Un traitement est souvent prescrit. Seul le médecin peut décider lequel, selon votre santé et votre itinéraire. Consultez quelques semaines avant le départ."
+- q: "Que faire en cas de fièvre au retour de Madagascar ?"
+  a: "Consultez le jour même en signalant le voyage. Le paludisme peut apparaître plusieurs semaines, voire plusieurs mois, après le retour."
+sources:
+- name: "Institut Pasteur : fiche pays Madagascar"
+  url: "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar"
+- name: "INSPQ (Québec) : Madagascar, santé voyage"
+  url: "https://inspq.qc.ca/sante-voyage/guide/pays/madagascar"
+- name: "Vidal : prophylaxie du paludisme"
+  url: "https://www.vidal.fr/maladies/recommandations/paludisme-prophylaxie-1470.html"
+related:
+- preparer/sante
+- preparer/fievre-au-retour
+- preparer/petites-betes
+- preparer/se-soigner
+- preparer/assurance-voyage
+"checked_on": "24 décembre 2026"

@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent vingt-six guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent trente-six guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -18,6 +18,9 @@ items:
 - name: Santé et paludisme
   page: preparer/sante
   text: 'Vaccins, paludisme, eau, soins sur place et assurance : ce qu''il faut prévoir.'
+- name: "Paludisme"
+  page: preparer/paludisme
+  text: "Où, quand, quel traitement préventif, et que faire en cas de fièvre."
 - name: "Voyager avec un traitement médical"
   page: preparer/traitement-medical
   text: "Ordonnance en DCI, quantité, insuline au frais malgré la chaleur."
@@ -108,9 +111,18 @@ items:
 - name: En famille
   page: preparer/en-famille
   text: 'Voyager avec des enfants : itinéraire, santé, documents et activités qui plaisent aux petits.'
+- name: "Voyager avec son animal"
+  page: preparer/voyager-avec-animal
+  text: "Puce, rage, autorisation d'importation et titrage pour le retour."
+- name: "Voyager enceinte"
+  page: preparer/voyager-enceinte
+  text: "Paludisme, traitement compatible, meilleure période et itinéraire adapté."
 - name: Voyage de noces
   page: preparer/voyage-de-noces
   text: 'Les îles, les combinés nature et plage, la bonne saison et les pièges à éviter.'
+- name: "Se marier à Madagascar"
+  page: preparer/se-marier
+  text: "Certificat de capacité, bans, mariage civil malgache et transcription."
 - name: Voyager seul(e)
   page: preparer/voyager-seul
   text: 'Se déplacer, partager les frais, rester prudent et rencontrer du monde en voyageant seul.'
@@ -144,6 +156,12 @@ items:
 - name: Quelle région choisir ?
   page: preparer/quelle-region
   text: 'Hautes Terres, Ouest, Est, Nord et îles : ce que chaque région offre et pour qui.'
+- name: "Tsingy ou Isalo ?"
+  page: preparer/tsingy-ou-isalo
+  text: "Accès, saison, effort : comment choisir entre les deux parcs."
+- name: "Nosy Be ou Sainte-Marie ?"
+  page: preparer/nosy-be-ou-sainte-marie
+  text: "Ambiance, saison, baleines, accès : comment choisir entre les deux îles."
 - name: Quand réserver ?
   page: preparer/quand-reserver
   text: 'Vol, lodges, vols intérieurs, chauffeur : combien de temps à l''avance selon la saison.'
@@ -159,6 +177,9 @@ items:
 - name: Louer une voiture sans chauffeur
   page: preparer/location-voiture
   text: 'Permis, loueurs, routes et sécurité : ce qu''il faut savoir avant de conduire soi-même.'
+- name: "Permis de conduire"
+  page: preparer/permis-de-conduire
+  text: "Touriste ou résident : quel permis, permis international, scooter sur les îles."
 - name: Combiner avec une autre île
   page: preparer/combiner-iles
   text: 'La Réunion, Maurice, Mayotte et les Comores : les liaisons et les combinés qui marchent.'
@@ -204,6 +225,9 @@ items:
 - name: Se baigner sans danger
   page: preparer/baignade
   text: 'Lagons sûrs, requins de la côte Est, oursins et bilharziose.'
+- name: "Les plus belles plages"
+  page: preparer/plus-belles-plages
+  text: "Andilana, Nosy Iranja, île aux Nattes, Anakao : où aller et quand."
 - name: Les petites bêtes du voyage
   page: preparer/petites-betes
   text: 'Sangsues, scorpions, punaises de lit et moustiques : les bons réflexes.'
@@ -336,6 +360,12 @@ items:
 - name: "Télétravailler"
   page: preparer/teletravail
   text: "Opérateurs, Starlink, coupures : où le travail à distance tient la route."
+- name: "S'installer à Madagascar"
+  page: preparer/s-installer
+  text: "Visa transformable, carte de résident, délais et vie quotidienne."
+- name: "Acheter un terrain"
+  page: preparer/acheter-terrain
+  text: "Interdiction d'achat, bail emphytéotique de 99 ans et pièges à éviter."
 - name: "Se soigner hors de Tana"
   page: preparer/se-soigner
   text: "Soins, pharmacies, trousse et assurance quand on est loin de la capitale."

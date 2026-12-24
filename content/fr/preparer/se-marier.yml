@@ -1,0 +1,60 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Se marier à Madagascar"
+title: "Se marier à Madagascar avec un Malgache : les démarches"
+description: "Épouser un Malgache ou une Malgache à Madagascar quand on est Français : certificat de capacité à mariage, publication des bans, mariage civil et transcription."
+intro: "Un Français peut se marier à Madagascar devant l'officier d'état civil malgache. Pour que le mariage soit reconnu en France, il faut suivre un ordre précis : certificat de capacité à mariage avant la cérémonie, puis transcription après. Comptez plusieurs mois, et commencez tôt."
+"facts_title": "L'essentiel"
+facts:
+- label: "Avant"
+  value: "Certificat de capacité à mariage, au consulat"
+- label: "Les bans"
+  value: "Publiés 10 jours"
+- label: "La cérémonie"
+  value: "Devant l'officier d'état civil malgache"
+- label: "Après"
+  value: "Transcription au consulat de France"
+sections:
+- heading: "Avant le mariage : le certificat de capacité"
+  paragraphs:
+  - "Le Français doit demander un certificat de capacité à mariage, souvent appelé CCAM, à l'ambassade ou au consulat de France du lieu du mariage, donc au consulat de France à Antananarivo. Le dossier comprend en général des fiches de renseignements, les actes de naissance et des pièces d'identité des deux futurs époux."
+  - "La publication des bans est obligatoire pendant dix jours. Elle se fait à la mairie de votre domicile en France, ou au consulat si vous vivez à l'étranger. Le consulat peut aussi convoquer les futurs époux pour une audition. Il ne délivre le certificat que si le mariage remplit les conditions de la loi française."
+- heading: "Le mariage à Madagascar"
+  paragraphs:
+  - "Le mariage civil se célèbre devant l'officier d'état civil de la commune malgache. Beaucoup de familles organisent aussi les étapes coutumières : la présentation des familles, et le vodiondry, le cadeau remis à la famille de la mariée. Elles comptent beaucoup pour les proches, mais seul le mariage civil a une valeur légale."
+  - "Demandez à la mairie malgache la liste des pièces qu'elle exige de l'époux étranger, et faites traduire ou légaliser les documents si elle le demande."
+- heading: "Après : la transcription"
+  paragraphs:
+  - "Pour que le mariage produise ses effets en France, faites-le transcrire sur les registres de l'état civil français, auprès du consulat de France. Vous recevrez ensuite un livret de famille et un acte de mariage français. Cette transcription compte aussi pour les démarches suivantes, comme un visa pour le conjoint malgache."
+  bullets:
+  - "Le CCAM, obtenu avant la date du mariage"
+  - "L'acte de mariage malgache, après la cérémonie"
+  - "Les actes de naissance, pièces d'identité et justificatifs de domicile des deux époux"
+tips:
+- kind: bonplan
+  text: "Fixez la date du mariage seulement une fois le certificat de capacité en main. Les délais du consulat varient beaucoup selon les périodes."
+- kind: avoid
+  text: "Se marier à Madagascar sans certificat de capacité. Le mariage reste valable sur place, mais sa transcription en France devient plus longue et plus incertaine."
+faq:
+- q: "Un Français peut-il se marier à Madagascar ?"
+  a: "Oui, devant l'officier d'état civil malgache, après avoir obtenu un certificat de capacité à mariage au consulat de France à Antananarivo."
+- q: "Qu'est-ce que le certificat de capacité à mariage ?"
+  a: "C'est le document par lequel le consulat atteste, après publication des bans, que le mariage respecte la loi française. Il se demande avant la cérémonie."
+- q: "Le mariage malgache est-il reconnu en France ?"
+  a: "Oui, une fois transcrit sur les registres de l'état civil français par le consulat."
+sources:
+- name: "Service-public.fr : mariage d'un Français à l'étranger"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21614"
+- name: "France Diplomatie : se marier à l'étranger"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/vie-administrative-et-elections/etat-civil/se-marier-a-l-etranger"
+related:
+- culture/vodiondry
+- culture/fiakanjo-gasy
+- preparer/voyage-de-noces
+- preparer/s-installer
+"checked_on": "24 décembre 2026"

@@ -1,0 +1,61 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Comprare un terreno"
+title: "Uno straniero può comprare un terreno in Madagascar?"
+description: "La legge malgascia vieta agli stranieri di comprare terreni, ma permette l'enfiteusi fino a 99 anni. Che cosa significa e quali trappole evitare."
+intro: "Molti viaggiatori si innamorano di un pezzo di spiaggia o di una collina e si chiedono se possono comprarlo. La risposta è no, non in piena proprietà: la legge malgascia riserva la proprietà dei terreni ai malgasci. Esiste però una soluzione a lungo termine, l'enfiteusi."
+"facts_title": "L'essenziale"
+facts:
+- label: "Comprare un terreno"
+  value: "Vietato agli stranieri"
+- label: "L'alternativa"
+  value: "Contratto di enfiteusi"
+- label: "Durata massima"
+  value: "99 anni, rinnovabile"
+- label: "Indispensabile"
+  value: "Notaio e verifica del titolo fondiario"
+sections:
+- heading: "Che cosa dice la legge"
+  paragraphs:
+  - "La legge sugli investimenti del 27 luglio 2023, che ha sostituito quella del 2008, mantiene il divieto per gli stranieri di acquisire proprietà fondiarie. Autorizza invece l'enfiteusi, per una durata massima di 99 anni."
+  - "L'enfiteusi non è una vendita. È una locazione di lunghissima durata che dà ampi diritti sul terreno, come costruirci, ma il terreno resta del proprietario malgascio o dello Stato. I dettagli, come la durata minima o che cosa succede alla scadenza, si negoziano nel contratto."
+- heading: "Le soluzioni rischiose"
+  paragraphs:
+  - "Non potendo comprare, alcuni stranieri fanno acquistare il terreno a nome di un coniuge, un amico o un dipendente malgascio. Giuridicamente, il terreno appartiene allora a quella persona. In caso di separazione, morte o disaccordo, potete perdere tutto, costruzione compresa."
+  - "Altra trappola frequente: lo stesso terreno venduto o affittato a più persone, o un terreno senza titolo chiaro. Prima di versare anche un solo ariary, fate verificare la situazione al servizio del Demanio e della topografia."
+  bullets:
+  - "Verificare il titolo fondiario e il nome del proprietario"
+  - "Passare da un notaio, non solo da un intermediario"
+  - "Far delimitare il terreno da un geometra"
+  - "Non pagare mai in contanti senza atto firmato"
+- heading: "Prima di lanciarvi"
+  paragraphs:
+  - "Questa guida dà indicazioni generali, non una consulenza legale. Per un progetto reale, rivolgetevi a un notaio o a un avvocato in Madagascar che conosca i testi in vigore e le pratiche locali. Le regole possono essere diverse per una società di diritto malgascio che realizza un investimento."
+tips:
+- kind: bonplan
+  text: "Cominciate affittando per qualche mese nella regione che vi piace. Vedrete la stagione delle piogge, l'accesso e i vicini prima di impegnarvi per decenni."
+- kind: avoid
+  text: "Far comprare il terreno a nome di una persona malgascia di fiducia. La legge la considera unica proprietaria."
+faq:
+- q: "Uno straniero può comprare un terreno in Madagascar?"
+  a: "No. La legge vieta agli stranieri di acquisire proprietà fondiarie. Possono firmare un'enfiteusi di massimo 99 anni."
+- q: "Che cos'è l'enfiteusi?"
+  a: "Una locazione di lunghissima durata che dà ampi diritti sul terreno, senza diventarne proprietari."
+- q: "Come evitare le truffe sui terreni?"
+  a: "Fate verificare il titolo fondiario al Demanio, passate da un notaio, fate delimitare il terreno e non pagate mai senza atto firmato."
+sources:
+- name: "La Base Lextenso: Madagascar, la legge sugli investimenti del 2023 (in francese)"
+  url: "https://www.labase-lextenso.fr/l-essentiel-droits-africains-des-affaires/2024-n2/madagascar-la-promotion-des-investissements-nationaux-et-etrangers-par-la-loi-sur-les-investissements-DAA202b7"
+- name: "UNEP LEAP: legge n. 2007-036 sugli investimenti in Madagascar (in francese)"
+  url: "https://leap.unep.org/en/countries/mg/national-legislation/loi-ndeg-2007-036-du-14-janvier-2008-sur-les-investissements"
+related:
+- preparer/s-installer
+- preparer/arnaques
+- preparer/teletravail
+- preparer/argent
+"checked_on": "24 dicembre 2026"

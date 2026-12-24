@@ -1,0 +1,62 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "¿Tsingy o Isalo?"
+title: "Tsingy de Bemaraha o Isalo: ¿cuál elegir?"
+description: "¿No hay tiempo para los dos? Tsingy de Bemaraha o parque del Isalo: acceso, temporada, esfuerzo, paisajes e itinerario, para elegir bien."
+intro: "Los Tsingy de Bemaraha y el Isalo son dos de los paisajes más espectaculares de Madagascar, y dos parques que muchos viajeros quieren ver. No están en la misma ruta ni exigen el mismo esfuerzo. Si hay que elegir, todo depende del itinerario y de la temporada."
+"facts_title": "Lo esencial"
+facts:
+- label: "Tsingy"
+  value: "Oeste, agujas de caliza, solo en temporada seca"
+- label: "Isalo"
+  value: "Sur, cañones de arenisca, en la RN7"
+- label: "Acceso a los Tsingy"
+  value: "Larga pista desde Morondava"
+- label: "Acceso al Isalo"
+  value: "Carretera asfaltada hasta Ranohira"
+sections:
+- heading: "Los Tsingy de Bemaraha"
+  paragraphs:
+  - "Los Tsingy son un bosque de agujas de caliza en la región de Melaky, cerca del pueblo de Bekopaka, al norte de Morondava. El parque es Patrimonio Mundial de la Unesco. En los Grands Tsingy se avanza por pasarelas y puentes colgantes sobre los picos, con arnés: hace falta buena forma física y no tener vértigo."
+  - "Para llegar desde Morondava, cuente con un largo día de pista, con transbordadores para cruzar los ríos. El parque solo se visita en temporada seca, más o menos de mayo a noviembre según el estado de las pistas. Prevea de cuatro a cinco días ida y vuelta desde Morondava, a menudo combinados con la avenida de los Baobabs."
+- heading: "El parque del Isalo"
+  paragraphs:
+  - "El Isalo es un macizo de arenisca de más de 800 km², junto a la RN7, cerca de Ranohira. Cañones, mesetas, oasis de palmeras y piscinas naturales: es el parque más visitado del país. El guía es obligatorio, y varios circuitos salen de Ranohira, desde unas horas hasta varios días."
+  - "El circuito más conocido lleva a la Piscina Natural, a una hora de caminata desde el aparcamiento. El circuito Namaza y el cañón de los Makis permiten ver lémures. El Isalo se visita todo el año, aunque hace mucho calor de noviembre a marzo."
+- heading: "¿Cuál elegir?"
+  paragraphs:
+  - "Si su viaje sigue la RN7 hacia Tulear, el Isalo está en el camino y no requiere desvío. Los Tsingy exigen un viaje aparte al oeste, que tiene sentido si también quiere ver los baobabs de Morondava y viaja entre mayo y noviembre."
+  bullets:
+  - "Menos de dos semanas, o fuera de la temporada seca: el Isalo"
+  - "Ganas de un paisaje único y algo de vértigo, entre mayo y noviembre: los Tsingy"
+  - "Con niños pequeños o personas mayores: mejor el Isalo"
+  - "Tres semanas o más: los dos, en dos circuitos"
+tips:
+- kind: bonplan
+  text: "En el Isalo, salga temprano: la luz en los cañones es más bonita y camina antes del calor fuerte."
+- kind: avoid
+  text: "Programar los Tsingy en diciembre o marzo. En la temporada de lluvias el parque cierra o las pistas son impracticables."
+faq:
+- q: "¿Tsingy o Isalo, cuál es más bonito?"
+  a: "Los dos son espectaculares. Los Tsingy son más únicos pero más difíciles de alcanzar; el Isalo se integra más fácil en un circuito por la RN7."
+- q: "¿Cuándo visitar los Tsingy de Bemaraha?"
+  a: "Solo en temporada seca, más o menos de mayo a noviembre, cuando las pistas son transitables."
+- q: "¿Hace falta guía en el Isalo?"
+  a: "Sí, el guía es obligatorio en el parque. Se contrata en la oficina del parque en Ranohira."
+sources:
+- name: "Rove.me: Tsingy de Bemaraha, mejor época y apertura (en francés)"
+  url: "https://rove.me/fr/to/madagascar/the-tsingy-de-bemaraha"
+- name: "L'Express de Madagascar: los circuitos más populares del Isalo (en francés)"
+  url: "https://www.lexpress.mg/2024/04/tourisme-la-decouverte-des-circuits.html"
+related:
+- destinations/tsingy-de-bemaraha
+- destinations/isalo
+- destinations/morondava
+- preparer/rn7
+- preparer/quelle-region
+"checked_on": "24 de diciembre de 2026"

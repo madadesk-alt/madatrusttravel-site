@@ -1,0 +1,63 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "S'installer à Madagascar"
+title: "S'installer à Madagascar : visa, carte de résident, vie sur place"
+description: "Vivre à Madagascar plus de trois mois : le visa transformable à demander avant le départ, la carte de résident, les délais, et ce qu'il faut prévoir sur place."
+intro: "Le visa touristique permet de rester à Madagascar trois mois au plus. Pour y vivre, que ce soit pour travailler, prendre sa retraite ou investir, il faut un autre parcours, qui commence avant le départ. Tout commence par le visa transformable."
+"facts_title": "L'essentiel"
+facts:
+- label: "Touriste"
+  value: "90 jours maximum"
+- label: "Pour s'installer"
+  value: "Visa transformable, demandé avant le départ"
+- label: "Sur place"
+  value: "Carte de résident, au ministère de l'Intérieur"
+- label: "Délai"
+  value: "Un à deux mois, souvent plus"
+sections:
+- heading: "Le visa transformable"
+  paragraphs:
+  - "On ne transforme pas un visa touristique en séjour long. Il faut demander, depuis votre pays, un visa dit « transformable » à l'ambassade ou au consulat de Madagascar, en entrant dans une catégorie : travailleur, retraité, investisseur, conjoint, volontaire. Chaque catégorie a sa liste de pièces."
+  - "Ce visa d'entrée est valable environ un mois. Une fois à Madagascar, vous déposez votre dossier au ministère de l'Intérieur, à Anosy, pour le transformer en visa de long séjour avec une carte de résident. France Volontaires indique que cette étape prend un à deux mois, et plus si le dossier est incomplet."
+- heading: "Préparer son dossier"
+  paragraphs:
+  - "Les pièces changent selon la catégorie, mais certaines reviennent presque toujours. Préparez-les avant le départ : obtenir un document depuis Madagascar prend du temps."
+  bullets:
+  - "Passeport valide avec des pages libres"
+  - "Extraits de casier judiciaire récents"
+  - "Justificatifs de ressources, de retraite, de contrat ou d'investissement"
+  - "Photos d'identité et justificatif d'hébergement"
+- heading: "La vie sur place"
+  paragraphs:
+  - "À Antananarivo, beaucoup d'expatriés vivent dans les quartiers d'Ivandry, d'Ambatobe ou d'Ankorondrano, plus proches des écoles internationales et des bureaux. Sur la côte, Nosy Be, Tamatave, Diego ou Fort-Dauphin attirent aussi. Les coupures d'électricité et d'eau font partie du quotidien, même en ville."
+  - "Pensez dès le départ à la santé : une assurance qui couvre l'évacuation sanitaire, une clinique repérée, et un plan pour les soins que Madagascar n'offre pas. Les Français peuvent s'inscrire au registre des Français établis hors de France, utile en cas de crise."
+tips:
+- kind: bonplan
+  text: "Venez d'abord en touriste quelques semaines, à la saison des pluies si possible. Vous saurez si la vie quotidienne vous convient avant de lancer un dossier de résident."
+- kind: avoid
+  text: "Arriver avec un visa touristique en pensant régulariser sur place. Sans visa transformable, vous devrez repartir faire la demande dans votre pays."
+faq:
+- q: "Peut-on transformer un visa touristique en visa long séjour à Madagascar ?"
+  a: "Non. Il faut demander un visa transformable à l'ambassade ou au consulat de Madagascar avant le départ, puis le convertir sur place."
+- q: "Combien de temps pour obtenir la carte de résident ?"
+  a: "Comptez un à deux mois après le dépôt du dossier au ministère de l'Intérieur, souvent plus si une pièce manque."
+- q: "Quels quartiers pour vivre à Antananarivo ?"
+  a: "Beaucoup d'expatriés choisissent Ivandry, Ambatobe ou Ankorondrano, proches des écoles internationales et des bureaux."
+sources:
+- name: "France Volontaires : fiche pays Madagascar (visa et carte de séjour)"
+  url: "https://france-volontaires.org/wp-content/uploads/2022/07/france-volontaires.org-madagascar-fiche-ev-madagascar-2026.pdf"
+- name: "Expat.com : forum sur le visa transformable et le long séjour à Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/491827-visa-longue-duree.html"
+related:
+- preparer/visa
+- preparer/teletravail
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/ou-dormir-tana
+- preparer/acheter-terrain
+"checked_on": "24 décembre 2026"

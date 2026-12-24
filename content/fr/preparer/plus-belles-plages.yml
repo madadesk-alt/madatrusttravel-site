@@ -1,0 +1,63 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Les plus belles plages"
+title: "Les plus belles plages de Madagascar, région par région"
+description: "Andilana, Nosy Iranja, île aux Nattes, Ramena, Anakao : les plus belles plages de Madagascar, comment y aller et à quelle saison."
+intro: "Madagascar a plus de 5 000 kilomètres de côtes, mais les plus belles plages ne sont pas toujours faciles d'accès. Certaines se rejoignent en tuk-tuk, d'autres demandent un bateau ou un petit avion. Voici celles qui valent le détour, classées par région."
+"facts_title": "L'essentiel"
+facts:
+- label: "Nord-ouest"
+  value: "Andilana, Nosy Iranja, archipel des Mitsio"
+- label: "Nord"
+  value: "Ramena et les baies près de Diego"
+- label: "Est"
+  value: "Île aux Nattes, Sainte-Marie"
+- label: "Sud-ouest"
+  value: "Anakao, Ifaty"
+sections:
+- heading: "Autour de Nosy Be"
+  paragraphs:
+  - "Andilana, au nord-ouest de Nosy Be, est la plage la plus connue de l'île : sable clair, eau calme, restaurants les pieds dans le sable."
+  - "En bateau depuis Nosy Be, Nosy Iranja est la carte postale de Madagascar. Ses deux îlots sont reliés à marée basse par un banc de sable de près de deux kilomètres, et les tortues viennent y pondre. Plus loin, l'archipel des Mitsio et Tsarabanjina offrent des plages plus isolées, pour qui a le budget."
+- heading: "Le Nord : Ramena et les baies de Diego"
+  paragraphs:
+  - "À une demi-heure de route de Diego Suarez, Ramena est une plage de village avec des barques de pêcheurs et quelques gargotes. C'est de là que partent les bateaux pour la mer d'Émeraude. Un peu plus loin, la baie des Sakalava est le spot de kitesurf de la région."
+- heading: "L'Est : l'île aux Nattes"
+  paragraphs:
+  - "Au sud de Sainte-Marie, l'île aux Nattes se rejoint en quelques minutes de pirogue. Pas de voitures, des cocotiers, un lagon protégé : c'est la plage où l'on ralentit le plus. La côte est reste plus pluvieuse que l'ouest, même en saison sèche."
+- heading: "Le Sud-Ouest : Anakao et Ifaty"
+  paragraphs:
+  - "Près de Tuléar, Anakao se rejoint en bateau et vit au rythme des pêcheurs vezo. C'est l'une des plages les plus ensoleillées du pays, avec un récif au large. Ifaty, au nord de Tuléar, est plus facile d'accès par la route, avec une longue plage bordée d'hôtels."
+  bullets:
+  - "Nosy Iranja pour le banc de sable"
+  - "L'île aux Nattes pour le calme"
+  - "Anakao pour le soleil presque garanti"
+tips:
+- kind: bonplan
+  text: "Sur la côte ouest et dans le Sud, il pleut beaucoup moins que sur la côte est. Si votre voyage tombe en saison des pluies, ces plages sont souvent le meilleur pari."
+- kind: avoid
+  text: "Se baigner sur une plage déserte sans demander aux gens du coin. Certaines côtes ont des courants forts, et la baignade n'est pas surveillée."
+faq:
+- q: "Quelle est la plus belle plage de Madagascar ?"
+  a: "Nosy Iranja, près de Nosy Be, revient souvent en premier pour son banc de sable entre deux îlots. Andilana, l'île aux Nattes et Anakao sont aussi très appréciées."
+- q: "Quand aller à la plage à Madagascar ?"
+  a: "De mai à octobre en général. L'ouest et le Sud restent ensoleillés plus longtemps, la côte est est plus pluvieuse."
+- q: "Peut-on se baigner partout à Madagascar ?"
+  a: "Non. Certaines plages ont des courants forts et pas de surveillance. Demandez toujours aux habitants ou à l'hôtel avant d'entrer dans l'eau."
+sources:
+- name: "Lonely Planet : 9 des plus belles plages de Madagascar"
+  url: "https://www.lonelyplanet.fr/article/9-des-plus-belles-plages-de-madagascar"
+- name: "Le Figaro Nautisme : Madagascar, 6 plages à découvrir absolument"
+  url: "https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-05-26/61086-madagascar-6-plages-a-decouvrir-absolument"
+related:
+- destinations/nosy-iranja
+- destinations/ile-aux-nattes
+- destinations/anakao
+- preparer/baignade
+- preparer/nosy-be-ou-sainte-marie
+"checked_on": "24 décembre 2026"
