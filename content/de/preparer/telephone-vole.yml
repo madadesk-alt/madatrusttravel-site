@@ -1,0 +1,65 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Handy verloren oder gestohlen"
+title: "Handy in Madagaskar verloren oder gestohlen: Was tun?"
+description: "Handy auf der Straße gestohlen oder im Taxi-Brousse liegen gelassen: die Schritte in der richtigen Reihenfolge, Leitung, Mobile Money und Banking-Apps sperren, Anzeige erstatten und die madagassische Nummer zurückbekommen."
+intro: "Handy in Madagaskar verloren oder gestohlen: Was tun? Zuerst alles sperren, was Sie Geld kosten kann: die Leitung, Mobile Money, die Banking-Apps. Danach Anzeige erstatten und die Versicherung informieren."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Zuerst"
+  value: "SIM-Karte und Mobile Money sperren"
+- label: "Dann"
+  value: "Die Bank, danach die Anzeige"
+- label: "Vor der Reise notieren"
+  value: "Die IMEI-Nummer des Handys"
+- label: "Madagassische Nummer"
+  value: "Im Shop mit dem Pass wiederherstellbar"
+sections:
+- heading: "Die ersten Schritte, der Reihe nach"
+  paragraphs:
+  - "Rufen Sie vom Handy Ihres Guides, Ihres Hotels oder eines Mitreisenden Ihren Mobilfunkanbieter zu Hause an und lassen Sie die Leitung sperren. Anrufe, die der Dieb vor Ihrer Meldung macht, werden Ihnen berechnet. Hatten Sie eine madagassische SIM-Karte, gehen Sie mit Ihrem Pass in einen Shop des Anbieters, Yas (früher Telma), Orange oder Airtel."
+  - "Rufen Sie danach Ihre Bank an, um die Bezahl-Apps zu sperren. Die Notrufnummer steht auf der Rückseite Ihrer Karte. Sperren Sie das Gerät von einem Computer oder einem anderen Handy aus aus der Ferne und ändern Sie die Passwörter Ihres E-Mail-Kontos."
+  bullets:
+  - "Heimische Leitung und madagassische SIM sperren"
+  - "MVola, Orange Money oder Airtel Money sperren"
+  - "Banking-Apps sperren"
+  - "Handy aus der Ferne sperren oder orten"
+- heading: "Mobile Money ist der eigentliche Notfall"
+  paragraphs:
+  - "In Madagaskar haben viele Reisende Geld auf MVola, Orange Money oder Airtel Money. Lassen Sie das Konto so schnell wie möglich sperren, im Shop oder über den Kundendienst des Anbieters. Um die SIM zu ersetzen und dieselbe Nummer zu behalten, verlangt der Anbieter den Ausweis, mit dem die Leitung eröffnet wurde."
+- heading: "Anzeige erstatten"
+  paragraphs:
+  - "Melden Sie den Diebstahl bei der nächsten Polizei- oder Gendarmeriewache, wenn nötig mit Hilfe Ihres Guides. Nennen Sie Marke, Modell und, falls vorhanden, die IMEI-Nummer. Bewahren Sie die Kopie oder Nummer der Anzeige auf: Versicherung, Bank oder Anbieter können sie verlangen."
+  - "Haben Sie das Handy nur verloren, melden Sie einen Verlust. Einen erfundenen Diebstahl anzuzeigen, um eine Erstattung zu bekommen, ist Betrug."
+- heading: "Ohne Handy weiterreisen"
+  paragraphs:
+  - "Kaufen Sie in der Stadt ein einfaches Handy und eine lokale SIM-Karte: So haben Sie wieder eine Nummer für den Fahrer und die Hotels. Flugtickets, Buchungen und wichtige Nummern sollten auch außerhalb des gestohlenen Handys existieren: auf Papier, in einer E-Mail, bei jemandem zu Hause."
+tips:
+- kind: bonplan
+  text: "Notieren Sie vor der Abreise die IMEI-Nummer (tippen Sie *#06# ins Handy), die Nummer Ihres Anbieters und die Ihrer Bank auf einem Zettel, der beim Pass liegt."
+- kind: avoid
+  text: "Das Handy im Gedränge von Analakely oder beim Gehen auf der Straße in der Hand halten. Die meisten Diebstähle passieren durch Entreißen oder Taschendiebstahl."
+faq:
+- q: "Handy in Madagaskar verloren oder gestohlen: Was tun?"
+  a: "Lassen Sie Leitung und Mobile Money sperren, sperren Sie die Banking-Apps und erstatten Sie dann Anzeige bei der Polizei. Bewahren Sie die Anzeige für die Versicherung auf."
+- q: "Kann ich meine madagassische Nummer zurückbekommen?"
+  a: "Ja, in einem Shop des Anbieters, mit dem Ausweis, mit dem die Leitung eröffnet wurde, meist Ihrem Reisepass."
+- q: "Ersetzt meine Versicherung das Handy?"
+  a: "Nur wenn Ihr Vertrag Diebstahl abdeckt, Verlust manchmal nicht. Die Versicherung des Anbieters, der Kreditkarte oder die Reiseversicherung kann greifen: Lesen Sie die Bedingungen."
+sources:
+- name: "Service-public.fr (französische Regierung): Diebstahl eines Mobiltelefons"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34123"
+- name: "Arcep: Was tun, wenn mein Handy gestohlen wird"
+  url: "https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/que-faire-en-cas-de-vol-de-mon-telephone-mobile.html"
+related:
+- preparer/telephone-internet
+- preparer/mobile-money
+- preparer/securite
+- preparer/passeport-perdu
+- preparer/argent-urgence
+"checked_on": "24. Dezember 2026"

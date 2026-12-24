@@ -1,0 +1,62 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Fare il bucato"
+title: "Fare il bucato durante un viaggio in Madagascar"
+description: "Poche lavanderie, servizio dell'hotel, lavandaie, lavaggio a mano e asciugatura nella stagione delle piogge: come tenere puliti i vestiti durante un tour in Madagascar."
+intro: "Le lavanderie self-service in Madagascar sono quasi introvabili. In un tour di due o tre settimane ci sono due soluzioni: affidare i vestiti all'hotel o lavarli da sé. Funzionano entrambe, a patto di prevedere il tempo di asciugatura, soprattutto nella stagione delle piogge."
+"facts_title": "L'essenziale"
+facts:
+- label: "Lavanderie self-service"
+  value: "Quasi inesistenti"
+- label: "La soluzione più semplice"
+  value: "Il servizio dell'hotel"
+- label: "Tempi"
+  value: "Un giorno, di più nella stagione umida"
+- label: "In brousse"
+  value: "Lavaggio a mano"
+sections:
+- heading: "Il servizio dell'hotel"
+  paragraphs:
+  - "La maggior parte degli hotel, anche modesti, può lavarvi i vestiti. I grandi hanno lavatrici; gli altri spesso li affidano a una lavandaia. Chiedete il prezzo a capo o a sacchetto prima di consegnarli, e quando ve li restituiranno."
+  - "I vestiti sono spesso lavati a mano, strofinati e asciugati al sole. Funziona, ma consuma i capi delicati e sbiadisce i colori. Tenete per voi i capi delicati, la seta e l'abbigliamento tecnico."
+- heading: "Organizzare il bucato lungo il tour"
+  paragraphs:
+  - "Consegnate i vestiti in un hotel dove dormite due notti: in una sola notte potrebbero non asciugarsi. Sulla RN7, Antsirabe, Ranomafana o Isalo sono buone tappe per il bucato, secondo il vostro ritmo. Nella stagione delle piogge, sulla costa est o nella foresta, i vestiti possono restare umidi per giorni."
+- heading: "Lavare da sé"
+  paragraphs:
+  - "Bastano un sapone di Marsiglia o un detersivo da viaggio, uno stendibiancheria elastico e qualche molletta. Lavate la sera, strizzate arrotolando il capo in un asciugamano e stendete al riparo. Scegliete vestiti che asciugano in fretta: sintetici leggeri, merino, lino."
+  - "In brousse e nei villaggi, non lavate con il sapone direttamente in un fiume o in una sorgente: l'acqua serve anche per bere e cucinare a valle. Alcuni luoghi sono inoltre fady, vietati dalla tradizione: chiedete prima alla guida."
+  bullets:
+  - "Detersivo da viaggio o sapone"
+  - "Stendibiancheria e qualche molletta"
+  - "Una sacca stagna per i vestiti bagnati"
+  - "Vestiti che asciugano in fretta"
+tips:
+- kind: bonplan
+  text: "Partite con meno vestiti di quanto pensiate e prevedete due bucati in hotel durante il tour. Lo zaino sarà più leggero nei taxi-brousse e nei piccoli aerei."
+- kind: avoid
+  text: "Consegnare una camicia o un vestito delicato senza avvisare. Strofinato a mano e asciugato in pieno sole, rischia di tornare rovinato o sbiadito."
+faq:
+- q: "Ci sono lavanderie in Madagascar?"
+  a: "Le lavanderie self-service sono rare. Si fa lavare il bucato in hotel o lo si lava da sé."
+- q: "Quanto tempo serve per riavere i vestiti?"
+  a: "Di solito un giorno, a volte di più nella stagione delle piogge. Consegnateli in un hotel dove restate due notti."
+- q: "I miei vestiti rischiano di rovinarsi?"
+  a: "Il lavaggio a mano e l'asciugatura al sole consumano i tessuti delicati e sbiadiscono i colori. Tenete per voi i capi delicati."
+sources:
+- name: "Expat.com: forum su lavanderie e lavandaie in Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/829707-ouverture-dune-laverie-automatique.html"
+- name: "Expat.com: forum sulle lavandaie in Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/726780-lavandieres-gasy.html"
+related:
+- preparer/valise
+- preparer/s-habiller
+- preparer/hotels
+- preparer/rn7
+- preparer/meilleure-saison
+"checked_on": "24 dicembre 2026"

@@ -1,0 +1,70 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Reisen mit Medikamenten"
+title: "Mit Medikamenten nach Madagaskar reisen: Rezept, Menge, Insulin"
+description: "Diabetes, Blutdruck, Dauertherapie: wie Sie Ihre Medikamente nach Madagaskar mitnehmen, welches Rezept Sie brauchen, wie viel Sie einpacken und wie Insulin trotz Hitze und Stromausfällen kühl bleibt."
+intro: "Wenn Sie täglich Medikamente nehmen, gehen Sie davon aus, dass Sie sie vor Ort nicht bekommen. Die Apotheken in Tana sind ordentlich, haben aber nicht jeden Wirkstoff, und auf dem Land gibt es oft gar nichts. Alles wird also vor der Abreise geklärt, mit Ihrer Ärztin oder Ihrem Arzt und der Apotheke."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Rezept"
+  value: "Mit Wirkstoffnamen, wenn möglich auf Englisch"
+- label: "Menge"
+  value: "Die ganze Reise plus Reserve"
+- label: "Wohin damit"
+  value: "Ins Handgepäck, auf zwei Gepäckstücke verteilt"
+- label: "Insulin"
+  value: "Nie in den Frachtraum, vor Ort kühl lagern"
+sections:
+- heading: "Das richtige Rezept"
+  paragraphs:
+  - "Lassen Sie sich ein Rezept mit dem Namen des Wirkstoffs ausstellen, dem internationalen Freinamen (INN), nicht nur mit dem Markennamen. Ein Apotheker in Madagaskar erkennt den Wirkstoff, auch wenn es die Marke dort nicht gibt. France Diplomatie empfiehlt außerdem, das Rezept möglichst auf Englisch ausstellen zu lassen."
+  - "Tragen Sie das Original bei sich und bewahren Sie eine Kopie woanders auf, etwa als Foto im Handy und in einer E-Mail. Für manche Medikamente, etwa Betäubungsmittel oder bestimmte Psychopharmaka, gelten besondere Regeln: Informieren Sie sich vor der Reise."
+- heading: "Wie viel, und wohin"
+  paragraphs:
+  - "Nehmen Sie die Menge für den ganzen Aufenthalt mit, dazu einige Tage Reserve für einen verspäteten Flug oder einen Zyklon. Behalten Sie die Originalverpackungen: Sie ersparen Fragen beim Zoll und haben den Beipackzettel dabei."
+  - "Vidal rät, die Medikamente auf zwei Gepäckstücke zu verteilen: einen Teil ins Handgepäck, den anderen in den Koffer. Geht eine Tasche verloren, bleibt die andere. Was unverzichtbar ist, bleibt immer im Handgepäck."
+  bullets:
+  - "Rezept mit Wirkstoffnamen, Original und Kopie"
+  - "Die Originalverpackungen mit Beipackzetteln"
+  - "Ein Teil im Handgepäck, ein Teil im Koffer"
+  - "Ein ärztliches Attest, wenn Sie Spritzen, Nadeln oder ein Gerät mitführen"
+- heading: "Diabetes und Insulin"
+  paragraphs:
+  - "Insulin reist im Handgepäck, nie im Frachtraum, wo es gefrieren kann. In Frankreich gilt es als unverzichtbare Flüssigkeit: Man darf Ihnen nicht verbieten, es zusammen mit dem Blutzuckermessgerät in ausreichender Menge für die ganze Reise im Handgepäck mitzunehmen."
+  - "Vor Ort ist vor allem die Hitze das Problem. Nicht jedes Hotelzimmer hat einen Kühlschrank, und Stromausfälle sind häufig. Eine Isoliertasche oder Kühltaschen, die sich mit Wasser wieder aktivieren lassen, halten den Pen, den Sie gerade benutzen, auf langen Fahrtagen im richtigen Temperaturbereich. Bitten Sie die Rezeption, die Reserve-Pens in den Küchenkühlschrank zu legen."
+- heading: "Wenn die Medikamente vor Ort ausgehen"
+  paragraphs:
+  - "Gehen Sie mit dem Rezept mit Wirkstoffnamen in eine Apotheke in Tana oder einer größeren Stadt. Kanada und Frankreich warnen vor gefälschten Medikamenten: Kaufen Sie keine Medikamente auf dem Markt oder am Straßenrand und wechseln Sie die Behandlung nicht ohne ärztlichen Rat. Auch Ihre Reiseassistenz kann Ihnen einen Arzt oder eine Klinik nennen."
+tips:
+- kind: bonplan
+  text: "Fotografieren Sie jede Packung von vorn und hinten, mit Wirkstoff und Dosierung. In der Apotheke geht das Zeigen des Fotos schneller als jede Erklärung."
+- kind: avoid
+  text: "Die gesamten Medikamente in den aufgegebenen Koffer packen. Kommt er zwei Tage später an, fahren Sie ohne Ihre Tabletten auf die RN7."
+faq:
+- q: "Bekommt man seine gewohnten Medikamente in Madagaskar?"
+  a: "Die Apotheken in den Städten haben viele, aber nicht alle, und selten unter derselben Marke. Nehmen Sie die ganze Behandlung von zu Hause mit und behalten Sie das Rezept mit Wirkstoffnamen, falls Sie nachkaufen müssen."
+- q: "Darf Insulin ins Handgepäck?"
+  a: "Ja. Insulin und Blutzuckermessgeräte gelten als unverzichtbare Flüssigkeiten, die mit einem Rezept auf Ihren Namen im Handgepäck erlaubt sind."
+- q: "Muss ich Medikamente beim Zoll anmelden?"
+  a: "Für den persönlichen Bedarf in normaler Menge genügen das Rezept und die Originalverpackungen. Bei Betäubungsmitteln und manchen Psychopharmaka informieren Sie sich vor der Abreise."
+sources:
+- name: "Vidal: Medikamente auf Reisen"
+  url: "https://www.vidal.fr/sante/voyage/avant-voyage/medicaments-voyage.html"
+- name: "France Diplomatie: Gesundheits-Checkliste für Auslandsreisen"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/a4_cdcs_fiche-reflexes-a_-letranger_2023_v2-4_cle01df94.pdf"
+- name: "Französisches Ministerium für ökologischen Wandel: Diabetes am Flughafen"
+  url: "https://www.ecologie.gouv.fr/sites/default/files/documents/guide_diabete_aeroport.pdf"
+- name: "Regierung von Kanada: mit Medikamenten reisen"
+  url: "https://voyage.gc.ca/fr/voyager/sante-securite/medicament"
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/valise
+- preparer/fievre-au-retour
+"checked_on": "24. Dezember 2026"

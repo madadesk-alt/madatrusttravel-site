@@ -6,7 +6,7 @@ kicker: 準備
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: 出発前に押さえておきたいことを120のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
+intro: 出発前に押さえておきたいことを124のガイドにまとめました。まずビザと健康を確認し、次にシーズンを選んで予算を決めましょう。残りは好きな順番で読めます。
 more: ガイドを読む
 items:
 - name: ビザと入国
@@ -18,6 +18,9 @@ items:
 - name: 健康とマラリア
   page: preparer/sante
   text: 予防接種、マラリア、水、現地の医療、保険。準備しておくこと。
+- name: "持病の薬を持って旅行する"
+  page: preparer/traitement-medical
+  text: "一般名の処方箋、持っていく量、暑さの中でインスリンを冷やす。"
 - name: "マダガスカルから帰国後の発熱"
   page: preparer/fievre-au-retour
   text: "マラリアを疑う理由、受診のタイミング、医師に伝えること。"
@@ -99,6 +102,9 @@ items:
 - name: 持ち物
   page: preparer/valise
   text: 衣類、薬、装備、書類。忘れ物をしないためのリスト。
+- name: "洗濯をする"
+  page: preparer/linge
+  text: "ホテルのサービス、洗濯婦、手洗いと乾燥。"
 - name: "子ども連れの旅"
   page: preparer/en-famille
   text: "健康、旅のペース、ルート、子ども向けの国立公園。"
@@ -111,6 +117,9 @@ items:
 - name: "電話とインターネット"
   page: preparer/telephone-internet
   text: "SIMカード、eSIM、電波状況、現地のWi-Fi。"
+- name: "携帯電話の紛失・盗難"
+  page: preparer/telephone-vole
+  text: "回線とモバイルマネーを止める、被害届、番号の再発行。"
 - name: "アプリとオフライン地図"
   page: preparer/applis-cartes
   text: "オフライン地図、通信なしのマダガスカル語、動植物の識別：出発前に入れておくアプリ。"
@@ -222,6 +231,9 @@ items:
 - name: "持ち帰れるもの"
   page: preparer/rapporter-douane
   text: "バニラ、石、木、現金。出国時の税関のルール。"
+- name: "絵はがきや小包を送る"
+  page: preparer/courrier-colis
+  text: "絵はがき、おみやげの小包、日数と税関。"
 - name: "バニラを買う"
   page: preparer/vanille
   text: "良いさやの見分け方、値段、保存、税関。"

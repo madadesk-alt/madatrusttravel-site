@@ -1,0 +1,70 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Viaggiare con una terapia medica"
+title: "Viaggiare in Madagascar con una terapia medica: ricetta, quantità, insulina"
+description: "Diabete, pressione, terapia cronica: come portare i farmaci in Madagascar, quale ricetta chiedere, quanto prevederne e come tenere fresca l'insulina nonostante il caldo e i blackout."
+intro: "Se prendete una terapia ogni giorno, partite dall'idea che sul posto non la troverete. Le farmacie di Tana sono discrete, ma non hanno tutte le molecole, e in brousse spesso non c'è niente. Quindi si prepara tutto prima della partenza, con il medico e il farmacista."
+"facts_title": "L'essenziale"
+facts:
+- label: "Ricetta"
+  value: "Con il principio attivo, in inglese se possibile"
+- label: "Quantità"
+  value: "Tutto il viaggio, più un margine"
+- label: "Dove metterli"
+  value: "In cabina, divisi in due lotti"
+- label: "Insulina"
+  value: "Mai in stiva, al fresco sul posto"
+sections:
+- heading: "La ricetta da chiedere"
+  paragraphs:
+  - "Chiedete al medico una ricetta con il nome del principio attivo, la denominazione comune internazionale (DCI), e non solo il nome commerciale. Un farmacista malgascio riconoscerà la molecola anche se la marca lì non esiste. France Diplomatie consiglia anche di farla scrivere in inglese, se possibile."
+  - "Tenete l'originale con voi e una copia altrove, per esempio in foto sul telefono e in un'e-mail. Alcuni farmaci, come gli stupefacenti o certi psicotropi, seguono regole particolari: informatevi prima di partire."
+- heading: "Quanti portarne, e dove"
+  paragraphs:
+  - "Portate la quantità per tutto il soggiorno, più qualche giorno di margine in caso di volo in ritardo o di ciclone. Tenete le confezioni originali: evitano domande in dogana e conservate il foglietto illustrativo."
+  - "Vidal consiglia di dividere i farmaci in due lotti: uno nel bagaglio a mano, l'altro in valigia. Se una borsa sparisce, vi resta l'altra. L'indispensabile resta sempre in cabina."
+  bullets:
+  - "La ricetta con il principio attivo, originale e copia"
+  - "Le confezioni originali, con i foglietti"
+  - "Un lotto in cabina, uno in stiva"
+  - "Una lettera del medico se viaggiate con siringhe, aghi o un apparecchio"
+- heading: "Diabete e insulina"
+  paragraphs:
+  - "L'insulina viaggia in cabina, mai in stiva, dove rischia di congelare. In Francia la normativa la considera un liquido essenziale: non vi si può impedire di portarla nel bagaglio a mano, con il materiale per il controllo della glicemia, in quantità sufficiente per tutto il viaggio."
+  - "Sul posto, il problema principale è il caldo. Non tutti gli hotel hanno un frigorifero in camera, e i blackout sono frequenti. Un astuccio isotermico, o delle buste refrigeranti che si riattivano con l'acqua, tengono la penna in uso in un intervallo di temperatura corretto durante le lunghe giornate di strada. Chiedete alla reception di mettere le penne di scorta nel frigorifero della cucina."
+- heading: "Se finite i farmaci sul posto"
+  paragraphs:
+  - "Andate in una farmacia di Tana o di una grande città con la ricetta con il principio attivo. Canada e Francia mettono in guardia dai farmaci contraffatti: non comprate farmaci al mercato o a bordo strada, e non cambiate terapia senza il parere di un medico. Anche la vostra assistenza può indirizzarvi verso un medico o una clinica."
+tips:
+- kind: bonplan
+  text: "Fotografate ogni confezione, fronte e retro, con il nome della molecola e il dosaggio. In farmacia, mostrare la foto è più rapido che spiegare."
+- kind: avoid
+  text: "Mettere tutta la terapia nella valigia registrata. Se arriva con due giorni di ritardo, partite sulla RN7 senza le vostre compresse."
+faq:
+- q: "Si trovano i farmaci abituali in Madagascar?"
+  a: "Le farmacie delle città ne hanno molti, ma non tutti, e raramente con la stessa marca. Portate tutta la terapia da casa e tenete la ricetta con il principio attivo nel caso dobbiate ricomprarne."
+- q: "Si può portare l'insulina in cabina?"
+  a: "Sì. L'insulina e il materiale per la glicemia sono liquidi essenziali ammessi nel bagaglio a mano, con una ricetta a vostro nome."
+- q: "Bisogna dichiarare i farmaci in dogana?"
+  a: "Per una terapia personale in quantità normale, basta tenere la ricetta e le confezioni originali. Per stupefacenti e alcuni psicotropi, informatevi prima di partire."
+sources:
+- name: "Vidal: i farmaci in viaggio"
+  url: "https://www.vidal.fr/sante/voyage/avant-voyage/medicaments-voyage.html"
+- name: "France Diplomatie: scheda sanitaria per viaggiare all'estero"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/a4_cdcs_fiche-reflexes-a_-letranger_2023_v2-4_cle01df94.pdf"
+- name: "Ministero francese della Transizione ecologica: il diabete in aeroporto"
+  url: "https://www.ecologie.gouv.fr/sites/default/files/documents/guide_diabete_aeroport.pdf"
+- name: "Governo del Canada: viaggiare con farmaci"
+  url: "https://voyage.gc.ca/fr/voyager/sante-securite/medicament"
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/valise
+- preparer/fievre-au-retour
+"checked_on": "24 dicembre 2026"

@@ -1,0 +1,65 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Telefono perso o rubato"
+title: "Telefono perso o rubato in Madagascar: cosa fare?"
+description: "Telefono rubato per strada o dimenticato in un taxi-brousse in Madagascar: cosa fare nell'ordine, bloccare la linea, il mobile money e le app bancarie, denunciare e recuperare il numero malgascio."
+intro: "Telefono perso o rubato in Madagascar: cosa fare? Prima, bloccare ciò che può costarvi denaro: la linea, il mobile money, le app bancarie. Poi, sporgere denuncia e avvisare l'assicurazione."
+"facts_title": "L'essenziale"
+facts:
+- label: "Per prima cosa"
+  value: "Bloccare la SIM e il mobile money"
+- label: "Poi"
+  value: "La banca, quindi la denuncia"
+- label: "Prima di partire"
+  value: "Annotare l'IMEI del telefono"
+- label: "Numero malgascio"
+  value: "Recuperabile in negozio col passaporto"
+sections:
+- heading: "I primi passi, nell'ordine"
+  paragraphs:
+  - "Dal telefono della guida, dell'hotel o di un compagno di viaggio, chiamate l'operatore della vostra linea abituale per sospenderla. Le chiamate fatte dal ladro prima della segnalazione vi vengono addebitate. Se avevate una SIM malgascia, andate in un negozio dell'operatore, Yas (ex Telma), Orange o Airtel, con il passaporto."
+  - "Chiamate poi la banca per bloccare le app di pagamento. Il numero di assistenza è sul retro della carta. Da un computer o da un altro telefono, bloccate l'apparecchio a distanza e cambiate le password della posta elettronica."
+  bullets:
+  - "Sospendere la linea del vostro paese e la SIM malgascia"
+  - "Bloccare MVola, Orange Money o Airtel Money"
+  - "Bloccare le app bancarie"
+  - "Bloccare o localizzare il telefono a distanza"
+- heading: "Il mobile money, la vera urgenza"
+  paragraphs:
+  - "In Madagascar molti viaggiatori hanno soldi su MVola, Orange Money o Airtel Money. Fate bloccare il conto il prima possibile, in negozio o tramite il servizio clienti dell'operatore. Per sostituire la SIM e tenere lo stesso numero, l'operatore chiede il documento d'identità usato per aprire la linea."
+- heading: "Sporgere denuncia"
+  paragraphs:
+  - "Denunciate il furto al commissariato o alla gendarmeria più vicina, con l'aiuto della guida se serve. Indicate marca, modello e, se lo avete, il numero IMEI. Conservate la copia o il numero della denuncia: assicurazione, banca o operatore possono chiederla."
+  - "Se avete semplicemente perso il telefono, dichiarate uno smarrimento. Denunciare un falso furto per farsi rimborsare è una frode."
+- heading: "Continuare il viaggio senza telefono"
+  paragraphs:
+  - "Comprate un telefono semplice e una SIM locale in città: avrete di nuovo un numero per chiamare l'autista e gli hotel. Biglietti aerei, prenotazioni e numeri utili devono esistere anche fuori dal telefono rubato: su carta, in un'e-mail, presso qualcuno a casa."
+tips:
+- kind: bonplan
+  text: "Prima di partire, annotate l'IMEI (digitate *#06# sul telefono), il numero dell'operatore e quello della banca su un foglio tenuto con il passaporto."
+- kind: avoid
+  text: "Tenere il telefono in mano nella folla di Analakely o camminando per strada. La maggior parte dei furti avviene con lo strappo o il borseggio."
+faq:
+- q: "Telefono perso o rubato in Madagascar: cosa fare?"
+  a: "Fate sospendere la linea e il mobile money, bloccate le app bancarie, poi denunciate il furto al commissariato. Conservate la denuncia per l'assicurazione."
+- q: "Si può recuperare il numero malgascio?"
+  a: "Sì, in un negozio dell'operatore, presentando il documento con cui è stata aperta la linea, di solito il passaporto."
+- q: "L'assicurazione rimborserà il telefono?"
+  a: "Solo se la polizza copre il furto, e a volte non lo smarrimento. Può valere l'assicurazione dell'operatore, della carta o di viaggio: rileggete le condizioni."
+sources:
+- name: "Service-public.fr (Governo francese): furto di un telefono cellulare"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34123"
+- name: "Arcep: cosa fare in caso di furto del cellulare"
+  url: "https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/que-faire-en-cas-de-vol-de-mon-telephone-mobile.html"
+related:
+- preparer/telephone-internet
+- preparer/mobile-money
+- preparer/securite
+- preparer/passeport-perdu
+- preparer/argent-urgence
+"checked_on": "24 dicembre 2026"

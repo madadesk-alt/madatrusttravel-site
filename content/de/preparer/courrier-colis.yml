@@ -1,0 +1,65 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Postkarte oder Paket verschicken"
+title: "Eine Postkarte oder ein Paket aus Madagaskar verschicken"
+description: "Postkarten, Briefe, ein Paket mit Souvenirs: wie Sie mit Paositra Malagasy Post aus Madagaskar verschicken, welche Postämter Auslandspakete annehmen, mit welchen Laufzeiten Sie rechnen und was Sie nicht verschicken dürfen."
+intro: "Die madagassische Post heißt Paositra Malagasy, und eine Postkarte braucht nach Europa oft zwei bis drei Wochen. Für ein Paket mit Souvenirs eignet sich nicht jedes Postamt, und es gelten dieselben Zollregeln wie für Ihren Koffer."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Post"
+  value: "Paositra Malagasy"
+- label: "Laufzeit nach Europa"
+  value: "Oft 2-3 Wochen"
+- label: "Pakete ins Ausland"
+  value: "Nur von bestimmten Ämtern mit Zoll"
+- label: "Höchstgewicht EMS"
+  value: "30 kg"
+sections:
+- heading: "Postkarten und Briefe"
+  paragraphs:
+  - "Postkarten gibt es in Buchhandlungen, Kunsthandwerksläden und Hotels in den Touristenorten. Briefmarken kaufen Sie auf dem Postamt: Geben Sie die Post möglichst in einer größeren Stadt auf, von dort geht sie schneller nach Tana und zum Flughafen. Eine Postkarte kostet wenige tausend Ariary."
+  - "Rechnen Sie mit zwei bis drei Wochen nach Europa, manchmal länger. Wenn die Karten vor Ihnen ankommen sollen, schreiben Sie sie in der ersten Woche."
+- heading: "Ein Paket mit Souvenirs verschicken"
+  paragraphs:
+  - "Paositra Malagasy bietet einen internationalen Dienst, EMS, für Briefe, Dokumente und Pakete bis 30 kg. Aber nicht jedes Postamt kann Pakete ins Ausland schicken: Es braucht ein Amt mit Zollstelle, und davon gibt es im Land nur wenige. Fragen Sie in Tana auf der Hauptpost nach, bevor Sie packen."
+  - "Private Kurierdienste wie DHL haben ebenfalls Büros in Tana. Sie sind schneller und verfolgen die Sendung besser, für einen deutlich höheren Preis."
+  bullets:
+  - "Das Paket offen lassen, für die Zollkontrolle"
+  - "Eine Inhaltsliste mit Warenwert"
+  - "Ihren Reisepass"
+  - "Rechnungen und Zertifikate für Gegenstände, die welche brauchen"
+- heading: "Was man nicht verschicken darf"
+  paragraphs:
+  - "Ein Paket geht durch denselben Zoll wie Ihr Koffer. Was nicht ausgeführt werden darf, etwa geschützte Arten, Fossilien oder Edelholz ohne Papiere, darf auch nicht per Post verschickt werden. Für Vanille, Steine oder geschnitztes Holz gelten dieselben Zertifikate. Der Ratgeber „Was man mitbringen darf“ erklärt diese Regeln."
+- heading: "Ein Paket in Madagaskar empfangen"
+  paragraphs:
+  - "Sich während einer Reise ein Paket nach Madagaskar schicken zu lassen, ist selten eine gute Idee. Adressen sind oft ungenau, die Laufzeiten lang, und bei Ankunft können Gebühren und Steuern anfallen. Wenn Sie etwas brauchen, fragen Sie lieber Ihre Agentur oder Ihr Hotel, was es vor Ort gibt."
+tips:
+- kind: bonplan
+  text: "Vergleichen Sie bei schweren oder zerbrechlichen Souvenirs vor der Reise den Preis eines zusätzlichen Gepäckstücks auf Ihrem Flug mit dem eines Pakets. Das Gepäckstück ist oft günstiger und kommt mit Ihnen an."
+- kind: avoid
+  text: "Das Paket vorher packen und zukleben. Auf dem Postamt werden Sie es wahrscheinlich für die Kontrolle wieder öffnen müssen."
+faq:
+- q: "Wie lange braucht eine Postkarte aus Madagaskar nach Europa?"
+  a: "Oft zwei bis drei Wochen, manchmal länger. In einer größeren Stadt aufgegeben, gewinnt sie ein paar Tage."
+- q: "Kann man von jedem Postamt ein Paket verschicken?"
+  a: "Nein. Auslandspakete gehen nur von den wenigen Ämtern mit Zollstelle ab. Erkundigen Sie sich, bevor Sie packen."
+- q: "Darf man Vanille per Post verschicken?"
+  a: "Es gelten dieselben Regeln wie im Gepäck, mit denselben Papieren. Fragen Sie auf dem Postamt und beim Verkäufer, was verlangt wird."
+sources:
+- name: "Annuaire.mg: Paositra Malagasy, Dienste und Ämter für das Ausland"
+  url: "https://annuaire.mg/paositra/"
+- name: "Ship24: Paositra Malagasy, internationale Laufzeiten und Tarife"
+  url: "https://ship24.com/couriers/paositra-malagasy-tracking"
+related:
+- preparer/rapporter-douane
+- preparer/souvenirs
+- preparer/vanille
+- preparer/pierres-precieuses
+- preparer/budget
+"checked_on": "24. Dezember 2026"
