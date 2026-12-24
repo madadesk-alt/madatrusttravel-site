@@ -6,7 +6,7 @@ kicker: "行前准备"
 breadcrumb:
 - name: "马达加斯加"
   page: index
-intro: "一百二十六篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
+intro: "一百三十六篇指南，帮您在出发前理清要点。先看签证和健康，再选季节、定预算。其余按您喜欢的顺序阅读。"
 more: "阅读指南"
 items:
 - name: "签证与入境"
@@ -18,6 +18,9 @@ items:
 - name: "健康与疟疾"
   page: preparer/sante
   text: "疫苗、疟疾、饮水、医疗和保险：需要准备什么。"
+- name: "疟疾"
+  page: preparer/paludisme
+  text: "哪里、何时、用什么预防药，以及发烧怎么办。"
 - name: "带着长期用药出行"
   page: preparer/traitement-medical
   text: "写通用名的处方、用量、在炎热中让胰岛素保持低温。"
@@ -108,9 +111,18 @@ items:
 - name: "带孩子旅行"
   page: preparer/en-famille
   text: "和孩子一起旅行：路线、健康、证件和孩子喜欢的活动。"
+- name: "带宠物旅行"
+  page: preparer/voyager-avec-animal
+  text: "芯片、狂犬病、进口许可和回程抗体检测。"
+- name: "孕期旅行"
+  page: preparer/voyager-enceinte
+  text: "疟疾、兼容的预防药、最佳时段和合适的路线。"
 - name: "蜜月旅行"
   page: preparer/voyage-de-noces
   text: "海岛、自然加海滩的组合、合适的季节和要避开的陷阱。"
+- name: "在马达加斯加结婚"
+  page: preparer/se-marier
+  text: "婚姻能力证明、结婚公告、马达加斯加民事婚礼和转录。"
 - name: "独自旅行"
   page: preparer/voyager-seul
   text: "独自旅行时如何出行、分摊费用、保证安全和结识他人。"
@@ -144,6 +156,12 @@ items:
 - name: 选哪个地区？
   page: preparer/quelle-region
   text: 高原、西部、东部、北部和海岛：各地区有什么，适合谁。
+- name: "钦吉还是伊萨鲁？"
+  page: preparer/tsingy-ou-isalo
+  text: "交通、季节、体力：两个公园怎么选。"
+- name: "诺西贝还是圣玛丽岛？"
+  page: preparer/nosy-be-ou-sainte-marie
+  text: "氛围、季节、鲸鱼、交通：两座岛怎么选。"
 - name: 什么时候预订？
   page: preparer/quand-reserver
   text: 机票、小屋、国内航班、司机：按季节要提前多久。
@@ -159,6 +177,9 @@ items:
 - name: 不带司机租车
   page: preparer/location-voiture
   text: 驾照、租车公司、道路和安全：自驾前要知道的事。
+- name: "驾驶执照"
+  page: preparer/permis-de-conduire
+  text: "游客还是常住者：用什么驾照、国际许可证、岛上骑摩托车。"
 - name: 与另一座岛组合
   page: preparer/combiner-iles
   text: 留尼汪、毛里求斯、马约特和科摩罗：航班和行得通的组合。
@@ -204,6 +225,9 @@ items:
 - name: "安全游泳"
   page: preparer/baignade
   text: "安全的泻湖、东海岸的鲨鱼、海胆和血吸虫病。"
+- name: "最美海滩"
+  page: preparer/plus-belles-plages
+  text: "安迪拉纳、诺西伊兰贾、纳特岛、阿纳考：去哪儿、什么时候去。"
 - name: "旅途中的小生物"
   page: preparer/petites-betes
   text: "蚂蟥、蝎子、臭虫和蚊子：正确的应对。"
@@ -336,6 +360,12 @@ items:
 - name: "远程办公"
   page: preparer/teletravail
   text: "运营商、星链、停电：哪里能远程办公。"
+- name: "移居马达加斯加"
+  page: preparer/s-installer
+  text: "可转换签证、居留卡、办理时间和日常生活。"
+- name: "购买土地"
+  page: preparer/acheter-terrain
+  text: "禁止购买、99年永佃租赁和要避开的陷阱。"
 - name: "在塔那那利佛以外看病"
   page: preparer/se-soigner
   text: "远离首都时的就医、药店、药箱和保险。"

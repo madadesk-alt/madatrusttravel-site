@@ -1,0 +1,68 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "疟疾"
+title: "马达加斯加的疟疾：风险、预防用药与防护"
+description: "疟疾全年存在于马达加斯加全境。高风险地区、预防用药、蚊帐，以及发烧时该怎么办。"
+intro: "疟疾是去马达加斯加之前最需要认真对待的疾病。全国全年都有传播，而最常见的类型也是最危险的类型。好在它可以很好地预防：遵医嘱服用预防药，并且每天傍晚做好防蚊。"
+"facts_title": "要点"
+facts:
+- label: "地区"
+  value: "全国，尤其是沿海"
+- label: "时间"
+  value: "全年"
+- label: "病原"
+  value: "恶性疟原虫，可致重症"
+- label: "预防"
+  value: "防蚊，加上医生开的预防药"
+sections:
+- heading: "哪里、何时有风险"
+  paragraphs:
+  - "巴斯德研究所指出，马达加斯加全国全年都有疟疾传播，以恶性疟原虫为主，正是它导致重症疟疾。根据魁北克公共卫生研究所（INSPQ），城市和农村都有风险，沿海更高。塔那那利佛的风险较低，但并非为零。"
+  - "中部高原和7号国道（RN7）沿线的蚊子比诺西贝、圣玛丽岛、穆龙达瓦或图阿马西纳少。但经典线路几乎总会经过海岸或低地，医生会根据完整行程来判断。"
+- heading: "预防用药"
+  paragraphs:
+  - "预防性服药称为化学预防，需要处方。医生会根据你的年龄、健康状况、停留时间和行程来选药。用于马达加斯加的药物有阿托伐醌-氯胍、多西环素或甲氟喹。氯喹已经无效，因为疟原虫对它有耐药性。"
+  - "每种药都有自己的服用方案：出发前开始，回国后继续服用一到四周，视药物而定。即使一只蚊子都没见到，也要按处方吃完。Vidal提醒，青蒿类的茶和胶囊没有预防作用。"
+- heading: "防止蚊虫叮咬"
+  paragraphs:
+  - "传播疟疾的蚊子主要在日落到黎明之间叮人。即使服用了预防药，防蚊也必不可少，因为没有任何药能百分之百保护你。"
+  bullets:
+  - "傍晚起在裸露皮肤上涂抹适用于热带地区的驱蚊剂"
+  - "晚上穿浅色长袖长裤"
+  - "睡在经过驱虫处理的蚊帐里，酒店没有就用自己带的"
+  - "在露台点蚊香或使用电蚊香"
+- heading: "如果发烧"
+  paragraphs:
+  - "旅行期间，或回国后几周甚至几个月内发烧，都要想到疟疾。尽快就医，当天就去，并说明你去过马达加斯加。诊断靠验血或快速检测。"
+  - "在当地，请去城里的诊所或卫生中心，并联系你的保险救援。不要在市场上买药，那里有假药流通。回国后怎么办，可参考我们关于回国后发烧的指南。"
+tips:
+- kind: bonplan
+  text: "自带一顶轻便的驱虫蚊帐。偏远地区的酒店不一定有，有的也可能是破的。"
+- kind: avoid
+  text: "在回程飞机上就停掉预防药。旅行结束后把药吃完，也是防护的一部分。"
+faq:
+- q: "马达加斯加有疟疾吗？"
+  a: "有，全国全年都有，沿海尤其多。塔那那利佛风险较低，但仍然存在。"
+- q: "去马达加斯加需要吃疟疾预防药吗？"
+  a: "通常会开预防药。具体用哪种，只有医生能根据你的健康和行程决定。请在出发前几周就诊。"
+- q: "从马达加斯加回来后发烧怎么办？"
+  a: "当天就医并说明旅行史。疟疾可能在回国几周甚至几个月后才发作。"
+sources:
+- name: "巴斯德研究所：马达加斯加国家卫生信息（法文）"
+  url: "https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/madagascar"
+- name: "INSPQ（魁北克）：马达加斯加旅行健康（法文）"
+  url: "https://inspq.qc.ca/sante-voyage/guide/pays/madagascar"
+- name: "Vidal：疟疾预防（法文）"
+  url: "https://www.vidal.fr/maladies/recommandations/paludisme-prophylaxie-1470.html"
+related:
+- preparer/sante
+- preparer/fievre-au-retour
+- preparer/petites-betes
+- preparer/se-soigner
+- preparer/assurance-voyage
+"checked_on": "2026年12月24日"

@@ -1,0 +1,63 @@
+template: article
+kicker: "行前准备"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行前准备"
+  page: preparer
+name: "最美海滩"
+title: "马达加斯加最美海滩：分地区介绍"
+description: "安迪拉纳、诺西伊兰贾、纳特岛、拉梅纳、阿纳考：马达加斯加最美的海滩，怎么去，什么季节去。"
+intro: "马达加斯加有5000多公里海岸线，但最美的海滩不一定容易到达。有的坐嘟嘟车就能去，有的需要坐船或小飞机。下面按地区介绍值得专程前往的海滩。"
+"facts_title": "要点"
+facts:
+- label: "西北部"
+  value: "安迪拉纳、诺西伊兰贾、米齐奥群岛"
+- label: "北部"
+  value: "拉梅纳和迭戈附近的海湾"
+- label: "东部"
+  value: "纳特岛、圣玛丽岛"
+- label: "西南部"
+  value: "阿纳考、伊法蒂"
+sections:
+- heading: "诺西贝周边"
+  paragraphs:
+  - "诺西贝西北部的安迪拉纳是岛上最有名的海滩：浅色细沙、海水平静，餐厅就开在沙滩上。"
+  - "从诺西贝坐船可到诺西伊兰贾，它就是马达加斯加的明信片。两座小岛在退潮时由一条近两公里长的沙洲相连，海龟也会来这里产卵。更远的米齐奥群岛和察拉班吉纳有更僻静的海滩，适合预算充足的人。"
+- heading: "北部：拉梅纳和迭戈的海湾"
+  paragraphs:
+  - "距迭戈苏亚雷斯车程半小时的拉梅纳是一处村庄海滩，有渔船和几家小吃店。去翡翠海的船就从这里出发。再往前，萨卡拉瓦湾是当地的风筝冲浪胜地。"
+- heading: "东部：纳特岛"
+  paragraphs:
+  - "在圣玛丽岛南边，坐几分钟独木舟就到纳特岛。没有汽车，满是椰子树，还有受保护的泻湖，是最能让人慢下来的海滩。即使在旱季，东海岸也比西部多雨。"
+- heading: "西南部：阿纳考和伊法蒂"
+  paragraphs:
+  - "图莱亚尔附近的阿纳考要坐船前往，生活节奏跟着维佐渔民走。这里是全国阳光最充足的海滩之一，近海有珊瑚礁。图莱亚尔以北的伊法蒂走公路更方便，长长的海滩边酒店林立。"
+  bullets:
+  - "看沙洲去诺西伊兰贾"
+  - "图清静去纳特岛"
+  - "要几乎稳定的阳光去阿纳考"
+tips:
+- kind: bonplan
+  text: "西海岸和南部的雨比东海岸少得多。如果旅行赶上雨季，这些海滩往往是最稳妥的选择。"
+- kind: avoid
+  text: "不问当地人就在无人的海滩下水。有些海岸水流很急，而且没有救生员。"
+faq:
+- q: "马达加斯加最美的海滩是哪里？"
+  a: "诺西贝附近的诺西伊兰贾常被排在第一，因为两座小岛之间的沙洲。安迪拉纳、纳特岛和阿纳考也很受欢迎。"
+- q: "什么时候去马达加斯加的海滩？"
+  a: "一般是5月到10月。西部和南部晴天更多，东海岸较多雨。"
+- q: "马达加斯加到处都能游泳吗？"
+  a: "不能。有些海滩水流急、没有救生员。下水前一定先问当地人或酒店。"
+sources:
+- name: "孤独星球：马达加斯加最美的9处海滩（法文）"
+  url: "https://www.lonelyplanet.fr/article/9-des-plus-belles-plages-de-madagascar"
+- name: "Le Figaro Nautisme：马达加斯加必去的6处海滩（法文）"
+  url: "https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-05-26/61086-madagascar-6-plages-a-decouvrir-absolument"
+related:
+- destinations/nosy-iranja
+- destinations/ile-aux-nattes
+- destinations/anakao
+- preparer/baignade
+- preparer/nosy-be-ou-sainte-marie
+"checked_on": "2026年12月24日"
