@@ -7,7 +7,7 @@
 </nav>
 <div class="article-head">
 <p class="kicker">{{ page.kicker }}</p>
-<h1 class="article-title">{{ page.name }}</h1>
+<h1 class="article-title{{ ' is-long' if page.h1_main | length > 36 }}">{{ page.h1_main }}{% if page.h1_sub %}<span class="sr">{{ page.h1_sep }}</span><span class="h1-sub">{{ page.h1_sub }}</span>{% endif %}</h1>
 <p class="lead">{{ page.intro }}</p>
 <p class="muted small updated">{{ t.updated_text }}</p>
 {% if page.checked_on %}<p class="verified-badge">{{ t.sources_checked_on }} {{ page.checked_on }}</p>{% endif %}
