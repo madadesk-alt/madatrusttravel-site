@@ -6,7 +6,7 @@ kicker: Vorbereiten
 breadcrumb:
 - name: Madagaskar
   page: index
-intro: Hundertsechsundzwanzig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
+intro: Hundertsechsunddreißig Ratgeber, mit denen Sie das Wichtigste vor der Abreise klären. Beginnen Sie mit Visum und Gesundheit, wählen Sie dann die Reisezeit und legen Sie Ihr Budget fest. Den Rest lesen Sie in der Reihenfolge, die Ihnen passt.
 more: Zum Ratgeber
 items:
 - name: Visum und Einreise
@@ -18,6 +18,9 @@ items:
 - name: Gesundheit und Malaria
   page: preparer/sante
   text: 'Impfungen, Malaria, Wasser, ärztliche Versorgung und Versicherung: was Sie einplanen.'
+- name: "Malaria"
+  page: preparer/paludisme
+  text: "Wo, wann, welche Prophylaxe und was bei Fieber zu tun ist."
 - name: "Reisen mit Medikamenten"
   page: preparer/traitement-medical
   text: "Rezept mit Wirkstoffnamen, Menge, Insulin trotz Hitze kühl halten."
@@ -108,9 +111,18 @@ items:
 - name: "Mit Kindern reisen"
   page: preparer/en-famille
   text: "Gesundheit, Rhythmus, Strecken und Parks, die zu Kindern passen."
+- name: "Reisen mit Haustier"
+  page: preparer/voyager-avec-animal
+  text: "Mikrochip, Tollwut, Einfuhrgenehmigung und Titertest für die Rückkehr."
+- name: "Reisen in der Schwangerschaft"
+  page: preparer/voyager-enceinte
+  text: "Malaria, verträgliche Prophylaxe, beste Zeit und angepasste Route."
 - name: "Hochzeitsreise"
   page: preparer/voyage-de-noces
   text: "Strände, Inseln und ruhige Unterkünfte für eine Hochzeitsreise."
+- name: "Heiraten in Madagaskar"
+  page: preparer/se-marier
+  text: "Ehefähigkeitszeugnis, Aufgebot, madagassische Trauung und Eintragung."
 - name: "Allein reisen"
   page: preparer/voyager-seul
   text: "Sicherheit, Verkehrsmittel und Begegnungen für Alleinreisende."
@@ -144,6 +156,12 @@ items:
 - name: Welche Region wählen?
   page: preparer/quelle-region
   text: 'Hochland, Westen, Osten, Norden und Inseln: was jede Region bietet und für wen.'
+- name: "Tsingy oder Isalo?"
+  page: preparer/tsingy-ou-isalo
+  text: "Anreise, Saison, Anstrengung: wie man zwischen den Parks wählt."
+- name: "Nosy Be oder Sainte-Marie?"
+  page: preparer/nosy-be-ou-sainte-marie
+  text: "Stimmung, Saison, Wale, Anreise: wie man zwischen den Inseln wählt."
 - name: Wann buchen?
   page: preparer/quand-reserver
   text: 'Flug, Lodges, Inlandsflüge, Fahrer: wie lange im Voraus je nach Saison.'
@@ -159,6 +177,9 @@ items:
 - name: Ein Auto ohne Fahrer mieten
   page: preparer/location-voiture
   text: 'Führerschein, Vermieter, Straßen und Sicherheit: was man vor dem Selbstfahren wissen sollte.'
+- name: "Führerschein"
+  page: preparer/permis-de-conduire
+  text: "Tourist oder Einwohner: welcher Führerschein, internationaler Führerschein, Roller auf den Inseln."
 - name: Mit einer anderen Insel kombinieren
   page: preparer/combiner-iles
   text: 'La Réunion, Mauritius, Mayotte und die Komoren: Verbindungen und Kombinationen, die funktionieren.'
@@ -204,6 +225,9 @@ items:
 - name: "Sicher baden"
   page: preparer/baignade
   text: "Sichere Lagunen, Haie an der Ostküste, Seeigel und Bilharziose."
+- name: "Die schönsten Strände"
+  page: preparer/plus-belles-plages
+  text: "Andilana, Nosy Iranja, Île aux Nattes, Anakao: wohin und wann."
 - name: "Kleine Tiere unterwegs"
   page: preparer/petites-betes
   text: "Blutegel, Skorpione, Bettwanzen und Mücken: die richtigen Reflexe."
@@ -336,6 +360,12 @@ items:
 - name: "Remote arbeiten"
   page: preparer/teletravail
   text: "Anbieter, Starlink, Stromausfälle: wo Remote-Arbeit funktioniert."
+- name: "Nach Madagaskar ziehen"
+  page: preparer/s-installer
+  text: "Umwandelbares Visum, Aufenthaltskarte, Fristen und Alltag."
+- name: "Grundstück kaufen"
+  page: preparer/acheter-terrain
+  text: "Kaufverbot, Erbpacht über 99 Jahre und Fallen, die man meiden sollte."
 - name: "Medizinische Versorgung außerhalb von Tana"
   page: preparer/se-soigner
   text: "Versorgung, Apotheken, Reiseapotheke und Versicherung fern der Hauptstadt."

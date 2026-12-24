@@ -1,0 +1,61 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Führerschein"
+title: "Führerschein in Madagaskar: Tourist oder Einwohner"
+description: "Mit ausländischem Führerschein in Madagaskar fahren: was für einen kurzen Aufenthalt reicht, der internationale Führerschein und was sich bei einem Umzug ändert."
+intro: "Selbst zu fahren ist unter Madagaskar-Reisenden selten: Die meisten mieten ein Auto mit Fahrer. Wenn Sie selbst ans Steuer wollen oder auf einer Insel einen Roller mieten, sollten Sie wissen, welchen Führerschein Sie brauchen. Die Antwort hängt vor allem von der Dauer Ihres Aufenthalts ab und davon, ob Sie Tourist oder Einwohner sind."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Kurzer Aufenthalt"
+  value: "Nationaler Führerschein, oft akzeptiert"
+- label: "Empfohlen"
+  value: "Zusätzlich der internationale Führerschein"
+- label: "Einwohner"
+  value: "Auf Dauer ein lokaler Führerschein"
+- label: "Immer dabei"
+  value: "Führerschein, Fahrzeugpapiere, Versicherung"
+sections:
+- heading: "Für eine Urlaubsreise"
+  paragraphs:
+  - "Außerhalb des Europäischen Wirtschaftsraums darf man laut französischem Außenministerium (France Diplomatie) in der Regel vorübergehend mit einem europäischen Führerschein fahren, je nach Land drei Monate bis ein Jahr. Lesen Sie vor der Abreise die Reisehinweise Ihres Landes für Madagaskar."
+  - "Der internationale Führerschein ist eine amtliche Übersetzung Ihres nationalen Führerscheins und gilt nur zusammen mit ihm. Viele Vermieter verlangen ihn, und er erleichtert die häufigen Polizeikontrollen. Beantragen Sie ihn in Ihrem Land einige Wochen vor der Abreise."
+- heading: "Wenn Sie dort leben"
+  paragraphs:
+  - "Der internationale Führerschein gilt nicht im Land Ihres Wohnsitzes, und er ist nie länger als drei Jahre gültig. Als Einwohner Madagaskars brauchen Sie auf Dauer einen lokalen Führerschein der madagassischen Behörden. Abläufe und Unterlagen ändern sich: Erkundigen Sie sich gleich nach Ihrer Ankunft bei der madagassischen Verwaltung."
+  - "Lassen Sie sich vor dem Umzug von der Führerscheinstelle Ihres Landes einen Auszug über Ihre Fahrerlaubnis ausstellen. Er belegt Ihre Fahrberechtigung und kann für eine Umschreibung verlangt werden."
+- heading: "Roller, Quad und Tuk-Tuk auf den Inseln"
+  paragraphs:
+  - "Auf Nosy Be oder Sainte-Marie mietet man leicht einen Roller oder ein Quad. Tragen Sie den Führerschein bei sich, einen Helm auf dem Kopf, und prüfen Sie, ob die Miete eine Versicherung enthält. Nach einem Unfall ohne Versicherung können Kosten und Ärger den Mietpreis schnell weit übersteigen."
+  bullets:
+  - "Nationaler und internationaler Führerschein"
+  - "Fahrzeugschein, Versicherung und Mietvertrag"
+  - "Ein Helm für den Roller, auch für kurze Strecken"
+tips:
+- kind: bonplan
+  text: "Fotografieren Sie Ihren Führerschein von beiden Seiten zusammen mit dem internationalen. Liegt das Original bei einer Kontrolle im Hotel, hilft das Foto oft weiter."
+- kind: avoid
+  text: "Nachts außerhalb der Städte zu fahren. Unbeleuchtete Karren, Fußgänger und Zebus auf der Straße machen Nachtfahrten gefährlich."
+faq:
+- q: "Gilt ein ausländischer Führerschein in Madagaskar?"
+  a: "Für eine Urlaubsreise wird der nationale Führerschein meist für begrenzte Zeit akzeptiert. Zusätzlich wird der internationale Führerschein empfohlen, den viele Vermieter verlangen."
+- q: "Braucht man in Madagaskar einen internationalen Führerschein?"
+  a: "Er wird dringend empfohlen. Er übersetzt Ihren Führerschein, erleichtert Kontrollen, und viele Vermieter verlangen ihn."
+- q: "Und wenn ich nach Madagaskar ziehe?"
+  a: "Der internationale Führerschein gilt nicht im Wohnsitzland. Sie müssen einen lokalen Führerschein bei den madagassischen Behörden beantragen."
+sources:
+- name: "France Diplomatie: welcher Führerschein für das Fahren im Ausland? (französisch)"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/el_permis_cle8123b8.pdf"
+- name: "France Diplomatie: der internationale Führerschein (französisch)"
+  url: "https://www.diplomatie.gouv.fr/fr/img/pdf/permis_international.pdf"
+related:
+- preparer/location-voiture
+- preparer/papiers-sur-soi
+- preparer/accident-route
+- preparer/moto-velo
+- preparer/s-installer
+"checked_on": "24. Dezember 2026"

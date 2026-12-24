@@ -1,0 +1,63 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Die schönsten Strände"
+title: "Die schönsten Strände Madagaskars, Region für Region"
+description: "Andilana, Nosy Iranja, Île aux Nattes, Ramena, Anakao: die schönsten Strände Madagaskars, wie man hinkommt und zu welcher Jahreszeit."
+intro: "Madagaskar hat mehr als 5.000 Kilometer Küste, aber die schönsten Strände sind nicht immer leicht zu erreichen. Zu manchen fährt man mit dem Tuk-Tuk, andere brauchen ein Boot oder ein kleines Flugzeug. Hier die, die sich lohnen, nach Regionen geordnet."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Nordwesten"
+  value: "Andilana, Nosy Iranja, Mitsio-Archipel"
+- label: "Norden"
+  value: "Ramena und die Buchten bei Diego"
+- label: "Osten"
+  value: "Île aux Nattes, Sainte-Marie"
+- label: "Südwesten"
+  value: "Anakao, Ifaty"
+sections:
+- heading: "Rund um Nosy Be"
+  paragraphs:
+  - "Andilana im Nordwesten von Nosy Be ist der bekannteste Strand der Insel: heller Sand, ruhiges Wasser, Restaurants direkt am Sand."
+  - "Mit dem Boot ab Nosy Be ist Nosy Iranja die Postkarte Madagaskars. Seine beiden Inselchen verbindet bei Ebbe eine fast zwei Kilometer lange Sandbank, und Schildkröten legen hier ihre Eier ab. Weiter draußen haben der Mitsio-Archipel und Tsarabanjina abgelegenere Strände, für alle mit dem nötigen Budget."
+- heading: "Der Norden: Ramena und die Buchten von Diego"
+  paragraphs:
+  - "Eine halbe Stunde Fahrt von Diego Suarez liegt Ramena, ein Dorfstrand mit Fischerbooten und ein paar Garküchen. Von hier starten die Boote zum Smaragdmeer. Etwas weiter ist die Bucht von Sakalava der Kitesurf-Spot der Region."
+- heading: "Der Osten: die Île aux Nattes"
+  paragraphs:
+  - "Südlich von Sainte-Marie erreicht man die Île aux Nattes in wenigen Minuten per Piroge. Keine Autos, Kokospalmen, eine geschützte Lagune: Hier kommt man am meisten zur Ruhe. Die Ostküste bleibt auch in der Trockenzeit regnerischer als der Westen."
+- heading: "Der Südwesten: Anakao und Ifaty"
+  paragraphs:
+  - "Bei Toliara erreicht man Anakao per Boot, ein Ort im Rhythmus der Vezo-Fischer. Es ist einer der sonnigsten Strände des Landes, mit einem Riff vor der Küste. Ifaty nördlich von Toliara ist leichter über die Straße zu erreichen und hat einen langen, von Hotels gesäumten Strand."
+  bullets:
+  - "Nosy Iranja für die Sandbank"
+  - "Die Île aux Nattes für die Ruhe"
+  - "Anakao für fast sicheren Sonnenschein"
+tips:
+- kind: bonplan
+  text: "An der Westküste und im Süden regnet es viel weniger als an der Ostküste. Fällt Ihre Reise in die Regenzeit, sind diese Strände oft die beste Wahl."
+- kind: avoid
+  text: "An einem einsamen Strand baden, ohne Einheimische zu fragen. Manche Küsten haben starke Strömungen, und es gibt keine Badeaufsicht."
+faq:
+- q: "Welcher ist der schönste Strand Madagaskars?"
+  a: "Nosy Iranja bei Nosy Be wird wegen der Sandbank zwischen zwei Inselchen oft zuerst genannt. Auch Andilana, die Île aux Nattes und Anakao sind sehr beliebt."
+- q: "Wann ist die beste Zeit für Strände in Madagaskar?"
+  a: "Im Allgemeinen von Mai bis Oktober. Westen und Süden bleiben länger sonnig, die Ostküste ist regnerischer."
+- q: "Kann man überall in Madagaskar baden?"
+  a: "Nein. Manche Strände haben starke Strömungen und keine Aufsicht. Fragen Sie immer Einheimische oder Ihr Hotel, bevor Sie ins Wasser gehen."
+sources:
+- name: "Lonely Planet: 9 der schönsten Strände Madagaskars (französisch)"
+  url: "https://www.lonelyplanet.fr/article/9-des-plus-belles-plages-de-madagascar"
+- name: "Le Figaro Nautisme: Madagaskar, 6 Strände, die man gesehen haben muss (französisch)"
+  url: "https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-05-26/61086-madagascar-6-plages-a-decouvrir-absolument"
+related:
+- destinations/nosy-iranja
+- destinations/ile-aux-nattes
+- destinations/anakao
+- preparer/baignade
+- preparer/nosy-be-ou-sainte-marie
+"checked_on": "24. Dezember 2026"

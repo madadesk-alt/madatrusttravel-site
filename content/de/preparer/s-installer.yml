@@ -1,0 +1,63 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Nach Madagaskar ziehen"
+title: "Nach Madagaskar ziehen: Visum, Aufenthaltskarte, Alltag"
+description: "Länger als drei Monate in Madagaskar leben: das umwandelbare Visum vor der Abreise, die Aufenthaltskarte, die Fristen und was man vor Ort einplanen sollte."
+intro: "Mit dem Touristenvisum bleiben Sie höchstens drei Monate in Madagaskar. Um dort zu leben, ob zum Arbeiten, im Ruhestand oder als Investor, braucht es einen anderen Weg, der vor der Abreise beginnt. Alles fängt mit dem umwandelbaren Visum an."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Tourist"
+  value: "Höchstens 90 Tage"
+- label: "Zum Bleiben"
+  value: "Umwandelbares Visum, vor der Abreise beantragt"
+- label: "Vor Ort"
+  value: "Aufenthaltskarte beim Innenministerium"
+- label: "Dauer"
+  value: "Ein bis zwei Monate, oft länger"
+sections:
+- heading: "Das umwandelbare Visum"
+  paragraphs:
+  - "Ein Touristenvisum lässt sich nicht in einen langen Aufenthalt umwandeln. Von Ihrem Heimatland aus beantragen Sie bei der Botschaft oder dem Konsulat Madagaskars ein sogenanntes umwandelbares Visum (visa transformable), in einer Kategorie: Arbeitnehmer, Rentner, Investor, Ehepartner, Freiwilliger. Jede Kategorie hat eigene Unterlagen."
+  - "Dieses Einreisevisum gilt etwa einen Monat. In Madagaskar reichen Sie Ihren Antrag beim Innenministerium in Anosy ein, um es in ein Langzeitvisum mit Aufenthaltskarte umzuwandeln. Laut France Volontaires dauert dieser Schritt ein bis zwei Monate, länger bei unvollständigen Unterlagen."
+- heading: "Den Antrag vorbereiten"
+  paragraphs:
+  - "Die Unterlagen hängen von der Kategorie ab, einige kommen aber fast immer vor. Besorgen Sie sie vor der Abreise: Dokumente aus der Heimat von Madagaskar aus zu beschaffen dauert."
+  bullets:
+  - "Gültiger Reisepass mit freien Seiten"
+  - "Aktuelle Führungszeugnisse"
+  - "Nachweise über Einkommen, Rente, Vertrag oder Investition"
+  - "Passfotos und Unterkunftsnachweis"
+- heading: "Der Alltag vor Ort"
+  paragraphs:
+  - "In Antananarivo leben viele Ausländer in Ivandry, Ambatobe oder Ankorondrano, nahe den internationalen Schulen und Büros. An der Küste ziehen auch Nosy Be, Toamasina, Diego und Fort-Dauphin Menschen an. Strom- und Wasserausfälle gehören zum Alltag, auch in der Stadt."
+  - "Denken Sie von Anfang an an die Gesundheit: eine Versicherung mit Krankenrücktransport, eine ausgewählte Klinik und einen Plan für Behandlungen, die Madagaskar nicht bietet. Registrieren Sie sich bei Ihrer Botschaft, das hilft in Krisen."
+tips:
+- kind: bonplan
+  text: "Kommen Sie zuerst ein paar Wochen als Tourist, möglichst in der Regenzeit. So wissen Sie, ob Ihnen der Alltag liegt, bevor Sie einen Aufenthaltsantrag stellen."
+- kind: avoid
+  text: "Mit Touristenvisum einzureisen und alles vor Ort regeln zu wollen. Ohne umwandelbares Visum müssen Sie zurück, um es im Heimatland zu beantragen."
+faq:
+- q: "Kann man in Madagaskar ein Touristenvisum in ein Langzeitvisum umwandeln?"
+  a: "Nein. Sie müssen vor der Abreise bei einer Botschaft oder einem Konsulat Madagaskars ein umwandelbares Visum beantragen und es dann vor Ort umwandeln."
+- q: "Wie lange dauert die Aufenthaltskarte?"
+  a: "Rechnen Sie mit ein bis zwei Monaten nach Einreichung beim Innenministerium, oft länger, wenn ein Dokument fehlt."
+- q: "Welche Viertel zum Wohnen in Antananarivo?"
+  a: "Viele Ausländer wählen Ivandry, Ambatobe oder Ankorondrano, nahe den internationalen Schulen und Büros."
+sources:
+- name: "France Volontaires: Länderblatt Madagaskar (Visum und Aufenthaltskarte) (französisch)"
+  url: "https://france-volontaires.org/wp-content/uploads/2022/07/france-volontaires.org-madagascar-fiche-ev-madagascar-2026.pdf"
+- name: "Expat.com: Forum zum umwandelbaren Visum und Langzeitaufenthalt in Madagaskar (französisch)"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/491827-visa-longue-duree.html"
+related:
+- preparer/visa
+- preparer/teletravail
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/ou-dormir-tana
+- preparer/acheter-terrain
+"checked_on": "24. Dezember 2026"

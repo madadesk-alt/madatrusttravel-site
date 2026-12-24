@@ -1,0 +1,60 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Heiraten in Madagaskar"
+title: "In Madagaskar einen Madagassen heiraten: die Formalitäten"
+description: "Als Franzose in Madagaskar einen madagassischen Partner heiraten: Ehefähigkeitszeugnis, Aufgebot, standesamtliche Trauung und Eintragung."
+intro: "Französische Staatsbürger können in Madagaskar vor dem madagassischen Standesbeamten heiraten. Damit die Ehe in Frankreich anerkannt wird, gilt eine feste Reihenfolge: Ehefähigkeitszeugnis vor der Trauung, danach die Eintragung. Rechnen Sie mit mehreren Monaten und beginnen Sie früh. Staatsangehörige anderer Länder fragen bei ihrer eigenen Botschaft nach, denn die Regeln unterscheiden sich."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Vorher"
+  value: "Ehefähigkeitszeugnis, beim Konsulat"
+- label: "Das Aufgebot"
+  value: "10 Tage ausgehängt"
+- label: "Die Trauung"
+  value: "Vor dem madagassischen Standesbeamten"
+- label: "Danach"
+  value: "Eintragung beim französischen Konsulat"
+sections:
+- heading: "Vor der Hochzeit: das Ehefähigkeitszeugnis"
+  paragraphs:
+  - "Der französische Partner beantragt ein Ehefähigkeitszeugnis, oft CCAM genannt, bei der französischen Botschaft oder dem Konsulat am Ort der Hochzeit, also beim französischen Konsulat in Antananarivo. Zur Akte gehören meist Formulare, Geburtsurkunden und Ausweise beider künftiger Ehepartner."
+  - "Das Aufgebot ist zehn Tage lang Pflicht. Es erfolgt im Rathaus Ihres Wohnorts in Frankreich oder beim Konsulat, wenn Sie im Ausland leben. Das Konsulat kann das Paar auch zu einem Gespräch laden. Es stellt das Zeugnis nur aus, wenn die Ehe die Bedingungen des französischen Rechts erfüllt."
+- heading: "Die Hochzeit in Madagaskar"
+  paragraphs:
+  - "Die standesamtliche Trauung findet vor dem Standesbeamten der madagassischen Gemeinde statt. Viele Familien feiern auch die traditionellen Schritte: die Vorstellung der Familien und das Vodiondry, das Geschenk an die Familie der Braut. Sie bedeuten den Angehörigen viel, rechtlich gilt aber nur die standesamtliche Ehe."
+  - "Fragen Sie im madagassischen Rathaus nach der Liste der Unterlagen für den ausländischen Partner, und lassen Sie Dokumente übersetzen oder legalisieren, wenn verlangt."
+- heading: "Danach: die Eintragung"
+  paragraphs:
+  - "Damit die Ehe in Frankreich wirksam wird, lassen Sie sie über das französische Konsulat ins französische Personenstandsregister eintragen. Danach erhalten Sie ein Familienbuch und eine französische Heiratsurkunde. Die Eintragung zählt auch für spätere Schritte, etwa ein Visum für den madagassischen Ehepartner."
+  bullets:
+  - "Das CCAM, vor dem Hochzeitstermin erhalten"
+  - "Die madagassische Heiratsurkunde, nach der Trauung"
+  - "Geburtsurkunden, Ausweise und Wohnsitznachweise beider Ehepartner"
+tips:
+- kind: bonplan
+  text: "Legen Sie den Hochzeitstermin erst fest, wenn Sie das Ehefähigkeitszeugnis in der Hand haben. Die Bearbeitungszeiten des Konsulats schwanken stark."
+- kind: avoid
+  text: "Ohne Ehefähigkeitszeugnis in Madagaskar zu heiraten. Die Ehe bleibt dort gültig, doch die Eintragung in Frankreich wird langwieriger und unsicherer."
+faq:
+- q: "Kann ein Franzose in Madagaskar heiraten?"
+  a: "Ja, vor dem madagassischen Standesbeamten, nachdem er beim französischen Konsulat in Antananarivo ein Ehefähigkeitszeugnis erhalten hat."
+- q: "Was ist das Ehefähigkeitszeugnis?"
+  a: "Mit diesem Dokument bestätigt das Konsulat nach dem Aufgebot, dass die Ehe dem französischen Recht entspricht. Man beantragt es vor der Trauung."
+- q: "Wird eine madagassische Ehe in Frankreich anerkannt?"
+  a: "Ja, sobald das Konsulat sie ins französische Personenstandsregister eingetragen hat."
+sources:
+- name: "Service-public.fr: Heirat eines Franzosen im Ausland (französisch)"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21614"
+- name: "France Diplomatie: im Ausland heiraten (französisch)"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/vie-administrative-et-elections/etat-civil/se-marier-a-l-etranger"
+related:
+- culture/vodiondry
+- culture/fiakanjo-gasy
+- preparer/voyage-de-noces
+- preparer/s-installer
+"checked_on": "24. Dezember 2026"

@@ -1,0 +1,61 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Grundstück kaufen"
+title: "Darf ein Ausländer in Madagaskar ein Grundstück kaufen?"
+description: "Das madagassische Recht verbietet Ausländern den Grundstückskauf, erlaubt aber Erbpacht bis 99 Jahre. Was das bedeutet und welche Fallen drohen."
+intro: "Viele Reisende verlieben sich in ein Stück Strand oder einen Hügel und fragen sich, ob sie es kaufen können. Die Antwort lautet nein, jedenfalls nicht als Eigentum: Das madagassische Recht behält Grundeigentum Madagassen vor. Es gibt aber eine langfristige Lösung, die Erbpacht."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Grundstückskauf"
+  value: "Für Ausländer verboten"
+- label: "Die Alternative"
+  value: "Erbpacht (bail emphytéotique)"
+- label: "Höchstdauer"
+  value: "99 Jahre, verlängerbar"
+- label: "Unverzichtbar"
+  value: "Notar und Prüfung des Grundbuchtitels"
+sections:
+- heading: "Was das Gesetz sagt"
+  paragraphs:
+  - "Das Investitionsgesetz vom 27. Juli 2023, das das Gesetz von 2008 ersetzt hat, hält am Verbot für Ausländer fest, Grundeigentum zu erwerben. Erlaubt ist dagegen die Erbpacht mit einer Höchstdauer von 99 Jahren."
+  - "Eine Erbpacht ist kein Kauf. Es ist eine sehr lange Pacht mit weitreichenden Rechten am Grundstück, etwa dem Recht zu bauen, doch das Land bleibt beim madagassischen Eigentümer oder beim Staat. Einzelheiten wie die Mindestdauer oder was am Ende der Pacht geschieht, werden im Vertrag ausgehandelt."
+- heading: "Riskante Konstruktionen"
+  paragraphs:
+  - "Weil sie nicht kaufen dürfen, lassen manche Ausländer das Grundstück auf den Namen eines madagassischen Ehepartners, Freundes oder Angestellten kaufen. Rechtlich gehört es dann dieser Person. Bei Trennung, Tod oder Streit können Sie alles verlieren, samt Gebäude."
+  - "Eine weitere häufige Falle: dasselbe Grundstück an mehrere Personen verkauft oder verpachtet, oder Land ohne klaren Titel. Bevor Sie einen einzigen Ariary zahlen, lassen Sie den Status beim Grundbuch- und Vermessungsamt (Domaines et topographie) prüfen."
+  bullets:
+  - "Grundbuchtitel und Namen des Eigentümers prüfen"
+  - "Über einen Notar gehen, nicht nur über einen Vermittler"
+  - "Das Grundstück von einem Vermesser abstecken lassen"
+  - "Nie bar ohne unterschriebene Urkunde zahlen"
+- heading: "Bevor Sie loslegen"
+  paragraphs:
+  - "Dieser Ratgeber gibt allgemeine Orientierung, keine Rechtsberatung. Für ein konkretes Vorhaben wenden Sie sich an einen Notar oder Anwalt in Madagaskar, der die geltenden Texte und die örtliche Praxis kennt. Für eine Gesellschaft madagassischen Rechts, die investiert, können andere Regeln gelten."
+tips:
+- kind: bonplan
+  text: "Mieten Sie zuerst einige Monate in der Region, die Ihnen gefällt. So erleben Sie Regenzeit, Zufahrt und Nachbarn, bevor Sie sich für Jahrzehnte binden."
+- kind: avoid
+  text: "Das Grundstück auf den Namen einer madagassischen Vertrauensperson kaufen zu lassen. Das Gesetz sieht sie als alleinige Eigentümerin."
+faq:
+- q: "Darf ein Ausländer in Madagaskar ein Grundstück kaufen?"
+  a: "Nein. Das Gesetz verbietet Ausländern den Erwerb von Grundeigentum. Sie können eine Erbpacht von bis zu 99 Jahren abschließen."
+- q: "Was ist eine Erbpacht?"
+  a: "Eine sehr lange Pacht mit weitreichenden Rechten am Grundstück, ohne dass man Eigentümer wird."
+- q: "Wie vermeidet man Betrug beim Grundstück?"
+  a: "Lassen Sie den Titel beim Grundbuchamt prüfen, gehen Sie über einen Notar, lassen Sie das Grundstück vermessen und zahlen Sie nie ohne unterschriebene Urkunde."
+sources:
+- name: "La Base Lextenso: Madagaskar, das Investitionsgesetz von 2023 (französisch)"
+  url: "https://www.labase-lextenso.fr/l-essentiel-droits-africains-des-affaires/2024-n2/madagascar-la-promotion-des-investissements-nationaux-et-etrangers-par-la-loi-sur-les-investissements-DAA202b7"
+- name: "UNEP LEAP: Gesetz Nr. 2007-036 über Investitionen in Madagaskar (französisch)"
+  url: "https://leap.unep.org/en/countries/mg/national-legislation/loi-ndeg-2007-036-du-14-janvier-2008-sur-les-investissements"
+related:
+- preparer/s-installer
+- preparer/arnaques
+- preparer/teletravail
+- preparer/argent
+"checked_on": "24. Dezember 2026"
