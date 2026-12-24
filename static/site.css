@@ -203,6 +203,10 @@ h2 { font-size: 44px; font-weight: 800; }
 .data thead th { font-family: var(--cond); font-weight: 700; font-size: 15px; text-transform: uppercase; color: var(--laterite-dark); }
 .data tbody th { font-weight: 600; }
 
+/* Titre H1 : nom de la page en grand, précision en plus petit dessous */
+.article-title.is-long { font-size: clamp(34px, 6vw, 56px); }
+.h1-sub { display: block; margin-top: 0.4em; font-size: clamp(21px, 3.4vw, 36px); font-weight: 700; line-height: 1.15; text-transform: none; overflow-wrap: break-word; }
+
 /* Formulaire de devis */
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .quote-form { display: flex; flex-direction: column; gap: 12px; }
