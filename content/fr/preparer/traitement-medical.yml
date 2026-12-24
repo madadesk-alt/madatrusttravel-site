@@ -1,0 +1,70 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Voyager avec un traitement médical"
+title: "Voyager à Madagascar avec un traitement médical : ordonnance, quantité, insuline"
+description: "Diabète, tension, traitement de fond : comment emporter ses médicaments à Madagascar, quelle ordonnance demander, quelle quantité prévoir, comment garder l'insuline au frais malgré la chaleur et les coupures."
+intro: "Si vous prenez un traitement tous les jours, partez du principe que vous ne le trouverez pas sur place. Les pharmacies de Tana sont correctes, mais toutes les molécules n'y sont pas, et en brousse il n'y a souvent rien. Tout se prépare donc avant le départ, avec votre médecin et votre pharmacien."
+"facts_title": "L'essentiel"
+facts:
+- label: "Ordonnance"
+  value: "En DCI, si possible en anglais"
+- label: "Quantité"
+  value: "Tout le séjour, plus une marge"
+- label: "Où les ranger"
+  value: "En cabine, partagés en deux lots"
+- label: "Insuline"
+  value: "Jamais en soute, au frais sur place"
+sections:
+- heading: "L'ordonnance qu'il faut demander"
+  paragraphs:
+  - "Demandez à votre médecin une ordonnance qui donne le nom de la molécule, la DCI (dénomination commune internationale), et pas seulement le nom de marque. Un pharmacien malgache reconnaîtra la molécule même si la marque n'existe pas là-bas. France Diplomatie conseille aussi de la faire rédiger en anglais si possible."
+  - "Gardez l'original sur vous et une copie ailleurs, par exemple en photo dans votre téléphone et dans un e-mail. Pour certains médicaments, comme les stupéfiants ou certains psychotropes, des règles particulières s'appliquent : renseignez-vous avant de partir."
+- heading: "Combien en emporter, et où"
+  paragraphs:
+  - "Emportez la quantité pour tout le séjour, plus quelques jours de marge en cas de vol retardé ou de cyclone. Gardez les boîtes d'origine : elles évitent les questions à la douane et vous gardez la notice."
+  - "Vidal conseille de partager vos médicaments en deux lots : l'un dans le bagage à main, l'autre dans la valise. Si un sac disparaît, vous gardez l'autre. Ce qui est indispensable reste toujours en cabine."
+  bullets:
+  - "L'ordonnance en DCI, l'original et une copie"
+  - "Les boîtes d'origine, avec leurs notices"
+  - "Un lot en cabine, un lot en soute"
+  - "Une lettre du médecin si vous voyagez avec des seringues, des aiguilles ou un appareil"
+- heading: "Diabète et insuline"
+  paragraphs:
+  - "L'insuline voyage en cabine, jamais en soute, où elle risque de geler. En France, la réglementation la classe parmi les liquides essentiels : on ne peut pas vous interdire de l'emporter en bagage à main, avec le matériel de contrôle de la glycémie, en quantité suffisante pour tout le voyage."
+  - "Sur place, il faut surtout gérer la chaleur. Tous les hôtels n'ont pas de réfrigérateur dans la chambre, et les coupures d'électricité sont fréquentes. Une trousse isotherme, ou des pochettes rafraîchissantes qui se réactivent à l'eau, gardent le stylo en cours dans une plage de température correcte pendant les longues journées de route. Demandez à la réception de mettre les stylos de réserve au réfrigérateur de la cuisine."
+- heading: "Si vous manquez de médicaments sur place"
+  paragraphs:
+  - "Allez dans une pharmacie de Tana ou d'une grande ville avec l'ordonnance en DCI. Le Canada comme la France mettent en garde contre les médicaments contrefaits : n'achetez pas de médicaments sur un marché ou au bord de la route, et ne changez pas de traitement sans l'avis d'un médecin. Votre assistance peut aussi vous orienter vers un médecin ou une clinique."
+tips:
+- kind: bonplan
+  text: "Prenez une photo de chaque boîte, recto verso, avec le nom de la molécule et le dosage. En pharmacie, montrer la photo va plus vite qu'expliquer."
+- kind: avoid
+  text: "Mettre tout le traitement dans la valise enregistrée. Si elle arrive deux jours plus tard, vous partez sur la RN7 sans vos comprimés."
+faq:
+- q: "Trouve-t-on ses médicaments habituels à Madagascar ?"
+  a: "Les pharmacies des villes en ont beaucoup, mais pas tous, et rarement sous la même marque. Emportez tout le traitement depuis chez vous et gardez l'ordonnance en DCI pour le cas où il faudrait en racheter."
+- q: "Peut-on passer l'insuline en cabine ?"
+  a: "Oui. L'insuline et le matériel de contrôle de la glycémie font partie des liquides essentiels autorisés en bagage à main, avec une ordonnance à votre nom."
+- q: "Faut-il déclarer ses médicaments à la douane ?"
+  a: "Pour un traitement personnel en quantité normale, gardez simplement l'ordonnance et les boîtes d'origine. Pour les stupéfiants et certains psychotropes, renseignez-vous avant le départ."
+sources:
+- name: "Vidal : les médicaments en voyage"
+  url: "https://www.vidal.fr/sante/voyage/avant-voyage/medicaments-voyage.html"
+- name: "France Diplomatie : fiche réflexes sanitaires pour voyager à l'étranger"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/a4_cdcs_fiche-reflexes-a_-letranger_2023_v2-4_cle01df94.pdf"
+- name: "Ministère de la Transition écologique : le diabète à l'aéroport"
+  url: "https://www.ecologie.gouv.fr/sites/default/files/documents/guide_diabete_aeroport.pdf"
+- name: "Gouvernement du Canada : voyager avec des médicaments"
+  url: "https://voyage.gc.ca/fr/voyager/sante-securite/medicament"
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/valise
+- preparer/fievre-au-retour
+"checked_on": "24 décembre 2026"

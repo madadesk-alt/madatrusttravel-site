@@ -1,0 +1,70 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Travelling with medication"
+title: "Travelling to Madagascar with medication: prescription, quantity, insulin"
+description: "Diabetes, blood pressure, long-term treatment: how to bring your medicines to Madagascar, which prescription to ask for, how much to pack, and how to keep insulin cool despite the heat and power cuts."
+intro: "If you take a daily treatment, assume you won't find it locally. Pharmacies in Tana are decent, but not every drug is stocked, and in the countryside there is often nothing. So everything gets sorted before you leave, with your doctor and pharmacist."
+"facts_title": "Key facts"
+facts:
+- label: "Prescription"
+  value: "Generic names, in English if possible"
+- label: "Quantity"
+  value: "The whole trip, plus a margin"
+- label: "Where to pack"
+  value: "In the cabin, split into two lots"
+- label: "Insulin"
+  value: "Never in the hold, kept cool on the ground"
+sections:
+- heading: "The prescription to ask for"
+  paragraphs:
+  - "Ask your doctor for a prescription that gives the active ingredient, its international non-proprietary name (generic name), and not just the brand. A Malagasy pharmacist will recognise the molecule even if the brand isn't sold there. France Diplomatie also advises having it written in English if possible."
+  - "Keep the original on you and a copy elsewhere, for example as a photo on your phone and in an email. Some medicines, such as narcotics and certain psychotropic drugs, follow special rules: check before you travel."
+- heading: "How much to take, and where"
+  paragraphs:
+  - "Take enough for the whole stay, plus a few days' margin in case of a delayed flight or a cyclone. Keep the original boxes: they avoid questions at customs and you keep the leaflet."
+  - "Vidal recommends splitting your medicines into two lots: one in your hand luggage, the other in your suitcase. If one bag goes missing, you still have the other. Anything essential always stays in the cabin."
+  bullets:
+  - "The prescription with generic names, original and copy"
+  - "The original boxes, with their leaflets"
+  - "One lot in the cabin, one in the hold"
+  - "A doctor's letter if you travel with syringes, needles or a device"
+- heading: "Diabetes and insulin"
+  paragraphs:
+  - "Insulin travels in the cabin, never in the hold, where it can freeze. In France, the rules class it as an essential liquid: you cannot be stopped from carrying it in hand luggage, with your blood glucose kit, in a quantity that covers the whole trip."
+  - "On the ground, the main thing to manage is the heat. Not every hotel room has a fridge, and power cuts are frequent. An insulated pouch, or cooling wallets that reactivate in water, keep the pen in use within a safe temperature range on long road days. Ask reception to keep spare pens in the kitchen fridge."
+- heading: "If you run out locally"
+  paragraphs:
+  - "Go to a pharmacy in Tana or a large town with your generic-name prescription. Both Canada and France warn about counterfeit medicines: don't buy medicines at a market or by the roadside, and don't change treatment without a doctor's advice. Your assistance line can also point you to a doctor or clinic."
+tips:
+- kind: bonplan
+  text: "Photograph each box, front and back, showing the molecule and the dose. At a pharmacy, showing the photo is faster than explaining."
+- kind: avoid
+  text: "Putting your whole treatment in checked luggage. If the bag arrives two days late, you set off down the RN7 without your tablets."
+faq:
+- q: "Can I find my usual medicines in Madagascar?"
+  a: "City pharmacies stock many, but not all, and rarely under the same brand. Bring your full treatment from home and keep a generic-name prescription in case you need to buy more."
+- q: "Can I take insulin in the cabin?"
+  a: "Yes. Insulin and blood glucose equipment count as essential liquids allowed in hand luggage, with a prescription in your name."
+- q: "Do I have to declare my medicines at customs?"
+  a: "For personal treatment in normal quantities, just keep the prescription and the original boxes. For narcotics and some psychotropic drugs, check before you leave."
+sources:
+- name: "Vidal: medicines when travelling"
+  url: "https://www.vidal.fr/sante/voyage/avant-voyage/medicaments-voyage.html"
+- name: "France Diplomatie: health checklist for travelling abroad"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/a4_cdcs_fiche-reflexes-a_-letranger_2023_v2-4_cle01df94.pdf"
+- name: "French Ministry of Ecological Transition: diabetes at the airport"
+  url: "https://www.ecologie.gouv.fr/sites/default/files/documents/guide_diabete_aeroport.pdf"
+- name: "Government of Canada: travelling with medication"
+  url: "https://voyage.gc.ca/fr/voyager/sante-securite/medicament"
+related:
+- preparer/sante
+- preparer/se-soigner
+- preparer/assurance-voyage
+- preparer/valise
+- preparer/fievre-au-retour
+"checked_on": "24 December 2026"

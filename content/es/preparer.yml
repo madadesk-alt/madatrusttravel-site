@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ciento veinte guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Ciento veinticuatro guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -18,6 +18,9 @@ items:
 - name: Salud y malaria
   page: preparer/sante
   text: 'Vacunas, malaria, agua, atención médica y seguro: qué prever.'
+- name: "Viajar con un tratamiento médico"
+  page: preparer/traitement-medical
+  text: "Receta con el principio activo, cantidad, insulina fresca pese al calor."
 - name: "Fiebre al volver de Madagascar"
   page: preparer/fievre-au-retour
   text: "Por qué pensar en la malaria, cuándo consultar y qué decir al médico."
@@ -99,6 +102,9 @@ items:
 - name: La maleta
   page: preparer/valise
   text: 'Ropa, salud, equipo y documentos: la lista para no olvidar nada.'
+- name: "Lavar la ropa"
+  page: preparer/linge
+  text: "Servicio del hotel, lavanderas, lavado a mano y secado."
 - name: "En familia"
   page: preparer/en-famille
   text: "Viajar con niños: itinerario, salud, documentos y actividades que les gustan."
@@ -111,6 +117,9 @@ items:
 - name: "Teléfono e internet"
   page: preparer/telephone-internet
   text: "Los operadores, la tarjeta SIM, la eSIM, el dinero móvil y la cobertura."
+- name: "Móvil perdido o robado"
+  page: preparer/telephone-vole
+  text: "Bloquear la línea y el dinero móvil, denunciar, recuperar el número."
 - name: "Apps y mapas sin conexión"
   page: preparer/applis-cartes
   text: "Mapas sin conexión, malgache sin internet e identificación de fauna: qué instalar antes de salir."
@@ -222,6 +231,9 @@ items:
 - name: "Lo que se puede traer"
   page: preparer/rapporter-douane
   text: "Vainilla, piedras, madera, efectivo: las normas de aduana a la salida."
+- name: "Enviar una postal o un paquete"
+  page: preparer/courrier-colis
+  text: "Postales, paquetes de recuerdos, plazos y aduana."
 - name: "Comprar vainilla"
   page: preparer/vanille
   text: "Reconocer una buena vaina, el precio, la conservación y la aduana."

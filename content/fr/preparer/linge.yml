@@ -1,0 +1,62 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Faire laver son linge"
+title: "Faire laver son linge pendant un voyage à Madagascar"
+description: "Laveries rares, service de l'hôtel, lavandières, lavage à la main et séchage en saison des pluies : comment garder des vêtements propres pendant un circuit à Madagascar."
+intro: "Les laveries automatiques sont presque introuvables à Madagascar. Pour un circuit de deux ou trois semaines, il y a deux solutions : confier son linge à l'hôtel, ou le laver soi-même. Les deux marchent, à condition de prévoir le temps de séchage, surtout pendant la saison des pluies."
+"facts_title": "L'essentiel"
+facts:
+- label: "Laveries automatiques"
+  value: "Quasi inexistantes"
+- label: "Le plus simple"
+  value: "Le service de l'hôtel"
+- label: "Délai à prévoir"
+  value: "Une journée, plus en saison humide"
+- label: "En brousse"
+  value: "Lavage à la main"
+sections:
+- heading: "Le service de l'hôtel"
+  paragraphs:
+  - "La plupart des hôtels, même modestes, peuvent laver votre linge. Les grands ont des machines, les autres le confient souvent à une lavandière. Demandez le prix à la pièce ou au sac avant de donner le linge, et quand il sera rendu."
+  - "Le linge est souvent lavé à la main, frotté et séché au soleil. C'est efficace, mais ça use les vêtements fragiles et ça fait passer les couleurs. Gardez pour vous les pièces délicates, la soie et les vêtements techniques."
+- heading: "Planifier les lessives sur le circuit"
+  paragraphs:
+  - "Donnez votre linge dans un hôtel où vous dormez deux nuits : en une seule nuit, il risque de ne pas sécher. Sur la RN7, Antsirabe, Ranomafana ou Isalo sont de bons points de lessive, selon votre rythme. Pendant la saison des pluies, sur la côte est ou dans la forêt, le linge peut rester humide plusieurs jours."
+- heading: "Laver soi-même"
+  paragraphs:
+  - "Un savon de Marseille ou une lessive de voyage, une corde à linge élastique et quelques pinces suffisent. Lavez le soir, essorez en roulant le vêtement dans une serviette, et étendez à l'abri. Choisissez des vêtements qui sèchent vite : synthétique léger, mérinos, lin."
+  - "En brousse et dans les villages, ne lavez pas avec du savon directement dans une rivière ou une source : l'eau sert aussi pour boire et cuisiner en aval. Certains lieux sont aussi fady, interdits par la coutume : demandez avant à votre guide."
+  bullets:
+  - "Lessive de voyage ou savon"
+  - "Corde à linge et quelques pinces"
+  - "Un sac étanche pour le linge mouillé"
+  - "Des vêtements qui sèchent vite"
+tips:
+- kind: bonplan
+  text: "Partez avec moins de vêtements que vous ne le pensez, et prévoyez deux lessives à l'hôtel pendant le circuit. Votre sac sera plus léger dans les taxis-brousse et les petits avions."
+- kind: avoid
+  text: "Confier une chemise ou une robe délicate sans prévenir. Frottée à la main et séchée en plein soleil, elle risque de revenir abîmée ou décolorée."
+faq:
+- q: "Y a-t-il des laveries à Madagascar ?"
+  a: "Les laveries automatiques sont rares. On fait laver son linge à l'hôtel, ou on le lave soi-même."
+- q: "Combien de temps faut-il pour récupérer son linge ?"
+  a: "En général une journée, parfois plus en saison des pluies. Donnez-le dans un hôtel où vous restez deux nuits."
+- q: "Mes vêtements risquent-ils d'être abîmés ?"
+  a: "Le lavage à la main et le séchage au soleil usent les tissus fragiles et font passer les couleurs. Gardez les pièces délicates pour vous."
+sources:
+- name: "Expat.com : forum sur les laveries et les lavandières à Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/829707-ouverture-dune-laverie-automatique.html"
+- name: "Expat.com : forum sur les lavandières à Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/726780-lavandieres-gasy.html"
+related:
+- preparer/valise
+- preparer/s-habiller
+- preparer/hotels
+- preparer/rn7
+- preparer/meilleure-saison
+"checked_on": "24 décembre 2026"

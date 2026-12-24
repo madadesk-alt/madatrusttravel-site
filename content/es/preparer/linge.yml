@@ -1,0 +1,62 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Lavar la ropa"
+title: "Lavar la ropa durante un viaje a Madagascar"
+description: "Pocas lavanderías, servicio del hotel, lavanderas, lavado a mano y secado en temporada de lluvias: cómo mantener la ropa limpia durante un circuito por Madagascar."
+intro: "Las lavanderías de autoservicio son casi imposibles de encontrar en Madagascar. En un circuito de dos o tres semanas hay dos opciones: dar la ropa al hotel o lavarla uno mismo. Las dos funcionan, siempre que se prevea el tiempo de secado, sobre todo en temporada de lluvias."
+"facts_title": "Lo esencial"
+facts:
+- label: "Lavanderías"
+  value: "Casi inexistentes"
+- label: "Lo más fácil"
+  value: "El servicio del hotel"
+- label: "Plazo"
+  value: "Un día, más en temporada húmeda"
+- label: "En el campo"
+  value: "Lavado a mano"
+sections:
+- heading: "El servicio del hotel"
+  paragraphs:
+  - "La mayoría de los hoteles, incluso modestos, pueden lavarle la ropa. Los grandes tienen máquinas; los demás suelen dársela a una lavandera. Pregunte el precio por prenda o por bolsa antes de entregarla, y cuándo se la devolverán."
+  - "La ropa suele lavarse a mano, frotarse y secarse al sol. Funciona, pero desgasta las prendas delicadas y destiñe los colores. Guárdese las prendas delicadas, la seda y la ropa técnica."
+- heading: "Planificar las coladas en el circuito"
+  paragraphs:
+  - "Entregue la ropa en un hotel donde duerma dos noches: en una sola noche puede no secarse. En la RN7, Antsirabe, Ranomafana o Isalo son buenas paradas para lavar, según su ritmo. En temporada de lluvias, en la costa este o en la selva, la ropa puede seguir húmeda varios días."
+- heading: "Lavar uno mismo"
+  paragraphs:
+  - "Basta con una pastilla de jabón o detergente de viaje, un tendedero elástico y unas pinzas. Lave por la noche, escurra enrollando la prenda en una toalla y tienda a cubierto. Elija ropa que seque rápido: sintéticos ligeros, merino, lino."
+  - "En el campo y en los pueblos, no lave con jabón directamente en un río o una fuente: el agua también sirve para beber y cocinar río abajo. Algunos lugares son además fady, prohibidos por la costumbre: pregunte antes a su guía."
+  bullets:
+  - "Detergente de viaje o jabón"
+  - "Tendedero y unas pinzas"
+  - "Una bolsa estanca para la ropa mojada"
+  - "Ropa que seque rápido"
+tips:
+- kind: bonplan
+  text: "Lleve menos ropa de la que cree y prevea dos coladas en hoteles durante el circuito. Su mochila pesará menos en los taxis-brousse y las avionetas."
+- kind: avoid
+  text: "Entregar una camisa o un vestido delicado sin avisar. Frotado a mano y secado a pleno sol, puede volver estropeado o desteñido."
+faq:
+- q: "¿Hay lavanderías en Madagascar?"
+  a: "Las lavanderías de autoservicio son raras. La ropa se lava en el hotel o uno mismo."
+- q: "¿Cuánto se tarda en recuperar la ropa?"
+  a: "Normalmente un día, a veces más en temporada de lluvias. Entréguela en un hotel donde duerma dos noches."
+- q: "¿Puede estropearse mi ropa?"
+  a: "El lavado a mano y el secado al sol desgastan los tejidos delicados y destiñen los colores. Guárdese las prendas delicadas."
+sources:
+- name: "Expat.com: foro sobre lavanderías y lavanderas en Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/829707-ouverture-dune-laverie-automatique.html"
+- name: "Expat.com: foro sobre las lavanderas en Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/726780-lavandieres-gasy.html"
+related:
+- preparer/valise
+- preparer/s-habiller
+- preparer/hotels
+- preparer/rn7
+- preparer/meilleure-saison
+"checked_on": "24 de diciembre de 2026"

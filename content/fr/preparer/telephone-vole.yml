@@ -1,0 +1,65 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Téléphone perdu ou volé"
+title: "Téléphone perdu ou volé à Madagascar : que faire ?"
+description: "Téléphone volé dans la rue ou oublié dans un taxi-brousse à Madagascar : les gestes à faire dans l'ordre, bloquer la ligne, le mobile money et les applications bancaires, porter plainte et récupérer son numéro malgache."
+intro: "Téléphone perdu ou volé à Madagascar : que faire ? D'abord, bloquer ce qui peut coûter de l'argent : la ligne, le mobile money, les applications bancaires. Ensuite, porter plainte et prévenir votre assurance."
+"facts_title": "L'essentiel"
+facts:
+- label: "En premier"
+  value: "Bloquer la carte SIM et le mobile money"
+- label: "Ensuite"
+  value: "Banque, puis plainte au commissariat"
+- label: "À noter avant le départ"
+  value: "Le numéro IMEI du téléphone"
+- label: "Numéro malgache"
+  value: "Récupérable en boutique avec le passeport"
+sections:
+- heading: "Les premiers gestes, dans l'ordre"
+  paragraphs:
+  - "Depuis le téléphone de votre guide, de votre hôtel ou d'un compagnon de voyage, appelez l'opérateur de votre ligne habituelle pour la faire suspendre. Les appels passés par le voleur avant cette déclaration vous sont facturés. Si vous aviez une puce malgache, allez dans une boutique de l'opérateur, Yas (ex-Telma), Orange ou Airtel, avec votre passeport."
+  - "Appelez ensuite votre banque pour bloquer les applications de paiement. Le numéro d'assistance figure au dos de la carte bancaire. Depuis un ordinateur ou un autre téléphone, verrouillez l'appareil à distance et changez les mots de passe de votre messagerie."
+  bullets:
+  - "Suspendre la ligne de votre pays et la puce malgache"
+  - "Bloquer MVola, Orange Money ou Airtel Money"
+  - "Bloquer les applications bancaires"
+  - "Verrouiller ou localiser le téléphone à distance"
+- heading: "Le mobile money, la vraie urgence"
+  paragraphs:
+  - "À Madagascar, beaucoup de voyageurs ont de l'argent sur MVola, Orange Money ou Airtel Money. Faites bloquer le compte dès que possible, en boutique ou par le service client de l'opérateur. Pour remplacer la puce et récupérer le même numéro, l'opérateur demande votre pièce d'identité, celle qui a servi à ouvrir la ligne."
+- heading: "Porter plainte"
+  paragraphs:
+  - "Déclarez le vol au commissariat ou à la gendarmerie la plus proche, avec l'aide de votre guide s'il le faut. Donnez la marque, le modèle et, si vous l'avez, le numéro IMEI. Gardez la copie ou le numéro de la déclaration : votre assurance, votre banque ou votre opérateur peuvent la demander."
+  - "Si vous avez simplement perdu le téléphone, déclarez une perte : en France, déclarer un faux vol pour se faire rembourser est une escroquerie."
+- heading: "Continuer le voyage sans téléphone"
+  paragraphs:
+  - "Achetez un téléphone simple et une puce locale en ville : vous retrouvez un numéro pour joindre le chauffeur et les hôtels. Les billets d'avion, les réservations et les numéros utiles doivent aussi exister ailleurs que dans le téléphone volé : sur papier, dans un e-mail, chez un proche."
+tips:
+- kind: bonplan
+  text: "Avant de partir, notez le numéro IMEI (tapez *#06# sur le téléphone), le numéro de votre opérateur et celui de votre banque sur un papier rangé avec le passeport."
+- kind: avoid
+  text: "Garder le téléphone à la main dans la foule d'Analakely ou dans la rue en marchant. La plupart des vols se font à l'arraché ou à la tire."
+faq:
+- q: "Téléphone perdu ou volé à Madagascar : que faire ?"
+  a: "Faites suspendre la ligne et le mobile money, bloquez les applications bancaires, puis déclarez le vol au commissariat. Gardez la déclaration pour l'assurance."
+- q: "Peut-on récupérer son numéro malgache ?"
+  a: "Oui, dans une boutique de l'opérateur, en présentant la pièce d'identité qui a servi à ouvrir la ligne, en général votre passeport."
+- q: "Mon assurance remboursera-t-elle le téléphone ?"
+  a: "Seulement si votre contrat couvre le vol, et parfois pas la perte. Celle de l'opérateur, de la carte bancaire ou l'assurance voyage peut jouer : relisez les conditions."
+sources:
+- name: "Service-public.fr : vol d'un téléphone portable"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34123"
+- name: "Arcep : que faire en cas de vol de mon téléphone mobile ?"
+  url: "https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/que-faire-en-cas-de-vol-de-mon-telephone-mobile.html"
+related:
+- preparer/telephone-internet
+- preparer/mobile-money
+- preparer/securite
+- preparer/passeport-perdu
+- preparer/argent-urgence
+"checked_on": "24 décembre 2026"

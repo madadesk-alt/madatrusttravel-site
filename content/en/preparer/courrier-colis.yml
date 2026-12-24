@@ -1,0 +1,65 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Sending a postcard or parcel"
+title: "Sending a postcard or a parcel from Madagascar"
+description: "Postcards, letters, a box of souvenirs: how to send mail from Madagascar with Paositra Malagasy, which offices take parcels for abroad, how long it takes and what you can't send."
+intro: "The Malagasy postal service is called Paositra Malagasy, and a postcard often takes two to three weeks to reach Europe. For a parcel of souvenirs, not every post office will do, and customs rules apply just as they do to your suitcase."
+"facts_title": "Key facts"
+facts:
+- label: "Postal service"
+  value: "Paositra Malagasy"
+- label: "Time to Europe"
+  value: "Often 2 to 3 weeks"
+- label: "Parcels abroad"
+  value: "Only from certain offices with customs"
+- label: "EMS weight limit"
+  value: "30 kg"
+sections:
+- heading: "Postcards and letters"
+  paragraphs:
+  - "Postcards are sold in bookshops, craft shops and hotels in tourist towns. Stamps are bought at the post office: post from a large town if you can, where mail leaves faster for Tana and the airport. A postcard costs a few thousand ariary."
+  - "Allow two to three weeks for Europe, sometimes longer. If you want your cards to arrive before you, write them in the first week."
+- heading: "Sending a parcel of souvenirs"
+  paragraphs:
+  - "Paositra Malagasy has an international service, EMS, for letters, documents and parcels up to 30 kg. But not every post office can send parcels abroad: you need an office where customs is present, and there are only a few in the country. In Tana, ask at the main post office before packing your box."
+  - "Private couriers such as DHL also have offices in Tana. They are faster and track better, for a much higher price."
+  bullets:
+  - "The parcel left open for customs inspection"
+  - "A list of contents with their value"
+  - "Your passport"
+  - "Receipts and certificates for items that need one"
+- heading: "What you can't send"
+  paragraphs:
+  - "A parcel goes through the same customs as your suitcase. Anything banned from export, such as protected species, fossils or precious wood without papers, is banned by post too. Vanilla, gemstones and carved wood need the same certificates. The guide \"What you can bring home\" sets out these rules."
+- heading: "Receiving a parcel in Madagascar"
+  paragraphs:
+  - "Having a parcel sent to Madagascar during a trip is rarely a good idea. Addresses are often vague, delivery is slow, and there may be fees and duties to pay on arrival. If you need something, ask your agency or hotel what can be found locally."
+tips:
+- kind: bonplan
+  text: "For heavy or fragile souvenirs, compare the price of an extra bag on your flight with a parcel before you leave. The bag is often cheaper and arrives with you."
+- kind: avoid
+  text: "Packing and sealing the box in advance. At the post office you will probably be asked to open it for inspection."
+faq:
+- q: "How long does a postcard from Madagascar take to reach Europe?"
+  a: "Often two to three weeks, sometimes more. Posting from a large town saves a few days."
+- q: "Can I send a parcel from any post office?"
+  a: "No. Parcels for abroad only leave from the few offices where customs is present. Ask before preparing the box."
+- q: "Can I send vanilla by post?"
+  a: "The same rules as for luggage apply, with the same paperwork. Ask at the post office and your seller what is required."
+sources:
+- name: "Annuaire.mg: Paositra Malagasy, services and offices for international mail"
+  url: "https://annuaire.mg/paositra/"
+- name: "Ship24: Paositra Malagasy, international delivery times and rates"
+  url: "https://ship24.com/couriers/paositra-malagasy-tracking"
+related:
+- preparer/rapporter-douane
+- preparer/souvenirs
+- preparer/vanille
+- preparer/pierres-precieuses
+- preparer/budget
+"checked_on": "24 December 2026"

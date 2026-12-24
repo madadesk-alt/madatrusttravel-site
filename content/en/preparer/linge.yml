@@ -1,0 +1,62 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Getting laundry done"
+title: "Getting your laundry done while travelling in Madagascar"
+description: "Few laundromats, hotel service, washerwomen, hand washing and drying in the rainy season: how to keep clothes clean on a tour of Madagascar."
+intro: "Self-service laundromats are almost impossible to find in Madagascar. On a two or three week tour you have two options: hand your clothes to the hotel, or wash them yourself. Both work, as long as you allow time for drying, especially in the rainy season."
+"facts_title": "Key facts"
+facts:
+- label: "Laundromats"
+  value: "Almost non-existent"
+- label: "Easiest"
+  value: "Hotel laundry service"
+- label: "Allow"
+  value: "A day, longer in the wet season"
+- label: "In the countryside"
+  value: "Hand washing"
+sections:
+- heading: "Hotel laundry service"
+  paragraphs:
+  - "Most hotels, even modest ones, can wash your clothes. Large ones have machines; others often send it to a washerwoman. Ask the price per item or per bag before handing it over, and when it will be back."
+  - "Clothes are often washed by hand, scrubbed and dried in the sun. It works, but it wears out delicate items and fades colours. Keep delicate pieces, silk and technical clothing for yourself."
+- heading: "Planning laundry on your route"
+  paragraphs:
+  - "Hand in laundry at a hotel where you stay two nights: in one night it may not dry. On the RN7, Antsirabe, Ranomafana or Isalo make good laundry stops, depending on your pace. In the rainy season, on the east coast or in the rainforest, clothes can stay damp for days."
+- heading: "Washing it yourself"
+  paragraphs:
+  - "A bar of soap or travel detergent, an elastic clothesline and a few pegs are enough. Wash in the evening, wring by rolling the item in a towel, and hang it under cover. Choose clothes that dry fast: light synthetics, merino, linen."
+  - "In the countryside and villages, don't wash with soap directly in a river or spring: the water is also used for drinking and cooking downstream. Some places are also fady, forbidden by custom: ask your guide first."
+  bullets:
+  - "Travel detergent or soap"
+  - "Clothesline and a few pegs"
+  - "A dry bag for wet clothes"
+  - "Clothes that dry fast"
+tips:
+- kind: bonplan
+  text: "Pack fewer clothes than you think and plan two hotel washes during the tour. Your bag will be lighter in taxis-brousse and small planes."
+- kind: avoid
+  text: "Handing over a delicate shirt or dress without warning. Scrubbed by hand and dried in full sun, it may come back damaged or faded."
+faq:
+- q: "Are there laundromats in Madagascar?"
+  a: "Self-service laundromats are rare. People have their laundry done at the hotel or wash it themselves."
+- q: "How long does it take to get laundry back?"
+  a: "Usually a day, sometimes longer in the rainy season. Hand it in at a hotel where you stay two nights."
+- q: "Could my clothes get damaged?"
+  a: "Hand washing and sun drying wear out delicate fabrics and fade colours. Keep delicate items for yourself."
+sources:
+- name: "Expat.com: forum on laundromats and washerwomen in Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/829707-ouverture-dune-laverie-automatique.html"
+- name: "Expat.com: forum on washerwomen in Madagascar"
+  url: "https://www.expat.com/fr/forum/afrique/madagascar/726780-lavandieres-gasy.html"
+related:
+- preparer/valise
+- preparer/s-habiller
+- preparer/hotels
+- preparer/rn7
+- preparer/meilleure-saison
+"checked_on": "24 December 2026"

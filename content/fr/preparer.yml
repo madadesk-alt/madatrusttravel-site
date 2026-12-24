@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent vingt guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent vingt-quatre guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -18,6 +18,9 @@ items:
 - name: Santé et paludisme
   page: preparer/sante
   text: 'Vaccins, paludisme, eau, soins sur place et assurance : ce qu''il faut prévoir.'
+- name: "Voyager avec un traitement médical"
+  page: preparer/traitement-medical
+  text: "Ordonnance en DCI, quantité, insuline au frais malgré la chaleur."
 - name: "Fièvre au retour de Madagascar"
   page: preparer/fievre-au-retour
   text: "Pourquoi penser au paludisme, quand consulter et quoi dire au médecin."
@@ -99,6 +102,9 @@ items:
 - name: La valise
   page: preparer/valise
   text: 'Vêtements, santé, matériel et documents : la liste pour ne rien oublier.'
+- name: "Faire laver son linge"
+  page: preparer/linge
+  text: "Service de l'hôtel, lavandières, lavage à la main et séchage."
 - name: En famille
   page: preparer/en-famille
   text: 'Voyager avec des enfants : itinéraire, santé, documents et activités qui plaisent aux petits.'
@@ -111,6 +117,9 @@ items:
 - name: Téléphone et internet
   page: preparer/telephone-internet
   text: 'Les opérateurs, la carte SIM, l''eSIM, le mobile money et la couverture réseau.'
+- name: "Téléphone perdu ou volé"
+  page: preparer/telephone-vole
+  text: "Bloquer la ligne et le mobile money, porter plainte, récupérer son numéro."
 - name: "Applis et cartes hors ligne"
   page: preparer/applis-cartes
   text: "Cartes hors ligne, malgache sans connexion et identification de la faune : à installer avant le départ."
@@ -222,6 +231,9 @@ items:
 - name: Ce qu'on peut rapporter
   page: preparer/rapporter-douane
   text: 'Vanille, pierres, bois, espèces : les règles de la douane au départ.'
+- name: "Envoyer une carte postale ou un colis"
+  page: preparer/courrier-colis
+  text: "Cartes postales, colis de souvenirs, délais et douane."
 - name: Acheter de la vanille
   page: preparer/vanille
   text: 'Reconnaître une bonne gousse, le prix, la conservation et la douane.'
