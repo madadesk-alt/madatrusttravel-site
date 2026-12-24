@@ -1,0 +1,61 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Buying land"
+title: "Can a foreigner buy land in Madagascar?"
+description: "Malagasy law bars foreigners from buying land, but allows long leases of up to 99 years. What that means, and the traps to avoid."
+intro: "Many travellers fall for a stretch of beach or a hillside and wonder if they can buy it. The answer is no, not outright: Malagasy law reserves land ownership for Malagasy people. There is, however, a long-term option, the emphyteutic lease."
+"facts_title": "Key facts"
+facts:
+- label: "Buying land"
+  value: "Not allowed for foreigners"
+- label: "The alternative"
+  value: "Emphyteutic (long) lease"
+- label: "Maximum length"
+  value: "99 years, renewable"
+- label: "Essential"
+  value: "A notary and a check of the land title"
+sections:
+- heading: "What the law says"
+  paragraphs:
+  - "The investment law of 27 July 2023, which replaced the 2008 law, keeps the ban on foreigners acquiring land. It does, however, allow an emphyteutic lease of up to 99 years."
+  - "An emphyteutic lease is not a sale. It is a very long lease that gives broad rights over the land, such as building on it, but the land stays with its Malagasy owner or the State. Details such as the minimum term or what happens at the end of the lease are negotiated in the contract."
+- heading: "Risky arrangements"
+  paragraphs:
+  - "Since they cannot buy, some foreigners have the land bought in the name of a Malagasy spouse, friend or employee. Legally, the land then belongs to that person. In case of separation, death or disagreement, you can lose everything, buildings included."
+  - "Another common trap is the same plot sold or leased to several people, or land with no clear title. Before paying a single ariary, have the plot's status checked at the land registry (Domaines et topographie)."
+  bullets:
+  - "Check the land title and the owner's name"
+  - "Go through a notary, not just an intermediary"
+  - "Have a surveyor mark the boundaries"
+  - "Never pay cash without a signed deed"
+- heading: "Before you go ahead"
+  paragraphs:
+  - "This guide gives general pointers, not legal advice. For a real project, consult a notary or lawyer in Madagascar who knows the current texts and local practice. Rules may also differ for a company under Malagasy law making an investment."
+tips:
+- kind: bonplan
+  text: "Start by renting for a few months in the region you like. You will see the rainy season, the access and the neighbours before committing for decades."
+- kind: avoid
+  text: "Having the land bought in the name of a trusted Malagasy person. The law treats them as the sole owner."
+faq:
+- q: "Can a foreigner buy land in Madagascar?"
+  a: "No. The law bars foreigners from acquiring land. They can sign an emphyteutic lease of up to 99 years."
+- q: "What is an emphyteutic lease?"
+  a: "A very long lease that gives broad rights over the land without making you its owner."
+- q: "How can I avoid land scams?"
+  a: "Have the land title checked at the land registry, use a notary, have the plot surveyed and never pay without a signed deed."
+sources:
+- name: "La Base Lextenso: Madagascar's 2023 investment law (in French)"
+  url: "https://www.labase-lextenso.fr/l-essentiel-droits-africains-des-affaires/2024-n2/madagascar-la-promotion-des-investissements-nationaux-et-etrangers-par-la-loi-sur-les-investissements-DAA202b7"
+- name: "UNEP LEAP: Law no. 2007-036 on investments in Madagascar"
+  url: "https://leap.unep.org/en/countries/mg/national-legislation/loi-ndeg-2007-036-du-14-janvier-2008-sur-les-investissements"
+related:
+- preparer/s-installer
+- preparer/arnaques
+- preparer/teletravail
+- preparer/argent
+"checked_on": "24 December 2026"

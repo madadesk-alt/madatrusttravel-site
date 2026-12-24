@@ -6,7 +6,7 @@ kicker: Plan
 breadcrumb:
 - name: Madagascar
   page: index
-intro: A hundred and twenty-six guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
+intro: A hundred and thirty-six guides to sort out the essentials before you leave. Start with the visa and health, then pick your season and set your budget. Read the rest in whatever order suits you.
 more: Read the guide
 items:
 - name: Visas and entry
@@ -18,6 +18,9 @@ items:
 - name: Health and malaria
   page: preparer/sante
   text: 'Vaccines, malaria, water, medical care and insurance: what to plan for.'
+- name: "Malaria"
+  page: preparer/paludisme
+  text: "Where, when, which preventive treatment, and what to do with a fever."
 - name: "Travelling with medication"
   page: preparer/traitement-medical
   text: "Generic-name prescription, quantity, keeping insulin cool in the heat."
@@ -108,9 +111,18 @@ items:
 - name: "With kids"
   page: preparer/en-famille
   text: "Travelling with children: route, health, documents and activities kids enjoy."
+- name: "Travelling with your pet"
+  page: preparer/voyager-avec-animal
+  text: "Microchip, rabies, import permit and the titre test for the return."
+- name: "Travelling while pregnant"
+  page: preparer/voyager-enceinte
+  text: "Malaria, compatible treatment, the best time and an adapted route."
 - name: "Honeymoon"
   page: preparer/voyage-de-noces
   text: "The islands, nature-and-beach combinations, the right season and the traps to avoid."
+- name: "Getting married in Madagascar"
+  page: preparer/se-marier
+  text: "Certificate of capacity, banns, the Malagasy civil wedding and transcription."
 - name: "Travelling solo"
   page: preparer/voyager-seul
   text: "Getting around, sharing costs, staying safe and meeting people when you travel alone."
@@ -144,6 +156,12 @@ items:
 - name: Which region to choose?
   page: preparer/quelle-region
   text: 'Highlands, west, east, north and islands: what each region offers and who it suits.'
+- name: "Tsingy or Isalo?"
+  page: preparer/tsingy-ou-isalo
+  text: "Access, season, effort: how to choose between the two parks."
+- name: "Nosy Be or Sainte-Marie?"
+  page: preparer/nosy-be-ou-sainte-marie
+  text: "Atmosphere, season, whales, access: how to choose between the two islands."
 - name: When to book?
   page: preparer/quand-reserver
   text: 'Flights, lodges, domestic flights, driver: how far ahead to book depending on the season.'
@@ -159,6 +177,9 @@ items:
 - name: Renting a car without a driver
   page: preparer/location-voiture
   text: 'Licence, rental companies, roads and safety: what to know before driving yourself.'
+- name: "Driving licence"
+  page: preparer/permis-de-conduire
+  text: "Tourist or resident: which licence, the international permit, scooters on the islands."
 - name: Combining with another island
   page: preparer/combiner-iles
   text: 'Reunion, Mauritius, Mayotte and the Comoros: the flights and combinations that work.'
@@ -204,6 +225,9 @@ items:
 - name: "Swimming safely"
   page: preparer/baignade
   text: "Safe lagoons, east coast sharks, sea urchins and bilharzia."
+- name: "The best beaches"
+  page: preparer/plus-belles-plages
+  text: "Andilana, Nosy Iranja, Île aux Nattes, Anakao: where to go and when."
 - name: "Small creatures on the road"
   page: preparer/petites-betes
   text: "Leeches, scorpions, bedbugs and mosquitoes: the right reflexes."
@@ -336,6 +360,12 @@ items:
 - name: "Remote working"
   page: preparer/teletravail
   text: "Operators, Starlink, power cuts: where remote work holds up."
+- name: "Moving to Madagascar"
+  page: preparer/s-installer
+  text: "Convertible visa, residence card, timings and daily life."
+- name: "Buying land"
+  page: preparer/acheter-terrain
+  text: "The ban on buying, the 99-year lease and the traps to avoid."
 - name: "Medical care outside Tana"
   page: preparer/se-soigner
   text: "Care, pharmacies, first-aid kit and insurance far from the capital."

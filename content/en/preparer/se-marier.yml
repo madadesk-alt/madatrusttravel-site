@@ -1,0 +1,60 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Getting married in Madagascar"
+title: "Marrying a Malagasy partner in Madagascar: the steps"
+description: "A French citizen marrying a Malagasy partner in Madagascar: certificate of capacity to marry, publication of banns, civil wedding and transcription."
+intro: "A French citizen can marry in Madagascar before the Malagasy civil registrar. For the marriage to be recognised in France, there is a set order: a certificate of capacity to marry before the ceremony, then transcription afterwards. Allow several months and start early. Citizens of other countries should check with their own embassy, as rules differ."
+"facts_title": "Key facts"
+facts:
+- label: "Before"
+  value: "Certificate of capacity to marry, at the consulate"
+- label: "The banns"
+  value: "Published for 10 days"
+- label: "The ceremony"
+  value: "Before the Malagasy civil registrar"
+- label: "Afterwards"
+  value: "Transcription at the French consulate"
+sections:
+- heading: "Before the wedding: the certificate of capacity"
+  paragraphs:
+  - "The French partner must apply for a certificate of capacity to marry, often called CCAM, at the French embassy or consulate covering the place of the wedding, which means the French consulate in Antananarivo. The file usually includes information forms, birth certificates and identity documents for both partners."
+  - "Publication of the banns is compulsory for ten days. It takes place at the town hall of your home in France, or at the consulate if you live abroad. The consulate may also call both partners for an interview. It only issues the certificate if the marriage meets the conditions of French law."
+- heading: "The wedding in Madagascar"
+  paragraphs:
+  - "The civil wedding is held before the civil registrar of the Malagasy commune. Many families also hold the customary steps: the introduction of the families, and the vodiondry, the gift offered to the bride's family. They matter a great deal to relatives, but only the civil marriage has legal force."
+  - "Ask the Malagasy town hall for the list of documents it requires from the foreign spouse, and have documents translated or legalised if it asks."
+- heading: "Afterwards: transcription"
+  paragraphs:
+  - "For the marriage to take effect in France, have it transcribed into the French civil register through the French consulate. You will then receive a family record book and a French marriage certificate. This transcription also matters for later steps, such as a visa for the Malagasy spouse."
+  bullets:
+  - "The CCAM, obtained before the wedding date"
+  - "The Malagasy marriage certificate, after the ceremony"
+  - "Birth certificates, identity documents and proof of address for both spouses"
+tips:
+- kind: bonplan
+  text: "Only set the wedding date once you have the certificate of capacity. The consulate's processing times vary a lot from one period to another."
+- kind: avoid
+  text: "Marrying in Madagascar without a certificate of capacity. The marriage stays valid there, but transcription in France becomes longer and less certain."
+faq:
+- q: "Can a French citizen marry in Madagascar?"
+  a: "Yes, before the Malagasy civil registrar, after obtaining a certificate of capacity to marry from the French consulate in Antananarivo."
+- q: "What is the certificate of capacity to marry?"
+  a: "It is the document in which the consulate confirms, after the banns are published, that the marriage complies with French law. You apply before the ceremony."
+- q: "Is a Malagasy marriage recognised in France?"
+  a: "Yes, once the consulate has transcribed it into the French civil register."
+sources:
+- name: "Service-public.fr: a French citizen marrying abroad (in French)"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21614"
+- name: "France Diplomatie: getting married abroad (in French)"
+  url: "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/vie-administrative-et-elections/etat-civil/se-marier-a-l-etranger"
+related:
+- culture/vodiondry
+- culture/fiakanjo-gasy
+- preparer/voyage-de-noces
+- preparer/s-installer
+"checked_on": "24 December 2026"

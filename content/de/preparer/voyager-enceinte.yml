@@ -1,0 +1,65 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Reisen in der Schwangerschaft"
+title: "Schwanger nach Madagaskar: Malaria, Impfungen, Straßen"
+description: "Während der Schwangerschaft nach Madagaskar: was die Gesundheitsbehörden sagen, Malaria, die beste Zeit, die Straßen und die Versorgung vor Ort."
+intro: "Die französischen Gesundheitsbehörden raten in der Schwangerschaft von Reisen in tropische Gebiete ab, besonders dorthin, wo Malaria vorkommt. Madagaskar gehört dazu. Kann die Reise nicht warten, bereiten Sie sie mit Ihrer Ärztin oder Hebamme vor und passen Sie die Route an Ihren Zustand an."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Offizielle Empfehlung"
+  value: "Von Tropenreisen wird abgeraten"
+- label: "Beste Zeit"
+  value: "Zwischen der 12. und 28. Schwangerschaftswoche"
+- label: "Hauptrisiko"
+  value: "Malaria, in der Schwangerschaft schwerer"
+- label: "Meiden"
+  value: "Tauchen, Trekking, lange Pisten"
+sections:
+- heading: "Warum davon abgeraten wird"
+  paragraphs:
+  - "In der Schwangerschaft verläuft Malaria für Mutter und Kind schwerer. Die kanadische Gesundheitsbehörde erinnert daran, dass sie das Risiko für Fehlgeburt, Totgeburt und Tod erhöht. Und Malaria gibt es in ganz Madagaskar, das ganze Jahr."
+  - "Vidal fasst die französische Position zusammen: Von Tropenreisen wird in der Schwangerschaft abgeraten. Lässt sich die Reise nicht verschieben, braucht es eine mit der Schwangerschaft verträgliche Prophylaxe und strengen Mückenschutz, vor allem nachts."
+- heading: "Die Reise mit der Ärztin planen"
+  paragraphs:
+  - "Nicht jedes Malariamittel ist geeignet. Doxycyclin zum Beispiel ist ab dem zweiten Trimester kontraindiziert. Ihre Ärztin wählt die Behandlung und prüft die Impfungen, da einige in der Schwangerschaft nicht empfohlen werden."
+  - "Das Institut Pasteur in Lille sieht die beste Reisezeit zwischen der 12. und 28. Woche nach der letzten Periode. Lange Flüge werden gegen Ende der Schwangerschaft nicht empfohlen, und jede Fluggesellschaft hat eigene Grenzen: Prüfen Sie diese vor der Buchung."
+  bullets:
+  - "Mutterpass, Ultraschallbilder und die letzten Befunde"
+  - "Ein ärztliches Attest zur Flugtauglichkeit"
+  - "Eine Versicherung, die Schwangerschaft und Rücktransport abdeckt"
+  - "Ihre Blutgruppe, notiert bei Ihren Papieren"
+- heading: "Die Route anpassen"
+  paragraphs:
+  - "In Madagaskar sind die Entfernungen groß und die Straßen holprig. Ein Tag auf der Piste zu den Tsingy oder Stunden im Buschtaxi sind sehr anstrengend. Wählen Sie kurze Etappen, einen Fahrer und Orte nahe einer gut ausgestatteten Stadt. Meiden Sie Tauchen, anstrengende Wanderungen und Aufenthalte über 2.000 Metern."
+- heading: "Medizinische Versorgung vor Ort"
+  paragraphs:
+  - "Die besten Privatkliniken liegen in Antananarivo. Auf dem Land kann eine vorzeitige Geburt oder eine Komplikation mehrere Stunden von der ersten geeigneten Station entfernt sein. Tragen Sie die Nummer Ihrer Versicherung bei sich und notieren Sie vor der Abreise die nächste Klinik für jede Etappe."
+tips:
+- kind: bonplan
+  text: "Für einen ersten Besuch in der Schwangerschaft begrenzt eine kurze Reise zwischen Tana, Andasibe und einer gut angebundenen Küste die Erschöpfung und hält ein Krankenhaus in Reichweite."
+- kind: avoid
+  text: "Abzureisen, ohne die Versicherung schriftlich zu fragen, ob Schwangerschaft und Frühgeburt im Ausland gedeckt sind."
+faq:
+- q: "Kann man schwanger nach Madagaskar reisen?"
+  a: "Die Gesundheitsbehörden raten wegen der Malaria davon ab. Kann die Reise nicht warten, planen Sie sie mit Ihrer Ärztin, die eine verträgliche Prophylaxe wählt."
+- q: "Welches Malariamittel in der Schwangerschaft?"
+  a: "Das entscheidet nur die Ärztin. Manche sind möglich, andere nicht: Doxycyclin ist ab dem zweiten Trimester kontraindiziert."
+- q: "Wann ist die beste Reisezeit in der Schwangerschaft?"
+  a: "Zwischen der 12. und 28. Woche, laut Institut Pasteur in Lille. Die Fluggesellschaften haben zudem eigene Grenzen."
+sources:
+- name: "Vidal: Malaria-Chemoprophylaxe, Wissenswertes (Schwangerschaft) (französisch)"
+  url: "https://www.vidal.fr/recommandations/1470/paludisme_chimioprophylaxie/a_savoir/"
+- name: "Institut Pasteur Lille: schwangere oder stillende Reisende (französisch)"
+  url: "https://pasteur-lille.fr/femmes_enceintes_ou_allaitantes"
+related:
+- preparer/sante
+- preparer/paludisme
+- preparer/en-famille
+- preparer/se-soigner
+- preparer/assurance-voyage
+"checked_on": "24. Dezember 2026"

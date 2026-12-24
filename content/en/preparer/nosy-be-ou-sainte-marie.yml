@@ -1,0 +1,65 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Nosy Be or Sainte-Marie?"
+title: "Nosy Be or Sainte-Marie: which island to choose in Madagascar?"
+description: "Nosy Be or Île Sainte-Marie to end a trip to Madagascar? Season, whales, beaches, atmosphere, access and budget, to pick the right island."
+intro: "Nosy Be and Sainte-Marie are the two islands where most travellers end their trip to Madagascar, and they have little in common. Nosy Be, in the north-west, is the best equipped and the liveliest. Sainte-Marie, on the east coast, is quieter and wilder, with whales in season."
+"facts_title": "Key facts"
+facts:
+- label: "Nosy Be"
+  value: "North-west, lively, lots of excursions"
+- label: "Sainte-Marie"
+  value: "East coast, quiet, whales from July to September"
+- label: "Dry season"
+  value: "May to October for both"
+- label: "Access"
+  value: "Flight from Tana, or boat for Sainte-Marie"
+sections:
+- heading: "Nosy Be, the island of day trips"
+  paragraphs:
+  - "Nosy Be is the big tourist island of the north-west, about 1 hour 45 minutes by air from Tana. It has the widest choice of hotels, restaurants and boats. Andilana, its best-known beach, is lined with restaurants and resorts."
+  - "People come mostly to explore from it: Nosy Iranja and its sandbar, Nosy Tanikely for snorkelling, Nosy Komba and its lemurs, the Lokobe reserve. The downside is the bustle: roads busy with tuk-tuks in Hell-Ville and crowded beaches in high season."
+- heading: "Sainte-Marie, the quiet island"
+  paragraphs:
+  - "Sainte-Marie, or Nosy Boraha, is a long island off the east coast. You get there by plane from Tana, or by boat from Soanierana Ivongo. The atmosphere is calmer: quiet roads, small beaches, the pirate cemetery, and Île aux Nattes in the south, car-free and reached by pirogue."
+  - "Many travellers come for the humpback whales, which calve and mate in the channel between the island and the mainland, roughly from July to September. The east coast gets more rain all year round: even in the dry season, expect showers."
+- heading: "Which one to choose?"
+  paragraphs:
+  - "Both islands are best visited from May to October. In the rainy season, from December to March, the weather is more unpredictable everywhere, and the cyclone season hits the east coast harder."
+  bullets:
+  - "For whales, from July to September: Sainte-Marie"
+  - "For boat trips and islets: Nosy Be"
+  - "For peace and small guesthouses: Sainte-Marie and Île aux Nattes"
+  - "For more hotels at every price: Nosy Be"
+- heading: "What about both?"
+  paragraphs:
+  - "There is no practical direct link between the two islands: you usually go back through Tana. Doing both means two domestic flights and at least an extra week. On a two or three-week trip, it is better to pick one."
+tips:
+- kind: bonplan
+  text: "In Sainte-Marie, spend at least one night on Île aux Nattes. In the evening, once the day-trippers have left, you have the island to yourself."
+- kind: avoid
+  text: "Going to Sainte-Marie in August without a booking: during whale season, the good places are full weeks ahead."
+faq:
+- q: "Nosy Be or Sainte-Marie, which is more beautiful?"
+  a: "Both have beautiful beaches. Nosy Be offers more excursions and comfort, Sainte-Marie more peace and whales from July to September."
+- q: "When should I go to Sainte-Marie to see whales?"
+  a: "Roughly from July to September, when humpback whales are in the Sainte-Marie channel."
+- q: "Can I do Nosy Be and Sainte-Marie on the same trip?"
+  a: "Yes, but you usually have to go back through Tana, with two domestic flights. Allow at least an extra week."
+sources:
+- name: "Rove.me: whale watching in Madagascar, season and access to Sainte-Marie (in French)"
+  url: "https://rove.me/fr/to/madagascar/whale-watching"
+- name: "Lonely Planet: 9 of the most beautiful beaches in Madagascar (in French)"
+  url: "https://www.lonelyplanet.fr/article/9-des-plus-belles-plages-de-madagascar"
+related:
+- destinations/nosy-be
+- destinations/sainte-marie
+- destinations/ile-aux-nattes
+- nature/baleines
+- preparer/vols-interieurs
+"checked_on": "24 December 2026"

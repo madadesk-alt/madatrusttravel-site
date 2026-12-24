@@ -1,0 +1,63 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "The best beaches"
+title: "The most beautiful beaches in Madagascar, region by region"
+description: "Andilana, Nosy Iranja, Île aux Nattes, Ramena, Anakao: Madagascar's most beautiful beaches, how to get there and when to go."
+intro: "Madagascar has more than 5,000 kilometres of coastline, but the best beaches are not always easy to reach. Some you get to by tuk-tuk, others need a boat or a small plane. Here are the ones worth the trip, region by region."
+"facts_title": "Key facts"
+facts:
+- label: "North-west"
+  value: "Andilana, Nosy Iranja, Mitsio archipelago"
+- label: "North"
+  value: "Ramena and the bays near Diego"
+- label: "East"
+  value: "Île aux Nattes, Sainte-Marie"
+- label: "South-west"
+  value: "Anakao, Ifaty"
+sections:
+- heading: "Around Nosy Be"
+  paragraphs:
+  - "Andilana, in the north-west of Nosy Be, is the island's best-known beach: pale sand, calm water, restaurants right on the sand."
+  - "By boat from Nosy Be, Nosy Iranja is Madagascar's postcard. Its two islets are joined at low tide by a sandbar nearly two kilometres long, and turtles come there to lay their eggs. Further out, the Mitsio archipelago and Tsarabanjina have more secluded beaches, for those with the budget."
+- heading: "The north: Ramena and the bays of Diego"
+  paragraphs:
+  - "Half an hour's drive from Diego Suarez, Ramena is a village beach with fishing boats and a few small eateries. Boats leave from here for the Emerald Sea. A little further on, Sakalava Bay is the region's kitesurfing spot."
+- heading: "The east: Île aux Nattes"
+  paragraphs:
+  - "South of Sainte-Marie, Île aux Nattes is a few minutes away by pirogue. No cars, coconut palms, a sheltered lagoon: it is the beach where you slow down the most. The east coast stays rainier than the west, even in the dry season."
+- heading: "The south-west: Anakao and Ifaty"
+  paragraphs:
+  - "Near Toliara, Anakao is reached by boat and lives to the rhythm of Vezo fishermen. It is one of the sunniest beaches in the country, with a reef offshore. Ifaty, north of Toliara, is easier to reach by road, with a long beach lined with hotels."
+  bullets:
+  - "Nosy Iranja for the sandbar"
+  - "Île aux Nattes for peace and quiet"
+  - "Anakao for almost guaranteed sunshine"
+tips:
+- kind: bonplan
+  text: "On the west coast and in the south, it rains far less than on the east coast. If your trip falls in the rainy season, these beaches are often the best bet."
+- kind: avoid
+  text: "Swimming on a deserted beach without asking locals. Some coasts have strong currents, and there are no lifeguards."
+faq:
+- q: "What is the most beautiful beach in Madagascar?"
+  a: "Nosy Iranja, near Nosy Be, often comes first for its sandbar between two islets. Andilana, Île aux Nattes and Anakao are also very popular."
+- q: "When is the best time for beaches in Madagascar?"
+  a: "Generally from May to October. The west and south stay sunny longer, while the east coast is rainier."
+- q: "Can you swim everywhere in Madagascar?"
+  a: "No. Some beaches have strong currents and no lifeguards. Always ask locals or your hotel before going in."
+sources:
+- name: "Lonely Planet: 9 of the most beautiful beaches in Madagascar (in French)"
+  url: "https://www.lonelyplanet.fr/article/9-des-plus-belles-plages-de-madagascar"
+- name: "Le Figaro Nautisme: Madagascar, 6 beaches you must see (in French)"
+  url: "https://figaronautisme.meteoconsult.fr/actus-nautisme-escales/2026-05-26/61086-madagascar-6-plages-a-decouvrir-absolument"
+related:
+- destinations/nosy-iranja
+- destinations/ile-aux-nattes
+- destinations/anakao
+- preparer/baignade
+- preparer/nosy-be-ou-sainte-marie
+"checked_on": "24 December 2026"

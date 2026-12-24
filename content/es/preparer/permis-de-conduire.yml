@@ -1,0 +1,61 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Permiso de conducir"
+title: "Permiso de conducir en Madagascar: turista o residente"
+description: "Conducir en Madagascar con un permiso extranjero: qué basta para una estancia corta, el permiso internacional y qué cambia si se instala allí."
+intro: "Conducir uno mismo en Madagascar sigue siendo poco habitual entre los viajeros: la mayoría alquila un coche con chófer. Si quiere ponerse al volante, o alquilar un scooter en una isla, conviene saber qué permiso llevar. La respuesta depende sobre todo de la duración de la estancia y de si es turista o residente."
+"facts_title": "Lo esencial"
+facts:
+- label: "Estancia corta"
+  value: "Permiso nacional, a menudo aceptado"
+- label: "Recomendado"
+  value: "Permiso internacional además"
+- label: "Residente"
+  value: "Permiso local a la larga"
+- label: "Siempre encima"
+  value: "Permiso, papeles del vehículo, seguro"
+sections:
+- heading: "Para una estancia turística"
+  paragraphs:
+  - "Fuera del Espacio Económico Europeo, el Gobierno francés (France Diplomatie) indica que en general se puede conducir temporalmente con un permiso europeo, de tres meses a un año según el país. Consulte las recomendaciones de viaje de su país para Madagascar antes de salir."
+  - "El permiso internacional es una traducción oficial de su permiso nacional, al que siempre acompaña. Muchas empresas de alquiler lo piden, y facilita los controles policiales, frecuentes en carretera. Solicítelo en su país varias semanas antes de salir."
+- heading: "Si se instala allí"
+  paragraphs:
+  - "El permiso internacional no es válido en el país donde usted reside, y su validez nunca supera tres años. Una vez residente en Madagascar, tendrá que obtener a la larga un permiso local ante las autoridades malgaches. Los trámites y documentos cambian: infórmese en la administración malgache en cuanto se instale."
+  - "Antes de mudarse, pida también a la autoridad de tráfico de su país un certificado de su historial de conductor. Demuestra sus derechos a conducir y pueden exigirlo para un canje."
+- heading: "Scooter, quad y tuk-tuk en las islas"
+  paragraphs:
+  - "En Nosy Be o Sainte-Marie es fácil alquilar un scooter o un quad. Lleve el permiso encima, use casco y compruebe que el alquiler incluye seguro. Tras un accidente sin seguro, los gastos y las complicaciones pueden superar con creces el precio del alquiler."
+  bullets:
+  - "Permiso nacional y permiso internacional"
+  - "Documentación, seguro y contrato de alquiler"
+  - "Un casco para el scooter, incluso para un trayecto corto"
+tips:
+- kind: bonplan
+  text: "Fotografíe su permiso por las dos caras junto con el internacional. En un control, si el original está en el hotel, la foto suele ayudar a arreglarlo."
+- kind: avoid
+  text: "Conducir de noche fuera de las ciudades. Carretas sin luces, peatones y cebúes en la calzada hacen peligrosa la conducción nocturna."
+faq:
+- q: "¿Es válido un permiso extranjero en Madagascar?"
+  a: "Para una estancia turística, el permiso nacional suele aceptarse durante un tiempo limitado. Se recomienda además el permiso internacional, que muchas empresas de alquiler exigen."
+- q: "¿Hace falta permiso internacional en Madagascar?"
+  a: "Es muy aconsejable. Traduce su permiso, facilita los controles y muchas empresas de alquiler lo exigen."
+- q: "¿Y si me instalo en Madagascar?"
+  a: "El permiso internacional no vale en el país donde reside. Tendrá que pedir un permiso local a las autoridades malgaches."
+sources:
+- name: "France Diplomatie: ¿qué permiso para conducir en el extranjero? (en francés)"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/el_permis_cle8123b8.pdf"
+- name: "France Diplomatie: el permiso internacional (en francés)"
+  url: "https://www.diplomatie.gouv.fr/fr/img/pdf/permis_international.pdf"
+related:
+- preparer/location-voiture
+- preparer/papiers-sur-soi
+- preparer/accident-route
+- preparer/moto-velo
+- preparer/s-installer
+"checked_on": "24 de diciembre de 2026"

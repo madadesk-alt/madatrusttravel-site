@@ -6,7 +6,7 @@ kicker: Preparar
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Ciento veintiséis guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
+intro: Ciento treinta y seis guías para resolver lo esencial antes de salir. Empiece por el visado y la salud, luego elija la época y ajuste su presupuesto. El resto se lee en el orden que prefiera.
 more: Leer la guía
 items:
 - name: Visado y trámites
@@ -18,6 +18,9 @@ items:
 - name: Salud y malaria
   page: preparer/sante
   text: 'Vacunas, malaria, agua, atención médica y seguro: qué prever.'
+- name: "Paludismo"
+  page: preparer/paludisme
+  text: "Dónde, cuándo, qué tratamiento preventivo y qué hacer si hay fiebre."
 - name: "Viajar con un tratamiento médico"
   page: preparer/traitement-medical
   text: "Receta con el principio activo, cantidad, insulina fresca pese al calor."
@@ -108,9 +111,18 @@ items:
 - name: "En familia"
   page: preparer/en-famille
   text: "Viajar con niños: itinerario, salud, documentos y actividades que les gustan."
+- name: "Viajar con su mascota"
+  page: preparer/voyager-avec-animal
+  text: "Microchip, rabia, permiso de importación y valoración para la vuelta."
+- name: "Viajar embarazada"
+  page: preparer/voyager-enceinte
+  text: "Paludismo, tratamiento compatible, mejor momento e itinerario adaptado."
 - name: "Luna de miel"
   page: preparer/voyage-de-noces
   text: "Las islas, las combinaciones de naturaleza y playa, la buena época y los errores que evitar."
+- name: "Casarse en Madagascar"
+  page: preparer/se-marier
+  text: "Certificado de capacidad, amonestaciones, boda civil malgache y transcripción."
 - name: "Viajar solo"
   page: preparer/voyager-seul
   text: "Desplazarse, compartir gastos, ser prudente y conocer gente viajando en solitario."
@@ -144,6 +156,12 @@ items:
 - name: ¿Qué región elegir?
   page: preparer/quelle-region
   text: 'Tierras Altas, oeste, este, norte e islas: lo que ofrece cada región y para quién.'
+- name: "¿Tsingy o Isalo?"
+  page: preparer/tsingy-ou-isalo
+  text: "Acceso, temporada, esfuerzo: cómo elegir entre los dos parques."
+- name: "¿Nosy Be o Sainte-Marie?"
+  page: preparer/nosy-be-ou-sainte-marie
+  text: "Ambiente, temporada, ballenas, acceso: cómo elegir entre las dos islas."
 - name: ¿Cuándo reservar?
   page: preparer/quand-reserver
   text: 'Vuelo, lodges, vuelos internos, chófer: con cuánta antelación según la época.'
@@ -159,6 +177,9 @@ items:
 - name: Alquilar un coche sin chófer
   page: preparer/location-voiture
   text: 'Permiso, agencias de alquiler, carreteras y seguridad: lo que hay que saber antes de conducir.'
+- name: "Permiso de conducir"
+  page: preparer/permis-de-conduire
+  text: "Turista o residente: qué permiso, permiso internacional, scooter en las islas."
 - name: Combinar con otra isla
   page: preparer/combiner-iles
   text: 'Reunión, Mauricio, Mayotte y las Comoras: las conexiones y los combinados que funcionan.'
@@ -204,6 +225,9 @@ items:
 - name: "Bañarse sin peligro"
   page: preparer/baignade
   text: "Lagunas seguras, tiburones de la costa este, erizos y bilharziosis."
+- name: "Las playas más bonitas"
+  page: preparer/plus-belles-plages
+  text: "Andilana, Nosy Iranja, isla de Nattes, Anakao: adónde ir y cuándo."
 - name: "Los bichos del viaje"
   page: preparer/petites-betes
   text: "Sanguijuelas, escorpiones, chinches y mosquitos: los buenos reflejos."
@@ -336,6 +360,12 @@ items:
 - name: "Teletrabajar"
   page: preparer/teletravail
   text: "Operadores, Starlink, cortes: dónde funciona el trabajo a distancia."
+- name: "Instalarse en Madagascar"
+  page: preparer/s-installer
+  text: "Visado transformable, tarjeta de residente, plazos y vida diaria."
+- name: "Comprar un terreno"
+  page: preparer/acheter-terrain
+  text: "Prohibición de compra, arrendamiento de 99 años y trampas a evitar."
 - name: "Curarse fuera de Tana"
   page: preparer/se-soigner
   text: "Atención médica, farmacias, botiquín y seguro lejos de la capital."

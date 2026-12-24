@@ -1,0 +1,62 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Reisen mit Haustier"
+title: "Mit Hund oder Katze nach Madagaskar reisen"
+description: "Hund oder Katze nach Madagaskar mitnehmen: Mikrochip, Tollwutimpfung, Einfuhrgenehmigung und vor allem der Titertest vor der Abreise für die Rückkehr."
+intro: "Den Hund oder die Katze nach Madagaskar mitzunehmen ist möglich, braucht aber Vorlauf. Sie müssen die madagassischen Einreisebedingungen erfüllen und vor allem die Rückkehr von Anfang an vorbereiten: Ohne Tollwut-Titertest vor der Abreise kann Ihr Tier monatelang festsitzen."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Kennzeichnung"
+  value: "Mikrochip"
+- label: "Impfung"
+  value: "Tollwut, gültig"
+- label: "Bei der Einreise"
+  value: "Gesundheitszeugnis und Einfuhrgenehmigung"
+- label: "Für die Rückkehr in die EU"
+  value: "Tollwut-Titertest, vor der Abreise"
+sections:
+- heading: "Mit einem Tier nach Madagaskar einreisen"
+  paragraphs:
+  - "Für Hund oder Katze verlangt Madagaskar einen Mikrochip, eine Tollwutimpfung, ein aktuelles tierärztliches Gesundheitszeugnis und eine Einfuhrgenehmigung der madagassischen Veterinärbehörde. Ohne diese Genehmigung droht dem Tier bei der Ankunft Quarantäne."
+  - "Anforderungen und Fristen können sich ändern. Fragen Sie vor der Buchung bei der Botschaft Madagaskars in Ihrem Land oder bei der Veterinärdirektion in Antananarivo nach der aktuellen Liste."
+- heading: "Die Rückkehr von Anfang an vorbereiten"
+  paragraphs:
+  - "Madagaskar ist nicht tollwutfrei. Für die Rückkehr in die Europäische Union braucht Ihr Tier einen Tollwut-Antikörpertiter von mindestens 0,5 IE/ml. Die Blutprobe wird frühestens 30 Tage nach der Impfung in einem von der EU zugelassenen Labor untersucht."
+  - "Achten Sie auf die Dreimonatsfrist: Ein in Madagaskar gemachter Titertest bedeutet drei Monate Warten nach der Blutentnahme, bevor Sie zurückreisen können. Vor der Abreise in der EU gemacht, entfällt diese Frist bei der Rückkehr, solange die Auffrischungen eingehalten werden. Gehen Sie mindestens drei Monate vor der Abreise zum Tierarzt."
+  bullets:
+  - "Mikrochip und EU-Heimtierausweis"
+  - "Gültige Tollwutimpfung"
+  - "Tollwut-Titertest vor der Abreise"
+  - "Madagassische Einfuhrgenehmigung und Gesundheitszeugnis"
+- heading: "Vor Ort"
+  paragraphs:
+  - "Hitze, lange Fahrten und Hotels, die keine Tiere aufnehmen, erschweren eine Rundreise. Halten Sie den Hund an der Leine: Es gibt viele Straßenhunde, und Tollwut kommt vor. Suchen Sie sich einen Tierarzt in der Stadt, bevor Sie ihn brauchen."
+  - "Für einen Urlaub von zwei oder drei Wochen lassen viele Reisende ihr Tier betreuen. Mit Tier zu reisen lohnt sich vor allem bei einem längeren Umzug."
+tips:
+- kind: bonplan
+  text: "Machen Sie den Titertest zusammen mit der Auffrischungsimpfung, drei Monate vor der Abreise. Das Ergebnis bleibt gültig, solange die Auffrischungen rechtzeitig erfolgen."
+- kind: avoid
+  text: "Ohne Titertest abzureisen und ihn vor Ort machen zu wollen. Bei der Rückkehr müssten Sie drei Monate nach der Blutentnahme warten."
+faq:
+- q: "Kann ich meinen Hund nach Madagaskar mitnehmen?"
+  a: "Ja, mit Mikrochip, Tollwutimpfung, Gesundheitszeugnis und madagassischer Einfuhrgenehmigung. Prüfen Sie die aktuelle Liste bei der Botschaft."
+- q: "Was braucht man, um einen Hund aus Madagaskar in die EU zurückzubringen?"
+  a: "Mikrochip, Tollwutimpfung, einen Titer von mindestens 0,5 IE/ml aus einem EU-zugelassenen Labor und ein Gesundheitszeugnis. Machen Sie den Titertest vor der Abreise."
+- q: "Warum den Titertest vor der Abreise machen?"
+  a: "In der EU vor der Abreise gemacht, entfällt die Dreimonatsfrist, die gilt, wenn der Test in einem Land mit Tollwut erfolgt."
+sources:
+- name: "Service-public.fr: einen Hund oder eine Katze aus dem Ausland mitbringen (französisch)"
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F35788"
+- name: "Französischer Zoll: Reisen mit Hund, Katze oder Frettchen (französisch)"
+  url: "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-un-chien-chat-ou-furet"
+related:
+- preparer/rage-animaux
+- preparer/rapporter-douane
+- preparer/hotels
+- preparer/s-installer
+"checked_on": "24. Dezember 2026"

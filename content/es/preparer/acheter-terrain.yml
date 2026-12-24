@@ -1,0 +1,61 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Comprar un terreno"
+title: "¿Puede un extranjero comprar un terreno en Madagascar?"
+description: "La ley malgache prohíbe a los extranjeros comprar terrenos, pero permite el arrendamiento enfitéutico de hasta 99 años. Qué significa y qué trampas evitar."
+intro: "Muchos viajeros se enamoran de un trozo de playa o de una colina y se preguntan si pueden comprarlo. La respuesta es no, no en plena propiedad: la ley malgache reserva la propiedad de la tierra a los malgaches. Existe, en cambio, una solución a largo plazo, el arrendamiento enfitéutico."
+"facts_title": "Lo esencial"
+facts:
+- label: "Comprar terreno"
+  value: "Prohibido a los extranjeros"
+- label: "La alternativa"
+  value: "Arrendamiento enfitéutico"
+- label: "Duración máxima"
+  value: "99 años, renovable"
+- label: "Imprescindible"
+  value: "Notario y comprobación del título"
+sections:
+- heading: "Qué dice la ley"
+  paragraphs:
+  - "La ley de inversiones del 27 de julio de 2023, que sustituyó a la de 2008, mantiene la prohibición de que los extranjeros adquieran propiedades de tierra. Autoriza, en cambio, el arrendamiento enfitéutico de hasta 99 años."
+  - "Un arrendamiento enfitéutico no es una venta. Es un alquiler de muy larga duración que da amplios derechos sobre el terreno, como construir en él, pero la tierra sigue siendo del propietario malgache o del Estado. Los detalles, como la duración mínima o qué pasa al final, se negocian en el contrato."
+- heading: "Los montajes arriesgados"
+  paragraphs:
+  - "Como no pueden comprar, algunos extranjeros hacen comprar el terreno a nombre de un cónyuge, un amigo o un empleado malgache. Jurídicamente, el terreno pertenece entonces a esa persona. En caso de separación, fallecimiento o desacuerdo, puede perderlo todo, construcción incluida."
+  - "Otra trampa frecuente: el mismo terreno vendido o alquilado a varias personas, o un terreno sin título claro. Antes de pagar un solo ariary, haga comprobar su situación en el servicio de Dominios y Topografía."
+  bullets:
+  - "Comprobar el título de propiedad y el nombre del dueño"
+  - "Pasar por un notario, no solo por un intermediario"
+  - "Hacer amojonar el terreno por un topógrafo"
+  - "No pagar nunca en efectivo sin escritura firmada"
+- heading: "Antes de lanzarse"
+  paragraphs:
+  - "Esta guía da referencias generales, no asesoramiento jurídico. Para un proyecto real, consulte a un notario o abogado en Madagascar que conozca los textos vigentes y la práctica local. Las normas pueden ser distintas para una sociedad de derecho malgache que realiza una inversión."
+tips:
+- kind: bonplan
+  text: "Empiece alquilando unos meses en la región que le gusta. Verá la temporada de lluvias, el acceso y los vecinos antes de comprometerse para décadas."
+- kind: avoid
+  text: "Hacer comprar el terreno a nombre de una persona malgache de confianza. La ley la considera única propietaria."
+faq:
+- q: "¿Puede un extranjero comprar un terreno en Madagascar?"
+  a: "No. La ley prohíbe a los extranjeros adquirir tierras. Pueden firmar un arrendamiento enfitéutico de hasta 99 años."
+- q: "¿Qué es un arrendamiento enfitéutico?"
+  a: "Un alquiler de muy larga duración que da amplios derechos sobre el terreno, sin llegar a ser propietario."
+- q: "¿Cómo evitar estafas con terrenos?"
+  a: "Compruebe el título en el servicio de Dominios, pase por un notario, haga amojonar el terreno y no pague nunca sin escritura firmada."
+sources:
+- name: "La Base Lextenso: Madagascar, la ley de inversiones de 2023 (en francés)"
+  url: "https://www.labase-lextenso.fr/l-essentiel-droits-africains-des-affaires/2024-n2/madagascar-la-promotion-des-investissements-nationaux-et-etrangers-par-la-loi-sur-les-investissements-DAA202b7"
+- name: "UNEP LEAP: ley n.º 2007-036 sobre inversiones en Madagascar (en francés)"
+  url: "https://leap.unep.org/en/countries/mg/national-legislation/loi-ndeg-2007-036-du-14-janvier-2008-sur-les-investissements"
+related:
+- preparer/s-installer
+- preparer/arnaques
+- preparer/teletravail
+- preparer/argent
+"checked_on": "24 de diciembre de 2026"

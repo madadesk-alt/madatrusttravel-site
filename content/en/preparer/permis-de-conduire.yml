@@ -1,0 +1,61 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Driving licence"
+title: "Driving licence in Madagascar: tourist or resident"
+description: "Driving in Madagascar with a foreign licence: what is enough for a short stay, the international permit, and what changes if you move there."
+intro: "Driving yourself in Madagascar is still rare among travellers: most hire a car with a driver. If you want to take the wheel, or rent a scooter on an island, you need to know which licence to bring. The answer depends mainly on how long you stay and whether you are a tourist or a resident."
+"facts_title": "Key facts"
+facts:
+- label: "Short stay"
+  value: "National licence, often accepted"
+- label: "Recommended"
+  value: "An International Driving Permit as well"
+- label: "Resident"
+  value: "A local licence eventually"
+- label: "Always carry"
+  value: "Licence, vehicle papers, insurance"
+sections:
+- heading: "For a tourist stay"
+  paragraphs:
+  - "Outside the European Economic Area, France Diplomatie says you can generally drive temporarily with a French licence, for three months to a year depending on the country. For Madagascar, its travel advice page explains what applies: read it before you leave."
+  - "The International Driving Permit is an official translation of your national licence, which it always accompanies. Many rental companies ask for it, and it makes police checks, which are frequent on the roads, easier. Apply for it in your home country several weeks before departure."
+- heading: "If you move there"
+  paragraphs:
+  - "An International Driving Permit is not valid in the country where you live, and it never lasts more than three years. Once you are resident in Madagascar, you will eventually need a local licence from the Malagasy authorities. Procedures and required documents change: ask the Malagasy administration as soon as you settle."
+  - "Before moving, French drivers should also request a restricted information statement (relevé d'informations restreint) from their prefecture or online. This document proves your driving entitlement and may be required for a conversion."
+- heading: "Scooters, quads and tuk-tuks on the islands"
+  paragraphs:
+  - "In Nosy Be or Sainte-Marie, scooters and quads are easy to rent. Keep your licence on you, wear a helmet, and check that the rental includes insurance. After an accident without insurance, costs and complications can quickly exceed the rental price."
+  bullets:
+  - "National licence and International Driving Permit"
+  - "Registration, insurance and rental contract"
+  - "A helmet for the scooter, even for a short ride"
+tips:
+- kind: bonplan
+  text: "Photograph both sides of your licence along with the international permit. At a check, if the original is at the hotel, the photo often helps sort things out."
+- kind: avoid
+  text: "Driving at night outside towns. Unlit carts, pedestrians and zebu on the road make night driving dangerous."
+faq:
+- q: "Is a foreign licence valid in Madagascar?"
+  a: "For a tourist stay, a national licence is generally accepted for a limited period. An International Driving Permit as well is recommended and often required by rental companies."
+- q: "Do I need an International Driving Permit in Madagascar?"
+  a: "It is strongly advised. It translates your licence, makes police checks easier, and many rental companies require it."
+- q: "What if I move to Madagascar?"
+  a: "An International Driving Permit is not valid in the country where you live. You will need a local licence from the Malagasy authorities."
+sources:
+- name: "France Diplomatie: which licence to drive abroad? (in French)"
+  url: "https://www.diplomatie.gouv.fr/IMG/pdf/el_permis_cle8123b8.pdf"
+- name: "France Diplomatie: the International Driving Permit (in French)"
+  url: "https://www.diplomatie.gouv.fr/fr/img/pdf/permis_international.pdf"
+related:
+- preparer/location-voiture
+- preparer/papiers-sur-soi
+- preparer/accident-route
+- preparer/moto-velo
+- preparer/s-installer
+"checked_on": "24 December 2026"
