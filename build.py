@@ -7,8 +7,10 @@ Une page content/fr/destinations/nosy-be.yml devient /fr/destinations/nosy-be/.
 Le champ `template` de chaque page choisit le modèle dans templates/.
 """
 from pathlib import Path
+import re
 import shutil
 import hashlib
+import subprocess
 
 import yaml
 import sys as _sys
@@ -31,6 +33,50 @@ def page_url(rel: Path) -> str:
     if parts[-1] == "index":
         parts = parts[:-1]
     return "/" + "/".join(parts) + "/"
+
+
+def git(*args: str) -> str:
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True,
+                          encoding="utf-8", timeout=300, check=True).stdout
+
+
+def git_dates() -> dict[str, str]:
+    """{chemin: AAAA-MM-JJ} : date du dernier commit qui a modifié chaque page de content/.
+
+    GitHub ne récupère que le dernier commit : on complète d'abord l'historique,
+    sinon toutes les pages auraient la date du jour. En cas d'échec : dictionnaire vide.
+    """
+    try:
+        if git("rev-parse", "--is-shallow-repository").strip() == "true":
+            git("fetch", "--quiet", "--unshallow", "--filter=blob:none", "origin")
+        if git("rev-parse", "--is-shallow-repository").strip() == "true":
+            raise RuntimeError("historique incomplet")
+        log = git("-c", "core.quotePath=false", "log", "--no-renames", "--name-only",
+                  "--format=@%cs", "--", "content")
+    except Exception as e:  # ne bloque jamais la publication
+        print("Dates git indisponibles, date de revue utilisée :", e)
+        return {}
+    dates: dict[str, str] = {}
+    day = ""
+    for line in log.splitlines():
+        if line.startswith("@"):
+            day = line[1:]
+        elif line:
+            dates.setdefault(line, day)  # du plus récent au plus ancien
+    return dates
+
+
+def split_title(page: dict) -> None:
+    """Prépare le H1 à partir du titre : « Nosy Be : que voir... » -> nom en grand + précision."""
+    name = str(page.get("name", ""))
+    title = re.sub(r"\s*[|\-–]\s*MadaTrust( Travel)?\s*$", "", str(page.get("title") or name))
+    m = re.match(r"(.+?)(\s*:\s+|：)(.+)$", title)
+    if m:
+        page["h1_main"], page["h1_sep"], page["h1_sub"] = m.groups()
+    else:
+        page["h1_main"], page["h1_sep"], page["h1_sub"] = title, "", ""
+        if page.get("template") == "destination" and title != name:
+            page["h1_sep"], page["h1_sub"] = " : ", title
 
 
 def main() -> None:
@@ -61,12 +107,16 @@ def main() -> None:
 
     # Inventaire des pages : clé = chemin sans la langue (ex. destinations/nosy-be)
     pages: dict[str, dict[str, dict]] = {}
+    dates = git_dates()
+    reviewed = str(config["content_updated"])
     for code in codes:
         base = ROOT / "content" / code
         for path in sorted(base.rglob("*.yml")):
             key = path.relative_to(base).with_suffix("").as_posix()
             data = load_yaml(path)
             data["url"] = page_url(path.relative_to(ROOT / "content"))
+            data["lastmod"] = dates.get(path.relative_to(ROOT).as_posix(), reviewed)
+            split_title(data)
             pages.setdefault(key, {})[code] = data
 
     def link(code: str, key: str):
@@ -109,25 +159,12 @@ def main() -> None:
     def asset(name):
         return "/static/%s?v=%s" % (name, hashlib.md5((ROOT / "static" / name).read_bytes()).hexdigest()[:8])
     env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos, data=data, asset=asset)
-
-    # Date de dernière modification : comparée à la version en ligne (dossier old/,
-    # récupéré par la publication automatique). Page identique : on garde sa date.
-    import re as _re
-    from datetime import date as _date
-    old_dir = ROOT / "old"
-    today = _date.today().isoformat()
-    old_dates = {}
-    if (old_dir / "sitemap.xml").exists():
-        for loc, lm in _re.findall(r"<loc>https?://[^/<]+(/[^<]*)</loc>\s*<lastmod>([^<]+)</lastmod>", (old_dir / "sitemap.xml").read_text(encoding="utf-8")):
-            old_dates[loc] = lm
-
-    def lastmod_for(url, html):
-        old = old_dir / url.strip("/") / "index.html"
-        if not old_dir.exists():
-            return str(config.get("content_updated", today))
-        if old.exists() and old.read_text(encoding="utf-8") == html:
-            return old_dates.get(url, str(config.get("content_updated", today)))
-        return today
+    # Nombre de destinations, affiché dans llms.txt et sur la page racine
+    n_destinations = sum(1 for v in pages.values() if v.get(codes[0], {}).get("template") == "destination")
+    env.globals["n_destinations"] = n_destinations
+    llms = OUT / "llms.txt"
+    if llms.exists():
+        llms.write_text(llms.read_text(encoding="utf-8").replace("{{destinations}}", str(n_destinations)), encoding="utf-8")
 
     sitemap = []
     for key, versions in pages.items():
@@ -146,7 +183,7 @@ def main() -> None:
                 html2md.convert(html, config["site_url"].rstrip("/"), page["url"], page.get("title", ""), page.get("description", "")),
                 encoding="utf-8")
             if not page.get("noindex"):
-                sitemap.append((page["url"], alternates, lastmod_for(page["url"], html)))
+                sitemap.append((page["url"], alternates, page["lastmod"]))
 
     # Page racine : envoie le visiteur vers sa langue (français par défaut)
     root_pages = {c: pages["index"][c] for c in codes if c in pages.get("index", {})}
@@ -191,7 +228,7 @@ def main() -> None:
             )
         lines.append("  </url>")
     lines.append(f"  <url><loc>{site}/</loc>")
-    lines.append(f"    <lastmod>{lastmod_for('/', root_html)}</lastmod>")
+    lines.append(f"    <lastmod>{max(p['lastmod'] for p in root_pages.values())}</lastmod>")
     lines.append("  </url>")
     lines.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
