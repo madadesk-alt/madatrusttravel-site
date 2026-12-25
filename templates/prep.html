@@ -1,5 +1,10 @@
 {% extends "base.html" %}
 {% block content %}
+{% set pc = data['prep_cats'] %}
+{% set lab = pc['labels'][lang] %}
+{% set groups = {} %}
+{% for c in page['items'] %}{% set k = c.page.split('/')[1] %}{% set cat = pc['map'].get(k, 'quotidien') %}{% set _ = groups.setdefault(cat, []).append({'name': c.name, 'text': c.text, 'page': c.page}) %}{% if k in pc['start'] %}{% set _ = groups.setdefault('start', []).append({'name': c.name, 'text': c.text, 'page': c.page}) %}{% endif %}{% endfor %}
+{% for sec in ['nature', 'culture'] %}{% for pk in pages|sort %}{% if pk.startswith(sec ~ '/') and lang in pages[pk] and pages[pk][lang].get('template') == 'article' %}{% set p = pages[pk][lang] %}{% set _ = groups.setdefault(sec, []).append({'name': p.name, 'text': p.description, 'page': pk}) %}{% endif %}{% endfor %}{% endfor %}
 <section class="wrap pt-s">
 <nav class="crumbs" aria-label="{{ t.breadcrumb }}">
 {% for c in page.breadcrumb %}{% if c.page and link(lang, c.page) %}<a href="{{ link(lang, c.page) }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %} {{ '‹' if lang == 'ar' else '›' }} {% endfor %}<span aria-current="page">{{ page.name }}</span>
@@ -10,13 +15,26 @@
 <p class="lead">{{ page.intro }}</p>
 </div>
 </section>
-<section class="wrap section">
+<nav class="pills-bar" aria-label="{{ pc['aria'][lang] }}">
+<div class="wrap pills" data-default="{{ pc['default'] }}">
+<a class="pill" href="#tous" data-cat="all">{{ lab['all'] }} <span>{{ page['items']|length + (groups.get('nature', [])|length) + (groups.get('culture', [])|length) }}</span></a>
+{% for cat in pc['order'] %}{% if groups.get(cat) %}<a class="pill" href="#{{ cat }}" data-cat="{{ cat }}">{{ lab[cat] }} <span>{{ groups[cat]|length }}</span></a>
+{% endif %}{% endfor %}
+</div>
+</nav>
+<section class="wrap prep-groups">
+{% for cat in pc['order'] %}{% if groups.get(cat) %}
+<div class="prep-group" id="{{ cat }}" data-cat="{{ cat }}">
+<h2 class="prep-h2">{{ lab[cat] }}</h2>
 <div class="cards">
-{% for c in page['items'] %}
+{% for c in groups[cat] %}
 <a class="card" href="{{ link(lang, c.page) }}">
 <div class="card-body"><span class="card-title">{{ c.name }}</span><span>{{ c.text }}</span><span class="card-more">{{ page.more }} {{ '←' if lang == 'ar' else '→' }}</span></div>
 </a>
 {% endfor %}
 </div>
+</div>
+{% endif %}{% endfor %}
 </section>
+<script src="{{ asset('prep-filter.js') }}" defer></script>
 {% endblock %}

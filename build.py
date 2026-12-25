@@ -108,7 +108,7 @@ def main() -> None:
     # un nouveau numéro à chaque modification force le rechargement.
     def asset(name):
         return "/static/%s?v=%s" % (name, hashlib.md5((ROOT / "static" / name).read_bytes()).hexdigest()[:8])
-    env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos, data=data, asset=asset)
+    env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos, data=data, asset=asset, pages=pages)
 
     # Date de dernière modification : comparée à la version en ligne (dossier old/,
     # récupéré par la publication automatique). Page identique : on garde sa date.

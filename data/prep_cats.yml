@@ -1,0 +1,318 @@
+order:
+- start
+- formalites
+- sante
+- quand
+- argent
+- itineraire
+- transports
+- dormir
+- activites
+- quotidien
+- profil
+- nature
+- culture
+default: start
+start:
+- visa
+- sante
+- meilleure-saison
+- budget
+- argent
+- transports
+- securite
+- valise
+map:
+  visa: formalites
+  visa-2027: formalites
+  papiers-sur-soi: formalites
+  passeport-perdu: formalites
+  assurance-voyage: formalites
+  permis-de-conduire: formalites
+  rapporter-douane: formalites
+  drone: formalites
+  drogue-loi: formalites
+  voyager-avec-animal: formalites
+  aeroport-ivato: formalites
+  bagages-perdus: formalites
+  courrier-colis: formalites
+  sante: sante
+  paludisme: sante
+  traitement-medical: sante
+  fievre-au-retour: sante
+  soleil-chaleur: sante
+  peste-dengue-rougeole: sante
+  rage-animaux: sante
+  petites-betes: sante
+  se-soigner: sante
+  baignade: sante
+  securite: sante
+  arnaques: sante
+  accident-route: sante
+  telephone-vole: sante
+  eau-nourriture: sante
+  imprevus: sante
+  voyager-en-tant-que-femme: sante
+  meilleure-saison: quand
+  saisons-regions: quand
+  decembre-janvier: quand
+  fevrier-mars: quand
+  avril-mai: quand
+  juillet-aout: quand
+  septembre-novembre: quand
+  jours-feries: quand
+  cyclone: quand
+  routes-saison-des-pluies: quand
+  budget: argent
+  argent: argent
+  carte-bancaire: argent
+  argent-urgence: argent
+  mobile-money: argent
+  ariary-franc-malgache: argent
+  pourboires-marchandage: argent
+  payer-agence: argent
+  quand-reserver: argent
+  combien-de-jours: itineraire
+  quelle-region: itineraire
+  incontournables: itineraire
+  tsingy-ou-isalo: itineraire
+  nosy-be-ou-sainte-marie: itineraire
+  madagascar-ou-maurice: itineraire
+  combiner-iles: itineraire
+  plus-belles-plages: itineraire
+  temps-de-trajet: itineraire
+  rn7: itineraire
+  excursions-depuis-tana: itineraire
+  sites-unesco: itineraire
+  parcs-nationaux-tarifs: itineraire
+  chauffeur-guide: itineraire
+  derniere-nuit-tana: itineraire
+  transports: transports
+  vols-par-pays: transports
+  vols-decalage-horaire: transports
+  vols-interieurs: transports
+  taxi-brousse: transports
+  train-fce: transports
+  location-voiture: transports
+  location-vehicules: transports
+  location-bateau-avion: transports
+  bateaux-traversees: transports
+  se-deplacer-tana: transports
+  pousse-pousse-tuk-tuk: transports
+  moto-velo: transports
+  hotels: dormir
+  ou-dormir-tana: dormir
+  chez-l-habitant: dormir
+  invite-repas: dormir
+  tourisme-communautaire: dormir
+  gargotes: dormir
+  en-cas-de-rue: dormir
+  boissons: dormir
+  rhum-arrange: dormir
+  vegetarien-allergies: dormir
+  cours-de-cuisine: dormir
+  cacao-cafe: dormir
+  toilettes: dormir
+  plongee-snorkeling: activites
+  requins-baleines: activites
+  baleines-hors-sainte-marie: activites
+  kitesurf-surf: activites
+  croisiere-voilier: activites
+  voile: activites
+  trekking: activites
+  peche-sportive: activites
+  peche-au-gros: activites
+  birdwatching: activites
+  oiseaux-a-voir: activites
+  oiseaux-d-eau: activites
+  mangroves-dauphins: activites
+  insectes: activites
+  grenouilles: activites
+  reserves-privees: activites
+  lemuriens-apprivoises: activites
+  balades-de-nuit: activites
+  photographier: activites
+  valise: quotidien
+  linge: quotidien
+  s-habiller: quotidien
+  electricite: quotidien
+  telephone-internet: quotidien
+  applis-cartes: quotidien
+  mots-malgaches: quotidien
+  langues: quotidien
+  souvenirs: quotidien
+  marches: quotidien
+  vanille: quotidien
+  pierres-precieuses: quotidien
+  en-famille: profil
+  voyager-enceinte: profil
+  voyage-de-noces: profil
+  se-marier: profil
+  voyager-seul: profil
+  seniors-mobilite-reduite: profil
+  voyageurs-lgbt: profil
+  teletravail: profil
+  s-installer: profil
+  acheter-terrain: profil
+  donner-aux-enfants: profil
+  pauvrete: profil
+  protection-enfants: profil
+  moins-de-dechets: profil
+  deforestation: profil
+  volontariat: profil
+labels:
+  fr:
+    all: Tous
+    start: Pour commencer
+    formalites: Formalités et papiers
+    sante: Santé et sécurité
+    quand: Quand partir
+    argent: Budget et argent
+    itineraire: Construire son itinéraire
+    transports: Transports
+    dormir: Dormir et manger
+    activites: Activités
+    quotidien: Sur place au quotidien
+    profil: Profils et voyage responsable
+    nature: Nature
+    culture: Culture
+  en:
+    all: All
+    start: Start here
+    formalites: Paperwork and entry
+    sante: Health and safety
+    quand: When to go
+    argent: Budget and money
+    itineraire: Planning your route
+    transports: Getting around
+    dormir: Sleeping and eating
+    activites: Activities
+    quotidien: Daily life on the ground
+    profil: Travellers and responsible travel
+    nature: Nature
+    culture: Culture
+  es:
+    all: Todos
+    start: Para empezar
+    formalites: Trámites y documentos
+    sante: Salud y seguridad
+    quand: Cuándo ir
+    argent: Presupuesto y dinero
+    itineraire: Armar el itinerario
+    transports: Transporte
+    dormir: Dormir y comer
+    activites: Actividades
+    quotidien: El día a día
+    profil: Perfiles y viaje responsable
+    nature: Naturaleza
+    culture: Cultura
+  it:
+    all: Tutti
+    start: Per iniziare
+    formalites: Documenti e formalità
+    sante: Salute e sicurezza
+    quand: Quando partire
+    argent: Budget e denaro
+    itineraire: Costruire l'itinerario
+    transports: Trasporti
+    dormir: Dormire e mangiare
+    activites: Attività
+    quotidien: Vita quotidiana
+    profil: Profili e viaggio responsabile
+    nature: Natura
+    culture: Cultura
+  de:
+    all: Alle
+    start: Zum Einstieg
+    formalites: Einreise und Papiere
+    sante: Gesundheit und Sicherheit
+    quand: Reisezeit
+    argent: Budget und Geld
+    itineraire: Route planen
+    transports: Unterwegs
+    dormir: Schlafen und Essen
+    activites: Aktivitäten
+    quotidien: Alltag vor Ort
+    profil: Reisende und verantwortungsvoll reisen
+    nature: Natur
+    culture: Kultur
+  ja:
+    all: すべて
+    start: まずはここから
+    formalites: 入国と書類
+    sante: 健康と安全
+    quand: 旅の時期
+    argent: 予算とお金
+    itineraire: ルートを考える
+    transports: 交通
+    dormir: 宿と食事
+    activites: アクティビティ
+    quotidien: 現地での暮らし
+    profil: 旅のスタイルと責任ある旅
+    nature: 自然
+    culture: 文化
+  zh:
+    all: 全部
+    start: 从这里开始
+    formalites: 入境与证件
+    sante: 健康与安全
+    quand: 何时去
+    argent: 预算与钱
+    itineraire: 规划路线
+    transports: 交通
+    dormir: 住宿与餐饮
+    activites: 活动
+    quotidien: 当地日常
+    profil: 旅行者与负责任旅行
+    nature: 自然
+    culture: 文化
+  ru:
+    all: Все
+    start: С чего начать
+    formalites: Документы и въезд
+    sante: Здоровье и безопасность
+    quand: Когда ехать
+    argent: Бюджет и деньги
+    itineraire: Маршрут
+    transports: Транспорт
+    dormir: Жильё и еда
+    activites: Активный отдых
+    quotidien: Повседневные мелочи
+    profil: Путешественникам и ответственный туризм
+    nature: Природа
+    culture: Культура
+  ar:
+    all: الكل
+    start: للبدء
+    formalites: الوثائق والدخول
+    sante: الصحة والسلامة
+    quand: متى تسافر
+    argent: الميزانية والمال
+    itineraire: رسم المسار
+    transports: التنقل
+    dormir: المبيت والطعام
+    activites: الأنشطة
+    quotidien: الحياة اليومية
+    profil: المسافرون والسفر المسؤول
+    nature: الطبيعة
+    culture: الثقافة
+aria:
+  fr: Catégories de guides
+  en: Guide categories
+  es: Categorías de guías
+  it: Categorie di guide
+  de: Kategorien
+  ja: ガイドのカテゴリー
+  zh: 指南分类
+  ru: Категории гидов
+  ar: فئات الأدلة
+unit:
+  fr: guides
+  en: guides
+  es: guías
+  it: guide
+  de: Ratgeber
+  ja: 件
+  zh: 篇
+  ru: гидов
+  ar: دليلًا
