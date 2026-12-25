@@ -1,0 +1,69 @@
+template: destination
+name: "Sahamalaza"
+title: "Sahamalaza: il parco del lemure dagli occhi azzurri, a nord-ovest"
+description: "La penisola di Sahamalaza, a sud di Nosy Be: foresta secca di Ankarafa, lemure dagli occhi azzurri, mangrovie e riserva della biosfera Unesco. Accesso e consigli."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinazioni"
+  page: destinations
+- name: "Il Nord-Ovest"
+"verified_on": "[DATA]"
+"verified_by": "[NOME / AGENZIA]"
+"quote_title": "Sahamalaza al miglior prezzo"
+verdict: "Sulla costa nord-ovest, tra Ambanja e Analalava, la penisola di Sahamalaza protegge le ultime popolazioni del lemure dagli occhi azzurri, uno dei primati più minacciati dell'isola. Il parco unisce foresta secca, mangrovie, barriere coralline e praterie marine, e con le isole Radama forma una riserva della biosfera Unesco. È una meta per naturalisti pazienti: poche strutture, molta calma."
+likes:
+- "Lo sguardo azzurro del lemure flavifrons, che si vede solo qui"
+- "Una foresta e una baia senza folla"
+dislikes:
+- "Un accesso lungo e un alloggio molto semplice"
+- "Una foresta secca frammentata, dove si cammina con la guida"
+sights:
+- name: "La foresta di Ankarafa"
+  must: true
+  text: "Il circuito principale, per il lemure dagli occhi azzurri e il lepilemure di Sahamalaza."
+- name: "La baia e le mangrovie"
+  text: "Otto specie di mangrovie, uccelli e piroghe da pesca."
+- name: "Le isole Radama"
+  text: "La parte marina del parco, al largo, da raggiungere in barca."
+- name: "I luoghi sacri"
+  text: "Quattordici luoghi di culto, da rispettare con la guida."
+tips:
+- kind: bonplan
+  text: "Entrate in foresta presto la mattina o a fine pomeriggio: i lemuri sono attivi e il caldo della foresta secca è più sopportabile."
+- kind: avoid
+  text: "Arrivare senza prenotazione né contatto locale. Gli alloggi sono rari e molto semplici: organizzate la logistica in anticipo con un'agenzia o con il parco."
+"getting_there":
+- how: "Da Nosy Be"
+  text: "in barca verso sud, circa 100 km di navigazione, spesso nell'ambito di una crociera."
+- how: "Via terra"
+  text: "per la pista verso Analalava, più rudimentale, con un mezzo e un autista esperti."
+facts:
+- label: "Quanto tempo"
+  value: "Due o tre notti"
+- label: "Periodo migliore"
+  value: "Da aprile a novembre, stagione secca"
+- label: "Status"
+  value: "Parco nazionale, riserva della biosfera Unesco"
+- label: "Specie simbolo"
+  value: "Il lemure dagli occhi azzurri"
+related:
+- destinations/archipel-des-radama
+- destinations/nosy-be
+- destinations/ambanja
+- nature/lemuriens
+- preparer/croisiere-voilier
+- preparer/mangroves-dauphins
+faq:
+- q: "Dove vedere il lemure dagli occhi azzurri?"
+  a: "Nella foresta di Ankarafa, nel parco nazionale di Sahamalaza, sulla costa nord-ovest. Lì vivono le sue ultime popolazioni selvatiche."
+- q: "Come arrivare a Sahamalaza?"
+  a: "Di solito in barca da Nosy Be, oppure per la pista via Analalava. Entrambe le soluzioni vanno organizzate in anticipo."
+- q: "Sahamalaza e le isole Radama sono lo stesso parco?"
+  a: "Sì. Il parco nazionale Sahamalaza-Isole Radama riunisce la penisola e l'arcipelago, con una parte terrestre e una marina."
+sources:
+- name: "Madagascar National Parks: Sahamalaza-Isole Radama"
+  url: "https://parcs-madagascar.com/en/parc/sahamalaza-iles-radama-2/"
+- name: "AEECL: parco nazionale Sahamalaza-Isole Radama"
+  url: "https://aeecl.org/index.php/sahamalaza-iles-radama-national-park/"

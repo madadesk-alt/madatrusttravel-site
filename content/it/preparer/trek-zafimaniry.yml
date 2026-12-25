@@ -1,0 +1,64 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Trekking nel paese zafimaniry"
+title: "Trekking nel paese zafimaniry: villaggi, giorni e consigli"
+description: "Camminare nel paese zafimaniry da Antoetra, vicino ad Ambositra: Ifasina, Sakaivo, Faliarivo, quanti giorni prevedere, guida locale, notti nei villaggi e stagione."
+intro: "A sud-est di Ambositra, un centinaio di villaggi zafimaniry è sparso sulle colline. Molti si raggiungono solo a piedi, ed è proprio questo il bello del trekking. Si cammina tra risaie a terrazze e lembi di foresta, e si dorme in case di legno montate senza un solo chiodo. L'arte degli intagliatori zafimaniry è nel patrimonio immateriale dell'Unesco."
+"facts_title": "L'essenziale"
+facts:
+- label: "Partenza"
+  value: "Antoetra, a circa 40 km da Ambositra"
+- label: "Durata"
+  value: "Dal giro di un giorno al trekking di una settimana"
+- label: "Stagione"
+  value: "Da aprile a novembre, la stagione secca"
+- label: "Indispensabile"
+  value: "Una guida locale, presa ad Antoetra o ad Ambositra"
+sections:
+- heading: "Chi sono gli Zafimaniry"
+  paragraphs:
+  - "Circa 25 000 Zafimaniry vivono in un centinaio di villaggi e frazioni, sulle alture a est della RN7. Vivono di riso, di foresta e di legno, che lavorano come nessun altro sull'isola."
+  - "Le case si costruiscono con assi e pali incastrati, senza chiodi né cardini, e si smontano se la famiglia cambia villaggio. Porte, imposte e finestre portano motivi geometrici intagliati. Lungo i sentieri si incontrano anche stele e tombe. L'intaglio che vedrete nelle botteghe di Ambositra viene da qui."
+- heading: "Antoetra, il punto di partenza"
+  paragraphs:
+  - "Da Ambositra si prende la RN7 verso sud e la si lascia a Ivato per una pista di circa 26 km fino ad Antoetra. Serve un 4x4, e il tragitto è più o meno veloce a seconda dello stato della pista. Antoetra è considerata la capitale zafimaniry ed è il villaggio più visitato."
+  - "Con mezza giornata soltanto, Antoetra si visita da sola. Ma i villaggi più belli sono più lontano, sulle creste, e bisogna camminare per vederli."
+- heading: "I villaggi da raggiungere a piedi"
+  paragraphs:
+  - "Ifasina è la meta classica: circa due ore di cammino da Antoetra su un sentiero facile. Il villaggio sta in una conca tra due catene di colline e le sue case intagliate ne fanno una specie di museo all'aperto. Sakaivo, più lontano e più in alto, si raggiunge in mezza giornata di cammino, con qualche centinaio di metri di salita."
+  - "In tre giorni o più, le guide collegano Sakaivo a Faliarivo e Ankidodo, villaggi più isolati. Le tappe durano da tre a sei ore, su sentieri che salgono e scendono di continuo, con guadi."
+- heading: "Dormire al villaggio"
+  paragraphs:
+  - "Su un trekking di più giorni si dorme presso una famiglia, in una casa tradizionale, o in tenda. Il comfort è minimo: una stuoia, a volte un materasso, niente elettricità, acqua della sorgente. Si condivide il riso della famiglia. La guida si occupa dell'accoglienza e delle presentazioni."
+  - "Le notti sono fredde quassù, soprattutto da giugno ad agosto. Portate un sacco a pelo caldo e una frontale. Chiedete sempre prima di fotografare qualcuno o l'interno di una casa."
+tips:
+- kind: bonplan
+  text: "Passate una notte ad Ambositra prima del trekking: partite presto e vedete le botteghe di intaglio all'andata o al ritorno."
+- kind: avoid
+  text: "Fare Antoetra andata e ritorno in fretta dalla RN7. Vedete solo il villaggio più frequentato e perdete il cammino, che è il cuore della visita."
+faq:
+- q: "Quanti giorni per un trekking zafimaniry?"
+  a: "Un giorno basta per Antoetra e Ifasina. Tre giorni permettono di raggiungere Sakaivo, Faliarivo e Ankidodo dormendo nei villaggi. Alcuni trekking durano fino a una settimana."
+- q: "Serve una guida?"
+  a: "Sì. I sentieri non sono segnati e la guida fa da tramite con i villaggi. Se ne trovano ad Antoetra o tramite un'agenzia di Ambositra."
+- q: "Il trekking è difficile?"
+  a: "Il giro di Ifasina è facile. Le tappe di più giorni richiedono un buon allenamento: da tre a sei ore di cammino, molti saliscendi e notti senza comodità."
+sources:
+- name: "Routard: villaggi zafimaniry"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry"
+- name: "Evaneos: Antoetra e dintorni"
+  url: "https://www.evaneos.fr/madagascar/voyage/explorer/923-1-antoetra-et-ses-environs/"
+related:
+- artisanat/bois-zafimaniry
+- destinations/ambositra
+- preparer/trekking
+- preparer/chez-l-habitant
+- preparer/rn7
+- destinations/fianarantsoa
+- culture/peuples
+"checked_on": "25 dicembre 2026"

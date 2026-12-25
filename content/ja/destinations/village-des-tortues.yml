@@ -1,0 +1,69 @@
+template: destination
+name: "イファティのカメの村"
+title: "イファティのカメの村：ホウシャガメとクモノスガメ"
+description: "トゥリアラ近く、マンギリ＝イファティのカメの村：密輸から救われた1000匹以上のホウシャガメとクモノスガメ、保護と野生復帰。見学は約1時間。"
+favourite: false
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅先"
+  page: destinations
+- name: "南部"
+"verified_on": "[日付]"
+"verified_by": "[名前 / 旅行会社]"
+"quote_title": "イファティをお得な料金で"
+verdict: "マンギリ＝イファティのレニアラの森のそばにある7haの施設で、税関や警察が押収したカメを受け入れています。密輸に脅かされる南部の2種、ホウシャガメとクモノスガメが1000匹以上暮らしています。ガイドつきの見学は1時間足らずで、野生に返す前の世話の仕方を説明してくれます。ビーチで過ごす日々の合間にぴったりの寄り道です。"
+likes:
+- "星模様の甲羅をもつホウシャガメを間近で見られる"
+- "短くて意義があり、保護活動の支えになる見学"
+dislikes:
+- "見られるのは囲いの中のカメで、野生ではない"
+- "日中の暑さ"
+sights:
+- name: "ホウシャガメの囲い"
+  must: true
+  text: "星模様の甲羅をもつ、あらゆる年齢のカメが数百匹。"
+- name: "クモノスガメ"
+  text: "クモの巣のような模様をもつ南部の小さなカメ。"
+- name: "育成場"
+  text: "野生に返す前に、守られた場所で育てられる子ガメ。"
+- name: "レニアラの森"
+  text: "となりのトゲの森。同じ午前中に組み合わせられます。"
+tips:
+- kind: bonplan
+  text: "夜明けのレニアラのすぐあとに、暑さが厳しくなる前にカメの村へ。2か所は数分の距離です。"
+- kind: avoid
+  text: "市場でカメや甲羅、べっこう製品を買うこと。違法であり、施設が闘っている密輸を支えることになります。"
+"getting_there":
+- how: "トゥリアラから"
+  text: "イファティ方面の道で北へ約25〜30km。"
+- how: "イファティやマンギリから"
+  text: "徒歩、自転車、トゥクトゥクで、浜辺近くの細い道を通って。"
+facts:
+- label: "所要時間"
+  value: "1時間足らず"
+- label: "場所"
+  value: "トゥリアラの北、マンギリ＝イファティ"
+- label: "種"
+  value: "ホウシャガメとクモノスガメ"
+- label: "設立"
+  value: "1999年、SOPTOMとASEによる"
+related:
+- destinations/tulear-ifaty
+- nature/tortues
+- destinations/anakao
+- nature/foret-epineuse
+- itineraires/grand-sud-8-jours
+- preparer/rapporter-douane
+faq:
+- q: "カメの村はどこ？"
+  a: "トゥリアラの北約25〜30km、マンギリ＝イファティのレニアラ保護区の近くです。"
+- q: "見学の所要時間は？"
+  a: "1時間足らずで、ガイドが種の特徴と施設の活動を紹介してくれます。"
+- q: "カメは野生に返される？"
+  a: "はい。押収されたカメを育てて世話をし、保護・監視された区域にまとまって放しています。"
+sources:
+- name: "Lonely Planet：カメの村"
+  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/village-des-tortues/a/poi-sig/1435783/355404"
+- name: "CEPF：マダガスカル南部のホウシャガメを救う"
+  url: "https://cepf.net/node/37692"

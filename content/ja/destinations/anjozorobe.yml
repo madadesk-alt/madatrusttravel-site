@@ -1,0 +1,72 @@
+template: destination
+name: "アンジョゾロベ"
+title: "アンジョゾロベ：アンガヴォの森、インドリ、ロッジの夜"
+description: "タナの北東90km、アンジョゾロベ＝アンガヴォ保護区：中央高地に残る最後の森の一つ。9種のキツネザル、野鳥、静かな遊歩道。"
+favourite: false
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅先"
+  page: destinations
+- name: "中央高地"
+"verified_on": "[日付]"
+"verified_by": "[名前 / 旅行会社]"
+"quote_title": "アンジョゾロベをお得な料金で"
+verdict: "タナの北東約90km、アンジョゾロベ＝アンガヴォの森の回廊は、中央高地に残る数少ない天然林の一つです。インドリを含む9種のキツネザルが暮らし、道はアンダシベよりずっと静かです。保護区と森のはずれのロッジは、NGOのファナンビが運営しています。首都から2日間で出かけるのにぴったりです。"
+likes:
+- "混雑のない夜明けに響くインドリの声"
+- "森のはずれで田んぼに面したバンガロー"
+dislikes:
+- "最後の区間は未舗装路"
+- "フランス外務省はこの一帯で注意を呼びかけています。出発前に最新情報を確認してください"
+sights:
+- name: "アンガヴォの森"
+  must: true
+  text: "アンガヴォ断崖に広がる熱帯雨林。キツネザルと野鳥。"
+- name: "ナイトウォーク"
+  text: "ガイドと森のはずれへ。夜行性のキツネザルやカメレオンを探します。"
+- name: "野鳥"
+  text: "クイナモドキ、クア、マミヤイロチョウ。バードウォッチングの好適地。"
+- name: "村と田んぼ"
+  text: "ロッジのまわりに広がる中央高地の農村風景。"
+tips:
+- kind: bonplan
+  text: "タラタヴルヌンドゥリの火曜市やアンブヒトラビビの丘に立ち寄りましょう。どちらもタナ北部の同じ道、RN3沿いにあります。"
+- kind: avoid
+  text: "状況を確かめずに出かけること。フランス外務省はアンジョゾロベで注意を呼びかけています。最新の情報を読み、送迎は旅行会社かロッジに頼みましょう。"
+"getting_there":
+- how: "アンタナナリボから"
+  text: "RN3を北東へ、タラタヴルヌンドゥリ経由で約90km、車で2時間半。"
+- how: "送迎"
+  text: "車がなければ、最後の未舗装路はロッジが送迎を手配してくれます。"
+facts:
+- label: "滞在日数"
+  value: "1泊2日"
+- label: "ベストシーズン"
+  value: "4月から11月。野鳥なら9月から12月"
+- label: "キツネザル"
+  value: "インドリを含む9種"
+- label: "アクセス"
+  value: "RN3でタナから約90km"
+related:
+- destinations/talatavolonondry
+- destinations/andasibe
+- preparer/excursions-depuis-tana
+- nature/indri
+- preparer/birdwatching
+- preparer/quelle-region
+- culture/douze-collines
+faq:
+- q: "アンジョゾロベはどこ？"
+  a: "アンタナナリボの北東約90km、RN3沿いです。アンジョゾロベ＝アンガヴォ保護区はアンガヴォ断崖に沿って広がっています。"
+- q: "アンジョゾロベとアンダシベ、どちらがいい？"
+  a: "アンダシベは行きやすく、設備も整っています。アンジョゾロベは静かで、キツネザルが近く、訪問者はほとんどいません。時間があれば、どちらも行く価値があります。"
+- q: "日帰りできる？"
+  a: "タナをとても早く出れば可能ですが、1泊すればナイトウォークと朝のインドリの声を楽しめます。"
+- q: "安全？"
+  a: "フランス外務省はこの一帯で注意を呼びかけています。出発前に情報を確認し、運転手つきの車かロッジの送迎で移動しましょう。"
+sources:
+- name: "Mada Magazine：アンジョゾロベ＝アンガヴォ保護区"
+  url: "https://www.madamagazine.com/en/schutzgebiet-anjozorobe-angavo/"
+- name: "Lemur Conservation Network：サハ・フォレスト・キャンプ"
+  url: "https://www.lemurconservationnetwork.org/?p=6047"

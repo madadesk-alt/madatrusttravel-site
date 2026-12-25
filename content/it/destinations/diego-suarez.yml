@@ -1,58 +1,64 @@
 template: destination
-name: Diego-Suarez
-title: 'Diego-Suarez (Antsiranana): mare di Smeraldo, Montagna d''Ambra'
-description: 'Guida pratica di Diego-Suarez: mare di Smeraldo, Montagna d''Ambra, Tsingy rossi, Ankarana, quando andare e come arrivare.'
+name: "Diego-Suarez"
+title: "Diego-Suarez (Antsiranana): mare di Smeraldo, Montagna d'Ambra"
+description: "Guida pratica di Diego-Suarez: mare di Smeraldo, Montagna d'Ambra, Tsingy rossi, Ankarana, quando andare e come arrivare."
 favourite: false
-photo_note: 'Foto reale in arrivo: mare di Smeraldo o baia di Diego'
+"photo_note": "Foto reale in arrivo: mare di Smeraldo o baia di Diego"
 breadcrumb:
-- name: Madagascar
+- name: "Madagascar"
   page: index
-- name: Destinazioni
+- name: "Destinazioni"
   page: destinations
-- name: Il Nord
-verified_on: '[DATA]'
-verified_by: '[NOME / AGENZIA]'
-quote_title: Diego-Suarez al miglior prezzo
-verdict: 'Una città dall''architettura coloniale su un''immensa baia, circondata da luoghi molto diversi: laguna turchese, foresta pluviale d''altura, tsingy grigi e rossi. Fa da base per esplorare il nord e si abbina a Nosy Be. Calcolate da tre a cinque giorni per la città, il mare di Smeraldo, la Montagne d''Ambre e gli tsingy dell''Ankarana. Il vento soffia forte da aprile a novembre: ottimo per il kitesurf, meno per le traversate in piccole barche. La RN6 collega la città a Nosy Be in una giornata di strada.'
+- name: "Il Nord"
+"verified_on": "[DATA]"
+"verified_by": "[NOME / AGENZIA]"
+"quote_title": "Diego-Suarez al miglior prezzo"
+verdict: "Una città dall'architettura coloniale su un'immensa baia, circondata da luoghi molto diversi: laguna turchese, foresta pluviale d'altura, tsingy grigi e rossi. Fa da base per esplorare il nord e si abbina a Nosy Be. Calcolate da tre a cinque giorni per la città, il mare di Smeraldo, la Montagne d'Ambre e gli tsingy dell'Ankarana. Il vento soffia forte da aprile a novembre: ottimo per il kitesurf, meno per le traversate in piccole barche. La RN6 collega la città a Nosy Be in una giornata di strada."
 likes:
-- L'uscita in barca verso il mare di Smeraldo
-- La foresta e le cascate della Montagna d'Ambra
-- La varietà dei paesaggi in pochi giorni
+- "L'uscita in barca verso il mare di Smeraldo"
+- "La foresta e le cascate della Montagna d'Ambra"
+- "La varietà dei paesaggi in pochi giorni"
 dislikes:
-- Il vento, a volte molto forte nella stagione secca
-- Luoghi lontani tra loro, che richiedono un veicolo
+- "Il vento, a volte molto forte nella stagione secca"
+- "Luoghi lontani tra loro, che richiedono un veicolo"
 sights:
-- name: Mare di Smeraldo
+- name: "Mare di Smeraldo"
   must: true
-  text: Laguna turchese all'ingresso della baia, in barca da Ramena.
-- name: Parco nazionale della Montagna d'Ambra
+  text: "Laguna turchese all'ingresso della baia, in barca da Ramena."
+- name: "Parco nazionale della Montagna d'Ambra"
   must: true
-  text: Foresta pluviale di montagna, cascate, laghi vulcanici e camaleonti.
-- name: Le Tre Baie
-  text: Baia di Sakalava, dei Piccioni e delle Dune, selvagge e ventose.
-- name: Tsingy rossi
-  text: Formazioni di laterite scolpite dall'erosione, dai colori sorprendenti.
-- name: Riserva dell'Ankarana
-  text: 'Tsingy grigi, grotte e foresta secca, più a sud. L''ingresso principale, a Mahamasina, è a circa 108 km a sud di Diego: 2-3 ore di strada.'
+  text: "Foresta pluviale di montagna, cascate, laghi vulcanici e camaleonti."
+- name: "Le Tre Baie"
+  text: "Baia di Sakalava, dei Piccioni e delle Dune, selvagge e ventose."
+- name: "Tsingy rossi"
+  text: "Formazioni di laterite scolpite dall'erosione, dai colori sorprendenti."
+- name: "Riserva dell'Ankarana"
+  text: "Tsingy grigi, grotte e foresta secca, più a sud. L'ingresso principale, a Mahamasina, è a circa 108 km a sud di Diego: 2-3 ore di strada."
+- name: "Windsor Castle"
+  text: "Un forte francese del 1900 su un picco di 390 m, con vista sulla baia del Courrier."
+- name: "La Montagne des Français"
+  text: "Tra Diego e Ramena, sentieri verso belvedere sulla baia."
+- name: "La Diego coloniale"
+  text: "L'ex Hôtel des Mines, il tribunale del 1907 e la Résidence, a piedi."
 tips:
 - kind: bonplan
-  text: La baia di Sakalava è un noto spot di kitesurf quando soffia il vento.
+  text: "La baia di Sakalava è un noto spot di kitesurf quando soffia il vento."
 - kind: avoid
-  text: 'Partire per il mare di Smeraldo in tarda mattinata: il vento si alza spesso durante il giorno e la traversata si fa agitata.'
-getting_there:
-- how: In aereo da Tana
-  text: voli interni per Diego-Suarez. Circa 2 ore da Tana, di norma tutti i giorni.
-- how: Da Nosy Be
-  text: barca fino ad Ankify, poi strada verso nord. Contate 30-45 minuti di barca, poi circa 250 km e 5-8 ore di strada a seconda delle sue condizioni.
+  text: "Partire per il mare di Smeraldo in tarda mattinata: il vento si alza spesso durante il giorno e la traversata si fa agitata."
+"getting_there":
+- how: "In aereo da Tana"
+  text: "voli interni per Diego-Suarez. Circa 2 ore da Tana, di norma tutti i giorni."
+- how: "Da Nosy Be"
+  text: "barca fino ad Ankify, poi strada verso nord. Contate 30-45 minuti di barca, poi circa 250 km e 5-8 ore di strada a seconda delle sue condizioni."
 facts:
-- label: Quanti giorni
-  value: 3-5 giorni
-- label: Periodo migliore
-  value: Da maggio a novembre
-- label: Da abbinare a
-  value: Nosy Be, Ankarana
-- label: Budget
-  value: 'Fascia indicativa: circa 60-120 € al giorno a persona sul posto, in due, voli esclusi'
+- label: "Quanti giorni"
+  value: "3-5 giorni"
+- label: "Periodo migliore"
+  value: "Da maggio a novembre"
+- label: "Da abbinare a"
+  value: "Nosy Be, Ankarana"
+- label: "Budget"
+  value: "Fascia indicativa: circa 60-120 € al giorno a persona sul posto, in due, voli esclusi"
 related:
 - destinations/nosy-lonjo
 - destinations/nosy-hara
@@ -60,13 +66,20 @@ related:
 - preparer/meilleure-saison
 - destinations/tsingy-rouges
 faq:
-- q: Si possono abbinare Diego-Suarez e Nosy Be?
-  a: Sì, è un classico circuito del Nord passando per Ankify. Conta almeno una settimana per entrambe.
-- q: Il mare di Smeraldo si visita tutto l'anno?
-  a: Sì, ma l'uscita dipende dal meteo e dal vento. La vostra agenzia vi consiglierà il giorno migliore sul posto, e si parte presto al mattino.
-- q: Quanti giorni prevedere a Diego?
-  a: Da tre a cinque giorni, più uno per le Tre Baie e gli tsingy rossi.
-- q: Il vento dà fastidio?
-  a: Soffia forte da aprile a novembre, il che va bene per il kitesurf, soprattutto nella baia di Sakalava, ma scuote le piccole barche. Programmate le uscite in mare al mattino.
-- q: Come si arriva a Diego-Suarez?
-  a: Il modo più semplice è l'aereo da Tana, in circa due ore, con voli in teoria quotidiani. Su strada da Nosy Be, contate la barca fino ad Ankify e poi da cinque a otto ore di strada.
+- q: "Si possono abbinare Diego-Suarez e Nosy Be?"
+  a: "Sì, è un classico circuito del Nord passando per Ankify. Conta almeno una settimana per entrambe."
+- q: "Cosa vedere in città?"
+  a: "Il quartiere coloniale, con l'ex Hôtel des Mines, il tribunale e la Résidence, poi il mercato dello Tsena. Per la vista, salite alla Montagne des Français o a Windsor Castle."
+- q: "Il mare di Smeraldo si visita tutto l'anno?"
+  a: "Sì, ma l'uscita dipende dal meteo e dal vento. La vostra agenzia vi consiglierà il giorno migliore sul posto, e si parte presto al mattino."
+- q: "Quanti giorni prevedere a Diego?"
+  a: "Da tre a cinque giorni, più uno per le Tre Baie e gli tsingy rossi."
+- q: "Il vento dà fastidio?"
+  a: "Soffia forte da aprile a novembre, il che va bene per il kitesurf, soprattutto nella baia di Sakalava, ma scuote le piccole barche. Programmate le uscite in mare al mattino."
+- q: "Come si arriva a Diego-Suarez?"
+  a: "Il modo più semplice è l'aereo da Tana, in circa due ore, con voli in teoria quotidiani. Su strada da Nosy Be, contate la barca fino ad Ankify e poi da cinque a otto ore di strada."
+sources:
+- name: "Routard: Hôtel de la Marine"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/diego-suarez-antsiranana/hotel-de-la-marine"
+- name: "Lonely Planet: cosa vedere a Diego Suarez"
+  url: "https://www.lonelyplanet.com/madagascar/northern-madagascar/diego-suarez-antsiranana/attractions"

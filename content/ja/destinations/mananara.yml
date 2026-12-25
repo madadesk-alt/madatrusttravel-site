@@ -1,0 +1,73 @@
+template: destination
+name: "マナナラ・ノール"
+title: "マナナラ・ノール：熱帯雨林、アイアイ、海洋公園"
+description: "東海岸のマナナラ・ノール：低地熱帯雨林の国立公園、アイアイ島、ノシ・アンタファナの小島群、サハソア経由のアクセス。"
+favourite: false
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅先"
+  page: destinations
+- name: "東部"
+"verified_on": "[日付]"
+"verified_by": "[名前 / 旅行会社]"
+"quote_title": "マナナラをお得な料金で"
+verdict: "タマタブとアントンジル湾のあいだにある、東海岸の小さな孤立した町です。まわりのマナナラ・ノール国立公園は、国内に残る数少ない低地熱帯雨林を守り、その海域部分はマダガスカルで最初につくられた海洋公園です。森、アイアイ島、観光客のほとんどいない静かな海岸を目当てに人々が訪れます。行くのは大変ですが、それがこの地を守ってもいます。"
+likes:
+- "マダガスカルでは珍しい平地の熱帯雨林"
+- "夜にアイアイに出会えるチャンス"
+dislikes:
+- "長くて予測のつかない海岸道路"
+- "キツネザルがいつも見られるとは限らず、周回路まで歩く必要がある"
+sights:
+- name: "マナナラ・ノール国立公園"
+  must: true
+  text: "インドリ、エリマキキツネザル、ブラウンキツネザルが暮らす低地熱帯雨林。"
+- name: "アイアイ島"
+  must: true
+  text: "川に浮かぶ私有の小島。夜の観察で知られています。"
+- name: "ノシ・アンタファナ"
+  text: "公園の海域部分。3つの小島、サンゴ礁、海鳥。"
+- name: "町と海岸"
+  text: "クローブとバニラの、ベツィミサラカの小さな町。"
+tips:
+- kind: bonplan
+  text: "少なくとも3泊しましょう。1晩はアイアイ島、1日はサハソアからの森、もう1日は海が穏やかならノシ・アンタファナへ。"
+- kind: avoid
+  text: "道路でぎりぎりの日程を組むこと。海岸沿いのRN5は、渡し船や橋の状態しだいで数日かかることがあります。余裕を残しておきましょう。"
+"getting_there":
+- how: "飛行機で"
+  text: "マナナラへの便があるときは最も便利です。最新の時刻表を確認してください。"
+- how: "道路で"
+  text: "タマタブからRN5で約280km。渡し船を使う険しい道です。"
+facts:
+- label: "滞在日数"
+  value: "3〜4泊"
+- label: "ベストシーズン"
+  value: "最も乾燥する9月から11月"
+- label: "公園"
+  value: "森林2万3000ha、海域1000ha"
+- label: "アクセス"
+  value: "公園事務所は南30kmのサハソア"
+related:
+- destinations/nosy-antafana
+- nature/aye-aye
+- destinations/maroantsetra
+- destinations/sainte-marie
+- destinations/tamatave
+- nature/indri
+- preparer/parcs-nationaux-tarifs
+faq:
+- q: "マナナラ・ノールはどこ？"
+  a: "マダガスカル東岸のアナランジルフ地方にあり、タマタブの北約280km、アントンジル湾の南です。"
+- q: "マナナラでアイアイは見られる？"
+  a: "町の近くのアイアイ島の夜間観察なら、見られる可能性は高いです。公園にもいますが、そこで見るのは難しくなります。"
+- q: "公園に許可は必要？"
+  a: "はい。サハソアのマダガスカル国立公園事務所で手続きをすると、ガイドがつきます。"
+- q: "マナナラへの行き方は？"
+  a: "便があれば飛行機、なければタマタブから海岸道路で。道は長く、時間がかかります。"
+sources:
+- name: "Lonely Planet：マナナラ・ノール国立公園"
+  url: "https://www.lonelyplanet.com/madagascar/mananara/attractions/parc-national-de-mananara-nord/a/poi-sig/1436836/355367"
+- name: "MadaCamp：マナナラ・ノール国立公園"
+  url: "https://www.madacamp.com/Mananara_Nord_National_Park"

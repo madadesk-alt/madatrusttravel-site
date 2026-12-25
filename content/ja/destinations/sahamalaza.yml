@@ -1,0 +1,69 @@
+template: destination
+name: "サハマラザ"
+title: "サハマラザ：青い目のキツネザルの国立公園"
+description: "ノシベの南、サハマラザ半島：アンカラファの乾燥林、アオメクロキツネザル、マングローブ、ユネスコ生物圏保護区。行き方と旅のコツ。"
+favourite: false
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅先"
+  page: destinations
+- name: "北西部"
+"verified_on": "[日付]"
+"verified_by": "[名前 / 旅行会社]"
+"quote_title": "サハマラザをお得な料金で"
+verdict: "北西海岸、アンバンジャとアナララヴァのあいだにあるサハマラザ半島は、島で最も絶滅が危ぶまれる霊長類の一つ、アオメクロキツネザルの最後の群れを守っています。乾燥林、マングローブ、サンゴ礁、海草藻場がまじりあい、ラダマ諸島とともにユネスコの生物圏保護区をなしています。設備は少なく、静けさはたっぷり。辛抱強い自然好きのための場所です。"
+likes:
+- "ここでしか見られないアオメクロキツネザルの青い瞳"
+- "人混みのない森と湾"
+dislikes:
+- "アクセスに時間がかかり、宿はとても簡素"
+- "分断された乾燥林を、ガイドとともに歩く必要がある"
+sights:
+- name: "アンカラファの森"
+  must: true
+  text: "アオメクロキツネザルとサハマラザイタチキツネザルを探す主要コース。"
+- name: "湾とマングローブ"
+  text: "8種のマングローブ、鳥、漁のカヌー。"
+- name: "ラダマ諸島"
+  text: "沖合に広がる公園の海域部分。船で渡ります。"
+- name: "聖地"
+  text: "14か所の信仰の場。ガイドに従って敬意を払いましょう。"
+tips:
+- kind: bonplan
+  text: "森へは早朝か夕方に。キツネザルが活発で、乾燥林の暑さもしのぎやすくなります。"
+- kind: avoid
+  text: "予約も現地の連絡先もなしに行くこと。宿は少なく、とても簡素です。旅行会社か公園を通して、事前に手配しましょう。"
+"getting_there":
+- how: "ノシベから"
+  text: "船で南へ約100km。クルーズの一部として訪れることが多いです。"
+- how: "陸路で"
+  text: "アナララヴァ方面の荒れた未舗装路で。経験豊富な車と運転手が必要です。"
+facts:
+- label: "滞在日数"
+  value: "2〜3泊"
+- label: "ベストシーズン"
+  value: "4月から11月の乾季"
+- label: "指定"
+  value: "国立公園、ユネスコ生物圏保護区"
+- label: "看板動物"
+  value: "アオメクロキツネザル"
+related:
+- destinations/archipel-des-radama
+- destinations/nosy-be
+- destinations/ambanja
+- nature/lemuriens
+- preparer/croisiere-voilier
+- preparer/mangroves-dauphins
+faq:
+- q: "アオメクロキツネザルはどこで見られる？"
+  a: "北西海岸のサハマラザ国立公園、アンカラファの森です。野生の最後の群れがここに暮らしています。"
+- q: "サハマラザへの行き方は？"
+  a: "ノシベから船で行くのが一般的で、アナララヴァ経由の未舗装路もあります。どちらも事前の手配が必要です。"
+- q: "サハマラザとラダマ諸島は同じ公園？"
+  a: "はい。サハマラザ＝ラダマ諸島国立公園は、半島と諸島をあわせた陸域と海域からなります。"
+sources:
+- name: "Madagascar National Parks：サハマラザ＝ラダマ諸島"
+  url: "https://parcs-madagascar.com/en/parc/sahamalaza-iles-radama-2/"
+- name: "AEECL：サハマラザ＝ラダマ諸島国立公園"
+  url: "https://aeecl.org/index.php/sahamalaza-iles-radama-national-park/"

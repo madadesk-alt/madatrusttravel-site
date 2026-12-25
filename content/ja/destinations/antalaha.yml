@@ -1,0 +1,71 @@
+template: destination
+name: "アンタラハ"
+title: "アンタラハ：北東海岸のバニラの都"
+description: "サンババの南80kmのアンタラハ：湾に面したバニラ商人の館、加工の作業場、港のダウ船、マソアラへ続くキャップ・エストへの道。"
+favourite: false
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅先"
+  page: destinations
+- name: "北部"
+"verified_on": "[日付]"
+"verified_by": "[名前 / 旅行会社]"
+"quote_title": "アンタラハをお得な料金で"
+verdict: "19世紀のアンタラハは小さな村にすぎませんでした。20世紀初めにバニラで栄え、世界の収穫のかなりの部分がこの港を通っていきました。博物館も決まった観光コースもありません。訪れる人は、職人の作業を見たり、バニラの富で建てられた植民地時代の大邸宅を眺めたりして、キャップ・エストやマソアラへ向かいます。バニラ海岸を旅する好奇心旺盛な人のための町です。"
+likes:
+- "湾に向かって並ぶバニラ商人の大きな館"
+- "さやが干され、手で選別される様子を見られる"
+dislikes:
+- "観光設備がなく、何をするにもガイドかホテル頼み"
+- "12月下旬から4月中旬のサイクロンの季節"
+sights:
+- name: "バニラの作業場"
+  must: true
+  text: "天日に並ぶさや、選別、束ね作業。ガイドの案内で加工を見学できます。"
+- name: "バニラ商人の館"
+  text: "商人たちが建てた、湾に面した植民地時代の大邸宅。"
+- name: "港とダウ船"
+  text: "海水浴より木造帆船に向いた港。"
+- name: "キャップ・エストへの道"
+  text: "南へ延びる未舗装路。マソアラ半島への入り口です。"
+tips:
+- kind: bonplan
+  text: "アンタラハはサンババ、マロジェジと組み合わせましょう。2つの町は舗装道路で結ばれ、数日でバニラ海岸全体を見て回れます。"
+- kind: avoid
+  text: "路上で安すぎるバニラを、香りも確かめず手にも取らずに買うこと。良いさやはしなやかでつやがあり、香りがとても強いものです。"
+"getting_there":
+- how: "サンババから"
+  text: "道路で南へ約80km。"
+- how: "飛行機で"
+  text: "サンババへの国内線、時期によってはアンタラハ行きもあります。旅行会社に確認してください。"
+facts:
+- label: "滞在日数"
+  value: "1〜2日"
+- label: "ベストシーズン"
+  value: "4月から10月の乾季"
+- label: "地方"
+  value: "SAVA地方、バニラ海岸"
+- label: "アクセス"
+  value: "サンババの南80km"
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/masoala
+- preparer/vanille
+- destinations/maroantsetra
+- itineraires/nord-12-jours
+faq:
+- q: "アンタラハはどこにある？"
+  a: "マダガスカル北東岸のSAVA地方、サンババの南約80kmにあります。サンババ、ヴォエマール、アンダパとともに、バニラ海岸と呼ばれる地域をつくっています。"
+- q: "バニラの加工を見学できる？"
+  a: "できますが、観光客向けの仕組みはありません。ホテルかガイドに職人を紹介してもらいましょう。"
+- q: "アンタラハへ行くならいつ？"
+  a: "4月から10月の乾季です。12月下旬から4月中旬は、海岸がサイクロンの影響を受けます。"
+- q: "アンタラハからマソアラへ行ける？"
+  a: "行けます。キャップ・エスト経由の未舗装路で、少なくとも1日。乾季に、道を知る運転手と行きましょう。"
+sources:
+- name: "Evaneos：アンタラハとバニラ"
+  url: "https://www.evaneos.fr/madagascar/voyage/explorer/939-1-antalaha/"
+- name: "Lonely Planet：バニラ海岸"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"

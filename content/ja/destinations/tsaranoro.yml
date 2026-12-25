@@ -1,0 +1,72 @@
+template: destination
+name: "ツァラノロ渓谷"
+title: "ツァラノロ渓谷：クライミング、ハイキング、カメレオン岩"
+description: "アンドリンギトラの麓のツァラノロ渓谷：高さ800mの花崗岩の壁、クライミング、カメレオン岩への登山、カランボニ経由の山塊一周、ロッジ。"
+favourite: false
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "旅先"
+  page: destinations
+- name: "中央高地"
+"verified_on": "[日付]"
+"verified_by": "[名前 / 旅行会社]"
+"quote_title": "ツァラノロをお得な料金で"
+verdict: "アンバラバオの南、アンドリンギトラ山塊の麓に開けるのがツァラノロ渓谷です。高さ約800mの花崗岩の壁がそびえ、世界中のクライマーが新しいルートを拓きに訪れます。ハイカーにはカメレオン岩から山塊一周まで、日帰りのコースがあります。夕方、岩壁の麓のロッジからは、岩肌に沈む夕日が見られます。"
+likes:
+- "ツァラノロの岩壁を染める夕日"
+- "ロッジから歩き出せる、レベルに合わせたハイキング"
+dislikes:
+- "アンバラバオからの長い未舗装路"
+- "経験者向けの本格的なクライミングルート"
+sights:
+- name: "ツァラノロの岩壁"
+  must: true
+  text: "高さ約800mの花崗岩の壁。世界屈指のクライミングエリアです。"
+- name: "カメレオン岩"
+  must: true
+  text: "山頂にカメレオンの形の岩をのせた標高1540mの峰。"
+- name: "カランボニ経由の大周回"
+  text: "山塊をめぐる1日のコース。空中散歩のような稜線があります。"
+- name: "カッタの森"
+  text: "ロッジ近くの聖なる森。ワオキツネザルが暮らしています。"
+tips:
+- kind: bonplan
+  text: "少なくとも2泊しましょう。1日はカメレオン岩、もう1日は山塊一周かクライミングに。隣の国立公園のボビー峰と組み合わせるのも手です。"
+- kind: avoid
+  text: "水も帽子も持たずに歩き出すこと。渓谷は日差しをさえぎるものがなく、道中で補給できる場所もありません。"
+"getting_there":
+- how: "アンバラバオから"
+  text: "RN7のあと南へ未舗装路を進み、ヴヒツァウカを経て渓谷へ。四輪駆動車で。"
+- how: "乗り合いタクシーで"
+  text: "ヴヒツァウカまで行き、そこからロッジまで歩いて約2時間。"
+facts:
+- label: "滞在日数"
+  value: "2〜4泊"
+- label: "ベストシーズン"
+  value: "4月から11月の乾季"
+- label: "標高"
+  value: "ツァラノロ1910m、カメレオン岩1540m"
+- label: "こんな人に"
+  value: "ハイカーとクライマー"
+related:
+- destinations/andringitra
+- destinations/ambalavao
+- preparer/trekking
+- preparer/rn7
+- nature/maki-catta
+- destinations/fianarantsoa
+faq:
+- q: "ツァラノロ渓谷はどこ？"
+  a: "フィアナランツォアとアンバラバオの南、アンドリンギトラ国立公園のはずれ、南部の中央高地にあります。"
+- q: "クライマーでなくても楽しめる？"
+  a: "はい。訪れる人の多くは歩くのが目的です。カメレオン岩や山塊一周のハイキングに、クライミングの技術は要りません。"
+- q: "渓谷のどこに泊まる？"
+  a: "岩壁の麓にキャンプ・カッタやツァラソアなど、いくつかのロッジがあります。ハイシーズンは予約を。"
+- q: "ツァラノロとアンドリンギトラ、どちらへ？"
+  a: "組み合わせるのがおすすめです。渓谷を快適な拠点にして、隣のアンドリンギトラ国立公園でボビー峰に登れます。"
+sources:
+- name: "Routard：ツァラノロ渓谷"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"
+- name: "theCrag：ツァラノロ山塊"
+  url: "https://www.thecrag.com/fr/grimper/madagascar/area/944828925"

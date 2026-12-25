@@ -1,0 +1,64 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "Le dodici colline sacre"
+title: "Le dodici colline sacre dell'Imerina intorno a Tana"
+description: "Ambohimanga, Ilafy, Alasora, Antsahadinta, Ambohidratrimo: la storia delle dodici colline sacre dell'Imerina, perché la lista cambia e quali visitare."
+intro: "Intorno ad Antananarivo, una catena di colline si staglia all'orizzonte. Dodici di esse sono chiamate colline sacre. Ognuna fu sede di un piccolo regno, residenza di una sposa reale o tomba di un sovrano. I malgasci vi salgono ancora per pregare e chiedere la benedizione degli antenati. Diverse si visitano in mezza giornata dalla capitale."
+"facts_title": "L'essenziale"
+facts:
+- label: "Dove"
+  value: "Entro una trentina di chilometri da Tana"
+- label: "La più nota"
+  value: "Ambohimanga, patrimonio Unesco dal 2001"
+- label: "Altri siti"
+  value: "Ilafy, Alasora, Antsahadinta, Ambohidratrimo, Ambohitrabiby"
+- label: "Sul posto"
+  value: "Luoghi di culto: rispettate i divieti indicati"
+sections:
+- heading: "Perché dodici, e quali?"
+  paragraphs:
+  - "La tradizione lega le dodici colline al re Andrianampoinimerina, che unificò l'Imerina alla fine del XVIII secolo. Avrebbe posto una sposa su ciascuna, e le colline sarebbero diventate sacre in omaggio a quelle case reali. Gli storici ricordano però che le colline reali erano molte più di dodici. Andrianampoinimerina avrebbe avuto una ventina di spose."
+  - "Il numero dodici è soprattutto un simbolo di pienezza, e le liste cambiano secondo le fonti e le epoche. Le più citate sono Analamanga (il Rova di Tana), Ambohimanga, Ambohidratrimo, Ilafy, Alasora, Antsahadinta e Ambohitrabiby."
+- heading: "Ambohimanga, la collina blu"
+  paragraphs:
+  - "A 24 km a nord-est di Tana, Ambohimanga è la meglio conservata. Si vedono la città reale fortificata, le porte di pietra che si chiudevano facendo rotolare un grande disco di pietra e la casa di legno di Andrianampoinimerina. Il sito è patrimonio mondiale dell'Unesco dal 2001."
+  - "I malgasci vi salgono in pellegrinaggio per chiedere la benedizione degli antenati. Incontrerete famiglie in preghiera vicino alle pietre sacre. Il sito ha una sua pagina in questa guida."
+- heading: "Ilafy, Alasora e Ambohidratrimo"
+  paragraphs:
+  - "Ilafy, a nord-est della capitale, è un'antica città reale fortificata. Qui, nel rova di Ilafy, viveva lo zio di Andrianampoinimerina prima di essere allontanato dal trono a favore del nipote."
+  - "Alasora, a una quindicina di chilometri da Tana, è uno dei villaggi più antichi dell'Imerina. La tradizione ne colloca la fondazione alla fine del XV secolo. A nord, Ambohidratrimo sale a 1 352 m. Il suo nome significa la collina di Ratrimo."
+- heading: "Antsahadinta e Ambohitrabiby"
+  paragraphs:
+  - "Antsahadinta, a sud-ovest di Tana, a 1 390 m, significa la valle delle sanguisughe. Si vedono le case e le tombe di antichi nobili, gli andriana, su una collina che domina le risaie."
+  - "Ambohitrabiby, vicino a Talatavolonondry a nord, fu la capitale del re Ralambo nel XVI secolo. La tradizione gli attribuisce di aver fatto dello zebù una carne da mangiare presso i Merina. Nessuno dei due siti ha un'accoglienza turistica organizzata: andateci con una guida che ne conosca la storia."
+tips:
+- kind: bonplan
+  text: "Abbinate Ambohimanga e Ilafy, oppure Ambohitrabiby e il mercato del martedì di Talatavolonondry: queste colline sono sulle stesse strade a nord di Tana."
+- kind: avoid
+  text: "Toccare le pietre sacre, entrare in un recinto o fotografare una cerimonia senza chiedere. Sono luoghi di culto vivi, non solo rovine."
+faq:
+- q: "Quali sono le dodici colline sacre?"
+  a: "La lista cambia secondo le fonti. Le più citate sono Analamanga (Tana), Ambohimanga, Ambohidratrimo, Ilafy, Alasora, Antsahadinta e Ambohitrabiby, a cui si aggiungono altre colline secondo le epoche."
+- q: "Quale visitare per prima?"
+  a: "Ambohimanga, la meglio conservata e l'unica patrimonio Unesco. Si fa in mezza giornata da Tana."
+- q: "Ci sono divieti da rispettare?"
+  a: "Sì. Ogni sito ha i suoi fady. La guida vi dirà cosa non fare, indossare o portare."
+sources:
+- name: "Wikipedia: Twelve sacred hills of Imerina"
+  url: "https://en.wikipedia.org/wiki/Twelve_sacred_hills_of_Imerina"
+- name: "L'Express de Madagascar: colline sacre e spose reali in numero indeterminato"
+  url: "https://www.lexpress.mg/2026/10/des-collines-sacrees-et-epouses-royales.html"
+related:
+- destinations/ambohimanga
+- destinations/talatavolonondry
+- destinations/antananarivo
+- culture/histoire
+- culture/fady
+- culture/tombeaux
+- preparer/tana-musees-parcs
+- preparer/excursions-depuis-tana
+"checked_on": "25 dicembre 2026"

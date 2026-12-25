@@ -1,0 +1,72 @@
+template: destination
+name: "Anjozorobe"
+title: "Anjozorobe: foresta di Angavo, indri e notti al lodge"
+description: "L'area protetta di Anjozorobe-Angavo, 90 km a nord-est di Tana: una delle ultime foreste degli Altopiani, nove specie di lemuri, uccelli e sentieri tranquilli."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinazioni"
+  page: destinations
+- name: "Gli Altopiani"
+"verified_on": "[DATA]"
+"verified_by": "[NOME / AGENZIA]"
+"quote_title": "Anjozorobe al miglior prezzo"
+verdict: "A circa 90 km a nord-est di Tana, il corridoio forestale di Anjozorobe-Angavo è uno degli ultimi lembi di foresta naturale degli Altopiani. Vi vivono nove specie di lemuri, tra cui l'indri, e i sentieri sono molto più tranquilli che ad Andasibe. La ONG Fanamby gestisce l'area protetta e il lodge, ai margini della foresta. È una buona fuga di due giorni dalla capitale."
+likes:
+- "Il canto degli indri all'alba, senza folla"
+- "Bungalow ai margini della foresta, di fronte alle risaie"
+dislikes:
+- "L'ultimo tratto di strada è una pista"
+- "France Diplomatie invita alla prudenza nella zona: consultate i suoi consigli prima di partire"
+sights:
+- name: "La foresta di Angavo"
+  must: true
+  text: "Foresta pluviale sulla scarpata dell'Angavo, con lemuri e uccelli."
+- name: "Le uscite notturne"
+  text: "Ai margini della foresta con una guida, per lemuri notturni e camaleonti."
+- name: "Gli uccelli"
+  text: "Mesiti, coua e asity: un buon sito per il birdwatching."
+- name: "Villaggi e risaie"
+  text: "La vita rurale degli Altopiani, intorno al lodge."
+tips:
+- kind: bonplan
+  text: "Fate tappa al mercato del martedì di Talatavolonondry o alla collina di Ambohitrabiby: sono sulla stessa strada, la RN3, a nord di Tana."
+- kind: avoid
+  text: "Partire senza verificare la situazione. France Diplomatie invita alla prudenza ad Anjozorobe: consultate i suoi consigli aggiornati e organizzate il trasferimento con un'agenzia o con il lodge."
+"getting_there":
+- how: "Da Antananarivo"
+  text: "sulla RN3 verso nord-est, via Talatavolonondry: circa 90 km, due ore e mezza di strada."
+- how: "Trasferimento"
+  text: "il lodge organizza il trasferimento sulla pista finale se non avete un mezzo."
+facts:
+- label: "Quanto tempo"
+  value: "Due giorni e una notte"
+- label: "Periodo migliore"
+  value: "Da aprile a novembre; da settembre a dicembre per gli uccelli"
+- label: "Lemuri"
+  value: "Nove specie, tra cui l'indri"
+- label: "Accesso"
+  value: "RN3, circa 90 km da Tana"
+related:
+- destinations/talatavolonondry
+- destinations/andasibe
+- preparer/excursions-depuis-tana
+- nature/indri
+- preparer/birdwatching
+- preparer/quelle-region
+- culture/douze-collines
+faq:
+- q: "Dove si trova Anjozorobe?"
+  a: "A circa 90 km a nord-est di Antananarivo, sulla RN3. L'area protetta di Anjozorobe-Angavo si estende lungo la scarpata dell'Angavo."
+- q: "Anjozorobe o Andasibe?"
+  a: "Andasibe è più facile da raggiungere e meglio attrezzata. Anjozorobe è più tranquilla, con lemuri vicini e quasi nessun visitatore. Se avete tempo, valgono entrambe il viaggio."
+- q: "Si può fare in giornata?"
+  a: "È possibile partendo molto presto da Tana, ma una notte sul posto permette l'uscita notturna e il canto degli indri al risveglio."
+- q: "È sicuro?"
+  a: "France Diplomatie invita alla prudenza nella zona. Consultate i suoi consigli prima di partire e viaggiate con un autista o con il trasferimento del lodge."
+sources:
+- name: "Mada Magazine: area protetta di Anjozorobe-Angavo"
+  url: "https://www.madamagazine.com/en/schutzgebiet-anjozorobe-angavo/"
+- name: "Lemur Conservation Network: Saha Forest Camp"
+  url: "https://www.lemurconservationnetwork.org/?p=6047"
