@@ -1,0 +1,69 @@
+template: article
+kicker: "Culture"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Culture"
+name: "Toaka gasy"
+title: "Toaka gasy, Madagascar's traditional rum: rituals and law"
+description: "Toaka gasy, cane rum distilled in villages, goes with every Malagasy celebration and rite. How it's made, what the 2026 law says and how to taste it safely."
+intro: "At a village celebration, the bottle of toaka gasy goes round before the rice does. This cane rum, distilled in backyards with makeshift stills, accompanies circumcisions, famadihana and weddings. Banned for a long time and sold under the counter, it has been allowed since 2026, under conditions."
+"facts_title": "Key facts"
+facts:
+- label: "The name"
+  value: "Toaka gasy, \"Malagasy alcohol\""
+- label: "Made from"
+  value: "Mostly fermented cane juice, then distilled"
+- label: "Status"
+  value: "Legal since 2026, with a permit and checks"
+- label: "For you"
+  value: "A sip at a celebration, never an unlabelled bottle"
+sections:
+- heading: "How it's made"
+  paragraphs:
+  - "Cane juice, sometimes mixed with other plants, ferments for several days in barrels or jars. This mash is called laro. It's then heated in a drum, and the vapour runs through a pipe cooled in cold water, where the alcohol drips out."
+  - "The first runs, the lohany, are the strongest. Some people think they're the best. Yet that's where methanol concentrates, a toxic alcohol that can blind or kill. A good distiller sets them aside; a bad one mixes them in with the rest."
+- heading: "A drink for rites and celebrations"
+  paragraphs:
+  - "Toaka gasy is also a way of praying. People offer it to the ancestors, serve it at zebu sacrifices and pour it during the big family ceremonies. In many families, a few drops are poured out for the razana before anyone drinks."
+  - "It has regional cousins: betsabetsa, a fermented cane wine from the east coast, and trembo, a palm or coconut wine. In poorer neighbourhoods, toaka is also sold by the glass in small bars, and that's where health problems are most common."
+- heading: "What the law has said since 2026"
+  paragraphs:
+  - "For decades, toaka gasy was produced and sold with no legal framework, despite several bills blocked in the Senate. The law was finally passed in 2025. On 28 January 2026, the High Constitutional Court ruled it constitutional, defining toaka gasy as an alcoholic drink made by traditional Malagasy practice, through fermentation or distillation of plants or honey. The law was promulgated in spring 2026."
+  bullets:
+  - "Each producer needs a permit from their local council, with a production quota"
+  - "Alcohol content is capped at 44%"
+  - "Before sale, the toaka must be checked by the Health Ministry's food safety agency"
+  - "Production, transport and sale become legal, but only within this framework"
+- heading: "Tasting it safely"
+  paragraphs:
+  - "If someone hands you a glass at a celebration, a small sip is enough to honour your hosts. You can also pour a few drops on the ground for the ancestors, which will be appreciated. Nobody will mind if you don't finish the glass."
+  - "On the other hand, don't buy toaka in a reused, unlabelled bottle at a market or by the roadside. With the new law, checked and labelled bottles should become more common, and those are the only ones to buy. If your vision blurs, you get bad stomach pain or feel unwell a few hours after drinking, go to the emergency department straight away."
+tips:
+- kind: bonplan
+  text: "For a souvenir, choose a rhum arrangé in a labelled bottle, or a checked toaka bearing its producer's name."
+- kind: avoid
+  text: "Accepting glass after glass to please your hosts. Toaka gasy is often very strong, and it goes to your head fast."
+faq:
+- q: "What is toaka gasy?"
+  a: "It is Madagascar's traditional rum, mostly distilled from fermented cane juice, often in villages. It goes with celebrations and family rites."
+- q: "Is toaka gasy legal?"
+  a: "Yes, since 2026. The law allows it to be produced and sold with a permit from the local council, alcohol capped at 44% and a health check before sale."
+- q: "Is toaka gasy dangerous?"
+  a: "It can be when badly distilled, because the first runs contain methanol, which is highly toxic. Drink only small amounts, and never unlabelled alcohol bought by the roadside."
+- q: "Can I bring toaka gasy home?"
+  a: "A sealed, labelled bottle can go in your checked luggage, within your country's customs limits for alcohol. Avoid reused bottles, which leak and whose contents nobody knows."
+sources:
+- name: "L'Express de Madagascar, January 2026: green light for the toaka gasy trade (in French)"
+  url: "https://www.lexpress.mg/2026/01/controle-de-constitutionnalite-feu-vert.html"
+- name: "Newsmada: public health, alcohol-related problems on the rise (in French)"
+  url: "https://newsmada.com/?p=184152"
+related:
+- preparer/rhum-arrange
+- preparer/boissons
+- culture/famadihana
+- culture/circoncision
+- culture/vin
+- preparer/rapporter-douane
+- preparer/souvenirs
+"checked_on": "24 December 2026"

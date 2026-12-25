@@ -1,0 +1,69 @@
+template: article
+kicker: "Cultura"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Cultura"
+name: "Toaka gasy"
+title: "El toaka gasy, ron tradicional malgache: ritos y ley"
+description: "El toaka gasy, ron de caña destilado en las aldeas, acompaña fiestas y ritos. Cómo se hace, qué dice la ley de 2026 y cómo probarlo sin riesgo."
+intro: "En una fiesta de aldea, la botella de toaka gasy circula antes incluso que el arroz. Este ron de caña, destilado en los patios con alambiques improvisados, acompaña la circuncisión, el famadihana y las bodas. Prohibido durante mucho tiempo y vendido bajo cuerda, está autorizado desde 2026, con condiciones."
+"facts_title": "Lo esencial"
+facts:
+- label: "El nombre"
+  value: "Toaka gasy, «alcohol malgache»"
+- label: "Hecho con"
+  value: "Sobre todo zumo de caña fermentado y luego destilado"
+- label: "Estatuto"
+  value: "Legal desde 2026, con autorización y control"
+- label: "Para usted"
+  value: "Un sorbo en una fiesta, nunca una botella sin etiqueta"
+sections:
+- heading: "Cómo se fabrica"
+  paragraphs:
+  - "El zumo de caña, a veces mezclado con otras plantas, fermenta varios días en barriles o tinajas. Este mosto se llama laro. Después se calienta en un bidón, y el vapor pasa por un tubo enfriado con agua fría, de donde el alcohol cae gota a gota."
+  - "Los primeros chorros, los lohany, son los más fuertes. Algunos los creen los mejores. Sin embargo, ahí se concentra el metanol, un alcohol tóxico que puede dejar ciego o matar. Un buen destilador los aparta; uno malo los mezcla con el resto."
+- heading: "Una bebida de ritos y de fiestas"
+  paragraphs:
+  - "El toaka gasy sirve también para rezar. Se ofrece a los antepasados, se sirve en los sacrificios de cebúes y se vierte durante las grandes ceremonias familiares. En muchas familias se derraman unas gotas para los razana antes de beber."
+  - "Tiene primos según las regiones: el betsabetsa, un vino de caña fermentado de la costa este, y el trembo, un vino de palma o de coco. En los barrios populares, el toaka se vende también por vasos en pequeños bares, y es ahí donde los problemas de salud son más frecuentes."
+- heading: "Lo que dice la ley desde 2026"
+  paragraphs:
+  - "Durante décadas, el toaka gasy se produjo y vendió sin marco legal, pese a varias propuestas de ley bloqueadas en el Senado. El texto se aprobó finalmente en 2025. El 28 de enero de 2026, el Alto Tribunal Constitucional lo declaró conforme y definió el toaka gasy como una bebida alcohólica elaborada según la práctica tradicional malgache, por fermentación o destilación de vegetales o de miel. La ley se promulgó en la primavera de 2026."
+  bullets:
+  - "Cada productor necesita una autorización de su municipio, con una cuota de producción"
+  - "El grado alcohólico está limitado al 44 %"
+  - "Antes de venderse, el toaka debe pasar el control de la agencia sanitaria del Ministerio de Salud"
+  - "La producción, el transporte y la venta pasan a ser legales, pero solo dentro de este marco"
+- heading: "Probarlo sin riesgo"
+  paragraphs:
+  - "Si le ofrecen un vaso en una fiesta, un pequeño sorbo basta para honrar a sus anfitriones. También puede verter unas gotas en el suelo para los antepasados, y el gesto se agradecerá. Nadie se lo tomará a mal si no termina el vaso."
+  - "En cambio, no compre toaka en una botella reutilizada y sin etiqueta, en un mercado o al borde de la carretera. Con la ley, deberían extenderse las botellas controladas y etiquetadas, y son las únicas que conviene comprar. Si ve borroso, tiene un fuerte dolor de vientre o se encuentra mal unas horas después de beber, vaya a urgencias sin esperar."
+tips:
+- kind: bonplan
+  text: "Como recuerdo, elija un ron arreglado en botella etiquetada, o un toaka controlado con el nombre de su productor."
+- kind: avoid
+  text: "Aceptar vaso tras vaso por complacer. El toaka gasy suele ser muy fuerte y sube rápido."
+faq:
+- q: "¿Qué es el toaka gasy?"
+  a: "Es el ron tradicional malgache, destilado sobre todo a partir de zumo de caña fermentado, a menudo en las aldeas. Acompaña las fiestas y los ritos familiares."
+- q: "¿Es legal el toaka gasy?"
+  a: "Sí, desde 2026. La ley permite producirlo y venderlo con autorización del municipio, un grado alcohólico limitado al 44 % y un control sanitario antes de la venta."
+- q: "¿Es peligroso el toaka gasy?"
+  a: "Puede serlo si está mal destilado, porque los primeros chorros contienen metanol, muy tóxico. Beba solo pequeñas cantidades y nunca alcohol sin etiqueta comprado al borde de la carretera."
+- q: "¿Se puede llevar toaka gasy a casa?"
+  a: "Una botella cerrada y etiquetada puede ir en la maleta facturada, dentro de los límites de aduana para el alcohol. Evite las botellas reutilizadas, que gotean y cuyo contenido se desconoce."
+sources:
+- name: "L'Express de Madagascar, enero de 2026: luz verde al comercio del toaka gasy (en francés)"
+  url: "https://www.lexpress.mg/2026/01/controle-de-constitutionnalite-feu-vert.html"
+- name: "Newsmada: salud pública, aumentan los problemas ligados al alcohol (en francés)"
+  url: "https://newsmada.com/?p=184152"
+related:
+- preparer/rhum-arrange
+- preparer/boissons
+- culture/famadihana
+- culture/circoncision
+- culture/vin
+- preparer/rapporter-douane
+- preparer/souvenirs
+"checked_on": "24 de diciembre de 2026"

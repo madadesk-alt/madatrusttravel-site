@@ -1,0 +1,93 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Baleines hors de Sainte-Marie"
+title: "Voir les baleines à Madagascar ailleurs qu'à Sainte-Marie"
+description: "Baie d'Antongil, Anakao, Ifaty, Fort-Dauphin, Nosy Be : où voir les baleines à bosse loin de la foule de Sainte-Marie, à quelle saison et avec quoi combiner."
+intro: "Sainte-Marie est le site le plus connu, et en juillet-août ses bateaux se suivent dans le canal. Les baleines à bosse fréquentent pourtant presque toutes les côtes de Madagascar. Les observer ailleurs permet souvent d'éviter la foule, de les combiner avec une autre région, ou simplement de les voir plus tard dans la saison."
+"facts_title": "L'essentiel"
+facts:
+- label: "Saison générale"
+  value: "Juin-septembre à l'est, jusqu'en octobre au sud-ouest"
+- label: "Nosy Be"
+  value: "Août-novembre, surtout août-octobre"
+- label: "Le plus calme"
+  value: "La baie d'Antongil, près de Maroantsetra"
+- label: "Le plus tardif"
+  value: "Le Sud-Ouest et Nosy Be"
+sections:
+- heading: "La baie d'Antongil, pour les voir loin de tout"
+  paragraphs:
+  - "Au nord de Sainte-Marie, la grande baie d'Antongil est l'une des principales zones de reproduction et de mise bas des baleines à bosse dans l'océan Indien. Les chercheurs de la Wildlife Conservation Society y ont décrit ce site d'hivernage dès 1997. La saison suit celle de Sainte-Marie, de juillet à septembre."
+  - "On y arrive en avion à Maroantsetra. Les sorties en bateau se combinent avec la forêt de Masoala ou l'île de Nosy Mangabe, où vivent les aye-aye. C'est la côte la plus pluvieuse du pays, même en hiver : prévoyez des journées de mer annulées et une bonne veste."
+- heading: "Le Sud-Ouest, d'Anakao à Andavadoaka"
+  paragraphs:
+  - "Autour de Tuléar, les premières baleines arrivent vers la mi-juin, et les guides locaux annoncent une saison de plusieurs mois. Elles fréquentent les lagons d'Anakao, d'Ifaty, de Salary et d'Andavadoaka, et la baie de Saint-Augustin. Les sauts s'observent souvent en milieu de journée."
+  - "Les hôtels et les piroguiers vezo organisent les sorties. Une journée à Anakao peut réunir baleines et visite de l'îlot de Nosy Ve, où nichent des phaétons à queue rouge. C'est aussi la région la plus sèche et la plus ensoleillée en juillet-août."
+- heading: "Fort-Dauphin, le long de la côte sud"
+  paragraphs:
+  - "Des baleines équipées de balises au large d'Anakao ont ensuite longé toute la côte sud jusqu'à Fort-Dauphin. On les aperçoit parfois depuis la côte, et des prestataires de la ville proposent des sorties en mer."
+  - "La mer y est souvent agitée et le vent fort : ici, les sorties dépendent beaucoup de la météo. L'avantage, c'est de combiner les baleines avec Berenty, la baie de Lokaro ou le parc d'Andohahela."
+- heading: "Nosy Be et le Nord-Ouest, en fin de saison"
+  paragraphs:
+  - "Autour de Nosy Be, de Tsarabanjina et de l'archipel des Mitsio, les baleines à bosse arrivent plus tard, vers août, et restent parfois jusqu'en novembre. C'est une bonne option si vous voyagez en octobre."
+  - "C'est aussi là, près de Nosy Be et de Nosy Iranja, que des chercheurs ont observé pour la première fois dans son milieu la baleine d'Omura, une espèce décrite seulement en 2003. Elle est discrète et aucune sortie ne garantit de la voir. Entre septembre et décembre, la région offre aussi la baignade avec les requins-baleines."
+- heading: "Quel site choisir ?"
+  paragraphs:
+  - "Le choix dépend surtout du mois et du reste de votre voyage."
+  table:
+    head:
+    - "Site"
+    - "Meilleurs mois"
+    - "Accès"
+    - "À combiner avec"
+    rows:
+    - - "Baie d'Antongil"
+      - "Juillet-septembre"
+      - "Vol pour Maroantsetra"
+      - "Masoala, Nosy Mangabe"
+    - - "Anakao, Ifaty, Andavadoaka"
+      - "Mi-juin-octobre"
+      - "Route ou bateau depuis Tuléar"
+      - "Nosy Ve, plages, RN7"
+    - - "Fort-Dauphin"
+      - "Juillet-octobre"
+      - "Vol pour Fort-Dauphin"
+      - "Berenty, Lokaro"
+    - - "Nosy Be et Mitsio"
+      - "Août-novembre"
+      - "Vol pour Nosy Be"
+      - "Îles, requins-baleines"
+tips:
+- kind: bonplan
+  text: "En septembre, le Sud-Ouest et Nosy Be sont souvent plus sûrs que l'est, où la saison se termine. Les baleineaux y sont plus grands et plus joueurs."
+- kind: avoid
+  text: "Choisir le bateau le moins cher sans demander les règles d'approche. Un bon piroguier coupe le moteur à distance et ne poursuit pas une mère avec son petit."
+faq:
+- q: "Où voir des baleines à Madagascar en dehors de Sainte-Marie ?"
+  a: "Dans la baie d'Antongil près de Maroantsetra, dans le Sud-Ouest autour d'Anakao, Ifaty et Andavadoaka, à Fort-Dauphin et autour de Nosy Be."
+- q: "Peut-on voir des baleines à Madagascar en octobre ?"
+  a: "Oui, surtout dans le Sud-Ouest et autour de Nosy Be, où la saison dure plus longtemps qu'à Sainte-Marie."
+- q: "Voit-on des baleines à Nosy Be ?"
+  a: "Oui, des baleines à bosse d'août à novembre environ, et parfois la rare baleine d'Omura. Les requins-baleines y passent aussi de septembre à décembre."
+- q: "Quel site est le moins fréquenté ?"
+  a: "La baie d'Antongil. Elle demande un vol jusqu'à Maroantsetra et une météo souvent pluvieuse, mais on y croise peu d'autres bateaux."
+sources:
+- name: "Wildlife Conservation Society Madagascar (en anglais) : la baleine à bosse"
+  url: "https://madagascar.wcs.org/Wildlife/Humpback-whale.aspx"
+- name: "L'Express de Madagascar, juillet 2026 : Atsimo Andrefana, la saison des baleines s'ouvre"
+  url: "https://www.lexpress.mg/2026/07/atsimo-andrefana-la-saison-des-baleines.html"
+related:
+- nature/baleines
+- preparer/requins-baleines
+- destinations/maroantsetra
+- destinations/anakao
+- destinations/fort-dauphin
+- destinations/nosy-be
+- destinations/andavadoaka
+- preparer/septembre-novembre
+"checked_on": "24 décembre 2026"
