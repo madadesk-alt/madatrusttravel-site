@@ -1,58 +1,64 @@
 template: destination
-name: Diego-Suarez
-title: 'Diego-Suarez (Antsiranana): Emerald Sea, Amber Mountain'
-description: 'Practical guide to Diego-Suarez: the Emerald Sea, Amber Mountain, the Red Tsingy, Ankarana, when to go and how to get there.'
+name: "Diego-Suarez"
+title: "Diego-Suarez (Antsiranana): Emerald Sea, Amber Mountain"
+description: "Practical guide to Diego-Suarez: the Emerald Sea, Amber Mountain, the Red Tsingy, Ankarana, when to go and how to get there."
 favourite: false
-photo_note: 'Real photo to come: Emerald Sea or Diego bay'
+"photo_note": "Real photo to come: Emerald Sea or Diego bay"
 breadcrumb:
-- name: Madagascar
+- name: "Madagascar"
   page: index
-- name: Destinations
+- name: "Destinations"
   page: destinations
-- name: The North
-verified_on: '[DATE]'
-verified_by: '[NAME / AGENCY]'
-quote_title: Diego-Suarez at the best price
-verdict: 'A town of colonial architecture on a huge bay, surrounded by very different sights: a turquoise lagoon, highland rainforest, grey and red tsingy. It serves as a base for exploring the north and combines with Nosy Be. Allow three to five days for the town, the Emerald Sea, Montagne d''Ambre and the Ankarana tsingy. The wind blows hard from April to November: good for kitesurfing, less so for crossings in small boats. The RN6 links the town to Nosy Be in a day''s drive.'
+- name: "The North"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "Diego-Suarez at the best price"
+verdict: "A town of colonial architecture on a huge bay, surrounded by very different sights: a turquoise lagoon, highland rainforest, grey and red tsingy. It serves as a base for exploring the north and combines with Nosy Be. Allow three to five days for the town, the Emerald Sea, Montagne d'Ambre and the Ankarana tsingy. The wind blows hard from April to November: good for kitesurfing, less so for crossings in small boats. The RN6 links the town to Nosy Be in a day's drive."
 likes:
-- The boat trip to the Emerald Sea
-- The forest and waterfalls of Amber Mountain
-- So many different landscapes in a few days
+- "The boat trip to the Emerald Sea"
+- "The forest and waterfalls of Amber Mountain"
+- "So many different landscapes in a few days"
 dislikes:
-- The wind, sometimes very strong in the dry season
-- Sights that are far apart and need a vehicle
+- "The wind, sometimes very strong in the dry season"
+- "Sights that are far apart and need a vehicle"
 sights:
-- name: Emerald Sea
+- name: "Emerald Sea"
   must: true
-  text: A turquoise lagoon at the mouth of the bay, by boat from Ramena.
-- name: Amber Mountain National Park
+  text: "A turquoise lagoon at the mouth of the bay, by boat from Ramena."
+- name: "Amber Mountain National Park"
   must: true
-  text: Mountain rainforest, waterfalls, crater lakes and chameleons.
-- name: The Three Bays
-  text: Sakalava, Pigeons and Dunes bays, wild and windswept.
-- name: Red Tsingy
-  text: Laterite formations carved by erosion, in striking colours.
-- name: Ankarana Reserve
-  text: 'Grey tsingy, caves and dry forest, further south. The main entrance, at Mahamasina, is about 108 km south of Diego: 2 to 3 hours by road.'
+  text: "Mountain rainforest, waterfalls, crater lakes and chameleons."
+- name: "The Three Bays"
+  text: "Sakalava, Pigeons and Dunes bays, wild and windswept."
+- name: "Red Tsingy"
+  text: "Laterite formations carved by erosion, in striking colours."
+- name: "Ankarana Reserve"
+  text: "Grey tsingy, caves and dry forest, further south. The main entrance, at Mahamasina, is about 108 km south of Diego: 2 to 3 hours by road."
+- name: "Windsor Castle"
+  text: "A French fort from 1900 on a 390 m rock, overlooking Courrier Bay."
+- name: "Montagne des Français"
+  text: "Between Diego and Ramena, trails up to viewpoints over the bay."
+- name: "Colonial Diego"
+  text: "The old Hôtel des Mines, the 1907 courthouse and the Résidence, on foot."
 tips:
 - kind: bonplan
-  text: Sakalava Bay is a well-known kitesurfing spot when the wind is up.
+  text: "Sakalava Bay is a well-known kitesurfing spot when the wind is up."
 - kind: avoid
-  text: 'Leaving for the Emerald Sea in late morning: the wind often picks up during the day and the crossing gets rough.'
-getting_there:
-- how: By air from Tana
-  text: domestic flights to Diego-Suarez. About 2 hours from Tana, normally daily.
-- how: From Nosy Be
-  text: boat to Ankify, then road north. Allow 30 to 45 minutes by boat, then about 250 km and 5 to 8 hours by road depending on its condition.
+  text: "Leaving for the Emerald Sea in late morning: the wind often picks up during the day and the crossing gets rough."
+"getting_there":
+- how: "By air from Tana"
+  text: "domestic flights to Diego-Suarez. About 2 hours from Tana, normally daily."
+- how: "From Nosy Be"
+  text: "boat to Ankify, then road north. Allow 30 to 45 minutes by boat, then about 250 km and 5 to 8 hours by road depending on its condition."
 facts:
-- label: How long to stay
-  value: 3 to 5 days
-- label: Best time
-  value: May to November
-- label: Combine with
-  value: Nosy Be, Ankarana
-- label: Budget
-  value: 'Indicative range: about $65 to $130 per day per person on the ground, for two, excluding flights'
+- label: "How long to stay"
+  value: "3 to 5 days"
+- label: "Best time"
+  value: "May to November"
+- label: "Combine with"
+  value: "Nosy Be, Ankarana"
+- label: "Budget"
+  value: "Indicative range: about $65 to $130 per day per person on the ground, for two, excluding flights"
 related:
 - destinations/nosy-lonjo
 - destinations/nosy-hara
@@ -60,13 +66,20 @@ related:
 - preparer/meilleure-saison
 - destinations/tsingy-rouges
 faq:
-- q: Can I combine Diego-Suarez and Nosy Be?
-  a: Yes, it's a classic northern route via Ankify. Allow at least a week for both.
-- q: Can I visit the Emerald Sea all year round?
-  a: Yes, but the trip depends on the weather and the wind. Your agency will advise the best day on the spot, and boats leave early in the morning.
-- q: How many days should I spend in Diego?
-  a: Three to five days, plus one for the Three Bays and the red tsingy.
-- q: Is the wind a problem?
-  a: It blows hard from April to November, which suits kitesurfing, especially at Sakalava Bay, but rocks small boats. Plan your sea trips for the morning.
-- q: How do I get to Diego-Suarez?
-  a: The easiest way is to fly from Tana, about two hours, with flights in principle every day. By road from Nosy Be, take the boat to Ankify, then five to eight hours by road.
+- q: "Can I combine Diego-Suarez and Nosy Be?"
+  a: "Yes, it's a classic northern route via Ankify. Allow at least a week for both."
+- q: "What is there to see in the town itself?"
+  a: "The colonial quarter, with the old Hôtel des Mines, the courthouse and the Résidence, then the Tsena market. For views, walk up Montagne des Français or Windsor Castle."
+- q: "Can I visit the Emerald Sea all year round?"
+  a: "Yes, but the trip depends on the weather and the wind. Your agency will advise the best day on the spot, and boats leave early in the morning."
+- q: "How many days should I spend in Diego?"
+  a: "Three to five days, plus one for the Three Bays and the red tsingy."
+- q: "Is the wind a problem?"
+  a: "It blows hard from April to November, which suits kitesurfing, especially at Sakalava Bay, but rocks small boats. Plan your sea trips for the morning."
+- q: "How do I get to Diego-Suarez?"
+  a: "The easiest way is to fly from Tana, about two hours, with flights in principle every day. By road from Nosy Be, take the boat to Ankify, then five to eight hours by road."
+sources:
+- name: "Routard: Hôtel de la Marine"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/diego-suarez-antsiranana/hotel-de-la-marine"
+- name: "Lonely Planet: things to see in Diego Suarez"
+  url: "https://www.lonelyplanet.com/madagascar/northern-madagascar/diego-suarez-antsiranana/attractions"

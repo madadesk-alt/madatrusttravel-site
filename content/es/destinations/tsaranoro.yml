@@ -1,0 +1,72 @@
+template: destination
+name: "Valle del Tsaranoro"
+title: "Valle del Tsaranoro: escalada, senderismo y el Camaleón"
+description: "El valle del Tsaranoro, al pie del Andringitra: paredes de granito de 800 m, escalada, subida al Camaleón, vuelta al macizo por el Karambony y lodges."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinos"
+  page: destinations
+- name: "Las Tierras Altas"
+"verified_on": "[FECHA]"
+"verified_by": "[NOMBRE / AGENCIA]"
+"quote_title": "Tsaranoro al mejor precio"
+verdict: "Al sur de Ambalavao, el valle del Tsaranoro se abre al pie del macizo del Andringitra. Lo domina una pared de granito de unos 800 m, y escaladores de todo el mundo vienen a abrir vías. Los senderistas encuentran rutas de un día, de la roca del Camaleón a la vuelta al macizo. Al atardecer, los lodges al pie de los acantilados miran cómo el sol se pone sobre la roca."
+likes:
+- "Las puestas de sol sobre la pared del Tsaranoro"
+- "Rutas para todos los niveles, saliendo del lodge"
+dislikes:
+- "Una pista larga desde Ambalavao"
+- "Vías de escalada comprometidas, solo para escaladores con experiencia"
+sights:
+- name: "La pared del Tsaranoro"
+  must: true
+  text: "Una cara de granito de unos 800 m, lugar de escalada de nivel mundial."
+- name: "El Camaleón"
+  must: true
+  text: "Una cima de 1 540 m coronada por una roca con forma de camaleón."
+- name: "La gran vuelta por el Karambony"
+  text: "Un día de marcha alrededor del macizo, con una cresta aérea."
+- name: "El bosque de los catta"
+  text: "Un bosque sagrado cerca de los lodges, donde viven lémures de cola anillada."
+tips:
+- kind: bonplan
+  text: "Prevea al menos dos noches: un día para el Camaleón y otro para la vuelta al macizo o una escalada. Combínelo con el pico Boby en el parque vecino."
+- kind: avoid
+  text: "Salir de ruta sin agua ni sombrero. El valle está muy expuesto y no hay donde abastecerse en los senderos."
+"getting_there":
+- how: "Desde Ambalavao"
+  text: "por la RN7 y luego una pista hacia el sur hasta Vohitsaoka y el valle, en 4x4."
+- how: "En taxi-brousse"
+  text: "hasta Vohitsaoka, y luego unas dos horas a pie hasta los lodges."
+facts:
+- label: "Cuánto tiempo"
+  value: "De dos a cuatro noches"
+- label: "Mejor época"
+  value: "De abril a noviembre, estación seca"
+- label: "Altitud"
+  value: "Tsaranoro 1 910 m, Camaleón 1 540 m"
+- label: "Para quién"
+  value: "Senderistas y escaladores"
+related:
+- destinations/andringitra
+- destinations/ambalavao
+- preparer/trekking
+- preparer/rn7
+- nature/maki-catta
+- destinations/fianarantsoa
+faq:
+- q: "¿Dónde está el valle del Tsaranoro?"
+  a: "Al sur de Fianarantsoa y Ambalavao, en el borde del parque nacional del Andringitra, en las Tierras Altas del sur."
+- q: "¿Hay que ser escalador para ir?"
+  a: "No. La mayoría de los visitantes viene a caminar. Las rutas al Camaleón o alrededor del macizo no requieren escalar."
+- q: "¿Dónde dormir en el valle?"
+  a: "Varios lodges se encuentran al pie de los acantilados, entre ellos Camp Catta y Tsarasoa. Reserve en temporada alta."
+- q: "¿Tsaranoro o Andringitra?"
+  a: "Se combinan. El valle es una base cómoda, y el parque vecino del Andringitra permite subir al pico Boby."
+sources:
+- name: "Routard: valle del Tsaranoro"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"
+- name: "theCrag: macizo del Tsaranoro"
+  url: "https://www.thecrag.com/fr/grimper/madagascar/area/944828925"

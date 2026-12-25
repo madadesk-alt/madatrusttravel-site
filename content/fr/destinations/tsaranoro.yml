@@ -1,0 +1,72 @@
+template: destination
+name: "Vallée du Tsaranoro"
+title: "Vallée du Tsaranoro : escalade, randonnée et Caméléon"
+description: "La vallée du Tsaranoro, au pied de l'Andringitra : falaises de granit de 800 m, escalade, ascension du Caméléon, tour du massif par le Karambony et lodges."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "Les Hautes Terres"
+"verified_on": "[DATE]"
+"verified_by": "[NOM / AGENCE]"
+"quote_title": "Tsaranoro au meilleur prix"
+verdict: "Au sud d'Ambalavao, la vallée du Tsaranoro s'ouvre au pied du massif de l'Andringitra. Une paroi de granit d'environ 800 m la domine, et les grimpeurs du monde entier viennent y ouvrir des voies. Les marcheurs y trouvent des randonnées à la journée, du rocher du Caméléon au tour du massif. Le soir, les lodges au pied des falaises regardent le soleil se coucher sur la roche."
+likes:
+- "Les couchers de soleil sur la falaise du Tsaranoro"
+- "Des randonnées pour tous les niveaux, au départ du lodge"
+dislikes:
+- "Une piste longue depuis Ambalavao"
+- "Des voies d'escalade engagées, réservées aux grimpeurs confirmés"
+sights:
+- name: "La falaise du Tsaranoro"
+  must: true
+  text: "Une paroi de granit d'environ 800 m, site d'escalade de niveau mondial."
+- name: "Le Caméléon"
+  must: true
+  text: "Un sommet de 1 540 m coiffé d'un rocher en forme de caméléon."
+- name: "Le grand tour par le Karambony"
+  text: "Une journée de marche autour du massif, avec une crête aérienne."
+- name: "La forêt des catta"
+  text: "Un bois sacré près des lodges, où vivent des lémurs catta."
+tips:
+- kind: bonplan
+  text: "Prévoyez deux nuits au moins : une journée pour le Caméléon, une pour le tour du massif ou une ascension. Combinez avec le pic Boby dans le parc voisin."
+- kind: avoid
+  text: "Partir en randonnée sans eau ni chapeau. La vallée est très exposée, et il n'y a pas de point de ravitaillement sur les sentiers."
+"getting_there":
+- how: "Depuis Ambalavao"
+  text: "par la RN7 puis une piste vers le sud jusqu'à Vohitsaoka et la vallée, en 4x4."
+- how: "En taxi-brousse"
+  text: "jusqu'à Vohitsaoka, puis environ deux heures de marche jusqu'aux lodges."
+facts:
+- label: "Combien de temps"
+  value: "Deux à quatre nuits"
+- label: "Meilleure période"
+  value: "D'avril à novembre, saison sèche"
+- label: "Altitude"
+  value: "Tsaranoro 1 910 m, Caméléon 1 540 m"
+- label: "Pour qui"
+  value: "Randonneurs et grimpeurs"
+related:
+- destinations/andringitra
+- destinations/ambalavao
+- preparer/trekking
+- preparer/rn7
+- nature/maki-catta
+- destinations/fianarantsoa
+faq:
+- q: "Où se trouve la vallée du Tsaranoro ?"
+  a: "Au sud de Fianarantsoa et d'Ambalavao, en bordure du parc national d'Andringitra, sur les Hautes Terres du Sud."
+- q: "Faut-il être grimpeur pour y aller ?"
+  a: "Non. La plupart des visiteurs viennent pour marcher. Les randonnées au Caméléon ou autour du massif ne demandent pas d'escalade."
+- q: "Où dormir dans la vallée ?"
+  a: "Plusieurs lodges sont installés au pied des falaises, dont Camp Catta et Tsarasoa. Réservez en haute saison."
+- q: "Tsaranoro ou Andringitra ?"
+  a: "Les deux se combinent. La vallée sert de base confortable, et le parc d'Andringitra, voisin, permet l'ascension du pic Boby."
+sources:
+- name: "Routard : vallée de Tsaranoro"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"
+- name: "theCrag : massif du Tsaranoro"
+  url: "https://www.thecrag.com/fr/grimper/madagascar/area/944828925"

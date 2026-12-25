@@ -1,58 +1,64 @@
 template: destination
-name: Diego-Suarez
-title: 'Diego-Suarez (Antsiranana) : mer d''Émeraude, Montagne d''Ambre'
-description: 'Guide pratique de Diego-Suarez : mer d''Émeraude, Montagne d''Ambre, Tsingy rouges, Ankarana, quand partir et comment y aller.'
+name: "Diego-Suarez"
+title: "Diego-Suarez (Antsiranana) : mer d'Émeraude, Montagne d'Ambre"
+description: "Guide pratique de Diego-Suarez : mer d'Émeraude, Montagne d'Ambre, Tsingy rouges, Ankarana, quand partir et comment y aller."
 favourite: false
-photo_note: 'Photo réelle à fournir : mer d''Émeraude ou baie de Diego'
+"photo_note": "Photo réelle à fournir : mer d'Émeraude ou baie de Diego"
 breadcrumb:
-- name: Madagascar
+- name: "Madagascar"
   page: index
-- name: Destinations
+- name: "Destinations"
   page: destinations
-- name: Le Nord
-verified_on: '[DATE]'
-verified_by: '[NOM / AGENCE]'
-quote_title: Diego-Suarez au meilleur prix
-verdict: 'Une ville à l''architecture coloniale au bord d''une immense baie, entourée de sites très variés : lagon turquoise, forêt humide d''altitude, tsingy gris et rouges. Elle sert de base pour explorer le Nord et se combine avec Nosy Be. Comptez trois à cinq jours pour la ville, la mer d''Émeraude, la Montagne d''Ambre et les tsingy de l''Ankarana. Le vent souffle fort d''avril à novembre : bon pour le kitesurf, moins pour les traversées en petit bateau. La RN6 relie la ville à Nosy Be en une journée de route.'
+- name: "Le Nord"
+"verified_on": "[DATE]"
+"verified_by": "[NOM / AGENCE]"
+"quote_title": "Diego-Suarez au meilleur prix"
+verdict: "Une ville à l'architecture coloniale au bord d'une immense baie, entourée de sites très variés : lagon turquoise, forêt humide d'altitude, tsingy gris et rouges. Elle sert de base pour explorer le Nord et se combine avec Nosy Be. Comptez trois à cinq jours pour la ville, la mer d'Émeraude, la Montagne d'Ambre et les tsingy de l'Ankarana. Le vent souffle fort d'avril à novembre : bon pour le kitesurf, moins pour les traversées en petit bateau. La RN6 relie la ville à Nosy Be en une journée de route."
 likes:
-- La sortie en bateau vers la mer d'Émeraude
-- La forêt et les cascades de la Montagne d'Ambre
-- La variété des paysages en quelques jours
+- "La sortie en bateau vers la mer d'Émeraude"
+- "La forêt et les cascades de la Montagne d'Ambre"
+- "La variété des paysages en quelques jours"
 dislikes:
-- Le vent, parfois très fort en saison sèche
-- Des sites éloignés les uns des autres, qui demandent un véhicule
+- "Le vent, parfois très fort en saison sèche"
+- "Des sites éloignés les uns des autres, qui demandent un véhicule"
 sights:
-- name: Mer d'Émeraude
+- name: "Mer d'Émeraude"
   must: true
-  text: Lagon turquoise à l'entrée de la baie, en bateau depuis Ramena.
-- name: Parc national de la Montagne d'Ambre
+  text: "Lagon turquoise à l'entrée de la baie, en bateau depuis Ramena."
+- name: "Parc national de la Montagne d'Ambre"
   must: true
-  text: Forêt humide d'altitude, cascades, lacs de cratère et caméléons.
-- name: Les Trois Baies
-  text: Baie de Sakalava, des Pigeons et des Dunes, sauvages et ventées.
-- name: Tsingy rouges
-  text: Formations de latérite sculptées par l'érosion, aux couleurs étonnantes.
-- name: Réserve de l'Ankarana
-  text: Tsingy gris, grottes et forêt sèche, plus au sud. L'entrée principale, à Mahamasina, est à environ 108 km au sud de Diego, soit 2 à 3 heures de route.
+  text: "Forêt humide d'altitude, cascades, lacs de cratère et caméléons."
+- name: "Les Trois Baies"
+  text: "Baie de Sakalava, des Pigeons et des Dunes, sauvages et ventées."
+- name: "Tsingy rouges"
+  text: "Formations de latérite sculptées par l'érosion, aux couleurs étonnantes."
+- name: "Réserve de l'Ankarana"
+  text: "Tsingy gris, grottes et forêt sèche, plus au sud. L'entrée principale, à Mahamasina, est à environ 108 km au sud de Diego, soit 2 à 3 heures de route."
+- name: "Windsor Castle"
+  text: "Un fort français de 1900 sur un piton de 390 m, vue sur la baie du Courrier."
+- name: "La Montagne des Français"
+  text: "Entre Diego et Ramena, des sentiers vers des belvédères sur la baie."
+- name: "Le Diego colonial"
+  text: "Ancien Hôtel des Mines, tribunal de 1907 et Résidence, à pied."
 tips:
 - kind: bonplan
-  text: La baie de Sakalava est un spot réputé de kitesurf quand le vent souffle.
+  text: "La baie de Sakalava est un spot réputé de kitesurf quand le vent souffle."
 - kind: avoid
-  text: 'Partir vers la mer d''Émeraude en fin de matinée : le vent se lève souvent dans la journée et la traversée devient agitée.'
-getting_there:
-- how: En avion depuis Tana
-  text: vols intérieurs vers Diego-Suarez. Environ 2 heures depuis Tana, vols en principe quotidiens.
-- how: Depuis Nosy Be
-  text: bateau jusqu'à Ankify, puis route vers le nord. Comptez 30 à 45 minutes de bateau, puis environ 250 km et 5 à 8 heures de route selon l'état de la chaussée.
+  text: "Partir vers la mer d'Émeraude en fin de matinée : le vent se lève souvent dans la journée et la traversée devient agitée."
+"getting_there":
+- how: "En avion depuis Tana"
+  text: "vols intérieurs vers Diego-Suarez. Environ 2 heures depuis Tana, vols en principe quotidiens."
+- how: "Depuis Nosy Be"
+  text: "bateau jusqu'à Ankify, puis route vers le nord. Comptez 30 à 45 minutes de bateau, puis environ 250 km et 5 à 8 heures de route selon l'état de la chaussée."
 facts:
-- label: Combien de jours
-  value: 3 à 5 jours
-- label: Meilleure période
-  value: Mai à novembre
-- label: À combiner avec
-  value: Nosy Be, Ankarana
-- label: Budget
-  value: 'Fourchette indicative : environ 60 à 120 € par jour et par personne sur place, à deux, hors vols'
+- label: "Combien de jours"
+  value: "3 à 5 jours"
+- label: "Meilleure période"
+  value: "Mai à novembre"
+- label: "À combiner avec"
+  value: "Nosy Be, Ankarana"
+- label: "Budget"
+  value: "Fourchette indicative : environ 60 à 120 € par jour et par personne sur place, à deux, hors vols"
 related:
 - destinations/nosy-lonjo
 - destinations/nosy-hara
@@ -60,13 +66,20 @@ related:
 - preparer/meilleure-saison
 - destinations/tsingy-rouges
 faq:
-- q: Peut-on combiner Diego-Suarez et Nosy Be ?
-  a: Oui, c'est le circuit classique du Nord, en passant par Ankify. Comptez au moins une semaine pour les deux. La route est longue, cinq à huit heures, mais elle passe par l'Ankarana, qu'on peut visiter en chemin.
-- q: La mer d'Émeraude se visite-t-elle toute l'année ?
-  a: Oui, mais la sortie dépend de la météo et du vent. Votre agence vous conseillera le meilleur jour sur place, et l'on embarque tôt le matin.
-- q: Combien de jours prévoir à Diego ?
-  a: Trois à cinq jours, plus un pour les Trois Baies et les tsingy rouges.
-- q: Le vent est-il gênant ?
-  a: Il souffle fort d'avril à novembre, ce qui convient au kitesurf, notamment à la baie de Sakalava, mais secoue les petits bateaux. Prévoyez vos sorties en mer le matin.
-- q: Comment aller à Diego-Suarez ?
-  a: Le plus simple est l'avion depuis Tana, en environ deux heures, avec des vols en principe quotidiens. Par la route depuis Nosy Be, comptez le bateau jusqu'à Ankify puis cinq à huit heures de route.
+- q: "Peut-on combiner Diego-Suarez et Nosy Be ?"
+  a: "Oui, c'est le circuit classique du Nord, en passant par Ankify. Comptez au moins une semaine pour les deux. La route est longue, cinq à huit heures, mais elle passe par l'Ankarana, qu'on peut visiter en chemin."
+- q: "Que voir dans la ville même ?"
+  a: "Le quartier colonial, avec l'ancien Hôtel des Mines, le tribunal et la Résidence, puis le marché du Tsena. Pour la vue, montez à la Montagne des Français ou à Windsor Castle."
+- q: "La mer d'Émeraude se visite-t-elle toute l'année ?"
+  a: "Oui, mais la sortie dépend de la météo et du vent. Votre agence vous conseillera le meilleur jour sur place, et l'on embarque tôt le matin."
+- q: "Combien de jours prévoir à Diego ?"
+  a: "Trois à cinq jours, plus un pour les Trois Baies et les tsingy rouges."
+- q: "Le vent est-il gênant ?"
+  a: "Il souffle fort d'avril à novembre, ce qui convient au kitesurf, notamment à la baie de Sakalava, mais secoue les petits bateaux. Prévoyez vos sorties en mer le matin."
+- q: "Comment aller à Diego-Suarez ?"
+  a: "Le plus simple est l'avion depuis Tana, en environ deux heures, avec des vols en principe quotidiens. Par la route depuis Nosy Be, comptez le bateau jusqu'à Ankify puis cinq à huit heures de route."
+sources:
+- name: "Routard : Hôtel de la Marine"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/diego-suarez-antsiranana/hotel-de-la-marine"
+- name: "Lonely Planet : que voir à Diego-Suarez"
+  url: "https://www.lonelyplanet.com/madagascar/northern-madagascar/diego-suarez-antsiranana/attractions"

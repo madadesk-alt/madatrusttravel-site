@@ -1,0 +1,73 @@
+template: destination
+name: "Mananara-Nord"
+title: "Mananara-Nord: selva húmeda, aye-aye y parque marino"
+description: "Mananara-Nord, en la costa este: un parque nacional de selva húmeda de baja altitud, la isla de los Aye-aye, los islotes de Nosy Antafana y el acceso por Sahasoa."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinos"
+  page: destinations
+- name: "El Este"
+"verified_on": "[FECHA]"
+"verified_by": "[NOMBRE / AGENCIA]"
+"quote_title": "Mananara al mejor precio"
+verdict: "Una pequeña ciudad aislada de la costa este, entre Tamatave y la bahía de Antongil. Alrededor, el parque nacional de Mananara-Nord protege una de las últimas selvas húmedas de baja altitud del país, y su parte marina fue la primera creada en Madagascar. Se viene por la selva, por la isla de los Aye-aye y por la calma de una costa casi sin turistas. El acceso es difícil, y eso también la protege."
+likes:
+- "Una selva húmeda de llanura, rara en Madagascar"
+- "La posibilidad de ver un aye-aye de noche"
+dislikes:
+- "La carretera costera, larga e imprevisible"
+- "Lémures no siempre visibles, y un circuito al que hay que llegar caminando"
+sights:
+- name: "El parque nacional de Mananara-Nord"
+  must: true
+  text: "Selva húmeda de baja altitud, indris, varis y lémures pardos."
+- name: "La isla de los Aye-aye"
+  must: true
+  text: "Un islote privado en el río, conocido por sus salidas nocturnas."
+- name: "Nosy Antafana"
+  text: "La parte marina del parque: tres islotes, arrecifes y aves marinas."
+- name: "La ciudad y la costa"
+  text: "Una pequeña ciudad betsimisaraka, de clavo y vainilla."
+tips:
+- kind: bonplan
+  text: "Quédese al menos tres noches: una para la isla de los Aye-aye, un día para la selva desde Sahasoa y otro para Nosy Antafana si el mar lo permite."
+- kind: avoid
+  text: "Prever un trayecto ajustado por carretera. La RN5 costera puede llevar varios días según el estado de las balsas y los puentes: deje margen."
+"getting_there":
+- how: "En avión"
+  text: "la opción más práctica, cuando hay vuelos a Mananara. Consulte los horarios del momento."
+- how: "Por carretera"
+  text: "la RN5 desde Tamatave, unos 280 km de carretera difícil, con balsas."
+facts:
+- label: "Cuánto tiempo"
+  value: "Tres o cuatro noches"
+- label: "Mejor época"
+  value: "De septiembre a noviembre, los meses más secos"
+- label: "Parque"
+  value: "23 000 ha de selva y 1 000 ha de mar"
+- label: "Acceso"
+  value: "Oficina del parque en Sahasoa, 30 km al sur"
+related:
+- destinations/nosy-antafana
+- nature/aye-aye
+- destinations/maroantsetra
+- destinations/sainte-marie
+- destinations/tamatave
+- nature/indri
+- preparer/parcs-nationaux-tarifs
+faq:
+- q: "¿Dónde está Mananara-Nord?"
+  a: "En la costa este de Madagascar, en la región de Analanjirofo, a unos 280 km al norte de Tamatave y al sur de la bahía de Antongil."
+- q: "¿Se pueden ver aye-aye en Mananara?"
+  a: "Sí, con buenas posibilidades, en una salida nocturna a la isla de los Aye-aye, cerca de la ciudad. El parque también los tiene, pero allí son más difíciles de ver."
+- q: "¿Hace falta permiso para el parque?"
+  a: "Sí. Pase por la oficina de Madagascar National Parks en Sahasoa, donde le asignan un guía."
+- q: "¿Cómo llegar a Mananara?"
+  a: "En avión cuando hay línea; si no, por la carretera costera desde Tamatave. Es larga y lenta."
+sources:
+- name: "Lonely Planet: parque nacional de Mananara Nord"
+  url: "https://www.lonelyplanet.com/madagascar/mananara/attractions/parc-national-de-mananara-nord/a/poi-sig/1436836/355367"
+- name: "MadaCamp: parque nacional de Mananara-Nord"
+  url: "https://www.madacamp.com/Mananara_Nord_National_Park"

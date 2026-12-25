@@ -1,0 +1,72 @@
+template: destination
+name: "Tsaranoro Valley"
+title: "Tsaranoro Valley: climbing, hiking and the Chameleon"
+description: "Tsaranoro Valley at the foot of Andringitra: 800 m granite walls, climbing, the hike up the Chameleon, the round of the massif via Karambony, and lodges."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "The Highlands"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "Tsaranoro at the best price"
+verdict: "South of Ambalavao, the Tsaranoro Valley opens at the foot of the Andringitra massif. A granite wall about 800 m high towers over it, and climbers from all over the world come to open routes. Walkers find day hikes, from the Chameleon rock to the round of the massif. In the evening, the lodges at the foot of the cliffs watch the sun set on the rock."
+likes:
+- "Sunsets on the Tsaranoro wall"
+- "Hikes for every level, straight from the lodge"
+dislikes:
+- "A long track from Ambalavao"
+- "Committing climbing routes, for experienced climbers only"
+sights:
+- name: "The Tsaranoro wall"
+  must: true
+  text: "A granite face about 800 m high, a world-class climbing site."
+- name: "The Chameleon"
+  must: true
+  text: "A 1,540 m summit topped by a rock shaped like a chameleon."
+- name: "The big round via Karambony"
+  text: "A day's walk around the massif, with an airy ridge."
+- name: "The catta forest"
+  text: "A sacred wood near the lodges where ring-tailed lemurs live."
+tips:
+- kind: bonplan
+  text: "Plan at least two nights: one day for the Chameleon, one for the round of the massif or a climb. Combine with Pic Boby in the neighbouring park."
+- kind: avoid
+  text: "Setting off on a hike without water or a hat. The valley is very exposed, and there is nowhere to refill on the trails."
+"getting_there":
+- how: "From Ambalavao"
+  text: "on the RN7 then a track south to Vohitsaoka and the valley, by 4x4."
+- how: "By bush taxi"
+  text: "to Vohitsaoka, then about two hours' walk to the lodges."
+facts:
+- label: "How long"
+  value: "Two to four nights"
+- label: "Best time"
+  value: "April to November, the dry season"
+- label: "Altitude"
+  value: "Tsaranoro 1,910 m, Chameleon 1,540 m"
+- label: "For whom"
+  value: "Hikers and climbers"
+related:
+- destinations/andringitra
+- destinations/ambalavao
+- preparer/trekking
+- preparer/rn7
+- nature/maki-catta
+- destinations/fianarantsoa
+faq:
+- q: "Where is the Tsaranoro Valley?"
+  a: "South of Fianarantsoa and Ambalavao, on the edge of Andringitra National Park, in the southern Highlands."
+- q: "Do I need to be a climber to go?"
+  a: "No. Most visitors come to walk. The hikes up the Chameleon or around the massif need no climbing."
+- q: "Where can I stay in the valley?"
+  a: "Several lodges sit at the foot of the cliffs, including Camp Catta and Tsarasoa. Book ahead in high season."
+- q: "Tsaranoro or Andringitra?"
+  a: "They go together. The valley is a comfortable base, and the neighbouring Andringitra park lets you climb Pic Boby."
+sources:
+- name: "Routard: Tsaranoro Valley"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"
+- name: "theCrag: Tsaranoro massif"
+  url: "https://www.thecrag.com/fr/grimper/madagascar/area/944828925"

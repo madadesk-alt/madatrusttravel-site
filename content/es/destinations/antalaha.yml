@@ -1,0 +1,71 @@
+template: destination
+name: "Antalaha"
+title: "Antalaha: la capital de la vainilla en la costa noreste"
+description: "Antalaha, a 80 km al sur de Sambava: casas de la vainilla frente a la bahía, talleres de preparación, dhows en el puerto y la ruta del Cabo Este hacia Masoala."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinos"
+  page: destinations
+- name: "El Norte"
+"verified_on": "[FECHA]"
+"verified_by": "[NOMBRE / AGENCIA]"
+"quote_title": "Antalaha al mejor precio"
+verdict: "Antalaha no era más que un pueblo en el siglo XIX. La vainilla la convirtió en una ciudad próspera a principios del XX, y buena parte de la producción mundial ha pasado por su puerto. No hay museo ni circuito montado: se viene a ver a los preparadores trabajar, las grandes casas coloniales levantadas con el dinero de la vaina, y a seguir hacia el Cabo Este y Masoala. Es una parada para viajeros curiosos en la costa de la Vainilla."
+likes:
+- "Las grandes casas de la vainilla alineadas frente a la bahía"
+- "Ver secar las vainas y clasificarlas a mano"
+dislikes:
+- "Ninguna infraestructura turística: todo pasa por un guía o su hotel"
+- "La temporada de ciclones, de finales de diciembre a mediados de abril"
+sights:
+- name: "Los talleres de vainilla"
+  must: true
+  text: "Vainas al sol, clasificación y atado: un guía le lleva a ver la preparación."
+- name: "Las casas de la vainilla"
+  text: "Grandes mansiones coloniales frente a la bahía, construidas por los negociantes."
+- name: "El puerto y los dhows"
+  text: "Un puerto más hecho para los veleros de madera que para el baño."
+- name: "La ruta del Cabo Este"
+  text: "La pista hacia el sur, puerta de la península de Masoala."
+tips:
+- kind: bonplan
+  text: "Combine Antalaha con Sambava y Marojejy: una carretera asfaltada une las dos ciudades y verá toda la costa de la Vainilla en pocos días."
+- kind: avoid
+  text: "Comprar vainilla demasiado barata en la calle sin olerla ni tocarla. Una buena vaina es flexible, brillante y muy perfumada."
+"getting_there":
+- how: "Desde Sambava"
+  text: "por carretera, unos 80 km hacia el sur."
+- how: "En avión"
+  text: "vuelos nacionales a Sambava, a veces a Antalaha según la época. Pregunte a su agencia."
+facts:
+- label: "Cuánto tiempo"
+  value: "Uno o dos días"
+- label: "Mejor época"
+  value: "De abril a octubre, estación seca"
+- label: "Región"
+  value: "SAVA, costa de la Vainilla"
+- label: "Acceso"
+  value: "80 km al sur de Sambava"
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/masoala
+- preparer/vanille
+- destinations/maroantsetra
+- itineraires/nord-12-jours
+faq:
+- q: "¿Dónde está Antalaha?"
+  a: "En la costa noreste de Madagascar, en la región SAVA, a unos 80 km al sur de Sambava. Con Sambava, Vohémar y Andapa forma lo que se llama la costa de la Vainilla."
+- q: "¿Se puede ver la preparación de la vainilla?"
+  a: "Sí, pero no hay nada organizado para turistas. Pida a su hotel o a un guía que le presente a un preparador."
+- q: "¿Cuándo ir a Antalaha?"
+  a: "De abril a octubre, en la estación seca. De finales de diciembre a mediados de abril la costa está expuesta a los ciclones."
+- q: "¿Se puede llegar a Masoala desde Antalaha?"
+  a: "Sí, por la pista del Cabo Este. Cuente al menos un día, en estación seca y con un chófer que conozca la ruta."
+sources:
+- name: "Evaneos: Antalaha y su vainilla"
+  url: "https://www.evaneos.fr/madagascar/voyage/explorer/939-1-antalaha/"
+- name: "Lonely Planet: la costa de la Vainilla"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"

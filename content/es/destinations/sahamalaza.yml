@@ -1,0 +1,69 @@
+template: destination
+name: "Sahamalaza"
+title: "Sahamalaza: el parque del lémur de ojos azules, al noroeste"
+description: "La península de Sahamalaza, al sur de Nosy Be: bosque seco de Ankarafa, lémur de ojos azules, manglares y reserva de la biosfera de la Unesco. Acceso y consejos."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinos"
+  page: destinations
+- name: "El Noroeste"
+"verified_on": "[FECHA]"
+"verified_by": "[NOMBRE / AGENCIA]"
+"quote_title": "Sahamalaza al mejor precio"
+verdict: "En la costa noroeste, entre Ambanja y Analalava, la península de Sahamalaza protege las últimas poblaciones del lémur de ojos azules, uno de los primates más amenazados de la isla. El parque mezcla bosque seco, manglares, arrecifes y praderas marinas, y forma con las islas Radama una reserva de la biosfera de la Unesco. Es un destino para naturalistas pacientes: pocas instalaciones, mucha calma."
+likes:
+- "La mirada azul del lémur flavifrons, que solo se ve aquí"
+- "Un bosque y una bahía sin multitudes"
+dislikes:
+- "Un acceso largo y un alojamiento muy sencillo"
+- "Un bosque seco fragmentado, donde hay que caminar con el guía"
+sights:
+- name: "El bosque de Ankarafa"
+  must: true
+  text: "El circuito principal, para el lémur de ojos azules y el lepilémur de Sahamalaza."
+- name: "La bahía y los manglares"
+  text: "Ocho especies de mangle, aves y piraguas de pesca."
+- name: "Las islas Radama"
+  text: "La parte marina del parque, mar adentro, a la que se llega en barco."
+- name: "Los lugares sagrados"
+  text: "Catorce lugares de culto, a respetar con el guía."
+tips:
+- kind: bonplan
+  text: "Entre en el bosque temprano por la mañana o al final de la tarde: los lémures están activos y el calor del bosque seco se soporta mejor."
+- kind: avoid
+  text: "Llegar sin reserva ni contacto local. El alojamiento es escaso y muy sencillo: organice la logística con antelación con una agencia o el parque."
+"getting_there":
+- how: "Desde Nosy Be"
+  text: "en barco hacia el sur, unos 100 km de navegación, a menudo dentro de un crucero."
+- how: "Por tierra"
+  text: "por la pista hacia Analalava, más rudimentaria, con un vehículo y un chófer con experiencia."
+facts:
+- label: "Cuánto tiempo"
+  value: "Dos o tres noches"
+- label: "Mejor época"
+  value: "De abril a noviembre, estación seca"
+- label: "Estatus"
+  value: "Parque nacional, reserva de la biosfera Unesco"
+- label: "Especie emblemática"
+  value: "El lémur de ojos azules"
+related:
+- destinations/archipel-des-radama
+- destinations/nosy-be
+- destinations/ambanja
+- nature/lemuriens
+- preparer/croisiere-voilier
+- preparer/mangroves-dauphins
+faq:
+- q: "¿Dónde ver el lémur de ojos azules?"
+  a: "En el bosque de Ankarafa, en el parque nacional de Sahamalaza, en la costa noroeste. Allí viven sus últimas poblaciones salvajes."
+- q: "¿Cómo llegar a Sahamalaza?"
+  a: "Lo más habitual es en barco desde Nosy Be, o por la pista vía Analalava. Las dos opciones exigen organizarse con antelación."
+- q: "¿Sahamalaza y las islas Radama son el mismo parque?"
+  a: "Sí. El parque nacional Sahamalaza-Islas Radama reúne la península y el archipiélago, con una parte terrestre y otra marina."
+sources:
+- name: "Madagascar National Parks: Sahamalaza-Islas Radama"
+  url: "https://parcs-madagascar.com/en/parc/sahamalaza-iles-radama-2/"
+- name: "AEECL: parque nacional Sahamalaza-Islas Radama"
+  url: "https://aeecl.org/index.php/sahamalaza-iles-radama-national-park/"

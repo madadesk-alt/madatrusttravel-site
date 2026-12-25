@@ -1,0 +1,69 @@
+template: destination
+name: "Pueblo de las Tortugas de Ifaty"
+title: "Pueblo de las Tortugas de Ifaty: tortugas radiadas y araña"
+description: "El Village des Tortues de Mangily-Ifaty, cerca de Tulear: más de 1 000 tortugas radiadas y araña salvadas del tráfico, cuidados y liberación. Visita de una hora."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinos"
+  page: destinations
+- name: "El Sur"
+"verified_on": "[FECHA]"
+"verified_by": "[NOMBRE / AGENCIA]"
+"quote_title": "Ifaty al mejor precio"
+verdict: "Cerca del bosque de Reniala, en Mangily-Ifaty, este parque de 7 hectáreas acoge tortugas incautadas por aduanas y policía. Viven más de 1 000 tortugas radiadas y tortugas araña, dos especies del sur amenazadas por el tráfico. La visita guiada dura menos de una hora y explica cómo se cuidan antes de liberarlas. Es una buena pausa entre dos días de playa."
+likes:
+- "Ver de cerca la tortuga radiada, con su caparazón estrellado"
+- "Una visita corta, útil, que apoya la conservación"
+dislikes:
+- "Recintos, no tortugas en libertad"
+- "El calor a mediodía"
+sights:
+- name: "Los recintos de tortugas radiadas"
+  must: true
+  text: "Cientos de tortugas de caparazón estrellado, de todas las edades."
+- name: "Las tortugas araña"
+  text: "Una pequeña tortuga del sur, con dibujo de tela de araña."
+- name: "La guardería"
+  text: "Las crías, criadas a resguardo antes de su liberación."
+- name: "El bosque de Reniala"
+  text: "El bosque espinoso vecino, para combinar la misma mañana."
+tips:
+- kind: bonplan
+  text: "Combine Reniala al amanecer con el Pueblo de las Tortugas justo después, antes del calor fuerte. Están a pocos minutos uno del otro."
+- kind: avoid
+  text: "Comprar una tortuga, un caparazón o un objeto de carey en el mercado. Está prohibido y financia el tráfico que el centro combate."
+"getting_there":
+- how: "Desde Tulear"
+  text: "unos 25 a 30 km al norte, por la carretera de Ifaty."
+- how: "Desde Ifaty o Mangily"
+  text: "a pie, en bici o en tuk-tuk, por una pequeña pista cerca de la playa."
+facts:
+- label: "Cuánto tiempo"
+  value: "Menos de una hora"
+- label: "Dónde"
+  value: "Mangily-Ifaty, al norte de Tulear"
+- label: "Especies"
+  value: "Tortuga radiada y tortuga araña"
+- label: "Creado"
+  value: "En 1999, por SOPTOM y ASE"
+related:
+- destinations/tulear-ifaty
+- nature/tortues
+- destinations/anakao
+- nature/foret-epineuse
+- itineraires/grand-sud-8-jours
+- preparer/rapporter-douane
+faq:
+- q: "¿Dónde está el Pueblo de las Tortugas?"
+  a: "En Mangily-Ifaty, a unos 25 a 30 km al norte de Tulear, cerca de la reserva de Reniala."
+- q: "¿Cuánto dura la visita?"
+  a: "Menos de una hora, con un guía que presenta las especies y el trabajo del centro."
+- q: "¿Se liberan las tortugas?"
+  a: "Sí. El centro cría y cuida las tortugas incautadas y luego libera grupos en zonas protegidas y vigiladas."
+sources:
+- name: "Lonely Planet: Village des Tortues"
+  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/village-des-tortues/a/poi-sig/1435783/355404"
+- name: "CEPF: salvar las tortugas radiadas del sur de Madagascar"
+  url: "https://cepf.net/node/37692"

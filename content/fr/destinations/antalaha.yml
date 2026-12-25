@@ -1,0 +1,71 @@
+template: destination
+name: "Antalaha"
+title: "Antalaha : la capitale de la vanille, sur la côte nord-est"
+description: "Antalaha, à 80 km au sud de Sambava : maisons de la vanille face à la baie, ateliers de préparation, boutres au port et route du Cap Est vers Masoala."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "Le Nord"
+"verified_on": "[DATE]"
+"verified_by": "[NOM / AGENCE]"
+"quote_title": "Antalaha au meilleur prix"
+verdict: "Antalaha n'était qu'un village au XIXe siècle. La vanille en a fait une ville prospère au début du XXe, et une bonne part de la production mondiale est passée par son port. Il n'y a ni musée ni circuit tout prêt : on vient voir des préparateurs au travail, les grandes maisons coloniales bâties avec l'argent de la gousse, et partir vers le Cap Est et Masoala. C'est une étape pour voyageurs curieux, sur la côte de la Vanille."
+likes:
+- "Les grandes maisons de la vanille alignées face à la baie"
+- "Voir les gousses sécher et se trier à la main"
+dislikes:
+- "Aucune infrastructure touristique : tout passe par un guide ou votre hôtel"
+- "La saison des cyclones, de fin décembre à mi-avril"
+sights:
+- name: "Les ateliers de vanille"
+  must: true
+  text: "Gousses étalées au soleil, tri et mise en bottes : la préparation se visite avec un guide."
+- name: "Les maisons de la vanille"
+  text: "De grandes demeures coloniales face à la baie, bâties par les négociants."
+- name: "Le port et les boutres"
+  text: "Un port plus fait pour les voiliers de bois que pour la baignade."
+- name: "La route du Cap Est"
+  text: "La piste vers le sud, porte d'entrée de la presqu'île de Masoala."
+tips:
+- kind: bonplan
+  text: "Combinez Antalaha avec Sambava et Marojejy : la route goudronnée relie les deux villes, et vous voyez toute la côte de la Vanille en quelques jours."
+- kind: avoid
+  text: "Acheter de la vanille trop bon marché dans la rue sans la sentir ni la toucher. Une bonne gousse est souple, brillante et très parfumée."
+"getting_there":
+- how: "Depuis Sambava"
+  text: "par la route, environ 80 km vers le sud."
+- how: "En avion"
+  text: "vols intérieurs vers Sambava, parfois vers Antalaha selon les périodes. Renseignez-vous auprès de votre agence."
+facts:
+- label: "Combien de temps"
+  value: "Un à deux jours"
+- label: "Meilleure période"
+  value: "D'avril à octobre, saison sèche"
+- label: "Région"
+  value: "SAVA, côte de la Vanille"
+- label: "Accès"
+  value: "80 km au sud de Sambava"
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/masoala
+- preparer/vanille
+- destinations/maroantsetra
+- itineraires/nord-12-jours
+faq:
+- q: "Où se trouve Antalaha ?"
+  a: "Sur la côte nord-est de Madagascar, dans la région SAVA, à environ 80 km au sud de Sambava. Avec Sambava, Vohémar et Andapa, elle forme ce qu'on appelle la côte de la Vanille."
+- q: "Peut-on visiter une préparation de vanille ?"
+  a: "Oui, mais rien n'est organisé pour les touristes. Passez par votre hôtel ou un guide, qui vous présentera un préparateur."
+- q: "Quand aller à Antalaha ?"
+  a: "D'avril à octobre, pendant la saison sèche. De fin décembre à mi-avril, la côte est exposée aux cyclones."
+- q: "Peut-on rejoindre Masoala depuis Antalaha ?"
+  a: "Oui, par la piste du Cap Est. Comptez au moins une journée, en saison sèche et avec un chauffeur qui connaît la route."
+sources:
+- name: "Evaneos : Antalaha et sa vanille"
+  url: "https://www.evaneos.fr/madagascar/voyage/explorer/939-1-antalaha/"
+- name: "Lonely Planet : la côte de la Vanille"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"

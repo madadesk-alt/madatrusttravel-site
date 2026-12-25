@@ -1,0 +1,65 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Museums and parks in Tana"
+title: "What to see in Antananarivo: museums, palaces and parks"
+description: "Antananarivo beyond the Rova: Andafiavaratra palace, Tsimbazaza park and its elephant bird skeletons, the birds of Lake Tsarasaotra, the upper town and Lake Anosy."
+intro: "Many travellers pass through Tana without stopping. Yet the capital has enough to fill a day besides the Queen's Palace. The former Prime Minister's palace holds the treasures saved from the fire at the Rova. Tsimbazaza park puts lemurs next to skeletons of giant birds. A small lake in an industrial district shelters birds found nowhere else."
+"facts_title": "Key facts"
+facts:
+- label: "For whom"
+  value: "A free day on arrival or before the flight home"
+- label: "Upper town"
+  value: "Andafiavaratra, Andohalo and the Rova, on foot"
+- label: "Nature in town"
+  value: "Tsimbazaza and Lake Tsarasaotra"
+- label: "Tip"
+  value: "Taxi between districts, and no valuables on show"
+sections:
+- heading: "Andafiavaratra palace"
+  paragraphs:
+  - "Andafiavaratra palace stands in the upper town, a few minutes from the Rova. It was the home of Rainilaiarivony, the Prime Minister who ruled the kingdom from 1864 to 1895 and married three queens in turn. After the Rova burned in 1995, the palace became the museum for the royal objects saved from the flames: portraits, clothes, furniture and items from court life."
+  - "Visit it before going up to the Rova. The Queen's Palace, still being restored, makes more sense once you have seen who lived there and how. The collections are due to move to the restored Rova eventually."
+- heading: "Tsimbazaza park"
+  paragraphs:
+  - "South of the centre, the Tsimbazaza botanical and zoological park shows labelled plants from all over the island and several lemur species. It is a good introduction before heading into the forest."
+  - "The park museum is worth the detour. It displays subfossil skeletons of extinct species, including an aepyornis, the elephant bird, and its eggs. Allow one to two hours for the park and the museum."
+- heading: "Lake Tsarasaotra"
+  paragraphs:
+  - "Tsarasaotra park surrounds Lake Alarobia, north of the centre, in the middle of a factory district. It is a Ramsar site, protected under the convention on wetlands. It is a refuge and nesting site for waterbirds, including several threatened species found only in Madagascar."
+  - "Come early in the morning or late in the afternoon, with binoculars. There is an entrance fee and opening hours can change, so check before you go."
+- heading: "Upper town, museums and Lake Anosy"
+  paragraphs:
+  - "From Andafiavaratra, keep walking to Andohalo, the oldest public square in the city, and its Cathedral of the Immaculate Conception. The way climbs to the Rova past old brick houses with verandas."
+  - "In the lower town, the Museum of Art and Archaeology in Isoraka shows the island's excavations and ancient objects free of charge. Lake Anosy and its war memorial are close by. In October and November the jacarandas around it bloom purple. Soarano station, at the end of Avenue de l'Indépendance, is worth a look."
+tips:
+- kind: bonplan
+  text: "Do the upper town in the morning while it is cool: Andafiavaratra, Andohalo, then the Rova, on foot. Keep Tsimbazaza or Tsarasaotra for the afternoon."
+- kind: avoid
+  text: "Walking alone in the lower town at dusk, or taking out a phone in the Analakely crowds. Take a taxi between districts."
+faq:
+- q: "What can I see in Tana in one day?"
+  a: "The upper town in the morning, with Andafiavaratra palace, Andohalo and the Rova. In the afternoon, Tsimbazaza park or Lake Tsarasaotra, and a walk through Analakely market if you like crowds."
+- q: "Where can I see lemurs in Tana?"
+  a: "At Tsimbazaza park, in town. Lemurs' Park, about 22 km south-west, shows them free-ranging in a botanical park."
+- q: "Is the Andafiavaratra museum open?"
+  a: "It can usually be visited, but hours change and it closes on some days. Check locally or with your agency the day before."
+sources:
+- name: "Routard: Andafiavaratra museum"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/tananarive-antananarivo/musee-d-andafiavaratra-ou-palais-du-premier-ministre"
+- name: "Lonely Planet: things to see in Antananarivo"
+  url: "https://www.lonelyplanet.com/madagascar/antananarivo/attractions"
+related:
+- destinations/antananarivo
+- preparer/excursions-depuis-tana
+- itineraires/tana-2-jours
+- preparer/se-deplacer-tana
+- preparer/ou-dormir-tana
+- nature/especes-disparues
+- preparer/oiseaux-d-eau
+- culture/douze-collines
+"checked_on": "25 December 2026"

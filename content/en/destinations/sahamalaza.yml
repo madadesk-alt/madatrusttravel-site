@@ -1,0 +1,69 @@
+template: destination
+name: "Sahamalaza"
+title: "Sahamalaza: the blue-eyed black lemur's national park"
+description: "The Sahamalaza peninsula south of Nosy Be: Ankarafa dry forest, the blue-eyed black lemur, mangroves and a UNESCO biosphere reserve. Access and tips."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "The North-West"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "Sahamalaza at the best price"
+verdict: "On the north-west coast, between Ambanja and Analalava, the Sahamalaza peninsula protects the last populations of the blue-eyed black lemur, one of the island's most threatened primates. The park mixes dry forest, mangroves, reefs and seagrass, and together with the Radama islands it forms a UNESCO biosphere reserve. It is a place for patient naturalists: few facilities, a lot of quiet."
+likes:
+- "The blue gaze of the flavifrons lemur, seen only here"
+- "A forest and a bay without crowds"
+dislikes:
+- "Long access and very basic lodging"
+- "A patchy dry forest where you need to walk with the guide"
+sights:
+- name: "Ankarafa forest"
+  must: true
+  text: "The main circuit, for the blue-eyed black lemur and the Sahamalaza sportive lemur."
+- name: "The bay and its mangroves"
+  text: "Eight mangrove species, birds and fishing canoes."
+- name: "The Radama islands"
+  text: "The park's marine section offshore, reached by boat."
+- name: "Sacred sites"
+  text: "Fourteen places of worship, to be respected with the guide."
+tips:
+- kind: bonplan
+  text: "Go into the forest early in the morning or late in the afternoon: the lemurs are active, and the heat of the dry forest is easier to bear."
+- kind: avoid
+  text: "Turning up with no booking or local contact. Lodging is scarce and very basic: arrange logistics in advance with an agency or the park."
+"getting_there":
+- how: "From Nosy Be"
+  text: "by boat to the south, about 100 km of sailing, often as part of a cruise."
+- how: "Overland"
+  text: "by the rougher track towards Analalava, with an experienced vehicle and driver."
+facts:
+- label: "How long"
+  value: "Two to three nights"
+- label: "Best time"
+  value: "April to November, the dry season"
+- label: "Status"
+  value: "National park, UNESCO biosphere reserve"
+- label: "Flagship species"
+  value: "The blue-eyed black lemur"
+related:
+- destinations/archipel-des-radama
+- destinations/nosy-be
+- destinations/ambanja
+- nature/lemuriens
+- preparer/croisiere-voilier
+- preparer/mangroves-dauphins
+faq:
+- q: "Where can I see the blue-eyed black lemur?"
+  a: "In Ankarafa forest, in Sahamalaza National Park on the north-west coast. That is where its last wild populations live."
+- q: "How do I get to Sahamalaza?"
+  a: "Most often by boat from Nosy Be, or by the track via Analalava. Both need planning in advance."
+- q: "Are Sahamalaza and the Radama islands the same park?"
+  a: "Yes. Sahamalaza-Iles Radama National Park covers the peninsula and the archipelago, with a land section and a marine section."
+sources:
+- name: "Madagascar National Parks: Sahamalaza-Iles Radama"
+  url: "https://parcs-madagascar.com/en/parc/sahamalaza-iles-radama-2/"
+- name: "AEECL: Sahamalaza-Iles Radama National Park"
+  url: "https://aeecl.org/index.php/sahamalaza-iles-radama-national-park/"

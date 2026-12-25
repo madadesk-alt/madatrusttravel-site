@@ -1,0 +1,64 @@
+template: article
+kicker: "Preparar el viaje"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparar"
+  page: preparer
+name: "Trek por el país zafimaniry"
+title: "Trek por el país zafimaniry: aldeas, días y consejos"
+description: "Caminar por el país zafimaniry desde Antoetra, cerca de Ambositra: Ifasina, Sakaivo, Faliarivo, cuántos días prever, guía local, noches en las aldeas y temporada."
+intro: "Al sureste de Ambositra, un centenar de aldeas zafimaniry se reparten por las colinas. Muchas solo se alcanzan a pie, y ahí está la gracia del trek. Se camina entre arrozales en terrazas y restos de bosque, y se duerme en casas de madera montadas sin un solo clavo. El saber hacer de los tallistas zafimaniry figura en la lista del patrimonio inmaterial de la Unesco."
+"facts_title": "Lo esencial"
+facts:
+- label: "Salida"
+  value: "Antoetra, a unos 40 km de Ambositra"
+- label: "Duración"
+  value: "De la vuelta de un día al trek de una semana"
+- label: "Temporada"
+  value: "De abril a noviembre, la estación seca"
+- label: "Imprescindible"
+  value: "Un guía local, contratado en Antoetra o en Ambositra"
+sections:
+- heading: "Quiénes son los zafimaniry"
+  paragraphs:
+  - "Unos 25 000 zafimaniry viven en un centenar de aldeas y caseríos, en las alturas al este de la RN7. Viven del arroz, del bosque y de la madera, que trabajan como nadie más en la isla."
+  - "Las casas se levantan con tablas y postes encajados, sin clavos ni bisagras, y se desmontan si la familia cambia de aldea. Puertas, postigos y ventanas llevan motivos geométricos tallados. A lo largo de los senderos se ven también estelas y tumbas. La talla que encontrará en los talleres de Ambositra viene de aquí."
+- heading: "Antoetra, el punto de partida"
+  paragraphs:
+  - "Desde Ambositra se toma la RN7 hacia el sur y se deja en Ivato por una pista de unos 26 km hasta Antoetra. Hace falta un 4x4, y el trayecto va más o menos rápido según el estado de la pista. Antoetra se considera la capital zafimaniry y es la aldea más visitada."
+  - "Con solo media jornada, Antoetra se visita sola. Pero las aldeas más bonitas están más lejos, en las crestas, y hay que caminar para verlas."
+- heading: "Las aldeas a las que se llega a pie"
+  paragraphs:
+  - "Ifasina es la meta clásica: unas dos horas de marcha desde Antoetra por un sendero fácil. La aldea está en una hondonada entre dos cadenas de colinas, y sus casas talladas la convierten en una especie de museo al aire libre. Sakaivo, más lejos y más alto, se alcanza en media jornada de marcha, con unos cientos de metros de subida."
+  - "En tres días o más, los guías enlazan Sakaivo con Faliarivo y Ankidodo, aldeas más aisladas. Las etapas duran de tres a seis horas, por senderos que suben y bajan sin parar, con pasos de río."
+- heading: "Dormir en la aldea"
+  paragraphs:
+  - "En un trek de varios días se duerme en casa de una familia, en una vivienda tradicional, o en tienda. La comodidad es mínima: una esterilla, a veces un colchón, sin electricidad, agua de la fuente. Se comparte el arroz de la familia. El guía se ocupa de la acogida y de las presentaciones."
+  - "Las noches son frías en estas alturas, sobre todo de junio a agosto. Lleve un saco de dormir caliente y una linterna frontal. Pregunte siempre antes de fotografiar a alguien o el interior de una casa."
+tips:
+- kind: bonplan
+  text: "Pase una noche en Ambositra antes del trek: saldrá temprano y verá los talleres de talla a la ida o a la vuelta."
+- kind: avoid
+  text: "Ir y volver deprisa a Antoetra desde la RN7. Solo verá la aldea más concurrida y se perderá la caminata, que es el corazón de la visita."
+faq:
+- q: "¿Cuántos días para un trek zafimaniry?"
+  a: "Un día basta para Antoetra e Ifasina. Tres días permiten llegar a Sakaivo, Faliarivo y Ankidodo durmiendo en las aldeas. Algunos treks duran hasta una semana."
+- q: "¿Hace falta guía?"
+  a: "Sí. Los senderos no están señalizados y el guía hace de enlace con las aldeas. Se encuentra en Antoetra o a través de una agencia de Ambositra."
+- q: "¿Es difícil el trek?"
+  a: "La vuelta de Ifasina es fácil. Las etapas de varios días piden buena forma: de tres a seis horas de marcha, muchas subidas y bajadas, y noches sin comodidades."
+sources:
+- name: "Routard: aldeas zafimaniry"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/villages-zafimaniry"
+- name: "Evaneos: Antoetra y sus alrededores"
+  url: "https://www.evaneos.fr/madagascar/voyage/explorer/923-1-antoetra-et-ses-environs/"
+related:
+- artisanat/bois-zafimaniry
+- destinations/ambositra
+- preparer/trekking
+- preparer/chez-l-habitant
+- preparer/rn7
+- destinations/fianarantsoa
+- culture/peuples
+"checked_on": "25 de diciembre de 2026"
