@@ -1,59 +1,74 @@
 template: article
-kicker: "Faune et flore"
+kicker: Faune et flore
 breadcrumb:
-- name: "Madagascar"
+- name: Madagascar
   page: index
-- name: "Faune et flore"
-name: "Grenouilles"
-title: "Grenouilles de Madagascar : mantelles et grenouille tomate"
-description: "Des centaines d'espèces de grenouilles vivent à Madagascar, presque toutes uniques à l'île. Mantelle dorée, grenouille tomate, rainettes, et où les voir."
-intro: "On vient à Madagascar pour les lémuriens et les caméléons, et l'on repart souvent ébloui par les grenouilles. Orange vif, rouge tomate, vertes aux yeux dorés : l'île en compte des centaines d'espèces, presque toutes endémiques. Une sortie de nuit sous la pluie suffit pour en voir une dizaine."
-"facts_title": "L'essentiel"
+- name: Faune et flore
+name: Grenouilles
+title: 'Grenouilles de Madagascar : mantelles et grenouille tomate'
+description: Des centaines d'espèces de grenouilles vivent à Madagascar, presque toutes uniques à l'île. Mantelle dorée, grenouille tomate, rainettes, et où les voir.
+intro: 'On vient à Madagascar pour les lémuriens et les caméléons, et l''on repart souvent ébloui par les grenouilles. Orange vif, rouge tomate, vertes aux yeux dorés : l''île en compte des centaines d''espèces, presque toutes endémiques. Une sortie de nuit sous la pluie suffit pour en voir une dizaine.'
+facts_title: L'essentiel
 facts:
-- label: "Espèces"
-  value: "Plusieurs centaines, presque toutes endémiques"
-- label: "La plus célèbre"
-  value: "La mantelle dorée, 2 à 2,6 cm"
-- label: "La plus ronde"
-  value: "La grenouille tomate, près de Maroantsetra"
-- label: "Meilleur moment"
-  value: "Les nuits de saison des pluies"
+- label: Espèces
+  value: Plusieurs centaines, presque toutes endémiques
+- label: La plus célèbre
+  value: La mantelle dorée, 2 à 2,6 cm
+- label: La plus ronde
+  value: La grenouille tomate, près de Maroantsetra
+- label: Meilleur moment
+  value: Les nuits de saison des pluies
 sections:
-- heading: "Les mantelles, petits bijoux toxiques"
+- heading: Un monde à part
   paragraphs:
-  - "Les mantelles sont de petites grenouilles terrestres, actives le jour, aux couleurs vives. On en connaît environ dix-sept espèces, toutes malgaches. Leur peau contient des toxines qui les rendent désagréables pour les prédateurs, comme les grenouilles venimeuses d'Amérique du Sud, auxquelles elles ressemblent sans leur être apparentées."
-  - "La mantelle dorée mesure 2 à 2,6 cm et vit dans quelques marais à pandanus au-dessus de 900 mètres, autour d'Andasibe et Moramanga. Elle est en danger critique, menacée par la perte de son habitat et par le commerce d'animaux de compagnie."
-- heading: "La grenouille tomate et les rainettes"
+  - 'On compte un peu plus de 300 espèces de grenouilles décrites à Madagascar, et les analyses génétiques en révèlent des centaines d''autres qui n''ont pas encore de nom. Presque toutes sont endémiques : elles n''existent qu''ici.'
+  - Les chercheurs considèrent l'île comme l'un des endroits au monde où l'on peut voir le plus d'espèces et d'individus en une seule nuit. La déforestation et le changement climatique menacent pourtant beaucoup d'entre elles.
+- heading: Les mantelles, petits bijoux toxiques
+  paragraphs:
+  - Les mantelles sont de petites grenouilles terrestres, actives le jour, aux couleurs vives. On en connaît environ dix-sept espèces, toutes malgaches. Leur peau contient des toxines qui les rendent désagréables pour les prédateurs, comme les grenouilles venimeuses d'Amérique du Sud, auxquelles elles ressemblent sans leur être apparentées.
+  - La mantelle dorée mesure 2 à 2,6 cm et vit dans quelques marais à pandanus au-dessus de 900 mètres, autour d'Andasibe et Moramanga. Elle est en danger critique, menacée par la perte de son habitat et par le commerce d'animaux de compagnie.
+- heading: La grenouille tomate et les rainettes
   photo: destinations/maroantsetra
   paragraphs:
-  - "La grenouille tomate est ronde et rouge vif, comme son nom l'indique. Elle vit dans la région de Maroantsetra, au nord-est, où on la croise parfois dans les fossés et les jardins à la saison des pluies."
-  - "Les rainettes du genre Boophis, appelées grenouilles aux yeux de bijou, ont de grands yeux brillants et une peau souvent décorée de motifs. On les trouve la nuit sur les feuilles au bord des ruisseaux, à Andasibe ou Ranomafana."
-- heading: "Une menace venue d'Asie"
+  - La grenouille tomate est ronde et rouge vif, comme son nom l'indique. Elle vit dans la région de Maroantsetra, au nord-est, où on la croise parfois dans les fossés et les jardins à la saison des pluies.
+  - Les rainettes du genre Boophis, appelées grenouilles aux yeux de bijou, ont de grands yeux brillants et une peau souvent décorée de motifs. On les trouve la nuit sur les feuilles au bord des ruisseaux, à Andasibe ou Ranomafana.
+- heading: Une menace venue d'Asie
   paragraphs:
-  - "Le crapaud asiatique, arrivé par le port de Tamatave vers 2010, s'est répandu sur la côte est. Il est toxique, et presque aucun animal malgache ne résiste à son venin. Les scientifiques suivent de près sa progression."
-- heading: "Où et comment les voir"
+  - Le crapaud asiatique, arrivé par le port de Tamatave vers 2010, s'est répandu sur la côte est. Il est toxique, et presque aucun animal malgache ne résiste à son venin. Les scientifiques suivent de près sa progression.
+- heading: Où et comment les voir
   bullets:
-  - "Sortie de nuit à Andasibe ou Ranomafana, idéalement après une averse."
-  - "Une lampe frontale et un guide qui connaît les ruisseaux."
-  - "Ne les touchez pas : les produits sur vos mains, crème solaire ou répulsif, leur font du mal, et certaines ont la peau toxique."
-  - "Restez sur le sentier pour ne pas écraser les œufs et les têtards."
+  - Sortie de nuit à Andasibe ou Ranomafana, idéalement après une averse.
+  - Une lampe frontale et un guide qui connaît les ruisseaux.
+  - 'Ne les touchez pas : les produits sur vos mains, crème solaire ou répulsif, leur font du mal, et certaines ont la peau toxique.'
+  - Restez sur le sentier pour ne pas écraser les œufs et les têtards.
+  paragraphs:
+  - 'La visite de nuit est indispensable : la plupart des grenouilles sont actives après le coucher du soleil, surtout pendant la saison des pluies, de novembre à mars. Les guides les repèrent à leur chant, le long des ruisseaux et sur les feuilles basses.'
 tips:
 - kind: bonplan
-  text: "Demandez au guide de vous faire écouter les chants : on entend souvent des dizaines de grenouilles avant d'en voir une."
+  text: 'Demandez au guide de vous faire écouter les chants : on entend souvent des dizaines de grenouilles avant d''en voir une.'
 - kind: avoid
-  text: "Acheter une grenouille ou un objet qui en contient : le commerce est un des grands dangers pour les mantelles."
+  text: 'Acheter une grenouille ou un objet qui en contient : le commerce est un des grands dangers pour les mantelles.'
 faq:
-- q: "Les grenouilles malgaches sont-elles dangereuses ?"
-  a: "Non, tant qu'on ne les touche pas. Les toxines des mantelles servent à décourager les prédateurs, pas à attaquer."
-- q: "Quelle est la meilleure saison ?"
-  a: "La saison chaude et humide, de novembre à mars, quand elles chantent et se reproduisent."
+- q: Combien y a-t-il d'espèces de grenouilles à Madagascar ?
+  a: Un peu plus de 300 espèces décrites, et probablement plusieurs centaines d'autres encore à décrire.
+- q: Où voir la mantelle dorée ?
+  a: Dans quelques zones humides autour de Moramanga, près d'Andasibe. Elle est rare et menacée ; un guide local saura si une observation est possible.
+- q: Les grenouilles malgaches sont-elles dangereuses ?
+  a: Non, tant qu'on ne les touche pas. Les toxines des mantelles servent à décourager les prédateurs, pas à attaquer.
+- q: Quelle est la meilleure saison ?
+  a: La saison chaude et humide, de novembre à mars, quand elles chantent et se reproduisent.
 sources:
-- name: "Wild Madagascar : les grenouilles de Madagascar (en anglais)"
-  url: "https://wildmadagascar.org/wildlife/frogs.html"
-- name: "Mongabay : le crapaud asiatique menace la faune malgache (en anglais)"
-  url: "https://news.mongabay.com/2018/07/madagascars-native-fauna-defenseless-against-toxic-invasive-toads/"
+- name: 'Wild Madagascar : les grenouilles de Madagascar (en anglais)'
+  url: https://wildmadagascar.org/wildlife/frogs.html
+- name: 'Mongabay : le crapaud asiatique menace la faune malgache (en anglais)'
+  url: https://news.mongabay.com/2018/07/madagascars-native-fauna-defenseless-against-toxic-invasive-toads/
+- name: 'Wikipédia : liste des amphibiens de Madagascar'
+  url: https://www.wikipedia.org/wiki/Amphibians_of_Madagascar
+- name: 'Mongabay : les grenouilles de Madagascar'
+  url: https://news.mongabay.com/2010/03/photos-madagascars-wonderful-and-wild-frogs-an-interview-with-sahonagasy
 related:
 - destinations/andasibe
 - preparer/balades-de-nuit
 - nature/cameleons
 - nature/geckos-serpents
+- preparer/insectes

@@ -1,75 +1,91 @@
 template: article
-name: "Vögel"
-title: "Madagaskars Vögel: Vangas, Seidenkuckucke und mehr"
-description: "Mehr als hundert Vogelarten leben nur auf Madagaskar, darunter ganze Familien. Die wichtigsten Arten, die besten Beobachtungsorte und die richtige Jahreszeit."
-kicker: "Tier- und Pflanzenwelt"
+name: Vögel
+title: 'Madagaskars Vögel: Vangas, Seidenkuckucke und mehr'
+description: Mehr als hundert Vogelarten leben nur auf Madagaskar, darunter ganze Familien. Die wichtigsten Arten, die besten Beobachtungsorte und die richtige Jahreszeit.
+kicker: Tier- und Pflanzenwelt
 breadcrumb:
-  - name: "Madagaskar"
-    page: index
-  - name: "Tier- und Pflanzenwelt"
-intro: "Nur wenige Reisende kommen wegen der Vögel nach Madagaskar. Dabei zählt die Insel rund 300 Arten, von denen über hundert nirgendwo sonst vorkommen. Fünf ganze Familien gibt es nur hier oder fast nur hier: Stelzenrallen, Erdracken, Lappenpittas, den Kurol und die Vangas. Viele lassen sich schon bei einem einfachen Spaziergang mit einem Guide beobachten."
-facts_title: "Das Wichtigste"
+- name: Madagaskar
+  page: index
+- name: Tier- und Pflanzenwelt
+intro: 'Nur wenige Reisende kommen wegen der Vögel nach Madagaskar. Dabei zählt die Insel rund 300 Arten, von denen über hundert nirgendwo sonst vorkommen. Fünf ganze Familien gibt es nur hier oder fast nur hier: Stelzenrallen, Erdracken, Lappenpittas, den Kurol und die Vangas. Viele lassen sich schon bei einem einfachen Spaziergang mit einem Guide beobachten.'
+facts_title: Das Wichtigste
 facts:
-  - label: "Arten"
-    value: "Rund 300, davon über 100 endemisch"
-  - label: "Eigene Familien"
-    value: "Stelzenrallen, Erdracken, Lappenpittas, Vangas, dazu der Kurol, den es auch auf den Komoren gibt"
-  - label: "Beste Orte"
-    value: "Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika"
-  - label: "Beste Zeit"
-    value: "September bis Dezember, wenn die Vögel singen und brüten"
-  - label: "Unverzichtbar"
-    value: "Ein spezialisierter Guide und ein Fernglas"
-
+- label: Arten
+  value: Rund 300, davon über 100 endemisch
+- label: Eigene Familien
+  value: Stelzenrallen, Erdracken, Lappenpittas, Vangas, dazu der Kurol, den es auch auf den Komoren gibt
+- label: Beste Orte
+  value: Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika
+- label: Beste Zeit
+  value: September bis Dezember, wenn die Vögel singen und brüten
+- label: Unverzichtbar
+  value: Ein spezialisierter Guide und ein Fernglas
 sections:
-  - heading: "Familien, die man nur hier sieht"
-    paragraphs:
-      - "Nehmen Sie die Vangas. Aus einem gemeinsamen Vorfahren haben sie je nach Nahrung sehr unterschiedliche Formen entwickelt, ähnlich wie die Darwinfinken auf Galápagos. Der Helmvanga trägt einen riesigen blauen Schnabel, der Sichelvanga einen langen gebogenen Schnabel zum Stochern in der Rinde, und der Bernier-Vanga lebt in den Regenwäldern des Ostens."
-      - "Erdracken sehen aus wie Eisvögel, die beschlossen haben, am Boden zu leben. Sie rennen durch das Laub und suchen Insekten. Stelzenrallen fliegen kaum. Der Kurol, ein großer Vogel mit langsamem Flug, ruft so, dass man es weit über dem Kronendach hört."
-  - heading: "Seidenkuckucke und ein paar Stars"
-    paragraphs:
-      - "Die Seidenkuckucke, auf Madagaskar Couas genannt, gibt es nur hier. Sie haben einen Fleck nackter blauer Haut ums Auge. Manche leben am Boden, wie der Riesenseidenkuckuck des Westens, andere in den Bäumen, wie der Blauseidenkuckuck des Ostens. Man sieht sie in fast allen Parks."
-      - "Der Madagaskar-Seeadler ist einer der seltensten Greifvögel der Welt. Er lebt an den Seen und Küsten des Westens. Der winzige, schillernde Madagaskar-Zwergfischer sitzt an Flussufern. Und im Süden lebt die Langschwanz-Erdracke nur in einem schmalen Streifen Dornenwald, weshalb fast alle Vogelkundler über Ifaty fahren."
-  - heading: "Wo man sie beobachtet"
-    photo: "destinations/ranomafana"
-    caption: "Der Regenwald von Ranomafana, einer der besten Orte für Vangas, Erdracken und Lappenpittas."
-    paragraphs:
-      - "Im Osten versammeln Andasibe-Mantadia und Ranomafana die meisten Regenwaldarten: Erdracken, Lappenpittas, Vangas und Seidenkuckucke. Masoala ist schwerer zu erreichen und beherbergt seltene Arten wie den Helmvanga."
-      - "Im Südwesten hat der Dornenwald von Ifaty und Tuléar mehrere Arten, die es nirgendwo sonst gibt, darunter die Monias-Stelzenralle und die Langschwanz-Erdracke. Im Nordwesten kann man im Nationalpark Ankarafantsika und an seinen Seen den Van-Dam-Vanga sehen und mit Glück den Seeadler."
-  - heading: "Wann kommen und wie planen"
-    paragraphs:
-      - "Von September bis Dezember brüten und singen die Vögel viel, was die Suche erleichtert. Die großen Regenfälle haben dann noch nicht begonnen. Die Touren starten früh am Morgen, wenn die Vögel am aktivsten sind."
-      - "Nehmen Sie einen spezialisierten Guide: Die guten kennen die Rufe, die Reviere und manchmal die Nester des Jahres. In den großen Parks fragen Sie bei der Buchung ausdrücklich nach einem Vogelguide."
-
+- heading: Familien, die man nur hier sieht
+  paragraphs:
+  - Nehmen Sie die Vangas. Aus einem gemeinsamen Vorfahren haben sie je nach Nahrung sehr unterschiedliche Formen entwickelt, ähnlich wie die Darwinfinken auf Galápagos. Der Helmvanga trägt einen riesigen blauen Schnabel, der Sichelvanga einen langen gebogenen Schnabel zum Stochern in der Rinde, und der Bernier-Vanga lebt in den Regenwäldern des Ostens.
+  - Erdracken sehen aus wie Eisvögel, die beschlossen haben, am Boden zu leben. Sie rennen durch das Laub und suchen Insekten. Stelzenrallen fliegen kaum. Der Kurol, ein großer Vogel mit langsamem Flug, ruft so, dass man es weit über dem Kronendach hört.
+- heading: Seidenkuckucke und ein paar Stars
+  paragraphs:
+  - Die Seidenkuckucke, auf Madagaskar Couas genannt, gibt es nur hier. Sie haben einen Fleck nackter blauer Haut ums Auge. Manche leben am Boden, wie der Riesenseidenkuckuck des Westens, andere in den Bäumen, wie der Blauseidenkuckuck des Ostens. Man sieht sie in fast allen Parks.
+  - Der Madagaskar-Seeadler ist einer der seltensten Greifvögel der Welt. Er lebt an den Seen und Küsten des Westens. Der winzige, schillernde Madagaskar-Zwergfischer sitzt an Flussufern. Und im Süden lebt die Langschwanz-Erdracke nur in einem schmalen Streifen Dornenwald, weshalb fast alle Vogelkundler über Ifaty fahren.
+- heading: Regenwald im Osten
+  paragraphs:
+  - Die Samtlappenpitta ist das Wappentier von Asity Madagascar, dem BirdLife-Partner auf der Insel. Das Männchen ist schwarz, mit einem leuchtend grünen Hautlappen über dem Auge. Sie sehen sie in Andasibe und Ranomafana, oft an blühenden oder fruchtenden Bäumen.
+  - Erdracken sind das große Ereignis der Morgen in Mantadia und Ranomafana. Die Pittaerdracke, blau und rotbraun, sitzt manchmal reglos auf einem tiefen Ast. Die seltenere Schuppenerdracke sucht am Boden nach Futter. Die Rotkopf-Erdracke sucht man vor allem in Ranomafana. Der Guide findet sie am Gesang, dann heißt es still warten.
+  - Der Blaue Seidenkuckuck, ganz blau mit nackter Haut ums Auge, durchquert das Kronendach von Ast zu Ast. Der Rotstirn-Seidenkuckuck bleibt im Unterholz. Unter den Vangas sieht man in Andasibe den Blauvanga und den Kleibervanga, der an Stämmen hochklettert. Für den Helmvanga mit seinem riesigen blauen Schnabel braucht es einen Aufenthalt in Masoala oder Marojejy.
+  photo: destinations/ranomafana
+  caption: Der Regenwald von Ranomafana, einer der besten Orte für Vangas, Erdracken und Lappenpittas.
+- heading: Trockenwald im Westen
+  paragraphs:
+  - In Ankarafantsika beginnen die Wege an der Station Ampijoroa. Die Fleckenstelzenralle lebt dort am Boden, in kleinen Gruppen, die durchs Falllaub laufen. Der seltene, örtlich begrenzte Van-Dam-Vanga und die Schlegel-Lappenpitta mit ihrer grün-blauen Maske gehören zu den Arten, für die Vogelkundler hierherkommen.
+  - Seidenkuckucke sind im Westen leicht zu sehen. Der Coquerel-Seidenkuckuck und der Rotkappen-Seidenkuckuck laufen am Boden, der Haubenseidenkuckuck bleibt im Geäst. Den Riesenseidenkuckuck, den größten der Familie, sucht man auch in Kirindy bei Morondava. In denselben Wäldern stochert der Sichelvanga mit seinem langen, gebogenen Schnabel in der Rinde, in lauten Trupps.
+  - Den Kurol sieht man im Trockenwald wie im Regenwald. Groß und dickköpfig, fliegt er langsam über die Bäume und ruft dabei pfeifend. Das Männchen ist grau, das Weibchen rotbraun und gefleckt.
+- heading: Dornwald im Südwesten
+  paragraphs:
+  - Die Langschwanz-Erdracke lebt nur im Mikea-Wald, einem rund 200 Kilometer langen Küstenstreifen zwischen den Flüssen Fiherenana und Mangoky. Die Guides in Mangily, gleich nördlich von Ifaty, wissen, wo sie zu finden ist. Sie rennt zwischen den Büschen über den Boden und singt oft vor Sonnenaufgang.
+  - Die Bensch-Stelzenralle lebt im selben Wald. Sie zieht in Gruppen umher und flüchtet sich manchmal auf einen tiefen Ast, wenn man näher kommt. Auch der Laufseidenkuckuck lebt im Dornwald, den Verreaux-Seidenkuckuck sucht man weiter südlich, Richtung Saint-Augustin und Tsimanampetsotsa.
+  - An der Straße vom Isalo nach Toliara beherbergt der Wald von Zombitse die Appert-Tetraka, die nur in dieser Gegend lebt. Der kurze, leichte Ritikala-Rundweg reicht oft, um sie zu sehen.
+- heading: An Straßen und in Dörfern
+  paragraphs:
+  - Manche Vögel sieht man, ohne einen Park zu betreten. Der endemische Madagaskarweber wird in der Brutzeit leuchtend rot und setzt sich in die Reisfelder. Der Madagaskar-Wiedehopf läuft durch Gärten und über trockenes Gelände. Der Schopfdrongo, schwarz mit einem kleinen Schopf, jagt von einer Warte aus Insekten.
+  - Der Madagaskar-Zwergfischer, winzig, blau und mit rotem Schnabel, lauert an Flüssen und Reisfeldern, und Madagaskarspinte sitzen in Gruppen auf Stromleitungen. Über dem Wald lohnt ein Blick auf den Madagaskar-Höhlenweih, einen grauen Greifvogel, der mit den Füßen Baumhöhlen absucht.
+- heading: Wann kommen und wie planen
+  paragraphs:
+  - Von September bis Dezember brüten und singen die Vögel viel, was die Suche erleichtert. Die großen Regenfälle haben dann noch nicht begonnen. Die Touren starten früh am Morgen, wenn die Vögel am aktivsten sind.
+  - 'Nehmen Sie einen spezialisierten Guide: Die guten kennen die Rufe, die Reviere und manchmal die Nester des Jahres. In den großen Parks fragen Sie bei der Buchung ausdrücklich nach einem Vogelguide.'
 tips:
-  - kind: bonplan
-    text: "Starten Sie bei Tagesanbruch. Zwischen 6 und 9 Uhr sehen Sie in zwei Stunden mehr Vögel als an einem ganzen Tag, und das Licht ist besser für Fotos."
-  - kind: avoid
-    text: "Aufgenommene Rufe abspielen, um Vögel anzulocken. Das stresst sie, besonders in der Brutzeit, und viele Parks raten davon ab."
-
+- kind: bonplan
+  text: Starten Sie bei Tagesanbruch. Zwischen 6 und 9 Uhr sehen Sie in zwei Stunden mehr Vögel als an einem ganzen Tag, und das Licht ist besser für Fotos.
+- kind: avoid
+  text: Aufgenommene Rufe abspielen, um Vögel anzulocken. Das stresst sie, besonders in der Brutzeit, und viele Parks raten davon ab.
 faq:
-  - q: "Wie viele endemische Vögel hat Madagaskar?"
-    a: "Mehr als hundert Arten von rund 300 nachgewiesenen. Die Insel hat außerdem mehrere eigene Familien, etwa Stelzenrallen, Erdracken und Lappenpittas."
-  - q: "Wann ist die beste Zeit zur Vogelbeobachtung?"
-    a: "Von September bis Dezember, in der Brutzeit. Die Vögel sind dann aktiver und an ihrem Gesang leichter zu finden."
-  - q: "Welche Parks eignen sich für eine erste Reise?"
-    a: "Andasibe-Mantadia und Ranomafana für den Regenwald, Ifaty für den Dornenwald im Südwesten, Ankarafantsika für den Westen. Zusammen decken sie den Großteil der endemischen Arten ab."
-  - q: "Brauche ich einen spezialisierten Guide?"
-    a: "Sehr zu empfehlen. Ein Vogelguide erkennt die Rufe und kennt die Reviere, was Ihre Beobachtungen vervielfacht."
-
+- q: Wie viele endemische Vögel hat Madagaskar?
+  a: Mehr als hundert Arten von rund 300 nachgewiesenen. Die Insel hat außerdem mehrere eigene Familien, etwa Stelzenrallen, Erdracken und Lappenpittas.
+- q: Wann ist die beste Zeit zur Vogelbeobachtung?
+  a: Von September bis Dezember, in der Brutzeit. Die Vögel sind dann aktiver und an ihrem Gesang leichter zu finden.
+- q: Welche Parks eignen sich für eine erste Reise?
+  a: Andasibe-Mantadia und Ranomafana für den Regenwald, Ifaty für den Dornenwald im Südwesten, Ankarafantsika für den Westen. Zusammen decken sie den Großteil der endemischen Arten ab.
+- q: Brauche ich einen spezialisierten Guide?
+  a: Sehr zu empfehlen. Ein Vogelguide erkennt die Rufe und kennt die Reviere, was Ihre Beobachtungen vervielfacht.
+- q: Welcher Vogel ist am schwersten zu sehen?
+  a: Unter denen, die man auf einer Reise suchen kann, der Helmvanga, für den man nach Masoala oder Marojejy muss, und die scheue, seltene Schuppenerdracke. Einige sehr seltene Arten zeigen sich Besuchern fast nie.
+- q: Wo sieht man die Langschwanz-Erdracke?
+  a: Im Mikea-Dornwald zwischen Toliara und Morombe. Die meisten Reisenden suchen sie in Mangily nördlich von Ifaty, mit einem lokalen Guide, früh am Morgen.
 sources:
-  - name: "African Bird Club, Madagascar (englisch)"
-    url: "https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/"
-  - name: "Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands (englisch)"
-    url: "https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands"
-
+- name: African Bird Club, Madagascar (englisch)
+  url: https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/
+- name: Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands (englisch)
+  url: https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands
+- name: BirdLife International, Steckbrief Langschwanz-Erdracke
+  url: https://datazone.birdlife.org/species/factsheet/long-tailed-ground-roller-uratelornis-chimaera/text
 related:
-  - destinations/andasibe
-  - destinations/ranomafana
-  - destinations/tulear-ifaty
-  - destinations/ankarafantsika
-  - destinations/masoala
-  - nature/foret-epineuse
-  - preparer/birdwatching
-  - preparer/oiseaux-a-voir
-  - preparer/oiseaux-d-eau
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/tulear-ifaty
+- destinations/ankarafantsika
+- destinations/masoala
+- nature/foret-epineuse
+- preparer/birdwatching
+- preparer/oiseaux-d-eau
+- destinations/zombitse

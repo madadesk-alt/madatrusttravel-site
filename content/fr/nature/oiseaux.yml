@@ -1,75 +1,91 @@
 template: article
-name: "Oiseaux"
-title: "Oiseaux de Madagascar : vangas, couas et où les voir"
-description: "Plus de cent espèces d'oiseaux ne vivent qu'à Madagascar, dont des familles entières. Les espèces à connaître, les meilleurs sites d'observation et la bonne saison."
-kicker: "Faune et flore"
+name: Oiseaux
+title: 'Oiseaux de Madagascar : vangas, couas et où les voir'
+description: Plus de cent espèces d'oiseaux ne vivent qu'à Madagascar, dont des familles entières. Les espèces à connaître, les meilleurs sites d'observation et la bonne saison.
+kicker: Faune et flore
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Faune et flore"
-intro: "Peu de voyageurs viennent à Madagascar pour les oiseaux. L'île compte pourtant environ 300 espèces, dont plus d'une centaine qu'on ne voit nulle part ailleurs. Cinq familles entières lui sont propres ou presque : les mésites, les brachyptérolles, les asités, le courol et les vangas. Beaucoup se laissent observer pendant une simple balade avec un guide."
-facts_title: "L'essentiel"
+- name: Madagascar
+  page: index
+- name: Faune et flore
+intro: 'Peu de voyageurs viennent à Madagascar pour les oiseaux. L''île compte pourtant environ 300 espèces, dont plus d''une centaine qu''on ne voit nulle part ailleurs. Cinq familles entières lui sont propres ou presque : les mésites, les brachyptérolles, les asités, le courol et les vangas. Beaucoup se laissent observer pendant une simple balade avec un guide.'
+facts_title: L'essentiel
 facts:
-  - label: "Espèces"
-    value: "Environ 300, dont plus de 100 endémiques"
-  - label: "Familles propres à l'île"
-    value: "Mésites, brachyptérolles, asités, vangas, et le courol partagé avec les Comores"
-  - label: "Meilleurs sites"
-    value: "Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika"
-  - label: "Meilleure période"
-    value: "De septembre à décembre, quand les oiseaux chantent et nichent"
-  - label: "Indispensable"
-    value: "Un guide spécialisé et des jumelles"
-
+- label: Espèces
+  value: Environ 300, dont plus de 100 endémiques
+- label: Familles propres à l'île
+  value: Mésites, brachyptérolles, asités, vangas, et le courol partagé avec les Comores
+- label: Meilleurs sites
+  value: Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika
+- label: Meilleure période
+  value: De septembre à décembre, quand les oiseaux chantent et nichent
+- label: Indispensable
+  value: Un guide spécialisé et des jumelles
 sections:
-  - heading: "Les familles qu'on ne voit qu'ici"
-    paragraphs:
-      - "Prenez les vangas. À partir d'un ancêtre commun, ils ont pris des formes très différentes selon leur nourriture, comme les pinsons de Darwin aux Galápagos. Le vanga casqué porte un énorme bec bleu, le falculie mantelé un long bec courbe pour fouiller l'écorce, le vanga de Bernier vit dans les forêts humides de l'Est."
-      - "Les brachyptérolles ressemblent à des martins-pêcheurs qui auraient choisi de vivre au sol. Ils courent dans les feuilles mortes à la recherche d'insectes. Les mésites, elles, ne volent presque pas. Le courol, grand oiseau au vol lent, lance des cris qui portent loin au-dessus de la canopée."
-  - heading: "Les couas et quelques stars"
-    paragraphs:
-      - "Les couas sont des coucous propres à Madagascar, avec une tache de peau bleue autour de l'œil. Certains vivent au sol, comme le coua géant de l'Ouest, d'autres dans les arbres, comme le coua bleu de l'Est. On en voit dans presque tous les parcs."
-      - "Le pygargue de Madagascar, un aigle pêcheur, est l'un des rapaces les plus rares du monde. Il vit sur les lacs et les côtes de l'Ouest. Le martin-pêcheur malachite, minuscule et brillant, se poste au bord des rivières. Et dans le Sud, le brachyptérolle à longue queue ne vit que dans une petite bande de forêt épineuse. Les ornithologues passent donc presque tous par Ifaty."
-  - heading: "Où les observer"
-    photo: "destinations/ranomafana"
-    caption: "La forêt humide de Ranomafana, l'un des meilleurs sites pour les vangas, les brachyptérolles et les asités."
-    paragraphs:
-      - "Dans l'Est, Andasibe-Mantadia et Ranomafana réunissent la plupart des espèces de forêt humide : brachyptérolles, asités, vangas et couas. Masoala, plus difficile d'accès, abrite des espèces rares comme le vanga casqué."
-      - "Dans le Sud-Ouest, la forêt épineuse d'Ifaty et de Tuléar compte plusieurs espèces qu'on ne trouve nulle part ailleurs, dont la mésite monias et le brachyptérolle à longue queue. Dans le Nord-Ouest, le parc d'Ankarafantsika et ses lacs permettent de voir le vanga de Van Dam et, avec de la chance, le pygargue."
-  - heading: "Quand venir et comment s'organiser"
-    paragraphs:
-      - "De septembre à décembre, les oiseaux nichent et chantent beaucoup, ce qui facilite leur repérage. Les grosses pluies n'ont pas encore commencé. Les sorties se font tôt le matin, quand l'activité est la plus forte."
-      - "Prenez un guide spécialisé : les bons connaissent les cris, les territoires et parfois les nids de l'année. Dans les grands parcs, demandez explicitement un guide ornithologue en réservant."
-
+- heading: Les familles qu'on ne voit qu'ici
+  paragraphs:
+  - Prenez les vangas. À partir d'un ancêtre commun, ils ont pris des formes très différentes selon leur nourriture, comme les pinsons de Darwin aux Galápagos. Le vanga casqué porte un énorme bec bleu, le falculie mantelé un long bec courbe pour fouiller l'écorce, le vanga de Bernier vit dans les forêts humides de l'Est.
+  - Les brachyptérolles ressemblent à des martins-pêcheurs qui auraient choisi de vivre au sol. Ils courent dans les feuilles mortes à la recherche d'insectes. Les mésites, elles, ne volent presque pas. Le courol, grand oiseau au vol lent, lance des cris qui portent loin au-dessus de la canopée.
+- heading: Les couas et quelques stars
+  paragraphs:
+  - Les couas sont des coucous propres à Madagascar, avec une tache de peau bleue autour de l'œil. Certains vivent au sol, comme le coua géant de l'Ouest, d'autres dans les arbres, comme le coua bleu de l'Est. On en voit dans presque tous les parcs.
+  - Le pygargue de Madagascar, un aigle pêcheur, est l'un des rapaces les plus rares du monde. Il vit sur les lacs et les côtes de l'Ouest. Le martin-pêcheur malachite, minuscule et brillant, se poste au bord des rivières. Et dans le Sud, le brachyptérolle à longue queue ne vit que dans une petite bande de forêt épineuse. Les ornithologues passent donc presque tous par Ifaty.
+- heading: Forêt humide de l'Est
+  paragraphs:
+  - L'asité velouté est le symbole d'Asity Madagascar, l'association partenaire de BirdLife sur l'île. Le mâle est noir, avec une caroncule vert vif au-dessus de l'œil. On le voit à Andasibe et à Ranomafana, souvent près des arbres en fleurs ou en fruits.
+  - Les brachyptérolles sont la grande affaire des matinées à Mantadia et à Ranomafana. Le brachyptérolle pittoïde, bleu et roux, se tient parfois immobile sur une branche basse. L'écailleux, plus rare, fouille le sol. Celui de Crossley, à tête rousse, se cherche surtout à Ranomafana. Le guide les repère à leur chant, puis il faut attendre sans bouger.
+  - Le coua bleu, tout bleu avec un tour de l'œil nu, traverse la canopée en sautant de branche en branche. Le coua de Reynaud, au front roux, reste dans le sous-bois. Côté vangas, le vanga bleu et le vanga sittelle, qui grimpe le long des troncs, se voient à Andasibe. Le vanga casqué, avec son énorme bec bleu, demande un séjour à Masoala ou à Marojejy.
+  photo: destinations/ranomafana
+  caption: La forêt humide de Ranomafana, l'un des meilleurs sites pour les vangas, les brachyptérolles et les asités.
+- heading: Forêt sèche de l'Ouest
+  paragraphs:
+  - À Ankarafantsika, les sentiers partent de la station d'Ampijoroa. La mésite variée y vit au sol, en petits groupes qui marchent dans les feuilles mortes. Le vanga de Van Dam, rare et localisé, et l'asité de Schlegel, au masque vert et bleu, font partie des espèces que les ornithologues viennent chercher ici.
+  - Les couas sont faciles à voir dans l'Ouest. Le coua de Coquerel et le coua à tête rousse marchent au sol, le coua huppé se tient dans les branches. Le coua géant, le plus grand de la famille, se cherche aussi à Kirindy, près de Morondava. Dans la même forêt, le falculie mantelé fouille l'écorce avec son long bec courbe, en bandes bruyantes.
+  - Le courol se voit dans les forêts sèches comme dans les forêts humides. Grand, avec une grosse tête, il vole lentement au-dessus des arbres en lançant un cri sifflé. Le mâle est gris, la femelle roux et tachetée.
+- heading: Forêt épineuse du Sud-Ouest
+  paragraphs:
+  - Le brachyptérolle à longue queue vit seulement dans la forêt de Mikea, une bande côtière d'environ 200 kilomètres entre les fleuves Fiherenana et Mangoky. Les guides de Mangily, juste au nord d'Ifaty, savent où le trouver. Il court au sol entre les buissons et chante souvent avant le lever du soleil.
+  - La mésite monias vit dans la même forêt. Elle se déplace en groupe et se réfugie parfois sur une branche basse quand on approche. Le coua coureur fréquente aussi la forêt épineuse, et le coua de Verreaux se cherche plus au sud, vers Saint-Augustin et Tsimanampetsotsa.
+  - Sur la route de l'Isalo à Tuléar, la forêt de Zombitse abrite le tétraka d'Appert, qui ne vit que dans cette région. Le circuit Ritikala, court et facile, suffit souvent pour le voir.
+- heading: Au bord des routes et dans les villages
+  paragraphs:
+  - Certains oiseaux se voient sans entrer dans un parc. Le foudi rouge, endémique, devient rouge vif en saison de reproduction et se pose dans les rizières. La huppe de Madagascar marche dans les jardins et les terrains secs. Le drongo malgache, noir avec une petite huppe, chasse les insectes depuis un perchoir.
+  - Le martin-pêcheur vintsi, minuscule, bleu avec un bec rouge, guette au bord des rivières et des rizières, et le guêpier de Madagascar se pose en groupes sur les fils électriques. Au-dessus des forêts, regardez aussi le gymnogène de Madagascar, un rapace gris qui fouille les trous des arbres avec ses pattes.
+- heading: Quand venir et comment s'organiser
+  paragraphs:
+  - De septembre à décembre, les oiseaux nichent et chantent beaucoup, ce qui facilite leur repérage. Les grosses pluies n'ont pas encore commencé. Les sorties se font tôt le matin, quand l'activité est la plus forte.
+  - 'Prenez un guide spécialisé : les bons connaissent les cris, les territoires et parfois les nids de l''année. Dans les grands parcs, demandez explicitement un guide ornithologue en réservant.'
 tips:
-  - kind: bonplan
-    text: "Commencez à l'aube. Entre 6 et 9 heures, vous verrez plus d'oiseaux en deux heures qu'en une journée entière, et la lumière est meilleure pour les photos."
-  - kind: avoid
-    text: "Diffuser des chants enregistrés pour faire venir les oiseaux. Cette pratique les stresse, surtout en période de nidification, et beaucoup de parcs la déconseillent."
-
+- kind: bonplan
+  text: Commencez à l'aube. Entre 6 et 9 heures, vous verrez plus d'oiseaux en deux heures qu'en une journée entière, et la lumière est meilleure pour les photos.
+- kind: avoid
+  text: Diffuser des chants enregistrés pour faire venir les oiseaux. Cette pratique les stresse, surtout en période de nidification, et beaucoup de parcs la déconseillent.
 faq:
-  - q: "Combien d'oiseaux endémiques compte Madagascar ?"
-    a: "Plus d'une centaine d'espèces, sur environ 300 recensées. L'île compte aussi plusieurs familles qui lui sont propres, comme les mésites, les brachyptérolles et les asités."
-  - q: "Quelle est la meilleure saison pour observer les oiseaux ?"
-    a: "De septembre à décembre, pendant la période de nidification. Les oiseaux sont plus actifs et plus faciles à repérer à leur chant."
-  - q: "Quels parcs choisir pour un premier voyage ?"
-    a: "Andasibe-Mantadia et Ranomafana pour la forêt humide, Ifaty pour la forêt épineuse du Sud-Ouest, Ankarafantsika pour l'Ouest. Ensemble, ils couvrent l'essentiel des espèces endémiques."
-  - q: "Faut-il un guide spécialisé ?"
-    a: "C'est fortement conseillé. Un guide ornithologue reconnaît les cris et connaît les territoires, ce qui multiplie vos observations."
-
+- q: Combien d'oiseaux endémiques compte Madagascar ?
+  a: Plus d'une centaine d'espèces, sur environ 300 recensées. L'île compte aussi plusieurs familles qui lui sont propres, comme les mésites, les brachyptérolles et les asités.
+- q: Quelle est la meilleure saison pour observer les oiseaux ?
+  a: De septembre à décembre, pendant la période de nidification. Les oiseaux sont plus actifs et plus faciles à repérer à leur chant.
+- q: Quels parcs choisir pour un premier voyage ?
+  a: Andasibe-Mantadia et Ranomafana pour la forêt humide, Ifaty pour la forêt épineuse du Sud-Ouest, Ankarafantsika pour l'Ouest. Ensemble, ils couvrent l'essentiel des espèces endémiques.
+- q: Faut-il un guide spécialisé ?
+  a: C'est fortement conseillé. Un guide ornithologue reconnaît les cris et connaît les territoires, ce qui multiplie vos observations.
+- q: Quel est l'oiseau le plus difficile à voir ?
+  a: Parmi ceux que l'on peut chercher en voyage, le vanga casqué, qui demande d'aller à Masoala ou à Marojejy, et le brachyptérolle écailleux, discret et peu commun. Certaines espèces très rares ne se montrent presque jamais aux visiteurs.
+- q: Où voir le brachyptérolle à longue queue ?
+  a: Dans la forêt épineuse de Mikea, entre Tuléar et Morombe. La plupart des voyageurs le cherchent à Mangily, au nord d'Ifaty, avec un guide local, tôt le matin.
 sources:
-  - name: "African Bird Club, Madagascar"
-    url: "https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/"
-  - name: "Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands"
-    url: "https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands"
-
+- name: African Bird Club, Madagascar
+  url: https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/
+- name: Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands
+  url: https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands
+- name: BirdLife International, fiche du brachyptérolle à longue queue
+  url: https://datazone.birdlife.org/species/factsheet/long-tailed-ground-roller-uratelornis-chimaera/text
 related:
-  - destinations/andasibe
-  - destinations/ranomafana
-  - destinations/tulear-ifaty
-  - destinations/ankarafantsika
-  - destinations/masoala
-  - nature/foret-epineuse
-  - preparer/birdwatching
-  - preparer/oiseaux-a-voir
-  - preparer/oiseaux-d-eau
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/tulear-ifaty
+- destinations/ankarafantsika
+- destinations/masoala
+- nature/foret-epineuse
+- preparer/birdwatching
+- preparer/oiseaux-d-eau
+- destinations/zombitse

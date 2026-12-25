@@ -1,75 +1,91 @@
 template: article
-name: "Aves"
-title: "Aves de Madagascar: vangas, cúas y dónde verlas"
-description: "Más de cien especies de aves solo viven en Madagascar, incluidas familias enteras. Las especies que conocer, los mejores lugares y la temporada."
-kicker: "Fauna y flora"
+name: Aves
+title: 'Aves de Madagascar: vangas, cúas y dónde verlas'
+description: Más de cien especies de aves solo viven en Madagascar, incluidas familias enteras. Las especies que conocer, los mejores lugares y la temporada.
+kicker: Fauna y flora
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Fauna y flora"
-intro: "Pocos viajeros van a Madagascar por las aves. Sin embargo, la isla cuenta con unas 300 especies, más de un centenar de las cuales no se ven en ningún otro lugar. Cinco familias enteras son exclusivas de la isla, o casi: mesitos, carracas terrestres, asities, el cuco-carraca y los vangas. Muchas se dejan observar en un simple paseo con un guía."
-facts_title: "Lo esencial"
+- name: Madagascar
+  page: index
+- name: Fauna y flora
+intro: 'Pocos viajeros van a Madagascar por las aves. Sin embargo, la isla cuenta con unas 300 especies, más de un centenar de las cuales no se ven en ningún otro lugar. Cinco familias enteras son exclusivas de la isla, o casi: mesitos, carracas terrestres, asities, el cuco-carraca y los vangas. Muchas se dejan observar en un simple paseo con un guía.'
+facts_title: Lo esencial
 facts:
-  - label: "Especies"
-    value: "Unas 300, más de 100 de ellas endémicas"
-  - label: "Familias exclusivas"
-    value: "Mesitos, carracas terrestres, asities, vangas, y el cuco-carraca compartido con las Comoras"
-  - label: "Mejores lugares"
-    value: "Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika"
-  - label: "Mejor época"
-    value: "De septiembre a diciembre, cuando las aves cantan y anidan"
-  - label: "Imprescindible"
-    value: "Un guía especializado y unos prismáticos"
-
+- label: Especies
+  value: Unas 300, más de 100 de ellas endémicas
+- label: Familias exclusivas
+  value: Mesitos, carracas terrestres, asities, vangas, y el cuco-carraca compartido con las Comoras
+- label: Mejores lugares
+  value: Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika
+- label: Mejor época
+  value: De septiembre a diciembre, cuando las aves cantan y anidan
+- label: Imprescindible
+  value: Un guía especializado y unos prismáticos
 sections:
-  - heading: "Familias que solo se ven aquí"
-    paragraphs:
-      - "Fíjese en los vangas. A partir de un antepasado común, adoptaron formas muy distintas según su alimentación, como los pinzones de Darwin en las Galápagos. El vanga casquiazul tiene un enorme pico azul, el vanga piquihoz un largo pico curvo para hurgar en la corteza y el vanga de Bernier vive en los bosques húmedos del Este."
-      - "Las carracas terrestres parecen martines pescadores que hubieran decidido vivir en el suelo. Corren entre la hojarasca en busca de insectos. Los mesitos apenas vuelan. El cuco-carraca, un ave grande de vuelo lento, lanza llamadas que se oyen lejos por encima del dosel."
-  - heading: "Los cúas y algunas estrellas"
-    paragraphs:
-      - "Los cúas son cucos exclusivos de Madagascar, con una mancha de piel azul alrededor del ojo. Algunos viven en el suelo, como el cúa gigante del Oeste, y otros en los árboles, como el cúa azul del Este. Se ven en casi todos los parques."
-      - "El pigargo de Madagascar, un águila pescadora, es una de las rapaces más raras del mundo. Vive en los lagos y las costas del Oeste. El diminuto y brillante martín pescador malgache se aposta junto a los ríos. Y en el Sur, la carraca terrestre colilarga solo vive en una estrecha franja de bosque espinoso, así que casi todos los ornitólogos pasan por Ifaty."
-  - heading: "Dónde observarlas"
-    photo: "destinations/ranomafana"
-    caption: "El bosque húmedo de Ranomafana, uno de los mejores lugares para vangas, carracas terrestres y asities."
-    paragraphs:
-      - "En el Este, Andasibe-Mantadia y Ranomafana reúnen la mayoría de las especies de bosque húmedo: carracas terrestres, asities, vangas y cúas. Masoala, de acceso más difícil, alberga especies raras como el vanga casquiazul."
-      - "En el Suroeste, el bosque espinoso de Ifaty y Tuléar tiene varias especies que no existen en ningún otro lugar, como el mesito monias y la carraca terrestre colilarga. En el Noroeste, el parque de Ankarafantsika y sus lagos permiten ver el vanga de Van Dam y, con suerte, el pigargo."
-  - heading: "Cuándo ir y cómo organizarse"
-    paragraphs:
-      - "De septiembre a diciembre, las aves anidan y cantan mucho, lo que facilita localizarlas. Las grandes lluvias aún no han empezado. Las salidas se hacen muy temprano, cuando la actividad es máxima."
-      - "Contrate un guía especializado: los buenos conocen los cantos, los territorios y a veces los nidos del año. En los grandes parques, pida expresamente un guía ornitólogo al reservar."
-
+- heading: Familias que solo se ven aquí
+  paragraphs:
+  - Fíjese en los vangas. A partir de un antepasado común, adoptaron formas muy distintas según su alimentación, como los pinzones de Darwin en las Galápagos. El vanga casquiazul tiene un enorme pico azul, el vanga piquihoz un largo pico curvo para hurgar en la corteza y el vanga de Bernier vive en los bosques húmedos del Este.
+  - Las carracas terrestres parecen martines pescadores que hubieran decidido vivir en el suelo. Corren entre la hojarasca en busca de insectos. Los mesitos apenas vuelan. El cuco-carraca, un ave grande de vuelo lento, lanza llamadas que se oyen lejos por encima del dosel.
+- heading: Los cúas y algunas estrellas
+  paragraphs:
+  - Los cúas son cucos exclusivos de Madagascar, con una mancha de piel azul alrededor del ojo. Algunos viven en el suelo, como el cúa gigante del Oeste, y otros en los árboles, como el cúa azul del Este. Se ven en casi todos los parques.
+  - El pigargo de Madagascar, un águila pescadora, es una de las rapaces más raras del mundo. Vive en los lagos y las costas del Oeste. El diminuto y brillante martín pescador malgache se aposta junto a los ríos. Y en el Sur, la carraca terrestre colilarga solo vive en una estrecha franja de bosque espinoso, así que casi todos los ornitólogos pasan por Ifaty.
+- heading: Selva húmeda del este
+  paragraphs:
+  - El asiti aterciopelado es el emblema de Asity Madagascar, la asociación socia de BirdLife en la isla. El macho es negro, con una carúncula verde intenso sobre el ojo. Se ve en Andasibe y en Ranomafana, a menudo cerca de árboles en flor o con fruta.
+  - Las carracas terrestres son el gran acontecimiento de las mañanas en Mantadia y Ranomafana. La carraca terrestre pitoide, azul y rojiza, a veces se queda inmóvil en una rama baja. La escamosa, más rara, rebusca en el suelo. La de Crossley, de cabeza rojiza, se busca sobre todo en Ranomafana. El guía las localiza por el canto, y luego hay que esperar sin moverse.
+  - El cúa azul, todo azul con la piel desnuda alrededor del ojo, cruza el dosel saltando de rama en rama. El cúa de Reynaud, de frente rojiza, se queda en el sotobosque. Entre los vangas, el vanga azul y el vanga trepador, que sube por los troncos, se ven en Andasibe. El vanga de casco, con su enorme pico azul, exige una estancia en Masoala o Marojejy.
+  photo: destinations/ranomafana
+  caption: El bosque húmedo de Ranomafana, uno de los mejores lugares para vangas, carracas terrestres y asities.
+- heading: Bosque seco del oeste
+  paragraphs:
+  - En Ankarafantsika, los senderos salen de la estación de Ampijoroa. El mesito pechiblanco vive allí en el suelo, en grupitos que caminan entre la hojarasca. El vanga de Van Dam, raro y localizado, y el asiti de Schlegel, con su antifaz verde y azul, están entre las especies que los ornitólogos vienen a buscar aquí.
+  - Los cúas son fáciles de ver en el oeste. El cúa de Coquerel y el cúa coronirrufo caminan por el suelo, el cúa crestado se queda en las ramas. El cúa gigante, el mayor de la familia, también se busca en Kirindy, cerca de Morondava. En los mismos bosques, el vanga picohoz hurga en la corteza con su largo pico curvo, en bandos ruidosos.
+  - El curol se ve tanto en los bosques secos como en los húmedos. Grande y cabezón, vuela despacio sobre los árboles lanzando un grito silbado. El macho es gris y la hembra rojiza y moteada.
+- heading: Bosque espinoso del suroeste
+  paragraphs:
+  - La carraca terrestre colilarga solo vive en el bosque de Mikea, una franja costera de unos 200 kilómetros entre los ríos Fiherenana y Mangoky. Los guías de Mangily, justo al norte de Ifaty, saben dónde encontrarla. Corre por el suelo entre los arbustos y suele cantar antes del amanecer.
+  - El mesito monias vive en el mismo bosque. Se desplaza en grupo y a veces se refugia en una rama baja cuando uno se acerca. El cúa corredor también frecuenta el bosque espinoso, y el cúa de Verreaux se busca más al sur, hacia Saint-Augustin y Tsimanampetsotsa.
+  - En la carretera del Isalo a Tuléar, el bosque de Zombitse alberga el tetraka de Appert, que solo vive en esta región. El circuito Ritikala, corto y fácil, suele bastar para verlo.
+- heading: Junto a las carreteras y en los pueblos
+  paragraphs:
+  - Algunas aves se ven sin entrar en un parque. El fodi rojo, endémico, se vuelve rojo intenso en época de cría y se posa en los arrozales. La abubilla de Madagascar camina por los jardines y los terrenos secos. El drongo crestado, negro con un pequeño copete, caza insectos desde un posadero.
+  - El martín pescador malgache, diminuto, azul y de pico rojo, acecha a orillas de ríos y arrozales, y el abejaruco malgache se posa en grupos en los cables eléctricos. Sobre los bosques, fíjese también en el gavilán culebrero de Madagascar, una rapaz gris que registra los huecos de los árboles con las patas.
+- heading: Cuándo ir y cómo organizarse
+  paragraphs:
+  - De septiembre a diciembre, las aves anidan y cantan mucho, lo que facilita localizarlas. Las grandes lluvias aún no han empezado. Las salidas se hacen muy temprano, cuando la actividad es máxima.
+  - 'Contrate un guía especializado: los buenos conocen los cantos, los territorios y a veces los nidos del año. En los grandes parques, pida expresamente un guía ornitólogo al reservar.'
 tips:
-  - kind: bonplan
-    text: "Empiece al amanecer. Entre las 6 y las 9 verá más aves en dos horas que en un día entero, y la luz es mejor para las fotos."
-  - kind: avoid
-    text: "Reproducir cantos grabados para atraer a las aves. Las estresa, sobre todo en época de cría, y muchos parques lo desaconsejan."
-
+- kind: bonplan
+  text: Empiece al amanecer. Entre las 6 y las 9 verá más aves en dos horas que en un día entero, y la luz es mejor para las fotos.
+- kind: avoid
+  text: Reproducir cantos grabados para atraer a las aves. Las estresa, sobre todo en época de cría, y muchos parques lo desaconsejan.
 faq:
-  - q: "¿Cuántas aves endémicas tiene Madagascar?"
-    a: "Más de un centenar de especies, de unas 300 registradas. La isla tiene además varias familias propias, como los mesitos, las carracas terrestres y las asities."
-  - q: "¿Cuál es la mejor época para observar aves?"
-    a: "De septiembre a diciembre, durante la época de cría. Las aves están más activas y es más fácil localizarlas por el canto."
-  - q: "¿Qué parques elegir para un primer viaje?"
-    a: "Andasibe-Mantadia y Ranomafana para el bosque húmedo, Ifaty para el bosque espinoso del Suroeste y Ankarafantsika para el Oeste. Juntos cubren la mayoría de las especies endémicas."
-  - q: "¿Hace falta un guía especializado?"
-    a: "Es muy recomendable. Un guía ornitólogo reconoce los cantos y conoce los territorios, lo que multiplica sus observaciones."
-
+- q: ¿Cuántas aves endémicas tiene Madagascar?
+  a: Más de un centenar de especies, de unas 300 registradas. La isla tiene además varias familias propias, como los mesitos, las carracas terrestres y las asities.
+- q: ¿Cuál es la mejor época para observar aves?
+  a: De septiembre a diciembre, durante la época de cría. Las aves están más activas y es más fácil localizarlas por el canto.
+- q: ¿Qué parques elegir para un primer viaje?
+  a: Andasibe-Mantadia y Ranomafana para el bosque húmedo, Ifaty para el bosque espinoso del Suroeste y Ankarafantsika para el Oeste. Juntos cubren la mayoría de las especies endémicas.
+- q: ¿Hace falta un guía especializado?
+  a: Es muy recomendable. Un guía ornitólogo reconoce los cantos y conoce los territorios, lo que multiplica sus observaciones.
+- q: ¿Cuál es el ave más difícil de ver?
+  a: Entre las que se pueden buscar en un viaje, el vanga de casco, que obliga a ir a Masoala o Marojejy, y la carraca terrestre escamosa, discreta y poco común. Algunas especies muy raras casi nunca se dejan ver.
+- q: ¿Dónde ver la carraca terrestre colilarga?
+  a: En el bosque espinoso de Mikea, entre Tuléar y Morombe. La mayoría de los viajeros la busca en Mangily, al norte de Ifaty, con un guía local, temprano por la mañana.
 sources:
-  - name: "African Bird Club, Madagascar (en inglés)"
-    url: "https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/"
-  - name: "Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands (en inglés)"
-    url: "https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands"
-
+- name: African Bird Club, Madagascar (en inglés)
+  url: https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/
+- name: Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands (en inglés)
+  url: https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands
+- name: BirdLife International, ficha de la carraca terrestre colilarga
+  url: https://datazone.birdlife.org/species/factsheet/long-tailed-ground-roller-uratelornis-chimaera/text
 related:
-  - destinations/andasibe
-  - destinations/ranomafana
-  - destinations/tulear-ifaty
-  - destinations/ankarafantsika
-  - destinations/masoala
-  - nature/foret-epineuse
-  - preparer/birdwatching
-  - preparer/oiseaux-a-voir
-  - preparer/oiseaux-d-eau
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/tulear-ifaty
+- destinations/ankarafantsika
+- destinations/masoala
+- nature/foret-epineuse
+- preparer/birdwatching
+- preparer/oiseaux-d-eau
+- destinations/zombitse
