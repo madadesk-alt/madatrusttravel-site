@@ -1,0 +1,73 @@
+template: destination
+name: "马纳纳拉北"
+title: "马纳纳拉北：雨林、指猴和海洋公园"
+description: "东海岸的马纳纳拉北：低地雨林国家公园、指猴岛、诺西安塔法纳小岛群，以及经萨哈索阿进入公园的方式。"
+favourite: false
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "目的地"
+  page: destinations
+- name: "东部"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "马纳纳拉优惠价格"
+verdict: "这是东海岸一座偏僻的小城，位于塔马塔夫和安通吉尔湾之间。周边的马纳纳拉北国家公园保护着全国仅存的低地雨林之一，它的海洋部分是马达加斯加第一个海洋保护区。人们为森林、指猴岛和几乎没有游客的宁静海岸而来。交通不便，但也正因如此，这里得以保持原样。"
+likes:
+- "马达加斯加少见的平原雨林"
+- "有机会在夜里看到指猴"
+dislikes:
+- "沿海公路漫长，路况难以预料"
+- "狐猴不一定能看到，到达森林环线还要徒步"
+sights:
+- name: "马纳纳拉北国家公园"
+  must: true
+  text: "低地雨林，有大狐猴、领狐猴和褐狐猴。"
+- name: "指猴岛"
+  must: true
+  text: "河中的私人小岛，以夜间观察闻名。"
+- name: "诺西安塔法纳"
+  text: "公园的海洋部分：三座小岛、珊瑚礁和海鸟。"
+- name: "小城与海岸"
+  text: "一座种丁香和香草的贝齐米萨拉卡小城。"
+tips:
+- kind: bonplan
+  text: "至少住三晚：一晚去指猴岛，一天从萨哈索阿进森林，如果海况允许，再用一天去诺西安塔法纳。"
+- kind: avoid
+  text: "把公路行程排得太紧。沿海的RN5公路视渡船和桥梁状况可能要走好几天，请留出余地。"
+"getting_there":
+- how: "乘飞机"
+  text: "有航班飞马纳纳拉时最方便。请查询当时的航班时刻。"
+- how: "走公路"
+  text: "从塔马塔夫走RN5公路，约280公里难行路段，需乘渡船。"
+facts:
+- label: "游览时间"
+  value: "三到四晚"
+- label: "最佳季节"
+  value: "最干燥的9月至11月"
+- label: "公园"
+  value: "2.3万公顷森林，1000公顷海域"
+- label: "交通"
+  value: "公园办公室在以南30公里的萨哈索阿"
+related:
+- destinations/nosy-antafana
+- nature/aye-aye
+- destinations/maroantsetra
+- destinations/sainte-marie
+- destinations/tamatave
+- nature/indri
+- preparer/parcs-nationaux-tarifs
+faq:
+- q: "马纳纳拉北在哪里？"
+  a: "在马达加斯加东海岸的阿纳兰吉罗富地区，塔马塔夫以北约280公里，安通吉尔湾以南。"
+- q: "在马纳纳拉能看到指猴吗？"
+  a: "能，在城边指猴岛的夜间观察中机会很大。公园里也有指猴，但更难见到。"
+- q: "进公园需要许可吗？"
+  a: "需要。请到萨哈索阿的马达加斯加国家公园办公室办理，那里会为你安排向导。"
+- q: "怎么去马纳纳拉？"
+  a: "有航线时坐飞机，否则从塔马塔夫走沿海公路。路途漫长，速度很慢。"
+sources:
+- name: "Lonely Planet：马纳纳拉北国家公园"
+  url: "https://www.lonelyplanet.com/madagascar/mananara/attractions/parc-national-de-mananara-nord/a/poi-sig/1436836/355367"
+- name: "MadaCamp：马纳纳拉北国家公园"
+  url: "https://www.madacamp.com/Mananara_Nord_National_Park"

@@ -1,0 +1,69 @@
+template: destination
+name: "伊法蒂陆龟村"
+title: "伊法蒂陆龟村：辐射陆龟和蛛网陆龟"
+description: "图莱亚尔附近曼吉利-伊法蒂的陆龟村：1000多只从走私中救出的辐射陆龟和蛛网陆龟，救护与放归。参观约一小时。"
+favourite: false
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "目的地"
+  page: destinations
+- name: "南部"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "伊法蒂优惠价格"
+verdict: "这座7公顷的园区位于曼吉利-伊法蒂的雷尼亚拉森林旁，收容被海关和警方查获的陆龟。这里生活着1000多只辐射陆龟和蛛网陆龟，两种都是受走私威胁的南部物种。导览不到一小时，介绍陆龟在放归前如何得到照料。在两天海滩时光之间来这里歇歇脚，很合适。"
+likes:
+- "近距离看到背甲上布满星纹的辐射陆龟"
+- "一次短暂而有意义、支持保护工作的参观"
+dislikes:
+- "看到的是围栏里的陆龟，而不是野外"
+- "中午很热"
+sights:
+- name: "辐射陆龟围栏"
+  must: true
+  text: "数百只星纹背甲的陆龟，各个年龄都有。"
+- name: "蛛网陆龟"
+  text: "南部的一种小型陆龟，背甲花纹像蛛网。"
+- name: "育幼区"
+  text: "幼龟在保护下长大，然后放归。"
+- name: "雷尼亚拉森林"
+  text: "邻近的多刺林，可在同一个上午一起游览。"
+tips:
+- kind: bonplan
+  text: "日出时游雷尼亚拉，紧接着在天气最热之前去陆龟村。两处相距只有几分钟。"
+- kind: avoid
+  text: "在市场上买陆龟、龟壳或玳瑁制品。这是违法的，而且会资助陆龟村正在对抗的走私。"
+"getting_there":
+- how: "从图莱亚尔出发"
+  text: "沿伊法蒂方向的公路向北约25至30公里。"
+- how: "从伊法蒂或曼吉利出发"
+  text: "步行、骑车或乘嘟嘟车，沿海滩附近的小路前往。"
+facts:
+- label: "参观时间"
+  value: "不到一小时"
+- label: "位置"
+  value: "图莱亚尔以北的曼吉利-伊法蒂"
+- label: "物种"
+  value: "辐射陆龟和蛛网陆龟"
+- label: "创建"
+  value: "1999年，由SOPTOM和ASE创建"
+related:
+- destinations/tulear-ifaty
+- nature/tortues
+- destinations/anakao
+- nature/foret-epineuse
+- itineraires/grand-sud-8-jours
+- preparer/rapporter-douane
+faq:
+- q: "陆龟村在哪里？"
+  a: "在曼吉利-伊法蒂，图莱亚尔以北约25至30公里，靠近雷尼亚拉保护区。"
+- q: "参观需要多长时间？"
+  a: "不到一小时，向导会介绍物种和陆龟村的工作。"
+- q: "陆龟会被放归吗？"
+  a: "会。陆龟村饲养和照料被查获的陆龟，之后成批放归到受保护和监测的区域。"
+sources:
+- name: "Lonely Planet：陆龟村"
+  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/village-des-tortues/a/poi-sig/1435783/355404"
+- name: "CEPF：拯救马达加斯加南部的辐射陆龟"
+  url: "https://cepf.net/node/37692"

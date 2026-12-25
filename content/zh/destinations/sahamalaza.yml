@@ -1,0 +1,69 @@
+template: destination
+name: "萨哈马拉扎"
+title: "萨哈马拉扎：西北部的蓝眼狐猴国家公园"
+description: "诺西贝以南的萨哈马拉扎半岛：安卡拉法干燥林、蓝眼黑狐猴、红树林和联合国教科文组织生物圈保护区。交通与建议。"
+favourite: false
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "目的地"
+  page: destinations
+- name: "西北部"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "萨哈马拉扎优惠价格"
+verdict: "在西北海岸的安班贾和阿纳拉拉瓦之间，萨哈马拉扎半岛保护着蓝眼黑狐猴最后的种群，这是岛上最濒危的灵长类之一。公园融合了干燥林、红树林、珊瑚礁和海草床，与拉达马群岛一起构成联合国教科文组织生物圈保护区。这里设施很少，却十分宁静，适合有耐心的自然爱好者。"
+likes:
+- "只在这里才能看到的蓝眼黑狐猴"
+- "没有人群的森林和海湾"
+dislikes:
+- "交通耗时，住宿非常简陋"
+- "干燥林呈碎片状分布，需要跟着向导步行"
+sights:
+- name: "安卡拉法森林"
+  must: true
+  text: "主要路线，可寻找蓝眼黑狐猴和萨哈马拉扎鼬狐猴。"
+- name: "海湾与红树林"
+  text: "八种红树、鸟类和捕鱼独木舟。"
+- name: "拉达马群岛"
+  text: "公园位于外海的海洋部分，需乘船前往。"
+- name: "圣地"
+  text: "十四处宗教场所，请在向导指引下尊重当地习俗。"
+tips:
+- kind: bonplan
+  text: "清晨或傍晚进森林：这时狐猴最活跃，干燥林的炎热也更容易忍受。"
+- kind: avoid
+  text: "没有预订、没有当地联系人就前往。住宿稀少且非常简陋，请提前通过旅行社或公园安排行程。"
+"getting_there":
+- how: "从诺西贝出发"
+  text: "乘船向南约100公里，通常作为游船行程的一部分。"
+- how: "走陆路"
+  text: "经阿纳拉拉瓦方向的崎岖土路，需要有经验的车辆和司机。"
+facts:
+- label: "游览时间"
+  value: "两到三晚"
+- label: "最佳季节"
+  value: "4月至11月旱季"
+- label: "级别"
+  value: "国家公园，联合国教科文组织生物圈保护区"
+- label: "明星物种"
+  value: "蓝眼黑狐猴"
+related:
+- destinations/archipel-des-radama
+- destinations/nosy-be
+- destinations/ambanja
+- nature/lemuriens
+- preparer/croisiere-voilier
+- preparer/mangroves-dauphins
+faq:
+- q: "在哪里能看到蓝眼黑狐猴？"
+  a: "在西北海岸萨哈马拉扎国家公园的安卡拉法森林。它最后的野生种群就生活在那里。"
+- q: "怎么去萨哈马拉扎？"
+  a: "最常见的是从诺西贝乘船，也可以走经阿纳拉拉瓦的土路。两种方式都需要提前安排。"
+- q: "萨哈马拉扎和拉达马群岛是同一个公园吗？"
+  a: "是的。萨哈马拉扎-拉达马群岛国家公园包括半岛和群岛，分为陆地和海洋两部分。"
+sources:
+- name: "马达加斯加国家公园：萨哈马拉扎-拉达马群岛"
+  url: "https://parcs-madagascar.com/en/parc/sahamalaza-iles-radama-2/"
+- name: "AEECL：萨哈马拉扎-拉达马群岛国家公园"
+  url: "https://aeecl.org/index.php/sahamalaza-iles-radama-national-park/"

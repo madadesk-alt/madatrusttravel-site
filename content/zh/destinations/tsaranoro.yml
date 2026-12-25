@@ -1,0 +1,72 @@
+template: destination
+name: "察拉诺罗山谷"
+title: "察拉诺罗山谷：攀岩、徒步和变色龙岩"
+description: "安德林吉特拉山脚下的察拉诺罗山谷：800米高的花岗岩壁、攀岩、登变色龙岩、经卡兰博尼环绕山体，以及山谷旅舍。"
+favourite: false
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "目的地"
+  page: destinations
+- name: "高原"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "察拉诺罗优惠价格"
+verdict: "在安巴拉瓦以南，察拉诺罗山谷在安德林吉特拉山体脚下展开。一面约800米高的花岗岩壁俯瞰山谷，世界各地的攀岩者都来这里开辟新线路。徒步者可以选择一日路线，从变色龙岩到环山一周。傍晚，崖脚下的旅舍可以看到夕阳洒在岩壁上。"
+likes:
+- "察拉诺罗岩壁上的日落"
+- "从旅舍出发、适合各种水平的徒步路线"
+dislikes:
+- "从安巴拉瓦过来的土路很长"
+- "攀岩线路难度大，只适合有经验的攀岩者"
+sights:
+- name: "察拉诺罗岩壁"
+  must: true
+  text: "约800米高的花岗岩壁，世界级攀岩地。"
+- name: "变色龙岩"
+  must: true
+  text: "海拔1540米的山峰，峰顶有一块形似变色龙的巨岩。"
+- name: "经卡兰博尼的大环线"
+  text: "绕山体走一整天，途中有一段凌空的山脊。"
+- name: "环尾狐猴森林"
+  text: "旅舍附近的一片圣林，生活着环尾狐猴。"
+tips:
+- kind: bonplan
+  text: "至少安排两晚：一天登变色龙岩，一天走环山线或攀岩。还可以与邻近国家公园的博比峰结合。"
+- kind: avoid
+  text: "不带水和帽子就出发徒步。山谷毫无遮挡，步道沿途也没有补给点。"
+"getting_there":
+- how: "从安巴拉瓦出发"
+  text: "走RN7公路，再转向南的土路，经沃希察奥卡进入山谷，需四驱车。"
+- how: "乘丛林出租车"
+  text: "到沃希察奥卡，再步行约两小时到旅舍。"
+facts:
+- label: "游览时间"
+  value: "两到四晚"
+- label: "最佳季节"
+  value: "4月至11月旱季"
+- label: "海拔"
+  value: "察拉诺罗1910米，变色龙岩1540米"
+- label: "适合谁"
+  value: "徒步者和攀岩者"
+related:
+- destinations/andringitra
+- destinations/ambalavao
+- preparer/trekking
+- preparer/rn7
+- nature/maki-catta
+- destinations/fianarantsoa
+faq:
+- q: "察拉诺罗山谷在哪里？"
+  a: "在菲亚纳兰楚阿和安巴拉瓦以南，安德林吉特拉国家公园边缘，属于南部高原。"
+- q: "一定要会攀岩吗？"
+  a: "不用。大多数游客是来徒步的。去变色龙岩或环山的路线都不需要攀岩。"
+- q: "山谷里住哪里？"
+  a: "崖脚下有几家旅舍，包括卡塔营地和察拉索阿。旺季请提前预订。"
+- q: "察拉诺罗还是安德林吉特拉？"
+  a: "两者可以结合。山谷是舒适的大本营，邻近的安德林吉特拉国家公园可以登博比峰。"
+sources:
+- name: "Routard：察拉诺罗山谷"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"
+- name: "theCrag：察拉诺罗山体"
+  url: "https://www.thecrag.com/fr/grimper/madagascar/area/944828925"

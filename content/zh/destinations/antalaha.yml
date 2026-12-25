@@ -1,0 +1,71 @@
+template: destination
+name: "安塔拉哈"
+title: "安塔拉哈：东北海岸的香草之都"
+description: "桑巴瓦以南80公里的安塔拉哈：面朝海湾的香草商人宅邸、香草加工作坊、港口的单桅帆船，以及通往马苏阿拉的东角之路。"
+favourite: false
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "目的地"
+  page: destinations
+- name: "北部"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "安塔拉哈优惠价格"
+verdict: "19世纪时，安塔拉哈还只是一个村子。20世纪初，香草让它成为繁荣的城镇，世界上相当一部分香草曾经由它的港口运出。这里没有博物馆，也没有现成的旅游线路：人们来看加工师傅干活，看用香草财富建起的殖民时期大宅，再前往东角和马苏阿拉。这是香草海岸上一站，适合好奇的旅行者。"
+likes:
+- "面朝海湾一字排开的香草大宅"
+- "看香草荚晾晒、手工分拣"
+dislikes:
+- "没有旅游设施，一切都要靠向导或酒店"
+- "12月下旬至4月中旬的气旋季"
+sights:
+- name: "香草作坊"
+  must: true
+  text: "阳光下摊开的香草荚、分拣和捆扎：向导可带你参观加工过程。"
+- name: "香草大宅"
+  text: "面朝海湾的殖民时期大宅，由香草商人建造。"
+- name: "港口和单桅帆船"
+  text: "这座港口更适合木帆船，而不是游泳。"
+- name: "东角之路"
+  text: "向南的土路，是通往马苏阿拉半岛的门户。"
+tips:
+- kind: bonplan
+  text: "把安塔拉哈与桑巴瓦和马罗杰吉放在一起：两座城镇之间有柏油路相连，几天就能走遍香草海岸。"
+- kind: avoid
+  text: "在街头买太便宜的香草，既不闻也不摸。好的香草荚柔软、油亮，香气浓郁。"
+"getting_there":
+- how: "从桑巴瓦出发"
+  text: "走公路向南约80公里。"
+- how: "乘飞机"
+  text: "国内航班飞桑巴瓦，有时也飞安塔拉哈，视季节而定。请咨询你的旅行社。"
+facts:
+- label: "游览时间"
+  value: "一到两天"
+- label: "最佳季节"
+  value: "4月至10月旱季"
+- label: "地区"
+  value: "SAVA地区，香草海岸"
+- label: "交通"
+  value: "桑巴瓦以南80公里"
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/masoala
+- preparer/vanille
+- destinations/maroantsetra
+- itineraires/nord-12-jours
+faq:
+- q: "安塔拉哈在哪里？"
+  a: "在马达加斯加东北海岸的SAVA地区，桑巴瓦以南约80公里。它与桑巴瓦、沃埃马尔和安达帕共同组成所谓的香草海岸。"
+- q: "能参观香草加工吗？"
+  a: "能，但没有面向游客的安排。请酒店或向导为你介绍一位加工师傅。"
+- q: "什么时候去安塔拉哈？"
+  a: "4月至10月的旱季。12月下旬至4月中旬，这段海岸容易遭受气旋。"
+- q: "能从安塔拉哈去马苏阿拉吗？"
+  a: "能，走东角的土路。至少需要一天，请在旱季前往，并找熟悉路况的司机。"
+sources:
+- name: "Evaneos：安塔拉哈与香草"
+  url: "https://www.evaneos.fr/madagascar/voyage/explorer/939-1-antalaha/"
+- name: "Lonely Planet：香草海岸"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"
