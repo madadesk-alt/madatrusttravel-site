@@ -1,0 +1,71 @@
+template: destination
+name: "Antalaha"
+title: "Antalaha: Madagaskars Vanillehauptstadt an der Nordostküste"
+description: "Antalaha, 80 km südlich von Sambava: Vanillehäuser an der Bucht, Werkstätten für die Aufbereitung, Dhaus im Hafen und die Straße zum Cap Est nach Masoala."
+favourite: false
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseziele"
+  page: destinations
+- name: "Der Norden"
+"verified_on": "[DATUM]"
+"verified_by": "[NAME / AGENTUR]"
+"quote_title": "Antalaha zum besten Preis"
+verdict: "Im 19. Jahrhundert war Antalaha nur ein Dorf. Die Vanille machte es Anfang des 20. Jahrhunderts zu einer wohlhabenden Stadt, und ein guter Teil der Welternte ging durch seinen Hafen. Es gibt kein Museum und keine fertige Tour: Man kommt, um Aufbereitern bei der Arbeit zuzusehen, die großen Kolonialhäuser zu sehen, die mit Vanillegeld gebaut wurden, und um weiter zum Cap Est und nach Masoala zu fahren. Ein Halt für neugierige Reisende an der Vanilleküste."
+likes:
+- "Die großen Vanillehäuser in einer Reihe an der Bucht"
+- "Zusehen, wie Schoten trocknen und von Hand sortiert werden"
+dislikes:
+- "Keine touristische Infrastruktur: alles läuft über einen Guide oder Ihr Hotel"
+- "Die Zyklonsaison von Ende Dezember bis Mitte April"
+sights:
+- name: "Die Vanillewerkstätten"
+  must: true
+  text: "Schoten in der Sonne, Sortieren und Bündeln: Ein Guide zeigt Ihnen die Aufbereitung."
+- name: "Die Vanillehäuser"
+  text: "Große Kolonialvillen an der Bucht, von den Händlern gebaut."
+- name: "Der Hafen und die Dhaus"
+  text: "Ein Hafen eher für Holzsegler als zum Baden."
+- name: "Die Straße zum Cap Est"
+  text: "Die Piste nach Süden, das Tor zur Halbinsel Masoala."
+tips:
+- kind: bonplan
+  text: "Kombinieren Sie Antalaha mit Sambava und Marojejy: Eine asphaltierte Straße verbindet die beiden Städte, und Sie sehen die ganze Vanilleküste in wenigen Tagen."
+- kind: avoid
+  text: "Zu billige Vanille auf der Straße kaufen, ohne daran zu riechen oder sie anzufassen. Eine gute Schote ist geschmeidig, glänzend und duftet stark."
+"getting_there":
+- how: "Ab Sambava"
+  text: "auf der Straße, rund 80 km nach Süden."
+- how: "Mit dem Flugzeug"
+  text: "Inlandsflüge nach Sambava, je nach Zeitraum auch nach Antalaha. Fragen Sie Ihre Agentur."
+facts:
+- label: "Wie lange"
+  value: "Ein bis zwei Tage"
+- label: "Beste Reisezeit"
+  value: "April bis Oktober, Trockenzeit"
+- label: "Region"
+  value: "SAVA, Vanilleküste"
+- label: "Anreise"
+  value: "80 km südlich von Sambava"
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/masoala
+- preparer/vanille
+- destinations/maroantsetra
+- itineraires/nord-12-jours
+faq:
+- q: "Wo liegt Antalaha?"
+  a: "An der Nordostküste Madagaskars, in der Region SAVA, rund 80 km südlich von Sambava. Mit Sambava, Vohémar und Andapa bildet es die sogenannte Vanilleküste."
+- q: "Kann man bei der Vanilleaufbereitung zusehen?"
+  a: "Ja, aber für Touristen ist nichts organisiert. Bitten Sie Ihr Hotel oder einen Guide, Sie einem Aufbereiter vorzustellen."
+- q: "Wann nach Antalaha?"
+  a: "Von April bis Oktober, in der Trockenzeit. Von Ende Dezember bis Mitte April ist die Küste Zyklonen ausgesetzt."
+- q: "Kommt man von Antalaha nach Masoala?"
+  a: "Ja, über die Piste zum Cap Est. Rechnen Sie mit mindestens einem Tag, in der Trockenzeit und mit einem Fahrer, der die Strecke kennt."
+sources:
+- name: "Evaneos: Antalaha und seine Vanille"
+  url: "https://www.evaneos.fr/madagascar/voyage/explorer/939-1-antalaha/"
+- name: "Lonely Planet: die Vanilleküste"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"

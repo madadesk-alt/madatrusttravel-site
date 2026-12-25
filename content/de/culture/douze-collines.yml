@@ -1,0 +1,64 @@
+template: article
+kicker: "Kultur"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Kultur"
+name: "Die zwölf heiligen Hügel"
+title: "Die zwölf heiligen Hügel von Imerina rund um Tana"
+description: "Ambohimanga, Ilafy, Alasora, Antsahadinta, Ambohidratrimo: die Geschichte der zwölf heiligen Hügel von Imerina, warum die Liste schwankt und welche sich lohnen."
+intro: "Rund um Antananarivo zeichnet sich eine Kette von Hügeln am Horizont ab. Zwölf davon heißen heilige Hügel. Jeder war Sitz eines kleinen Königreichs, Wohnort einer königlichen Ehefrau oder Grab eines Herrschers. Madagassen kommen noch heute hierher, um zu beten und um den Segen der Ahnen zu bitten. Mehrere lassen sich in einem halben Tag von der Hauptstadt aus besuchen."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Wo"
+  value: "Im Umkreis von etwa 30 km um Tana"
+- label: "Der bekannteste"
+  value: "Ambohimanga, seit 2001 Unesco-Welterbe"
+- label: "Weitere Orte"
+  value: "Ilafy, Alasora, Antsahadinta, Ambohidratrimo, Ambohitrabiby"
+- label: "Vor Ort"
+  value: "Kultstätten: Achten Sie auf die genannten Verbote"
+sections:
+- heading: "Warum zwölf, und welche?"
+  paragraphs:
+  - "Die Überlieferung verbindet die zwölf Hügel mit König Andrianampoinimerina, der Imerina Ende des 18. Jahrhunderts einte. Er soll auf jedem eine Ehefrau eingesetzt haben, und die Hügel wurden zu Ehren dieser Königshäuser heilig. Historiker erinnern aber daran, dass es weit mehr als zwölf königliche Hügel gab. Andrianampoinimerina soll rund zwanzig Ehefrauen gehabt haben."
+  - "Die Zwölf ist vor allem ein Symbol der Fülle, und die Listen ändern sich je nach Quelle und Epoche. Am häufigsten genannt werden Analamanga (der Rova von Tana), Ambohimanga, Ambohidratrimo, Ilafy, Alasora, Antsahadinta und Ambohitrabiby."
+- heading: "Ambohimanga, der blaue Hügel"
+  paragraphs:
+  - "Ambohimanga, 24 km nordöstlich von Tana, ist am besten erhalten. Sie sehen die befestigte Königsstadt, die Steintore, die man mit einer großen rollenden Steinscheibe verschloss, und das Holzhaus von Andrianampoinimerina. Der Ort ist seit 2001 Unesco-Welterbe."
+  - "Madagassen pilgern hierher, um den Segen der Ahnen zu erbitten. Sie begegnen Familien, die an den heiligen Steinen beten. Der Ort hat in diesem Reiseführer eine eigene Seite."
+- heading: "Ilafy, Alasora und Ambohidratrimo"
+  paragraphs:
+  - "Ilafy, nordöstlich der Hauptstadt, ist eine ehemalige befestigte Königsstadt. Hier, im Rova von Ilafy, lebte der Onkel von Andrianampoinimerina, bevor er zugunsten seines Neffen vom Thron verdrängt wurde."
+  - "Alasora, rund 15 km von Tana, gehört zu den ältesten Dörfern Imerinas. Die Überlieferung datiert seine Gründung auf das späte 15. Jahrhundert. Im Norden erreicht Ambohidratrimo 1 352 m. Der Name bedeutet Hügel des Ratrimo."
+- heading: "Antsahadinta und Ambohitrabiby"
+  paragraphs:
+  - "Antsahadinta, südwestlich von Tana auf 1 390 m, heißt Tal der Blutegel. Auf einem Hügel über den Reisfeldern sehen Sie Häuser und Gräber früherer Adliger, der Andriana."
+  - "Ambohitrabiby bei Talatavolonondry im Norden war im 16. Jahrhundert die Hauptstadt von König Ralambo. Die Überlieferung schreibt ihm zu, das Zebu bei den Merina zum Speisefleisch gemacht zu haben. Keiner der beiden Orte hat einen organisierten Besucherempfang: Gehen Sie mit einem Guide, der ihre Geschichte kennt."
+tips:
+- kind: bonplan
+  text: "Kombinieren Sie Ambohimanga und Ilafy, oder Ambohitrabiby mit dem Dienstagsmarkt von Talatavolonondry: Diese Hügel liegen an denselben Straßen nördlich von Tana."
+- kind: avoid
+  text: "Die heiligen Steine zu berühren, ein Gehege zu betreten oder eine Zeremonie ungefragt zu fotografieren. Das sind lebendige Kultstätten, nicht bloß Ruinen."
+faq:
+- q: "Welche sind die zwölf heiligen Hügel?"
+  a: "Die Liste schwankt je nach Quelle. Am häufigsten genannt werden Analamanga (Tana), Ambohimanga, Ambohidratrimo, Ilafy, Alasora, Antsahadinta und Ambohitrabiby, dazu je nach Epoche weitere Hügel."
+- q: "Welchen besuche ich zuerst?"
+  a: "Ambohimanga, den am besten erhaltenen und einzigen auf der Unesco-Liste. Ein halber Tag ab Tana reicht."
+- q: "Gibt es Verbote zu beachten?"
+  a: "Ja. Jeder Ort hat seine Fady. Ihr Guide sagt Ihnen, was Sie nicht tun, tragen oder mitbringen sollten."
+sources:
+- name: "Wikipedia: Twelve sacred hills of Imerina"
+  url: "https://en.wikipedia.org/wiki/Twelve_sacred_hills_of_Imerina"
+- name: "L'Express de Madagascar: heilige Hügel und königliche Ehefrauen in unbestimmter Zahl"
+  url: "https://www.lexpress.mg/2026/10/des-collines-sacrees-et-epouses-royales.html"
+related:
+- destinations/ambohimanga
+- destinations/talatavolonondry
+- destinations/antananarivo
+- culture/histoire
+- culture/fady
+- culture/tombeaux
+- preparer/tana-musees-parcs
+- preparer/excursions-depuis-tana
+"checked_on": "25. Dezember 2026"

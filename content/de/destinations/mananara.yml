@@ -1,0 +1,73 @@
+template: destination
+name: "Mananara-Nord"
+title: "Mananara-Nord: Regenwald, Fingertiere und Meerespark"
+description: "Mananara-Nord an der Ostküste: ein Nationalpark mit Tiefland-Regenwald, die Aye-Aye-Insel, die Inseln von Nosy Antafana und die Anreise über Sahasoa."
+favourite: false
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseziele"
+  page: destinations
+- name: "Der Osten"
+"verified_on": "[DATUM]"
+"verified_by": "[NAME / AGENTUR]"
+"quote_title": "Mananara zum besten Preis"
+verdict: "Eine kleine, abgelegene Stadt an der Ostküste, zwischen Tamatave und der Bucht von Antongil. Rundherum schützt der Nationalpark Mananara-Nord einen der letzten Tiefland-Regenwälder des Landes, und sein Meeresteil war der erste in Madagaskar. Man kommt wegen des Waldes, der Aye-Aye-Insel und der Ruhe einer Küste fast ohne Touristen. Die Anreise ist mühsam, und genau das bewahrt den Ort."
+likes:
+- "Ein Tiefland-Regenwald, selten auf Madagaskar"
+- "Die Chance, nachts ein Fingertier zu sehen"
+dislikes:
+- "Die Küstenstraße, lang und unberechenbar"
+- "Lemuren nicht immer zu sehen, und ein Rundweg, den man erst erwandern muss"
+sights:
+- name: "Nationalpark Mananara-Nord"
+  must: true
+  text: "Tiefland-Regenwald mit Indri, Varis und Braunen Makis."
+- name: "Die Aye-Aye-Insel"
+  must: true
+  text: "Eine private Flussinsel, bekannt für ihre Nachtwanderungen."
+- name: "Nosy Antafana"
+  text: "Der Meeresteil des Parks: drei Inselchen, Riffe und Seevögel."
+- name: "Stadt und Küste"
+  text: "Eine kleine Betsimisaraka-Stadt mit Nelken und Vanille."
+tips:
+- kind: bonplan
+  text: "Bleiben Sie mindestens drei Nächte: eine für die Aye-Aye-Insel, einen Tag für den Wald ab Sahasoa und einen für Nosy Antafana, wenn das Meer es zulässt."
+- kind: avoid
+  text: "Eine knapp geplante Anreise auf der Straße. Die Küstenstraße RN5 kann je nach Zustand der Fähren und Brücken mehrere Tage dauern: Planen Sie Puffer ein."
+"getting_there":
+- how: "Mit dem Flugzeug"
+  text: "die bequemste Lösung, wenn Flüge Mananara bedienen. Erkundigen Sie sich nach dem aktuellen Flugplan."
+- how: "Auf der Straße"
+  text: "die RN5 ab Tamatave, rund 280 km schwierige Straße mit Fähren."
+facts:
+- label: "Wie lange"
+  value: "Drei bis vier Nächte"
+- label: "Beste Reisezeit"
+  value: "September bis November, die trockensten Monate"
+- label: "Park"
+  value: "23 000 ha Wald und 1 000 ha Meer"
+- label: "Anreise"
+  value: "Parkbüro in Sahasoa, 30 km südlich"
+related:
+- destinations/nosy-antafana
+- nature/aye-aye
+- destinations/maroantsetra
+- destinations/sainte-marie
+- destinations/tamatave
+- nature/indri
+- preparer/parcs-nationaux-tarifs
+faq:
+- q: "Wo liegt Mananara-Nord?"
+  a: "An der Ostküste Madagaskars, in der Region Analanjirofo, rund 280 km nördlich von Tamatave und südlich der Bucht von Antongil."
+- q: "Sieht man in Mananara Fingertiere?"
+  a: "Ja, mit guten Chancen, bei einer Nachtwanderung auf der Aye-Aye-Insel nahe der Stadt. Auch der Park beherbergt sie, aber dort sind sie schwerer zu sehen."
+- q: "Brauche ich eine Genehmigung für den Park?"
+  a: "Ja. Gehen Sie zum Büro von Madagascar National Parks in Sahasoa, wo man Ihnen einen Guide zuteilt."
+- q: "Wie komme ich nach Mananara?"
+  a: "Mit dem Flugzeug, wenn eine Verbindung besteht, sonst über die Küstenstraße ab Tamatave. Sie ist lang und langsam."
+sources:
+- name: "Lonely Planet: Nationalpark Mananara Nord"
+  url: "https://www.lonelyplanet.com/madagascar/mananara/attractions/parc-national-de-mananara-nord/a/poi-sig/1436836/355367"
+- name: "MadaCamp: Nationalpark Mananara-Nord"
+  url: "https://www.madacamp.com/Mananara_Nord_National_Park"

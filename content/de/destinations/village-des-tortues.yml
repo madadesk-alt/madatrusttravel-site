@@ -1,0 +1,69 @@
+template: destination
+name: "Schildkrötendorf Ifaty"
+title: "Village des Tortues in Ifaty: Strahlen- und Spinnenschildkröten"
+description: "Das Village des Tortues in Mangily-Ifaty bei Tulear: über 1 000 aus dem Schmuggel gerettete Strahlen- und Spinnenschildkröten, Pflege und Auswilderung."
+favourite: false
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseziele"
+  page: destinations
+- name: "Der Süden"
+"verified_on": "[DATUM]"
+"verified_by": "[NAME / AGENTUR]"
+"quote_title": "Ifaty zum besten Preis"
+verdict: "Nahe dem Reniala-Wald in Mangily-Ifaty nimmt dieser 7 Hektar große Park Schildkröten auf, die Zoll und Polizei beschlagnahmt haben. Über 1 000 Strahlen- und Spinnenschildkröten leben hier, zwei Arten des Südens, die der Schmuggel bedroht. Die Führung dauert weniger als eine Stunde und erklärt, wie die Tiere vor der Auswilderung gepflegt werden. Eine gute Pause zwischen zwei Strandtagen."
+likes:
+- "Die Strahlenschildkröte mit ihrem Sternenpanzer aus der Nähe"
+- "Ein kurzer, sinnvoller Besuch, der den Artenschutz unterstützt"
+dislikes:
+- "Gehege, keine Schildkröten in freier Natur"
+- "Die Mittagshitze"
+sights:
+- name: "Die Gehege der Strahlenschildkröten"
+  must: true
+  text: "Hunderte Schildkröten mit Sternenpanzer, jeden Alters."
+- name: "Die Spinnenschildkröten"
+  text: "Eine kleine Schildkröte des Südens mit Spinnennetzmuster."
+- name: "Die Aufzuchtstation"
+  text: "Jungtiere, die geschützt aufwachsen, bevor sie ausgewildert werden."
+- name: "Der Reniala-Wald"
+  text: "Der benachbarte Dornwald, am selben Vormittag zu kombinieren."
+tips:
+- kind: bonplan
+  text: "Kombinieren Sie Reniala bei Sonnenaufgang mit dem Schildkrötendorf direkt danach, vor der großen Hitze. Beide liegen nur Minuten auseinander."
+- kind: avoid
+  text: "Auf dem Markt eine Schildkröte, einen Panzer oder etwas aus Schildpatt kaufen. Das ist verboten und finanziert den Schmuggel, den das Zentrum bekämpft."
+"getting_there":
+- how: "Ab Tulear"
+  text: "rund 25 bis 30 km nach Norden, über die Straße nach Ifaty."
+- how: "Ab Ifaty oder Mangily"
+  text: "zu Fuß, mit dem Rad oder im Tuk-Tuk, über eine kleine Piste nahe dem Strand."
+facts:
+- label: "Wie lange"
+  value: "Weniger als eine Stunde"
+- label: "Wo"
+  value: "Mangily-Ifaty, nördlich von Tulear"
+- label: "Arten"
+  value: "Strahlen- und Spinnenschildkröte"
+- label: "Gegründet"
+  value: "1999, von SOPTOM und ASE"
+related:
+- destinations/tulear-ifaty
+- nature/tortues
+- destinations/anakao
+- nature/foret-epineuse
+- itineraires/grand-sud-8-jours
+- preparer/rapporter-douane
+faq:
+- q: "Wo liegt das Village des Tortues?"
+  a: "In Mangily-Ifaty, rund 25 bis 30 km nördlich von Tulear, nahe dem Reniala-Reservat."
+- q: "Wie lange dauert der Besuch?"
+  a: "Weniger als eine Stunde, mit einem Guide, der die Arten und die Arbeit des Zentrums vorstellt."
+- q: "Werden die Schildkröten ausgewildert?"
+  a: "Ja. Das Zentrum zieht beschlagnahmte Tiere auf, pflegt sie und wildert Gruppen in geschützten, überwachten Gebieten aus."
+sources:
+- name: "Lonely Planet: Village des Tortues"
+  url: "https://www.lonelyplanet.com/madagascar/southern-madagascar/ifaty/attractions/village-des-tortues/a/poi-sig/1435783/355404"
+- name: "CEPF: Rettung der Strahlenschildkröten im Süden Madagaskars"
+  url: "https://cepf.net/node/37692"

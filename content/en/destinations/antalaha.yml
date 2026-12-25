@@ -1,0 +1,71 @@
+template: destination
+name: "Antalaha"
+title: "Antalaha: Madagascar's vanilla capital on the north-east coast"
+description: "Antalaha, 80 km south of Sambava: vanilla merchants' houses on the bay, curing workshops, dhows in the port and the Cap Est road to Masoala."
+favourite: false
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Destinations"
+  page: destinations
+- name: "The North"
+"verified_on": "[DATE]"
+"verified_by": "[NAME / AGENCY]"
+"quote_title": "Antalaha at the best price"
+verdict: "Antalaha was just a village in the 19th century. Vanilla made it a prosperous town in the early 20th, and a good share of the world's crop has passed through its port. There is no museum and no ready-made tour: you come to watch curers at work, see the big colonial houses built with vanilla money, and head on to Cap Est and Masoala. It is a stop for curious travellers on the Vanilla Coast."
+likes:
+- "The big vanilla houses lined up facing the bay"
+- "Watching pods dry and get sorted by hand"
+dislikes:
+- "No tourist infrastructure: everything goes through a guide or your hotel"
+- "Cyclone season, from late December to mid-April"
+sights:
+- name: "Vanilla workshops"
+  must: true
+  text: "Pods spread in the sun, sorted and bundled: a guide can take you to see the curing."
+- name: "The vanilla houses"
+  text: "Large colonial mansions facing the bay, built by the merchants."
+- name: "The port and the dhows"
+  text: "A harbour better suited to wooden sailing boats than to swimming."
+- name: "The Cap Est road"
+  text: "The track heading south, gateway to the Masoala peninsula."
+tips:
+- kind: bonplan
+  text: "Combine Antalaha with Sambava and Marojejy: a paved road links the two towns, and you see the whole Vanilla Coast in a few days."
+- kind: avoid
+  text: "Buying cheap vanilla in the street without smelling or touching it. A good pod is supple, shiny and very fragrant."
+"getting_there":
+- how: "From Sambava"
+  text: "by road, about 80 km south."
+- how: "By air"
+  text: "domestic flights to Sambava, sometimes to Antalaha depending on the season. Ask your agency."
+facts:
+- label: "How long"
+  value: "One to two days"
+- label: "Best time"
+  value: "April to October, the dry season"
+- label: "Region"
+  value: "SAVA, the Vanilla Coast"
+- label: "Access"
+  value: "80 km south of Sambava"
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/masoala
+- preparer/vanille
+- destinations/maroantsetra
+- itineraires/nord-12-jours
+faq:
+- q: "Where is Antalaha?"
+  a: "On Madagascar's north-east coast, in the SAVA region, about 80 km south of Sambava. With Sambava, Vohémar and Andapa it forms what is called the Vanilla Coast."
+- q: "Can I see vanilla being cured?"
+  a: "Yes, but nothing is set up for tourists. Ask your hotel or a guide to introduce you to a curer."
+- q: "When should I go to Antalaha?"
+  a: "From April to October, in the dry season. From late December to mid-April the coast is exposed to cyclones."
+- q: "Can I reach Masoala from Antalaha?"
+  a: "Yes, by the Cap Est track. Allow at least a day, in the dry season and with a driver who knows the road."
+sources:
+- name: "Evaneos: Antalaha and its vanilla"
+  url: "https://www.evaneos.fr/madagascar/voyage/explorer/939-1-antalaha/"
+- name: "Lonely Planet: the Vanilla Coast"
+  url: "https://www.lonelyplanet.fr/destinations/afrique/madagascar/que-faire/cote-de-la-vanille"

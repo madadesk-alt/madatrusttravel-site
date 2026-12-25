@@ -1,0 +1,72 @@
+template: destination
+name: "Tsaranoro-Tal"
+title: "Tsaranoro-Tal: Klettern, Wandern und das Chamäleon"
+description: "Das Tsaranoro-Tal am Fuß des Andringitra: 800 m hohe Granitwände, Klettern, Aufstieg zum Chamäleon, Rundtour um das Massiv über den Karambony und Lodges."
+favourite: false
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseziele"
+  page: destinations
+- name: "Das Hochland"
+"verified_on": "[DATUM]"
+"verified_by": "[NAME / AGENTUR]"
+"quote_title": "Tsaranoro zum besten Preis"
+verdict: "Südlich von Ambalavao öffnet sich das Tsaranoro-Tal am Fuß des Andringitra-Massivs. Eine rund 800 m hohe Granitwand überragt es, und Kletterer aus aller Welt kommen, um hier Routen zu eröffnen. Wanderer finden Tagestouren, vom Chamäleon-Felsen bis zur Runde um das Massiv. Abends sieht man von den Lodges am Fuß der Wände die Sonne auf dem Fels untergehen."
+likes:
+- "Sonnenuntergänge an der Tsaranoro-Wand"
+- "Wanderungen für jedes Niveau, direkt ab der Lodge"
+dislikes:
+- "Eine lange Piste ab Ambalavao"
+- "Anspruchsvolle Kletterrouten, nur für Erfahrene"
+sights:
+- name: "Die Tsaranoro-Wand"
+  must: true
+  text: "Eine rund 800 m hohe Granitwand, ein Klettergebiet von Weltrang."
+- name: "Das Chamäleon"
+  must: true
+  text: "Ein 1 540 m hoher Gipfel mit einem Felsen in Form eines Chamäleons."
+- name: "Die große Runde über den Karambony"
+  text: "Ein Tag zu Fuß um das Massiv, mit einem luftigen Grat."
+- name: "Der Wald der Kattas"
+  text: "Ein heiliger Wald bei den Lodges, in dem Kattas leben."
+tips:
+- kind: bonplan
+  text: "Planen Sie mindestens zwei Nächte: einen Tag für das Chamäleon, einen für die Runde um das Massiv oder eine Klettertour. Kombinieren Sie mit dem Pic Boby im Nachbarpark."
+- kind: avoid
+  text: "Ohne Wasser und Hut loswandern. Das Tal ist sehr exponiert, und unterwegs gibt es keine Versorgung."
+"getting_there":
+- how: "Ab Ambalavao"
+  text: "über die RN7 und dann eine Piste nach Süden bis Vohitsaoka und ins Tal, im Geländewagen."
+- how: "Mit dem Buschtaxi"
+  text: "bis Vohitsaoka, dann rund zwei Stunden zu Fuß bis zu den Lodges."
+facts:
+- label: "Wie lange"
+  value: "Zwei bis vier Nächte"
+- label: "Beste Reisezeit"
+  value: "April bis November, Trockenzeit"
+- label: "Höhe"
+  value: "Tsaranoro 1 910 m, Chamäleon 1 540 m"
+- label: "Für wen"
+  value: "Wanderer und Kletterer"
+related:
+- destinations/andringitra
+- destinations/ambalavao
+- preparer/trekking
+- preparer/rn7
+- nature/maki-catta
+- destinations/fianarantsoa
+faq:
+- q: "Wo liegt das Tsaranoro-Tal?"
+  a: "Südlich von Fianarantsoa und Ambalavao, am Rand des Nationalparks Andringitra, im südlichen Hochland."
+- q: "Muss ich klettern können?"
+  a: "Nein. Die meisten Besucher kommen zum Wandern. Die Touren zum Chamäleon oder um das Massiv erfordern kein Klettern."
+- q: "Wo übernachtet man im Tal?"
+  a: "Mehrere Lodges liegen am Fuß der Wände, darunter Camp Catta und Tsarasoa. Buchen Sie in der Hochsaison vorab."
+- q: "Tsaranoro oder Andringitra?"
+  a: "Beides passt zusammen. Das Tal ist eine bequeme Basis, und der benachbarte Andringitra-Park ermöglicht den Aufstieg zum Pic Boby."
+sources:
+- name: "Routard: Tsaranoro-Tal"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/fianarantsoa-et-sa-region/andringitra/vallee-de-tsaranoro"
+- name: "theCrag: Tsaranoro-Massiv"
+  url: "https://www.thecrag.com/fr/grimper/madagascar/area/944828925"

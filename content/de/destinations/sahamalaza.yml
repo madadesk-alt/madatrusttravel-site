@@ -1,0 +1,69 @@
+template: destination
+name: "Sahamalaza"
+title: "Sahamalaza: Park des blauäugigen Makis im Nordwesten"
+description: "Die Halbinsel Sahamalaza südlich von Nosy Be: Trockenwald von Ankarafa, blauäugiger Maki, Mangroven und Unesco-Biosphärenreservat. Anreise und Tipps."
+favourite: false
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseziele"
+  page: destinations
+- name: "Der Nordwesten"
+"verified_on": "[DATUM]"
+"verified_by": "[NAME / AGENTUR]"
+"quote_title": "Sahamalaza zum besten Preis"
+verdict: "An der Nordwestküste, zwischen Ambanja und Analalava, schützt die Halbinsel Sahamalaza die letzten Bestände des blauäugigen Makis, eines der am stärksten bedrohten Primaten der Insel. Der Park vereint Trockenwald, Mangroven, Riffe und Seegraswiesen und bildet mit den Radama-Inseln ein Unesco-Biosphärenreservat. Ein Ziel für geduldige Naturfreunde: wenig Infrastruktur, viel Ruhe."
+likes:
+- "Der blaue Blick des Flavifrons-Makis, den es nur hier gibt"
+- "Wald und Bucht ohne Andrang"
+dislikes:
+- "Lange Anreise und sehr einfache Unterkünfte"
+- "Ein zerstückelter Trockenwald, in dem man mit dem Guide laufen muss"
+sights:
+- name: "Der Wald von Ankarafa"
+  must: true
+  text: "Der Hauptrundweg, für den blauäugigen Maki und den Sahamalaza-Wieselmaki."
+- name: "Bucht und Mangroven"
+  text: "Acht Mangrovenarten, Vögel und Fischerpirogen."
+- name: "Die Radama-Inseln"
+  text: "Der Meeresteil des Parks vor der Küste, per Boot erreichbar."
+- name: "Heilige Stätten"
+  text: "Vierzehn Kultstätten, die man mit dem Guide respektiert."
+tips:
+- kind: bonplan
+  text: "Gehen Sie früh am Morgen oder am späten Nachmittag in den Wald: Die Lemuren sind aktiv, und die Hitze des Trockenwalds ist leichter zu ertragen."
+- kind: avoid
+  text: "Ohne Reservierung oder lokalen Kontakt anreisen. Unterkünfte sind selten und sehr einfach: Organisieren Sie die Logistik vorab mit einer Agentur oder dem Park."
+"getting_there":
+- how: "Ab Nosy Be"
+  text: "per Boot nach Süden, rund 100 km Fahrt, oft im Rahmen einer Kreuzfahrt."
+- how: "Über Land"
+  text: "über die rauere Piste Richtung Analalava, mit erfahrenem Fahrzeug und Fahrer."
+facts:
+- label: "Wie lange"
+  value: "Zwei bis drei Nächte"
+- label: "Beste Reisezeit"
+  value: "April bis November, Trockenzeit"
+- label: "Status"
+  value: "Nationalpark, Unesco-Biosphärenreservat"
+- label: "Leitart"
+  value: "Der blauäugige Maki"
+related:
+- destinations/archipel-des-radama
+- destinations/nosy-be
+- destinations/ambanja
+- nature/lemuriens
+- preparer/croisiere-voilier
+- preparer/mangroves-dauphins
+faq:
+- q: "Wo sieht man den blauäugigen Maki?"
+  a: "Im Wald von Ankarafa, im Nationalpark Sahamalaza an der Nordwestküste. Dort leben seine letzten wilden Bestände."
+- q: "Wie komme ich nach Sahamalaza?"
+  a: "Meist per Boot ab Nosy Be oder über die Piste via Analalava. Beides muss im Voraus organisiert werden."
+- q: "Sind Sahamalaza und die Radama-Inseln derselbe Park?"
+  a: "Ja. Der Nationalpark Sahamalaza-Iles Radama umfasst die Halbinsel und den Archipel, mit einem Land- und einem Meeresteil."
+sources:
+- name: "Madagascar National Parks: Sahamalaza-Iles Radama"
+  url: "https://parcs-madagascar.com/en/parc/sahamalaza-iles-radama-2/"
+- name: "AEECL: Nationalpark Sahamalaza-Iles Radama"
+  url: "https://aeecl.org/index.php/sahamalaza-iles-radama-national-park/"

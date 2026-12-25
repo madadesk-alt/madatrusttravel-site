@@ -1,0 +1,65 @@
+template: article
+kicker: "Reiseplanung"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiseplanung"
+  page: preparer
+name: "Museen und Parks in Tana"
+title: "Antananarivo: Museen, Paläste und Parks der Hauptstadt"
+description: "Antananarivo jenseits des Rova: Palast Andafiavaratra, Park Tsimbazaza mit Skeletten des Elefantenvogels, Vögel am Tsarasaotra-See, Oberstadt und Anosy-See."
+intro: "Viele Reisende fahren durch Tana, ohne anzuhalten. Dabei bietet die Hauptstadt neben dem Königinnenpalast genug für einen Tag. Der frühere Palast des Premierministers bewahrt die Schätze, die aus dem Brand des Rova gerettet wurden. Im Park Tsimbazaza stehen Lemuren neben Skeletten von Riesenvögeln. Ein kleiner See mitten im Industrieviertel ist Zuflucht für Vögel, die es nirgends sonst gibt."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Für wen"
+  value: "Ein freier Tag bei der Ankunft oder vor dem Rückflug"
+- label: "Oberstadt"
+  value: "Andafiavaratra, Andohalo und der Rova, zu Fuß"
+- label: "Natur in der Stadt"
+  value: "Tsimbazaza und der Tsarasaotra-See"
+- label: "Tipp"
+  value: "Taxi zwischen den Vierteln, keine Wertsachen zeigen"
+sections:
+- heading: "Der Palast Andafiavaratra"
+  paragraphs:
+  - "Der Palast Andafiavaratra steht in der Oberstadt, wenige Minuten vom Rova entfernt. Hier wohnte Rainilaiarivony, der Premierminister, der das Königreich von 1864 bis 1895 regierte und nacheinander drei Königinnen heiratete. Nach dem Brand des Rova 1995 wurde der Palast zum Museum für die königlichen Gegenstände, die man aus den Flammen retten konnte: Porträts, Kleidung, Möbel und Dinge aus dem Hofleben."
+  - "Besuchen Sie ihn, bevor Sie zum Rova hinaufgehen. Der Königinnenpalast, der noch restauriert wird, erschließt sich besser, wenn Sie gesehen haben, wer dort wie lebte. Die Sammlungen sollen später in den restaurierten Rova umziehen."
+- heading: "Der Park Tsimbazaza"
+  paragraphs:
+  - "Südlich des Zentrums zeigt der botanische und zoologische Park Tsimbazaza beschriftete Pflanzen aus der ganzen Insel und mehrere Lemurenarten. Das ist eine gute Einführung, bevor Sie in den Wald fahren."
+  - "Das Museum im Park lohnt den Umweg. Es zeigt subfossile Skelette ausgestorbener Arten, darunter einen Aepyornis, den Elefantenvogel, samt seinen Eiern. Rechnen Sie mit ein bis zwei Stunden für Park und Museum."
+- heading: "Der Tsarasaotra-See"
+  paragraphs:
+  - "Der Park Tsarasaotra umgibt den Alarobia-See nördlich des Zentrums, mitten in einem Fabrikviertel. Er ist Ramsar-Gebiet, geschützt durch das Übereinkommen über Feuchtgebiete. Wasservögel finden hier Zuflucht und Brutplätze, darunter mehrere bedrohte Arten, die nur auf Madagaskar vorkommen."
+  - "Kommen Sie früh am Morgen oder am späten Nachmittag, mit Fernglas. Der Eintritt kostet Geld und die Öffnungszeiten können sich ändern: Erkundigen Sie sich vorher."
+- heading: "Oberstadt, Museen und Anosy-See"
+  paragraphs:
+  - "Von Andafiavaratra geht es zu Fuß weiter nach Andohalo, dem ältesten öffentlichen Platz der Stadt, mit der Kathedrale der Unbefleckten Empfängnis. Der Weg steigt zum Rova hinauf, vorbei an alten Backsteinhäusern mit Veranden."
+  - "In der Unterstadt zeigt das Museum für Kunst und Archäologie im Viertel Isoraka kostenlos die Grabungen und alten Fundstücke der Insel. Der Anosy-See mit seinem Kriegerdenkmal liegt gleich daneben. Im Oktober und November blühen die Jacarandas rundherum violett. Der Bahnhof Soarano am Ende der Avenue de l'Indépendance ist einen Blick wert."
+tips:
+- kind: bonplan
+  text: "Erkunden Sie die Oberstadt am Morgen, solange es kühl ist: Andafiavaratra, Andohalo, dann der Rova, alles zu Fuß. Heben Sie Tsimbazaza oder Tsarasaotra für den Nachmittag auf."
+- kind: avoid
+  text: "Bei Einbruch der Dunkelheit allein durch die Unterstadt zu laufen oder im Gedränge von Analakely das Handy herauszuholen. Nehmen Sie zwischen den Vierteln ein Taxi."
+faq:
+- q: "Was sehe ich in Tana an einem Tag?"
+  a: "Morgens die Oberstadt mit dem Palast Andafiavaratra, Andohalo und dem Rova. Nachmittags den Park Tsimbazaza oder den Tsarasaotra-See, und einen Gang über den Markt von Analakely, wenn Sie Trubel mögen."
+- q: "Wo sehe ich Lemuren in Tana?"
+  a: "Im Park Tsimbazaza, mitten in der Stadt. Der Lemurs' Park, etwa 22 km südwestlich, zeigt sie frei lebend in einem botanischen Park."
+- q: "Ist das Museum Andafiavaratra geöffnet?"
+  a: "Meist ja, aber die Zeiten ändern sich und an manchen Tagen ist es zu. Fragen Sie am Vortag vor Ort oder bei Ihrer Agentur nach."
+sources:
+- name: "Routard: Museum Andafiavaratra"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/province-d-antananarivo/tananarive-antananarivo/musee-d-andafiavaratra-ou-palais-du-premier-ministre"
+- name: "Lonely Planet: Sehenswertes in Antananarivo"
+  url: "https://www.lonelyplanet.com/madagascar/antananarivo/attractions"
+related:
+- destinations/antananarivo
+- preparer/excursions-depuis-tana
+- itineraires/tana-2-jours
+- preparer/se-deplacer-tana
+- preparer/ou-dormir-tana
+- nature/especes-disparues
+- preparer/oiseaux-d-eau
+- culture/douze-collines
+"checked_on": "25. Dezember 2026"

@@ -1,58 +1,64 @@
 template: destination
-name: Diego-Suarez
-title: 'Diego-Suarez (Antsiranana): Smaragdmeer, Bernsteingebirge'
-description: 'Praktischer Reiseführer für Diego-Suarez: das Smaragdmeer, das Bernsteingebirge, die Roten Tsingy, Ankarana, beste Reisezeit und Anreise.'
+name: "Diego-Suarez"
+title: "Diego-Suarez (Antsiranana): Smaragdmeer, Bernsteingebirge"
+description: "Praktischer Reiseführer für Diego-Suarez: das Smaragdmeer, das Bernsteingebirge, die Roten Tsingy, Ankarana, beste Reisezeit und Anreise."
 favourite: false
-photo_note: 'Echtes Foto folgt: Smaragdmeer oder Bucht von Diego'
+"photo_note": "Echtes Foto folgt: Smaragdmeer oder Bucht von Diego"
 breadcrumb:
-- name: Madagaskar
+- name: "Madagaskar"
   page: index
-- name: Reiseziele
+- name: "Reiseziele"
   page: destinations
-- name: Der Norden
-verified_on: '[DATUM]'
-verified_by: '[NAME / AGENTUR]'
-quote_title: Diego-Suarez zum besten Preis
-verdict: 'Eine Stadt mit Kolonialarchitektur an einer riesigen Bucht, umgeben von sehr unterschiedlichen Zielen: türkisfarbene Lagune, Bergregenwald, graue und rote Tsingy. Sie dient als Basis für den Norden und lässt sich mit Nosy Be verbinden. Rechnen Sie drei bis fünf Tage für Stadt, Smaragdmeer, Montagne d''Ambre und die Tsingy des Ankarana. Von April bis November weht ein starker Wind: gut zum Kitesurfen, weniger gut für Überfahrten in kleinen Booten. Die RN6 verbindet die Stadt in einem Tag Fahrt mit Nosy Be.'
+- name: "Der Norden"
+"verified_on": "[DATUM]"
+"verified_by": "[NAME / AGENTUR]"
+"quote_title": "Diego-Suarez zum besten Preis"
+verdict: "Eine Stadt mit Kolonialarchitektur an einer riesigen Bucht, umgeben von sehr unterschiedlichen Zielen: türkisfarbene Lagune, Bergregenwald, graue und rote Tsingy. Sie dient als Basis für den Norden und lässt sich mit Nosy Be verbinden. Rechnen Sie drei bis fünf Tage für Stadt, Smaragdmeer, Montagne d'Ambre und die Tsingy des Ankarana. Von April bis November weht ein starker Wind: gut zum Kitesurfen, weniger gut für Überfahrten in kleinen Booten. Die RN6 verbindet die Stadt in einem Tag Fahrt mit Nosy Be."
 likes:
-- Die Bootsfahrt zum Smaragdmeer
-- Wald und Wasserfälle des Bernsteingebirges
-- So viele verschiedene Landschaften in wenigen Tagen
+- "Die Bootsfahrt zum Smaragdmeer"
+- "Wald und Wasserfälle des Bernsteingebirges"
+- "So viele verschiedene Landschaften in wenigen Tagen"
 dislikes:
-- Der Wind, in der Trockenzeit manchmal sehr stark
-- Weit auseinanderliegende Ziele, die ein Fahrzeug verlangen
+- "Der Wind, in der Trockenzeit manchmal sehr stark"
+- "Weit auseinanderliegende Ziele, die ein Fahrzeug verlangen"
 sights:
-- name: Smaragdmeer
+- name: "Smaragdmeer"
   must: true
-  text: Eine türkisfarbene Lagune an der Einfahrt der Bucht, per Boot ab Ramena.
-- name: Nationalpark Bernsteingebirge (Montagne d'Ambre)
+  text: "Eine türkisfarbene Lagune an der Einfahrt der Bucht, per Boot ab Ramena."
+- name: "Nationalpark Bernsteingebirge (Montagne d'Ambre)"
   must: true
-  text: Bergregenwald, Wasserfälle, Kraterseen und Chamäleons.
-- name: Die drei Buchten
-  text: Sakalava-, Tauben- und Dünenbucht, wild und windumtost.
-- name: Rote Tsingy
-  text: Von der Erosion geformte Lateritgebilde in auffälligen Farben.
-- name: Reservat Ankarana
-  text: 'Graue Tsingy, Höhlen und Trockenwald, weiter südlich. Der Haupteingang in Mahamasina liegt etwa 108 km südlich von Diego: 2 bis 3 Stunden Fahrt.'
+  text: "Bergregenwald, Wasserfälle, Kraterseen und Chamäleons."
+- name: "Die drei Buchten"
+  text: "Sakalava-, Tauben- und Dünenbucht, wild und windumtost."
+- name: "Rote Tsingy"
+  text: "Von der Erosion geformte Lateritgebilde in auffälligen Farben."
+- name: "Reservat Ankarana"
+  text: "Graue Tsingy, Höhlen und Trockenwald, weiter südlich. Der Haupteingang in Mahamasina liegt etwa 108 km südlich von Diego: 2 bis 3 Stunden Fahrt."
+- name: "Windsor Castle"
+  text: "Ein französisches Fort von 1900 auf einem 390 m hohen Felsen über der Courrier-Bucht."
+- name: "Montagne des Français"
+  text: "Zwischen Diego und Ramena, Pfade zu Aussichtspunkten über der Bucht."
+- name: "Das koloniale Diego"
+  text: "Das alte Hôtel des Mines, das Gericht von 1907 und die Résidence, zu Fuß."
 tips:
 - kind: bonplan
-  text: Die Sakalava-Bucht ist bei Wind ein bekannter Kitesurf-Spot.
+  text: "Die Sakalava-Bucht ist bei Wind ein bekannter Kitesurf-Spot."
 - kind: avoid
-  text: 'Erst am späten Vormittag zum Smaragdmeer aufbrechen: Der Wind frischt tagsüber oft auf, und die Überfahrt wird unruhig.'
-getting_there:
-- how: Mit dem Flugzeug ab Tana
-  text: Inlandsflüge nach Diego-Suarez. Etwa 2 Stunden ab Tana, in der Regel täglich.
-- how: Von Nosy Be
-  text: Boot nach Ankify, dann auf der Straße nach Norden. Rechnen Sie mit 30 bis 45 Minuten Bootsfahrt, dann etwa 250 km und je nach Straßenzustand 5 bis 8 Stunden Fahrt.
+  text: "Erst am späten Vormittag zum Smaragdmeer aufbrechen: Der Wind frischt tagsüber oft auf, und die Überfahrt wird unruhig."
+"getting_there":
+- how: "Mit dem Flugzeug ab Tana"
+  text: "Inlandsflüge nach Diego-Suarez. Etwa 2 Stunden ab Tana, in der Regel täglich."
+- how: "Von Nosy Be"
+  text: "Boot nach Ankify, dann auf der Straße nach Norden. Rechnen Sie mit 30 bis 45 Minuten Bootsfahrt, dann etwa 250 km und je nach Straßenzustand 5 bis 8 Stunden Fahrt."
 facts:
-- label: Aufenthaltsdauer
-  value: 3 bis 5 Tage
-- label: Beste Reisezeit
-  value: Mai bis November
-- label: Kombinieren mit
-  value: Nosy Be, Ankarana
-- label: Budget
-  value: 'Richtwert-Spanne: etwa 60 bis 120 € pro Tag und Person vor Ort, zu zweit, ohne Flüge'
+- label: "Aufenthaltsdauer"
+  value: "3 bis 5 Tage"
+- label: "Beste Reisezeit"
+  value: "Mai bis November"
+- label: "Kombinieren mit"
+  value: "Nosy Be, Ankarana"
+- label: "Budget"
+  value: "Richtwert-Spanne: etwa 60 bis 120 € pro Tag und Person vor Ort, zu zweit, ohne Flüge"
 related:
 - destinations/nosy-lonjo
 - destinations/nosy-hara
@@ -60,13 +66,20 @@ related:
 - preparer/meilleure-saison
 - destinations/tsingy-rouges
 faq:
-- q: Kann ich Diego-Suarez und Nosy Be kombinieren?
-  a: Ja, das ist eine klassische Route im Norden über Ankify. Planen Sie für beides mindestens eine Woche ein.
-- q: Kann ich das Smaragdmeer das ganze Jahr besuchen?
-  a: Ja, aber der Ausflug hängt von Wetter und Wind ab. Ihre Agentur empfiehlt vor Ort den besten Tag, und man legt früh am Morgen ab.
-- q: Wie viele Tage sollte man in Diego einplanen?
-  a: Drei bis fünf Tage, plus einen für die Drei Buchten und die roten Tsingy.
-- q: Stört der Wind?
-  a: Er weht von April bis November kräftig, gut zum Kitesurfen, besonders in der Bucht von Sakalava, aber er schüttelt kleine Boote durch. Planen Sie Ausflüge aufs Meer am Morgen.
-- q: Wie kommt man nach Diego-Suarez?
-  a: 'Am einfachsten per Flug ab Tana, etwa zwei Stunden, im Prinzip täglich. Auf dem Landweg ab Nosy Be: Boot bis Ankify, dann fünf bis acht Stunden Fahrt.'
+- q: "Kann ich Diego-Suarez und Nosy Be kombinieren?"
+  a: "Ja, das ist eine klassische Route im Norden über Ankify. Planen Sie für beides mindestens eine Woche ein."
+- q: "Was gibt es in der Stadt selbst zu sehen?"
+  a: "Das Kolonialviertel mit dem alten Hôtel des Mines, dem Gericht und der Résidence, danach den Markt Tsena. Für die Aussicht steigen Sie auf die Montagne des Français oder zum Windsor Castle."
+- q: "Kann ich das Smaragdmeer das ganze Jahr besuchen?"
+  a: "Ja, aber der Ausflug hängt von Wetter und Wind ab. Ihre Agentur empfiehlt vor Ort den besten Tag, und man legt früh am Morgen ab."
+- q: "Wie viele Tage sollte man in Diego einplanen?"
+  a: "Drei bis fünf Tage, plus einen für die Drei Buchten und die roten Tsingy."
+- q: "Stört der Wind?"
+  a: "Er weht von April bis November kräftig, gut zum Kitesurfen, besonders in der Bucht von Sakalava, aber er schüttelt kleine Boote durch. Planen Sie Ausflüge aufs Meer am Morgen."
+- q: "Wie kommt man nach Diego-Suarez?"
+  a: "Am einfachsten per Flug ab Tana, etwa zwei Stunden, im Prinzip täglich. Auf dem Landweg ab Nosy Be: Boot bis Ankify, dann fünf bis acht Stunden Fahrt."
+sources:
+- name: "Routard: Hôtel de la Marine"
+  url: "https://www.routard.com/fr/guide/afrique/madagascar/diego-suarez-antsiranana-et-sa-region/diego-suarez-antsiranana/hotel-de-la-marine"
+- name: "Lonely Planet: Sehenswertes in Diego Suarez"
+  url: "https://www.lonelyplanet.com/madagascar/northern-madagascar/diego-suarez-antsiranana/attractions"
