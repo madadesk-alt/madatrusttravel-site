@@ -1,0 +1,72 @@
+template: destination
+name: タラタヴルヌンドゥリ
+title: タラタヴルヌンドゥリ：火曜市、クバ、手織りシルク
+description: タナの北27km、国道3号沿いのタラタヴルヌンドゥリ。火曜の大きな農民市、名物のクバ、手織りのシルク、ラランブ王ゆかりの丘を紹介します。
+favourite: false
+breadcrumb:
+- name: マダガスカル
+  page: index
+- name: 旅先
+  page: destinations
+- name: 中央高地
+verified_on: '[日付]'
+verified_by: '[名前 / 旅行会社]'
+quote_title: タラタヴルヌンドゥリをお得に
+verdict: 中央高地の農村で、アンタナナリボから国道3号（アンジュズルベ方面）を北へ27km。人々が訪れるのは、大きな農民市が立つ火曜日と、村の名を広めたバナナとピーナッツの菓子「クバ」のためです。周囲の丘には初期のメリナ王たちの歴史が残り、王の丘アンブヒマンガもすぐ隣。タナから気軽に行ける半日旅で、定番ルートからは外れています。
+likes:
+- にぎやかで色鮮やかな火曜市。観光客はほとんどいない
+- 作り手から買う、まだ温かいクバ
+dislikes:
+- 観光客向けの受け入れ体制はなく、ガイド同行が必要
+- 特に朝はタナを出るまでの渋滞がひどい
+sights:
+- name: 火曜市
+  must: true
+  text: タナ北部の大きな農民市。野菜、農具、手作りソーセージが並びます。
+- name: タラタのクバ
+  text: バナナ、ピーナッツ、砂糖で作る菓子で、村のあだ名にもなっています。
+- name: 手織りのシルク
+  text: 村で織られる、生成りや染めのシルクのストールやスカーフ。
+- name: アンブヒトゥラビビ、ラランブ王の丘
+  text: イメリナの十二聖丘のひとつで、かつてのラランブ王の都。
+tips:
+- kind: bonplan
+  text: タラタヴルヌンドゥリとアンブヒマンガは同じ日に回れます。どちらもタナ北の同じ道沿いです。火曜の朝に市場、午後に王の丘へ。
+- kind: avoid
+  text: 火曜日以外に市場目当てで行くこと。ほかの日は村はとても静かです。
+getting_there:
+- how: アンタナナリボから
+  text: 国道3号をアンジュズルベ方面へ北上して27km。交通状況により約1時間。
+- how: タクシーブルースで
+  text: タナ発アンジュズルベ行きのタクシーブルースがタラタヴルヌンドゥリを通ります。「タラタで降りる」と伝えましょう。
+facts:
+- label: 所要時間
+  value: タナから半日
+- label: おすすめの曜日
+  value: 市が立つ火曜日
+- label: アクセス
+  value: 国道3号、タナの北27km
+- label: 標高
+  value: 約1,440m
+related:
+- destinations/ambohimanga
+- destinations/antananarivo
+- preparer/excursions-depuis-tana
+- itineraires/tana-2-jours
+- preparer/marches
+- preparer/en-cas-de-rue
+- artisanat/soie
+faq:
+- q: タラタヴルヌンドゥリはどこにありますか？
+  a: アナラマンガ地方の農村で、アンタナナリボの北27km、アンジュズルベへ向かう国道3号沿いにあります。人口は約1万8千人で、28の集落からなります。
+- q: タラタの市は何曜日ですか？
+  a: 火曜日です。タラタはマダガスカル語で火曜日の意味。いちばんにぎわう朝に行きましょう。
+- q: タラタのクバとは？
+  a: 小麦粉、ピーナッツ、砂糖で作り、バナナの葉で包んで二日間湯せんにかける伝統菓子です。村を有名にした名物で、数日日持ちします。
+- q: アンブヒマンガと一緒に回れますか？
+  a: はい、それがいちばん簡単です。王の丘アンブヒマンガはタナ北の同じ道沿いにあり、両方とも1日で回れます。
+sources:
+- name: Wikipedia（英語）：Talata Volonondry
+  url: https://en.wikipedia.org/wiki/Talata_Volonondry
+- name: Avygeo（フランス語）：Culture et artisanat malgache à Talatan'i Volonondry
+  url: https://www.avygeo.com/fr/carnets-voyage/307-culture-et-artisanat-malgache-a-talatan-i-volonondry

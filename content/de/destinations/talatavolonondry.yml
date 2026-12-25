@@ -1,0 +1,72 @@
+template: destination
+name: Talatavolonondry
+title: 'Talatavolonondry: Dienstagsmarkt, Koba und Seide bei Tana'
+description: 'Talatavolonondry, 27 km nördlich von Tana an der RN3: der große Bauernmarkt am Dienstag, Koba-Kuchen, handgewebte Seide und der Hügel von König Ralambo.'
+favourite: false
+breadcrumb:
+- name: Madagaskar
+  page: index
+- name: Reiseziele
+  page: destinations
+- name: Das Hochland
+verified_on: '[DATUM]'
+verified_by: '[NAME / AGENTUR]'
+quote_title: Talatavolonondry zum besten Preis
+verdict: Eine ländliche Gemeinde im Hochland, 27 km nördlich von Antananarivo an der RN3, der Straße nach Anjozorobe. Man kommt am Dienstag, dem Tag des großen Bauernmarkts, und wegen des Koba, des Kuchens aus Banane und Erdnuss, der das Dorf bekannt gemacht hat. Die Hügel ringsum erzählen von den ersten Merina-Königen, und der Königshügel von Ambohimanga liegt gleich nebenan. Ein leichter Halbtagesausflug von Tana, abseits der üblichen Routen.
+likes:
+- Der Dienstagsmarkt, laut und bunt, fast ohne Touristen
+- Ein noch warmer Koba, direkt bei denen gekauft, die ihn machen
+dislikes:
+- 'Nichts ist für Besucher organisiert: kommen Sie mit einem Guide'
+- Der Verkehr aus Tana hinaus, vor allem morgens
+sights:
+- name: Der Dienstagsmarkt
+  must: true
+  text: 'Der große Bauernmarkt nördlich von Tana: Gemüse, Werkzeug und hausgemachte Würste.'
+- name: Der Koba von Talata
+  text: Der Kuchen aus Banane, Erdnuss und Zucker, der dem Dorf seinen Spitznamen gab.
+- name: Handgewebte Seide
+  text: Stolen und Schals aus naturfarbener oder gefärbter Seide, in der Gemeinde gewebt.
+- name: Ambohitrabiby, der Hügel Ralambos
+  text: Einer der zwölf heiligen Hügel von Imerina, einst Hauptstadt König Ralambos.
+tips:
+- kind: bonplan
+  text: 'Verbinden Sie Talatavolonondry und Ambohimanga am selben Tag: Beide liegen an derselben Straße nördlich von Tana. Am Dienstagmorgen der Markt, nachmittags der Königshügel.'
+- kind: avoid
+  text: An einem anderen Tag als Dienstag kommen und den Markt erwarten. Den Rest der Woche ist das Dorf sehr ruhig.
+getting_there:
+- how: Ab Antananarivo
+  text: 'über die RN3 nach Norden Richtung Anjozorobe: 27 km, etwa eine Stunde je nach Verkehr.'
+- how: Mit dem Taxi-Brousse
+  text: die Taxi-Brousses von Tana nach Anjozorobe fahren durch Talatavolonondry. Bitten Sie, in Talata auszusteigen.
+facts:
+- label: Wie lange
+  value: Ein halber Tag ab Tana
+- label: Der richtige Tag
+  value: Dienstag, Markttag
+- label: Anreise
+  value: RN3, 27 km nördlich von Tana
+- label: Höhe
+  value: Etwa 1.440 m
+related:
+- destinations/ambohimanga
+- destinations/antananarivo
+- preparer/excursions-depuis-tana
+- itineraires/tana-2-jours
+- preparer/marches
+- preparer/en-cas-de-rue
+- artisanat/soie
+faq:
+- q: Wo liegt Talatavolonondry?
+  a: Eine ländliche Gemeinde in der Region Analamanga, 27 km nördlich von Antananarivo an der RN3 nach Anjozorobe. Sie hat rund 18.000 Einwohner in 28 Dörfern.
+- q: An welchem Tag ist der Markt von Talata?
+  a: 'Am Dienstag: Talata heißt auf Madagassisch Dienstag. Kommen Sie morgens, dann ist am meisten los.'
+- q: Was ist der Koba von Talata?
+  a: Ein traditioneller Kuchen aus Mehl, Erdnüssen und Zucker, in Bananenblätter gewickelt und zwei Tage im Wasserbad gegart. Er hat das Dorf bekannt gemacht und hält sich einige Tage.
+- q: Lässt sich das mit Ambohimanga verbinden?
+  a: Ja, das ist der einfachste Plan. Der Königshügel von Ambohimanga liegt an derselben Straße nördlich von Tana, beides passt in einen Tag.
+sources:
+- name: 'Wikipedia (englisch): Talata Volonondry'
+  url: https://en.wikipedia.org/wiki/Talata_Volonondry
+- name: 'Avygeo: Kunst und Handwerk in Talatan''i Volonondry'
+  url: https://www.avygeo.com/de/reiseberichte/307-kunst-und-handwerk-in-talatan-i-volonondry-entdecken

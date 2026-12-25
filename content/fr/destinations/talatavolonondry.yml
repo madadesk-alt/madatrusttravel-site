@@ -1,0 +1,72 @@
+template: destination
+name: Talatavolonondry
+title: 'Talatavolonondry : marché du mardi, koba et soie près de Tana'
+description: 'Talatavolonondry, à 27 km au nord de Tana sur la RN3 : le grand marché paysan du mardi, le koba, la soie tissée main et la colline du roi Ralambo.'
+favourite: false
+breadcrumb:
+- name: Madagascar
+  page: index
+- name: Destinations
+  page: destinations
+- name: Les Hautes Terres
+verified_on: '[DATE]'
+verified_by: '[NOM / AGENCE]'
+quote_title: Talatavolonondry au meilleur prix
+verdict: Une commune rurale des Hautes Terres, à 27 km au nord d'Antananarivo sur la RN3, la route d'Anjozorobe. On y vient le mardi, jour du grand marché paysan, et pour le koba, le gâteau de banane et d'arachide qui a fait la réputation du village. Autour, les collines portent l'histoire des premiers rois merina, et la colline royale d'Ambohimanga est à côté. C'est une demi-journée facile depuis Tana, loin des circuits habituels.
+likes:
+- Le marché du mardi, bruyant et coloré, sans touristes ou presque
+- Un koba encore tiède, acheté à ceux qui le fabriquent
+dislikes:
+- 'Rien d''organisé pour les visiteurs : venez avec un guide'
+- La circulation pour sortir de Tana, surtout le matin
+sights:
+- name: Le marché du mardi
+  must: true
+  text: 'Le grand marché paysan du nord de Tana : légumes, outils et saucisses maison.'
+- name: Le koba de Talata
+  text: Le gâteau de banane, d'arachide et de sucre qui a donné son surnom au village.
+- name: La soie tissée à la main
+  text: Étoles et écharpes en soie naturelle ou teinte, tissées dans la commune.
+- name: Ambohitrabiby, la colline de Ralambo
+  text: L'une des douze collines sacrées de l'Imerina, ancienne capitale du roi Ralambo.
+tips:
+- kind: bonplan
+  text: 'Combinez Talatavolonondry et Ambohimanga dans la même matinée : les deux sont sur la même route au nord de Tana. Mardi matin au marché, puis la colline royale l''après-midi.'
+- kind: avoid
+  text: Venir un autre jour que le mardi en pensant voir le marché. Le reste de la semaine, le village est très calme.
+getting_there:
+- how: Depuis Antananarivo
+  text: 'par la RN3 vers le nord, direction Anjozorobe : 27 km, comptez une heure selon la circulation.'
+- how: En taxi-brousse
+  text: les taxis-brousse de Tana vers Anjozorobe passent par Talatavolonondry. Demandez à descendre à Talata.
+facts:
+- label: Combien de temps
+  value: Une demi-journée depuis Tana
+- label: Le bon jour
+  value: Le mardi, jour du marché
+- label: Accès
+  value: RN3, à 27 km au nord de Tana
+- label: Altitude
+  value: Environ 1 440 m
+related:
+- destinations/ambohimanga
+- destinations/antananarivo
+- preparer/excursions-depuis-tana
+- itineraires/tana-2-jours
+- preparer/marches
+- preparer/en-cas-de-rue
+- artisanat/soie
+faq:
+- q: Où se trouve Talatavolonondry ?
+  a: C'est une commune rurale de la région Analamanga, à 27 km au nord d'Antananarivo, sur la RN3 qui mène à Anjozorobe. Elle compte environ 18 000 habitants, répartis en 28 villages.
+- q: Quel jour aller au marché de Talata ?
+  a: 'Le mardi : talata signifie mardi en malgache. Venez le matin, quand le marché est le plus animé.'
+- q: Qu'est-ce que le koba de Talata ?
+  a: Un gâteau traditionnel de farine, d'arachides et de sucre, enveloppé de feuilles de bananier et cuit pendant deux jours au bain-marie. Il a fait la réputation du village et se garde plusieurs jours.
+- q: Peut-on combiner avec Ambohimanga ?
+  a: Oui, c'est même l'idée la plus simple. La colline royale d'Ambohimanga est sur la même route au nord de Tana, et les deux tiennent dans une journée.
+sources:
+- name: 'Wikipédia : Talata Volonondry'
+  url: https://en.wikipedia.org/wiki/Talata_Volonondry
+- name: 'Avygeo : culture et artisanat malgache à Talatan''i Volonondry'
+  url: https://www.avygeo.com/fr/carnets-voyage/307-culture-et-artisanat-malgache-a-talatan-i-volonondry

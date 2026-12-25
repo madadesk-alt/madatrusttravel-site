@@ -1,0 +1,72 @@
+template: destination
+name: 塔拉塔沃洛农德里
+title: 塔拉塔沃洛农德里：星期二集市、库巴糕与手织丝绸
+description: 塔拉塔沃洛农德里位于塔那那利佛以北27公里的3号国道旁：星期二的大型农民集市、库巴糕、手织丝绸，以及拉兰布国王的山丘。
+favourite: false
+breadcrumb:
+- name: 马达加斯加
+  page: index
+- name: 目的地
+  page: destinations
+- name: 高原
+verified_on: '[DATE]'
+verified_by: '[NAME / AGENCY]'
+quote_title: 塔拉塔沃洛农德里优惠价格
+verdict: 这是中部高原的一个农村市镇，在塔那那利佛以北27公里，位于通往安朱祖贝的3号国道旁。人们星期二来这里赶大型农民集市，也为了库巴糕，这种香蕉花生糕让村子出了名。周围的山丘见证了早期梅里纳国王的历史，王室山丘安布希曼加就在旁边。从塔那那利佛出发，半天就能轻松往返，又远离常规线路。
+likes:
+- 热闹多彩的星期二集市，几乎没有游客
+- 从制作者手里买到还温热的库巴糕
+dislikes:
+- 没有为游客安排任何接待：请带向导前往
+- 出塔那那利佛时堵车严重，早上尤其如此
+sights:
+- name: 星期二集市
+  must: true
+  text: 塔那那利佛以北的大型农民集市：蔬菜、农具和自制香肠。
+- name: 塔拉塔库巴糕
+  text: 用香蕉、花生和糖做成的糕点，也成了村子的外号。
+- name: 手织丝绸
+  text: 在本地织成的本色或染色丝绸披肩和围巾。
+- name: 安布希特拉比比：拉兰布的山丘
+  text: 伊梅里纳十二座圣山之一，曾是拉兰布国王的都城。
+tips:
+- kind: bonplan
+  text: 塔拉塔沃洛农德里和安布希曼加可以安排在同一天：两地在塔那那利佛以北的同一条路上。星期二上午逛集市，下午去王室山丘。
+- kind: avoid
+  text: 不是星期二却想来看集市。一周其他日子，村子非常安静。
+getting_there:
+- how: 从塔那那利佛出发
+  text: 沿3号国道向北，往安朱祖贝方向：27公里，视交通情况约一小时。
+- how: 乘丛林出租车
+  text: 从塔那那利佛开往安朱祖贝的丛林出租车会经过塔拉塔沃洛农德里，告诉司机在塔拉塔下车即可。
+facts:
+- label: 需要多久
+  value: 从塔那那利佛出发半天
+- label: 最佳日子
+  value: 星期二，集市日
+- label: 交通
+  value: 3号国道，塔那那利佛以北27公里
+- label: 海拔
+  value: 约1440米
+related:
+- destinations/ambohimanga
+- destinations/antananarivo
+- preparer/excursions-depuis-tana
+- itineraires/tana-2-jours
+- preparer/marches
+- preparer/en-cas-de-rue
+- artisanat/soie
+faq:
+- q: 塔拉塔沃洛农德里在哪里？
+  a: 它是阿纳拉曼加大区的一个农村市镇，位于塔那那利佛以北27公里、通往安朱祖贝的3号国道旁。人口约1.8万，分布在28个村落。
+- q: 塔拉塔的集市是星期几？
+  a: 星期二：塔拉塔在马达加斯加语里就是星期二。上午去最热闹。
+- q: 塔拉塔库巴糕是什么？
+  a: 一种传统糕点，用面粉、花生和糖制成，包上香蕉叶隔水蒸煮两天。它让村子出了名，可保存几天。
+- q: 可以和安布希曼加一起游览吗？
+  a: 可以，这是最简单的安排。王室山丘安布希曼加在塔那那利佛以北的同一条路上，两处一天就能看完。
+sources:
+- name: 维基百科（英文）：Talata Volonondry
+  url: https://en.wikipedia.org/wiki/Talata_Volonondry
+- name: Avygeo（法文）：Culture et artisanat malgache à Talatan'i Volonondry
+  url: https://www.avygeo.com/fr/carnets-voyage/307-culture-et-artisanat-malgache-a-talatan-i-volonondry
