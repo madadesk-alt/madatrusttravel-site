@@ -1,0 +1,69 @@
+template: article
+kicker: "Kultur"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Kultur"
+name: "Toaka Gasy"
+title: "Toaka Gasy, Madagaskars traditioneller Rum: Riten und Recht"
+description: "Toaka Gasy, im Dorf gebrannter Zuckerrohrrum, gehört zu jedem Fest und Ritual. Wie er entsteht, was das Gesetz von 2026 sagt und wie man ihn gefahrlos probiert."
+intro: "Bei einem Dorffest macht die Flasche Toaka Gasy schon die Runde, bevor der Reis kommt. Dieser Zuckerrohrrum, in Hinterhöfen mit behelfsmäßigen Brennapparaten gebrannt, begleitet Beschneidungen, Famadihana und Hochzeiten. Lange verboten und unter der Hand verkauft, ist er seit 2026 unter Auflagen erlaubt."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Der Name"
+  value: "Toaka Gasy, »madagassischer Alkohol«"
+- label: "Hergestellt aus"
+  value: "Meist vergorenem Zuckerrohrsaft, dann gebrannt"
+- label: "Status"
+  value: "Seit 2026 legal, mit Genehmigung und Kontrolle"
+- label: "Für Sie"
+  value: "Ein Schluck beim Fest, nie eine Flasche ohne Etikett"
+sections:
+- heading: "Wie er hergestellt wird"
+  paragraphs:
+  - "Zuckerrohrsaft, manchmal mit anderen Pflanzen gemischt, gärt mehrere Tage in Fässern oder Krügen. Diese Maische heißt Laro. Dann wird sie in einem Kanister erhitzt, der Dampf läuft durch ein mit kaltem Wasser gekühltes Rohr, und der Alkohol tropft heraus."
+  - "Die ersten Tropfen, die Lohany, sind die stärksten. Manche halten sie für die besten. Genau dort sammelt sich aber Methanol, ein giftiger Alkohol, der blind machen oder töten kann. Ein guter Brenner trennt sie ab, ein schlechter mischt sie unter den Rest."
+- heading: "Ein Getränk für Riten und Feste"
+  paragraphs:
+  - "Toaka Gasy dient auch dem Gebet. Man bietet ihn den Ahnen an, schenkt ihn bei Zebu-Opfern aus und gießt ihn bei großen Familienzeremonien. In vielen Familien lässt man vor dem Trinken ein paar Tropfen für die Razana fallen."
+  - "Er hat regionale Verwandte: Betsabetsa, einen vergorenen Zuckerrohrwein von der Ostküste, und Trembo, einen Palm- oder Kokoswein. In ärmeren Vierteln wird Toaka auch glasweise in kleinen Bars verkauft, und dort sind die gesundheitlichen Probleme am häufigsten."
+- heading: "Was das Gesetz seit 2026 sagt"
+  paragraphs:
+  - "Jahrzehntelang wurde Toaka Gasy ohne gesetzlichen Rahmen hergestellt und verkauft, trotz mehrerer Gesetzentwürfe, die im Senat scheiterten. 2025 wurde das Gesetz schließlich verabschiedet. Am 28. Januar 2026 erklärte das Hohe Verfassungsgericht es für verfassungskonform und definierte Toaka Gasy als alkoholisches Getränk nach traditioneller madagassischer Praxis, durch Gärung oder Destillation von Pflanzen oder Honig. Verkündet wurde das Gesetz im Frühjahr 2026."
+  bullets:
+  - "Jeder Hersteller braucht eine Genehmigung seiner Gemeinde, mit einer Produktionsquote"
+  - "Der Alkoholgehalt ist auf 44 % begrenzt"
+  - "Vor dem Verkauf muss der Toaka von der Lebensmittelbehörde des Gesundheitsministeriums geprüft werden"
+  - "Herstellung, Transport und Verkauf werden legal, aber nur in diesem Rahmen"
+- heading: "Gefahrlos probieren"
+  paragraphs:
+  - "Reicht man Ihnen bei einem Fest ein Glas, genügt ein kleiner Schluck, um die Gastgeber zu ehren. Sie können auch ein paar Tropfen für die Ahnen auf den Boden gießen, die Geste kommt gut an. Niemand nimmt es Ihnen übel, wenn Sie das Glas nicht leeren."
+  - "Kaufen Sie dagegen keinen Toaka in wiederverwendeten Flaschen ohne Etikett, weder auf dem Markt noch am Straßenrand. Mit dem Gesetz dürften geprüfte und etikettierte Flaschen häufiger werden, und nur diese sollten Sie kaufen. Wenn Sie einige Stunden nach dem Trinken verschwommen sehen, starke Bauchschmerzen haben oder sich unwohl fühlen, gehen Sie sofort in die Notaufnahme."
+tips:
+- kind: bonplan
+  text: "Als Mitbringsel eignet sich ein Rhum arrangé in etikettierter Flasche oder ein geprüfter Toaka mit dem Namen seines Herstellers."
+- kind: avoid
+  text: "Glas um Glas annehmen, um höflich zu sein. Toaka Gasy ist oft sehr stark und steigt schnell zu Kopf."
+faq:
+- q: "Was ist Toaka Gasy?"
+  a: "Madagaskars traditioneller Rum, meist aus vergorenem Zuckerrohrsaft gebrannt, oft im Dorf. Er gehört zu Festen und Familienritualen."
+- q: "Ist Toaka Gasy legal?"
+  a: "Ja, seit 2026. Das Gesetz erlaubt Herstellung und Verkauf mit einer Genehmigung der Gemeinde, einem auf 44 % begrenzten Alkoholgehalt und einer Gesundheitskontrolle vor dem Verkauf."
+- q: "Ist Toaka Gasy gefährlich?"
+  a: "Schlecht gebrannt kann er es sein, denn die ersten Tropfen enthalten hochgiftiges Methanol. Trinken Sie nur wenig und nie Alkohol ohne Etikett vom Straßenrand."
+- q: "Darf man Toaka Gasy mit nach Hause nehmen?"
+  a: "Eine verschlossene, etikettierte Flasche darf im aufgegebenen Gepäck mit, im Rahmen der Zollfreimengen für Alkohol. Meiden Sie wiederverwendete Flaschen, die auslaufen und deren Inhalt niemand kennt."
+sources:
+- name: "L'Express de Madagascar, Januar 2026: Grünes Licht für den Handel mit Toaka Gasy (französisch)"
+  url: "https://www.lexpress.mg/2026/01/controle-de-constitutionnalite-feu-vert.html"
+- name: "Newsmada: Öffentliche Gesundheit, alkoholbedingte Probleme nehmen zu (französisch)"
+  url: "https://newsmada.com/?p=184152"
+related:
+- preparer/rhum-arrange
+- preparer/boissons
+- culture/famadihana
+- culture/circoncision
+- culture/vin
+- preparer/rapporter-douane
+- preparer/souvenirs
+"checked_on": "24. Dezember 2026"

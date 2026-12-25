@@ -1,0 +1,93 @@
+template: article
+kicker: "Preparare il viaggio"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Preparare"
+  page: preparer
+name: "Balene oltre Sainte-Marie"
+title: "Vedere le balene in Madagascar oltre Sainte-Marie"
+description: "Baia di Antongil, Anakao, Ifaty, Fort-Dauphin, Nosy Be: dove vedere le megattere lontano dalla folla di Sainte-Marie, in quali mesi e con cosa abbinarle."
+intro: "Sainte-Marie è il sito più famoso, e a luglio e agosto le sue barche si susseguono nel canale. Eppure le megattere frequentano quasi tutte le coste del Madagascar. Osservarle altrove permette spesso di evitare la folla, di abbinarle a un'altra regione o semplicemente di vederle più avanti nella stagione."
+"facts_title": "L'essenziale"
+facts:
+- label: "Stagione generale"
+  value: "Giugno-settembre a est, fino a ottobre a sud-ovest"
+- label: "Nosy Be"
+  value: "Agosto-novembre, soprattutto agosto-ottobre"
+- label: "Il più tranquillo"
+  value: "La baia di Antongil, vicino a Maroantsetra"
+- label: "Il più tardivo"
+  value: "Il sud-ovest e Nosy Be"
+sections:
+- heading: "La baia di Antongil, lontano da tutto"
+  paragraphs:
+  - "A nord di Sainte-Marie, la grande baia di Antongil è una delle principali zone di riproduzione e di parto delle megattere nell'oceano Indiano. I ricercatori della Wildlife Conservation Society l'hanno descritta come sito di svernamento già nel 1997. La stagione segue quella di Sainte-Marie, da luglio a settembre."
+  - "Ci si arriva in aereo a Maroantsetra. Le uscite in barca si abbinano alla foresta di Masoala o all'isola di Nosy Mangabe, dove vivono gli aye-aye. È la costa più piovosa del paese, anche in inverno: mettete in conto qualche giornata in mare annullata e portate una buona giacca."
+- heading: "Il sud-ovest, da Anakao ad Andavadoaka"
+  paragraphs:
+  - "Intorno a Tuléar le prime balene arrivano verso metà giugno, e le guide locali parlano di una stagione di parecchi mesi. Frequentano le lagune di Anakao, Ifaty, Salary e Andavadoaka, e la baia di Sant'Agostino. I salti si vedono spesso a metà giornata."
+  - "Le uscite le organizzano gli hotel e i piroghieri vezo. Una giornata ad Anakao può unire balene e visita all'isolotto di Nosy Ve, dove nidificano i fetonti codarossa. È anche la regione più secca e soleggiata a luglio e agosto."
+- heading: "Fort-Dauphin, lungo la costa sud"
+  paragraphs:
+  - "Alcune balene dotate di trasmettitori al largo di Anakao hanno poi costeggiato tutto il sud fino a Fort-Dauphin. A volte si avvistano dalla costa, e operatori della città propongono uscite in mare."
+  - "Il mare è spesso mosso e il vento forte: qui le uscite dipendono molto dal meteo. Il vantaggio è abbinare le balene a Berenty, alla baia di Lokaro o al parco di Andohahela."
+- heading: "Nosy Be e il nord-ovest, a fine stagione"
+  paragraphs:
+  - "Intorno a Nosy Be, Tsarabanjina e all'arcipelago delle Mitsio, le megattere arrivano più tardi, verso agosto, e a volte restano fino a novembre. È una buona scelta se viaggiate in ottobre."
+  - "È stato anche qui, vicino a Nosy Be e Nosy Iranja, che alcuni ricercatori hanno osservato per la prima volta nel suo ambiente la balenottera di Omura, una specie descritta solo nel 2003. È discreta e nessuna uscita garantisce di vederla. Tra settembre e dicembre la zona offre anche il bagno con gli squali balena."
+- heading: "Quale sito scegliere?"
+  paragraphs:
+  - "La scelta dipende soprattutto dal mese e dal resto del viaggio."
+  table:
+    head:
+    - "Sito"
+    - "Mesi migliori"
+    - "Accesso"
+    - "Da abbinare a"
+    rows:
+    - - "Baia di Antongil"
+      - "Luglio-settembre"
+      - "Volo per Maroantsetra"
+      - "Masoala, Nosy Mangabe"
+    - - "Anakao, Ifaty, Andavadoaka"
+      - "Metà giugno-ottobre"
+      - "Strada o barca da Tuléar"
+      - "Nosy Ve, spiagge, RN7"
+    - - "Fort-Dauphin"
+      - "Luglio-ottobre"
+      - "Volo per Fort-Dauphin"
+      - "Berenty, Lokaro"
+    - - "Nosy Be e Mitsio"
+      - "Agosto-novembre"
+      - "Volo per Nosy Be"
+      - "Isole, squali balena"
+tips:
+- kind: bonplan
+  text: "A settembre il sud-ovest e Nosy Be sono spesso una scommessa più sicura dell'est, dove la stagione finisce. I piccoli sono più grandi e giocherelloni."
+- kind: avoid
+  text: "Scegliere la barca più economica senza chiedere le regole di avvicinamento. Un buon piroghiere spegne il motore a distanza e non insegue mai una madre con il piccolo."
+faq:
+- q: "Dove vedere le balene in Madagascar oltre a Sainte-Marie?"
+  a: "Nella baia di Antongil vicino a Maroantsetra, nel sud-ovest intorno ad Anakao, Ifaty e Andavadoaka, a Fort-Dauphin e intorno a Nosy Be."
+- q: "Si vedono balene in Madagascar a ottobre?"
+  a: "Sì, soprattutto nel sud-ovest e intorno a Nosy Be, dove la stagione dura più che a Sainte-Marie."
+- q: "Ci sono balene a Nosy Be?"
+  a: "Sì, megattere più o meno da agosto a novembre, e a volte la rara balenottera di Omura. Gli squali balena passano anche da settembre a dicembre."
+- q: "Qual è il sito meno frequentato?"
+  a: "La baia di Antongil. Richiede un volo per Maroantsetra e un meteo spesso piovoso, ma lì si incrociano pochissime altre barche."
+sources:
+- name: "Wildlife Conservation Society Madagascar (in inglese): la megattera"
+  url: "https://madagascar.wcs.org/Wildlife/Humpback-whale.aspx"
+- name: "L'Express de Madagascar, luglio 2026: si apre la stagione delle balene nell'Atsimo Andrefana (in francese)"
+  url: "https://www.lexpress.mg/2026/07/atsimo-andrefana-la-saison-des-baleines.html"
+related:
+- nature/baleines
+- preparer/requins-baleines
+- destinations/maroantsetra
+- destinations/anakao
+- destinations/fort-dauphin
+- destinations/nosy-be
+- destinations/andavadoaka
+- preparer/septembre-novembre
+"checked_on": "24 dicembre 2026"
