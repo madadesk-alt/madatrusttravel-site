@@ -18,6 +18,11 @@ RewriteRule ^mcp/?$ mcp.php [L]
 RewriteRule ^about/?$ /en/a-propos/ [R=301,L]
 RewriteRule ^contact/?$ /en/contact/ [R=301,L]
 
+# Pages fusionnées (décembre 2026) : redirections 301 vers la page gardée
+RewriteRule ^(fr|en|es|it|de|ja|zh|ru|ar)/preparer/peche-sportive/?$ /$1/preparer/peche-au-gros/ [R=301,L]
+RewriteRule ^(fr|en|es|it|de|ja|zh|ru|ar)/preparer/grenouilles/?$ /$1/nature/grenouilles/ [R=301,L]
+RewriteRule ^(fr|en|es|it|de|ja|zh|ru|ar)/preparer/oiseaux-a-voir/?$ /$1/nature/oiseaux/ [R=301,L]
+
 # Agents IA : version Markdown d'une page s'ils la demandent (Accept: text/markdown)
 RewriteCond %{HTTP:Accept} text/markdown [NC]
 RewriteCond %{HTTP:Accept} !text/html [NC]
