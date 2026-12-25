@@ -1,75 +1,91 @@
 template: article
-name: "Uccelli"
-title: "Uccelli del Madagascar: vanga, cua e dove vederli"
-description: "Più di cento specie di uccelli vivono solo in Madagascar, comprese intere famiglie. Le specie da conoscere, i migliori siti di osservazione e la stagione giusta."
-kicker: "Fauna e flora"
+name: Uccelli
+title: 'Uccelli del Madagascar: vanga, cua e dove vederli'
+description: Più di cento specie di uccelli vivono solo in Madagascar, comprese intere famiglie. Le specie da conoscere, i migliori siti di osservazione e la stagione giusta.
+kicker: Fauna e flora
 breadcrumb:
-  - name: "Madagascar"
-    page: index
-  - name: "Fauna e flora"
-intro: "Pochi viaggiatori vengono in Madagascar per gli uccelli. Eppure l'isola conta circa 300 specie, più di un centinaio delle quali non si vedono altrove. Cinque famiglie intere sono esclusive dell'isola, o quasi: mesiti, ghiandaie marine terricole, asiti, il cuculo-ghiandaia e i vanga. Molti si lasciano osservare durante una semplice passeggiata con una guida."
-facts_title: "L'essenziale"
+- name: Madagascar
+  page: index
+- name: Fauna e flora
+intro: 'Pochi viaggiatori vengono in Madagascar per gli uccelli. Eppure l''isola conta circa 300 specie, più di un centinaio delle quali non si vedono altrove. Cinque famiglie intere sono esclusive dell''isola, o quasi: mesiti, ghiandaie marine terricole, asiti, il cuculo-ghiandaia e i vanga. Molti si lasciano osservare durante una semplice passeggiata con una guida.'
+facts_title: L'essenziale
 facts:
-  - label: "Specie"
-    value: "Circa 300, di cui più di 100 endemiche"
-  - label: "Famiglie esclusive"
-    value: "Mesiti, ghiandaie marine terricole, asiti, vanga, e il cuculo-ghiandaia condiviso con le Comore"
-  - label: "Siti migliori"
-    value: "Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika"
-  - label: "Periodo migliore"
-    value: "Da settembre a dicembre, quando gli uccelli cantano e nidificano"
-  - label: "Indispensabile"
-    value: "Una guida specializzata e un binocolo"
-
+- label: Specie
+  value: Circa 300, di cui più di 100 endemiche
+- label: Famiglie esclusive
+  value: Mesiti, ghiandaie marine terricole, asiti, vanga, e il cuculo-ghiandaia condiviso con le Comore
+- label: Siti migliori
+  value: Andasibe-Mantadia, Ranomafana, Masoala, Ifaty, Ankarafantsika
+- label: Periodo migliore
+  value: Da settembre a dicembre, quando gli uccelli cantano e nidificano
+- label: Indispensabile
+  value: Una guida specializzata e un binocolo
 sections:
-  - heading: "Famiglie che si vedono solo qui"
-    paragraphs:
-      - "Prendete i vanga. Da un antenato comune hanno assunto forme molto diverse a seconda di ciò che mangiano, come i fringuelli di Darwin alle Galápagos. Il vanga elmetto ha un enorme becco blu, il vanga becco a falce un lungo becco ricurvo per frugare la corteccia, il vanga di Bernier vive nelle foreste umide dell'Est."
-      - "Le ghiandaie marine terricole sembrano martin pescatori che abbiano scelto di vivere a terra. Corrono tra le foglie secche in cerca di insetti. Le mesiti quasi non volano. Il cuculo-ghiandaia, grande uccello dal volo lento, lancia richiami che si sentono lontano sopra la volta della foresta."
-  - heading: "I cua e qualche star"
-    paragraphs:
-      - "I cua sono cuculi esclusivi del Madagascar, con una macchia di pelle blu intorno all'occhio. Alcuni vivono a terra, come il cua gigante dell'Ovest, altri sugli alberi, come il cua azzurro dell'Est. Se ne vedono in quasi tutti i parchi."
-      - "L'aquila pescatrice del Madagascar è uno dei rapaci più rari del mondo. Vive sui laghi e sulle coste dell'Ovest. Il minuscolo e brillante martin pescatore malgascio si apposta lungo i fiumi. E nel Sud, la ghiandaia marina terricola codalunga vive solo in una stretta fascia di foresta spinosa, così quasi tutti gli ornitologi passano da Ifaty."
-  - heading: "Dove osservarli"
-    photo: "destinations/ranomafana"
-    caption: "La foresta umida di Ranomafana, uno dei siti migliori per vanga, ghiandaie marine terricole e asiti."
-    paragraphs:
-      - "Nell'Est, Andasibe-Mantadia e Ranomafana riuniscono la maggior parte delle specie di foresta umida: ghiandaie marine terricole, asiti, vanga e cua. Masoala, più difficile da raggiungere, ospita specie rare come il vanga elmetto."
-      - "Nel Sud-Ovest, la foresta spinosa di Ifaty e Tuléar conta diverse specie che non si trovano altrove, tra cui la mesite monias e la ghiandaia marina terricola codalunga. Nel Nord-Ovest, il parco di Ankarafantsika e i suoi laghi permettono di vedere il vanga di Van Dam e, con un po' di fortuna, l'aquila pescatrice."
-  - heading: "Quando venire e come organizzarsi"
-    paragraphs:
-      - "Da settembre a dicembre gli uccelli nidificano e cantano molto, il che li rende più facili da trovare. Le grandi piogge non sono ancora cominciate. Le uscite si fanno al mattino presto, quando l'attività è massima."
-      - "Prendete una guida specializzata: le migliori conoscono i richiami, i territori e a volte i nidi dell'anno. Nei grandi parchi chiedete esplicitamente una guida ornitologica al momento della prenotazione."
-
+- heading: Famiglie che si vedono solo qui
+  paragraphs:
+  - Prendete i vanga. Da un antenato comune hanno assunto forme molto diverse a seconda di ciò che mangiano, come i fringuelli di Darwin alle Galápagos. Il vanga elmetto ha un enorme becco blu, il vanga becco a falce un lungo becco ricurvo per frugare la corteccia, il vanga di Bernier vive nelle foreste umide dell'Est.
+  - Le ghiandaie marine terricole sembrano martin pescatori che abbiano scelto di vivere a terra. Corrono tra le foglie secche in cerca di insetti. Le mesiti quasi non volano. Il cuculo-ghiandaia, grande uccello dal volo lento, lancia richiami che si sentono lontano sopra la volta della foresta.
+- heading: I cua e qualche star
+  paragraphs:
+  - I cua sono cuculi esclusivi del Madagascar, con una macchia di pelle blu intorno all'occhio. Alcuni vivono a terra, come il cua gigante dell'Ovest, altri sugli alberi, come il cua azzurro dell'Est. Se ne vedono in quasi tutti i parchi.
+  - L'aquila pescatrice del Madagascar è uno dei rapaci più rari del mondo. Vive sui laghi e sulle coste dell'Ovest. Il minuscolo e brillante martin pescatore malgascio si apposta lungo i fiumi. E nel Sud, la ghiandaia marina terricola codalunga vive solo in una stretta fascia di foresta spinosa, così quasi tutti gli ornitologi passano da Ifaty.
+- heading: Foresta pluviale dell'est
+  paragraphs:
+  - L'asiti vellutato è il simbolo di Asity Madagascar, l'associazione partner di BirdLife sull'isola. Il maschio è nero, con una caruncola verde brillante sopra l'occhio. Si vede ad Andasibe e a Ranomafana, spesso vicino agli alberi in fiore o carichi di frutti.
+  - Le ghiandaie marine terricole sono il grande evento delle mattine a Mantadia e a Ranomafana. La ghiandaia marina terricola pittoide, blu e rossiccia, a volte resta immobile su un ramo basso. Quella squamata, più rara, fruga a terra. Quella di Crossley, dalla testa rossiccia, si cerca soprattutto a Ranomafana. La guida le individua dal canto, poi bisogna aspettare senza muoversi.
+  - La cua azzurra, tutta blu con la pelle nuda intorno all'occhio, attraversa la volta saltando di ramo in ramo. La cua di Reynaud, dalla fronte rossiccia, resta nel sottobosco. Tra le vanga, la vanga azzurra e la vanga picchio, che si arrampica sui tronchi, si vedono ad Andasibe. La vanga elmata, con il suo enorme becco blu, richiede un soggiorno a Masoala o a Marojejy.
+  photo: destinations/ranomafana
+  caption: La foresta umida di Ranomafana, uno dei siti migliori per vanga, ghiandaie marine terricole e asiti.
+- heading: Foresta secca dell'ovest
+  paragraphs:
+  - Ad Ankarafantsika i sentieri partono dalla stazione di Ampijoroa. Il mesite pettobianco vive a terra, in piccoli gruppi che camminano tra le foglie secche. La vanga di Van Dam, rara e localizzata, e l'asiti di Schlegel, con la sua maschera verde e blu, sono tra le specie che gli ornitologi vengono a cercare qui.
+  - Le cua sono facili da vedere a ovest. La cua di Coquerel e la cua capirossiccia camminano a terra, la cua crestata resta tra i rami. La cua gigante, la più grande della famiglia, si cerca anche a Kirindy, vicino a Morondava. Nelle stesse foreste, la vanga beccofalce fruga nella corteccia con il suo lungo becco ricurvo, in gruppi rumorosi.
+  - Il cuculo-ghiandaia si vede sia nelle foreste secche sia in quelle pluviali. Grande, dalla testa grossa, vola lentamente sopra gli alberi lanciando un richiamo fischiato. Il maschio è grigio, la femmina rossiccia e macchiettata.
+- heading: Foresta spinosa del sud-ovest
+  paragraphs:
+  - La ghiandaia marina terricola codalunga vive solo nella foresta di Mikea, una fascia costiera di circa 200 chilometri tra i fiumi Fiherenana e Mangoky. Le guide di Mangily, appena a nord di Ifaty, sanno dove trovarla. Corre a terra tra i cespugli e canta spesso prima dell'alba.
+  - Il mesite monias vive nella stessa foresta. Si sposta in gruppo e a volte si rifugia su un ramo basso quando ci si avvicina. Anche la cua corridore frequenta la foresta spinosa, mentre la cua di Verreaux si cerca più a sud, verso Saint-Augustin e Tsimanampetsotsa.
+  - Sulla strada dall'Isalo a Tuléar, la foresta di Zombitse ospita il tetraka di Appert, che vive solo in questa regione. Il circuito Ritikala, breve e facile, spesso basta per vederlo.
+- heading: Lungo le strade e nei villaggi
+  paragraphs:
+  - Alcuni uccelli si vedono senza entrare in un parco. Il fodi rosso, endemico, diventa rosso acceso nella stagione riproduttiva e si posa nelle risaie. L'upupa del Madagascar cammina nei giardini e sui terreni secchi. Il drongo crestato, nero con un piccolo ciuffo, caccia insetti da un posatoio.
+  - Il martin pescatore malgascio, minuscolo, blu con il becco rosso, aspetta lungo i fiumi e le risaie, e il gruccione del Madagascar si posa in gruppo sui fili elettrici. Sopra le foreste, guardate anche il gimnogene del Madagascar, un rapace grigio che fruga nelle cavità degli alberi con le zampe.
+- heading: Quando venire e come organizzarsi
+  paragraphs:
+  - Da settembre a dicembre gli uccelli nidificano e cantano molto, il che li rende più facili da trovare. Le grandi piogge non sono ancora cominciate. Le uscite si fanno al mattino presto, quando l'attività è massima.
+  - 'Prendete una guida specializzata: le migliori conoscono i richiami, i territori e a volte i nidi dell''anno. Nei grandi parchi chiedete esplicitamente una guida ornitologica al momento della prenotazione.'
 tips:
-  - kind: bonplan
-    text: "Cominciate all'alba. Tra le 6 e le 9 vedrete più uccelli in due ore che in un'intera giornata, e la luce è migliore per le foto."
-  - kind: avoid
-    text: "Diffondere richiami registrati per attirare gli uccelli. Li stressa, soprattutto nel periodo della nidificazione, e molti parchi lo sconsigliano."
-
+- kind: bonplan
+  text: Cominciate all'alba. Tra le 6 e le 9 vedrete più uccelli in due ore che in un'intera giornata, e la luce è migliore per le foto.
+- kind: avoid
+  text: Diffondere richiami registrati per attirare gli uccelli. Li stressa, soprattutto nel periodo della nidificazione, e molti parchi lo sconsigliano.
 faq:
-  - q: "Quanti uccelli endemici ha il Madagascar?"
-    a: "Più di un centinaio di specie, su circa 300 censite. L'isola ha anche diverse famiglie esclusive, come mesiti, ghiandaie marine terricole e asiti."
-  - q: "Qual è la stagione migliore per il birdwatching?"
-    a: "Da settembre a dicembre, durante la nidificazione. Gli uccelli sono più attivi e più facili da trovare grazie al canto."
-  - q: "Quali parchi scegliere per un primo viaggio?"
-    a: "Andasibe-Mantadia e Ranomafana per la foresta umida, Ifaty per la foresta spinosa del Sud-Ovest, Ankarafantsika per l'Ovest. Insieme coprono gran parte delle specie endemiche."
-  - q: "Serve una guida specializzata?"
-    a: "È fortemente consigliata. Una guida ornitologica riconosce i richiami e conosce i territori, e questo moltiplica gli avvistamenti."
-
+- q: Quanti uccelli endemici ha il Madagascar?
+  a: Più di un centinaio di specie, su circa 300 censite. L'isola ha anche diverse famiglie esclusive, come mesiti, ghiandaie marine terricole e asiti.
+- q: Qual è la stagione migliore per il birdwatching?
+  a: Da settembre a dicembre, durante la nidificazione. Gli uccelli sono più attivi e più facili da trovare grazie al canto.
+- q: Quali parchi scegliere per un primo viaggio?
+  a: Andasibe-Mantadia e Ranomafana per la foresta umida, Ifaty per la foresta spinosa del Sud-Ovest, Ankarafantsika per l'Ovest. Insieme coprono gran parte delle specie endemiche.
+- q: Serve una guida specializzata?
+  a: È fortemente consigliata. Una guida ornitologica riconosce i richiami e conosce i territori, e questo moltiplica gli avvistamenti.
+- q: Qual è l'uccello più difficile da vedere?
+  a: Tra quelli che si possono cercare in viaggio, la vanga elmata, che obbliga ad andare a Masoala o a Marojejy, e la ghiandaia marina terricola squamata, schiva e poco comune. Alcune specie molto rare non si mostrano quasi mai ai visitatori.
+- q: Dove vedere la ghiandaia marina terricola codalunga?
+  a: Nella foresta spinosa di Mikea, tra Tuléar e Morombe. La maggior parte dei viaggiatori la cerca a Mangily, a nord di Ifaty, con una guida locale, al mattino presto.
 sources:
-  - name: "African Bird Club, Madagascar (in inglese)"
-    url: "https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/"
-  - name: "Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands (in inglese)"
-    url: "https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands"
-
+- name: African Bird Club, Madagascar (in inglese)
+  url: https://www.africanbirdclub.org/countries/madagascar/madagascar-introduction/
+- name: Wikipedia, Endemic birds of Madagascar and western Indian Ocean islands (in inglese)
+  url: https://en.wikipedia.org/wiki/Endemic_birds_of_Madagascar_and_western_Indian_Ocean_islands
+- name: BirdLife International, scheda della ghiandaia marina terricola codalunga
+  url: https://datazone.birdlife.org/species/factsheet/long-tailed-ground-roller-uratelornis-chimaera/text
 related:
-  - destinations/andasibe
-  - destinations/ranomafana
-  - destinations/tulear-ifaty
-  - destinations/ankarafantsika
-  - destinations/masoala
-  - nature/foret-epineuse
-  - preparer/birdwatching
-  - preparer/oiseaux-a-voir
-  - preparer/oiseaux-d-eau
+- destinations/andasibe
+- destinations/ranomafana
+- destinations/tulear-ifaty
+- destinations/ankarafantsika
+- destinations/masoala
+- nature/foret-epineuse
+- preparer/birdwatching
+- preparer/oiseaux-d-eau
+- destinations/zombitse

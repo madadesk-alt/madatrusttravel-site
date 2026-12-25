@@ -1,59 +1,74 @@
 template: article
-kicker: "动物与植物"
+kicker: 动物与植物
 breadcrumb:
-- name: "马达加斯加"
+- name: 马达加斯加
   page: index
-- name: "动物与植物"
-name: "蛙类"
-title: "马达加斯加的蛙：曼蛙、番茄蛙和树蛙"
-description: "马达加斯加有数百种蛙，几乎都是岛上特有。金色曼蛙、番茄蛙、宝石眼树蛙，以及在哪里能看到它们。"
-intro: "人们来马达加斯加看狐猴和变色龙，离开时却常常被蛙类迷住。鲜橙、番茄红、金眼的绿蛙：岛上有数百种，几乎全是特有种。雨夜出去走一趟，就能看到十来种。"
-"facts_title": "要点"
+- name: 动物与植物
+name: 蛙类
+title: 马达加斯加的蛙：曼蛙、番茄蛙和树蛙
+description: 马达加斯加有数百种蛙，几乎都是岛上特有。金色曼蛙、番茄蛙、宝石眼树蛙，以及在哪里能看到它们。
+intro: 人们来马达加斯加看狐猴和变色龙，离开时却常常被蛙类迷住。鲜橙、番茄红、金眼的绿蛙：岛上有数百种，几乎全是特有种。雨夜出去走一趟，就能看到十来种。
+facts_title: 要点
 facts:
-- label: "物种"
-  value: "数百种，几乎全是特有种"
-- label: "最有名"
-  value: "金色曼蛙，2至2.6厘米"
-- label: "最圆"
-  value: "番茄蛙，在马鲁安采特拉附近"
-- label: "最佳时间"
-  value: "雨季的夜晚"
+- label: 物种
+  value: 数百种，几乎全是特有种
+- label: 最有名
+  value: 金色曼蛙，2至2.6厘米
+- label: 最圆
+  value: 番茄蛙，在马鲁安采特拉附近
+- label: 最佳时间
+  value: 雨季的夜晚
 sections:
-- heading: "曼蛙：有毒的小宝石"
+- heading: 另一个世界
   paragraphs:
-  - "曼蛙是白天活动的小型地栖蛙，颜色鲜艳。已知约十七种，都是马达加斯加特有。它们的皮肤含有毒素，让捕食者敬而远之，很像南美的箭毒蛙，但两者并无亲缘关系。"
-  - "金色曼蛙长2至2.6厘米，生活在安达西贝和穆拉曼加一带海拔900米以上的少数露兜树沼泽里。由于栖息地丧失和宠物贸易，它已极度濒危。"
-- heading: "番茄蛙和树蛙"
+  - 马达加斯加已描述的青蛙有300多种，基因分析还发现了数百种尚未命名的种类。几乎全部是特有种：只在这里存在。
+  - 研究人员认为，这个岛是世界上一夜之间能看到最多物种和个体的地方之一。但森林砍伐和气候变化正威胁着其中很多种类。
+- heading: 曼蛙：有毒的小宝石
+  paragraphs:
+  - 曼蛙是白天活动的小型地栖蛙，颜色鲜艳。已知约十七种，都是马达加斯加特有。它们的皮肤含有毒素，让捕食者敬而远之，很像南美的箭毒蛙，但两者并无亲缘关系。
+  - 金色曼蛙长2至2.6厘米，生活在安达西贝和穆拉曼加一带海拔900米以上的少数露兜树沼泽里。由于栖息地丧失和宠物贸易，它已极度濒危。
+- heading: 番茄蛙和树蛙
   photo: destinations/maroantsetra
   paragraphs:
-  - "番茄蛙正如其名，又圆又红。它生活在东北部的马鲁安采特拉一带，雨季时有时能在水沟和院子里碰到。"
-  - "Boophis属的树蛙被称为“宝石眼蛙”，眼睛又大又亮，皮肤上常有花纹。夜里在安达西贝或拉努马法纳的溪边叶子上能找到它们。"
-- heading: "来自亚洲的威胁"
+  - 番茄蛙正如其名，又圆又红。它生活在东北部的马鲁安采特拉一带，雨季时有时能在水沟和院子里碰到。
+  - Boophis属的树蛙被称为“宝石眼蛙”，眼睛又大又亮，皮肤上常有花纹。夜里在安达西贝或拉努马法纳的溪边叶子上能找到它们。
+- heading: 来自亚洲的威胁
   paragraphs:
-  - "黑眶蟾蜍约在2010年经塔马塔夫港进入马达加斯加，已在东海岸扩散。它有毒，而马达加斯加的动物几乎都抵抗不了它的毒素。科学家正密切关注它的扩散。"
-- heading: "在哪里、怎样看"
+  - 黑眶蟾蜍约在2010年经塔马塔夫港进入马达加斯加，已在东海岸扩散。它有毒，而马达加斯加的动物几乎都抵抗不了它的毒素。科学家正密切关注它的扩散。
+- heading: 在哪里、怎样看
   bullets:
-  - "在安达西贝或拉努马法纳夜游，最好在一场阵雨之后。"
-  - "带上头灯，找一位熟悉溪流的向导。"
-  - "不要摸它们：手上的防晒霜或驱蚊液会伤害它们，有些蛙皮肤还有毒。"
-  - "走在步道上，别踩到卵和蝌蚪。"
+  - 在安达西贝或拉努马法纳夜游，最好在一场阵雨之后。
+  - 带上头灯，找一位熟悉溪流的向导。
+  - 不要摸它们：手上的防晒霜或驱蚊液会伤害它们，有些蛙皮肤还有毒。
+  - 走在步道上，别踩到卵和蝌蚪。
+  paragraphs:
+  - 夜游必不可少：大多数青蛙在日落后活跃，尤其是11月至3月的雨季。向导会循着叫声，在溪边和低矮叶片上找到它们。
 tips:
 - kind: bonplan
-  text: "请向导带你听蛙鸣：往往还没看到一只，就先听到几十只在叫。"
+  text: 请向导带你听蛙鸣：往往还没看到一只，就先听到几十只在叫。
 - kind: avoid
-  text: "购买蛙或含有蛙的物品：贸易是曼蛙面临的最大威胁之一。"
+  text: 购买蛙或含有蛙的物品：贸易是曼蛙面临的最大威胁之一。
 faq:
-- q: "马达加斯加的蛙危险吗？"
-  a: "只要不碰就不危险。曼蛙的毒素是用来吓退捕食者的，不是用来攻击的。"
-- q: "什么季节最好？"
-  a: "十一月至三月炎热潮湿的季节，那时它们鸣叫、繁殖。"
+- q: 马达加斯加有多少种青蛙？
+  a: 已描述的有300多种，可能还有数百种有待描述。
+- q: 在哪里能看到金色曼蛙？
+  a: 在安达西贝附近莫拉曼加周边的几片湿地。它很稀少且受威胁，当地向导会知道能否看到。
+- q: 马达加斯加的蛙危险吗？
+  a: 只要不碰就不危险。曼蛙的毒素是用来吓退捕食者的，不是用来攻击的。
+- q: 什么季节最好？
+  a: 十一月至三月炎热潮湿的季节，那时它们鸣叫、繁殖。
 sources:
-- name: "Wild Madagascar：马达加斯加的蛙（英文）"
-  url: "https://wildmadagascar.org/wildlife/frogs.html"
-- name: "Mongabay：有毒的入侵蟾蜍威胁马达加斯加动物（英文）"
-  url: "https://news.mongabay.com/2018/07/madagascars-native-fauna-defenseless-against-toxic-invasive-toads/"
+- name: Wild Madagascar：马达加斯加的蛙（英文）
+  url: https://wildmadagascar.org/wildlife/frogs.html
+- name: Mongabay：有毒的入侵蟾蜍威胁马达加斯加动物（英文）
+  url: https://news.mongabay.com/2018/07/madagascars-native-fauna-defenseless-against-toxic-invasive-toads/
+- name: 维基百科：马达加斯加两栖动物列表
+  url: https://www.wikipedia.org/wiki/Amphibians_of_Madagascar
+- name: Mongabay：马达加斯加的青蛙
+  url: https://news.mongabay.com/2010/03/photos-madagascars-wonderful-and-wild-frogs-an-interview-with-sahonagasy
 related:
 - destinations/andasibe
 - preparer/balades-de-nuit
 - nature/cameleons
 - nature/geckos-serpents
+- preparer/insectes

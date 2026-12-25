@@ -69,6 +69,13 @@ def main() -> None:
             data["url"] = page_url(path.relative_to(ROOT / "content"))
             pages.setdefault(key, {})[code] = data
 
+    # Pages fusionnées dans une autre (data/removed.yml) : jamais générées, même si
+    # leur fichier traîne encore dans content/. La redirection 301 est dans root/.htaccess.
+    _removed = ROOT / "data" / "removed.yml"
+    if _removed.exists():
+        for _k in (load_yaml(_removed) or []):
+            pages.pop(_k, None)
+
     def link(code: str, key: str):
         """URL d'une page dans une langue, ou None si elle n'existe pas encore."""
         page = pages.get(key, {}).get(code)
