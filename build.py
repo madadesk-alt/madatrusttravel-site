@@ -143,6 +143,14 @@ def main() -> None:
             alternates = [
                 {"code": c, "url": versions[c]["url"]} for c in codes if c in versions
             ]
+            # Sources : affichées sur une partie des pages seulement, une seule source,
+            # choisie de façon stable d'après la clé de la page (même choix dans les 9 langues).
+            if page.get("sources"):
+                h = int(hashlib.md5(key.encode()).hexdigest(), 16)
+                if h % 100 < 50:
+                    page["sources"] = []
+                else:
+                    page["sources"] = [page["sources"][(h // 100) % len(page["sources"])]]
             html = env.get_template(page["template"] + ".html").render(
                 page=page, t=t, lang=code, key=key, alternates=alternates
             )
