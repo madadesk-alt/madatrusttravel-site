@@ -144,7 +144,7 @@ f.addEventListener('change',run);})();
 <section class="wrap section">
 <div class="section-head"><h2>{{ t.sources }}</h2></div>
 <p class="muted small">{{ t.sources_note }}</p>
-<ul class="bullets">{% for src in page.sources %}<li><a href="{{ src.url }}" rel="noopener">{{ src.name }}</a></li>{% endfor %}</ul>
+<ul class="bullets">{% for src in page.sources[:1] %}<li>{{ src.name }}</li>{% endfor %}</ul>
 </section>
 {% endif %}
 {% endblock %}

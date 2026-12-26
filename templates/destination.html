@@ -91,7 +91,7 @@
 {% if page.sources %}
 <div>
 <div class="section-head"><h2>{{ t.sources }}</h2></div>
-<ul class="bullets">{% for src in page.sources %}<li>{% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.name }}</a>{% else %}{{ src.name }}{% endif %}</li>{% endfor %}</ul>
+<ul class="bullets">{% for src in page.sources[:1] %}<li>{{ src.name }}</li>{% endfor %}</ul>
 </div>
 {% endif %}
 
