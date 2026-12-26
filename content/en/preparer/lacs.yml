@@ -1,0 +1,79 @@
+template: article
+kicker: "Plan your trip"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Plan your trip"
+  page: preparer
+name: "Lakes of Madagascar"
+title: "Lakes of Madagascar: which to see and what to do"
+description: "Alaotra, Itasy, Tritriva, Pangalanes, Ravelobe, Tsimanampetsotsa: Madagascar's lakes worth seeing and what to do there. Canoes, birds, fishing, hiking, swimming."
+intro: "Madagascar makes people think of beaches and forests, rarely of lakes. Yet the island has more than a thousand lakes and wetlands, from the broad shallow lakes of the Highlands to emerald crater lakes, the lagoons of the east coast and a salt lake full of flamingos. You go out in a dugout canoe, watch birds and lemurs, and walk around the shores. Swimming calls for caution: here are the lakes to see, and what you can really do there."
+"facts_title": "Key facts"
+facts:
+- label: "Largest"
+  value: "Lake Alaotra, about 20,000 ha of open water"
+- label: "Volcanic lakes"
+  value: "Tritriva, Andraikiba, Itasy, Montagne d'Ambre"
+- label: "Activities"
+  value: "Canoeing, birds, fishing, hiking"
+- label: "Swimming"
+  value: "Rarely: bilharzia, crocodiles, local taboos"
+sections:
+- heading: "The great lakes of the Highlands"
+  paragraphs:
+  - "Lake Alaotra, about 170 km north-east of Tana, is the country's largest: around forty kilometres long, shallow, surrounded by marshes and the island's biggest rice plain. You explore it by dugout canoe with fishermen, between reeds and water lilies, looking for the bandro, a lemur that lives only in these marshes. The lake has lost two endemic birds: the Alaotra grebe, declared extinct in 2010, and the Madagascar pochard, which no longer lives there."
+  - "Lake Itasy, about 120 km west of Tana, is a 35 km² volcanic lake. From Ampefy you can take a canoe out to the Virgin's islet, watch fishermen pull in their nets, then walk to the Lily falls or the Analavory geysers. Tana residents spend weekends here: come on a weekday for peace and quiet."
+- heading: "Crater lakes"
+  paragraphs:
+  - "Lake Tritriva, about fifteen kilometres west of Antsirabe, fills an old crater. Its dark green water is about 160 m deep. One path follows the shore and another the rim. The lake is fady: swimming is forbidden. People come for the setting and for the legend of two lovers said to have drowned there hand in hand."
+  - "On the same road, Lake Andraikiba, 7 km from Antsirabe, is bigger and more open: a place for walks and picnics. Further north, Montagne d'Ambre National Park hides crater lakes in the rainforest, and Nosy Be has several volcanic lakes, best seen from above at Mont Passot at sunset."
+- heading: "Eastern lagoons, western and southern lakes"
+  paragraphs:
+  - "South of Tamatave, the Pangalanes canal links lakes and lagoons over hundreds of kilometres. You travel by boat between fishing villages and sleep in lodges on Lake Ampitabe or Lake Rasoabe, reachable only by water. On the shore of Ampitabe, the Palmarium shows lemurs living in semi-freedom."
+  - "In Ankarafantsika National Park, on the Mahajanga road, a boat trip on Lake Ravelobe brings you close to waterbirds and Nile crocodiles. Further west, Lake Kinkony, the country's second largest, mainly draws birders. South of Tulear, the milky salt lake of Tsimanampetsotsa hosts greater and lesser flamingos from April to October."
+- heading: "What to do on a Malagasy lake"
+  paragraphs:
+  - "The activities stay simple, and are often better for it."
+  bullets:
+  - "Canoeing: on Alaotra, Itasy, the Pangalanes or Kinkony, fishermen take you out for an hour or half a day. Agree the price and duration before you get in."
+  - "Birdwatching: herons, egrets, ducks and kingfishers almost everywhere; flamingos at Tsimanampetsotsa; egret colonies at Tsarasaotra park, in the middle of Tana."
+  - "Lemurs: the bandro in the Alaotra reeds, the Palmarium's lemurs on the shore of Ampitabe."
+  - "Fishing: tilapia and carp support the villages of Itasy and Alaotra. You can go out with fishermen, or ask your hotel if it lends gear."
+  - "Hiking and mountain biking: the Tritriva rim, the Itasy trails to the Lily falls, the tracks between Antsirabe and Betafo."
+  - "Kayaks and water sports: a few hotels at Itasy and on the Pangalanes rent kayaks or pedal boats. Ask locally, as the offer changes often."
+- heading: "Swimming: be careful"
+  paragraphs:
+  - "Bilharzia, a disease caused by a tiny worm that passes through the skin, is present in Madagascar's fresh water. Avoid swimming or walking barefoot in lakes and rivers. Crocodiles also live in lowland lakes, especially in the west."
+  - "Some lakes are fady, like Tritriva: custom forbids swimming there. If a Pangalanes lodge offers you a lake beach, ask whether the spot is safe, and prefer the pool or the sea when it is calm."
+tips:
+- kind: bonplan
+  text: "Combine Antsirabe, Andraikiba and Tritriva on the RN7 in one day, or Andasibe and Alaotra on the same road to the north-east. Lakes fit easily into a circuit."
+- kind: avoid
+  text: "Jumping in because the water looks clear. Fresh water can carry bilharzia even when it is clear, and some lakes are off limits for swimming."
+faq:
+- q: "What is the largest lake in Madagascar?"
+  a: "Lake Alaotra, north-east of Tana, with about 20,000 ha of open water and some forty kilometres in length. Lake Kinkony, in the west, is second."
+- q: "Can you swim in Madagascar's lakes?"
+  a: "Mostly not advised: bilharzia is present in fresh water, crocodiles live in some lakes, and others, like Tritriva, are fady. Choose the sea and pools instead."
+- q: "Which lake can I see near Tana?"
+  a: "Lake Itasy, about 120 km west, for a weekend. In the city itself, Tsarasaotra park for birds."
+- q: "Where can I see flamingos?"
+  a: "At the salt lake of Tsimanampetsotsa, south of Tulear, from April to October."
+sources:
+- name: "Routard: Ampefy and Lake Itasy"
+  url: "https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm"
+- name: "FAO: fishing on Lake Alaotra"
+  url: "https://www.fao.org/4/ab805f/AB805F02.htm"
+related:
+- destinations/lac-alaotra
+- destinations/ampefy
+- destinations/lac-tritriva
+- destinations/antsirabe
+- destinations/canal-des-pangalanes
+- destinations/ankarafantsika
+- destinations/tsimanampetsotsa
+- destinations/mahavavy-kinkony
+- nature/tsarasaotra
+- preparer/baignade
+"checked_on": "26 December 2026"

@@ -1,0 +1,79 @@
+template: article
+kicker: "Préparer son voyage"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Préparer"
+  page: preparer
+name: "Les lacs de Madagascar"
+title: "Lacs de Madagascar : lesquels voir et quelles activités"
+description: "Alaotra, Itasy, Tritriva, Pangalanes, Ravelobe, Tsimanampetsotsa : les lacs de Madagascar à voir, et ce qu'on y fait. Pirogue, oiseaux, pêche, randonnée, baignade."
+intro: "On pense à Madagascar pour ses plages et ses forêts, rarement pour ses lacs. L'île compte pourtant plus d'un millier de lacs et de zones humides, des grands lacs peu profonds des Hautes Terres aux lacs de cratère couleur émeraude, en passant par les lagunes de la côte est et un lac salé couvert de flamants. On y va en pirogue, on y observe des oiseaux et des lémuriens, on marche autour. La baignade, elle, demande de la prudence : voici lesquels voir, et ce qu'on peut vraiment y faire."
+"facts_title": "L'essentiel"
+facts:
+- label: "Le plus grand"
+  value: "Le lac Alaotra, environ 20 000 ha d'eau libre"
+- label: "Lacs volcaniques"
+  value: "Tritriva, Andraikiba, Itasy, Montagne d'Ambre"
+- label: "Activités"
+  value: "Pirogue, oiseaux, pêche, randonnée"
+- label: "Baignade"
+  value: "Rarement : bilharziose, crocodiles, interdits locaux"
+sections:
+- heading: "Les grands lacs des Hautes Terres"
+  paragraphs:
+  - "Le lac Alaotra, à environ 170 km au nord-est de Tana, est le plus grand du pays : une quarantaine de kilomètres de long, peu profond, entouré de marais et de la plus grande plaine à riz de l'île. On le parcourt en pirogue avec des pêcheurs, entre roseaux et nénuphars, pour chercher le bandro, un lémurien qui ne vit que dans ces marais. Le lac a perdu deux oiseaux endémiques : le grèbe de l'Alaotra, déclaré éteint en 2010, et le fuligule de Madagascar, qui n'y vit plus."
+  - "Le lac Itasy, à environ 120 km à l'ouest de Tana, est un lac volcanique de 35 km². Depuis Ampefy, on y fait des balades en pirogue jusqu'à l'îlot de la Vierge, on regarde les pêcheurs lever leurs filets, puis on rejoint à pied les chutes de la Lily ou les geysers d'Analavory. Les habitants de Tana y passent le week-end : venez en semaine si vous voulez le calme."
+- heading: "Les lacs de cratère"
+  paragraphs:
+  - "Le lac Tritriva, à une quinzaine de kilomètres à l'ouest d'Antsirabe, remplit un ancien cratère. L'eau, vert sombre, descend à environ 160 m. Un sentier longe la rive et un autre suit la crête. Le lac est fady : la baignade y est interdite. On vient pour le décor et pour la légende de deux amants qui s'y seraient noyés main dans la main."
+  - "Sur la même route, le lac Andraikiba, à 7 km d'Antsirabe, est plus grand et plus ouvert : un lieu de promenade et de pique-nique. Plus au nord, le parc de la Montagne d'Ambre cache des lacs de cratère au milieu de la forêt humide, et Nosy Be compte plusieurs lacs volcaniques, que l'on voit d'en haut depuis le mont Passot au coucher du soleil."
+- heading: "Lagunes de l'Est, lacs de l'Ouest et du Sud"
+  paragraphs:
+  - "Au sud de Tamatave, le canal des Pangalanes relie des lacs et des lagunes sur des centaines de kilomètres. On circule en bateau entre villages de pêcheurs, et l'on dort dans des lodges au bord des lacs Ampitabe ou Rasoabe, accessibles seulement par l'eau. Sur la rive de l'Ampitabe, le Palmarium montre des lémuriens en semi-liberté."
+  - "Dans le parc d'Ankarafantsika, sur la route de Mahajanga, une balade en bateau sur le lac Ravelobe permet d'approcher les oiseaux d'eau et les crocodiles du Nil. Plus à l'ouest, le lac Kinkony, deuxième lac du pays, attire surtout les ornithologues. Au sud de Tuléar, le lac salé de Tsimanampetsotsa, aux eaux laiteuses, accueille des flamants roses et des flamants nains d'avril à octobre."
+- heading: "Que faire sur un lac malgache"
+  paragraphs:
+  - "Les activités restent simples, et souvent plus belles ainsi."
+  bullets:
+  - "La pirogue : sur l'Alaotra, l'Itasy, les Pangalanes ou le Kinkony, des pêcheurs vous emmènent pour une heure ou une demi-journée. Fixez le prix et la durée avant de monter."
+  - "L'observation des oiseaux : hérons, aigrettes, canards et martins-pêcheurs presque partout ; flamants à Tsimanampetsotsa ; colonies d'aigrettes au parc de Tsarasaotra, en pleine ville de Tana."
+  - "Les lémuriens : le bandro dans les roseaux de l'Alaotra, les lémuriens du Palmarium au bord de l'Ampitabe."
+  - "La pêche : tilapias et carpes font vivre les villages de l'Itasy et de l'Alaotra. Vous pouvez accompagner des pêcheurs, ou demander à votre hôtel s'il prête du matériel."
+  - "La randonnée et le VTT : le tour du Tritriva, les sentiers de l'Itasy vers les chutes de la Lily, les pistes entre Antsirabe et Betafo."
+  - "Le kayak et les sports nautiques : quelques hôtels de l'Itasy et des Pangalanes louent des kayaks ou des pédalos. Renseignez-vous sur place, l'offre change souvent."
+- heading: "La baignade : prudence"
+  paragraphs:
+  - "La bilharziose, une maladie due à un petit ver qui traverse la peau, est présente dans l'eau douce à Madagascar. Évitez de vous baigner ou de marcher pieds nus dans les lacs et les rivières. Dans les lacs de basse altitude, à l'ouest surtout, vivent aussi des crocodiles."
+  - "Certains lacs sont fady, comme le Tritriva : la baignade y est interdite par la coutume. Si un lodge des Pangalanes vous propose une plage de lac, demandez-lui si l'endroit est sûr, et préférez la piscine ou la mer quand elle est calme."
+tips:
+- kind: bonplan
+  text: "Combinez Antsirabe, l'Andraikiba et le Tritriva sur la RN7 en une journée, ou Andasibe et l'Alaotra sur la même route au nord-est. Les lacs se glissent facilement dans un circuit."
+- kind: avoid
+  text: "Se jeter à l'eau parce qu'elle a l'air claire. L'eau douce peut transmettre la bilharziose, même limpide, et certains lacs sont interdits à la baignade."
+faq:
+- q: "Quel est le plus grand lac de Madagascar ?"
+  a: "Le lac Alaotra, au nord-est de Tana, avec environ 20 000 ha d'eau libre et une quarantaine de kilomètres de long. Le lac Kinkony, à l'ouest, est le deuxième."
+- q: "Peut-on se baigner dans les lacs de Madagascar ?"
+  a: "C'est déconseillé dans la plupart des cas : la bilharziose est présente dans l'eau douce, des crocodiles vivent dans certains lacs, et d'autres, comme le Tritriva, sont fady. Préférez la mer et les piscines."
+- q: "Quel lac voir près de Tana ?"
+  a: "Le lac Itasy, à environ 120 km à l'ouest, pour un week-end. En ville même, le parc de Tsarasaotra pour les oiseaux."
+- q: "Où voir des flamants roses ?"
+  a: "Au lac salé de Tsimanampetsotsa, au sud de Tuléar, d'avril à octobre."
+sources:
+- name: "Routard : Ampefy et le lac Itasy"
+  url: "https://www.routard.com/guide_voyage_lieu/4000-ampefy.htm"
+- name: "FAO : la pêche au lac Alaotra"
+  url: "https://www.fao.org/4/ab805f/AB805F02.htm"
+related:
+- destinations/lac-alaotra
+- destinations/ampefy
+- destinations/lac-tritriva
+- destinations/antsirabe
+- destinations/canal-des-pangalanes
+- destinations/ankarafantsika
+- destinations/tsimanampetsotsa
+- destinations/mahavavy-kinkony
+- nature/tsarasaotra
+- preparer/baignade
+"checked_on": "26 décembre 2026"
