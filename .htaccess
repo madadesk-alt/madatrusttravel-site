@@ -1,0 +1,62 @@
+# http:// et www. -> https://madatrusttravel.com en UNE seule redirection (une seule adresse pour Google)
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://madatrusttravel.com/$1 [R=301,L]
+# http:// derrière le CDN Hostinger (le CDN indique le protocole d'origine)
+RewriteCond %{HTTP:X-Forwarded-Proto} =http
+RewriteRule ^(.*)$ https://madatrusttravel.com/$1 [R=301,L]
+# http:// sans CDN (pas d'en-tête X-Forwarded-Proto) : test sûr, sans risque de boucle
+RewriteCond %{HTTP:X-Forwarded-Proto} ^$
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://madatrusttravel.com/$1 [R=301,L]
+
+# Serveur MCP pour les assistants IA
+RewriteRule ^mcp/?$ mcp.php [L]
+
+# Adresses courtes en anglais
+RewriteRule ^about/?$ /en/a-propos/ [R=301,L]
+RewriteRule ^contact/?$ /en/contact/ [R=301,L]
+
+# Pages fusionnées (décembre 2026) : redirections 301 vers la page gardée
+RewriteRule ^(fr|en|es|it|de|ja|zh|ru|ar)/preparer/peche-sportive/?$ /$1/preparer/peche-au-gros/ [R=301,L]
+RewriteRule ^(fr|en|es|it|de|ja|zh|ru|ar)/preparer/grenouilles/?$ /$1/nature/grenouilles/ [R=301,L]
+RewriteRule ^(fr|en|es|it|de|ja|zh|ru|ar)/preparer/oiseaux-a-voir/?$ /$1/nature/oiseaux/ [R=301,L]
+
+# Agents IA : version Markdown d'une page s'ils la demandent (Accept: text/markdown)
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteCond %{HTTP:Accept} !text/html [NC]
+RewriteCond %{DOCUMENT_ROOT}/$1index.md -f
+RewriteRule ^(.*/)?$ $1index.md [L]
+</IfModule>
+
+AddType "text/markdown; charset=utf-8" .md
+AddType "text/plain; charset=utf-8" .txt
+AddType "application/json; charset=utf-8" .json
+
+# Page d'erreur du site
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+# Navigateurs : toujours HTTPS
+Header always set Strict-Transport-Security "max-age=31536000"
+# Ressources pour les agents (RFC 8288)
+Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+Header add Link "</sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+Header append Vary Accept
+# Les versions Markdown ne sont jamais mises en cache par le CDN
+<FilesMatch "\.md$">
+Header set Cache-Control "private, no-store"
+</FilesMatch>
+</IfModule>
+
+# Durée de cache des fichiers statiques (PageSpeed : « durées de cache efficaces »).
+# CSS et JS sont appelés avec ?v=empreinte : un nouveau fichier change d'adresse, on peut garder 1 an.
+<IfModule mod_headers.c>
+<FilesMatch "\.(woff2|css|js)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<FilesMatch "\.(webp|png|jpg|jpeg|svg|ico)$">
+Header set Cache-Control "public, max-age=15552000"
+</FilesMatch>
+</IfModule>
