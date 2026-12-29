@@ -1,0 +1,46 @@
+template: itinerary
+name: "Andasibe and the indris in 3 days"
+title: "Andasibe in 3 days: indris, Mantadia and a night walk"
+description: "A short 3-day itinerary from Tana: the Analamazaotra reserve and its indris, Mantadia National Park and a night walk."
+kicker: "Itinerary · 3 days"
+photo: destinations/andasibe
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "If you only have a few days, Andasibe is the easiest choice. The forest is about 150 km from Tana, and the indri families of Analamazaotra are used to visitors. Two nights there are enough to see the reserve, go further into Mantadia and head out once after dark."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "3 days, 2 nights in Andasibe"
+- label: "Best time"
+  value: "All year, less rain from September to November"
+- label: "Pace"
+  value: "Relaxed, two or three hours' walking per outing"
+- label: "Transport"
+  value: "Car with driver on the RN2"
+days:
+- days: '1'
+  title: "From Tana to Andasibe, first night walk"
+  page: destinations/andasibe
+  text: "Leave in the morning on the RN2, heading east. Allow 3.5 to 4 hours depending on traffic getting out of Tana. Check in at the lodge, then a night walk with a local guide on the forest edge: chameleons, frogs and small nocturnal lemurs. Night walks are not allowed inside the park itself."
+  night: "Andasibe"
+- days: '2'
+  title: "The indris of Analamazaotra"
+  page: destinations/andasibe
+  text: "Go into the reserve early: the indris sing mostly in the morning, and you hear them from far away. A guide is compulsory. In the afternoon, free time or a visit to a nearby village."
+  night: "Andasibe"
+- days: '3'
+  title: "Mantadia, then back to Tana"
+  page: destinations/andasibe
+  text: "A morning in Mantadia National Park, further north, wilder and quieter than Analamazaotra. Drive back to Tana in the afternoon."
+tips:
+- kind: bonplan
+  text: "Book the same guide for both days: they will know what you have already seen and take you somewhere new."
+- kind: avoid
+  text: "Heading back to Tana late in the afternoon: traffic at the city entrance can double the drive."
+related:
+- destinations/andasibe
+- nature/indri
+- nature/lemuriens

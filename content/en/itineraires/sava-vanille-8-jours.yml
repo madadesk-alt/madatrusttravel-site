@@ -1,0 +1,72 @@
+template: itinerary
+name: "The vanilla coast and Marojejy in 8 days"
+title: "Sambava and Marojejy in 8 days: vanilla and silky sifakas"
+description: "Eight days in the SAVA region: the vanilla workshops of Sambava and Antalaha, the Soavoanio coconut grove and three nights in the Marojejy camps."
+kicker: "Itinerary · 8 days"
+photo: destinations/marojejy
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "The SAVA, in the north-east, produces most of the world's vanilla. Here you see how it is pollinated by hand, dried in the sun and sorted pod by pod. An hour from Sambava, the Marojejy massif rises to 2,132 m. Its camps are reached on foot, and this is where the silky sifaka lives."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "8 days, 7 nights"
+- label: "Best time"
+  value: "August to mid-November for Marojejy"
+- label: "Pace"
+  value: "Demanding in the park, relaxed elsewhere"
+- label: "Transport"
+  value: "Flight to Sambava, car, then on foot"
+days:
+- days: '1'
+  title: "Fly to Sambava"
+  page: destinations/sambava
+  text: "Domestic flight from Tana, sometimes via other northern towns. Check in and first walk round town."
+  night: "Sambava"
+- days: '2'
+  title: "Vanilla and Soavoanio"
+  page: destinations/sambava
+  text: "Visit a plantation and a curing workshop: pollination, drying, sorting. In the afternoon, the Soavoanio coconut grove, one of the largest in the world."
+  night: "Sambava"
+- days: '3'
+  title: "To Camp Mantella"
+  page: destinations/marojejy
+  text: "About 65 km of paved road to the park office in Manantenina. Tickets, guides and porters are arranged there, in cash. Then 4 to 5 hours' walk to Camp Mantella."
+  night: "Camp Mantella"
+- days: '4'
+  title: "Camp Marojejia"
+  page: destinations/marojejy
+  text: "Climb to Camp Marojejia, with views of the peaks. It is the best area for the silky sifaka."
+  night: "Camp Marojejia"
+- days: '5'
+  title: "Down again"
+  page: destinations/marojejy
+  text: "A last outing in the morning, then walk down to Manantenina and drive to Sambava."
+  night: "Sambava"
+- days: '6'
+  title: "Drive to Antalaha"
+  page: destinations/antalaha
+  text: "About 80 km south. The large merchants' houses facing the bay, then the harbour and its dhows."
+  night: "Antalaha"
+- days: '7'
+  title: "The Antalaha workshops"
+  page: destinations/antalaha
+  text: "Visit a vanilla workshop with a guide, then free time. Back to Sambava in the evening."
+  night: "Sambava"
+- days: '8'
+  title: "Flight home"
+  page: destinations/sambava
+  text: "Flight to Tana."
+tips:
+- kind: bonplan
+  text: "Buy your vanilla from a curer you have visited: you see the quality, and the money stays in the region."
+- kind: avoid
+  text: "Setting off for Marojejy without cash: the park office does not take cards."
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/antalaha
+- preparer/vanille

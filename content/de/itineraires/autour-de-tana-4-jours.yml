@@ -1,0 +1,52 @@
+template: itinerary
+name: "Rund um Tana in 4 Tagen"
+title: "Rund um Tana in 4 Tagen: Ambohimanga, Anjozorobe, Itasy-See"
+description: "Vier Tage rund um Antananarivo: der Königshügel Ambohimanga, der Wald von Anjozorobe, dann der Itasy-See, die Geysire von Analavory und die Lily-Fälle."
+kicker: "Reiseroute · 4 Tage"
+photo: destinations/ambohimanga
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Viele Reisende fahren durch Tana, ohne anzuhalten. Dabei sieht man in vier Tagen einen Königshügel, der zum UNESCO-Welterbe gehört, einen Wald mit neun Lemurenarten und im Westen einen Vulkansee. Die Runde eignet sich auch gut zum Auftakt oder Abschluss einer Reise, wenn noch ein paar Tage übrig sind."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "4 Tage, 3 Nächte"
+- label: "Beste Reisezeit"
+  value: "April bis November, trockener"
+- label: "Tempo"
+  value: "Ruhig, zwei bis drei Stunden Fahrt pro Tag"
+- label: "Verkehrsmittel"
+  value: "Auto mit Fahrer ab Tana"
+days:
+- days: '1'
+  title: "Ambohimanga, dann die Straße nach Anjozorobe"
+  page: destinations/ambohimanga
+  text: "Ambohimanga liegt etwa 24 km von Tana entfernt. Besuch der Königsanlage, der Steintore und des heiligen Waldes. Am Nachmittag über die RN3 nach Nordosten, über Talatavolonondry bis Anjozorobe."
+  night: "Anjozorobe"
+- days: '2'
+  title: "Der Wald von Anjozorobe"
+  page: destinations/anjozorobe
+  text: "Wanderung im Regenwald am Angavo-Steilhang, auf der Suche nach Lemuren und Vögeln. Am Abend Nachtwanderung am Waldrand mit einem Führer."
+  night: "Anjozorobe"
+- days: '3'
+  title: "Zurück Richtung Tana, dann nach Westen zu den Geysiren"
+  page: destinations/ampefy
+  text: "Morgens zurück Richtung Tana, dann über die RN1 nach Westen. Halt an den Geysiren von Analavory, kalten Quellen, die zwischen orangefarbenen Kuppeln sprudeln. Übernachtung am Itasy-See."
+  night: "Ampefy"
+- days: '4'
+  title: "Der Itasy-See und die Lily-Fälle"
+  page: destinations/ampefy
+  text: "Im Einbaum über den See zur Marieninsel, dann ein Pfad zwischen Reisfeldern und Dörfern zu den Lily-Fällen. Am Nachmittag zurück nach Tana, 2,5 bis 3 Stunden."
+tips:
+- kind: bonplan
+  text: "Machen Sie diese Runde unter der Woche: Am Wochenende fahren viele Einwohner von Tana nach Ampefy."
+- kind: avoid
+  text: "Anjozorobe und Ampefy am selben Tag verbinden wollen: Beide Straßen führen durch Tana, und die Staus fressen den Nachmittag."
+related:
+- destinations/ambohimanga
+- destinations/anjozorobe
+- destinations/ampefy
+- culture/douze-collines

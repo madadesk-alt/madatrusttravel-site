@@ -1,0 +1,67 @@
+template: itinerary
+name: "Mahajanga und der Nordwesten in 7 Tagen"
+title: "Mahajanga in 7 Tagen: Cirque Rouge, Anjohibe, Ankarafantsika"
+description: "Eine Woche rund um Mahajanga: der große Baobab und der Cirque Rouge, die Überfahrt nach Katsepy, die Höhlen von Anjohibe und der Park Ankarafantsika."
+kicker: "Reiseroute · 7 Tage"
+photo: destinations/mahajanga
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Mahajanga liegt abseits der klassischen Routen, und das gehört zu seinem Reiz. Es ist das ganze Jahr heiß, abends belebt sich die Uferpromenade, und die Umgebung hält echte Überraschungen bereit: die Erosionslandschaft des Cirque Rouge, Höhlen mit einem Naturbecken und einen Trockenwald, in dem man Lemuren und Krokodile am selben Tag sieht."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "7 Tage, 6 Nächte"
+- label: "Beste Reisezeit"
+  value: "April bis November, Trockenzeit"
+- label: "Tempo"
+  value: "Ruhig, mit einem Pistentag"
+- label: "Verkehrsmittel"
+  value: "Flug nach Mahajanga, Auto, 4x4 und Fähre"
+days:
+- days: '1'
+  title: "Ankunft in Mahajanga"
+  page: destinations/mahajanga
+  text: "Flug ab Tana. Am späten Nachmittag der große Baobab, dessen Stamm 21 m Umfang hat, dann die Uferpromenade, wo die Leute flanieren und Stände Spieße verkaufen."
+  night: "Mahajanga"
+- days: '2'
+  title: "Der Cirque Rouge"
+  page: destinations/mahajanga
+  text: "Freier Vormittag in der Stadt. Der Cirque Rouge liegt 12 km nördlich: Fahren Sie am späten Nachmittag hin, wenn das Licht Rot, Rosa und Ocker hervorhebt."
+  night: "Mahajanga"
+- days: '3'
+  title: "Katsepy auf der anderen Seite der Bucht"
+  page: destinations/katsepy
+  text: "Fähre vom Kai Marolaka gegen 8 Uhr oder Schnellboot: etwa eine Stunde Überfahrt. Das Fischerdorf zu Fuß, dann der Leuchtturm von 1901 mit Blick auf die Küste. Rückkehr am Nachmittag."
+  night: "Mahajanga"
+- days: '4'
+  title: "Die Höhlen von Anjohibe"
+  page: destinations/grottes-d-anjohibe
+  text: "Ein langer Tag im 4x4: rund zwanzig Kilometer Straße, dann etwa sechzig Kilometer Piste. Führung durch die Säle, danach Baden im Naturbecken unter einem rund zwanzig Meter hohen Wasserfall."
+  night: "Mahajanga"
+- days: '5'
+  title: "Fahrt nach Ankarafantsika"
+  page: destinations/ankarafantsika
+  text: "Etwa 115 km und 2 Stunden über die RN4. Am Nachmittag Bootsfahrt auf dem Ravelobe-See zu Wasservögeln und Nilkrokodilen. Am Abend Nachtwanderung am Parkrand: Mausmakis, Chamäleons, Geckos."
+  night: "Ankarafantsika"
+- days: '6'
+  title: "Die Wege von Ampijoroa"
+  page: destinations/ankarafantsika
+  text: "Ein Vormittag im Trockenwald mit Baobabs, Lemuren und Chamäleons, auf leichten Rundwegen."
+  night: "Ankarafantsika"
+- days: '7'
+  title: "Zurück nach Tana"
+  page: destinations/antananarivo
+  text: "Etwa 450 km über die RN4, ein ganzer Tag Fahrt. Wenn Sie lieber fliegen, fahren Sie zurück nach Mahajanga."
+tips:
+- kind: bonplan
+  text: "Die Höhlen von Anjohibe sind nur in der Trockenzeit erreichbar. Nach dem Regen nutzen Sie den Tag für einen zweiten Ausflug aufs Meer."
+- kind: avoid
+  text: "Die Fledermäuse in den Höhlen direkt anleuchten. Sprechen Sie leise und richten Sie die Lampe auf den Boden."
+related:
+- destinations/mahajanga
+- destinations/ankarafantsika
+- destinations/katsepy
+- destinations/grottes-d-anjohibe

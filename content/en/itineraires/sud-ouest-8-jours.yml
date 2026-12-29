@@ -1,0 +1,72 @@
+template: itinerary
+name: "The south-west in 8 days"
+title: "The south-west in 8 days: Ifaty, Anakao, Tsimanampetsotsa"
+description: "Eight days from Tulear: the baobabs of Reniala and the Ifaty lagoon, then Anakao, Nosy Ve and the salt lake of Tsimanampetsotsa."
+kicker: "Itinerary · 8 days"
+photo: destinations/anakao
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "The south-west is often seen at the end of the RN7, with two nights on the beach. This itinerary makes it the heart of the trip, with a flight to Tulear. You find the spiny forest and its ancient baobabs, the Vezo fishermen and their sailing dugouts, and a park where a milky salt lake draws flamingos."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "8 days, 7 nights"
+- label: "Best time"
+  value: "April to November; dry climate all year"
+- label: "Pace"
+  value: "Relaxed, with one day by 4x4"
+- label: "Transport"
+  value: "Flight to Tulear, car, boat and 4x4"
+days:
+- days: '1'
+  title: "Fly to Tulear, drive to Ifaty"
+  page: destinations/tulear-ifaty
+  text: "Flight from Tana. Ifaty is 27 km north, half an hour on a paved road."
+  night: "Ifaty"
+- days: '2'
+  title: "The Reniala reserve"
+  page: destinations/tulear-ifaty
+  text: "Early in the morning, the spiny forest of Reniala and its very old baobabs, on a loop of about an hour or a longer one. Beach in the afternoon."
+  night: "Ifaty"
+- days: '3'
+  title: "The lagoon by dugout"
+  page: destinations/tulear-ifaty
+  text: "An outing in a dugout with Vezo fishermen, then snorkelling on the reef close to the beach."
+  night: "Ifaty"
+- days: '4'
+  title: "Boat to Anakao"
+  page: destinations/anakao
+  text: "Back to Tulear, then about an hour by boat depending on the sea. Hotels arrange the transfer."
+  night: "Anakao"
+- days: '5'
+  title: "Nosy Ve and its tropicbirds"
+  page: destinations/anakao
+  text: "A short crossing to the flat islet of Nosy Ve, with its tropicbird colonies and its reef. In the evening, the dugouts come back to the village."
+  night: "Anakao"
+- days: '6'
+  title: "The salt lake of Tsimanampetsotsa"
+  page: destinations/tsimanampetsotsa
+  text: "About two hours by 4x4 on a track to the Efoetse entrance. Viewpoints over the 15 km lake, flamingos, spiny forest and the very old baobab known as the grandmother."
+  night: "Anakao"
+- days: '7'
+  title: "Nosy Satrana"
+  page: destinations/nosy-satrana
+  text: "A quieter day on the Nosy Satrana peninsula, south of the village, for snorkelling."
+  night: "Anakao"
+- days: '8'
+  title: "Back to Tulear and fly"
+  page: destinations/tulear-ifaty
+  text: "Boat in the morning, when the sea is calmer, then a flight to Tana."
+tips:
+- kind: bonplan
+  text: "Take the boat to Anakao in the morning: the sea often gets up in the afternoon."
+- kind: avoid
+  text: "Buying shells or coral on the beach. The trade damages the reefs the fishermen live from."
+related:
+- destinations/tulear-ifaty
+- destinations/anakao
+- destinations/tsimanampetsotsa
+- destinations/nosy-satrana

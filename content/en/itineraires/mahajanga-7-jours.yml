@@ -1,0 +1,67 @@
+template: itinerary
+name: "Mahajanga and the north-west in 7 days"
+title: "Mahajanga in 7 days: Cirque Rouge, Anjohibe, Ankarafantsika"
+description: "A week around Mahajanga: the great baobab and the Cirque Rouge, the crossing to Katsepy, the Anjohibe caves and Ankarafantsika National Park."
+kicker: "Itinerary · 7 days"
+photo: destinations/mahajanga
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "Mahajanga stays off the classic routes, and that is part of its appeal. It is hot all year, the town comes alive in the evening on its seafront, and the surroundings hold real surprises: the eroded Cirque Rouge, caves with a natural pool, and a dry forest where you see lemurs and crocodiles on the same day."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "7 days, 6 nights"
+- label: "Best time"
+  value: "April to November, dry season"
+- label: "Pace"
+  value: "Relaxed, with one day on a track"
+- label: "Transport"
+  value: "Flight to Mahajanga, car, 4x4 and ferry"
+days:
+- days: '1'
+  title: "Arrival in Mahajanga"
+  page: destinations/mahajanga
+  text: "Flight from Tana. In the late afternoon, the great baobab, whose trunk measures 21 m round, then the seafront, where locals stroll and stalls sell skewers."
+  night: "Mahajanga"
+- days: '2'
+  title: "The Cirque Rouge"
+  page: destinations/mahajanga
+  text: "A free morning in town. The Cirque Rouge is 12 km north: go late in the afternoon, when the light brings out the red, pink and ochre."
+  night: "Mahajanga"
+- days: '3'
+  title: "Katsepy across the bay"
+  page: destinations/katsepy
+  text: "The ferry from Marolaka quay around 8 am, or a speedboat: about an hour's crossing. Explore the fishing village on foot, then the 1901 lighthouse for the view over the coast. Back in the afternoon."
+  night: "Mahajanga"
+- days: '4'
+  title: "The Anjohibe caves"
+  page: destinations/grottes-d-anjohibe
+  text: "A long day by 4x4: about twenty kilometres of road, then some sixty of track. A guided visit of the chambers, then a swim in the natural pool below a waterfall about twenty metres high."
+  night: "Mahajanga"
+- days: '5'
+  title: "Drive to Ankarafantsika"
+  page: destinations/ankarafantsika
+  text: "About 115 km and 2 hours on the RN4. In the afternoon, a boat trip on Lake Ravelobe for water birds and Nile crocodiles. In the evening, a night walk on the park edge: mouse lemurs, chameleons, geckos."
+  night: "Ankarafantsika"
+- days: '6'
+  title: "The Ampijoroa trails"
+  page: destinations/ankarafantsika
+  text: "A morning in the dry forest, with its baobabs, lemurs and chameleons, on easy trails."
+  night: "Ankarafantsika"
+- days: '7'
+  title: "Back to Tana"
+  page: destinations/antananarivo
+  text: "About 450 km on the RN4, a full day's drive. If you prefer, go back to Mahajanga and fly."
+tips:
+- kind: bonplan
+  text: "The Anjohibe caves can only be reached in the dry season. After the rains, use that day for a second trip out to sea."
+- kind: avoid
+  text: "Shining a light straight at the bats in the caves. Speak quietly and point your torch at the ground."
+related:
+- destinations/mahajanga
+- destinations/ankarafantsika
+- destinations/katsepy
+- destinations/grottes-d-anjohibe

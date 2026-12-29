@@ -1,0 +1,77 @@
+template: itinerary
+name: "Ranomafana and the FCE train in 9 days"
+title: "The FCE train in 9 days: Ranomafana, Fianarantsoa, Manakara"
+description: "Nine days by the RN7 and the railway: the Ranomafana forest, Fianarantsoa and the Sahambavy tea estate, then the FCE train to Manakara and the Pangalanes canal."
+kicker: "Itinerary · 9 days"
+photo: destinations/manakara
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "The Fianarantsoa-Côte Est train runs down from the Highlands to Manakara, 163 km through 48 tunnels and over 67 bridges. The journey often takes ten hours or more, and departures change: it is an adventure, not reliable transport. This itinerary includes it with a fallback by road, and combines it with the Ranomafana forest."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "9 days, 8 nights"
+- label: "Best time"
+  value: "September to December, drier on the coast"
+- label: "Pace"
+  value: "Moderate, one long day on the train"
+- label: "Transport"
+  value: "Car with driver and the FCE train"
+days:
+- days: '1'
+  title: "From Tana to Antsirabe"
+  page: destinations/antsirabe
+  text: "About 4 hours on the RN7."
+  night: "Antsirabe"
+- days: '2'
+  title: "To Ranomafana"
+  page: destinations/ranomafana
+  text: "About 7 hours on the RN7, then the Ranomafana road. In the evening, the village pool fed by hot springs."
+  night: "Ranomafana"
+- days: '3'
+  title: "The Ranomafana forest"
+  page: destinations/ranomafana
+  text: "A walk in the forest with a guide: lemurs, including bamboo lemurs, frogs and orchids. In the evening, a night walk by torchlight."
+  night: "Ranomafana"
+- days: '4'
+  title: "Fianarantsoa and Sahambavy tea"
+  page: destinations/fianarantsoa
+  text: "About 65 km and 2 hours to Fianarantsoa. A detour to Sahambavy, some twenty kilometres away, for the tea hills and the factory. In the evening, the upper town."
+  night: "Fianarantsoa"
+- days: '5'
+  title: "The train to Manakara"
+  page: preparer/train-fce
+  text: "Departures in principle on Tuesdays and Saturdays: check on the spot. At the stations, vendors sell fruit and fritters through the windows. If the train does not run, your car takes you to Manakara by road."
+  night: "Manakara"
+- days: '6'
+  title: "The Pangalanes canal"
+  page: destinations/manakara
+  text: "A dugout on the canal, between fishing villages and forest along the water. The seafront is good for walking, not swimming: the waves are strong."
+  night: "Manakara"
+- days: '7'
+  title: "Back towards Fianarantsoa"
+  page: destinations/fianarantsoa
+  text: "By road, on the RN12 and the RN25. Several hours' drive."
+  night: "Fianarantsoa"
+- days: '8'
+  title: "From Fianarantsoa to Antsirabe"
+  page: destinations/antsirabe
+  text: "About 5 to 6 hours, with a stop at Ambositra."
+  night: "Antsirabe"
+- days: '9'
+  title: "Back to Tana"
+  page: destinations/antananarivo
+  text: "About 4 hours' drive."
+tips:
+- kind: bonplan
+  text: "Board with water, snacks and a head torch: the train often arrives after dark."
+- kind: avoid
+  text: "Booking a flight or a fixed stop for the day after the train with no road back-up. Breakdowns and delays are common."
+related:
+- preparer/train-fce
+- destinations/manakara
+- destinations/ranomafana
+- destinations/fianarantsoa

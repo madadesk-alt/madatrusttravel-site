@@ -1,0 +1,57 @@
+template: itinerary
+name: "The Highlands in 6 days"
+title: "The Highlands in 6 days: Antsirabe, Betafo, Zafimaniry country"
+description: "Six days in the Highlands: Antsirabe and Lake Tritriva, the Betafo rice terraces, Ambositra and a two-day trek through the Zafimaniry villages."
+kicker: "Itinerary · 6 days"
+photo: destinations/ambositra
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "The Highlands are often crossed in a single day on the way south. This itinerary takes time to stop. You see the crater lakes of Antsirabe, the terraces of Betafo and the marquetry workshops of Ambositra, then walk for two days through the Zafimaniry villages, where carved wooden houses are built without nails."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "6 days, 5 nights"
+- label: "Best time"
+  value: "April to November"
+- label: "Pace"
+  value: "Moderate, with two days of walking"
+- label: "Transport"
+  value: "Car with driver, then on foot"
+days:
+- days: '1'
+  title: "From Tana to Antsirabe"
+  page: destinations/antsirabe
+  text: "About 170 km on the RN7, around 4 hours. In the late afternoon, a pousse-pousse ride round town: the station, the market, the thermal baths."
+  night: "Antsirabe"
+- days: '2'
+  title: "Lake Tritriva and Betafo"
+  page: destinations/betafo
+  text: "In the morning, Lake Tritriva, 15 km away: a path follows the crater rim, and swimming is forbidden, as the lake is fady. In the afternoon, Betafo, 22 km away on the RN34, with its terraced rice fields and the Antafofo falls, reached on foot."
+  night: "Antsirabe"
+- days: '3'
+  title: "The workshops, then Ambositra"
+  page: destinations/ambositra
+  text: "Stop at the Antsirabe workshops: zebu horn, miniatures made from recycled metal. Drive to Ambositra, 2 hours away, and visit the marquetry workshops."
+  night: "Ambositra"
+- days: '4-5'
+  title: "Trek through the Zafimaniry villages"
+  page: preparer/trek-zafimaniry
+  text: "A track to Antoetra, the only Zafimaniry village you can reach by car. From there, two days' walking with a guide to the ridge villages, including Ifasina, about two hours away. Nights with local families, in simple conditions."
+  night: "Zafimaniry village"
+- days: '6'
+  title: "Back to Tana"
+  page: destinations/antananarivo
+  text: "Walk back to Antoetra, then a long drive to Tana. It takes the whole day."
+tips:
+- kind: bonplan
+  text: "For the trek, hire a guide from Antoetra: they talk to the families, arrange the nights and steer you away from villages that don't want visitors."
+- kind: avoid
+  text: "Handing out sweets or pens in the villages. If you want to help, go through the school or your guide."
+related:
+- destinations/antsirabe
+- destinations/ambositra
+- preparer/trek-zafimaniry
+- destinations/lac-tritriva

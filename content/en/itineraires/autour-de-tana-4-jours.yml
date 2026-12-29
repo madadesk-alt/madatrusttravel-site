@@ -1,0 +1,52 @@
+template: itinerary
+name: "Around Tana in 4 days"
+title: "Around Tana in 4 days: Ambohimanga, Anjozorobe, Lake Itasy"
+description: "Four days around Antananarivo: the royal hill of Ambohimanga, the Anjozorobe forest, then Lake Itasy, the Analavory geysers and the Lily falls."
+kicker: "Itinerary · 4 days"
+photo: destinations/ambohimanga
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "Many travellers pass through Tana without stopping. Yet in four days you can see a royal hill on the UNESCO list, a forest home to nine lemur species and a volcanic lake to the west. It is also a good way to start or end a trip when you have a few days to spare."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "4 days, 3 nights"
+- label: "Best time"
+  value: "April to November, drier"
+- label: "Pace"
+  value: "Relaxed, two to three hours' driving a day"
+- label: "Transport"
+  value: "Car with driver from Tana"
+days:
+- days: '1'
+  title: "Ambohimanga, then the road to Anjozorobe"
+  page: destinations/ambohimanga
+  text: "Ambohimanga is about 24 km from Tana. Visit the royal enclosure, the stone gates and the sacred forest. In the afternoon, drive northeast on the RN3, through Talatavolonondry, to Anjozorobe."
+  night: "Anjozorobe"
+- days: '2'
+  title: "The Anjozorobe forest"
+  page: destinations/anjozorobe
+  text: "A walk in the rainforest on the Angavo escarpment, looking for lemurs and birds. In the evening, a night walk on the forest edge with a guide."
+  night: "Anjozorobe"
+- days: '3'
+  title: "Back towards Tana, then west to the geysers"
+  page: destinations/ampefy
+  text: "Drive back towards Tana in the morning, then take the RN1 west. Stop at the Analavory geysers, cold springs that spurt between orange domes. Night by Lake Itasy."
+  night: "Ampefy"
+- days: '4'
+  title: "Lake Itasy and the Lily falls"
+  page: destinations/ampefy
+  text: "A dugout on the lake to the islet of the Virgin, then a path between rice fields and villages to the Lily falls. Back to Tana in the afternoon, 2.5 to 3 hours away."
+tips:
+- kind: bonplan
+  text: "Do this trip on weekdays: at weekends, plenty of Tana residents head to Ampefy."
+- kind: avoid
+  text: "Trying to fit Anjozorobe and Ampefy into the same day: both roads go through Tana, and traffic eats the afternoon."
+related:
+- destinations/ambohimanga
+- destinations/anjozorobe
+- destinations/ampefy
+- culture/douze-collines

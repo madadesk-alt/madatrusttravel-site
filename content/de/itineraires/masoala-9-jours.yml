@@ -1,0 +1,67 @@
+template: itinerary
+name: "Masoala und die Bucht von Antongil in 9 Tagen"
+title: "Masoala in 9 Tagen: Nosy Mangabe und der Primärwald"
+description: "Neun Tage im Nordosten: Maroantsetra, eine Nacht auf der Insel Nosy Mangabe für das Fingertier, dann vier Nächte im Primärwald von Masoala."
+kicker: "Reiseroute · 9 Tage"
+photo: destinations/masoala
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Masoala ist der größte Nationalpark Madagaskars und einer der am schwersten erreichbaren. Es gibt keine Straße: Man fliegt nach Maroantsetra und fährt dann mit dem Boot über die Bucht von Antongil. Dafür wandert man durch einen Primärwald, in dem das Meer nie weit ist. Diese Route verbringt auch eine Nacht auf Nosy Mangabe, der besten Chance, ein Fingertier zu sehen."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "9 Tage, 8 Nächte"
+- label: "Beste Reisezeit"
+  value: "September bis Dezember; Wale von Juli bis September"
+- label: "Tempo"
+  value: "Mittel, steile und nasse Wege"
+- label: "Verkehrsmittel"
+  value: "Flug nach Maroantsetra, dann Boot"
+days:
+- days: '1'
+  title: "Flug nach Maroantsetra"
+  page: destinations/maroantsetra
+  text: "Inlandsflug ab Tana. Ankunft und Besuch im Büro von Madagascar National Parks für die Genehmigungen."
+  night: "Maroantsetra"
+- days: '2'
+  title: "Das Reservat Farankaraina"
+  page: destinations/maroantsetra
+  text: "Ein Wald nahe der Stadt, bekannt für seine Nachtwanderungen. Aufbruch in der Dämmerung mit einem Führer."
+  night: "Maroantsetra"
+- days: '3'
+  title: "Nosy Mangabe"
+  page: destinations/nosy-mangabe
+  text: "30 bis 45 Minuten mit dem Boot. Pfade durch den Regenwald: Lemuren, Plattschwanzgeckos, Mantellas. Nach Einbruch der Dunkelheit die Suche nach dem Fingertier mit dem Führer. Übernachtung auf dem Zeltplatz am Wasser."
+  night: "Nosy Mangabe"
+- days: '4'
+  title: "Überfahrt nach Masoala"
+  page: destinations/masoala
+  text: "Zurück nach Maroantsetra, dann je nach Seegang 2 bis 3 Stunden Boot über die Bucht von Antongil. Die Lodges organisieren den Transfer."
+  night: "Masoala"
+- days: '5-7'
+  title: "Der Primärwald"
+  page: destinations/masoala
+  text: "Drei Wandertage mit dem Führer auf steilen Pfaden, mit Bächen zum Durchqueren. Man sucht den Roten Vari, der nur auf der Halbinsel lebt, zwischen Palmen und Orchideen. Zwischen Juli und September lohnt der Blick auf die Bucht: Buckelwale bringen dort ihre Jungen zur Welt."
+  night: "Masoala"
+- days: '8'
+  title: "Zurück nach Maroantsetra"
+  page: destinations/maroantsetra
+  text: "Boot am Morgen, wenn das Meer ruhiger ist. Freier Nachmittag in der Stadt."
+  night: "Maroantsetra"
+- days: '9'
+  title: "Rückflug"
+  page: destinations/maroantsetra
+  text: "Flug nach Tana. Planen Sie Spielraum ein: Das Wetter verzögert im Nordosten manchmal die Flüge."
+tips:
+- kind: bonplan
+  text: "Nehmen Sie schnell trocknende Kleidung und einen wasserdichten Sack mit: Es regnet oft, selbst in der trockensten Zeit."
+- kind: avoid
+  text: "Von Tamatave über die Straße anreisen: Sie ist lang und unsicher. Das Flugzeug ist die einzige verlässliche Lösung."
+related:
+- destinations/masoala
+- destinations/maroantsetra
+- destinations/nosy-mangabe
+- nature/aye-aye

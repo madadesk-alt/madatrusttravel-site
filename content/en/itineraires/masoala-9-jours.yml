@@ -1,0 +1,67 @@
+template: itinerary
+name: "Masoala and Antongil Bay in 9 days"
+title: "Masoala in 9 days: Nosy Mangabe and the primary forest"
+description: "Nine days in the north-east: Maroantsetra, a night on the island of Nosy Mangabe for the aye-aye, then four nights in the primary forest of Masoala."
+kicker: "Itinerary · 9 days"
+photo: destinations/masoala
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "Masoala is the largest national park in Madagascar, and one of the hardest to reach. There is no road: you fly to Maroantsetra, then take a boat across Antongil Bay. In return, you walk in a primary forest where the sea is never far away. This itinerary also spends a night on Nosy Mangabe, the best chance of seeing an aye-aye."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "9 days, 8 nights"
+- label: "Best time"
+  value: "September to December; whales from July to September"
+- label: "Pace"
+  value: "Moderate, steep and wet trails"
+- label: "Transport"
+  value: "Flight to Maroantsetra, then boat"
+days:
+- days: '1'
+  title: "Fly to Maroantsetra"
+  page: destinations/maroantsetra
+  text: "Domestic flight from Tana. Check in and stop at the Madagascar National Parks office for permits."
+  night: "Maroantsetra"
+- days: '2'
+  title: "The Farankaraina reserve"
+  page: destinations/maroantsetra
+  text: "A forest close to town, known for its night walks. Go out at dusk with a guide."
+  night: "Maroantsetra"
+- days: '3'
+  title: "Nosy Mangabe"
+  page: destinations/nosy-mangabe
+  text: "30 to 45 minutes by boat. Trails in the rainforest: lemurs, leaf-tailed geckos, mantella frogs. After dark, a search for the aye-aye with the guide. Night at the campsite by the water."
+  night: "Nosy Mangabe"
+- days: '4'
+  title: "Crossing to Masoala"
+  page: destinations/masoala
+  text: "Back to Maroantsetra, then 2 to 3 hours by boat across Antongil Bay depending on the sea. The lodges arrange the transfer."
+  night: "Masoala"
+- days: '5-7'
+  title: "The primary forest"
+  page: destinations/masoala
+  text: "Three days' walking with the guide on steep trails, with streams to cross. You look for the red ruffed lemur, found only on the peninsula, among palms and orchids. Between July and September, keep an eye on the bay: humpback whales come to calve there."
+  night: "Masoala"
+- days: '8'
+  title: "Back to Maroantsetra"
+  page: destinations/maroantsetra
+  text: "Boat in the morning, when the sea is calmer. Free afternoon in town."
+  night: "Maroantsetra"
+- days: '9'
+  title: "Flight home"
+  page: destinations/maroantsetra
+  text: "Flight to Tana. Leave some margin: the weather sometimes delays flights in the north-east."
+tips:
+- kind: bonplan
+  text: "Bring quick-drying clothes and a waterproof bag: it rains often, even in the driest months."
+- kind: avoid
+  text: "Coming from Tamatave by road: it is long and uncertain. Flying remains the only reliable option."
+related:
+- destinations/masoala
+- destinations/maroantsetra
+- destinations/nosy-mangabe
+- nature/aye-aye

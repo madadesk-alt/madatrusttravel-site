@@ -1,0 +1,72 @@
+template: itinerary
+name: "Der Südwesten in 8 Tagen"
+title: "Der Südwesten in 8 Tagen: Ifaty, Anakao, Tsimanampetsotsa"
+description: "Acht Tage ab Tuléar: die Baobabs von Reniala und die Lagune von Ifaty, dann Anakao, Nosy Ve und der Salzsee von Tsimanampetsotsa."
+kicker: "Reiseroute · 8 Tage"
+photo: destinations/anakao
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Den Südwesten besucht man oft am Ende der RN7, mit zwei Nächten am Strand. Diese Route macht ihn zum Kern der Reise, mit einem Flug bis Tuléar. Sie finden den Dornwald mit seinen uralten Baobabs, die Vezo-Fischer mit ihren Segeleinbäumen und einen Park, in dem ein milchiger Salzsee Flamingos anzieht."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "8 Tage, 7 Nächte"
+- label: "Beste Reisezeit"
+  value: "April bis November; ganzjährig trockenes Klima"
+- label: "Tempo"
+  value: "Ruhig, mit einem Tag im 4x4"
+- label: "Verkehrsmittel"
+  value: "Flug nach Tuléar, Auto, Boot und 4x4"
+days:
+- days: '1'
+  title: "Flug nach Tuléar, Fahrt nach Ifaty"
+  page: destinations/tulear-ifaty
+  text: "Flug ab Tana. Ifaty liegt 27 km nördlich, eine halbe Stunde auf asphaltierter Straße."
+  night: "Ifaty"
+- days: '2'
+  title: "Das Reservat Reniala"
+  page: destinations/tulear-ifaty
+  text: "Früh am Morgen der Dornwald von Reniala mit seinen uralten Baobabs, auf einem Rundweg von etwa einer Stunde oder einem längeren. Nachmittags Strand."
+  night: "Ifaty"
+- days: '3'
+  title: "Die Lagune im Einbaum"
+  page: destinations/tulear-ifaty
+  text: "Ausfahrt im Einbaum mit Vezo-Fischern, dann Schnorcheln am Riff nahe dem Strand."
+  night: "Ifaty"
+- days: '4'
+  title: "Mit dem Boot nach Anakao"
+  page: destinations/anakao
+  text: "Zurück nach Tuléar, dann je nach Seegang etwa eine Stunde mit dem Boot. Die Hotels organisieren den Transfer."
+  night: "Anakao"
+- days: '5'
+  title: "Nosy Ve und seine Tropikvögel"
+  page: destinations/anakao
+  text: "Kurze Überfahrt zur flachen Insel Nosy Ve mit ihren Tropikvogel-Kolonien und ihrem Riff. Am Abend kehren die Einbäume ins Dorf zurück."
+  night: "Anakao"
+- days: '6'
+  title: "Der Salzsee von Tsimanampetsotsa"
+  page: destinations/tsimanampetsotsa
+  text: "Etwa zwei Stunden Piste im 4x4 bis zum Eingang Efoetse. Aussichtspunkte über den 15 km langen See, Flamingos, Dornwald und der uralte Baobab, den man die Großmutter nennt."
+  night: "Anakao"
+- days: '7'
+  title: "Nosy Satrana"
+  page: destinations/nosy-satrana
+  text: "Ein ruhigerer Tag auf der Halbinsel Nosy Satrana südlich des Dorfes, zum Schnorcheln."
+  night: "Anakao"
+- days: '8'
+  title: "Zurück nach Tuléar und Flug"
+  page: destinations/tulear-ifaty
+  text: "Boot am Morgen, wenn das Meer ruhiger ist, dann Flug nach Tana."
+tips:
+- kind: bonplan
+  text: "Nehmen Sie das Boot nach Anakao morgens: Am Nachmittag wird das Meer oft rauer."
+- kind: avoid
+  text: "Muscheln oder Korallen am Strand kaufen. Der Handel schadet den Riffen, von denen die Fischer leben."
+related:
+- destinations/tulear-ifaty
+- destinations/anakao
+- destinations/tsimanampetsotsa
+- destinations/nosy-satrana

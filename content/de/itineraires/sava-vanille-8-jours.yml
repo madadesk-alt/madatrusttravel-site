@@ -1,0 +1,72 @@
+template: itinerary
+name: "Die Vanilleküste und Marojejy in 8 Tagen"
+title: "Sambava und Marojejy in 8 Tagen: Vanille und Seidensifaka"
+description: "Acht Tage in der Region SAVA: die Vanillewerkstätten von Sambava und Antalaha, der Kokoshain von Soavoanio und drei Nächte in den Camps von Marojejy."
+kicker: "Reiseroute · 8 Tage"
+photo: destinations/marojejy
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Die SAVA im Nordosten liefert den größten Teil der Vanille weltweit. Hier sehen Sie, wie sie von Hand bestäubt, in der Sonne getrocknet und Schote für Schote sortiert wird. Eine Stunde von Sambava steigt das Marojejy-Massiv bis auf 2 132 m an. Seine Camps erreicht man zu Fuß, und dort lebt der Seidensifaka."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "8 Tage, 7 Nächte"
+- label: "Beste Reisezeit"
+  value: "August bis Mitte November für Marojejy"
+- label: "Tempo"
+  value: "Anspruchsvoll im Park, sonst ruhig"
+- label: "Verkehrsmittel"
+  value: "Flug nach Sambava, Auto, dann zu Fuß"
+days:
+- days: '1'
+  title: "Flug nach Sambava"
+  page: destinations/sambava
+  text: "Inlandsflug ab Tana, manchmal über andere Städte im Norden. Ankunft und erster Spaziergang durch die Stadt."
+  night: "Sambava"
+- days: '2'
+  title: "Vanille und Soavoanio"
+  page: destinations/sambava
+  text: "Besuch einer Plantage und einer Aufbereitungswerkstatt: Bestäubung, Trocknung, Sortierung. Am Nachmittag der Kokoshain von Soavoanio, einer der größten der Welt."
+  night: "Sambava"
+- days: '3'
+  title: "Zum Camp Mantella"
+  page: destinations/marojejy
+  text: "Etwa 65 km asphaltierte Straße bis zum Parkbüro in Manantenina. Tickets, Führer und Träger gibt es dort, gegen Bargeld. Dann 4 bis 5 Stunden zu Fuß bis zum Camp Mantella."
+  night: "Camp Mantella"
+- days: '4'
+  title: "Das Camp Marojejia"
+  page: destinations/marojejy
+  text: "Aufstieg zum Camp Marojejia mit Blick auf die Gipfel. Hier sind die Chancen auf den Seidensifaka am besten."
+  night: "Camp Marojejia"
+- days: '5'
+  title: "Abstieg"
+  page: destinations/marojejy
+  text: "Ein letzter Ausflug am Morgen, dann Abstieg nach Manantenina und Fahrt nach Sambava."
+  night: "Sambava"
+- days: '6'
+  title: "Fahrt nach Antalaha"
+  page: destinations/antalaha
+  text: "Etwa 80 km nach Süden. Die großen Händlerhäuser an der Bucht, dann der Hafen mit seinen Dhaus."
+  night: "Antalaha"
+- days: '7'
+  title: "Die Werkstätten von Antalaha"
+  page: destinations/antalaha
+  text: "Besuch einer Vanillewerkstatt mit Führer, dann Freizeit. Am Abend zurück nach Sambava."
+  night: "Sambava"
+- days: '8'
+  title: "Rückflug"
+  page: destinations/sambava
+  text: "Flug nach Tana."
+tips:
+- kind: bonplan
+  text: "Kaufen Sie die Vanille bei einem Aufbereiter, den Sie besucht haben: Sie sehen die Qualität, und das Geld bleibt in der Region."
+- kind: avoid
+  text: "Ohne Bargeld nach Marojejy aufbrechen: Das Parkbüro nimmt keine Karten."
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/antalaha
+- preparer/vanille

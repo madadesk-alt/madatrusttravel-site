@@ -1,0 +1,57 @@
+template: itinerary
+name: "Das Hochland in 6 Tagen"
+title: "Das Hochland in 6 Tagen: Antsirabe, Betafo, Zafimaniry-Land"
+description: "Sechs Tage im Hochland: Antsirabe und der Tritriva-See, die Reisterrassen von Betafo, Ambositra und ein zweitägiger Trek durch die Zafimaniry-Dörfer."
+kicker: "Reiseroute · 6 Tage"
+photo: destinations/ambositra
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Das Hochland wird oft an einem Tag durchquert, auf dem Weg in den Süden. Diese Route nimmt sich Zeit zum Anhalten. Sie sehen die Kraterseen von Antsirabe, die Terrassen von Betafo und die Intarsienwerkstätten von Ambositra und wandern dann zwei Tage durch die Zafimaniry-Dörfer, wo geschnitzte Holzhäuser ohne Nägel gebaut werden."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "6 Tage, 5 Nächte"
+- label: "Beste Reisezeit"
+  value: "April bis November"
+- label: "Tempo"
+  value: "Mittel, mit zwei Wandertagen"
+- label: "Verkehrsmittel"
+  value: "Auto mit Fahrer, dann zu Fuß"
+days:
+- days: '1'
+  title: "Von Tana nach Antsirabe"
+  page: destinations/antsirabe
+  text: "Etwa 170 km über die RN7, rund 4 Stunden. Am späten Nachmittag eine Runde mit dem Pousse-Pousse: Bahnhof, Markt, Thermen."
+  night: "Antsirabe"
+- days: '2'
+  title: "Der Tritriva-See und Betafo"
+  page: destinations/betafo
+  text: "Morgens der Tritriva-See, 15 km entfernt: Ein Pfad führt über den Kraterrand, Baden ist verboten, denn der See ist fady. Nachmittags Betafo, 22 km über die RN34, mit seinen Reisterrassen und den Antafofo-Fällen, die man zu Fuß erreicht."
+  night: "Antsirabe"
+- days: '3'
+  title: "Die Werkstätten, dann Ambositra"
+  page: destinations/ambositra
+  text: "Halt in den Werkstätten von Antsirabe: Zebuhorn, Miniaturen aus recyceltem Metall. Fahrt nach Ambositra, 2 Stunden, und Besuch der Intarsienwerkstätten."
+  night: "Ambositra"
+- days: '4-5'
+  title: "Trek durch die Zafimaniry-Dörfer"
+  page: preparer/trek-zafimaniry
+  text: "Piste bis Antoetra, dem einzigen Zafimaniry-Dorf, das man mit dem Auto erreicht. Von dort zwei Tage zu Fuß mit einem Führer zu den Dörfern auf den Kämmen, darunter Ifasina, etwa zwei Stunden entfernt. Übernachtung bei Familien, unter einfachen Bedingungen."
+  night: "Zafimaniry-Dorf"
+- days: '6'
+  title: "Zurück nach Tana"
+  page: destinations/antananarivo
+  text: "Zu Fuß zurück nach Antoetra, dann die lange Fahrt nach Tana. Das dauert den ganzen Tag."
+tips:
+- kind: bonplan
+  text: "Nehmen Sie für den Trek einen Führer aus Antoetra: Er spricht mit den Familien, organisiert die Nächte und meidet Dörfer, die keine Besucher wollen."
+- kind: avoid
+  text: "Süßigkeiten oder Kugelschreiber in den Dörfern verteilen. Wenn Sie helfen möchten, wenden Sie sich an die Schule oder Ihren Führer."
+related:
+- destinations/antsirabe
+- destinations/ambositra
+- preparer/trek-zafimaniry
+- destinations/lac-tritriva

@@ -1,0 +1,77 @@
+template: itinerary
+name: "Honeymoon in 12 days"
+title: "Honeymoon in 12 days: Andasibe, Anjajavy, Nosy Be"
+description: "Twelve days for a honeymoon: the indri forest at Andasibe, a private reserve at Anjajavy, then Nosy Be, Nosy Tanikely and Nosy Iranja."
+kicker: "Itinerary · 12 days"
+photo: destinations/anjajavy
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itineraries"
+  page: itineraires
+intro: "On a honeymoon, it is best to keep the hours on the road down. This itinerary keeps just one stop by car, Andasibe, for the indris. After that everything is by plane: the Anjajavy reserve on the north-west coast, reachable only by private flight, then Nosy Be and its islands. The budget is high, mainly because of the private flights."
+"quote_title": "Get this itinerary at the best price"
+facts:
+- label: "Length"
+  value: "12 days, 11 nights"
+- label: "Best time"
+  value: "April to November"
+- label: "Pace"
+  value: "Relaxed"
+- label: "Transport"
+  value: "Car to Andasibe, private and scheduled flights, boats"
+days:
+- days: '1'
+  title: "Arrival in Tana"
+  page: destinations/antananarivo
+  text: "Met at the airport and a night in Tana to recover from the flight."
+  night: "Tana"
+- days: '2-3'
+  title: "Andasibe and the indris"
+  page: destinations/andasibe
+  text: "About 3.5 to 4 hours' drive. The Analamazaotra reserve in the morning, when the indris sing, a night walk on the forest edge, then a morning in Mantadia, which is wilder."
+  night: "Andasibe"
+- days: '4'
+  title: "Back to Tana"
+  page: destinations/antananarivo
+  text: "Drive back to Tana during the day."
+  night: "Tana"
+- days: '5-7'
+  title: "The Anjajavy reserve"
+  page: destinations/anjajavy
+  text: "A private flight of about 1.5 hours, then 30 minutes by car. Three nights among dry forest, tsingy and caves, with a boat trip into Moramba Bay and its limestone islets topped with baobabs."
+  night: "Anjajavy"
+- days: '8'
+  title: "Fly to Nosy Be"
+  page: destinations/nosy-be
+  text: "A private flight of about an hour. In the evening, sunset from Mont Passot."
+  night: "Nosy Be"
+- days: '9'
+  title: "Nosy Tanikely and Nosy Komba"
+  page: destinations/nosy-tanikely
+  text: "Snorkelling with turtles at Tanikely, then the lemurs and embroidery of Nosy Komba."
+  night: "Nosy Be"
+- days: '10'
+  title: "Nosy Iranja"
+  page: destinations/nosy-iranja
+  text: "The sandbar that joins the two islets at low tide. Pick a day when low tide falls around midday."
+  night: "Nosy Be"
+- days: '11'
+  title: "Free day"
+  page: destinations/nosy-be
+  text: "Beach, massage or diving."
+  night: "Nosy Be"
+- days: '12'
+  title: "Departure"
+  page: destinations/nosy-be
+  text: "Nosy Be has an international airport: depending on your flights, you leave directly or via Tana."
+tips:
+- kind: bonplan
+  text: "Tell the agency and the hotels that this is your honeymoon. Many plan a small surprise, and the rooms are sometimes better placed."
+- kind: avoid
+  text: "Adding the RN7 or the Tsingy to this plan. Twelve days are enough for two or three regions, no more."
+related:
+- destinations/anjajavy
+- destinations/nosy-be
+- destinations/andasibe
+- preparer/voyage-de-noces

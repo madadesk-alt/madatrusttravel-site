@@ -1,0 +1,77 @@
+template: itinerary
+name: "Ranomafana und der FCE-Zug in 9 Tagen"
+title: "Der FCE-Zug in 9 Tagen: Ranomafana, Fianarantsoa, Manakara"
+description: "Neun Tage über die RN7 und die Schiene: der Wald von Ranomafana, Fianarantsoa und der Tee von Sahambavy, dann der FCE-Zug nach Manakara und der Pangalanes-Kanal."
+kicker: "Reiseroute · 9 Tage"
+photo: destinations/manakara
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Reiserouten"
+  page: itineraires
+intro: "Der Zug Fianarantsoa-Côte Est fährt vom Hochland hinunter nach Manakara, 163 km durch 48 Tunnel und über 67 Brücken. Die Fahrt dauert oft zehn Stunden oder länger, und die Abfahrten ändern sich: Das ist ein Abenteuer, kein verlässliches Verkehrsmittel. Diese Route baut ihn mit einer Ausweichlösung auf der Straße ein und verbindet ihn mit dem Wald von Ranomafana."
+"quote_title": "Diese Route zum besten Preis"
+facts:
+- label: "Dauer"
+  value: "9 Tage, 8 Nächte"
+- label: "Beste Reisezeit"
+  value: "September bis Dezember, an der Küste trockener"
+- label: "Tempo"
+  value: "Mittel, ein langer Tag im Zug"
+- label: "Verkehrsmittel"
+  value: "Auto mit Fahrer und FCE-Zug"
+days:
+- days: '1'
+  title: "Von Tana nach Antsirabe"
+  page: destinations/antsirabe
+  text: "Etwa 4 Stunden über die RN7."
+  night: "Antsirabe"
+- days: '2'
+  title: "Nach Ranomafana"
+  page: destinations/ranomafana
+  text: "Etwa 7 Stunden über die RN7 und die Straße nach Ranomafana. Am Abend das Becken des Dorfes, gespeist von heißen Quellen."
+  night: "Ranomafana"
+- days: '3'
+  title: "Der Wald von Ranomafana"
+  page: destinations/ranomafana
+  text: "Rundgang im Wald mit einem Führer: Lemuren, darunter Bambuslemuren, Frösche und Orchideen. Am Abend Nachtwanderung mit Taschenlampe."
+  night: "Ranomafana"
+- days: '4'
+  title: "Fianarantsoa und der Tee von Sahambavy"
+  page: destinations/fianarantsoa
+  text: "Etwa 65 km und 2 Stunden bis Fianarantsoa. Abstecher nach Sahambavy, rund zwanzig Kilometer entfernt, zu den Teehügeln und der Fabrik. Am Abend die Oberstadt."
+  night: "Fianarantsoa"
+- days: '5'
+  title: "Mit dem Zug nach Manakara"
+  page: preparer/train-fce
+  text: "Abfahrt im Prinzip dienstags und samstags: Lassen Sie es vor Ort bestätigen. An den Bahnhöfen verkaufen Händler Obst und Krapfen durchs Fenster. Fährt der Zug nicht, bringt Sie das Auto über die Straße nach Manakara."
+  night: "Manakara"
+- days: '6'
+  title: "Der Pangalanes-Kanal"
+  page: destinations/manakara
+  text: "Im Einbaum auf dem Kanal, zwischen Fischerdörfern und Wald am Ufer. Der Strand eignet sich zum Spazieren, nicht zum Baden: Die Wellen sind stark."
+  night: "Manakara"
+- days: '7'
+  title: "Zurück Richtung Fianarantsoa"
+  page: destinations/fianarantsoa
+  text: "Über die Straße, auf der RN12 und der RN25. Mehrere Stunden Fahrt."
+  night: "Fianarantsoa"
+- days: '8'
+  title: "Von Fianarantsoa nach Antsirabe"
+  page: destinations/antsirabe
+  text: "Etwa 5 bis 6 Stunden, mit Halt in Ambositra."
+  night: "Antsirabe"
+- days: '9'
+  title: "Zurück nach Tana"
+  page: destinations/antananarivo
+  text: "Etwa 4 Stunden Fahrt."
+tips:
+- kind: bonplan
+  text: "Steigen Sie mit Wasser, Proviant und einer Stirnlampe ein: Der Zug kommt oft erst nach Einbruch der Dunkelheit an."
+- kind: avoid
+  text: "Für den Tag nach dem Zug einen Flug oder eine fest gebuchte Etappe ohne Plan B auf der Straße einplanen. Pannen und Verspätungen sind häufig."
+related:
+- preparer/train-fce
+- destinations/manakara
+- destinations/ranomafana
+- destinations/fianarantsoa
