@@ -1,0 +1,72 @@
+template: itinerary
+name: "香草海岸与马罗杰吉8日游"
+title: "桑巴瓦和马罗杰吉8日游：香草与丝绒冕狐猴"
+description: "SAVA地区八天：桑巴瓦和安塔拉哈的香草作坊、苏阿沃阿尼奥椰林，以及在马罗杰吉营地住三晚。"
+kicker: "行程 · 8天"
+photo: destinations/marojejy
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "东北部的SAVA地区出产全世界大部分的香草。在这里可以看到香草如何人工授粉、在阳光下晾晒，再一根根分拣。距桑巴瓦一小时车程的马罗杰吉山地海拔高达2132米。营地只能步行到达，丝绒冕狐猴就生活在那里。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "8天7晚"
+- label: "最佳时间"
+  value: "马罗杰吉最佳为8月至11月中旬"
+- label: "节奏"
+  value: "公园内强度较大，其余轻松"
+- label: "交通"
+  value: "飞到桑巴瓦，汽车，然后步行"
+days:
+- days: '1'
+  title: "飞往桑巴瓦"
+  page: destinations/sambava
+  text: "从塔那那利佛乘国内航班，有时经停北部其他城市。入住后在城里走走。"
+  night: "桑巴瓦"
+- days: '2'
+  title: "香草和苏阿沃阿尼奥"
+  page: destinations/sambava
+  text: "参观种植园和香草加工作坊：授粉、晾晒、分拣。下午去苏阿沃阿尼奥椰林，世界上最大的椰林之一。"
+  night: "桑巴瓦"
+- days: '3'
+  title: "前往曼特拉营地"
+  page: destinations/marojejy
+  text: "沿沥青路约65公里到马南特尼纳的公园管理处。门票、向导和挑夫都在这里用现金办理。然后步行4到5小时到曼特拉营地。"
+  night: "曼特拉营地"
+- days: '4'
+  title: "马罗杰吉亚营地"
+  page: destinations/marojejy
+  text: "登上马罗杰吉亚营地，可以眺望群峰。这里是看丝绒冕狐猴最好的区域。"
+  night: "马罗杰吉亚营地"
+- days: '5'
+  title: "下山"
+  page: destinations/marojejy
+  text: "上午最后出去走一趟，然后下山到马南特尼纳，开车回桑巴瓦。"
+  night: "桑巴瓦"
+- days: '6'
+  title: "前往安塔拉哈"
+  page: destinations/antalaha
+  text: "向南约80公里。看面向海湾的香草商人大宅，再去停着三角帆船的港口。"
+  night: "安塔拉哈"
+- days: '7'
+  title: "安塔拉哈的作坊"
+  page: destinations/antalaha
+  text: "跟向导参观一家香草作坊，之后自由活动。傍晚返回桑巴瓦。"
+  night: "桑巴瓦"
+- days: '8'
+  title: "返程航班"
+  page: destinations/sambava
+  text: "飞回塔那那利佛。"
+tips:
+- kind: bonplan
+  text: "在你参观过的加工商那里买香草：能亲眼看到品质，钱也留在当地。"
+- kind: avoid
+  text: "不带现金就去马罗杰吉：公园管理处不收银行卡。"
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/antalaha
+- preparer/vanille

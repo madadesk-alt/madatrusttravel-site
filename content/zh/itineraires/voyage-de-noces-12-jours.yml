@@ -1,0 +1,77 @@
+template: itinerary
+name: "蜜月12日游"
+title: "蜜月12日游：安达西贝、安贾贾维、诺西贝"
+description: "为蜜月安排的十二天：安达西贝的大狐猴森林、安贾贾维私人保护区，再到诺西贝、诺西塔尼凯利岛和伊兰贾岛。"
+kicker: "行程 · 12天"
+photo: destinations/anjajavy
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "蜜月旅行最好少花时间在路上。这条路线只有一段坐车，去安达西贝看大狐猴。之后全部坐飞机：先去西北海岸只能乘私人飞机到达的安贾贾维保护区，再去诺西贝和周边海岛。预算较高，主要是私人飞机的费用。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "12天11晚"
+- label: "最佳时间"
+  value: "4月至11月"
+- label: "节奏"
+  value: "轻松"
+- label: "交通"
+  value: "汽车到安达西贝，私人和定期航班，船"
+days:
+- days: '1'
+  title: "抵达塔那那利佛"
+  page: destinations/antananarivo
+  text: "机场接机，在塔那那利佛住一晚，缓解长途飞行的疲劳。"
+  night: "塔那那利佛"
+- days: '2-3'
+  title: "安达西贝和大狐猴"
+  page: destinations/andasibe
+  text: "车程约3个半到4小时。早上大狐猴鸣叫时去阿纳拉马扎奥特拉保护区，晚上在森林边缘夜游，再用一个上午去更原始的曼塔迪亚。"
+  night: "安达西贝"
+- days: '4'
+  title: "返回塔那那利佛"
+  page: destinations/antananarivo
+  text: "白天开车回塔那那利佛。"
+  night: "塔那那利佛"
+- days: '5-7'
+  title: "安贾贾维保护区"
+  page: destinations/anjajavy
+  text: "乘私人飞机约1个半小时，再开车30分钟。在干燥森林、钦吉石林和洞穴之间住三晚，还会坐船去莫兰巴湾，看顶着猴面包树的石灰岩小岛。"
+  night: "安贾贾维"
+- days: '8'
+  title: "飞往诺西贝"
+  page: destinations/nosy-be
+  text: "乘私人飞机约一小时。傍晚在帕索山看日落。"
+  night: "诺西贝"
+- days: '9'
+  title: "诺西塔尼凯利岛和科姆巴岛"
+  page: destinations/nosy-tanikely
+  text: "在塔尼凯利和海龟一起浮潜，然后去科姆巴岛看狐猴和刺绣。"
+  night: "诺西贝"
+- days: '10'
+  title: "伊兰贾岛"
+  page: destinations/nosy-iranja
+  text: "退潮时，一条沙洲把两座小岛连在一起。请选退潮在中午前后的日子。"
+  night: "诺西贝"
+- days: '11'
+  title: "自由活动日"
+  page: destinations/nosy-be
+  text: "海滩、按摩或潜水。"
+  night: "诺西贝"
+- days: '12'
+  title: "离开"
+  page: destinations/nosy-be
+  text: "诺西贝有国际机场：根据航班，可以直接离开，或经塔那那利佛中转。"
+tips:
+- kind: bonplan
+  text: "告诉旅行社和酒店这是你们的蜜月。很多地方会准备一点小惊喜，房间位置有时也会更好。"
+- kind: avoid
+  text: "在这个行程里再加上7号国道或石林。十二天只够走两三个地区，不要再多了。"
+related:
+- destinations/anjajavy
+- destinations/nosy-be
+- destinations/andasibe
+- preparer/voyage-de-noces

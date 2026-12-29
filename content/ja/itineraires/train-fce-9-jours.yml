@@ -1,0 +1,77 @@
+template: itinerary
+name: "ラノマファナとFCE鉄道 9日間"
+title: "FCE鉄道9日間：ラノマファナ、フィアナランツォア、マナカラ"
+description: "RN7と鉄道で巡る9日間。ラノマファナの森、フィアナランツォアとサハンバヴィの茶園、FCE鉄道でマナカラとパンガラヌ運河へ。"
+kicker: "モデルコース · 9日間"
+photo: destinations/manakara
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "フィアナランツォア・東海岸鉄道（FCE）は、中央高地からマナカラまで163kmを下る路線です。トンネルは48、橋は67。所要時間は10時間以上になることが多く、運行日も変わります。確実な交通手段ではなく、冒険と考えてください。このコースでは陸路の代替案を用意し、ラノマファナの森と組み合わせています。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "9日間（8泊）"
+- label: "ベストシーズン"
+  value: "9〜12月。海岸部は乾いた時期"
+- label: "ペース"
+  value: "ふつう。列車で長い1日"
+- label: "交通"
+  value: "運転手付きの車とFCE鉄道"
+days:
+- days: '1'
+  title: "タナからアンツィラベへ"
+  page: destinations/antsirabe
+  text: "RN7で約4時間。"
+  night: "アンツィラベ"
+- days: '2'
+  title: "ラノマファナへ"
+  page: destinations/ranomafana
+  text: "RN7からラノマファナへの道を進み、約7時間。夜は村の温泉プールへ。"
+  night: "ラノマファナ"
+- days: '3'
+  title: "ラノマファナの森"
+  page: destinations/ranomafana
+  text: "ガイドと森を歩きます。タケキツネザルなどのキツネザル、カエル、ランが見られます。夜はライトを手に夜の散策。"
+  night: "ラノマファナ"
+- days: '4'
+  title: "フィアナランツォアとサハンバヴィの茶園"
+  page: destinations/fianarantsoa
+  text: "フィアナランツォアまで約65km、2時間。20kmほど寄り道してサハンバヴィの茶畑の丘と工場へ。夜は旧市街を歩きます。"
+  night: "フィアナランツォア"
+- days: '5'
+  title: "列車でマナカラへ"
+  page: preparer/train-fce
+  text: "運行は原則として火曜と土曜。現地で必ず確認してください。駅では売り子が窓越しに果物や揚げ菓子を売りに来ます。列車が出ない場合は、車で陸路マナカラへ向かいます。"
+  night: "マナカラ"
+- days: '6'
+  title: "パンガラヌ運河"
+  page: destinations/manakara
+  text: "丸木舟で運河へ。漁村や水辺の森のあいだを進みます。海岸は散歩向きで、泳ぐには波が強すぎます。"
+  night: "マナカラ"
+- days: '7'
+  title: "フィアナランツォアへ戻る"
+  page: destinations/fianarantsoa
+  text: "陸路でRN12とRN25を通ります。数時間の道のりです。"
+  night: "フィアナランツォア"
+- days: '8'
+  title: "フィアナランツォアからアンツィラベへ"
+  page: destinations/antsirabe
+  text: "約5〜6時間。途中アンブシトラに立ち寄ります。"
+  night: "アンツィラベ"
+- days: '9'
+  title: "タナへ戻る"
+  page: destinations/antananarivo
+  text: "車で約4時間。"
+tips:
+- kind: bonplan
+  text: "水、軽食、ヘッドライトを持って乗りましょう。列車は暗くなってから着くことが多いです。"
+- kind: avoid
+  text: "列車の翌日に、陸路の代替案なしで飛行機や予約済みの移動を入れること。故障や遅れはよくあります。"
+related:
+- preparer/train-fce
+- destinations/manakara
+- destinations/ranomafana
+- destinations/fianarantsoa

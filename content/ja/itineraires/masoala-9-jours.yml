@@ -1,0 +1,67 @@
+template: itinerary
+name: "マソアラとアントンジル湾 9日間"
+title: "マソアラ9日間：ノシ・マンガベと原生林"
+description: "北東部の9日間。マロアンツェトラ、アイアイを探すノシ・マンガベ島での1泊、そしてマソアラの原生林で4泊。"
+kicker: "モデルコース · 9日間"
+photo: destinations/masoala
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "マソアラはマダガスカル最大の国立公園で、もっとも行きにくい場所のひとつです。道路はなく、マロアンツェトラまで飛行機で行き、アントンジル湾を船で渡ります。そのかわり、すぐそばに海がある原生林を歩けます。このコースではノシ・マンガベにも1泊します。アイアイに出会えるいちばんのチャンスです。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "9日間（8泊）"
+- label: "ベストシーズン"
+  value: "9〜12月。クジラは7〜9月"
+- label: "ペース"
+  value: "ふつう。急で湿った山道"
+- label: "交通"
+  value: "マロアンツェトラまで飛行機、その後は船"
+days:
+- days: '1'
+  title: "マロアンツェトラへ"
+  page: destinations/maroantsetra
+  text: "タナから国内線で。到着後、マダガスカル国立公園局の事務所で許可証を受け取ります。"
+  night: "マロアンツェトラ"
+- days: '2'
+  title: "ファランカライナ保護区"
+  page: destinations/maroantsetra
+  text: "町に近い森で、夜の散策で知られています。夕暮れにガイドと出かけます。"
+  night: "マロアンツェトラ"
+- days: '3'
+  title: "ノシ・マンガベ"
+  page: destinations/nosy-mangabe
+  text: "船で30〜45分。熱帯雨林の小道で、キツネザル、ヘラオヤモリ、マンテラガエルを探します。日が暮れたらガイドとアイアイ探し。水辺のキャンプ場で1泊。"
+  night: "ノシ・マンガベ"
+- days: '4'
+  title: "マソアラへ渡る"
+  page: destinations/masoala
+  text: "マロアンツェトラへ戻り、海の状態によって2〜3時間、船でアントンジル湾を渡ります。送迎はロッジが手配します。"
+  night: "マソアラ"
+- days: '5-7'
+  title: "原生林"
+  page: destinations/masoala
+  text: "ガイドと3日間歩きます。道は急で、小川を渡る場面もあります。半島にしかいないアカエリマキキツネザルを、ヤシやランのあいだに探します。7〜9月は湾にも目を向けて。ザトウクジラが子を産みにやって来ます。"
+  night: "マソアラ"
+- days: '8'
+  title: "マロアンツェトラへ戻る"
+  page: destinations/maroantsetra
+  text: "海が穏やかな朝のうちに船で。午後は町で自由に。"
+  night: "マロアンツェトラ"
+- days: '9'
+  title: "帰りの便"
+  page: destinations/maroantsetra
+  text: "タナへ飛びます。北東部では天候で便が遅れることがあるので、余裕を持たせましょう。"
+tips:
+- kind: bonplan
+  text: "速乾性の服と防水バッグを。いちばん乾いた時期でも、雨はよく降ります。"
+- kind: avoid
+  text: "トアマシナから陸路で来ること。道は長く、確実ではありません。頼れるのは飛行機だけです。"
+related:
+- destinations/masoala
+- destinations/maroantsetra
+- destinations/nosy-mangabe
+- nature/aye-aye

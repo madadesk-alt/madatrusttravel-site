@@ -1,0 +1,77 @@
+template: itinerary
+name: "アンドリンギトラ・トレッキング 9日間"
+title: "アンドリンギトラ9日間：ツァラノロとボビー峰"
+description: "RN7を南下してアンドリンギトラ山塊へ向かう9日間。ツァラノロ渓谷、カランボニの周回、2日がかりのボビー峰登頂。"
+kicker: "モデルコース · 9日間"
+photo: destinations/andringitra
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "アンドリンギトラは、アンバラバオの南にそびえる大きな花崗岩の山塊です。ここに来る目的は歩くこと。高さ約800mの岩壁の麓に広がるツァラノロ渓谷、そして島で登れるいちばん高い頂、標高2,658mのボビー峰。このコースはRN7を急がずに南下し、山のために5日間を確保しています。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "9日間（8泊）"
+- label: "ベストシーズン"
+  value: "4〜11月、乾季"
+- label: "ペース"
+  value: "ハード。歩く日が数日あります"
+- label: "交通"
+  value: "運転手付きの車、未舗装路は4WD、その後は徒歩"
+days:
+- days: '1'
+  title: "タナからアンツィラベへ"
+  page: destinations/antsirabe
+  text: "RN7で約4時間。夜は町で自由に過ごします。"
+  night: "アンツィラベ"
+- days: '2'
+  title: "アンツィラベからフィアナランツォアへ"
+  page: destinations/fianarantsoa
+  text: "約240km、5〜6時間。途中アンブシトラで寄木細工の工房に立ち寄ります。夜はフィアナランツォアの旧市街へ。"
+  night: "フィアナランツォア"
+- days: '3'
+  title: "アンバラバオ、アンジャ、そしてツァラノロへ"
+  page: destinations/ambalavao
+  text: "アンバラバオまで56km。アンテモロ紙の工房を見学し、13km南のアンジャ保護区でワオキツネザルに会います。午後は4WDでツァラノロ渓谷へ。"
+  night: "ツァラノロ渓谷"
+- days: '4'
+  title: "カランボニ経由で山塊を一周"
+  page: destinations/tsaranoro
+  text: "山塊のまわりを1日かけて歩きます。見晴らしのよい尾根も通ります。夕方はロッジ近くのワオキツネザルの森へ。"
+  night: "ツァラノロ渓谷"
+- days: '5'
+  title: "ナモリとキャンプへ"
+  page: destinations/andringitra
+  text: "4WDでナモリの入口へ移動し、ガイドとポーターと一緒にキャンプまで歩きます。途中にはリアンダヒとリアンバヴィの聖なる滝があります。ガイドが伝えるファディ（禁忌）を守ってください。"
+  night: "公園内のキャンプ"
+- days: '6'
+  title: "ボビー峰"
+  page: destinations/andringitra
+  text: "早めに頂上に着けるよう、夜明け前に出発。その日のうちに下山します。"
+  night: "キャンプまたはナモリ"
+- days: '7'
+  title: "フィアナランツォアへ戻る"
+  page: destinations/fianarantsoa
+  text: "未舗装路でアンバラバオへ、そこからRN7でフィアナランツォアへ。コブウシ市の日（ふつうは水曜の朝）に通るなら、アンバラバオに寄ってみましょう。"
+  night: "フィアナランツォア"
+- days: '8'
+  title: "フィアナランツォアからアンツィラベへ"
+  page: destinations/antsirabe
+  text: "行きと同じ道で5〜6時間。"
+  night: "アンツィラベ"
+- days: '9'
+  title: "タナへ戻る"
+  page: destinations/antananarivo
+  text: "タナまで車で約4時間。"
+tips:
+- kind: bonplan
+  text: "乾季でもキャンプの夜は冷えます。暖かい寝袋と、頂上用にもう1枚の上着があると大違いです。"
+- kind: avoid
+  text: "戻った翌日に国際線を予約すること。タナで1日の余裕を持たせましょう。"
+related:
+- destinations/andringitra
+- destinations/tsaranoro
+- destinations/ambalavao
+- destinations/fianarantsoa

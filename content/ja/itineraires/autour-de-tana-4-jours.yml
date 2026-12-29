@@ -1,0 +1,52 @@
+template: itinerary
+name: "タナ近郊 4日間"
+title: "タナ近郊4日間：アンブヒマンガ、アンジョゾロベ、イタシ湖"
+description: "アンタナナリボ近郊の4日間。王の丘アンブヒマンガ、アンジョゾロベの森、イタシ湖、アナラヴリの間欠泉、リリーの滝を巡ります。"
+kicker: "モデルコース · 4日間"
+photo: destinations/ambohimanga
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "タナを素通りする旅行者は少なくありません。でも4日あれば、ユネスコ世界遺産の王の丘、9種のキツネザルがすむ森、西の火山湖を見て回れます。旅の始まりや終わりに数日余ったときにもぴったりです。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "4日間（3泊）"
+- label: "ベストシーズン"
+  value: "4〜11月、乾いた時期"
+- label: "ペース"
+  value: "ゆったり。1日の移動は2〜3時間"
+- label: "交通"
+  value: "タナ発、運転手付きの車"
+days:
+- days: '1'
+  title: "アンブヒマンガ、そしてアンジョゾロベへ"
+  page: destinations/ambohimanga
+  text: "アンブヒマンガはタナから約24km。王宮の敷地、石の門、聖なる森を見学します。午後はRN3を北東へ、タラタヴルヌンドゥリを経てアンジョゾロベへ。"
+  night: "アンジョゾロベ"
+- days: '2'
+  title: "アンジョゾロベの森"
+  page: destinations/anjozorobe
+  text: "アンガヴォ断崖の熱帯雨林を歩き、キツネザルや鳥を探します。夜はガイドと森の縁で夜の散策。"
+  night: "アンジョゾロベ"
+- days: '3'
+  title: "タナ方面へ戻り、西の間欠泉へ"
+  page: destinations/ampefy
+  text: "朝タナ方面へ戻り、RN1で西へ。アナラヴリの間欠泉に立ち寄ります。オレンジ色のドームのあいだから冷たい泉が噴き出しています。イタシ湖のほとりで1泊。"
+  night: "アンペフィ"
+- days: '4'
+  title: "イタシ湖とリリーの滝"
+  page: destinations/ampefy
+  text: "丸木舟で湖を渡り聖母の小島へ。田んぼと村のあいだの小道を歩いてリリーの滝へ向かいます。午後、2時間半〜3時間かけてタナへ戻ります。"
+tips:
+- kind: bonplan
+  text: "平日に回るのがおすすめです。週末はタナの人たちがアンペフィに大勢やって来ます。"
+- kind: avoid
+  text: "アンジョゾロベとアンペフィを1日で回ろうとすること。どちらの道もタナを通るので、渋滞で午後がつぶれます。"
+related:
+- destinations/ambohimanga
+- destinations/anjozorobe
+- destinations/ampefy
+- culture/douze-collines

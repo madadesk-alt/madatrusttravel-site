@@ -1,0 +1,72 @@
+template: itinerary
+name: "南西部 8日間"
+title: "南西部8日間：イファティ、アナカオ、ツィマナンペツォツァ"
+description: "トゥリアラ発の8日間。レニアラのバオバブとイファティのラグーン、アナカオ、ノシ・ヴェ、ツィマナンペツォツァの塩湖を巡ります。"
+kicker: "モデルコース · 8日間"
+photo: destinations/anakao
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "南西部は、RN7の終点でビーチに2泊するだけになりがちです。このコースでは、トゥリアラまで飛行機で行き、この地域を旅の主役にします。古いバオバブが立つトゲの森、帆を張った丸木舟で漁に出るヴェズの人々、そしてフラミンゴが集まる乳白色の塩湖がある公園。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "8日間（7泊）"
+- label: "ベストシーズン"
+  value: "4〜11月。年中乾いた気候"
+- label: "ペース"
+  value: "ゆったり。4WDの日が1日"
+- label: "交通"
+  value: "トゥリアラまで飛行機、車、船、4WD"
+days:
+- days: '1'
+  title: "トゥリアラへ飛び、イファティへ"
+  page: destinations/tulear-ifaty
+  text: "タナから飛行機で。イファティは北へ27km、舗装道路で30分です。"
+  night: "イファティ"
+- days: '2'
+  title: "レニアラ保護区"
+  page: destinations/tulear-ifaty
+  text: "朝早く、レニアラのトゲの森へ。とても古いバオバブが立っています。約1時間のコースと長めのコースがあります。午後はビーチで。"
+  night: "イファティ"
+- days: '3'
+  title: "丸木舟でラグーンへ"
+  page: destinations/tulear-ifaty
+  text: "ヴェズの漁師と丸木舟で海へ。そのあと、浜に近いサンゴ礁でシュノーケリング。"
+  night: "イファティ"
+- days: '4'
+  title: "船でアナカオへ"
+  page: destinations/anakao
+  text: "トゥリアラへ戻り、海の状態によって約1時間の船旅。送迎はホテルが手配します。"
+  night: "アナカオ"
+- days: '5'
+  title: "ノシ・ヴェとネッタイチョウ"
+  page: destinations/anakao
+  text: "平らな小島ノシ・ヴェまで短い船旅。ネッタイチョウの群れとサンゴ礁があります。夕方には丸木舟が村に戻ってきます。"
+  night: "アナカオ"
+- days: '6'
+  title: "ツィマナンペツォツァの塩湖"
+  page: destinations/tsimanampetsotsa
+  text: "4WDで約2時間、エフエツェの入口へ。長さ15kmの湖を見渡す展望地点、フラミンゴ、トゲの森、「おばあさん」と呼ばれるとても古いバオバブ。"
+  night: "アナカオ"
+- days: '7'
+  title: "ノシ・サトラナ"
+  page: destinations/nosy-satrana
+  text: "村の南にあるノシ・サトラナ半島で、のんびりシュノーケリングの1日。"
+  night: "アナカオ"
+- days: '8'
+  title: "トゥリアラへ戻り、飛行機で"
+  page: destinations/tulear-ifaty
+  text: "海が穏やかな朝のうちに船に乗り、タナへ飛びます。"
+tips:
+- kind: bonplan
+  text: "アナカオへの船は朝に。午後は海が荒れることが多いです。"
+- kind: avoid
+  text: "浜で貝殻やサンゴを買うこと。その取引が、漁師の暮らしを支えるサンゴ礁を傷めます。"
+related:
+- destinations/tulear-ifaty
+- destinations/anakao
+- destinations/tsimanampetsotsa
+- destinations/nosy-satrana

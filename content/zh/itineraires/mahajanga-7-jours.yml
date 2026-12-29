@@ -1,0 +1,67 @@
+template: itinerary
+name: "马哈赞加与西北部7日游"
+title: "马哈赞加7日游：红色圆形谷、安久伊贝、安卡拉凡齐卡"
+description: "马哈赞加周边一周：大猴面包树和红色圆形谷、渡海去卡采皮、安久伊贝洞穴和安卡拉凡齐卡国家公园。"
+kicker: "行程 · 7天"
+photo: destinations/mahajanga
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "马哈赞加不在经典路线上，这正是它的魅力之一。这里全年炎热，晚上海滨大道最热闹，周边还有不少惊喜：被侵蚀出来的红色圆形谷，有天然泳池的洞穴，还有一片干燥森林，同一天就能看到狐猴和鳄鱼。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "7天6晚"
+- label: "最佳时间"
+  value: "4月至11月，旱季"
+- label: "节奏"
+  value: "轻松，其中一天走土路"
+- label: "交通"
+  value: "飞到马哈赞加，汽车、四驱和渡轮"
+days:
+- days: '1'
+  title: "抵达马哈赞加"
+  page: destinations/mahajanga
+  text: "从塔那那利佛起飞。傍晚去看树干周长21米的大猴面包树，再到海滨大道，当地人在这里散步，小摊卖烤串。"
+  night: "马哈赞加"
+- days: '2'
+  title: "红色圆形谷"
+  page: destinations/mahajanga
+  text: "上午在城里自由活动。红色圆形谷在北边12公里，最好傍晚去，那时光线会让红色、粉色和赭色更加鲜明。"
+  night: "马哈赞加"
+- days: '3'
+  title: "海湾对岸的卡采皮"
+  page: destinations/katsepy
+  text: "早上8点左右从马罗拉卡码头坐渡轮，或者坐快艇，航程约一小时。步行逛渔村，再去1901年建的灯塔看海岸风景。下午返回。"
+  night: "马哈赞加"
+- days: '4'
+  title: "安久伊贝洞穴"
+  page: destinations/grottes-d-anjohibe
+  text: "坐四驱跑一整天：先走约二十公里公路，再走约六十公里土路。跟向导参观洞厅，然后在一道约二十米高瀑布下的天然泳池里游泳。"
+  night: "马哈赞加"
+- days: '5'
+  title: "前往安卡拉凡齐卡"
+  page: destinations/ankarafantsika
+  text: "沿4号国道约115公里，2小时。下午乘船游拉韦洛贝湖，看水鸟和尼罗鳄。晚上在公园边缘夜游：鼠狐猴、变色龙、壁虎。"
+  night: "安卡拉凡齐卡"
+- days: '6'
+  title: "安皮朱鲁阿步道"
+  page: destinations/ankarafantsika
+  text: "上午在干燥森林里走轻松的步道，看猴面包树、狐猴和变色龙。"
+  night: "安卡拉凡齐卡"
+- days: '7'
+  title: "返回塔那那利佛"
+  page: destinations/antananarivo
+  text: "沿4号国道约450公里，需要一整天。如果想坐飞机，可以回马哈赞加乘机。"
+tips:
+- kind: bonplan
+  text: "安久伊贝洞穴只有旱季才能进去。雨后，就把这一天换成第二次出海。"
+- kind: avoid
+  text: "在洞里用灯直接照蝙蝠。请小声说话，把手电朝向地面。"
+related:
+- destinations/mahajanga
+- destinations/ankarafantsika
+- destinations/katsepy
+- destinations/grottes-d-anjohibe

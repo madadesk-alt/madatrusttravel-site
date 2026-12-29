@@ -1,0 +1,67 @@
+template: itinerary
+name: "马苏阿拉与安通吉尔湾9日游"
+title: "马苏阿拉9日游：诺西曼加贝和原始森林"
+description: "东北部九天：马鲁安采特拉，在诺西曼加贝岛住一晚寻找指猴，再在马苏阿拉原始森林住四晚。"
+kicker: "行程 · 9天"
+photo: destinations/masoala
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "马苏阿拉是马达加斯加最大的国家公园，也是最难到达的地方之一。这里没有公路：先飞到马鲁安采特拉，再坐船横渡安通吉尔湾。作为回报，你会走进一片离海很近的原始森林。这条路线还在诺西曼加贝住一晚，这是看到指猴的最好机会。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "9天8晚"
+- label: "最佳时间"
+  value: "9月至12月；鲸鱼季7月至9月"
+- label: "节奏"
+  value: "中等，山路陡峭潮湿"
+- label: "交通"
+  value: "飞到马鲁安采特拉，再坐船"
+days:
+- days: '1'
+  title: "飞往马鲁安采特拉"
+  page: destinations/maroantsetra
+  text: "从塔那那利佛乘国内航班。入住后去马达加斯加国家公园管理处办理许可。"
+  night: "马鲁安采特拉"
+- days: '2'
+  title: "法兰卡拉伊纳保护区"
+  page: destinations/maroantsetra
+  text: "离城不远的一片森林，以夜游闻名。黄昏时跟向导出发。"
+  night: "马鲁安采特拉"
+- days: '3'
+  title: "诺西曼加贝"
+  page: destinations/nosy-mangabe
+  text: "坐船30到45分钟。走雨林步道：狐猴、扁尾壁虎、曼蛙。天黑后跟向导寻找指猴。晚上住在水边的营地。"
+  night: "诺西曼加贝"
+- days: '4'
+  title: "渡海去马苏阿拉"
+  page: destinations/masoala
+  text: "回到马鲁安采特拉，再视海况坐2到3小时的船横渡安通吉尔湾。旅舍会安排接送。"
+  night: "马苏阿拉"
+- days: '5-7'
+  title: "原始森林"
+  page: destinations/masoala
+  text: "跟向导连走三天，山路陡峭，还要蹚过小溪。在棕榈和兰花之间寻找只生活在这个半岛上的红领狐猴。7月到9月请留意海湾：座头鲸会来这里产仔。"
+  night: "马苏阿拉"
+- days: '8'
+  title: "返回马鲁安采特拉"
+  page: destinations/maroantsetra
+  text: "趁上午海面平静坐船。下午在城里自由活动。"
+  night: "马鲁安采特拉"
+- days: '9'
+  title: "返程航班"
+  page: destinations/maroantsetra
+  text: "飞回塔那那利佛。请留出余地：东北部的航班有时会因天气延误。"
+tips:
+- kind: bonplan
+  text: "带速干衣物和防水袋：即使在最干燥的时节，也经常下雨。"
+- kind: avoid
+  text: "从图阿马西纳走陆路过来：路程长又没保障。坐飞机是唯一可靠的方式。"
+related:
+- destinations/masoala
+- destinations/maroantsetra
+- destinations/nosy-mangabe
+- nature/aye-aye

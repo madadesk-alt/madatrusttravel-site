@@ -1,0 +1,67 @@
+template: itinerary
+name: "マハジャンガと北西部 7日間"
+title: "マハジャンガ7日間：シルク・ルージュ、アンジュイベ"
+description: "マハジャンガ周辺の1週間。大バオバブとシルク・ルージュ、カツェピへの渡し、アンジュイベ洞窟、アンカラファンツィカ国立公園。"
+kicker: "モデルコース · 7日間"
+photo: destinations/mahajanga
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "マハジャンガは定番ルートから外れていますが、それもこの町の魅力です。1年中暑く、夜になると海沿いの通りがにぎわいます。周辺には驚きがいっぱい。浸食が生んだ赤い円形劇場、シルク・ルージュ、天然のプールがある洞窟、そしてキツネザルとワニを同じ日に見られる乾燥林。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "7日間（6泊）"
+- label: "ベストシーズン"
+  value: "4〜11月、乾季"
+- label: "ペース"
+  value: "ゆったり。未舗装路の日が1日"
+- label: "交通"
+  value: "マハジャンガまで飛行機、車、4WD、フェリー"
+days:
+- days: '1'
+  title: "マハジャンガ到着"
+  page: destinations/mahajanga
+  text: "タナから飛行機で。夕方は幹回り21mの大バオバブ、そして海沿いの通りへ。地元の人が散歩し、屋台で串焼きを売っています。"
+  night: "マハジャンガ"
+- days: '2'
+  title: "シルク・ルージュ"
+  page: destinations/mahajanga
+  text: "午前は町で自由に。シルク・ルージュは北へ12km。赤、ピンク、黄土色が映える夕方に訪れましょう。"
+  night: "マハジャンガ"
+- days: '3'
+  title: "湾の向こうのカツェピ"
+  page: destinations/katsepy
+  text: "マロラカ埠頭から8時ごろのフェリー、または高速船で約1時間。漁村を歩き、1901年に建てられた灯台から海岸を眺めます。午後に戻ります。"
+  night: "マハジャンガ"
+- days: '4'
+  title: "アンジュイベ洞窟"
+  page: destinations/grottes-d-anjohibe
+  text: "4WDで長い1日。舗装路を20kmほど、さらに未舗装路を60kmほど走ります。ガイドと洞窟の広間を見学し、高さ20mほどの滝の下にある天然のプールで泳ぎます。"
+  night: "マハジャンガ"
+- days: '5'
+  title: "アンカラファンツィカへ"
+  page: destinations/ankarafantsika
+  text: "RN4で約115km、2時間。午後はボートでラヴェロベ湖へ。水鳥とナイルワニを観察します。夜は公園の縁で夜の散策。ネズミキツネザル、カメレオン、ヤモリに出会えます。"
+  night: "アンカラファンツィカ"
+- days: '6'
+  title: "アンピジョロアの遊歩道"
+  page: destinations/ankarafantsika
+  text: "午前は乾燥林へ。バオバブ、キツネザル、カメレオンを見ながら、歩きやすい道を巡ります。"
+  night: "アンカラファンツィカ"
+- days: '7'
+  title: "タナへ戻る"
+  page: destinations/antananarivo
+  text: "RN4で約450km、まる1日のドライブ。飛行機がよければ、マハジャンガへ戻って空路で。"
+tips:
+- kind: bonplan
+  text: "アンジュイベ洞窟へ行けるのは乾季だけです。雨のあとなら、その日は2回目の海の遠出にあてましょう。"
+- kind: avoid
+  text: "洞窟でコウモリに直接ライトを当てること。小声で話し、ライトは足元に向けてください。"
+related:
+- destinations/mahajanga
+- destinations/ankarafantsika
+- destinations/katsepy
+- destinations/grottes-d-anjohibe

@@ -1,0 +1,77 @@
+template: itinerary
+name: "拉努马法纳与FCE火车9日游"
+title: "FCE火车9日游：拉努马法纳、菲亚纳兰楚阿、马纳卡拉"
+description: "7号国道加铁路的九天：拉努马法纳森林、菲亚纳兰楚阿和萨汉巴维茶园，再坐FCE火车到马纳卡拉和潘加拉内斯运河。"
+kicker: "行程 · 9天"
+photo: destinations/manakara
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "菲亚纳兰楚阿至东海岸铁路（FCE）从中部高原一路下到马纳卡拉，全长163公里，穿过48条隧道、67座桥。全程常常要十个小时以上，开车日期也会变：这是一场冒险，而不是可靠的交通方式。这条路线把它安排进来，同时准备了走公路的备用方案，并搭配拉努马法纳的森林。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "9天8晚"
+- label: "最佳时间"
+  value: "9月至12月，海岸较干燥"
+- label: "节奏"
+  value: "中等，有一天长时间坐火车"
+- label: "交通"
+  value: "包车带司机，加FCE火车"
+days:
+- days: '1'
+  title: "从塔那那利佛到安齐拉贝"
+  page: destinations/antsirabe
+  text: "沿7号国道约4小时。"
+  night: "安齐拉贝"
+- days: '2'
+  title: "前往拉努马法纳"
+  page: destinations/ranomafana
+  text: "沿7号国道再转拉努马法纳公路，约7小时。晚上去村里由温泉供水的泳池。"
+  night: "拉努马法纳"
+- days: '3'
+  title: "拉努马法纳森林"
+  page: destinations/ranomafana
+  text: "跟向导在森林里走一圈：狐猴（包括竹狐猴）、青蛙和兰花。晚上打着手电夜游。"
+  night: "拉努马法纳"
+- days: '4'
+  title: "菲亚纳兰楚阿和萨汉巴维茶园"
+  page: destinations/fianarantsoa
+  text: "约65公里、2小时到菲亚纳兰楚阿。绕道约二十公里去萨汉巴维，看茶山和茶厂。晚上逛上城。"
+  night: "菲亚纳兰楚阿"
+- days: '5'
+  title: "坐火车去马纳卡拉"
+  page: preparer/train-fce
+  text: "原则上周二和周六发车，请在当地确认。到站时，小贩会在车窗外卖水果和炸糕。如果火车不开，就坐车走公路去马纳卡拉。"
+  night: "马纳卡拉"
+- days: '6'
+  title: "潘加拉内斯运河"
+  page: destinations/manakara
+  text: "坐独木舟游运河，两岸是渔村和水边的森林。海边适合散步，不适合游泳：浪很大。"
+  night: "马纳卡拉"
+- days: '7'
+  title: "返回菲亚纳兰楚阿"
+  page: destinations/fianarantsoa
+  text: "走公路，经12号和25号国道，需要好几个小时。"
+  night: "菲亚纳兰楚阿"
+- days: '8'
+  title: "从菲亚纳兰楚阿到安齐拉贝"
+  page: destinations/antsirabe
+  text: "约5到6小时，途中在安布西特拉停留。"
+  night: "安齐拉贝"
+- days: '9'
+  title: "返回塔那那利佛"
+  page: destinations/antananarivo
+  text: "约4小时车程。"
+tips:
+- kind: bonplan
+  text: "上车时带好水、零食和头灯：火车常常天黑后才到。"
+- kind: avoid
+  text: "在坐火车的第二天安排航班或订好的行程，却没有公路备用方案。故障和延误很常见。"
+related:
+- preparer/train-fce
+- destinations/manakara
+- destinations/ranomafana
+- destinations/fianarantsoa

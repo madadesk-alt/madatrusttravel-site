@@ -1,0 +1,46 @@
+template: itinerary
+name: "アンダシベとインドリ 3日間"
+title: "アンダシベ3日間：インドリ、マンタディア、夜の散策"
+description: "タナ発の3日間の短いコース。アナラマザオトラ保護区のインドリ、マンタディア国立公園、夜の散策を楽しみます。"
+kicker: "モデルコース · 3日間"
+photo: destinations/andasibe
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "数日しかないなら、アンダシベがいちばん手軽です。森はタナから約150km。アナラマザオトラのインドリの家族は人に慣れています。2泊あれば、保護区を歩き、奥のマンタディアまで足を延ばし、夜の散策にも一度出られます。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "3日間（アンダシベ2泊）"
+- label: "ベストシーズン"
+  value: "通年。9〜11月は雨が少なめ"
+- label: "ペース"
+  value: "ゆったり。1回の散策は2〜3時間"
+- label: "交通"
+  value: "RN2経由、運転手付きの車"
+days:
+- days: '1'
+  title: "タナからアンダシベへ、初めての夜の散策"
+  page: destinations/andasibe
+  text: "朝、RN2を東へ出発。タナを出るまでの渋滞次第で3時間半〜4時間かかります。ロッジに着いたら、地元ガイドと森の縁を夜の散策。カメレオン、カエル、夜行性の小さなキツネザルに出会えます。公園の中での夜の散策は禁止です。"
+  night: "アンダシベ"
+- days: '2'
+  title: "アナラマザオトラのインドリ"
+  page: destinations/andasibe
+  text: "朝早く保護区へ。インドリはおもに朝に鳴き、その声は遠くまで響きます。ガイドの同行は必須です。午後は自由時間、または近くの村を訪ねます。"
+  night: "アンダシベ"
+- days: '3'
+  title: "マンタディア、そしてタナへ"
+  page: destinations/andasibe
+  text: "午前は北にあるマンタディア国立公園へ。アナラマザオトラより野性的で、訪れる人も少なめです。午後にタナへ戻ります。"
+tips:
+- kind: bonplan
+  text: "2日間とも同じガイドを頼みましょう。すでに見たものを把握して、別の場所へ案内してくれます。"
+- kind: avoid
+  text: "夕方遅くにタナへ戻ること。街の入口の渋滞で、移動時間が倍になることがあります。"
+related:
+- destinations/andasibe
+- nature/indri
+- nature/lemuriens

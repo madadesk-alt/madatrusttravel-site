@@ -1,0 +1,72 @@
+template: itinerary
+name: "バニラ海岸とマロジェジ 8日間"
+title: "サンババとマロジェジ8日間：バニラとシルキーシファカ"
+description: "SAVA地方の8日間。サンババとアンタラハのバニラ工房、ソアヴォアニオのココヤシ林、マロジェジのキャンプで3泊。"
+kicker: "モデルコース · 8日間"
+photo: destinations/marojejy
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "北東部のSAVA地方は、世界のバニラの大半を生産しています。ここでは、手で受粉させ、日に干し、1本ずつ選別する工程を見られます。サンババから1時間のところに、標高2,132mまでそびえるマロジェジ山塊があります。キャンプへは歩いて向かい、そこにシルキーシファカがすんでいます。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "8日間（7泊）"
+- label: "ベストシーズン"
+  value: "マロジェジは8月〜11月中旬"
+- label: "ペース"
+  value: "公園内はハード、それ以外はゆったり"
+- label: "交通"
+  value: "サンババまで飛行機、車、その後は徒歩"
+days:
+- days: '1'
+  title: "サンババへ"
+  page: destinations/sambava
+  text: "タナから国内線で。北部のほかの町を経由することもあります。到着後、町を少し歩きます。"
+  night: "サンババ"
+- days: '2'
+  title: "バニラとソアヴォアニオ"
+  page: destinations/sambava
+  text: "農園とバニラの加工工房を見学。受粉、乾燥、選別の工程を見ます。午後は世界有数の広さを誇るソアヴォアニオのココヤシ林へ。"
+  night: "サンババ"
+- days: '3'
+  title: "マンテラ・キャンプへ"
+  page: destinations/marojejy
+  text: "舗装道路を約65km走り、マナンテニナの公園事務所へ。入園券、ガイド、ポーターはここで現金で手配します。そこから4〜5時間歩いてマンテラ・キャンプへ。"
+  night: "マンテラ・キャンプ"
+- days: '4'
+  title: "マロジェジア・キャンプ"
+  page: destinations/marojejy
+  text: "峰々を望むマロジェジア・キャンプへ登ります。シルキーシファカに出会えるいちばんの場所です。"
+  night: "マロジェジア・キャンプ"
+- days: '5'
+  title: "下山"
+  page: destinations/marojejy
+  text: "朝に最後の散策をして、マナンテニナまで下り、車でサンババへ。"
+  night: "サンババ"
+- days: '6'
+  title: "アンタラハへ"
+  page: destinations/antalaha
+  text: "南へ約80km。湾に面した商人たちの大きな屋敷、そしてダウ船の浮かぶ港を訪ねます。"
+  night: "アンタラハ"
+- days: '7'
+  title: "アンタラハの工房"
+  page: destinations/antalaha
+  text: "ガイドとバニラ工房を見学し、そのあとは自由時間。夕方サンババへ戻ります。"
+  night: "サンババ"
+- days: '8'
+  title: "帰りの便"
+  page: destinations/sambava
+  text: "タナへ飛びます。"
+tips:
+- kind: bonplan
+  text: "バニラは見学した加工業者から買いましょう。品質を確かめられ、お金も地元に残ります。"
+- kind: avoid
+  text: "現金を持たずにマロジェジへ向かうこと。公園事務所ではカードが使えません。"
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/antalaha
+- preparer/vanille

@@ -1,0 +1,57 @@
+template: itinerary
+name: "中部高原6日游"
+title: "中部高原6日游：安齐拉贝、贝塔福、扎菲马尼里地区"
+description: "中部高原六天：安齐拉贝和特里特里瓦湖、贝塔福梯田、安布西特拉，以及在扎菲马尼里村庄徒步两天。"
+kicker: "行程 · 6天"
+photo: destinations/ambositra
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "中部高原往往在南下途中一天就穿过去了。这条路线放慢脚步，看看安齐拉贝的火山口湖、贝塔福的梯田和安布西特拉的镶嵌工坊，然后用两天走进扎菲马尼里的村庄。那里的雕花木屋不用一根钉子。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "6天5晚"
+- label: "最佳时间"
+  value: "4月至11月"
+- label: "节奏"
+  value: "中等，含两天徒步"
+- label: "交通"
+  value: "包车带司机，之后步行"
+days:
+- days: '1'
+  title: "从塔那那利佛到安齐拉贝"
+  page: destinations/antsirabe
+  text: "沿7号国道约170公里，4小时左右。傍晚坐人力车逛城：火车站、市场、温泉浴场。"
+  night: "安齐拉贝"
+- days: '2'
+  title: "特里特里瓦湖和贝塔福"
+  page: destinations/betafo
+  text: "上午去15公里外的特里特里瓦湖，有小路沿火山口边缘绕湖一圈。湖是禁忌之地，不能下水。下午沿34号国道去22公里外的贝塔福，看梯田，再步行去安塔福福瀑布。"
+  night: "安齐拉贝"
+- days: '3'
+  title: "工坊，然后安布西特拉"
+  page: destinations/ambositra
+  text: "在安齐拉贝的工坊停一下：瘤牛角制品、回收金属做的微缩模型。开车2小时到安布西特拉，参观镶嵌工坊。"
+  night: "安布西特拉"
+- days: '4-5'
+  title: "扎菲马尼里村庄徒步"
+  page: preparer/trek-zafimaniry
+  text: "走土路到安托埃特拉，这是唯一能开车到达的扎菲马尼里村子。从这里跟向导步行两天，去山脊上的村庄，其中伊法西纳约两小时路程。住在村民家里，条件简单。"
+  night: "扎菲马尼里村庄"
+- days: '6'
+  title: "返回塔那那利佛"
+  page: destinations/antananarivo
+  text: "步行回到安托埃特拉，再长途开车回塔那那利佛。要整整一天。"
+tips:
+- kind: bonplan
+  text: "徒步请安托埃特拉本地的向导：他会和村民沟通、安排住宿，并避开不欢迎游客的村子。"
+- kind: avoid
+  text: "在村里发糖果或笔。想帮忙的话，请通过学校或向导。"
+related:
+- destinations/antsirabe
+- destinations/ambositra
+- preparer/trek-zafimaniry
+- destinations/lac-tritriva

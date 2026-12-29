@@ -1,0 +1,77 @@
+template: itinerary
+name: "ハネムーン 12日間"
+title: "ハネムーン12日間：アンダシベ、アンジャジャヴィ、ノシベ"
+description: "ハネムーンのための12日間。アンダシベのインドリの森、アンジャジャヴィの私設保護区、そしてノシベ、ノシ・タニケリ、ノシ・イランジャ。"
+kicker: "モデルコース · 12日間"
+photo: destinations/anjajavy
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "ハネムーンなら、車での移動時間はできるだけ短くしたいもの。このコースで車を使うのは、インドリに会いに行くアンダシベだけです。そのあとは飛行機で移動します。北西海岸にあり、プライベート機でしか行けないアンジャジャヴィ保護区、そしてノシベと周辺の島々へ。プライベート機を使うぶん、予算は高めです。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "12日間（11泊）"
+- label: "ベストシーズン"
+  value: "4〜11月"
+- label: "ペース"
+  value: "ゆったり"
+- label: "交通"
+  value: "アンダシベまで車、プライベート機と定期便、船"
+days:
+- days: '1'
+  title: "タナ到着"
+  page: destinations/antananarivo
+  text: "空港でお出迎え。長旅の疲れを取るため、タナで1泊します。"
+  night: "タナ"
+- days: '2-3'
+  title: "アンダシベとインドリ"
+  page: destinations/andasibe
+  text: "車で3時間半〜4時間。インドリが鳴く朝にアナラマザオトラ保護区へ。森の縁で夜の散策、翌朝はより野性的なマンタディアへ。"
+  night: "アンダシベ"
+- days: '4'
+  title: "タナへ戻る"
+  page: destinations/antananarivo
+  text: "日中に車でタナへ戻ります。"
+  night: "タナ"
+- days: '5-7'
+  title: "アンジャジャヴィ保護区"
+  page: destinations/anjajavy
+  text: "プライベート機で約1時間半、さらに車で30分。乾燥林、ツィンギ、洞窟のあいだで3泊します。船でモランバ湾へ出て、バオバブを冠した石灰岩の小島を巡ります。"
+  night: "アンジャジャヴィ"
+- days: '8'
+  title: "ノシベへ"
+  page: destinations/nosy-be
+  text: "プライベート機で約1時間。夕方はパソ山から夕日を眺めます。"
+  night: "ノシベ"
+- days: '9'
+  title: "ノシ・タニケリとノシ・コンバ"
+  page: destinations/nosy-tanikely
+  text: "タニケリでウミガメとシュノーケリング。そのあとノシ・コンバでキツネザルと刺繍を見ます。"
+  night: "ノシベ"
+- days: '10'
+  title: "ノシ・イランジャ"
+  page: destinations/nosy-iranja
+  text: "干潮時に2つの小島をつなぐ砂州を歩きます。干潮がお昼ごろになる日を選びましょう。"
+  night: "ノシベ"
+- days: '11'
+  title: "自由行動の日"
+  page: destinations/nosy-be
+  text: "ビーチ、マッサージ、ダイビングなど。"
+  night: "ノシベ"
+- days: '12'
+  title: "出発"
+  page: destinations/nosy-be
+  text: "ノシベには国際空港があります。便によって、直接またはタナ経由で帰国します。"
+tips:
+- kind: bonplan
+  text: "旅行会社とホテルに、ハネムーンだと伝えておきましょう。ささやかなサプライズを用意してくれるところが多く、部屋の位置がよくなることもあります。"
+- kind: avoid
+  text: "このコースにRN7やツィンギを加えること。12日間で回れるのは2〜3地域まで。それ以上は詰め込みすぎです。"
+related:
+- destinations/anjajavy
+- destinations/nosy-be
+- destinations/andasibe
+- preparer/voyage-de-noces

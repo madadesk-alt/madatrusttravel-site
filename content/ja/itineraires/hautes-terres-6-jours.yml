@@ -1,0 +1,57 @@
+template: itinerary
+name: "中央高地 6日間"
+title: "中央高地6日間：アンツィラベ、ベタフ、ザフィマニリの里"
+description: "中央高地の6日間。アンツィラベとトリトリヴァ湖、ベタフの棚田、アンブシトラ、ザフィマニリの村を歩く2日間のトレッキング。"
+kicker: "モデルコース · 6日間"
+photo: destinations/ambositra
+breadcrumb:
+- name: "マダガスカル"
+  page: index
+- name: "モデルコース"
+  page: itineraires
+intro: "中央高地は、南へ向かう途中に1日で通り過ぎてしまうことが多い地域です。このコースでは、じっくり立ち止まります。アンツィラベの火口湖、ベタフの棚田、アンブシトラの寄木細工の工房を見たあと、2日かけてザフィマニリの村々を歩きます。彫刻をほどこした木の家は、釘を使わずに組まれています。"
+"quote_title": "このコースを最適な価格で"
+facts:
+- label: "日数"
+  value: "6日間（5泊）"
+- label: "ベストシーズン"
+  value: "4〜11月"
+- label: "ペース"
+  value: "ふつう。歩く日が2日あります"
+- label: "交通"
+  value: "運転手付きの車、その後は徒歩"
+days:
+- days: '1'
+  title: "タナからアンツィラベへ"
+  page: destinations/antsirabe
+  text: "RN7で約170km、4時間ほど。夕方はプスプスで町をひと回り。駅、市場、温泉施設を巡ります。"
+  night: "アンツィラベ"
+- days: '2'
+  title: "トリトリヴァ湖とベタフ"
+  page: destinations/betafo
+  text: "午前は15km先のトリトリヴァ湖へ。火口の縁を一周する道があります。湖はファディ（禁忌）なので泳ぐことはできません。午後はRN34で22kmのベタフへ。棚田と、歩いて行くアンタフフの滝を見ます。"
+  night: "アンツィラベ"
+- days: '3'
+  title: "工房を見てアンブシトラへ"
+  page: destinations/ambositra
+  text: "アンツィラベの工房に立ち寄ります。コブウシの角の細工や、リサイクル金属のミニチュアがあります。2時間でアンブシトラへ行き、寄木細工の工房を見学します。"
+  night: "アンブシトラ"
+- days: '4-5'
+  title: "ザフィマニリの村をトレッキング"
+  page: preparer/trek-zafimaniry
+  text: "未舗装路でアントエトラへ。車で行ける唯一のザフィマニリの村です。そこからガイドと2日間歩き、尾根の上の村々を訪ねます。約2時間のイファシナもそのひとつ。泊まるのは村の家で、設備は簡素です。"
+  night: "ザフィマニリの村"
+- days: '6'
+  title: "タナへ戻る"
+  page: destinations/antananarivo
+  text: "歩いてアントエトラへ戻り、長い道のりでタナへ。まる1日かかります。"
+tips:
+- kind: bonplan
+  text: "トレッキングにはアントエトラのガイドを頼みましょう。村の家族と話をつけて宿を手配し、訪問を望まない村は避けてくれます。"
+- kind: avoid
+  text: "村でお菓子やペンを配ること。手助けしたいなら、学校かガイドを通してください。"
+related:
+- destinations/antsirabe
+- destinations/ambositra
+- preparer/trek-zafimaniry
+- destinations/lac-tritriva

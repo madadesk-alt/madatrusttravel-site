@@ -1,0 +1,77 @@
+template: itinerary
+name: "安德林吉特拉徒步9日游"
+title: "安德林吉特拉9日游：察拉诺罗和博比峰"
+description: "沿7号国道南下到安德林吉特拉山地的九天：察拉诺罗山谷、卡兰博尼环线，再用两天登上博比峰。"
+kicker: "行程 · 9天"
+photo: destinations/andringitra
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "安德林吉特拉是安巴拉瓦以南的大片花岗岩山地。来这里就是为了走路：先是察拉诺罗山谷，脚下是一面约800米高的岩壁；然后是海拔2658米的博比峰，岛上能徒步登顶的最高峰。这条路线不赶路地沿7号国道南下，留出五天给山。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "9天8晚"
+- label: "最佳时间"
+  value: "4月至11月，旱季"
+- label: "节奏"
+  value: "强度较大，连续几天徒步"
+- label: "交通"
+  value: "包车带司机，土路换四驱，之后步行"
+days:
+- days: '1'
+  title: "从塔那那利佛到安齐拉贝"
+  page: destinations/antsirabe
+  text: "沿7号国道约4小时。晚上在城里自由活动。"
+  night: "安齐拉贝"
+- days: '2'
+  title: "从安齐拉贝到菲亚纳兰楚阿"
+  page: destinations/fianarantsoa
+  text: "约240公里，5到6小时，途中在安布西特拉停留，看镶嵌工坊。晚上逛菲亚纳兰楚阿上城。"
+  night: "菲亚纳兰楚阿"
+- days: '3'
+  title: "安巴拉瓦、安贾，然后察拉诺罗"
+  page: destinations/ambalavao
+  text: "安巴拉瓦在56公里外。参观安泰莫罗手工纸作坊，再去南边13公里的安贾保护区看环尾狐猴。下午坐四驱走土路进察拉诺罗山谷。"
+  night: "察拉诺罗山谷"
+- days: '4'
+  title: "经卡兰博尼绕山一圈"
+  page: destinations/tsaranoro
+  text: "用一天绕山地走一圈，途中有一段视野开阔的山脊。傍晚去旅舍附近的环尾狐猴林。"
+  night: "察拉诺罗山谷"
+- days: '5'
+  title: "前往纳莫利和营地"
+  page: destinations/andringitra
+  text: "坐四驱到纳莫利入口，再跟向导和挑夫步行到营地。路上经过里安达希和里安巴维圣瀑：请遵守向导告诉你的禁忌。"
+  night: "公园内营地"
+- days: '6'
+  title: "博比峰"
+  page: destinations/andringitra
+  text: "天亮前出发，争取早点到达山顶。当天下山。"
+  night: "营地或纳莫利"
+- days: '7'
+  title: "返回菲亚纳兰楚阿"
+  page: destinations/fianarantsoa
+  text: "走土路到安巴拉瓦，再沿7号国道到菲亚纳兰楚阿。如果正赶上瘤牛集市（通常是周三上午），可以在安巴拉瓦停一下。"
+  night: "菲亚纳兰楚阿"
+- days: '8'
+  title: "从菲亚纳兰楚阿到安齐拉贝"
+  page: destinations/antsirabe
+  text: "和去程同一条路，5到6小时。"
+  night: "安齐拉贝"
+- days: '9'
+  title: "返回塔那那利佛"
+  page: destinations/antananarivo
+  text: "开车约4小时到塔那那利佛。"
+tips:
+- kind: bonplan
+  text: "即使在旱季，营地的夜晚也很冷。一个保暖睡袋和登顶时多穿的一层衣服，效果完全不同。"
+- kind: avoid
+  text: "把国际航班订在返回的第二天。请在塔那那利佛留出一天余地。"
+related:
+- destinations/andringitra
+- destinations/tsaranoro
+- destinations/ambalavao
+- destinations/fianarantsoa

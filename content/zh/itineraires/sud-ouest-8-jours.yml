@@ -1,0 +1,72 @@
+template: itinerary
+name: "西南部8日游"
+title: "西南部8日游：伊法蒂、阿纳考、齐马南佩索察"
+description: "从图莱亚尔出发的八天：雷尼亚拉的猴面包树和伊法蒂泻湖，再到阿纳考、诺西韦和齐马南佩索察盐湖。"
+kicker: "行程 · 8天"
+photo: destinations/anakao
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "行程路线"
+  page: itineraires
+intro: "西南部常常只是7号国道的终点，在海边住两晚就走。这条路线把它作为旅行的重心，坐飞机直达图莱亚尔。这里有多刺森林和古老的猴面包树，有驾着帆独木舟出海的维佐渔民，还有一座公园，乳白色的盐湖吸引着火烈鸟。"
+"quote_title": "以最优价格预订此行程"
+facts:
+- label: "天数"
+  value: "8天7晚"
+- label: "最佳时间"
+  value: "4月至11月；全年气候干燥"
+- label: "节奏"
+  value: "轻松，其中一天坐四驱"
+- label: "交通"
+  value: "飞到图莱亚尔，汽车、船和四驱"
+days:
+- days: '1'
+  title: "飞往图莱亚尔，前往伊法蒂"
+  page: destinations/tulear-ifaty
+  text: "从塔那那利佛起飞。伊法蒂在北边27公里，沥青路半小时。"
+  night: "伊法蒂"
+- days: '2'
+  title: "雷尼亚拉保护区"
+  page: destinations/tulear-ifaty
+  text: "清早去雷尼亚拉多刺森林，看非常古老的猴面包树，有约一小时的环线，也有更长的路线。下午去海滩。"
+  night: "伊法蒂"
+- days: '3'
+  title: "乘独木舟游泻湖"
+  page: destinations/tulear-ifaty
+  text: "跟维佐渔民坐独木舟出海，然后在离海滩不远的珊瑚礁浮潜。"
+  night: "伊法蒂"
+- days: '4'
+  title: "坐船去阿纳考"
+  page: destinations/anakao
+  text: "返回图莱亚尔，视海况坐约一小时的船。酒店会安排接送。"
+  night: "阿纳考"
+- days: '5'
+  title: "诺西韦和鹲鸟"
+  page: destinations/anakao
+  text: "短程渡海到平坦的小岛诺西韦，岛上有鹲鸟群和珊瑚礁。傍晚，独木舟陆续回到村子。"
+  night: "阿纳考"
+- days: '6'
+  title: "齐马南佩索察盐湖"
+  page: destinations/tsimanampetsotsa
+  text: "坐四驱走约两小时土路到埃福埃采入口。在观景点眺望15公里长的盐湖，看火烈鸟、多刺森林，还有一棵被称为“老祖母”的古老猴面包树。"
+  night: "阿纳考"
+- days: '7'
+  title: "诺西萨特拉纳"
+  page: destinations/nosy-satrana
+  text: "在村子南边的诺西萨特拉纳半岛度过轻松的一天，浮潜。"
+  night: "阿纳考"
+- days: '8'
+  title: "返回图莱亚尔并乘机"
+  page: destinations/tulear-ifaty
+  text: "趁上午海面平静坐船，然后飞回塔那那利佛。"
+tips:
+- kind: bonplan
+  text: "去阿纳考的船请安排在上午：下午常常起浪。"
+- kind: avoid
+  text: "在海滩上买贝壳或珊瑚。这种买卖会破坏渔民赖以为生的珊瑚礁。"
+related:
+- destinations/tulear-ifaty
+- destinations/anakao
+- destinations/tsimanampetsotsa
+- destinations/nosy-satrana

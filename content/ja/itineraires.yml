@@ -1,12 +1,12 @@
 template: itineraries
 name: モデルコース
 title: マダガスカル旅行モデルコース：2〜21日 | MadaTrust
-description: マダガスカルを巡る13の日程別モデルコース（2〜21日）：RN7、西部、北部、南部、ツィリビヒナ川下り、マカイ探検、東海岸、アンタナナリボ、島を一周する大周遊。
+description: マダガスカルを巡る23の日程別モデルコース（2〜21日）：RN7、西部、北部、南部、ツィリビヒナ川下り、マカイ探検、東海岸、アンタナナリボ、島を一周する大周遊。
 kicker: 旅の計画
 breadcrumb:
 - name: マダガスカル
   page: index
-intro: マダガスカルは広く、道路の移動には時間がかかります。国中を駆け回るより、1〜2つの地域に絞るのがおすすめです。下の13のコースは、短いものから充実したものまで並んでいます。どれも見積もり依頼のたたき台になり、旅行会社が日程、予算、ペースに合わせて調整します。
+intro: マダガスカルは広く、道路の移動には時間がかかります。国中を駆け回るより、1〜2つの地域に絞るのがおすすめです。下の23のコースは、短いものから充実したものまで並んでいます。どれも見積もり依頼のたたき台になり、旅行会社が日程、予算、ペースに合わせて調整します。
 items:
 - name: "アンタナナリボ2日間"
   page: itineraires/tana-2-jours
@@ -14,18 +14,90 @@ items:
   photo: destinations/antananarivo
   route: "旧市街 · アナラケリ · アンブヒマンガ · レムールズ・パーク"
   text: "ロヴァ、旧市街、市場、そして王の丘アンブヒマンガ。"
+- name: "アンダシベとインドリ 3日間"
+  page: itineraires/andasibe-3-jours
+  length: "3日間"
+  photo: destinations/andasibe
+  route: "タナ · アンダシベ · アナラマザオトラ · マンタディア"
+  text: "インドリの声を聞くいちばんの近道。タナから4時間の森で2泊します。"
+- name: "タナ近郊 4日間"
+  page: itineraires/autour-de-tana-4-jours
+  length: "4日間"
+  photo: destinations/ambohimanga
+  route: "アンブヒマンガ · アンジョゾロベ · アナラヴリ · アンペフィ"
+  text: "王の丘、熱帯雨林、火山湖。どこもタナから3時間以内です。"
+- name: "サント・マリー島とナット島 6日間"
+  page: itineraires/sainte-marie-6-jours
+  length: "6日間"
+  photo: destinations/sainte-marie
+  route: "アンブディフタトラ · クジラ · アンブディアタファナ · ナット島"
+  text: "サント・マリー島の北と南を巡り、最後にナット島で2泊。"
+- name: "フォール・ドーファンとベレンティ 6日間"
+  page: itineraires/fort-dauphin-6-jours
+  length: "6日間"
+  photo: destinations/fort-dauphin
+  route: "ナハンプアナ · ロカロ · ベレンティ · アンドハヘラ"
+  text: "フォール・ドーファン周辺のビーチ、熱帯雨林、トゲの森。ベレンティで2泊。"
+- name: "中央高地 6日間"
+  page: itineraires/hautes-terres-6-jours
+  length: "6日間"
+  photo: destinations/ambositra
+  route: "タナ · アンツィラベ · ベタフ · アンブシトラ · アントエトラ · イファシナ"
+  text: "棚田、火口湖、そしてザフィマニリの木彫りの村を歩く2日間。"
 - name: キツネザルとバオバブ
   page: itineraires/7-jours
   length: 7日間
   photo: destinations/andasibe
   route: タナ・アンダシベ・ムルンダヴァ・キリンディ
   text: はじめの一歩に。インドリの森、そして西部とバオバブ並木。
+- name: "ノシ・ベと周辺の島々 7日間"
+  page: itineraires/nosy-be-7-jours
+  length: "7日間"
+  photo: destinations/nosy-be
+  route: "パソ山 · ロコベ · コンバ · タニケリ · イランジャ · サカティア"
+  text: "西海岸に腰を落ち着け、毎日ひとつの島か森を訪ねる1週間。"
+- name: "マハジャンガと北西部 7日間"
+  page: itineraires/mahajanga-7-jours
+  length: "7日間"
+  photo: destinations/mahajanga
+  route: "マハジャンガ · シルク・ルージュ · カツェピ · アンジュイベ · アンカラファンツィカ"
+  text: "暑い海辺の町、赤い岩の円形劇場シルク・ルージュ、洞窟、ワニのいる乾燥林。"
 - name: "南部8日間"
   page: itineraires/grand-sud-8-jours
   length: "8日間"
   photo: destinations/berenty
   route: "タナ · フォール・ドーファン · ロカロ · ベレンティ · サント・リュス"
   text: "飛行機でフォール・ドーファンへ。ベレンティのシファカ、そしてサント・リュスの海岸林。"
+- name: "南西部 8日間"
+  page: itineraires/sud-ouest-8-jours
+  length: "8日間"
+  photo: destinations/anakao
+  route: "トゥリアラ · イファティ · アナカオ · ノシ・ヴェ · ツィマナンペツォツァ"
+  text: "トゲの森、ヴェズの漁村、フラミンゴの集まる塩湖。毎日、海がそばにあります。"
+- name: "バニラ海岸とマロジェジ 8日間"
+  page: itineraires/sava-vanille-8-jours
+  length: "8日間"
+  photo: destinations/marojejy
+  route: "サンババ · ソアヴォアニオ · マロジェジ · アンタラハ"
+  text: "バニラの工房を見たあと、シルキーシファカのすむ山を3泊かけて歩きます。"
+- name: "アンドリンギトラ・トレッキング 9日間"
+  page: itineraires/andringitra-9-jours
+  length: "9日間"
+  photo: destinations/andringitra
+  route: "タナ · アンツィラベ · フィアナランツォア · アンバラバオ · ツァラノロ · ボビー峰"
+  text: "歩く人のための南部。花崗岩の岩壁、キャンプ泊、日の出の頂上。"
+- name: "マソアラとアントンジル湾 9日間"
+  page: itineraires/masoala-9-jours
+  length: "9日間"
+  photo: destinations/masoala
+  route: "マロアンツェトラ · ファランカライナ · ノシ・マンガベ · マソアラ"
+  text: "飛行機と船でしか行けない、北東部の大きな熱帯雨林。"
+- name: "ラノマファナとFCE鉄道 9日間"
+  page: itineraires/train-fce-9-jours
+  length: "9日間"
+  photo: destinations/manakara
+  route: "タナ · アンツィラベ · ラノマファナ · フィアナランツォア · マナカラ"
+  text: "熱帯雨林、れんが造りの旧市街、そして48のトンネルを抜けて海へ向かう列車の1日。"
 - name: 国道7号線でイサロへ
   page: itineraires/10-jours
   length: 10日間
@@ -56,6 +128,12 @@ items:
   photo: destinations/isalo
   route: タナ · アンツィラベ · マライバンディ · マカイ · アンツィラベ · タナ
   text: マカイの峡谷で5日間のトレッキングと野営。
+- name: "ハネムーン 12日間"
+  page: itineraires/voyage-de-noces-12-jours
+  length: "12日間"
+  photo: destinations/anjajavy
+  route: "タナ · アンダシベ · アンジャジャヴィ · ノシベ · ノシ・イランジャ"
+  text: "車の移動は少なく、海はたっぷり。キツネザルの森、人里離れた保護区、そして島々。"
 - name: ワイルドな西部とノシベ
   page: itineraires/15-jours
   length: 15日間
@@ -68,21 +146,3 @@ items:
   photo: destinations/morondava
   route: アンダシベ · RN7 · イサル · イファティ · ムルンダバ · ツィンギ · ノシ・ベ
   text: 3週間で熱帯雨林、南部、西部、島々を巡ります。
-- name: "ノシ・ベと周辺の島々 7日間"
-  page: itineraires/nosy-be-7-jours
-  length: "7日間"
-  photo: destinations/nosy-be
-  route: "パソ山 · ロコベ · コンバ · タニケリ · イランジャ · サカティア"
-  text: "西海岸に腰を落ち着け、毎日ひとつの島か森を訪ねる1週間。"
-- name: "サント・マリー島とナット島 6日間"
-  page: itineraires/sainte-marie-6-jours
-  length: "6日間"
-  photo: destinations/sainte-marie
-  route: "アンブディフタトラ · クジラ · アンブディアタファナ · ナット島"
-  text: "サント・マリー島の北と南を巡り、最後にナット島で2泊。"
-- name: "フォール・ドーファンとベレンティ 6日間"
-  page: itineraires/fort-dauphin-6-jours
-  length: "6日間"
-  photo: destinations/fort-dauphin
-  route: "ナハンプアナ · ロカロ · ベレンティ · アンドハヘラ"
-  text: "フォール・ドーファン周辺のビーチ、熱帯雨林、トゲの森。ベレンティで2泊。"
