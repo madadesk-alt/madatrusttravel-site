@@ -1,0 +1,46 @@
+template: itinerary
+name: "Andasibe y los indris en 3 días"
+title: "Andasibe en 3 días: indris, Mantadia y paseo nocturno"
+description: "Un itinerario corto de 3 días desde Tana: la reserva de Analamazaotra y sus indris, el parque de Mantadia y un paseo nocturno."
+kicker: "Itinerario · 3 días"
+photo: destinations/andasibe
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerarios"
+  page: itineraires
+intro: "Si solo tienes unos días, Andasibe es la opción más sencilla. El bosque está a unos 150 km de Tana, y las familias de indris de Analamazaotra están acostumbradas a los visitantes. Dos noches bastan para ver la reserva, llegar más lejos hasta Mantadia y salir una vez de noche."
+"quote_title": "Este itinerario al mejor precio"
+facts:
+- label: "Duración"
+  value: "3 días, 2 noches en Andasibe"
+- label: "Mejor época"
+  value: "Todo el año, menos lluvia de septiembre a noviembre"
+- label: "Ritmo"
+  value: "Tranquilo, dos o tres horas de caminata por salida"
+- label: "Transporte"
+  value: "Coche con conductor por la RN2"
+days:
+- days: '1'
+  title: "De Tana a Andasibe, primer paseo nocturno"
+  page: destinations/andasibe
+  text: "Salida por la mañana por la RN2, hacia el este. Calcula de 3 h 30 a 4 horas según el tráfico a la salida de Tana. Llegada al lodge y paseo nocturno con un guía local en el borde del bosque: camaleones, ranas y pequeños lémures nocturnos. Los paseos nocturnos están prohibidos dentro del parque."
+  night: "Andasibe"
+- days: '2'
+  title: "Los indris de Analamazaotra"
+  page: destinations/andasibe
+  text: "Entra temprano en la reserva: los indris cantan sobre todo por la mañana, y su grito se oye de lejos. El guía es obligatorio. Por la tarde, tiempo libre o visita a un pueblo cercano."
+  night: "Andasibe"
+- days: '3'
+  title: "Mantadia y regreso a Tana"
+  page: destinations/andasibe
+  text: "Mañana en el parque de Mantadia, más al norte, más salvaje y menos visitado que Analamazaotra. Regreso a Tana por la tarde."
+tips:
+- kind: bonplan
+  text: "Reserva el mismo guía para los dos días: sabrá lo que ya has visto y te llevará a otro sitio."
+- kind: avoid
+  text: "Volver a Tana al final de la tarde: el tráfico a la entrada de la ciudad puede duplicar el trayecto."
+related:
+- destinations/andasibe
+- nature/indri
+- nature/lemuriens

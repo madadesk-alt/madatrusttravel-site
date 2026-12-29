@@ -1,0 +1,72 @@
+template: itinerary
+name: "La costa della vaniglia e Marojejy in 8 giorni"
+title: "Sambava e Marojejy in 8 giorni: vaniglia e sifaka setoso"
+description: "Otto giorni nella regione SAVA: i laboratori di vaniglia di Sambava e Antalaha, il palmeto di Soavoanio e tre notti nei campi di Marojejy."
+kicker: "Itinerario · 8 giorni"
+photo: destinations/marojejy
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerari"
+  page: itineraires
+intro: "La SAVA, a nord-est, produce la maggior parte della vaniglia del mondo. Qui si vede come viene impollinata a mano, essiccata al sole e selezionata baccello per baccello. A un'ora da Sambava, il massiccio del Marojejy sale fino a 2 132 m. I suoi campi si raggiungono a piedi, ed è qui che vive il sifaka setoso."
+"quote_title": "Questo itinerario al miglior prezzo"
+facts:
+- label: "Durata"
+  value: "8 giorni, 7 notti"
+- label: "Periodo migliore"
+  value: "Da agosto a metà novembre per Marojejy"
+- label: "Ritmo"
+  value: "Impegnativo nel parco, tranquillo altrove"
+- label: "Trasporti"
+  value: "Volo per Sambava, auto, poi a piedi"
+days:
+- days: '1'
+  title: "Volo per Sambava"
+  page: destinations/sambava
+  text: "Volo interno da Tana, a volte con scalo in altre città del Nord. Sistemazione e prima passeggiata in città."
+  night: "Sambava"
+- days: '2'
+  title: "La vaniglia e Soavoanio"
+  page: destinations/sambava
+  text: "Visita di una piantagione e di un laboratorio di lavorazione: impollinazione, essiccazione, selezione. Nel pomeriggio, il palmeto di Soavoanio, uno dei più grandi al mondo."
+  night: "Sambava"
+- days: '3'
+  title: "Verso il campo Mantella"
+  page: destinations/marojejy
+  text: "Circa 65 km di strada asfaltata fino all'ufficio del parco a Manantenina. Biglietti, guide e portatori si prendono lì, in contanti. Poi da 4 a 5 ore di cammino fino al campo Mantella."
+  night: "Campo Mantella"
+- days: '4'
+  title: "Il campo Marojejia"
+  page: destinations/marojejy
+  text: "Salita al campo Marojejia, con vista sulle cime. È la zona migliore per il sifaka setoso."
+  night: "Campo Marojejia"
+- days: '5'
+  title: "Discesa"
+  page: destinations/marojejy
+  text: "Ultima uscita al mattino, poi discesa fino a Manantenina e strada per Sambava."
+  night: "Sambava"
+- days: '6'
+  title: "Strada per Antalaha"
+  page: destinations/antalaha
+  text: "Circa 80 km verso sud. Le grandi case dei commercianti di fronte alla baia, poi il porto e i suoi dhow."
+  night: "Antalaha"
+- days: '7'
+  title: "I laboratori di Antalaha"
+  page: destinations/antalaha
+  text: "Visita di un laboratorio di vaniglia con una guida, poi tempo libero. Rientro a Sambava in serata."
+  night: "Sambava"
+- days: '8'
+  title: "Volo di ritorno"
+  page: destinations/sambava
+  text: "Volo per Tana."
+tips:
+- kind: bonplan
+  text: "Comprate la vaniglia da un produttore che avete visitato: vedete la qualità e i soldi restano nella regione."
+- kind: avoid
+  text: "Partire per Marojejy senza contanti: l'ufficio del parco non accetta carte."
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/antalaha
+- preparer/vanille

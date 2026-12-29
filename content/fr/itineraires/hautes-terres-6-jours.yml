@@ -1,0 +1,57 @@
+template: itinerary
+name: "Les Hautes Terres en 6 jours"
+title: "Les Hautes Terres en 6 jours : Antsirabe, Betafo, pays zafimaniry"
+description: "Six jours sur les Hautes Terres : Antsirabe et le lac Tritriva, les rizières de Betafo, Ambositra et un trek de deux jours dans les villages zafimaniry."
+kicker: "Itinéraire · 6 jours"
+photo: destinations/ambositra
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinéraires"
+  page: itineraires
+intro: "Les Hautes Terres sont souvent traversées en une journée, sur la route du Sud. Cet itinéraire prend le temps de s'y arrêter. On y voit les lacs de cratère d'Antsirabe, les terrasses de Betafo, les ateliers de marqueterie d'Ambositra, puis on marche deux jours dans les villages zafimaniry, où les maisons de bois sculpté se montent sans clous."
+"quote_title": "Cet itinéraire au meilleur prix"
+facts:
+- label: "Durée"
+  value: "6 jours, 5 nuits"
+- label: "Meilleure période"
+  value: "Avril à novembre"
+- label: "Rythme"
+  value: "Modéré, avec deux jours de marche"
+- label: "Transports"
+  value: "Voiture avec chauffeur, puis à pied"
+days:
+- days: '1'
+  title: "De Tana à Antsirabe"
+  page: destinations/antsirabe
+  text: "Environ 170 km par la RN7, en 4 heures. En fin de journée, tour de la ville en pousse-pousse : la gare, le marché, les thermes."
+  night: "Antsirabe"
+- days: '2'
+  title: "Le lac Tritriva et Betafo"
+  page: destinations/betafo
+  text: "Le matin, le lac Tritriva, à 15 km : un sentier fait le tour par la crête, et la baignade est interdite, le lac est fady. L'après-midi, Betafo à 22 km par la RN34, ses rizières en terrasses et les chutes d'Antafofo, rejointes à pied."
+  night: "Antsirabe"
+- days: '3'
+  title: "Les ateliers, puis Ambositra"
+  page: destinations/ambositra
+  text: "Arrêt dans les ateliers d'Antsirabe : corne de zébu, miniatures en métal recyclé. Route vers Ambositra, à 2 heures, et visite des ateliers de marqueterie."
+  night: "Ambositra"
+- days: '4-5'
+  title: "Trek dans les villages zafimaniry"
+  page: preparer/trek-zafimaniry
+  text: "Piste jusqu'à Antoetra, le seul village zafimaniry accessible en voiture. De là, deux jours de marche avec un guide vers les villages des crêtes, dont Ifasina, à environ deux heures. Nuit chez l'habitant, dans des conditions simples."
+  night: "Village zafimaniry"
+- days: '6'
+  title: "Retour à Tana"
+  page: destinations/antananarivo
+  text: "Retour à Antoetra à pied, puis longue route vers Tana. Comptez la journée entière."
+tips:
+- kind: bonplan
+  text: "Pour le trek, prenez un guide d'Antoetra : il parle aux familles, arrange les nuits et vous évite les villages qui ne veulent pas de visiteurs."
+- kind: avoid
+  text: "Distribuer bonbons ou stylos dans les villages. Si vous voulez aider, passez par l'école ou le guide."
+related:
+- destinations/antsirabe
+- destinations/ambositra
+- preparer/trek-zafimaniry
+- destinations/lac-tritriva

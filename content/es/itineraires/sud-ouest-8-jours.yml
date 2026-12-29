@@ -1,0 +1,72 @@
+template: itinerary
+name: "El suroeste en 8 días"
+title: "El suroeste en 8 días: Ifaty, Anakao, Tsimanampetsotsa"
+description: "Ocho días desde Tuléar: los baobabs de Reniala y la laguna de Ifaty, luego Anakao, Nosy Ve y el lago salado de Tsimanampetsotsa."
+kicker: "Itinerario · 8 días"
+photo: destinations/anakao
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerarios"
+  page: itineraires
+intro: "El suroeste se visita a menudo al final de la RN7, con dos noches de playa. Este itinerario lo convierte en el centro del viaje, con un vuelo hasta Tuléar. Hay bosque espinoso con baobabs muy viejos, pescadores vezo con sus piraguas de vela y un parque donde un lago salado de aguas lechosas atrae a los flamencos."
+"quote_title": "Este itinerario al mejor precio"
+facts:
+- label: "Duración"
+  value: "8 días, 7 noches"
+- label: "Mejor época"
+  value: "De abril a noviembre; clima seco todo el año"
+- label: "Ritmo"
+  value: "Tranquilo, con un día de 4x4"
+- label: "Transporte"
+  value: "Vuelo hasta Tuléar, coche, barco y 4x4"
+days:
+- days: '1'
+  title: "Vuelo a Tuléar y carretera a Ifaty"
+  page: destinations/tulear-ifaty
+  text: "Vuelo desde Tana. Ifaty está a 27 km al norte, media hora por carretera asfaltada."
+  night: "Ifaty"
+- days: '2'
+  title: "La reserva de Reniala"
+  page: destinations/tulear-ifaty
+  text: "A primera hora, el bosque espinoso de Reniala y sus baobabs muy viejos, en un circuito de una hora o en uno más largo. Por la tarde, playa."
+  night: "Ifaty"
+- days: '3'
+  title: "La laguna en piragua"
+  page: destinations/tulear-ifaty
+  text: "Salida en piragua con los pescadores vezo y luego máscara y tubo en el arrecife cercano a la playa."
+  night: "Ifaty"
+- days: '4'
+  title: "Barco a Anakao"
+  page: destinations/anakao
+  text: "Regreso a Tuléar y luego una hora de barco, según el mar. Los hoteles organizan el traslado."
+  night: "Anakao"
+- days: '5'
+  title: "Nosy Ve y sus rabijuncos"
+  page: destinations/anakao
+  text: "Corta travesía hasta el islote plano de Nosy Ve, con sus colonias de rabijuncos y su arrecife. Por la tarde, las piraguas vuelven al pueblo."
+  night: "Anakao"
+- days: '6'
+  title: "El lago salado de Tsimanampetsotsa"
+  page: destinations/tsimanampetsotsa
+  text: "Unas dos horas de pista en 4x4 hasta la entrada de Efoetse. Miradores sobre el lago de 15 km, flamencos, bosque espinoso y el baobab muy viejo al que llaman la abuela."
+  night: "Anakao"
+- days: '7'
+  title: "Nosy Satrana"
+  page: destinations/nosy-satrana
+  text: "Un día más tranquilo en la península de Nosy Satrana, al sur del pueblo, para hacer snorkel."
+  night: "Anakao"
+- days: '8'
+  title: "Regreso a Tuléar y vuelo"
+  page: destinations/tulear-ifaty
+  text: "Barco por la mañana, cuando el mar está más tranquilo, y vuelo a Tana."
+tips:
+- kind: bonplan
+  text: "Toma el barco a Anakao por la mañana: el mar suele picarse por la tarde."
+- kind: avoid
+  text: "Comprar conchas o coral en la playa. Ese comercio daña los arrecifes de los que viven los pescadores."
+related:
+- destinations/tulear-ifaty
+- destinations/anakao
+- destinations/tsimanampetsotsa
+- destinations/nosy-satrana

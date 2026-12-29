@@ -1,0 +1,52 @@
+template: itinerary
+name: "Autour de Tana en 4 jours"
+title: "Autour de Tana en 4 jours : Ambohimanga, Anjozorobe, lac Itasy"
+description: "Quatre jours autour d'Antananarivo : la colline royale d'Ambohimanga, la forêt d'Anjozorobe, puis le lac Itasy, les geysers d'Analavory et les chutes de la Lily."
+kicker: "Itinéraire · 4 jours"
+photo: destinations/ambohimanga
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinéraires"
+  page: itineraires
+intro: "Beaucoup de voyageurs passent par Tana sans s'y arrêter. Pourtant, en quatre jours, on peut voir une colline royale inscrite à l'Unesco, une forêt où vivent neuf espèces de lémuriens et un lac volcanique à l'ouest. C'est aussi une bonne façon de commencer ou de finir un voyage, quand on a quelques jours devant soi."
+"quote_title": "Cet itinéraire au meilleur prix"
+facts:
+- label: "Durée"
+  value: "4 jours, 3 nuits"
+- label: "Meilleure période"
+  value: "Avril à novembre, plus sec"
+- label: "Rythme"
+  value: "Tranquille, deux à trois heures de route par jour"
+- label: "Transports"
+  value: "Voiture avec chauffeur au départ de Tana"
+days:
+- days: '1'
+  title: "Ambohimanga, puis la route d'Anjozorobe"
+  page: destinations/ambohimanga
+  text: "Ambohimanga est à environ 24 km de Tana. Visite de l'enceinte royale, des portes de pierre et de la forêt sacrée. L'après-midi, route vers le nord-est par la RN3, via Talatavolonondry, jusqu'à Anjozorobe."
+  night: "Anjozorobe"
+- days: '2'
+  title: "La forêt d'Anjozorobe"
+  page: destinations/anjozorobe
+  text: "Marche dans la forêt humide de l'escarpement de l'Angavo, à la recherche des lémuriens et des oiseaux. Le soir, sortie de nuit en lisière avec un guide."
+  night: "Anjozorobe"
+- days: '3'
+  title: "Retour vers Tana, puis l'Ouest et les geysers"
+  page: destinations/ampefy
+  text: "Retour vers Tana le matin, puis la RN1 vers l'ouest. Arrêt aux geysers d'Analavory, des sources froides qui jaillissent entre des dômes orange. Nuit au bord du lac Itasy."
+  night: "Ampefy"
+- days: '4'
+  title: "Le lac Itasy et les chutes de la Lily"
+  page: destinations/ampefy
+  text: "Pirogue sur le lac jusqu'à l'îlot de la Vierge, puis sentier entre rizières et villages jusqu'aux chutes de la Lily. Retour à Tana dans l'après-midi, en 2 h 30 à 3 heures."
+tips:
+- kind: bonplan
+  text: "Faites ce circuit en semaine : le week-end, les habitants de Tana viennent nombreux à Ampefy."
+- kind: avoid
+  text: "Vouloir enchaîner Anjozorobe et Ampefy le même jour : les deux routes passent par Tana, et les embouteillages mangent l'après-midi."
+related:
+- destinations/ambohimanga
+- destinations/anjozorobe
+- destinations/ampefy
+- culture/douze-collines

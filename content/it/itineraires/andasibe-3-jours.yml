@@ -1,0 +1,46 @@
+template: itinerary
+name: "Andasibe e gli indri in 3 giorni"
+title: "Andasibe in 3 giorni: indri, Mantadia e passeggiata notturna"
+description: "Un breve itinerario di 3 giorni da Tana: la riserva di Analamazaotra e i suoi indri, il parco di Mantadia e una passeggiata notturna."
+kicker: "Itinerario · 3 giorni"
+photo: destinations/andasibe
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerari"
+  page: itineraires
+intro: "Se avete solo pochi giorni, Andasibe è la scelta più semplice. La foresta è a circa 150 km da Tana, e le famiglie di indri di Analamazaotra sono abituate ai visitatori. Due notti bastano per vedere la riserva, spingersi fino a Mantadia e uscire una volta di notte."
+"quote_title": "Questo itinerario al miglior prezzo"
+facts:
+- label: "Durata"
+  value: "3 giorni, 2 notti ad Andasibe"
+- label: "Periodo migliore"
+  value: "Tutto l'anno, meno pioggia da settembre a novembre"
+- label: "Ritmo"
+  value: "Tranquillo, due o tre ore di cammino per uscita"
+- label: "Trasporti"
+  value: "Auto con autista sulla RN2"
+days:
+- days: '1'
+  title: "Da Tana ad Andasibe, prima passeggiata notturna"
+  page: destinations/andasibe
+  text: "Partenza al mattino sulla RN2, verso est. Calcolate 3 ore e mezza o 4 ore secondo il traffico all'uscita da Tana. Sistemazione nel lodge, poi passeggiata notturna con una guida locale al margine della foresta: camaleonti, rane e piccoli lemuri notturni. Le passeggiate notturne sono vietate all'interno del parco."
+  night: "Andasibe"
+- days: '2'
+  title: "Gli indri di Analamazaotra"
+  page: destinations/andasibe
+  text: "Entrate presto nella riserva: gli indri cantano soprattutto al mattino, e il loro grido si sente da lontano. La guida è obbligatoria. Pomeriggio libero o visita a un villaggio vicino."
+  night: "Andasibe"
+- days: '3'
+  title: "Mantadia, poi rientro a Tana"
+  page: destinations/andasibe
+  text: "Mattinata nel parco di Mantadia, più a nord, più selvaggio e meno frequentato di Analamazaotra. Rientro a Tana nel pomeriggio."
+tips:
+- kind: bonplan
+  text: "Prenotate la stessa guida per i due giorni: saprà cosa avete già visto e vi porterà altrove."
+- kind: avoid
+  text: "Ripartire verso Tana nel tardo pomeriggio: il traffico all'ingresso della città può raddoppiare il tempo di viaggio."
+related:
+- destinations/andasibe
+- nature/indri
+- nature/lemuriens

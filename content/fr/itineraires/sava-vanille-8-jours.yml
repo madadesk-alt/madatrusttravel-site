@@ -1,0 +1,72 @@
+template: itinerary
+name: "La côte de la vanille et Marojejy en 8 jours"
+title: "Sambava et Marojejy en 8 jours : vanille et propithèque soyeux"
+description: "Huit jours dans la région SAVA : les ateliers de vanille de Sambava et d'Antalaha, la cocoteraie de Soavoanio et trois nuits dans les camps de Marojejy."
+kicker: "Itinéraire · 8 jours"
+photo: destinations/marojejy
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinéraires"
+  page: itineraires
+intro: "La SAVA, au nord-est, produit l'essentiel de la vanille mondiale. On y voit comment elle se pollinise à la main, sèche au soleil et se trie gousse par gousse. À une heure de Sambava, le massif de Marojejy monte jusqu'à 2 132 m. Ses camps se rejoignent à pied, et c'est là que vit le propithèque soyeux."
+"quote_title": "Cet itinéraire au meilleur prix"
+facts:
+- label: "Durée"
+  value: "8 jours, 7 nuits"
+- label: "Meilleure période"
+  value: "Août à mi-novembre pour Marojejy"
+- label: "Rythme"
+  value: "Soutenu dans le parc, tranquille ailleurs"
+- label: "Transports"
+  value: "Vol jusqu'à Sambava, voiture, puis à pied"
+days:
+- days: '1'
+  title: "Vol jusqu'à Sambava"
+  page: destinations/sambava
+  text: "Vol intérieur depuis Tana, parfois via d'autres villes du Nord. Installation et première promenade en ville."
+  night: "Sambava"
+- days: '2'
+  title: "La vanille et Soavoanio"
+  page: destinations/sambava
+  text: "Visite d'une plantation et d'un atelier de préparation : pollinisation, séchage, tri. L'après-midi, la cocoteraie de Soavoanio, l'une des plus grandes au monde."
+  night: "Sambava"
+- days: '3'
+  title: "Vers le camp Mantella"
+  page: destinations/marojejy
+  text: "Environ 65 km de route goudronnée jusqu'au bureau du parc à Manantenina. Billets, guides et porteurs se prennent sur place, en espèces. Puis 4 à 5 heures de marche jusqu'au camp Mantella."
+  night: "Camp Mantella"
+- days: '4'
+  title: "Le camp Marojejia"
+  page: destinations/marojejy
+  text: "Montée vers le camp Marojejia, avec la vue sur les pics. C'est le meilleur secteur pour le propithèque soyeux."
+  night: "Camp Marojejia"
+- days: '5'
+  title: "Descente"
+  page: destinations/marojejy
+  text: "Dernière sortie le matin, puis descente jusqu'à Manantenina et route vers Sambava."
+  night: "Sambava"
+- days: '6'
+  title: "Route vers Antalaha"
+  page: destinations/antalaha
+  text: "Environ 80 km vers le sud. Les grandes maisons de négociants face à la baie, puis le port et ses boutres."
+  night: "Antalaha"
+- days: '7'
+  title: "Les ateliers d'Antalaha"
+  page: destinations/antalaha
+  text: "Visite d'un atelier de vanille avec un guide, puis temps libre. Retour à Sambava en fin de journée."
+  night: "Sambava"
+- days: '8'
+  title: "Vol retour"
+  page: destinations/sambava
+  text: "Vol vers Tana."
+tips:
+- kind: bonplan
+  text: "Achetez la vanille chez un préparateur que vous avez visité : vous voyez la qualité et l'argent reste dans la région."
+- kind: avoid
+  text: "Partir vers Marojejy sans espèces : le bureau du parc ne prend pas la carte."
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/antalaha
+- preparer/vanille

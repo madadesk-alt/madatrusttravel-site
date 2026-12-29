@@ -1,0 +1,67 @@
+template: itinerary
+name: "Masoala e la baia di Antongil in 9 giorni"
+title: "Masoala in 9 giorni: Nosy Mangabe e la foresta primaria"
+description: "Nove giorni nel Nord-Est: Maroantsetra, una notte sull'isola di Nosy Mangabe per l'aye-aye, poi quattro notti nella foresta primaria di Masoala."
+kicker: "Itinerario · 9 giorni"
+photo: destinations/masoala
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerari"
+  page: itineraires
+intro: "Masoala è il più grande parco nazionale del Madagascar, e uno dei più difficili da raggiungere. Non c'è strada: si arriva in aereo a Maroantsetra, poi in barca attraverso la baia di Antongil. In cambio, si cammina in una foresta primaria dove il mare non è mai lontano. Questo itinerario passa anche una notte su Nosy Mangabe, la migliore occasione per vedere l'aye-aye."
+"quote_title": "Questo itinerario al miglior prezzo"
+facts:
+- label: "Durata"
+  value: "9 giorni, 8 notti"
+- label: "Periodo migliore"
+  value: "Da settembre a dicembre; balene da luglio a settembre"
+- label: "Ritmo"
+  value: "Moderato, sentieri ripidi e umidi"
+- label: "Trasporti"
+  value: "Volo per Maroantsetra, poi barca"
+days:
+- days: '1'
+  title: "Volo per Maroantsetra"
+  page: destinations/maroantsetra
+  text: "Volo interno da Tana. Sistemazione e passaggio all'ufficio di Madagascar National Parks per i permessi."
+  night: "Maroantsetra"
+- days: '2'
+  title: "La riserva di Farankaraina"
+  page: destinations/maroantsetra
+  text: "Una foresta vicina alla città, nota per le passeggiate notturne. Uscita al tramonto con una guida."
+  night: "Maroantsetra"
+- days: '3'
+  title: "Nosy Mangabe"
+  page: destinations/nosy-mangabe
+  text: "Da 30 a 45 minuti di barca. Sentieri nella foresta pluviale: lemuri, gechi dalla coda piatta, mantelle. Dopo il tramonto, ricerca dell'aye-aye con la guida. Notte al campeggio, in riva al mare."
+  night: "Nosy Mangabe"
+- days: '4'
+  title: "Traversata verso Masoala"
+  page: destinations/masoala
+  text: "Ritorno a Maroantsetra, poi da 2 a 3 ore di barca nella baia di Antongil, secondo il mare. I lodge organizzano il trasferimento."
+  night: "Masoala"
+- days: '5-7'
+  title: "La foresta primaria"
+  page: destinations/masoala
+  text: "Tre giornate di cammino con la guida su sentieri ripidi, con ruscelli da attraversare. Si cerca il vari rosso, che vive solo sulla penisola, tra palme e orchidee. Tra luglio e settembre, tenete d'occhio la baia: le megattere ci vengono a partorire."
+  night: "Masoala"
+- days: '8'
+  title: "Ritorno a Maroantsetra"
+  page: destinations/maroantsetra
+  text: "Barca al mattino, quando il mare è più calmo. Pomeriggio libero in città."
+  night: "Maroantsetra"
+- days: '9'
+  title: "Volo di ritorno"
+  page: destinations/maroantsetra
+  text: "Volo per Tana. Tenetevi un margine: il meteo a volte ritarda i voli nel Nord-Est."
+tips:
+- kind: bonplan
+  text: "Portate vestiti che asciugano in fretta e una sacca stagna: piove spesso, anche nel periodo più secco."
+- kind: avoid
+  text: "Arrivare da Tamatave via strada: è lunga e incerta. L'aereo resta l'unica soluzione affidabile."
+related:
+- destinations/masoala
+- destinations/maroantsetra
+- destinations/nosy-mangabe
+- nature/aye-aye

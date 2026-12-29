@@ -1,0 +1,46 @@
+template: itinerary
+name: "Andasibe et les indris en 3 jours"
+title: "Andasibe en 3 jours : indris, Mantadia et balade de nuit"
+description: "Un court itinéraire de 3 jours au départ de Tana : la réserve d'Analamazaotra et ses indris, le parc de Mantadia et une balade de nuit."
+kicker: "Itinéraire · 3 jours"
+photo: destinations/andasibe
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinéraires"
+  page: itineraires
+intro: "Si vous n'avez que quelques jours, Andasibe est le choix le plus simple. La forêt est à environ 150 km de Tana, et les familles d'indris d'Analamazaotra sont habituées aux visiteurs. Deux nuits sur place suffisent pour voir la réserve, aller plus loin à Mantadia et sortir une fois de nuit."
+"quote_title": "Cet itinéraire au meilleur prix"
+facts:
+- label: "Durée"
+  value: "3 jours, 2 nuits à Andasibe"
+- label: "Meilleure période"
+  value: "Toute l'année, moins de pluie de septembre à novembre"
+- label: "Rythme"
+  value: "Tranquille, deux ou trois heures de marche par sortie"
+- label: "Transports"
+  value: "Voiture avec chauffeur par la RN2"
+days:
+- days: '1'
+  title: "De Tana à Andasibe, première balade de nuit"
+  page: destinations/andasibe
+  text: "Départ le matin par la RN2, vers l'est. Comptez 3 h 30 à 4 heures selon la circulation à la sortie de Tana. Installation au lodge, puis balade de nuit avec un guide local en bordure de forêt : caméléons, grenouilles et petits lémuriens nocturnes. Les balades de nuit sont interdites dans le parc lui-même."
+  night: "Andasibe"
+- days: '2'
+  title: "Les indris d'Analamazaotra"
+  page: destinations/andasibe
+  text: "Entrez tôt dans la réserve : les indris chantent surtout le matin, et leur cri s'entend de loin. Le guide est obligatoire. L'après-midi, temps libre ou visite d'un village voisin."
+  night: "Andasibe"
+- days: '3'
+  title: "Mantadia, puis retour à Tana"
+  page: destinations/andasibe
+  text: "Matinée dans le parc de Mantadia, plus au nord, plus sauvage et moins fréquenté qu'Analamazaotra. Retour à Tana dans l'après-midi."
+tips:
+- kind: bonplan
+  text: "Réservez le même guide pour les deux jours : il saura ce que vous avez déjà vu et vous mènera ailleurs."
+- kind: avoid
+  text: "Repartir vers Tana en fin d'après-midi : la circulation à l'entrée de la ville peut doubler le temps de route."
+related:
+- destinations/andasibe
+- nature/indri
+- nature/lemuriens

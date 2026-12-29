@@ -1,0 +1,77 @@
+template: itinerary
+name: "Trek en el Andringitra en 9 días"
+title: "Andringitra en 9 días: Tsaranoro y el pico Boby"
+description: "Nueve días por la RN7 hasta el macizo del Andringitra: el valle del Tsaranoro, la vuelta del Karambony y la subida al pico Boby en dos días."
+kicker: "Itinerario · 9 días"
+photo: destinations/andringitra
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerarios"
+  page: itineraires
+intro: "El Andringitra es el gran macizo de granito al sur de Ambalavao. Se viene a caminar: el valle del Tsaranoro, al pie de una pared de unos 800 m, y luego el pico Boby, a 2 658 m, la cumbre más alta accesible de la isla. Este itinerario baja por la RN7 sin prisas y reserva cinco días para la montaña."
+"quote_title": "Este itinerario al mejor precio"
+facts:
+- label: "Duración"
+  value: "9 días, 8 noches"
+- label: "Mejor época"
+  value: "De abril a noviembre, estación seca"
+- label: "Ritmo"
+  value: "Exigente, varios días de caminata"
+- label: "Transporte"
+  value: "Coche con conductor, 4x4 en las pistas y luego a pie"
+days:
+- days: '1'
+  title: "De Tana a Antsirabe"
+  page: destinations/antsirabe
+  text: "Unas 4 horas por la RN7. Final del día libre en la ciudad."
+  night: "Antsirabe"
+- days: '2'
+  title: "De Antsirabe a Fianarantsoa"
+  page: destinations/fianarantsoa
+  text: "Unos 240 km, de 5 a 6 horas, con una parada en Ambositra y sus talleres de marquetería. Por la noche, la ciudad alta de Fianarantsoa."
+  night: "Fianarantsoa"
+- days: '3'
+  title: "Ambalavao, Anja y el Tsaranoro"
+  page: destinations/ambalavao
+  text: "Ambalavao está a 56 km. Visita del taller de papel antemoro y luego la reserva de Anja y sus makis, a 13 km al sur. Por la tarde, pista en 4x4 hasta el valle del Tsaranoro."
+  night: "Valle del Tsaranoro"
+- days: '4'
+  title: "La vuelta del macizo por el Karambony"
+  page: destinations/tsaranoro
+  text: "Un día de caminata alrededor del macizo, con una cresta aérea. Al final de la tarde, el bosque de los catta junto a los lodges."
+  night: "Valle del Tsaranoro"
+- days: '5'
+  title: "Hacia Namoly y el campamento"
+  page: destinations/andringitra
+  text: "Traslado en 4x4 hasta la entrada de Namoly y caminata hasta el campamento con el guía y los porteadores. Por el camino, las cascadas sagradas de Riandahy y Riambavy: respeta los fady que te indique el guía."
+  night: "Campamento en el parque"
+- days: '6'
+  title: "El pico Boby"
+  page: destinations/andringitra
+  text: "Salida antes del amanecer para llegar pronto a la cumbre. Bajada durante el día."
+  night: "Campamento o Namoly"
+- days: '7'
+  title: "Regreso hacia Fianarantsoa"
+  page: destinations/fianarantsoa
+  text: "Pista hasta Ambalavao y luego la RN7 hasta Fianarantsoa. Si pasas un día de mercado de cebúes, en general el miércoles por la mañana, para en Ambalavao."
+  night: "Fianarantsoa"
+- days: '8'
+  title: "De Fianarantsoa a Antsirabe"
+  page: destinations/antsirabe
+  text: "El mismo trayecto que a la ida, de 5 a 6 horas."
+  night: "Antsirabe"
+- days: '9'
+  title: "Regreso a Tana"
+  page: destinations/antananarivo
+  text: "Unas 4 horas de carretera hasta Tana."
+tips:
+- kind: bonplan
+  text: "Las noches son frías en el campamento, incluso en estación seca. Un saco de dormir abrigado y una capa más para la cumbre lo cambian todo."
+- kind: avoid
+  text: "Reservar un vuelo internacional para el día siguiente al regreso. Deja un día de margen en Tana."
+related:
+- destinations/andringitra
+- destinations/tsaranoro
+- destinations/ambalavao
+- destinations/fianarantsoa

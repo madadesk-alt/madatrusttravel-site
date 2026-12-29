@@ -1,0 +1,77 @@
+template: itinerary
+name: "Viaje de novios en 12 días"
+title: "Viaje de novios en 12 días: Andasibe, Anjajavy, Nosy Be"
+description: "Doce días para un viaje de novios: el bosque de los indris en Andasibe, una reserva privada en Anjajavy y luego Nosy Be, Nosy Tanikely y Nosy Iranja."
+kicker: "Itinerario · 12 días"
+photo: destinations/anjajavy
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerarios"
+  page: itineraires
+intro: "En un viaje de novios conviene limitar las horas de carretera. Este itinerario mantiene una sola etapa en coche, Andasibe, por los indris. Después todo se hace en avión: la reserva de Anjajavy, en la costa noroeste y accesible solo en vuelo privado, y luego Nosy Be y sus islas. El presupuesto es alto, sobre todo por los vuelos privados."
+"quote_title": "Este itinerario al mejor precio"
+facts:
+- label: "Duración"
+  value: "12 días, 11 noches"
+- label: "Mejor época"
+  value: "De abril a noviembre"
+- label: "Ritmo"
+  value: "Tranquilo"
+- label: "Transporte"
+  value: "Coche hasta Andasibe, vuelos privados y regulares, barcos"
+days:
+- days: '1'
+  title: "Llegada a Tana"
+  page: destinations/antananarivo
+  text: "Recibimiento en el aeropuerto y noche en Tana para descansar del vuelo."
+  night: "Tana"
+- days: '2-3'
+  title: "Andasibe y los indris"
+  page: destinations/andasibe
+  text: "De 3 h 30 a 4 horas de carretera. La reserva de Analamazaotra por la mañana, cuando cantan los indris, paseo nocturno en el borde del bosque y una mañana en Mantadia, más salvaje."
+  night: "Andasibe"
+- days: '4'
+  title: "Regreso a Tana"
+  page: destinations/antananarivo
+  text: "Carretera a Tana durante el día."
+  night: "Tana"
+- days: '5-7'
+  title: "La reserva de Anjajavy"
+  page: destinations/anjajavy
+  text: "Vuelo privado de 1 h 30 y 30 minutos de coche. Tres noches entre bosque seco, tsingy y grutas, con una salida en barco por la bahía de Moramba y sus islotes de caliza coronados de baobabs."
+  night: "Anjajavy"
+- days: '8'
+  title: "Vuelo a Nosy Be"
+  page: destinations/nosy-be
+  text: "Vuelo privado de una hora. Por la tarde, puesta de sol desde el monte Passot."
+  night: "Nosy Be"
+- days: '9'
+  title: "Nosy Tanikely y Nosy Komba"
+  page: destinations/nosy-tanikely
+  text: "Máscara y tubo con las tortugas en Tanikely, y luego los lémures y los bordados de Nosy Komba."
+  night: "Nosy Be"
+- days: '10'
+  title: "Nosy Iranja"
+  page: destinations/nosy-iranja
+  text: "El banco de arena que une los dos islotes con marea baja. Elige un día en que la marea baja caiga a mediodía."
+  night: "Nosy Be"
+- days: '11'
+  title: "Día libre"
+  page: destinations/nosy-be
+  text: "Playa, masaje o buceo."
+  night: "Nosy Be"
+- days: '12'
+  title: "Salida"
+  page: destinations/nosy-be
+  text: "Nosy Be tiene aeropuerto internacional: según tus vuelos, sales directamente o vía Tana."
+tips:
+- kind: bonplan
+  text: "Dile a la agencia y a los hoteles que es vuestro viaje de novios. Muchos preparan un detalle, y a veces las habitaciones están mejor situadas."
+- kind: avoid
+  text: "Añadir la RN7 o los Tsingy a este programa. Doce días dan para dos o tres regiones, no más."
+related:
+- destinations/anjajavy
+- destinations/nosy-be
+- destinations/andasibe
+- preparer/voyage-de-noces

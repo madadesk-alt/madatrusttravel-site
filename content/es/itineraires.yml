@@ -1,12 +1,12 @@
 template: itineraries
 name: Itinerarios
 title: 'Itinerarios por Madagascar: de 2 a 21 días | MadaTrust'
-description: "Trece itinerarios día a día por Madagascar, de 2 a 21 días: RN7, el Oeste, el Norte, el gran Sur, Tsiribihina, Makay, la costa Este y la gran vuelta."
+description: "Veintitrés itinerarios día a día por Madagascar, de 2 a 21 días: RN7, el Oeste, el Norte, el gran Sur, Tsiribihina, Makay, la costa Este y la gran vuelta."
 kicker: Organizar el viaje
 breadcrumb:
 - name: Madagascar
   page: index
-intro: 'Madagascar es inmenso y las carreteras son lentas: más vale limitarse a una o dos regiones que recorrer todo el país a la carrera. Los trece itinerarios siguientes van del más corto al más completo. Cada uno puede servir de base para su solicitud de presupuesto: las agencias lo adaptan a sus fechas, su presupuesto y su ritmo.'
+intro: 'Madagascar es inmenso y las carreteras son lentas: más vale limitarse a una o dos regiones que recorrer todo el país a la carrera. Los veintitrés itinerarios siguientes van del más corto al más completo. Cada uno puede servir de base para su solicitud de presupuesto: las agencias lo adaptan a sus fechas, su presupuesto y su ritmo.'
 items:
 - name: "Antananarivo en 2 días"
   page: itineraires/tana-2-jours
@@ -14,18 +14,90 @@ items:
   photo: destinations/antananarivo
   route: "Ciudad Alta · Analakely · Ambohimanga · Lemurs' Park"
   text: "El Rova, la Ciudad Alta y los mercados, y después la colina real de Ambohimanga."
+- name: "Andasibe y los indris en 3 días"
+  page: itineraires/andasibe-3-jours
+  length: "3 días"
+  photo: destinations/andasibe
+  route: "Tana · Andasibe · Analamazaotra · Mantadia"
+  text: "La forma más corta de oír a los indris: dos noches en el bosque, a cuatro horas de Tana."
+- name: "Alrededor de Tana en 4 días"
+  page: itineraires/autour-de-tana-4-jours
+  length: "4 días"
+  photo: destinations/ambohimanga
+  route: "Ambohimanga · Anjozorobe · Analavory · Ampefy"
+  text: "Una colina real, un bosque húmedo y un lago volcánico, nunca a más de tres horas de Tana."
+- name: "Sainte-Marie e Île aux Nattes en 6 días"
+  page: itineraires/sainte-marie-6-jours
+  length: "6 días"
+  photo: destinations/sainte-marie
+  route: "Ambodifotatra · Ballenas · Ambodiatafana · Île aux Nattes"
+  text: "El norte y el sur de Sainte-Marie, y luego dos noches en Île aux Nattes."
+- name: "Fort-Dauphin y Berenty en 6 días"
+  page: itineraires/fort-dauphin-6-jours
+  length: "6 días"
+  photo: destinations/fort-dauphin
+  route: "Nahampoana · Lokaro · Berenty · Andohahela"
+  text: "Playas, selva y bosque espinoso alrededor de Fort-Dauphin, con dos noches en Berenty."
+- name: "Las Tierras Altas en 6 días"
+  page: itineraires/hautes-terres-6-jours
+  length: "6 días"
+  photo: destinations/ambositra
+  route: "Tana · Antsirabe · Betafo · Ambositra · Antoetra · Ifasina"
+  text: "Arrozales en terrazas, lagos de cráter y dos días de caminata entre los tallistas zafimaniry."
 - name: Lémures y baobabs
   page: itineraires/7-jours
   length: 7 días
   photo: destinations/andasibe
   route: Tana · Andasibe · Morondava · Kirindy
   text: 'Un primer descubrimiento: el bosque de los indris, luego el Oeste y la avenida de los Baobabs.'
+- name: "Nosy Be y sus islas en 7 días"
+  page: itineraires/nosy-be-7-jours
+  length: "7 días"
+  photo: destinations/nosy-be
+  route: "Monte Passot · Lokobe · Komba · Tanikely · Iranja · Sakatia"
+  text: "Una semana tranquila en la costa oeste, con una isla o un bosque cada día."
+- name: "Mahajanga y el noroeste en 7 días"
+  page: itineraires/mahajanga-7-jours
+  length: "7 días"
+  photo: destinations/mahajanga
+  route: "Mahajanga · Cirque Rouge · Katsepy · Anjohibe · Ankarafantsika"
+  text: "Una ciudad costera calurosa, un anfiteatro de roca roja, grutas y un bosque seco con cocodrilos."
 - name: "El gran Sur en 8 días"
   page: itineraires/grand-sud-8-jours
   length: "8 días"
   photo: destinations/berenty
   route: "Tana · Fort-Dauphin · Lokaro · Berenty · Sainte-Luce"
   text: "Fort-Dauphin en avión, los sifakas de Berenty y el bosque litoral de Sainte-Luce."
+- name: "El suroeste en 8 días"
+  page: itineraires/sud-ouest-8-jours
+  length: "8 días"
+  photo: destinations/anakao
+  route: "Tuléar · Ifaty · Anakao · Nosy Ve · Tsimanampetsotsa"
+  text: "Bosque espinoso, pueblos vezo y un lago salado lleno de flamencos, con el mar todos los días."
+- name: "La costa de la vainilla y Marojejy en 8 días"
+  page: itineraires/sava-vanille-8-jours
+  length: "8 días"
+  photo: destinations/marojejy
+  route: "Sambava · Soavoanio · Marojejy · Antalaha"
+  text: "Los talleres de la vainilla y tres noches de caminata en la montaña del sifaka sedoso."
+- name: "Trek en el Andringitra en 9 días"
+  page: itineraires/andringitra-9-jours
+  length: "9 días"
+  photo: destinations/andringitra
+  route: "Tana · Antsirabe · Fianarantsoa · Ambalavao · Tsaranoro · pico Boby"
+  text: "El sur de los caminantes: paredes de granito, noche en campamento y cumbre al amanecer."
+- name: "Masoala y la bahía de Antongil en 9 días"
+  page: itineraires/masoala-9-jours
+  length: "9 días"
+  photo: destinations/masoala
+  route: "Maroantsetra · Farankaraina · Nosy Mangabe · Masoala"
+  text: "El gran bosque húmedo del noreste, al que solo se llega en avión y en barco."
+- name: "Ranomafana y el tren FCE en 9 días"
+  page: itineraires/train-fce-9-jours
+  length: "9 días"
+  photo: destinations/manakara
+  route: "Tana · Antsirabe · Ranomafana · Fianarantsoa · Manakara"
+  text: "Un bosque húmedo, una ciudad alta de ladrillo y un día de tren por 48 túneles hasta el océano."
 - name: La RN7 hasta el Isalo
   page: itineraires/10-jours
   length: 10 días
@@ -56,6 +128,12 @@ items:
   photo: destinations/isalo
   route: Tana · Antsirabe · Malaimbandy · Makay · Antsirabe · Tana
   text: Cinco días de caminata y vivac en los cañones del Makay.
+- name: "Viaje de novios en 12 días"
+  page: itineraires/voyage-de-noces-12-jours
+  length: "12 días"
+  photo: destinations/anjajavy
+  route: "Tana · Andasibe · Anjajavy · Nosy Be · Nosy Iranja"
+  text: "Poca carretera y mucho mar: un bosque para los lémures, una reserva aislada y luego las islas."
 - name: El gran Oeste y Nosy Be
   page: itineraires/15-jours
   length: 15 días
@@ -68,21 +146,3 @@ items:
   photo: destinations/morondava
   route: Andasibe · RN7 · Isalo · Ifaty · Morondava · Tsingy · Nosy Be
   text: Tres semanas para ver la selva, el Sur, el Oeste y las islas.
-- name: "Nosy Be y sus islas en 7 días"
-  page: itineraires/nosy-be-7-jours
-  length: "7 días"
-  photo: destinations/nosy-be
-  route: "Monte Passot · Lokobe · Komba · Tanikely · Iranja · Sakatia"
-  text: "Una semana tranquila en la costa oeste, con una isla o un bosque cada día."
-- name: "Sainte-Marie e Île aux Nattes en 6 días"
-  page: itineraires/sainte-marie-6-jours
-  length: "6 días"
-  photo: destinations/sainte-marie
-  route: "Ambodifotatra · Ballenas · Ambodiatafana · Île aux Nattes"
-  text: "El norte y el sur de Sainte-Marie, y luego dos noches en Île aux Nattes."
-- name: "Fort-Dauphin y Berenty en 6 días"
-  page: itineraires/fort-dauphin-6-jours
-  length: "6 días"
-  photo: destinations/fort-dauphin
-  route: "Nahampoana · Lokaro · Berenty · Andohahela"
-  text: "Playas, selva y bosque espinoso alrededor de Fort-Dauphin, con dos noches en Berenty."

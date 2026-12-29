@@ -1,0 +1,72 @@
+template: itinerary
+name: "La costa de la vainilla y Marojejy en 8 días"
+title: "Sambava y Marojejy en 8 días: vainilla y sifaka sedoso"
+description: "Ocho días en la región SAVA: los talleres de vainilla de Sambava y Antalaha, el cocotal de Soavoanio y tres noches en los campamentos de Marojejy."
+kicker: "Itinerario · 8 días"
+photo: destinations/marojejy
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerarios"
+  page: itineraires
+intro: "La SAVA, en el noreste, produce la mayor parte de la vainilla del mundo. Allí se ve cómo se poliniza a mano, se seca al sol y se clasifica vaina a vaina. A una hora de Sambava, el macizo de Marojejy sube hasta 2 132 m. A sus campamentos se llega a pie, y ahí vive el sifaka sedoso."
+"quote_title": "Este itinerario al mejor precio"
+facts:
+- label: "Duración"
+  value: "8 días, 7 noches"
+- label: "Mejor época"
+  value: "De agosto a mediados de noviembre para Marojejy"
+- label: "Ritmo"
+  value: "Exigente en el parque, tranquilo en el resto"
+- label: "Transporte"
+  value: "Vuelo a Sambava, coche y luego a pie"
+days:
+- days: '1'
+  title: "Vuelo a Sambava"
+  page: destinations/sambava
+  text: "Vuelo interior desde Tana, a veces con escala en otras ciudades del norte. Llegada y primer paseo por la ciudad."
+  night: "Sambava"
+- days: '2'
+  title: "La vainilla y Soavoanio"
+  page: destinations/sambava
+  text: "Visita de una plantación y de un taller de preparación: polinización, secado, clasificación. Por la tarde, el cocotal de Soavoanio, uno de los más grandes del mundo."
+  night: "Sambava"
+- days: '3'
+  title: "Hacia el campamento Mantella"
+  page: destinations/marojejy
+  text: "Unos 65 km de carretera asfaltada hasta la oficina del parque en Manantenina. Entradas, guías y porteadores se contratan allí, en efectivo. Luego de 4 a 5 horas de caminata hasta el campamento Mantella."
+  night: "Campamento Mantella"
+- days: '4'
+  title: "El campamento Marojejia"
+  page: destinations/marojejy
+  text: "Subida al campamento Marojejia, con vistas a los picos. Es la mejor zona para el sifaka sedoso."
+  night: "Campamento Marojejia"
+- days: '5'
+  title: "Bajada"
+  page: destinations/marojejy
+  text: "Última salida por la mañana, bajada hasta Manantenina y carretera a Sambava."
+  night: "Sambava"
+- days: '6'
+  title: "Carretera a Antalaha"
+  page: destinations/antalaha
+  text: "Unos 80 km hacia el sur. Las grandes casas de los comerciantes frente a la bahía, el puerto y sus dhows."
+  night: "Antalaha"
+- days: '7'
+  title: "Los talleres de Antalaha"
+  page: destinations/antalaha
+  text: "Visita de un taller de vainilla con un guía y tiempo libre. Regreso a Sambava al final del día."
+  night: "Sambava"
+- days: '8'
+  title: "Vuelo de regreso"
+  page: destinations/sambava
+  text: "Vuelo a Tana."
+tips:
+- kind: bonplan
+  text: "Compra la vainilla a un preparador que hayas visitado: ves la calidad y el dinero se queda en la región."
+- kind: avoid
+  text: "Ir a Marojejy sin efectivo: la oficina del parque no acepta tarjeta."
+related:
+- destinations/sambava
+- destinations/marojejy
+- destinations/antalaha
+- preparer/vanille

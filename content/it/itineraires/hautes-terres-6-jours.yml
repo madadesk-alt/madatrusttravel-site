@@ -1,0 +1,57 @@
+template: itinerary
+name: "Gli Altopiani in 6 giorni"
+title: "Gli Altopiani in 6 giorni: Antsirabe, Betafo, paese zafimaniry"
+description: "Sei giorni sugli Altopiani: Antsirabe e il lago Tritriva, le risaie di Betafo, Ambositra e un trek di due giorni nei villaggi zafimaniry."
+kicker: "Itinerario · 6 giorni"
+photo: destinations/ambositra
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Itinerari"
+  page: itineraires
+intro: "Gli Altopiani si attraversano spesso in un giorno, sulla strada del Sud. Questo itinerario si prende il tempo di fermarsi. Si vedono i laghi vulcanici di Antsirabe, le terrazze di Betafo e le botteghe di intarsio di Ambositra, poi si cammina due giorni nei villaggi zafimaniry, dove le case di legno scolpito si montano senza chiodi."
+"quote_title": "Questo itinerario al miglior prezzo"
+facts:
+- label: "Durata"
+  value: "6 giorni, 5 notti"
+- label: "Periodo migliore"
+  value: "Da aprile a novembre"
+- label: "Ritmo"
+  value: "Moderato, con due giorni di cammino"
+- label: "Trasporti"
+  value: "Auto con autista, poi a piedi"
+days:
+- days: '1'
+  title: "Da Tana ad Antsirabe"
+  page: destinations/antsirabe
+  text: "Circa 170 km sulla RN7, in 4 ore. In serata, giro della città in pousse-pousse: la stazione, il mercato, le terme."
+  night: "Antsirabe"
+- days: '2'
+  title: "Il lago Tritriva e Betafo"
+  page: destinations/betafo
+  text: "Al mattino, il lago Tritriva, a 15 km: un sentiero lo gira lungo la cresta, e il bagno è vietato, il lago è fady. Nel pomeriggio, Betafo, a 22 km sulla RN34, con le sue risaie a terrazze e le cascate di Antafofo, raggiunte a piedi."
+  night: "Antsirabe"
+- days: '3'
+  title: "Le botteghe, poi Ambositra"
+  page: destinations/ambositra
+  text: "Sosta nelle botteghe di Antsirabe: corno di zebù, miniature in metallo riciclato. Strada fino ad Ambositra, a 2 ore, e visita delle botteghe di intarsio."
+  night: "Ambositra"
+- days: '4-5'
+  title: "Trek nei villaggi zafimaniry"
+  page: preparer/trek-zafimaniry
+  text: "Pista fino ad Antoetra, l'unico villaggio zafimaniry raggiungibile in auto. Da lì, due giorni di cammino con una guida verso i villaggi dei crinali, tra cui Ifasina, a circa due ore. Notte presso una famiglia, in condizioni semplici."
+  night: "Villaggio zafimaniry"
+- days: '6'
+  title: "Rientro a Tana"
+  page: destinations/antananarivo
+  text: "Ritorno ad Antoetra a piedi, poi lunga strada fino a Tana. Ci vuole tutta la giornata."
+tips:
+- kind: bonplan
+  text: "Per il trek, prendete una guida di Antoetra: parla con le famiglie, organizza le notti e vi evita i villaggi che non vogliono visitatori."
+- kind: avoid
+  text: "Distribuire caramelle o penne nei villaggi. Se volete aiutare, passate dalla scuola o dalla guida."
+related:
+- destinations/antsirabe
+- destinations/ambositra
+- preparer/trek-zafimaniry
+- destinations/lac-tritriva
