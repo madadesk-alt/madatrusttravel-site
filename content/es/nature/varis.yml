@@ -1,0 +1,57 @@
+template: article
+kicker: "Fauna y flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna y flora"
+name: "Varis"
+title: "Los varis, los lémures cuadrúpedos más grandes"
+description: "Vari blanco y negro y vari rojo: gritos que se oyen a cientos de metros, polinizadores del árbol del viajero en peligro crítico. Dónde oírlos y verlos."
+intro: "A los varis se les oye antes de verlos. Su grito, una especie de ladrido ronco lanzado en coro, llega a cientos de metros por el bosque. Son los lémures más grandes que caminan a cuatro patas, con un grueso collar de pelo alrededor del cuello. Hay dos especies, ambas del este, y ambas en peligro crítico."
+"facts_title": "Lo esencial"
+facts:
+- label: "Especies"
+  value: "Vari blanco y negro, vari rojo"
+- label: "Estado"
+  value: "En peligro crítico"
+- label: "Particularidad"
+  value: "Polinizadores del árbol del viajero"
+- label: "Dónde verlos"
+  value: "Masoala, bosques húmedos del este"
+sections:
+- heading: "Dos especies, dos colores"
+  paragraphs:
+  - "El vari blanco y negro vive en los bosques húmedos del este, de norte a sur. El vari rojo, de pelaje rojo y negro, solo vive en la península de Masoala. Los dos lucen un amplio collar de pelo."
+  - "Pasan la vida en lo alto, saltan de rama en rama a cuatro patas y rara vez bajan al suelo."
+- heading: "Gritos que cruzan el bosque"
+  paragraphs:
+  - "Los grupos de varis se comunican con gritos muy potentes, que se oyen a varios cientos de metros. Cuando un grupo empieza, los vecinos responden y todo el bosque resuena. Es uno de los sonidos más impactantes de los bosques del este."
+- heading: "Polinizadores y padres poco comunes"
+  paragraphs:
+  - "Los varis comen sobre todo fruta, pero también néctar. Abren las flores del ravenala, el árbol del viajero, para beber el néctar, y se van con el pelaje cubierto de polen. A menudo se les presenta como los mayores polinizadores del mundo."
+  - "Su forma de criar es rara entre los primates. Las hembras suelen tener de dos a cuatro crías a la vez, que dejan en un nido o escondidas en el follaje mientras buscan comida."
+- heading: "Dónde verlos"
+  bullets:
+  - "Masoala, para el vari rojo, con un guía en el bosque primario."
+  - "Los bosques húmedos del este, como Ranomafana o Mantadia, para el vari blanco y negro, con paciencia."
+  - "Por la mañana, cuando los grupos gritan: sigue el sonido con tu guía."
+tips:
+- kind: bonplan
+  text: "Cuando oigas gritar a un vari, detente y deja que el guía escuche de dónde viene. Los grupos se mueven poco justo después de gritar."
+- kind: avoid
+  text: "Darles de comer en los parques donde algunos varis están acostumbrados a los visitantes. La fruta dada a mano los enferma y los vuelve dependientes."
+faq:
+- q: "¿Por qué están tan amenazados los varis?"
+  a: "Necesitan bosques grandes e intactos, y su hábitat retrocede por la tala y la deforestación. También se les caza por su carne."
+- q: "¿Dónde ver el vari rojo?"
+  a: "Solo en la península de Masoala, en el noreste. Se llega en avión hasta Maroantsetra y luego en barco."
+sources:
+- name: "Duke Lemur Center: vari blanco y negro (en inglés)"
+  url: "https://lemur.duke.edu/discover/meet-the-lemurs/black-white-ruffed-lemur/"
+- name: "Smithsonian National Zoo: vari blanco y negro (en inglés)"
+  url: "https://nationalzoo.si.edu/animals/black-and-white-ruffed-lemur"
+related:
+- destinations/masoala
+- destinations/ranomafana
+- nature/ravinala
+- nature/lemuriens

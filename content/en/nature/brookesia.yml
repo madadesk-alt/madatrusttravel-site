@@ -1,0 +1,61 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Brookesia"
+title: "Brookesia: Madagascar's leaf chameleons"
+description: "Brookesia nana, perhaps the world's smallest reptile, and Brookesia nofy, described in 2024 near the Palmarium: who the leaf chameleons are and where to see them."
+intro: "Some of Madagascar's chameleons fit on the tip of a finger. These are the Brookesia, also called leaf chameleons: brown and flat, they live on the ground among dead leaves and look like a scrap of dry leaf. About thirty species are known, and researchers are still describing new ones, sometimes thanks to travellers' photos."
+"facts_title": "Key facts"
+facts:
+- label: "Common name"
+  value: "Leaf chameleons"
+- label: "Species"
+  value: "About thirty, all in Madagascar"
+- label: "The smallest"
+  value: "Brookesia nana, 13.5 mm body length for the male"
+- label: "Where to look"
+  value: "Night walks in the rainforests of the north and east"
+sections:
+- heading: "Chameleons of the leaf litter"
+  paragraphs:
+  - "Brookesia don't climb high. By day they walk slowly on the ground among dead leaves, catching tiny insects with a projectile tongue like the big chameleons. At night they climb onto a stem or a blade of grass to sleep, a few centimetres off the ground."
+  - "Unlike their cousins, they barely change colour. Their defence is to look like a leaf. When disturbed, many drop to the ground and stay still, stiff as a twig."
+- heading: "Brookesia nana, champion of the tiny"
+  paragraphs:
+  - "Described in 2021 by a German-Malagasy team, Brookesia nana comes from the Sorata massif in northern Madagascar. The male measures 13.5 mm from snout to vent, 21.6 mm including the tail: it may be the smallest reptile known. The female is a little larger."
+  - "The only two individuals studied were found in 2012 by Angeluc Razafimanantsoa, a guide at Montagne d'Ambre National Park. The Sorata forest is degraded, and researchers fear for the species' future."
+- heading: "Brookesia nofy, discovered thanks to travellers"
+  photo: img/brookesia-nofy
+  caption: "Brookesia nofy, photographed at the Palmarium on the Pangalanes canal, where the species was discovered."
+  paragraphs:
+  - "Brookesia nofy was described in September 2024 in the journal Zootaxa. It lives in the small coastal forest of Ankanin'ny Nofy, near the Palmarium, on the Pangalanes canal. The male's body is about 20 mm long, a little over 3 cm with the tail."
+  - "It all started with photos taken by visitors and shared online. Researchers came to check, found about a dozen individuals and confirmed a new species. It is the first miniature Brookesia known from a littoral forest on the east coast, one of the most threatened habitats on the island."
+- heading: "Where and how to see them"
+  bullets:
+  - "At Montagne d'Ambre, on a night walk with a guide: several species live there."
+  - "Around the Palmarium and Ankanin'ny Nofy, on the Pangalanes canal, with a local guide."
+  - "In the eastern rainforests, such as Andasibe and Ranomafana, where other Brookesia are found."
+  - "At night, by torchlight: the guide spots them asleep on a stem, which is far easier than on the ground by day."
+tips:
+- kind: bonplan
+  text: "Ask your guide to look for Brookesia during the night walk, and walk slowly behind them: they often sleep right at the edge of the trail."
+- kind: avoid
+  text: "Putting them on a finger or a coin for a photo. They are fragile, and a fall of a few centimetres off their stem can injure them."
+faq:
+- q: "What is the smallest chameleon in the world?"
+  a: "Brookesia nana, described in 2021 in northern Madagascar. The male measures 13.5 mm from snout to vent, which may make it the smallest reptile known."
+- q: "Can you see Brookesia nana?"
+  a: "Only with great difficulty. It is known from just two individuals in the Sorata massif, an area few people visit. Other Brookesia, almost as small, are easier to see at Montagne d'Ambre."
+sources:
+- name: "Glaw et al., Scientific Reports, 2021: description of Brookesia nana"
+  url: "https://www.nature.com/articles/s41598-020-80955-1"
+- name: "Reptile Database: Brookesia nofy"
+  url: "https://reptile-database.reptarium.cz/species?genus=Brookesia&species=nofy"
+related:
+- nature/cameleons
+- destinations/montagne-d-ambre
+- destinations/canal-des-pangalanes
+- preparer/balades-de-nuit

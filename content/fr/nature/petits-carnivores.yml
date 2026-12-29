@@ -1,0 +1,59 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Petits carnivores"
+title: "Fanaloka, falanouc, vontsira : les petits carnivores de l'île"
+description: "Le fossa n'est pas seul : Madagascar compte dix carnivores, tous d'une famille propre à l'île. Vontsira à queue annelée, fanaloka, falanouc, et où les croiser."
+intro: "Quand on parle des carnivores de Madagascar, on pense au fossa. Il a pourtant neuf cousins, tous plus petits, tous issus d'un même ancêtre arrivé sur l'île il y a une vingtaine de millions d'années. Certains ressemblent à des mangoustes, d'autres à des civettes. On croise le plus facilement le vontsira à queue annelée, curieux et actif le jour."
+"facts_title": "L'essentiel"
+facts:
+- label: "Espèces"
+  value: "Dix, toutes endémiques"
+- label: "Famille"
+  value: "Eupléridés, propre à Madagascar"
+- label: "Le plus facile à voir"
+  value: "Le vontsira à queue annelée"
+- label: "Menaces"
+  value: "Déforestation, chiens et chats errants"
+sections:
+- heading: "Une seule famille, dix espèces"
+  paragraphs:
+  - "Tous les carnivores de Madagascar descendent d'un seul ancêtre, proche des mangoustes. Sur l'île, ce groupe a pris des formes très différentes : le fossa ressemble à un petit puma, le fanaloka à une civette, les vontsira à des mangoustes."
+  - "On les classe en deux groupes : celui des mangoustes de Madagascar, avec les vontsira, et celui du fossa, du fanaloka et des falanoucs."
+- heading: "Le vontsira à queue annelée"
+  paragraphs:
+  - "Roux, avec une queue rayée de noir, il vit dans les forêts humides et se montre souvent le jour. Il fouille les sous-bois, grimpe aux troncs et vient parfois voir ce qui se passe près des campements. C'est le petit carnivore que les voyageurs photographient le plus."
+- heading: "Fanaloka et falanouc, les discrets"
+  paragraphs:
+  - "Le fanaloka ressemble à une petite civette tachetée. Il sort la nuit dans les forêts humides de l'Est et du Nord, et on peut le voir pendant une balade nocturne."
+  - "Les falanoucs sont plus étranges encore : un museau fin, de petites dents, et un régime fait surtout de vers de terre et d'escargots. Il en existe deux espèces, toutes deux menacées et rarement vues."
+  - "Dans l'Ouest, à Kirindy, vit le vontsira à bandes étroites, un petit carnivore rayé de la forêt sèche. Un autre, le vontsira de Durrell, n'a été décrit qu'en 2010, dans les marais du lac Alaotra."
+- heading: "Où les voir"
+  bullets:
+  - "La Montagne d'Ambre et Ranomafana, pour le vontsira à queue annelée, souvent en journée."
+  - "Les balades de nuit à Ranomafana ou à la Montagne d'Ambre, pour le fanaloka."
+  - "Kirindy, dans l'Ouest, pour le vontsira à bandes étroites et le fossa."
+  - "Les sentiers calmes, tôt le matin, avec un guide qui connaît les passages."
+tips:
+- kind: bonplan
+  text: "Signalez au guide que les petits carnivores vous intéressent. Ils sont souvent aperçus au bord des sentiers ou près des camps, et le guide saura où regarder."
+- kind: avoid
+  text: "Laisser de la nourriture à leur portée dans les campements. Cela les habitue aux humains et les expose aux chiens."
+faq:
+- q: "Le fossa est-il le seul carnivore de Madagascar ?"
+  a: "Non. L'île compte dix espèces de carnivores, toutes de la famille des Eupléridés, qui n'existe qu'à Madagascar. Le fossa est le plus grand."
+- q: "Ces animaux sont-ils dangereux ?"
+  a: "Non. Ils sont petits et évitent les humains. Ne les nourrissez pas et ne cherchez pas à les toucher."
+sources:
+- name: "Duke Lemur Center : les carnivores de Madagascar (en anglais)"
+  url: "https://lemur.duke.edu/?p=26380"
+- name: "Wikipedia : Eupleridae (en anglais)"
+  url: "https://en.wikipedia.org/wiki/Eupleridae"
+related:
+- nature/fossa
+- destinations/montagne-d-ambre
+- nature/foret-de-kirindy
+- destinations/lac-alaotra

@@ -1,0 +1,55 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Fledermäuse"
+title: "Fledermäuse auf Madagaskar: Flughunde und Höhlen"
+description: "Der Madagaskar-Flughund mit über einem Meter Spannweite, Höhlenkolonien und eine Fledermausfamilie, die es nur hier gibt: wo und wie man sie beobachtet."
+intro: "Neben den Lemuren gehen sie oft vergessen, dabei gehören Fledermäuse zu den vielfältigsten Säugetieren Madagaskars. Die größte, der Flughund, hat über einen Meter Spannweite und schläft in lauten Kolonien in großen Bäumen. Andere, winzige, leben zu Tausenden in den Kalksteinhöhlen des Westens und Nordens."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Die größte"
+  value: "Der Madagaskar-Flughund, bis 1,25 m Spannweite"
+- label: "Endemische Flughunde"
+  value: "Drei Arten"
+- label: "Eine eigene Familie"
+  value: "Die Haftscheibenfledermäuse"
+- label: "Status der Flughunde"
+  value: "Gefährdet"
+sections:
+- heading: "Der Madagaskar-Flughund"
+  paragraphs:
+  - "Der Madagaskar-Flughund frisst Früchte, Blüten und Blätter. Er ist 23 bis 27 cm lang, wiegt 500 bis 750 g, und seine Flügel spannen 1 bis 1,25 m. Tagsüber schläft er kopfüber in Gruppen von mehreren hundert, manchmal tausenden Tieren, oft nahe der Küste."
+  - "Weil er Früchte frisst, verbreitet er Samen und hilft Wäldern beim Nachwachsen. Er gilt als gefährdet: Er wird wegen seines Fleisches gejagt, und die großen Schlafbäume verschwinden."
+- heading: "Fledermäuse der Höhlen"
+  paragraphs:
+  - "Die Kalkmassive des Westens und Nordens wie das Ankarana oder die Höhlen von Anjohibe beherbergen große Kolonien kleiner insektenfressender Fledermäuse. Sie fliegen in der Dämmerung aus und vertilgen jede Nacht riesige Mengen Insekten."
+  - "Madagaskar hat zudem eine eigene Familie, die Haftscheibenfledermäuse. Sie tragen Haftscheiben an Hand- und Fußgelenken und kommen nirgendwo sonst vor."
+- heading: "Wo man sie sieht"
+  bullets:
+  - "Berenty, wo eine Flughundkolonie in den großen Bäumen des Galeriewalds schläft."
+  - "Die Höhlen von Ankarana und Anjohibe, mit Führer."
+  - "In der Dämmerung am Wasser oder am Waldrand: Die Flughunde ziehen auf dem Weg zum Fressen über Sie hinweg."
+  - "Entlang der Küsten, wo Führer oft einen Schlafbaum kennen."
+tips:
+- kind: bonplan
+  text: "Um Flughunde im Flug zu sehen, stellen Sie sich bei Sonnenuntergang an einen Waldrand mit freiem Blick auf den Himmel."
+- kind: avoid
+  text: "Rufen, klatschen oder eine Kolonie anleuchten, damit sie auffliegt. Gestörte Kolonien geben ihren Schlafplatz manchmal auf."
+faq:
+- q: "Sind die Fledermäuse Madagaskars gefährlich?"
+  a: "Nein, solange man sie nicht berührt. Wie überall gilt: Fassen Sie nie eine Fledermaus an, auch keine verletzte, und waschen Sie sich gründlich die Hände, falls es doch passiert."
+- q: "Essen Madagassen Flughunde?"
+  a: "In manchen Regionen ja. Diese Jagd ist ein Grund, warum die Art als gefährdet gilt."
+sources:
+- name: "Wikipedia: Liste der Fledermäuse Madagaskars (englisch)"
+  url: "https://en.wikipedia.org/wiki/List_of_bats_of_Madagascar"
+- name: "Animal Diversity Web: der Madagaskar-Flughund (englisch)"
+  url: "https://animaldiversity.org/accounts/Pteropus_rufus/"
+related:
+- destinations/berenty
+- destinations/grottes-d-anjohibe
+- destinations/ankarana
+- nature/aye-aye

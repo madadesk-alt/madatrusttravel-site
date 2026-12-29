@@ -1,0 +1,59 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Kleine Raubtiere"
+title: "Fanaloka, Falanuk, Vontsira: die kleinen Raubtiere der Insel"
+description: "Die Fossa ist nicht allein: Madagaskar hat zehn Raubtierarten aus einer Familie, die es nur hier gibt. Ringelschwanzmungo, Fanaloka, Falanuk, wo man sie sieht."
+intro: "Wer an Madagaskars Raubtiere denkt, denkt an die Fossa. Dabei hat sie neun Verwandte, alle kleiner, alle Nachfahren eines Vorfahren, der die Insel vor rund zwanzig Millionen Jahren erreichte. Manche ähneln Mangusten, andere Schleichkatzen. Am leichtesten sieht man den Ringelschwanzmungo, neugierig und tagaktiv."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Arten"
+  value: "Zehn, alle endemisch"
+- label: "Familie"
+  value: "Madagassische Raubtiere, nur auf Madagaskar"
+- label: "Am leichtesten zu sehen"
+  value: "Der Ringelschwanzmungo"
+- label: "Bedrohungen"
+  value: "Abholzung, streunende Hunde und Katzen"
+sections:
+- heading: "Eine Familie, zehn Arten"
+  paragraphs:
+  - "Alle Raubtiere Madagaskars stammen von einem einzigen Vorfahren ab, der den Mangusten nahestand. Auf der Insel entwickelte die Gruppe sehr verschiedene Formen: Die Fossa sieht aus wie ein kleiner Puma, die Fanaloka wie eine Schleichkatze, die Vontsira wie Mangusten."
+  - "Man teilt sie in zwei Gruppen: die madagassischen Mungos mit den Vontsira und die Gruppe von Fossa, Fanaloka und Falanuks."
+- heading: "Der Ringelschwanzmungo"
+  paragraphs:
+  - "Rötlich, mit schwarz geringeltem Schwanz, lebt er in den Regenwäldern und zeigt sich oft am Tag. Er stöbert im Unterholz, klettert auf Stämme und schaut manchmal neugierig an Camps vorbei. Er ist das kleine Raubtier, das Reisende am häufigsten fotografieren."
+- heading: "Fanaloka und Falanuk, die Unauffälligen"
+  paragraphs:
+  - "Die Fanaloka sieht aus wie eine kleine gefleckte Schleichkatze. Sie ist nachts in den Regenwäldern des Ostens und Nordens unterwegs, und man kann sie bei einer Nachtwanderung sehen."
+  - "Die Falanuks sind noch seltsamer: eine dünne Schnauze, kleine Zähne und eine Nahrung vor allem aus Regenwürmern und Schnecken. Es gibt zwei Arten, beide bedroht und selten gesehen."
+  - "Im Westen, in Kirindy, lebt der Schmalstreifenmungo, ein kleines gestreiftes Raubtier des Trockenwalds. Ein weiterer, der Durrell-Mungo, wurde erst 2010 beschrieben, in den Sümpfen des Alaotra-Sees."
+- heading: "Wo man sie sieht"
+  bullets:
+  - "Montagne d'Ambre und Ranomafana, für den Ringelschwanzmungo, oft am Tag."
+  - "Nachtwanderungen in Ranomafana oder an der Montagne d'Ambre, für die Fanaloka."
+  - "Kirindy im Westen, für den Schmalstreifenmungo und die Fossa."
+  - "Ruhige Wege am frühen Morgen, mit einem Führer, der ihre Wechsel kennt."
+tips:
+- kind: bonplan
+  text: "Sagen Sie Ihrem Führer, dass Sie sich für kleine Raubtiere interessieren. Man sieht sie oft am Wegrand oder bei den Camps, und er weiß, wo man schauen muss."
+- kind: avoid
+  text: "Futter in Camps für sie liegen lassen. Das gewöhnt sie an Menschen und bringt sie in Gefahr durch Hunde."
+faq:
+- q: "Ist die Fossa das einzige Raubtier Madagaskars?"
+  a: "Nein. Die Insel hat zehn Raubtierarten, alle aus der Familie der Madagassischen Raubtiere, die es nur auf Madagaskar gibt. Die Fossa ist die größte."
+- q: "Sind diese Tiere gefährlich?"
+  a: "Nein. Sie sind klein und meiden Menschen. Füttern Sie sie nicht und versuchen Sie nicht, sie anzufassen."
+sources:
+- name: "Duke Lemur Center: Raubtiere Madagaskars (englisch)"
+  url: "https://lemur.duke.edu/?p=26380"
+- name: "Wikipedia: Eupleridae (englisch)"
+  url: "https://en.wikipedia.org/wiki/Eupleridae"
+related:
+- nature/fossa
+- destinations/montagne-d-ambre
+- nature/foret-de-kirindy
+- destinations/lac-alaotra

@@ -1,0 +1,57 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Varis"
+title: "Die Varis, die größten vierbeinigen Lemuren"
+description: "Schwarzweißer und Roter Vari: Rufe, die Hunderte Meter weit tragen, vom Aussterben bedrohte Bestäuber des Baums der Reisenden. Wo man sie hört und sieht."
+intro: "Varis hört man oft, bevor man sie sieht. Ihr Ruf, ein heiseres Bellen im Chor, trägt Hunderte Meter weit durch den Wald. Sie sind die größten Lemuren, die auf vier Beinen laufen, mit einer dicken Halskrause aus Fell. Es gibt zwei Arten, beide aus dem Osten und beide vom Aussterben bedroht."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Arten"
+  value: "Schwarzweißer Vari, Roter Vari"
+- label: "Status"
+  value: "Vom Aussterben bedroht"
+- label: "Besonderheit"
+  value: "Bestäuber des Baums der Reisenden"
+- label: "Wo man sie sieht"
+  value: "Masoala, Regenwälder im Osten"
+sections:
+- heading: "Zwei Arten, zwei Farben"
+  paragraphs:
+  - "Der Schwarzweiße Vari lebt in den Regenwäldern des Ostens, von Nord bis Süd. Der Rote Vari mit rot-schwarzem Fell lebt nur auf der Halbinsel Masoala. Beide tragen eine breite Halskrause."
+  - "Sie verbringen ihr Leben in der Höhe, springen auf allen vieren von Ast zu Ast und kommen selten auf den Boden."
+- heading: "Rufe, die den Wald durchqueren"
+  paragraphs:
+  - "Vari-Gruppen verständigen sich mit sehr kräftigen Rufen, die mehrere hundert Meter weit tragen. Fängt eine Gruppe an, antworten die Nachbarn, und der ganze Wald hallt wider. Es ist einer der eindrucksvollsten Klänge der Wälder im Osten."
+- heading: "Bestäuber und ungewöhnliche Eltern"
+  paragraphs:
+  - "Varis fressen vor allem Früchte, aber auch Nektar. Sie öffnen die Blüten des Ravenala, des Baums der Reisenden, um den Nektar zu trinken, und ziehen mit Pollen im Fell weiter. Oft gelten sie als die größten Bestäuber der Welt."
+  - "Ihre Art, Junge aufzuziehen, ist bei Primaten selten. Die Weibchen bekommen oft zwei bis vier Junge auf einmal und lassen sie in einem Nest oder im Laub versteckt zurück, während sie Nahrung suchen."
+- heading: "Wo man sie sieht"
+  bullets:
+  - "Masoala, für den Roten Vari, mit Führer im Primärwald."
+  - "Die Regenwälder des Ostens wie Ranomafana oder Mantadia, für den Schwarzweißen Vari, mit Geduld."
+  - "Am Morgen, wenn die Gruppen rufen: Folgen Sie dem Klang mit Ihrem Führer."
+tips:
+- kind: bonplan
+  text: "Wenn Sie einen Vari rufen hören, bleiben Sie stehen und lassen Sie den Führer hören, woher der Ruf kommt. Direkt nach dem Rufen bewegen sich die Gruppen wenig."
+- kind: avoid
+  text: "Sie in Parks füttern, wo manche Varis an Besucher gewöhnt sind. Aus der Hand gereichtes Obst macht sie krank und abhängig."
+faq:
+- q: "Warum sind Varis so bedroht?"
+  a: "Sie brauchen große, intakte Wälder, und ihr Lebensraum schrumpft durch Rodung und Holzeinschlag. Außerdem werden sie wegen ihres Fleisches gejagt."
+- q: "Wo sieht man den Roten Vari?"
+  a: "Nur auf der Halbinsel Masoala im Nordosten. Man fliegt nach Maroantsetra und fährt dann mit dem Boot."
+sources:
+- name: "Duke Lemur Center: Schwarzweißer Vari (englisch)"
+  url: "https://lemur.duke.edu/discover/meet-the-lemurs/black-white-ruffed-lemur/"
+- name: "Smithsonian National Zoo: Schwarzweißer Vari (englisch)"
+  url: "https://nationalzoo.si.edu/animals/black-and-white-ruffed-lemur"
+related:
+- destinations/masoala
+- destinations/ranomafana
+- nature/ravinala
+- nature/lemuriens

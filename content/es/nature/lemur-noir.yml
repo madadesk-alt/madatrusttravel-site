@@ -1,0 +1,58 @@
+template: article
+kicker: "Fauna y flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna y flora"
+name: "Lémur negro"
+title: "El lémur negro y sus primos, los lémures pardos"
+description: "En el lémur negro de Nosy Be, solo los machos son negros. Quiénes son los lémures del género Eulemur, del lémur de ojos azules al lémur coronado, y dónde verlos."
+intro: "En Nosy Komba o en Lokobe, el primer lémur que ven muchos viajeros es el lémur negro. Sorpresa: solo el macho es negro. La hembra es pardo rojiza, con grandes mechones blancos en las orejas. Pertenece a los Eulemur, los lémures pardos, un grupo de una docena de especies que se encuentra en casi todos los bosques de la isla."
+"facts_title": "Lo esencial"
+facts:
+- label: "Género"
+  value: "Eulemur, los lémures pardos"
+- label: "Especies"
+  value: "Una docena"
+- label: "El más visto"
+  value: "El lémur negro, en Nosy Be y Nosy Komba"
+- label: "Actividad"
+  value: "Activos de día y de noche"
+sections:
+- heading: "Machos negros, hembras pardas"
+  paragraphs:
+  - "En el lémur negro, el macho es negro de la cabeza a la cola, con mechones negros en las orejas. La hembra es parda o rojiza, con el vientre claro y grandes mechones blancos. Todas las crías nacen del color de la madre, y los machos jóvenes se vuelven negros a las cinco o seis semanas."
+  - "Como en muchos lémures, son las hembras las que dominan el grupo y comen primero."
+- heading: "El lémur de ojos azules"
+  paragraphs:
+  - "Justo al sur, en la península de Sahamalaza, vive un pariente cercano: el lémur de ojos azules. Se parece al lémur negro pero tiene los ojos de un azul intenso, algo raro entre los primates, y no tiene mechones en las orejas. Está en peligro crítico."
+- heading: "Una docena de lémures pardos"
+  paragraphs:
+  - "Los Eulemur se parecen en tamaño y silueta, pero cada región tiene los suyos. El lémur coronado vive en el extremo norte, en el Ankarana y la Montagne d'Ambre. El lémur de frente roja se ve en Kirindy, en el oeste. El lémur de vientre rojo vive en bosques húmedos como Ranomafana."
+  - "Son activos de día y parte de la noche, según la estación. Se les ve a menudo en pequeños grupos que se mueven ruidosamente por los árboles."
+- heading: "Dónde verlos"
+  bullets:
+  - "Nosy Komba y la reserva de Lokobe, en Nosy Be, para el lémur negro."
+  - "Sahamalaza, para el lémur de ojos azules."
+  - "El Ankarana y la Montagne d'Ambre, para el lémur coronado."
+  - "Kirindy y Ranomafana, para otros lémures pardos."
+tips:
+- kind: bonplan
+  text: "En Lokobe, ve temprano: allí los lémures negros son salvajes, y la mañana es el mejor momento para encontrarlos."
+- kind: avoid
+  text: "Darles plátanos en Nosy Komba. Es una costumbre antigua del pueblo, pero la comida humana los enferma y los vuelve agresivos entre ellos."
+faq:
+- q: "¿Por qué las hembras del lémur negro son pardas?"
+  a: "Es un rasgo de la especie: machos y hembras tienen pelajes distintos. Todas las crías nacen pardas, y solo los machos se vuelven negros al cabo de unas semanas."
+- q: "¿Dónde ver lémures negros con seguridad?"
+  a: "En Nosy Komba, donde viven cerca del pueblo. Para verlos en estado salvaje, la reserva de Lokobe, en Nosy Be, es la mejor opción."
+sources:
+- name: "Duke Lemur Center: lémur negro (en inglés)"
+  url: "https://lemur.duke.edu/common-black-lemur"
+- name: "Animal Diversity Web: Eulemur macaco (en inglés)"
+  url: "https://animaldiversity.org/accounts/Eulemur_macaco/"
+related:
+- destinations/nosy-komba
+- destinations/lokobe
+- destinations/sahamalaza
+- nature/lemuriens

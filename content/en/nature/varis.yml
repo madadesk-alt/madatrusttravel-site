@@ -1,0 +1,57 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Ruffed lemurs"
+title: "Ruffed lemurs, the largest four-legged lemurs"
+description: "Black-and-white and red ruffed lemurs: calls that carry hundreds of metres, critically endangered pollinators of the traveller's tree. Where to hear and see them."
+intro: "You often hear ruffed lemurs before you see them. Their call, a hoarse bark given in chorus, carries hundreds of metres through the forest. They are the largest lemurs that walk on four legs, with a thick ruff of fur around the neck. There are two species, both from the east, and both critically endangered."
+"facts_title": "Key facts"
+facts:
+- label: "Species"
+  value: "Black-and-white ruffed lemur, red ruffed lemur"
+- label: "Status"
+  value: "Critically endangered"
+- label: "Special trait"
+  value: "Pollinators of the traveller's tree"
+- label: "Where to see them"
+  value: "Masoala, eastern rainforests"
+sections:
+- heading: "Two species, two colours"
+  paragraphs:
+  - "The black-and-white ruffed lemur lives in the eastern rainforests, from north to south. The red ruffed lemur, with red and black fur, lives only on the Masoala peninsula. Both wear a wide ruff, hence their name."
+  - "They spend their lives high up, leaping from branch to branch on all fours, and rarely come down to the ground."
+- heading: "Calls that cross the forest"
+  paragraphs:
+  - "Ruffed lemur groups communicate with very powerful calls that carry several hundred metres. When one group starts, the neighbours answer, and the whole forest rings. It is one of the most striking sounds of the eastern forests."
+- heading: "Pollinators and unusual parents"
+  paragraphs:
+  - "Ruffed lemurs eat mostly fruit, but also nectar. They open the flowers of the ravenala, the traveller's tree, to drink the nectar, and leave with their fur covered in pollen. They are often described as the largest pollinators in the world."
+  - "The way they raise their young is rare among primates. Females often have two to four young at a time, which they leave in a nest or hidden in the foliage while they look for food."
+- heading: "Where to see them"
+  bullets:
+  - "Masoala, for the red ruffed lemur, with a guide in the primary forest."
+  - "The eastern rainforests, such as Ranomafana or Mantadia, for the black-and-white ruffed lemur, with patience."
+  - "In the morning, when the groups call: follow the sound with your guide."
+tips:
+- kind: bonplan
+  text: "When you hear a ruffed lemur call, stop and let the guide listen to where it comes from. Groups move little just after calling."
+- kind: avoid
+  text: "Feeding them in parks where some ruffed lemurs are used to visitors. Fruit given by hand makes them ill and dependent."
+faq:
+- q: "Why are ruffed lemurs so threatened?"
+  a: "They need large, intact forests, and their habitat is shrinking through clearing and logging. They are also hunted for meat."
+- q: "Where can you see the red ruffed lemur?"
+  a: "Only on the Masoala peninsula in the north-east. You get there by flying to Maroantsetra, then by boat."
+sources:
+- name: "Duke Lemur Center: black-and-white ruffed lemur"
+  url: "https://lemur.duke.edu/discover/meet-the-lemurs/black-white-ruffed-lemur/"
+- name: "Smithsonian National Zoo: black-and-white ruffed lemur"
+  url: "https://nationalzoo.si.edu/animals/black-and-white-ruffed-lemur"
+related:
+- destinations/masoala
+- destinations/ranomafana
+- nature/ravinala
+- nature/lemuriens

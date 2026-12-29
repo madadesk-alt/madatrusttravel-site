@@ -1,0 +1,58 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Black lemur"
+title: "The black lemur and its cousins, the brown lemurs"
+description: "In the black lemur of Nosy Be, only the males are black. Meet the Eulemur lemurs, from the blue-eyed black lemur to the crowned lemur, and where to see them."
+intro: "At Nosy Komba or Lokobe, the first lemur many travellers meet is the black lemur. The surprise: only the male is black. The female is reddish-brown, with big white tufts on her ears. It belongs to Eulemur, the brown lemurs, a group of about a dozen species found in almost every forest on the island."
+"facts_title": "Key facts"
+facts:
+- label: "Genus"
+  value: "Eulemur, the brown lemurs"
+- label: "Species"
+  value: "About a dozen"
+- label: "Most often seen"
+  value: "The black lemur, on Nosy Be and Nosy Komba"
+- label: "Activity"
+  value: "Active by day and by night"
+sections:
+- heading: "Black males, brown females"
+  paragraphs:
+  - "In the black lemur, the male is black from head to tail, with black ear tufts. The female is brown or reddish, with a pale belly and big white tufts. All babies are born their mother's colour, and young males turn black after five to six weeks."
+  - "As in many lemurs, the females dominate the group and eat first."
+- heading: "The blue-eyed black lemur"
+  paragraphs:
+  - "Just to the south, on the Sahamalaza peninsula, lives a close relative: the blue-eyed black lemur. It looks like the black lemur but has bright blue eyes, rare among primates, and no ear tufts. It is critically endangered."
+- heading: "A dozen brown lemurs"
+  paragraphs:
+  - "Eulemur lemurs are alike in size and shape, but each region has its own. The crowned lemur lives in the far north, at Ankarana and Montagne d'Ambre. The red-fronted lemur is seen at Kirindy, in the west. The red-bellied lemur lives in rainforests such as Ranomafana."
+  - "They are active by day and for part of the night, depending on the season. You often see them in small groups moving noisily through the trees."
+- heading: "Where to see them"
+  bullets:
+  - "Nosy Komba and the Lokobe reserve on Nosy Be, for the black lemur."
+  - "Sahamalaza, for the blue-eyed black lemur."
+  - "Ankarana and Montagne d'Ambre, for the crowned lemur."
+  - "Kirindy and Ranomafana, for other brown lemurs."
+tips:
+- kind: bonplan
+  text: "At Lokobe, go early: the black lemurs there are wild, and morning is the best time to meet them."
+- kind: avoid
+  text: "Giving them bananas on Nosy Komba. It is an old village habit, but human food makes them ill and aggressive with each other."
+faq:
+- q: "Why are female black lemurs brown?"
+  a: "It is a trait of the species: males and females have different coats. All babies are born brown, and only the males turn black after a few weeks."
+- q: "Where can you be sure of seeing black lemurs?"
+  a: "On Nosy Komba, where they live near the village. To see them in the wild, the Lokobe reserve on Nosy Be is the best choice."
+sources:
+- name: "Duke Lemur Center: black lemur"
+  url: "https://lemur.duke.edu/common-black-lemur"
+- name: "Animal Diversity Web: Eulemur macaco"
+  url: "https://animaldiversity.org/accounts/Eulemur_macaco/"
+related:
+- destinations/nosy-komba
+- destinations/lokobe
+- destinations/sahamalaza
+- nature/lemuriens

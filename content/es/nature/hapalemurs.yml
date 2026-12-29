@@ -1,0 +1,58 @@
+template: article
+kicker: "Fauna y flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna y flora"
+name: "Lémures del bambú"
+title: "Los lémures del bambú de Madagascar"
+description: "Los lémures del bambú viven de bambú, y uno de ellos traga cada día cianuro suficiente para matar a varios animales de su tamaño. Especies, vida y dónde verlos."
+intro: "Los lémures del bambú son de tamaño mediano, de pelo gris o rojizo, y pasan el día masticando. Su alimento principal es el bambú: brotes tiernos, hojas, base de los tallos. Uno de ellos, el lémur dorado del bambú, come bambúes tan ricos en cianuro que todavía no se sabe bien cómo lo resiste."
+"facts_title": "Lo esencial"
+facts:
+- label: "Nombre común"
+  value: "Lémures del bambú"
+- label: "El más famoso"
+  value: "El lémur dorado del bambú, descubierto en Ranomafana en los años ochenta"
+- label: "Dieta"
+  value: "Sobre todo bambú"
+- label: "Dónde verlos"
+  value: "Ranomafana, Andasibe, lago Alaotra"
+sections:
+- heading: "Lémures que comen bambú"
+  paragraphs:
+  - "Pocos animales en el mundo viven del bambú: el panda gigante, el panda rojo y, en Madagascar, los lémures del bambú. Hay varias especies, entre ellas el lémur gris del bambú, el más extendido, y el gran lémur del bambú, uno de los lémures más amenazados."
+  - "Son activos de día y al anochecer. A menudo se les localiza por el ruido: un crujido de tallo y luego el masticar de un animal sentado en un bambusal."
+- heading: "El lémur dorado del bambú y el cianuro"
+  paragraphs:
+  - "El lémur dorado del bambú se descubrió en los años ochenta, en el bosque que se convirtió en el parque nacional de Ranomafana. De hecho, el parque se creó en parte para protegerlo. Está en peligro crítico."
+  - "Se alimenta sobre todo de bambú gigante, cuyos brotes contienen cianuro. Un adulto come unos 500 g al día, más o menos doce veces la dosis mortal para un animal de su tamaño. Cómo lo soporta sigue sin entenderse bien. En Ranomafana conviven tres especies de lémures del bambú, que se reparten los bambúes del bosque."
+- heading: "El bandro, el lémur que nada"
+  paragraphs:
+  - "En el lago Alaotra vive el bandro, un lémur del bambú que no existe en ningún otro lugar. No vive entre bambúes sino entre los juncos de los pantanos, y nada, algo que casi ningún otro lémur hace. Los pantanos retroceden ante los arrozales, y la especie está muy amenazada."
+- heading: "Dónde verlos"
+  bullets:
+  - "Ranomafana, el mejor lugar: los guías saben dónde están los grupos de lémures dorados y grises."
+  - "Andasibe, donde el lémur gris del bambú es bastante fácil de ver en la reserva."
+  - "El lago Alaotra, en piragua entre los juncos, para el bandro."
+  - "Por la mañana, cuando comen mucho y se mueven poco."
+tips:
+- kind: bonplan
+  text: "En Ranomafana, di al guía desde el principio que quieres ver el lémur dorado del bambú. Los grupos tienen zonas conocidas y organizará la caminata en función de ellas."
+- kind: avoid
+  text: "Salir del sendero para acercarse a un bambusal. El ruido ahuyenta a los animales, y el bambú corta la piel."
+faq:
+- q: "¿Por qué el lémur dorado del bambú no muere por el cianuro?"
+  a: "Todavía nadie lo sabe con certeza. Traga cada día mucho más que la dosis mortal para un animal de su tamaño, pero el mecanismo que lo protege sigue sin explicarse."
+- q: "¿Es fácil ver un lémur del bambú?"
+  a: "El lémur gris del bambú, sí, en Andasibe o Ranomafana. El lémur dorado requiere un buen guía y algo de suerte, en Ranomafana."
+sources:
+- name: "Universidad de Cornell: el lémur dorado del bambú y el cianuro (en inglés)"
+  url: "https://poisonousplants.ansci.cornell.edu/adapt/lemur.html"
+- name: "Wikipedia: Hapalemur aureus (en inglés)"
+  url: "https://en.wikipedia.org/wiki/Golden_bamboo_lemur"
+related:
+- destinations/ranomafana
+- destinations/lac-alaotra
+- nature/lemuriens
+- destinations/andasibe

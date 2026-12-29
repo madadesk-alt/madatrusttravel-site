@@ -1,0 +1,55 @@
+template: article
+kicker: "动物与植物"
+breadcrumb:
+- name: "马达加斯加"
+  page: index
+- name: "动物与植物"
+name: "蝙蝠"
+title: "马达加斯加的蝙蝠：狐蝠与洞穴"
+description: "翼展超过一米的马达加斯加狐蝠、洞穴里的蝙蝠群，以及只在这里才有的蝙蝠科：在哪里、怎样观察马达加斯加的蝙蝠。"
+intro: "在狐猴的光环下，蝙蝠常被忽略，但它们是马达加斯加种类最多的哺乳动物之一。最大的狐蝠翼展超过一米，成群挂在大树上睡觉，十分喧闹。还有一些体型很小的蝙蝠，成千上万地生活在西部和北部的石灰岩洞穴里。"
+"facts_title": "要点"
+facts:
+- label: "最大的一种"
+  value: "马达加斯加狐蝠，翼展可达1.25米"
+- label: "特有果蝠"
+  value: "三种"
+- label: "独有的一科"
+  value: "吸盘足蝠"
+- label: "狐蝠的保护状况"
+  value: "易危"
+sections:
+- heading: "马达加斯加狐蝠"
+  paragraphs:
+  - "马达加斯加狐蝠吃果实、花和叶子。体长23到27厘米，体重500到750克，翼展1到1.25米。白天它们几百只、有时上千只一起倒挂着睡觉，多在海岸附近。"
+  - "它们吃果实时会传播种子，帮助森林恢复。它们被列为易危：一方面被猎取食用，另一方面用来栖息的大树也在消失。"
+- heading: "洞穴里的蝙蝠"
+  paragraphs:
+  - "西部和北部的石灰岩山地，比如安卡拉纳和安久伊贝洞穴，栖息着大群吃昆虫的小蝙蝠。它们黄昏时飞出，每晚吃掉大量昆虫。"
+  - "马达加斯加还有自己独有的一科：吸盘足蝠。它们的手腕和脚踝上长着吸盘，世界上别处都没有。"
+- heading: "观赏地点"
+  bullets:
+  - "贝伦蒂，一群狐蝠睡在河边林的大树上。"
+  - "安卡拉纳和安久伊贝的洞穴，请向导陪同。"
+  - "黄昏时在水边或林缘：狐蝠会从你头顶飞过，前往觅食地。"
+  - "沿海地区，向导常常知道哪棵树是它们的栖息树。"
+tips:
+- kind: bonplan
+  text: "想看狐蝠飞行，就在日落时站到视野开阔的林缘。"
+- kind: avoid
+  text: "为了让蝙蝠群飞起来而大喊、拍手或用灯照。受到惊扰的蝙蝠群有时会放弃栖息地。"
+faq:
+- q: "马达加斯加的蝙蝠危险吗？"
+  a: "只要不碰就没有危险。和在任何地方一样，绝不要徒手碰蝙蝠，哪怕它受了伤；万一碰到了，请认真洗手。"
+- q: "马达加斯加人吃狐蝠吗？"
+  a: "在一些地区会吃。这种捕猎是该物种被列为易危的原因之一。"
+sources:
+- name: "维基百科：马达加斯加蝙蝠名录（英文）"
+  url: "https://en.wikipedia.org/wiki/List_of_bats_of_Madagascar"
+- name: "Animal Diversity Web：马达加斯加狐蝠（英文）"
+  url: "https://animaldiversity.org/accounts/Pteropus_rufus/"
+related:
+- destinations/berenty
+- destinations/grottes-d-anjohibe
+- destinations/ankarana
+- nature/aye-aye

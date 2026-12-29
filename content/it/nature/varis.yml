@@ -1,0 +1,57 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Vari"
+title: "I vari, i più grandi lemuri a quattro zampe"
+description: "Vari bianco e nero e vari rosso: grida udibili a centinaia di metri, impollinatori dell'albero del viaggiatore in pericolo critico. Dove sentirli e vederli."
+intro: "I vari si sentono prima di vederli. Il loro grido, una specie di latrato roco lanciato in coro, arriva a centinaia di metri nella foresta. Sono i lemuri più grandi che camminano a quattro zampe, con uno spesso collare di pelo intorno al collo. Esistono due specie, entrambe dell'Est, entrambe in pericolo critico."
+"facts_title": "L'essenziale"
+facts:
+- label: "Specie"
+  value: "Vari bianco e nero, vari rosso"
+- label: "Stato"
+  value: "In pericolo critico"
+- label: "Particolarità"
+  value: "Impollinatori dell'albero del viaggiatore"
+- label: "Dove vederli"
+  value: "Masoala, foreste pluviali dell'Est"
+sections:
+- heading: "Due specie, due colori"
+  paragraphs:
+  - "Il vari bianco e nero vive nelle foreste pluviali dell'Est, da nord a sud. Il vari rosso, dal mantello rosso e nero, vive solo sulla penisola di Masoala. Entrambi hanno un ampio collare di pelo."
+  - "Passano la vita in alto, saltano di ramo in ramo a quattro zampe e scendono di rado a terra."
+- heading: "Grida che attraversano la foresta"
+  paragraphs:
+  - "I gruppi di vari comunicano con grida potentissime, udibili a diverse centinaia di metri. Quando un gruppo comincia, i vicini rispondono e tutta la foresta risuona. È uno dei suoni più impressionanti delle foreste dell'Est."
+- heading: "Impollinatori e genitori fuori dal comune"
+  paragraphs:
+  - "I vari mangiano soprattutto frutta, ma anche nettare. Aprono i fiori del ravenala, l'albero del viaggiatore, per berne il nettare, e ripartono con il pelo coperto di polline. Sono spesso descritti come i più grandi impollinatori del mondo."
+  - "Il loro modo di allevare i piccoli è raro tra i primati. Le femmine hanno spesso da due a quattro piccoli alla volta, che lasciano in un nido o nascosti tra le foglie mentre cercano cibo."
+- heading: "Dove vederli"
+  bullets:
+  - "Masoala, per il vari rosso, con una guida nella foresta primaria."
+  - "Le foreste pluviali dell'Est, come Ranomafana o Mantadia, per il vari bianco e nero, con pazienza."
+  - "Al mattino, quando i gruppi gridano: seguite il suono con la guida."
+tips:
+- kind: bonplan
+  text: "Quando sentite gridare un vari, fermatevi e lasciate che la guida ascolti da dove viene. I gruppi si spostano poco subito dopo aver gridato."
+- kind: avoid
+  text: "Dargli da mangiare nei parchi dove alcuni vari sono abituati ai visitatori. La frutta data a mano li fa ammalare e li rende dipendenti."
+faq:
+- q: "Perché i vari sono così minacciati?"
+  a: "Hanno bisogno di grandi foreste intatte, e il loro habitat si riduce per i disboscamenti e il taglio del legno. Sono anche cacciati per la carne."
+- q: "Dove vedere il vari rosso?"
+  a: "Solo sulla penisola di Masoala, nel nord-est. Ci si arriva in aereo fino a Maroantsetra, poi in barca."
+sources:
+- name: "Duke Lemur Center: vari bianco e nero (in inglese)"
+  url: "https://lemur.duke.edu/discover/meet-the-lemurs/black-white-ruffed-lemur/"
+- name: "Smithsonian National Zoo: vari bianco e nero (in inglese)"
+  url: "https://nationalzoo.si.edu/animals/black-and-white-ruffed-lemur"
+related:
+- destinations/masoala
+- destinations/ranomafana
+- nature/ravinala
+- nature/lemuriens

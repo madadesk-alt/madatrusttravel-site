@@ -1,0 +1,57 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Varis"
+title: "Les varis, les plus grands lémuriens à quatre pattes"
+description: "Vari noir et blanc et vari roux : des cris qui portent à des centaines de mètres, des pollinisateurs du ravinala en danger critique. Où les entendre et les voir."
+intro: "On entend souvent les varis avant de les voir. Leur cri, une sorte d'aboiement rauque lancé en chœur, porte à des centaines de mètres dans la forêt. Ce sont les plus grands lémuriens qui marchent à quatre pattes, avec une épaisse collerette de poils autour du cou. Il en existe deux espèces, toutes deux de l'Est, et toutes deux en danger critique."
+"facts_title": "L'essentiel"
+facts:
+- label: "Espèces"
+  value: "Vari noir et blanc, vari roux"
+- label: "Statut"
+  value: "En danger critique"
+- label: "Particularité"
+  value: "Pollinisateurs du ravinala"
+- label: "Où les voir"
+  value: "Masoala, forêts humides de l'Est"
+sections:
+- heading: "Deux espèces, deux couleurs"
+  paragraphs:
+  - "Le vari noir et blanc vit dans les forêts humides de l'Est, du nord au sud. Le vari roux, au pelage rouge et noir, ne vit que sur la presqu'île de Masoala. Les deux portent une large collerette, d'où leur nom anglais, ruffed lemur."
+  - "Ils passent leur vie dans les hauteurs, sautent de branche en branche à quatre pattes et descendent rarement au sol."
+- heading: "Les cris qui traversent la forêt"
+  paragraphs:
+  - "Les groupes de varis communiquent par des cris très puissants, qui portent à plusieurs centaines de mètres. Quand un groupe commence, les voisins répondent, et la forêt entière résonne. C'est un des sons les plus marquants des forêts de l'Est."
+- heading: "Pollinisateurs et parents à part"
+  paragraphs:
+  - "Les varis mangent surtout des fruits, mais aussi du nectar. Ils ouvrent les fleurs du ravinala, l'arbre du voyageur, pour en boire le nectar, et repartent le pelage couvert de pollen. On les présente souvent comme les plus grands pollinisateurs du monde."
+  - "Leur façon d'élever leurs petits est rare chez les primates. Les femelles ont souvent deux à quatre petits à la fois, qu'elles laissent dans un nid ou cachés dans le feuillage pendant qu'elles cherchent à manger."
+- heading: "Où les voir"
+  bullets:
+  - "Masoala, pour le vari roux, avec un guide dans la forêt primaire."
+  - "Les forêts humides de l'Est, comme Ranomafana ou Mantadia, pour le vari noir et blanc, avec de la patience."
+  - "Le matin, quand les groupes crient : suivez le son avec votre guide."
+tips:
+- kind: bonplan
+  text: "Quand vous entendez un vari crier, arrêtez-vous et laissez le guide écouter d'où vient le son. Les groupes se déplacent peu après avoir crié."
+- kind: avoid
+  text: "Les nourrir dans les parcs où certains varis sont habitués aux visiteurs. Les fruits donnés à la main les rendent malades et dépendants."
+faq:
+- q: "Pourquoi les varis sont-ils si menacés ?"
+  a: "Ils ont besoin de grandes forêts intactes, et leur habitat recule à cause des défrichements et de l'exploitation du bois. Ils sont aussi chassés pour leur viande."
+- q: "Où voir le vari roux ?"
+  a: "Uniquement sur la presqu'île de Masoala, dans le nord-est. On y accède en avion jusqu'à Maroantsetra, puis en bateau."
+sources:
+- name: "Duke Lemur Center : vari noir et blanc (en anglais)"
+  url: "https://lemur.duke.edu/discover/meet-the-lemurs/black-white-ruffed-lemur/"
+- name: "Smithsonian National Zoo : vari noir et blanc (en anglais)"
+  url: "https://nationalzoo.si.edu/animals/black-and-white-ruffed-lemur"
+related:
+- destinations/masoala
+- destinations/ranomafana
+- nature/ravinala
+- nature/lemuriens

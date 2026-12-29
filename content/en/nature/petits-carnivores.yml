@@ -1,0 +1,59 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Small carnivores"
+title: "Fanaloka, falanouc, vontsira: Madagascar's small carnivores"
+description: "The fossa is not alone: Madagascar has ten carnivores, all from a family found only on the island. Ring-tailed vontsira, fanaloka, falanouc, and where to spot them."
+intro: "When people talk about Madagascar's carnivores, they think of the fossa. Yet it has nine cousins, all smaller, all descended from one ancestor that reached the island some twenty million years ago. Some look like mongooses, others like civets. The easiest to see is the ring-tailed vontsira, curious and active by day."
+"facts_title": "Key facts"
+facts:
+- label: "Species"
+  value: "Ten, all endemic"
+- label: "Family"
+  value: "Eupleridae, unique to Madagascar"
+- label: "Easiest to see"
+  value: "The ring-tailed vontsira"
+- label: "Threats"
+  value: "Deforestation, stray dogs and cats"
+sections:
+- heading: "One family, ten species"
+  paragraphs:
+  - "All of Madagascar's carnivores descend from a single ancestor close to the mongooses. On the island the group took very different forms: the fossa looks like a small puma, the fanaloka like a civet, the vontsira like mongooses."
+  - "They fall into two groups: the Malagasy mongooses, with the vontsira, and the group of the fossa, the fanaloka and the falanoucs."
+- heading: "The ring-tailed vontsira"
+  paragraphs:
+  - "Reddish, with a tail ringed in black, it lives in rainforests and often shows itself by day. It forages in the undergrowth, climbs trunks and sometimes comes to see what is going on near camps. It is the small carnivore travellers photograph most."
+- heading: "Fanaloka and falanouc, the discreet ones"
+  paragraphs:
+  - "The fanaloka looks like a small spotted civet. It comes out at night in the rainforests of the east and north, and you may see it on a night walk."
+  - "The falanoucs are stranger still: a thin snout, small teeth, and a diet mostly of earthworms and snails. There are two species, both threatened and rarely seen."
+  - "In the west, at Kirindy, lives the narrow-striped vontsira, a small striped carnivore of the dry forest. Another, Durrell's vontsira, was only described in 2010, in the marshes of Lake Alaotra."
+- heading: "Where to see them"
+  bullets:
+  - "Montagne d'Ambre and Ranomafana, for the ring-tailed vontsira, often by day."
+  - "Night walks at Ranomafana or Montagne d'Ambre, for the fanaloka."
+  - "Kirindy, in the west, for the narrow-striped vontsira and the fossa."
+  - "Quiet trails early in the morning, with a guide who knows their routes."
+tips:
+- kind: bonplan
+  text: "Tell your guide you are interested in small carnivores. They are often glimpsed at the edge of trails or near camps, and the guide will know where to look."
+- kind: avoid
+  text: "Leaving food within their reach at campsites. It gets them used to people and exposes them to dogs."
+faq:
+- q: "Is the fossa Madagascar's only carnivore?"
+  a: "No. The island has ten carnivore species, all in the family Eupleridae, which exists only in Madagascar. The fossa is the largest."
+- q: "Are these animals dangerous?"
+  a: "No. They are small and avoid people. Don't feed them and don't try to touch them."
+sources:
+- name: "Duke Lemur Center: carnivores of Madagascar"
+  url: "https://lemur.duke.edu/?p=26380"
+- name: "Wikipedia: Eupleridae"
+  url: "https://en.wikipedia.org/wiki/Eupleridae"
+related:
+- nature/fossa
+- destinations/montagne-d-ambre
+- nature/foret-de-kirindy
+- destinations/lac-alaotra

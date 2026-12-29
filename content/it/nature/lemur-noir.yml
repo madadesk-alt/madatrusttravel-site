@@ -1,0 +1,58 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Lemure nero"
+title: "Il lemure nero e i suoi cugini, i lemuri bruni"
+description: "Nel lemure nero di Nosy Be, solo i maschi sono neri. Chi sono i lemuri del genere Eulemur, dal lemure dagli occhi azzurri al lemure coronato, e dove vederli."
+intro: "A Nosy Komba o a Lokobe, il primo lemure che molti viaggiatori incontrano è il lemure nero. Sorpresa: solo il maschio è nero. La femmina è bruno-rossiccia, con grandi ciuffi bianchi alle orecchie. Appartiene agli Eulemur, i lemuri bruni, un gruppo di una dozzina di specie presente in quasi tutte le foreste dell'isola."
+"facts_title": "L'essenziale"
+facts:
+- label: "Genere"
+  value: "Eulemur, i lemuri bruni"
+- label: "Specie"
+  value: "Una dozzina"
+- label: "Il più visto"
+  value: "Il lemure nero, a Nosy Be e Nosy Komba"
+- label: "Attività"
+  value: "Attivi di giorno e di notte"
+sections:
+- heading: "Maschi neri, femmine brune"
+  paragraphs:
+  - "Nel lemure nero il maschio è nero dalla testa alla coda, con ciuffi neri alle orecchie. La femmina è bruna o rossiccia, con il ventre chiaro e grandi ciuffi bianchi. Tutti i piccoli nascono del colore della madre, e i giovani maschi diventano neri dopo cinque o sei settimane."
+  - "Come in molti lemuri, sono le femmine a dominare il gruppo e a mangiare per prime."
+- heading: "Il lemure dagli occhi azzurri"
+  paragraphs:
+  - "Poco più a sud, sulla penisola di Sahamalaza, vive un parente stretto: il lemure dagli occhi azzurri. Somiglia al lemure nero ma ha occhi di un azzurro vivo, raro tra i primati, e niente ciuffi alle orecchie. È in pericolo critico."
+- heading: "Una dozzina di lemuri bruni"
+  paragraphs:
+  - "Gli Eulemur si somigliano per taglia e sagoma, ma ogni regione ha i suoi. Il lemure coronato vive all'estremo nord, all'Ankarana e alla Montagne d'Ambre. Il lemure dalla fronte rossa si vede a Kirindy, a ovest. Il lemure dal ventre rosso vive nelle foreste pluviali come Ranomafana."
+  - "Sono attivi di giorno e in parte di notte, secondo la stagione. Si vedono spesso in piccoli gruppi che si muovono rumorosi tra gli alberi."
+- heading: "Dove vederli"
+  bullets:
+  - "Nosy Komba e la riserva di Lokobe, a Nosy Be, per il lemure nero."
+  - "Sahamalaza, per il lemure dagli occhi azzurri."
+  - "L'Ankarana e la Montagne d'Ambre, per il lemure coronato."
+  - "Kirindy e Ranomafana, per altri lemuri bruni."
+tips:
+- kind: bonplan
+  text: "A Lokobe partite presto: lì i lemuri neri sono selvatici, e il mattino è il momento migliore per incontrarli."
+- kind: avoid
+  text: "Dargli banane a Nosy Komba. È un'abitudine antica del villaggio, ma il cibo umano li fa ammalare e li rende aggressivi tra loro."
+faq:
+- q: "Perché le femmine del lemure nero sono brune?"
+  a: "È una caratteristica della specie: maschi e femmine hanno mantelli diversi. Tutti i piccoli nascono bruni, e solo i maschi diventano neri dopo qualche settimana."
+- q: "Dove vedere di sicuro i lemuri neri?"
+  a: "A Nosy Komba, dove vivono vicino al villaggio. Per vederli allo stato selvatico, la riserva di Lokobe, a Nosy Be, è la scelta migliore."
+sources:
+- name: "Duke Lemur Center: lemure nero (in inglese)"
+  url: "https://lemur.duke.edu/common-black-lemur"
+- name: "Animal Diversity Web: Eulemur macaco (in inglese)"
+  url: "https://animaldiversity.org/accounts/Eulemur_macaco/"
+related:
+- destinations/nosy-komba
+- destinations/lokobe
+- destinations/sahamalaza
+- nature/lemuriens

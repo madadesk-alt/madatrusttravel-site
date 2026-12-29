@@ -1,0 +1,58 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Mohrenmaki"
+title: "Der Mohrenmaki und seine Verwandten, die Braunen Makis"
+description: "Beim Mohrenmaki von Nosy Be sind nur die Männchen schwarz. Wer die Lemuren der Gattung Eulemur sind, vom Blauaugenmaki bis zum Kronenmaki, und wo man sie sieht."
+intro: "Auf Nosy Komba oder in Lokobe ist der erste Lemur, den viele Reisende treffen, der Mohrenmaki. Die Überraschung: Nur das Männchen ist schwarz. Das Weibchen ist rotbraun, mit großen weißen Ohrbüscheln. Er gehört zu Eulemur, den Braunen Makis, einer Gruppe von etwa einem Dutzend Arten, die man in fast allen Wäldern der Insel findet."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Gattung"
+  value: "Eulemur, die Braunen Makis"
+- label: "Arten"
+  value: "Etwa ein Dutzend"
+- label: "Am häufigsten gesehen"
+  value: "Der Mohrenmaki, auf Nosy Be und Nosy Komba"
+- label: "Aktivität"
+  value: "Tag- und nachtaktiv"
+sections:
+- heading: "Schwarze Männchen, braune Weibchen"
+  paragraphs:
+  - "Beim Mohrenmaki ist das Männchen von Kopf bis Schwanz schwarz, mit schwarzen Ohrbüscheln. Das Weibchen ist braun oder rötlich, mit hellem Bauch und großen weißen Büscheln. Alle Jungen kommen in der Farbe der Mutter zur Welt, und die jungen Männchen werden nach fünf bis sechs Wochen schwarz."
+  - "Wie bei vielen Lemuren dominieren die Weibchen die Gruppe und fressen zuerst."
+- heading: "Der Blauaugenmaki"
+  paragraphs:
+  - "Etwas weiter südlich, auf der Halbinsel Sahamalaza, lebt ein naher Verwandter: der Blauaugenmaki. Er ähnelt dem Mohrenmaki, hat aber leuchtend blaue Augen, selten bei Primaten, und keine Ohrbüschel. Er ist vom Aussterben bedroht."
+- heading: "Ein Dutzend Braune Makis"
+  paragraphs:
+  - "Die Eulemur ähneln sich in Größe und Gestalt, doch jede Region hat ihre eigenen. Der Kronenmaki lebt im äußersten Norden, im Ankarana und an der Montagne d'Ambre. Den Rotstirnmaki sieht man in Kirindy im Westen. Der Rotbauchmaki lebt in Regenwäldern wie Ranomafana."
+  - "Sie sind tagsüber und je nach Jahreszeit auch einen Teil der Nacht aktiv. Oft sieht man sie in kleinen Gruppen, die sich lautstark durch die Bäume bewegen."
+- heading: "Wo man sie sieht"
+  bullets:
+  - "Nosy Komba und das Reservat Lokobe auf Nosy Be, für den Mohrenmaki."
+  - "Sahamalaza, für den Blauaugenmaki."
+  - "Ankarana und Montagne d'Ambre, für den Kronenmaki."
+  - "Kirindy und Ranomafana, für weitere Braune Makis."
+tips:
+- kind: bonplan
+  text: "Brechen Sie in Lokobe früh auf: Die Mohrenmakis sind dort wild, und der Morgen ist die beste Zeit, ihnen zu begegnen."
+- kind: avoid
+  text: "Ihnen auf Nosy Komba Bananen geben. Es ist eine alte Gewohnheit im Dorf, doch menschliche Nahrung macht sie krank und untereinander aggressiv."
+faq:
+- q: "Warum sind die Weibchen des Mohrenmakis braun?"
+  a: "Das ist ein Merkmal der Art: Männchen und Weibchen haben unterschiedliches Fell. Alle Jungen kommen braun zur Welt, und nur die Männchen werden nach einigen Wochen schwarz."
+- q: "Wo sieht man Mohrenmakis sicher?"
+  a: "Auf Nosy Komba, wo sie nahe dem Dorf leben. Um sie in freier Wildbahn zu sehen, ist das Reservat Lokobe auf Nosy Be die beste Wahl."
+sources:
+- name: "Duke Lemur Center: Mohrenmaki (englisch)"
+  url: "https://lemur.duke.edu/common-black-lemur"
+- name: "Animal Diversity Web: Eulemur macaco (englisch)"
+  url: "https://animaldiversity.org/accounts/Eulemur_macaco/"
+related:
+- destinations/nosy-komba
+- destinations/lokobe
+- destinations/sahamalaza
+- nature/lemuriens

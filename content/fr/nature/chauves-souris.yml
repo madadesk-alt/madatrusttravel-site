@@ -1,0 +1,55 @@
+template: article
+kicker: "Faune et flore"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Faune et flore"
+name: "Chauves-souris"
+title: "Les chauves-souris de Madagascar : roussettes et grottes"
+description: "La roussette de Madagascar, plus d'un mètre d'envergure, les colonies des grottes et une famille de chauves-souris qui n'existe qu'ici : où et comment les observer."
+intro: "On les oublie face aux lémuriens, pourtant les chauves-souris sont parmi les mammifères les plus variés de Madagascar. La plus grande, la roussette, dépasse le mètre d'envergure et dort en colonies bruyantes dans les grands arbres. D'autres, minuscules, vivent par milliers dans les grottes calcaires de l'Ouest et du Nord."
+"facts_title": "L'essentiel"
+facts:
+- label: "La plus grande"
+  value: "La roussette de Madagascar, jusqu'à 1,25 m d'envergure"
+- label: "Roussettes endémiques"
+  value: "Trois espèces"
+- label: "Une famille unique"
+  value: "Les Myzopodidés, à ventouses"
+- label: "Statut des roussettes"
+  value: "Vulnérables"
+sections:
+- heading: "La roussette, renard volant de Madagascar"
+  paragraphs:
+  - "La roussette de Madagascar mange des fruits, des fleurs et des feuilles. Elle mesure 23 à 27 cm de corps, pèse 500 à 750 g et ses ailes atteignent 1 à 1,25 m d'envergure. Le jour, elle dort suspendue en groupes de plusieurs centaines, parfois des milliers, souvent près des côtes."
+  - "En mangeant des fruits, elle disperse les graines et aide les forêts à repousser. Elle est classée vulnérable : on la chasse pour sa viande, et les grands arbres où elle dort disparaissent."
+- heading: "Les chauves-souris des grottes"
+  paragraphs:
+  - "Les massifs calcaires de l'Ouest et du Nord, comme l'Ankarana ou les grottes d'Anjohibe, abritent de grandes colonies de petites chauves-souris insectivores. Elles sortent au crépuscule et dévorent chaque nuit d'énormes quantités d'insectes."
+  - "Madagascar a aussi sa propre famille, les Myzopodidés, ou chauves-souris à ventouses. Elles portent des disques collants aux poignets et aux chevilles, et on ne les trouve nulle part ailleurs."
+- heading: "Où les voir"
+  bullets:
+  - "Berenty, où une colonie de roussettes dort dans les grands arbres de la forêt-galerie."
+  - "Les grottes de l'Ankarana et d'Anjohibe, avec un guide."
+  - "Au crépuscule, au bord de l'eau ou d'une lisière : les roussettes passent au-dessus de vous en partant manger."
+  - "Le long des côtes, où les guides connaissent souvent un arbre-dortoir."
+tips:
+- kind: bonplan
+  text: "Pour voir les roussettes en vol, placez-vous à la lisière d'une forêt au coucher du soleil, avec vue dégagée sur le ciel."
+- kind: avoid
+  text: "Crier, taper dans les mains ou éclairer une colonie pour la faire s'envoler. Les colonies dérangées abandonnent parfois leur dortoir."
+faq:
+- q: "Les chauves-souris de Madagascar sont-elles dangereuses ?"
+  a: "Non, tant qu'on ne les touche pas. Comme partout, ne manipulez jamais une chauve-souris, même blessée, et lavez-vous bien les mains si cela arrive."
+- q: "Les Malgaches mangent-ils des roussettes ?"
+  a: "Dans certaines régions, oui. Cette chasse est l'une des raisons pour lesquelles l'espèce est classée vulnérable."
+sources:
+- name: "Wikipedia : liste des chauves-souris de Madagascar (en anglais)"
+  url: "https://en.wikipedia.org/wiki/List_of_bats_of_Madagascar"
+- name: "Animal Diversity Web : la roussette de Madagascar (en anglais)"
+  url: "https://animaldiversity.org/accounts/Pteropus_rufus/"
+related:
+- destinations/berenty
+- destinations/grottes-d-anjohibe
+- destinations/ankarana
+- nature/aye-aye

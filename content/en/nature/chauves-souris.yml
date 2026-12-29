@@ -1,0 +1,55 @@
+template: article
+kicker: "Wildlife and plants"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Wildlife and plants"
+name: "Bats"
+title: "Bats of Madagascar: flying foxes and caves"
+description: "The Madagascan flying fox, over a metre across, cave colonies and a bat family found nowhere else: where and how to watch Madagascar's bats."
+intro: "They get forgotten next to the lemurs, yet bats are among Madagascar's most varied mammals. The largest, the flying fox, has a wingspan of more than a metre and sleeps in noisy colonies in big trees. Others, tiny, live by the thousand in the limestone caves of the west and north."
+"facts_title": "Key facts"
+facts:
+- label: "The largest"
+  value: "The Madagascan flying fox, up to 1.25 m wingspan"
+- label: "Endemic fruit bats"
+  value: "Three species"
+- label: "A unique family"
+  value: "Sucker-footed bats"
+- label: "Fruit bat status"
+  value: "Vulnerable"
+sections:
+- heading: "The Madagascan flying fox"
+  paragraphs:
+  - "The Madagascan flying fox eats fruit, flowers and leaves. Its body is 23 to 27 cm long, it weighs 500 to 750 g, and its wings span 1 to 1.25 m. By day it sleeps hanging in groups of several hundred, sometimes thousands, often near the coast."
+  - "By eating fruit, it spreads seeds and helps forests grow back. It is listed as vulnerable: it is hunted for meat, and the big trees it roosts in are disappearing."
+- heading: "Cave bats"
+  paragraphs:
+  - "The limestone massifs of the west and north, such as Ankarana or the Anjohibe caves, hold large colonies of small insect-eating bats. They come out at dusk and eat huge numbers of insects every night."
+  - "Madagascar also has its own family, the sucker-footed bats. They have sticky pads on their wrists and ankles and are found nowhere else."
+- heading: "Where to see them"
+  bullets:
+  - "Berenty, where a colony of flying foxes sleeps in the big trees of the gallery forest."
+  - "The caves of Ankarana and Anjohibe, with a guide."
+  - "At dusk, by water or a forest edge: flying foxes pass overhead on their way to feed."
+  - "Along the coasts, where guides often know a roost tree."
+tips:
+- kind: bonplan
+  text: "To see flying foxes in flight, stand at a forest edge at sunset with a clear view of the sky."
+- kind: avoid
+  text: "Shouting, clapping or shining a light on a colony to make it fly. Disturbed colonies sometimes abandon their roost."
+faq:
+- q: "Are Madagascar's bats dangerous?"
+  a: "No, as long as you don't touch them. As anywhere, never handle a bat, even an injured one, and wash your hands well if it happens."
+- q: "Do Malagasy people eat flying foxes?"
+  a: "In some regions, yes. This hunting is one of the reasons the species is listed as vulnerable."
+sources:
+- name: "Wikipedia: list of bats of Madagascar"
+  url: "https://en.wikipedia.org/wiki/List_of_bats_of_Madagascar"
+- name: "Animal Diversity Web: the Madagascan flying fox"
+  url: "https://animaldiversity.org/accounts/Pteropus_rufus/"
+related:
+- destinations/berenty
+- destinations/grottes-d-anjohibe
+- destinations/ankarana
+- nature/aye-aye

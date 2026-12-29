@@ -1,0 +1,59 @@
+template: article
+kicker: "Fauna e flora"
+breadcrumb:
+- name: "Madagascar"
+  page: index
+- name: "Fauna e flora"
+name: "Piccoli carnivori"
+title: "Fanaloka, falanouc, vontsira: i piccoli carnivori dell'isola"
+description: "Il fossa non è solo: il Madagascar conta dieci carnivori, tutti di una famiglia propria dell'isola. Vontsira dalla coda ad anelli, fanaloka, falanouc e dove vederli."
+intro: "Quando si parla dei carnivori del Madagascar, si pensa al fossa. Eppure ha nove cugini, tutti più piccoli, tutti discendenti da uno stesso antenato arrivato sull'isola una ventina di milioni di anni fa. Alcuni somigliano a manguste, altri a zibetti. Il più facile da vedere è il vontsira dalla coda ad anelli, curioso e attivo di giorno."
+"facts_title": "L'essenziale"
+facts:
+- label: "Specie"
+  value: "Dieci, tutte endemiche"
+- label: "Famiglia"
+  value: "Eupleridi, propria del Madagascar"
+- label: "Il più facile da vedere"
+  value: "Il vontsira dalla coda ad anelli"
+- label: "Minacce"
+  value: "Deforestazione, cani e gatti randagi"
+sections:
+- heading: "Una sola famiglia, dieci specie"
+  paragraphs:
+  - "Tutti i carnivori del Madagascar discendono da un unico antenato, vicino alle manguste. Sull'isola il gruppo ha preso forme molto diverse: il fossa somiglia a un piccolo puma, il fanaloka a uno zibetto, i vontsira a manguste."
+  - "Si dividono in due gruppi: quello delle manguste del Madagascar, con i vontsira, e quello del fossa, del fanaloka e dei falanouc."
+- heading: "Il vontsira dalla coda ad anelli"
+  paragraphs:
+  - "Rossiccio, con la coda ad anelli neri, vive nelle foreste pluviali e si mostra spesso di giorno. Fruga nel sottobosco, si arrampica sui tronchi e a volte viene a curiosare vicino ai campi. È il piccolo carnivoro più fotografato dai viaggiatori."
+- heading: "Fanaloka e falanouc, i discreti"
+  paragraphs:
+  - "Il fanaloka somiglia a un piccolo zibetto maculato. Esce di notte nelle foreste pluviali dell'Est e del Nord, e lo si può vedere durante una passeggiata notturna."
+  - "I falanouc sono ancora più strani: muso sottile, denti piccoli e una dieta fatta soprattutto di lombrichi e lumache. Ne esistono due specie, entrambe minacciate e raramente avvistate."
+  - "A ovest, a Kirindy, vive il vontsira a strisce strette, un piccolo carnivoro striato della foresta secca. Un altro, il vontsira di Durrell, è stato descritto solo nel 2010, nelle paludi del lago Alaotra."
+- heading: "Dove vederli"
+  bullets:
+  - "La Montagne d'Ambre e Ranomafana, per il vontsira dalla coda ad anelli, spesso di giorno."
+  - "Le passeggiate notturne a Ranomafana o alla Montagne d'Ambre, per il fanaloka."
+  - "Kirindy, a ovest, per il vontsira a strisce strette e il fossa."
+  - "I sentieri tranquilli, di primo mattino, con una guida che conosce i loro passaggi."
+tips:
+- kind: bonplan
+  text: "Dite alla guida che vi interessano i piccoli carnivori. Si vedono spesso ai bordi dei sentieri o vicino ai campi, e la guida saprà dove guardare."
+- kind: avoid
+  text: "Lasciare cibo alla loro portata nei campi. Li abitua agli uomini e li espone ai cani."
+faq:
+- q: "Il fossa è l'unico carnivoro del Madagascar?"
+  a: "No. L'isola conta dieci specie di carnivori, tutte della famiglia degli Eupleridi, che esiste solo in Madagascar. Il fossa è il più grande."
+- q: "Questi animali sono pericolosi?"
+  a: "No. Sono piccoli ed evitano le persone. Non dategli da mangiare e non cercate di toccarli."
+sources:
+- name: "Duke Lemur Center: i carnivori del Madagascar (in inglese)"
+  url: "https://lemur.duke.edu/?p=26380"
+- name: "Wikipedia: Eupleridae (in inglese)"
+  url: "https://en.wikipedia.org/wiki/Eupleridae"
+related:
+- nature/fossa
+- destinations/montagne-d-ambre
+- nature/foret-de-kirindy
+- destinations/lac-alaotra

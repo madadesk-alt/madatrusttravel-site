@@ -1,0 +1,58 @@
+template: article
+kicker: "Tier- und Pflanzenwelt"
+breadcrumb:
+- name: "Madagaskar"
+  page: index
+- name: "Tier- und Pflanzenwelt"
+name: "Bambuslemuren"
+title: "Die Bambuslemuren Madagaskars"
+description: "Bambuslemuren leben von Bambus, und einer von ihnen nimmt täglich genug Zyanid auf, um mehrere Tiere seiner Größe zu töten. Arten, Lebensweise und wo man sie sieht."
+intro: "Bambuslemuren sind mittelgroß, grau oder rötlich und verbringen ihre Tage mit Kauen. Ihre Hauptnahrung ist Bambus: junge Triebe, Blätter, die Basis der Halme. Einer von ihnen, der Goldene Bambuslemur, frisst Bambus mit so viel Zyanid, dass man bis heute rätselt, wie er das übersteht."
+"facts_title": "Das Wichtigste"
+facts:
+- label: "Gängiger Name"
+  value: "Bambuslemuren"
+- label: "Der bekannteste"
+  value: "Der Goldene Bambuslemur, in den 1980er-Jahren bei Ranomafana entdeckt"
+- label: "Nahrung"
+  value: "Vor allem Bambus"
+- label: "Wo man sie sieht"
+  value: "Ranomafana, Andasibe, Alaotra-See"
+sections:
+- heading: "Lemuren, die Bambus fressen"
+  paragraphs:
+  - "Nur wenige Tiere der Welt leben von Bambus: der Große Panda, der Kleine Panda und auf Madagaskar die Bambuslemuren. Es gibt mehrere Arten, darunter den Grauen Bambuslemur, den häufigsten, und den Großen Bambuslemur, einen der am stärksten bedrohten Lemuren."
+  - "Sie sind tagsüber und in der Dämmerung aktiv. Oft findet man sie über das Geräusch: ein knackender Halm, dann das Kauen eines Tieres, das in einem Bambusdickicht sitzt."
+- heading: "Der Goldene Bambuslemur und das Zyanid"
+  paragraphs:
+  - "Der Goldene Bambuslemur wurde in den 1980er-Jahren im Wald entdeckt, aus dem der Nationalpark Ranomafana wurde. Der Park entstand sogar teilweise zu seinem Schutz. Er gilt als vom Aussterben bedroht."
+  - "Er frisst vor allem Riesenbambus, dessen Triebe Zyanid enthalten. Ein erwachsenes Tier frisst rund 500 g am Tag, etwa das Zwölffache der tödlichen Dosis für ein Tier seiner Größe. Wie er das verträgt, ist noch kaum verstanden. In Ranomafana leben drei Bambuslemurenarten nebeneinander und teilen sich den Bambus des Waldes."
+- heading: "Der Bandro, der schwimmende Lemur"
+  paragraphs:
+  - "Am Alaotra-See lebt der Bandro, ein Bambuslemur, den es nirgendwo sonst gibt. Er lebt nicht im Bambus, sondern im Schilf der Sümpfe, und er schwimmt, was fast kein anderer Lemur tut. Die Sümpfe weichen den Reisfeldern, und die Art ist stark bedroht."
+- heading: "Wo man sie sieht"
+  bullets:
+  - "Ranomafana, der beste Ort: Die Führer wissen, wo die Gruppen der Goldenen und Grauen Bambuslemuren sind."
+  - "Andasibe, wo der Graue Bambuslemur im Reservat recht leicht zu sehen ist."
+  - "Der Alaotra-See, im Einbaum durchs Schilf, für den Bandro."
+  - "Am Morgen, wenn sie viel fressen und sich wenig bewegen."
+tips:
+- kind: bonplan
+  text: "Sagen Sie Ihrem Führer in Ranomafana gleich zu Beginn, dass Sie den Goldenen Bambuslemur sehen möchten. Die Gruppen haben bekannte Reviere, und er plant die Wanderung danach."
+- kind: avoid
+  text: "Den Weg verlassen, um näher an ein Bambusdickicht zu kommen. Der Lärm verscheucht die Tiere, und Bambus schneidet in die Haut."
+faq:
+- q: "Warum stirbt der Goldene Bambuslemur nicht am Zyanid?"
+  a: "Das weiß noch niemand sicher. Er nimmt täglich weit mehr auf als die tödliche Dosis für ein Tier seiner Größe, doch der Mechanismus, der ihn schützt, ist noch nicht geklärt."
+- q: "Sieht man Bambuslemuren leicht?"
+  a: "Den Grauen Bambuslemur ja, in Andasibe oder Ranomafana. Für den Goldenen Bambuslemur braucht man in Ranomafana einen guten Führer und etwas Glück."
+sources:
+- name: "Cornell University: der Goldene Bambuslemur und Zyanid (englisch)"
+  url: "https://poisonousplants.ansci.cornell.edu/adapt/lemur.html"
+- name: "Wikipedia: Hapalemur aureus (englisch)"
+  url: "https://en.wikipedia.org/wiki/Golden_bamboo_lemur"
+related:
+- destinations/ranomafana
+- destinations/lac-alaotra
+- nature/lemuriens
+- destinations/andasibe
