@@ -6,7 +6,7 @@ kicker: Préparer
 breadcrumb:
 - name: Madagascar
   page: index
-intro: Cent trente-sept guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
+intro: Cent trente-huit guides pour régler l'essentiel avant le départ. Commencez par le visa et la santé, puis choisissez la saison et calez votre budget. Le reste se lit dans l'ordre qui vous arrange.
 more: Lire le guide
 items:
 - name: Visa et formalités
@@ -99,6 +99,9 @@ items:
 - name: "Panne ou accident sur la route"
   page: preparer/accident-route
   text: "Panne, accrochage ou accident : qui appeler, le constat, l'assurance."
+- name: "Agence allemande ou sur place ?"
+  page: preparer/agence-allemagne
+  text: "Depuis l'Allemagne : passer par une agence allemande ou réserver sur l'île."
 - name: "Drogue et loi"
   page: preparer/drogue-loi
   text: "Cannabis, drogues dures, khat, médicaments : ce que prévoit la loi et ce que vous risquez."

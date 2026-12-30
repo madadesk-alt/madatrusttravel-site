@@ -117,6 +117,20 @@ def main() -> None:
         return "/static/%s?v=%s" % (name, hashlib.md5((ROOT / "static" / name).read_bytes()).hexdigest()[:8])
     env.globals.update(config=config, langs=langs, link=link, titles=titles, photos=photos, data=data, asset=asset, pages=pages)
 
+    # Lien externe dans un paragraphe : [texte](https://...). Le reste du texte est échappé.
+    from markupsafe import Markup, escape
+    import re as _re
+    def extlink(text):
+        text = str(text)
+        out, pos = [], 0
+        for m in _re.finditer(r"\[([^\]]+)\]\((https://[^)\s]+)\)", str(text)):
+            out.append(str(escape(text[pos:m.start()])))
+            out.append(f'<a href="{escape(m.group(2))}">{escape(m.group(1))}</a>')
+            pos = m.end()
+        out.append(str(escape(text[pos:])))
+        return Markup("".join(out))
+    env.filters["extlink"] = extlink
+
     # Date de dernière modification : comparée à la version en ligne (dossier old/,
     # récupéré par la publication automatique). Page identique : on garde sa date.
     import re as _re
