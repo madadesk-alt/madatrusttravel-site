@@ -5,8 +5,8 @@ breadcrumb:
   page: index
 - name: "Wildlife and plants"
 name: "Dangerous animals"
-title: "Dangerous animals in Madagascar: the real risks"
-description: "Are there dangerous or venomous animals in Madagascar? Snakes, spiders, scorpions, crocodiles, sea creatures and dogs: the real risk, and simple ways to avoid it."
+title: "Dangerous animals in Madagascar: what to really worry about"
+description: "No big predators and no deadly land snakes. The real risks in Madagascar are mosquitoes, dogs and fresh water (crocodiles, bilharzia), and how to avoid them."
 intro: "Good news: Madagascar has no big predators and no deadly land snakes. The fossa doesn't attack people, and neither do lemurs. The real risks are smaller and more ordinary: a mosquito, a dog, a swim in a river. Here, in order, is what deserves your attention."
 "facts_title": "Key facts"
 facts:
@@ -52,6 +52,7 @@ sources:
 - name: "CDC: travel health advice for Madagascar"
   url: "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
 related:
+- nature/fossa
 - preparer/petites-betes
 - preparer/baignade
 - nature/geckos-serpents
