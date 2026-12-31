@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "madatrusttravel",
+    "title": "MadaTrust Travel — Madagascar travel guide",
+    "version": "1.0.0"
+  },
+  "name": "com.madatrusttravel/guide",
+  "title": "MadaTrust Travel — Madagascar travel guide",
+  "description": "Practical travel guide to Madagascar written in Madagascar, in nine languages (fr, en, it, es, de, ja, zh, ru, ar): search and read destinations, itineraries and trip preparation pages, and send free quote requests handled with licensed local agencies.",
+  "websiteUrl": "https://madatrusttravel.com/",
+  "iconUrl": "https://madatrusttravel.com/static/logo-512.png",
+  "documentationUrl": "https://madatrusttravel.com/llms.txt",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://madatrusttravel.com/mcp"
+    }
+  ],
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://madatrusttravel.com/mcp"
+  },
+  "authentication": {
+    "required": false
+  },
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "tools": [
+    { "name": "search_guide", "description": "Search the Madagascar guide and return matching pages." },
+    { "name": "read_page", "description": "Return the full text (Markdown) of a guide page." },
+    { "name": "get_quote_info", "description": "Explain the free, no-commitment quote service." },
+    { "name": "request_quote", "description": "Send a quote request on behalf of a traveller who asked for it." }
+  ],
+  "contact": {
+    "email": "contact@madatrusttravel.com"
+  }
+}
